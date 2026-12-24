@@ -32,4 +32,27 @@ Values, signals and shared risks for the modelled names are in [summary.md](../.
 
 Each theme page has its own watch list with the event that would change the view: [space](space.md), [nuclear](nuclear.md), [quantum](quantum.md), [robots](robots.md), [biology](biology.md), [global](global.md), [overlooked](overlooked.md).
 
-**Weak spots.** South Korea, small German, Nordic and Canadian junior markets were searched poorly. Nobody tested whether your broker can buy the Tel Aviv listing.
+## Second search: Japan, South Korea and Europe
+
+Same day, four more studies, and this time one method for all of them ([brief](../REGION_BRIEF.md)). They started from the full exchange lists, small markets included. **Nothing passes at today's price.** The method allows only a big success or a failure, so it is harsh: most stocks already on the dashboard fail it too ([same sums for them](../calibrate.py)). Use it to rank, not to reject.
+
+| Company | The big idea | Price | Odds the price needs | My odds | State |
+|---|---|---|---|---|---|
+| [Primoco UAV](../ideas/PRIUA.md) (PRIUA, Prague) | Certified patrol drones | CZK 558 | 49% | 15% | Model done, review in progress |
+| ONWARD Medical (ONWD, Brussels) | Spinal implants after paralysis | €2.00 | 49% | 8% | Model in progress |
+| [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Maybe: trial report due mid-2028. Interesting near ¥200 |
+| [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | see page | 33% | 10% | Maybe: 12 patients, no control group, no sales before about 2032 |
+| [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Held: priced near its cash, but not a frontier company |
+| [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | see page | 41%, counting its stakes | 12% | Maybe: no signed contract, no mining permit |
+| AC Immune (ACIU, Nasdaq) | Vaccine against Parkinson's | $1.73 | 20% | 5% | Watch: early stage |
+| ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
+| [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Maybe: after the dry-eye result, early 2027 |
+| [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Maybe: after 2026 results |
+| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Maybe: below about SEK 100 |
+| [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Maybe: trial result, first half of 2027 |
+
+**Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.
+
+Region pages: [Japan](japan.md), [South Korea](korea.md), [Germany and the Nordics](german_nordic.md), [rest of Europe](uk_west_south.md).
+
+**Weak spots.** Norwegian, Danish and Finnish word searches were thin. Shares listed only in Frankfurt or Stuttgart, and the Canadian junior markets, were not covered well. Some option counts are missing; each page says which. No broker account was tested. The Tel Aviv, KONEX and smallest Nordic markets are the likeliest to be closed to you.
