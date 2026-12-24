@@ -1,0 +1,836 @@
+{
+"icoId": "03794393",
+"zaznamy": [
+{
+"akcie": [
+{
+"datumZapisu": "2015-02-26",
+"datumVymazu": "2015-12-14",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "LISTINNA",
+"pocet": 100,
+"text": "jmenovitá hodnota akcií v EUR: 1.200,- EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "33270"
+}
+},
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "LISTINNA",
+"pocet": 20,
+"text": "jmenovitá hodnota akcií v EUR: 6000,-\nEUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "166350"
+}
+},
+{
+"datumZapisu": "2021-05-19",
+"typAkcie": "NA_JMENO",
+"podobaAkcie": "ZAKNIHOVANA",
+"pocet": 4708910,
+"text": "jmenovitá hodnota akcií v EUR: 0,036068530207394048692515779981966 EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "1;00"
+}
+},
+{
+"datumZapisu": "2018-10-04",
+"datumVymazu": "2021-05-19",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "ZAKNIHOVANA",
+"pocet": 4344710,
+"text": "jmenovitá hodnota akcií v EUR: 0,036068530207394048692515779981966 EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "1;00"
+}
+},
+{
+"datumZapisu": "2015-12-14",
+"datumVymazu": "2016-05-16",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "LISTINNA",
+"pocet": 114,
+"text": "jmenovitá hodnota akcií v EUR: 1.200,- EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "33270"
+}
+},
+{
+"datumZapisu": "2016-05-16",
+"datumVymazu": "2018-02-14",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "LISTINNA",
+"pocet": 123,
+"text": "jmenovitá hodnota akcií v EUR: 1.200,- EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "33270"
+}
+},
+{
+"datumZapisu": "2018-02-14",
+"datumVymazu": "2018-10-04",
+"typAkcie": "KMENOVE_NA_JMENO",
+"podobaAkcie": "ZAKNIHOVANA",
+"pocet": 4092210,
+"text": "jmenovitá hodnota akcií v EUR: 0,036068530207394048692515779981966 EUR",
+"hodnota": {
+"typObnos": "KORUNY",
+"hodnota": "1;00"
+}
+}
+],
+"rejstrik": "SR",
+"primarniZaznam": true,
+"spisovaZnacka": [
+{
+"datumZapisu": "2015-02-12",
+"soud": "MSPH",
+"oddil": "H",
+"vlozka": 1546
+}
+],
+"ico": [
+{
+"datumZapisu": "2015-02-12",
+"hodnota": "03794393"
+}
+],
+"obchodniJmeno": [
+{
+"datumZapisu": "2015-02-26",
+"hodnota": "Primoco UAV SE"
+},
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"hodnota": "FOLIAGE Management SE"
+}
+],
+"zakladniKapital": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-12-14",
+"typJmeni": "ZAKLADNI_JMENI",
+"text": "3.327.000,- Kč (základní kapitál v EUR:\n120.000,- EUR)",
+"vklad": {
+"typObnos": "KORUNY",
+"hodnota": "3327000"
+},
+"splaceni": {
+"typObnos": "PROCENTA",
+"hodnota": "100"
+}
+},
+{
+"datumZapisu": "2021-05-19",
+"typJmeni": "ZAKLADNI_JMENI",
+"text": "základní kapitál v EUR: 169.843,- EUR",
+"vklad": {
+"typObnos": "KORUNY",
+"hodnota": "4708910;00"
+},
+"splaceni": {
+"typObnos": "PROCENTA",
+"hodnota": "100;00"
+}
+},
+{
+"datumZapisu": "2016-05-16",
+"datumVymazu": "2018-10-04",
+"typJmeni": "ZAKLADNI_JMENI",
+"text": "4.092.210,- Kč (základní kapitál v EUR:\n147.600,- EUR)",
+"vklad": {
+"typObnos": "KORUNY",
+"hodnota": "4092210"
+},
+"splaceni": {
+"typObnos": "PROCENTA",
+"hodnota": "100"
+}
+},
+{
+"datumZapisu": "2018-10-04",
+"datumVymazu": "2021-05-19",
+"typJmeni": "ZAKLADNI_JMENI",
+"text": "4.344.710,- Kč (základní kapitál v EUR:\n156.707,- EUR)",
+"vklad": {
+"typObnos": "KORUNY",
+"hodnota": "4344710;00"
+},
+"splaceni": {
+"typObnos": "PROCENTA",
+"hodnota": "100;00"
+}
+},
+{
+"datumZapisu": "2015-12-14",
+"datumVymazu": "2016-05-16",
+"typJmeni": "ZAKLADNI_JMENI",
+"text": "3.792.780,- Kč (základní kapitál v EUR:\n136.800,- EUR)",
+"vklad": {
+"typObnos": "KORUNY",
+"hodnota": "3792780"
+},
+"splaceni": {
+"typObnos": "PROCENTA",
+"hodnota": "100"
+}
+}
+],
+"pravniForma": [
+{
+"datumZapisu": "2015-02-12",
+"hodnota": "932"
+}
+],
+"financniUrad": "005",
+"adresy": [
+{
+"datumZapisu": "2016-01-05",
+"typAdresy": "SIDLO"
+},
+{
+"datumZapisu": "2015-02-26",
+"datumVymazu": "2016-01-05",
+"typAdresy": "SIDLO"
+},
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"typAdresy": "SIDLO"
+}
+],
+"ostatniSkutecnosti": [
+{
+"datumZapisu": "2018-04-27",
+"datumVymazu": "2018-09-14",
+"hodnota": "Valná hromada dne 21. 3. 2018 rozhodla o zvýšení základního kapitálu společnosti takto:\nzvyšuje \nv souladu s ustanovením § 474 a násl. zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích) (dále jen ZOK), plně splacený základní kapitál Společnosti o částku nejvýše 722.154,- Kč (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyři korun českých), tedy ze stávající zapsané výše a zcela splacené částky 4.092.210,- Kč (slovy: čtyři miliony devadesát dva tisíc dvě stě deset korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) z částky EUR 147.600,--, na částku nové výše základního kapitálu nejvýše 4.814.364,- Kč (slovy: čtyři miliony osm set čtrnáct tisíc tři sta šedesát čtyři korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) na částku nejvýše  EUR 173.647, 0333633904418394950405771\na to upsáním nejvýše 722.154 (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyři) kusů nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR, které budou vydány jako zaknihované cenné papíry na jméno (dále jen Nové akcie), představující peněžitý vklad, přičemž \n-se nepřipouští upisovat akcie nad navrhovanou částku; \n-se připouští upisovat akcie pod navrhovanou částku, avšak nejméně v rozsahu 200.000,- Kč, tj. minimálně 200.000 ks kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR; \n-není možné upisovat Nové akcie nepeněžitými vklady;\n-Nové akcie nebudou upisovány s využitím přednostního práva ve smyslu ustanovení §§ 484 a následujících ZOK, neboť se ho stávající akcionáři Společnosti před rozhodnutím o zvýšení základního kapitálu vzdali; Nové akcie nebudou upisovány ani dohodou akcionářů podle § 491 ZOK, ani nebudou nabídnuty určenému zájemci nebo zájemcům.\n-Nové akcie budou upisovány na základě veřejné nabídky postupem dle ustanovení § 480 až 483 ZOK; \n-emisní kurs Nových akcií nebude roven jejich jmenovité hodnotě. Určením emisního kursu Nových akcií Společnost pověřuje představenstvo s tím, že tento bude určen v rozmezí od 250,- Kč do 350,- Kč za jednu Novou akcii. Způsob určení emisního kursu bude stejný pro každou jednu akcii ze všech 722.154 (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyř) kusů nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR. Práva spojená s Novými akciemi budou stejná jako práva spojená s dosavadními akciemi Společnosti, s každou jednou Novou akcií je spojen jeden (1) hlas; celkový nový počet hlasů ve Společnosti bude záviset na celkovém novém počtu akcií Společnosti a může činit až 4.814.364 (slovy: čtyři miliony osm set čtrnáct tisíc tři sta šedesát čtyři) hlasů. Dosavadní akcie, jejich druh, forma, jmenovitá hodnota a práva s nimi spojená zůstávají beze změny; \n-emisní kurs Nových akcií bude splacen na účet č. 1000000048/9515, vedený u České národní banky, a to nejpozději ve lhůtě 5 pracovních dnů od konce lhůty pro úpis Nových akcií; \n-veřejnou nabídku Nových akcií v podobě prospektu Nových akcií schváleného Českou národní bankou uveřejní představenstvo Společnosti bezodkladně po jeho schválení, nejpozději do 30.4.2018;\n-doba upisování akcií dle ustanovení § 476 písm. b) ZOK začíná dne 1.5.2018 a končí dne 17.5.2018 \n-Nové akcie budou upisovány výlučně prostřednictvím trhu START organizovaného Burzou cenných papírů Praha, a.s., se sídlem Rybná 14/682, Praha 1, IČO: 471 15 629 (dále jen BCPP) jakožto součást mnohostranného obchodního systému s tím, že upisování bude probíhat následovně: \na)Nové akcie budou upsány postupem dle § 481 ZOK a v souladu s Burzovními pravidly, část XVI., Pravidla pro trh START vydanými BCPP a Pravidly vypořádacího systému vydanými Centrálním depozitářem cenných papírů, a.s., se sídlem Rybná 14, Praha 1, IČO: 250 81 489 (dále jen CDCP) , vše platné a účinné ke dni počátku upisovací doby; \nb)úpis bude možný výlučně prostřednictvím členů BCPP; \nc)účinky zvýšení základního kapitálu budou zapsány do obchodního rejstříku neprodleně po uhrazení 100 % emisního kursu a zápisu upisovatelů do listiny upisovatelů; \nd)před zápisem do listiny upisovatelů vyžaduje Společnost splacení 100 % emisního kursu Nových akcií; \n-nebudou-li postupem a ve lhůtě uvedené výše upsány akcie, jejichž jmenovitá hodnota dosáhne požadovaného zvýšení základního kapitálu, avšak dojde k upsání takového počtu Nových akcií, jejichž suma jmenovitých hodnot dosáhne alespoň minimální výše, jak je uvedeno výše, základní kapitál se v souladu s ustanovením § 483 odst. 1 písm. b) ZOK zvyšuje jen v rozsahu takto upsaných Nových akcií."
+},
+{
+"datumZapisu": "2018-09-14",
+"datumVymazu": "2018-10-04",
+"hodnota": "Valná hromada dne 4. 9. 2018 rozhodla o zvýšení základního kapitálu\nspolečnosti takto:\nzvyšuje\nv souladu s ustanovením § 474 a násl. zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích) (dále jen ZOK), plně splacený základní kapitál Společnosti o částku nejvýše 722.154,- Kč (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyři korun českých), tedy ze stávající zapsané výše a zcela splacené částky 4.092.210,- Kč (slovy: čtyři miliony devadesát dva tisíc dvě stě deset korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) z částky EUR 147.600,--, na částku nové výše základního kapitálu nejvýše 4.814.364,- Kč (slovy: čtyři miliony osm set čtrnáct tisíc tři sta šedesát čtyři korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) na částku nejvýše \nEUR 173.647, 0333633904418394950405771 a to upsáním nejvýše 722.154 (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyři) kusů nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR, které budou vydány jako zaknihované cenné papíry na jméno (dále jen Nové akcie), představující peněžitý vklad, přičemž \n-se nepřipouští upisovat akcie nad navrhovanou částku; \n-se připouští upisovat akcie pod navrhovanou částku, avšak nejméně v rozsahu 200.000,- Kč, tj. minimálně 200.000 ks kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR; \n-není možné upisovat Nové akcie nepeněžitými vklady; \n-Nové akcie nebudou upisovány s využitím přednostního práva ve smyslu ustanovení §§ 484 a následujících ZOK, neboť se ho stávající akcionáři Společnosti před rozhodnutím o zvýšení základního kapitálu vzdali; Nové akcie nebudou upisovány ani dohodou akcionářů podle § 491 ZOK, ani nebudou nabídnuty určenému zájemci nebo zájemcům.\n-Nové akcie budou upisovány na základě veřejné nabídky postupem dle ustanovení \n§ 480 až 483 ZOK; \n-emisní kurs Nových akcií nebude roven jejich jmenovité hodnotě. Určením emisního kursu Nových akcií Společnost pověřuje představenstvo s tím, že tento bude určen v rozmezí od 250,- Kč do 350,- Kč za jednu Novou akcii. Způsob určení emisního kursu bude stejný pro každou jednu akcii ze všech 722.154 (slovy: sedm set dvacet dva tisíc jedno sto padesát čtyř) kusů nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR. Práva spojená s Novými akciemi budou stejná jako práva spojená s dosavadními akciemi Společnosti, s každou jednou Novou akcií je spojen jeden (1) hlas; celkový nový počet hlasů ve Společnosti bude záviset na celkovém novém počtu akcií Společnosti a může činit až 4.814.364 (slovy: čtyři miliony osm set čtrnáct tisíc tři sta šedesát čtyři) hlasů. Dosavadní akcie, jejich druh, forma, jmenovitá hodnota a práva s nimi spojená zůstávají beze změny; \n-emisní kurs Nových akcií bude splacen na účet č. 1000000048/9515, vedený u České národní banky, a to nejpozději ve lhůtě 5 pracovních dnů od konce lhůty pro úpis Nových akcií;\n-veřejnou nabídku Nových akcií v podobě prospektu Nových akcií schváleného Českou národní bankou uveřejní představenstvo Společnosti bezodkladně po jeho schválení, nejpozději do 17.9.2018;\n-doba upisování akcií dle ustanovení § 476 písm. b) ZOK začíná dne 18.9.2018 a končí dne 2.10.2018\n-Nové akcie budou upisovány výlučně prostřednictvím trhu START organizovaného Burzou cenných papírů Praha, a.s., se sídlem Rybná 14/682, Praha 1, IČO: 471 15 629 (dále jen BCPP) jakožto součást mnohostranného obchodního systému s tím, že upisování bude probíhat následovně: \na)Nové akcie budou upsány postupem dle § 481 ZOK a v souladu s Burzovními pravidly, část XVI., Pravidla pro trh START vydanými BCPP a Pravidly vypořádacího systému vydanými Centrálním depozitářem cenných papírů, a.s., se sídlem Rybná 14, Praha 1, IČO: 250 81 489 (dále jen CDCP), vše platné a účinné ke dni počátku upisovací doby; \nb)úpis bude možný výlučně prostřednictvím členů BCPP; \nc)účinky zvýšení základního kapitálu budou zapsány do obchodního rejstříku neprodleně po uhrazení 100 % emisního kursu a zápisu upisovatelů do listiny upisovatelů; \nd)před zápisem do listiny upisovatelů vyžaduje Společnost splacení 100 % emisního kursu Nových akcií; \n-nebudou-li postupem a ve lhůtě uvedené výše upsány akcie, jejichž jmenovitá hodnota dosáhne požadovaného zvýšení základního kapitálu, avšak dojde k upsání takového počtu Nových akcií, jejichž suma jmenovitých hodnot dosáhne alespoň minimální výše, jak je uvedeno výše, základní kapitál se v souladu s ustanovením § 483 odst. 1 písm. b) ZOK zvyšuje jen v rozsahu takto upsaných Nových akcií."
+},
+{
+"datumZapisu": "2016-05-16",
+"datumVymazu": "2016-05-16",
+"hodnota": "Valná hromada společnosti konaná dne 3.5.2016 od 13:00 hod v sídle notářky JUDr. Ing. Vandy Pirkové, na adrese Sudoměřská 1293/32, 1300 00 Praha 3, přijala následující usnesení:-Základní kapitál společnosti se upsáním nových akcií zvyšuje z dosavadní výše základního kapitálu, která činí Kč 3.792.780,-- (slovy: tři miliony sedm set devadesát dva tisíc sedm set osmdesát korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) z částky EUR 136.800,-- (slovy: jedno sto třicet šest tisíc osm set eur), na částku Kč 4.092.210,-- (slovy: čtyři miliony devadesát dva tisíc dvě stě deset korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč na částku EUR 147.600,-- (slovy: jedno sto čtyřicet sedm tisíc šest set eur), tedy o částku Kč 299.430,-- (slovy: dvě stě devadesát devět tisíc čtyři sta třicet korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč o částku EUR 10.800,-- (slovy: deset tisíc osm set eur);-upisování akcií nad ani pod částku navrhovaného zvýšení se nepřipouští;-základní kapitál se zvyšuje upsáním 9 (slovy: devíti) kusů kmenových listinných akcií na jméno o jmenovité hodnotě jedné akcie Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých), tj. po přepočtu kurzem 1 EURO = 27,725 Kč o jmenovité hodnotě EUR 1.200,-- (slovy: jeden tisíc dvě stě eur);-emisní kurs každé jedné nově upisované akcie činí Kč 555.555,55 (slovy: pět set padesát pět tisíc pět set padesát pět korun českých a padesát pět haléřů), tj. po přepočtu kurzem 1 EURO = 27,725 Kč činí emisní kurs každé jedné akcie částku EUR 20.038,07 (slovy: dvacet tisíc třicet osm eur a sedm centů); v souhrnu činí emisní kurs upisovaných akcií Kč 5.000.000,-- (slovy: pět milionů korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč činí celkový emisní kurs upisovaných akcií částku EUR 180.342,65 (slovy: jedno sto osmdesát tisíc tři sta čtyřicet dva eur a šedesát pět centů) s tím, že emisní ážio nově upisovaných akcií bude v souhrnu dosahovat výše celkem Kč 4.700.570,-- (slovy: čtyři miliony sedm set tisíc pět set sedmdesát korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč činí emisní ážio částku EUR 169.542,65 (slovy: jedno sto šedesát devět tisíc pět set čtyřicet dva eur a šedesát pět centů);-práva spojená s nově upisovanými akciemi budou stejná jako práva spojená se stávajícími akciemi společnosti, která nebudou emisí nových akcií nijak dotčena, s každou jednou akcií o jmenovité hodnotě Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč o jmenovité hodnotě EUR 1.200,-- (slovy: jeden tisíc dvě stě eur), je spojen jeden (1) hlas; celkový počet hlasů ve společnosti bude 123 (slovy: jedno sto dvacet tři);-tímto je osvědčeno, že se všichni stávající akcionáři před hlasováním o tomto zvýšení základního kapitálu svým prohlášením vzdali přednostního práva na upisování akcií ve smyslu ust. § 490 odst. 2 zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích), v platném znění;-akcie nebudou upisovány na základě veřejné nabídky ve smyslu ust. § 480 zákona o obchodních korporacích;-nově upisované akcie budou nabídnuty k upsání předem určenému zájemci takto: pan Gabriel Fülöpp, nar. 11. září 1967, trvale bytem Lumírova 115/17, Nusle, 128 00 Praha 2, upíše 9 (slovy: devět) kusů kmenových listinných akcií na jméno o jmenovité hodnotě jedné akcie Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých, resp. po přepočtu kurzem 1 EURO = 27,725 Kč o jmenovité hodnotě EUR 1.200,- (slovy: jeden tisíc dvě stě eur);-upsání akcií bude provedeno uzavřením smlouvy o upsání akcií podle ust. § 479 zákona o obchodních korporacích, jejímiž účastníky budou akciová společnost a výše uvedený předem určený zájemce, pan Gabriel Fülöpp;-smlouva o úpisu akcií bude uzavřena v sídle notářky JUDr. Ing. Vandy Pirkové, na adrese Sudoměřská 1293/32, 130 00 Praha, v pracovní době notářské kanceláře, a to ve lhůtě třiceti (30) dnů od tohoto rozhodnutí;-smlouva o úpisu akcií bude vázána na rozvazovací podmínku, jíž bude právní moc rozhodnutí o zamítnutí návrhu na zápis tohoto rozhodnutí valné hromady společnosti o zvýšení základního kapitálu do obchodního rejstříku;-předem určený zájemce je povinen splatit emisní kurs nově upsaných akcií do třiceti (30) kalendářních dnů ode dne jejich upsání výlučně peněžitým vkladem ve prospěch bankovního účtu Společnosti č. 107-9666640267/0100, vedený u Komerční banky, a.s."
+},
+{
+"datumZapisu": "2015-12-14",
+"datumVymazu": "2015-12-14",
+"hodnota": "Valná hromada společnosti konaná dne 3.12.2015 od 14:30 hodin v sídle notářky JUDr. Vandy Pirkové, na adrese Sudoměřská 1293/32, 130 00 Praha 3 přijala následující usnesení:\n-Základní kapitál společnosti se upsáním nových akcií zvyšuje z dosavadní výše základního kapitálu, která činí Kč 3.327.000,--, (slovy: tři miliony tři sta dvacet sedm tisíc korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) z částky EUR 120.000,-- (slovy: jedno sto dvacet tisíc eur), na částku Kč 3.792.780,-- (slovy: tři miliony sedm set devadesát dva tisíc sedm set osmdesát korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč na částku EUR 136.800,-- (slovy: jedno sto třicet šest tisíc osm set eur), tedy o částku Kč 465.780,-- (slovy čtyři sta šedesát pět tisíc sedm set osmdesát korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč o částku EUR 16.800,-- (slovy: šestnáct tisíc osm set eur); \n-upisování akcií nad ani pod částku navrhovaného zvýšení se nepřipouští,\n-základní kapitál se zvyšuje upsáním 14 (slovy: čtrnácti) kusů kmenových listinných akcií na jméno o jmenovité hodnotě jedné akcie Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých), tj. po přepočtu kurzem 1 EURO = 27,725 Kč o jmenovité hodnotě EUR 1.200,-- (slovy: jeden tisíc dvě stě eur);\n-emisní kurs každé jedné nově upisované akcie činí Kč 142.857,14 (slovy: jedno sto čtyřicet dva tisíc osm set padesát sedm korun a čtrnáct haléřů českých), tj. po přepočtu kurzem 1 EURO = 27,725 Kč činí emisní kurs každé jedné akcie částku EUR 5.152,64 (slovy: pět tisíc jedno sto padesát dva euro a šedesát čtyři centů); v souhrnu činí emisní kurs upisovaných akcií Kč 2.000.000,-- (slovy: dva miliony korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč činí celkový emisní kurs upisovaných akcií částku EUR 72.137,06 (slovy: sedmdesát dva tisíc jedno sto třicet sedm eur a šest centů)s tím, že emisní ážio nově upisovaných akcií bude v souhrnu dosahovat výše celkem Kč 1.534.220,-- (slovy: jeden milion pět set třicet čtyři tisíc dvě stě dvacet korun českých), resp. přepočtu kurzem 1 EURO = 27,725 Kč činí emisní ážio částku EUR 55.337.06 (slovy: padesát pět tisíc tři sta třicet sedm eur a šest centů),\n-práva spojená s nově upisovanými akciemi budou stejná jako práva spojená se stávajícími akciemi společnosti, která nebudou emisí nových akcií nijak dotčena, s každou jednou akcií o jmenovité hodnotě Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých), resp. po přepočtu kurzem 1 EURO = 27,725 Kč EUR o jmenovité hodnotě 1.200,-- (slovy: jeden tisíc dvě stě eur), je spojen jeden (1) hlas; celkový počet hlasů ve společnosti bude 114 (slovy: jedno sto čtrnáct)\n-tímto je osvědčeno, že se všichni stávající akcionáři před hlasováním o tomto zvýšení základního kapitálu svým prohlášením vzdali přednostního práva na upisování akcií ve smyslu ust. § 490 odst. 2 zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích), v platném znění,\n-akcie nebudou upisovány na základě veřejné nabídky ve smyslu ust. § 480 zákona o obchodních korporacích);\n-nově upisované akcie budou nabídnuty k upsání předem určenému zájemci takto: pan Gabriel Fülöpp, nar. 11. září 1967, trvale bytem Lumírova 115/17, Nusle, 128 00 Praha 2 upíše 14 (slovy: čtrnáct) kusů kmenových listinných akcií na jméno o jmenovité hodnotě jedné akcie Kč 33.270,-- (slovy: třicet tři tisíc dvě stě sedmdesát korun českých, resp. po přepočtu kurzem 1 EURO = 27,725 Kč EUR o jmenovité hodnotě EUR 1.200,- (slovy: jeden tisíc dvě stě eur);\n-upsání akcií bude provedeno uzavřením smlouvy o upsání akcií podle ust. § 479 zákona o obchodních korporacích, jejímiž účastníky budou akciová společnost a výše uvedený předem určený zájemce, pan Gabriel Fülöpp;\n-smlouva o úpisu akcií bude uzavřena v sídle notářky JUDr. Ing. Vandy Pirkové, na adrese Sudoměřská 1293/32, 130 00 Praha, v pracovní době notářské kanceláře, a to ve lhůtě třiceti (30) dnů od tohoto rozhodnutí;\n-smlouva o úpisu akcií bude vázána na rozvazovací podmínku, jíž bude právní moc rozhodnutí o zamítnutí návrhu na zápis tohoto rozhodnutí valné hromady společnosti o zvýšení základního kapitálu do obchodního rejstříku;\n-předem určený zájemce je povinen splatit emisní kurs nově upsaných akcií do třiceti (30) kalendářních dnů ode dne jejich upsání výlučně peněžitým vkladem ve prospěch bankovního účtu Společnosti č. 107-9666640267/0100, vedený u Komerční banky, a.s."
+},
+{
+"datumZapisu": "2021-04-06",
+"datumVymazu": "2021-05-19",
+"hodnota": "Valná hromada společnosti přijala dne 1.4.2021 následující usnesení:\nV souladu s ustanovením § 474 a násl. zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích), ve znění pozdějších právních předpisů (dále jen ZOK), rozhoduje valná hromada Společnosti o zvýšení plně splaceného základního kapitál Společnosti o částku nejvýše 655.300,- Kč (slovy: šest set padesát pět tisíc tři sta korun českých), tedy ze stávající zapsané výše a zcela splacené částky 4.344.710,- Kč (slovy: čtyři miliony tři sta čtyřicet čtyři tisíc sedm set deset korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) z částky EUR 156.707, na částku nové výše základního kapitálu nejvýše 5.010.000,- Kč (slovy: pět milionů deset korun českých), tj. dle přepočtu kurzu České národní banky k poslednímu dni měsíce předcházejícímu měsíci založení Společnosti (tj. k 31.12.2014 činil kurz 1 EURO = 27,725 Kč) na částku nejvýše EUR 180.703,3363390442, a to upsáním nejvýše 655.300 (slovy: šest set padesát pět tisíc tři sta) kusů nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR, které budou vydány jako zaknihované cenné papíry (dále jen Nové akcie), představující peněžitý vklad, přičemž: \na) se nepřipouští upisovat akcie nad navrhovanou částku; \nb) se připouští upisovat akcie pod navrhovanou částku, avšak nejméně v rozsahu 100.000,- Kč (jedno sto tisíc korun českých), tj. minimálně 100.000 (jedno sto tisíc) ks kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR; \nc) není možné upisovat Nové akcie nepeněžitými vklady; \nd) úpis Nových akcií bude probíhat ve dvou kolech, s tím, že první kolo je určeno pro úpis stávajícími akcionáři s využitím přednostního práva; \ne) stávající akcionáři Společnosti mají přednostní právo na úpis Nových akcií, a to v rozsahu jejich podílu na základním kapitálu Společnosti. Přednostní právo stávajících akcionářů na úpis těch Nových akcií, které v prvním kole neupsal jiný stávající akcionář, se v souladu s ustanovením odst. 10.3 stanov Společnosti vylučuje ve druhém, případně v každém dalším upisovacím kole. S využitím přednostního práva mohou stávající akcionáři upisovat Nové akcie ve lhůtě stanovené představenstvem, která však nemůže být kratší než 2 (dva) týdny od okamžiku, kdy jim bylo doručeno oznámení představenstva Společnosti o možnosti upsat Nové akcie s využitím přednostního práva. Představenstvo Společnosti je povinno zaslat stávajícím akcionářům oznámení obsahující informace podle ustanovení § 485 odst. 1 ZOK, a to způsobem v tomto ustanovení uvedeném bez zbytečného odkladu po přijetí usnesení o zvýšení základního kapitálu; \nf) místem pro upisování Nových akcií s využitím přednostního práva stávajícími akcionáři je sídlo Společnosti na adrese Výpadová 1563/29f, PSČ: 153 00, Praha 5  Radotín; \ng) na každou jednu dosavadní akcií o jmenovité hodnotě 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR je možné upsat jednu Novou akcii o jmenovité hodnotě 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR. Nové akcie lze upisovat pouze celé. S využitím přednostního práva lze upsat celkem 655.300 ks Nových akcií Společnosti o jmenovité hodnotě 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR každé z nich ve formě na jméno, které budou vydány jako zaknihované cenné papíry; \nh) rozhodným dnem pro uplatnění přednostního práva je v souladu s ustanovením § 485 odst. 1 písm. d) ZOK den, kdy toto přednostního právo mohlo být uplatněno poprvé; \ni) Nové akcie, které nebudou upsány s využitím přednostního práva v prvním kole, budou upisovány ve druhém kole. Bez využití přednostního práva budou upsány Nové akcie, ohledně nichž se stávající akcionáři vzdají svého přednostního práva a dále ty Nové akcie, ohledně nichž stávající akcionáři nevyužijí svého přednostního práva; \nj) Nové akcie upisované v druhém kole bez využití přednostního práva budou upisovány na základě veřejné nabídky postupem dle ustanovení § 480 až 483 ZOK;\nk) emisní kurs Nových akcií nebude roven jejich jmenovité hodnotě. Emisní kurs Nových akcií upisovaných v prvním kole s využitím přednostního práva činí 240,- Kč. Určením emisního kursu Nových akcií upisovaných v druhém kole bez využití přednostního práva Společnost pověřuje představenstvo s tím, že tento bude určen v rozmezí od 260,- Kč do 360,- Kč za jednu Novou akcii. Způsob určení emisního kursu bude stejný pro každou jednu akcii nových kmenových akcií, znějících na jméno, o jmenovité hodnotě každé jedné akcie 1,- Kč (slovy: jedna koruna česká) a 0,036068530207394048692515779981966 EUR upsaných v druhém kole bez využití přednostního práva. Práva spojená s Novými akciemi budou stejná jako práva spojená s dosavadními akciemi Společnosti, s každou jednou Novou akcií je spojen jeden (1) hlas; celkový nový počet hlasů ve Společnosti bude záviset na celkovém novém počtu akcií Společnosti a může činit až 655.300 (slovy: šest set padesát pět tisíc tři sta) hlasů. Dosavadní akcie, jejich druh, forma, jmenovitá hodnota a práva s nimi spojená zůstávají beze změny; \nl) emisní kurs Nových akcií upsaných s využitím přednostního práva stávajícími akcionáři bude splacen na účet Společnosti č. 107-9666640267/0100, vedený u Komerční banka, a.s., a to nejpozději ve lhůtě 5 pracovních dnů od konce lhůty pro úpis Nových akcií s využitím přednostního práva. Emisní kurs Nových akcií upsaných v druhém kole bez využití přednostního práva prostřednictvím elektronického systému pro upisování START  Veřejná nabídka organizovaného Burzou cenných papírů Praha, a.s., se sídlem Rybná 14/682, Praha 1, IČO: 471 15 629 (dále jen BCPP) bude splacen na účet \nč. 1000000048/9515, vedený u České národní banky, a to nejpozději ve lhůtě 2 (dvou) pracovních dnů od konce lhůty pro úpis Nových akcií bez využití přednostního práva; \nm) veřejnou nabídku Nových akcií v podobě prospektu Nových akcií schváleného Českou národní bankou uveřejní představenstvo Společnosti bezodkladně po jeho schválení, nejpozději do 30.5.2021; a \nn) lhůta pro upisování Nových akcií bez využití přednostního práva dle ustanovení § 476 písm. b) ZOK činí dva týdny s tím, že její počátek bude stanoven a oznámen představenstvem Společnosti. \nNové akcie, které nebudou upsány za využití přednostního práva, budou upisovány výlučně prostřednictvím elektronického systému pro upisování START  Veřejná nabídka organizovaného BCPP s tím, že upisování bude probíhat následovně: \na)předmětné Nové akcie budou upsány postupem dle § 481 ZOK a v souladu s Burzovními pravidly, část XVI., Pravidla pro trh START a POPIS SYSTÉMU START  Veřejná nabídka vydanými BCPP a Pravidly vypořádacího systému vydanými Centrálním depozitářem cenných papírů, a.s., se sídlem Rybná 14, Praha 1, IČO: 250 81 489 (dále jen CDCP), vše platné a účinné ke dni počátku upisovací doby;\nb)úpis bude možný výlučně prostřednictvím členů BCPP; \nc)účinky zvýšení základního kapitálu budou zapsány do obchodního rejstříku neprodleně po uhrazení 100 % emisního kursu a zápisu upisovatelů do listiny upisovatelů; a\nd)před zápisem do listiny upisovatelů vyžaduje Společnost splacení 100 % emisního kursu předmětných Nových akcií.\nNebudou-li postupem a ve lhůtě uvedené výše upsány akcie, jejichž jmenovitá hodnota dosáhne požadovaného zvýšení základního kapitálu, avšak dojde k upsání takového počtu Nových akcií, jejichž suma jmenovitých hodnot dosáhne alespoň minimální výše, jak je uvedeno výše, základní kapitál se v souladu s ustanovením § 483 odst. 1 písm. b) ZOK zvyšuje jen v rozsahu takto upsaných Nových akcií. \nNové akcie nebudou upisovány ani dohodou akcionářů podle § 491 ZOK, ani nebudou nabídnuty určenému zájemci či zájemcům."
+}
+],
+"datumAktualizace": "2026-11-15",
+"stavSubjektu": "AKTIVNI",
+"datumZapisu": "2015-02-12",
+"zpusobRizeni": [
+{
+"datumZapisu": "2015-02-12",
+"typ": "DUAL"
+}
+],
+"cinnosti": {
+"predmetPodnikani": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2020-07-08",
+"hodnota": "pronájem nemovitostí, bytů a\nnebytových prostor"
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2026-02-23",
+"hodnota": "- vydavatelské činnosti, polygrafická výroba, knihařské a kopírovací práce; \n- výroba měřicích, zkušebních, navigačních, optických a fotografických přístrojů a zařízení;\n- výroba elektronických součástek, elektrických zařízení a výroba a opravy elektrických strojů, přístrojů a elektronických zařízení pracujících na malém napětí,\n- výroba strojů a zařízení; \n- výroba, vývoj, projektování, zkoušky, instalace, údržba, opravy, modifikace a konstrukční změny letadel, motorů letadel, vrtulí, letadlových částí a zařízení a leteckých pozemních zařízení; \n- zprostředkování obchodu a služeb; \n- poskytování software, poradenství v oblasti informačních technologií, zpracování dat, hostingové a související činnosti a webové portály; \n- projektování elektrických zařízení"
+},
+{
+"datumZapisu": "2015-02-26",
+"datumVymazu": "2023-12-06",
+"hodnota": "výroba, obchod a služby neuvedené v přílohách 1 až 3 živnostenského zákona"
+},
+{
+"datumZapisu": "2026-02-23",
+"hodnota": "- provozování obchodní letecké dopravy;\n- provozování leteckých prací;\n- výuka a výcvik na vojenské letecké technice;\n- vydavatelské činnosti, polygrafická výroba, knihařské a kopírovací práce; \n- výroba měřicích, zkušebních, navigačních, optických a fotografických přístrojů a zařízení;\n- výroba elektronických součástek, elektrických zařízení a výroba a opravy elektrických strojů, přístrojů a elektronických zařízení pracujících na malém napětí;\n- výroba strojů a zařízení; \n- výroba, vývoj, projektování, zkoušky, instalace, údržba, opravy, modifikace a konstrukční změny letadel, motorů letadel, vrtulí, letadlových částí a zařízení a leteckých pozemních zařízení; \n- zprostředkování obchodu a služeb; \n- poskytování software, poradenství v oblasti informačních technologií, zpracování dat, hostingové a související činnosti a webové portály; \n- projektování elektrických zařízení."
+}
+],
+"predmetCinnosti": [
+{
+"datumZapisu": "2020-07-08",
+"hodnota": "pronájem nemovitostí, bytů a nebytových prostor"
+}
+]
+},
+"ostatniOrgany": [
+{
+"datumZapisu": "2015-02-12",
+"pocetClenu": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2020-07-08",
+"pocetClenu": 1,
+"typ": "CISLEM"
+},
+{
+"datumZapisu": "2020-07-08",
+"datumVymazu": "2023-12-06",
+"pocetClenu": 2,
+"typ": "PRESNY"
+},
+{
+"datumZapisu": "2023-12-06",
+"pocetClenu": 3,
+"typ": "PRESNY"
+}
+],
+"clenoveOrganu": [
+{
+"datumZapisu": "2022-05-15",
+"datumVymazu": "2023-12-06",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2022-04-26"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "VLADAN",
+"prijmeni": "ŠEVČÍK",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2015-02-26",
+"datumVymazu": "2016-12-02",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2015-02-16"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "GABRIEL",
+"prijmeni": "FÜLÖPP"
+}
+},
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2015-02-12",
+"zanikClenstvi": "2015-02-16"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "KAROLÍNA",
+"prijmeni": "SOJKOVÁ"
+}
+},
+{
+"datumZapisu": "2016-12-02",
+"datumVymazu": "2020-07-08",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2015-02-16",
+"zanikClenstvi": "2020-07-08"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "GABRIEL",
+"prijmeni": "FÜLÖPP"
+}
+},
+{
+"datumZapisu": "2020-07-09",
+"datumVymazu": "2023-12-06",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2020-07-08"
+},
+"funkce": {
+"vznikFunkce": "2020-07-08",
+"zanikFunkce": "2023-12-01",
+"nazev": "předseda dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "GABRIEL",
+"prijmeni": "FÜLÖPP"
+}
+},
+{
+"datumZapisu": "2020-07-08",
+"datumVymazu": "2020-07-09",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2020-07-08"
+},
+"funkce": {
+"vznikFunkce": "2020-07-08",
+"nazev": "předseda dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "GABRIEL",
+"prijmeni": "FÜLÖPP",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2020-07-08",
+"datumVymazu": "2021-12-08",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2020-07-08",
+"zanikClenstvi": "2021-11-21"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "JOSEF",
+"prijmeni": "RADA"
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2026-03-04",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "VLADAN",
+"prijmeni": "ŠEVČÍK",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2024-07-04",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "JAKUB",
+"prijmeni": "FOJTÍK",
+"titulPredJmenem": "JUDr.",
+"titulZaJmenem": "Ph.D., LL.M."
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2026-03-04",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01",
+"zanikClenstvi": "2026-02-28"
+},
+"funkce": {
+"vznikFunkce": "2023-12-01",
+"zanikFunkce": "2026-02-25",
+"nazev": "předseda dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "JAN",
+"prijmeni": "SECHTER",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2024-07-04",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "JAKUB",
+"prijmeni": "FOJTÍK",
+"titulPredJmenem": "JUDr.",
+"titulZaJmenem": "Ph.D., LL.M."
+}
+},
+{
+"datumZapisu": "2026-03-04",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01"
+},
+"funkce": {
+"vznikFunkce": "2026-02-25",
+"nazev": "předseda dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "VLADAN",
+"prijmeni": "ŠEVČÍK",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2026-03-04",
+"datumVymazu": "2026-06-24",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-03-01",
+"zanikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "LENKA",
+"prijmeni": "HOLSTEINOVÁ",
+"titulPredJmenem": "JUDr."
+}
+},
+{
+"datumZapisu": "2026-06-24",
+"typAngazma": "DOZORCI_RADA_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen dozorčí rady"
+}
+},
+"nazevAngazma": "Člen dozorčí rady",
+"fyzickaOsoba": {
+"jmeno": "LENKA",
+"prijmeni": "HOLSTEINOVÁ",
+"titulPredJmenem": "JUDr."
+}
+}
+],
+"typOrganu": "DOZORCI_RADA"
+}
+],
+"statutarniOrgany": [
+{
+"datumZapisu": "2015-02-12",
+"nazevOrganu": "Statutární orgán - představenstvo",
+"pocetClenu": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2023-12-06",
+"pocetClenu": 1,
+"typ": "CISLEM"
+},
+{
+"datumZapisu": "2023-12-06",
+"pocetClenu": 3,
+"typ": "PRESNY"
+}
+],
+"clenoveOrganu": [
+{
+"datumZapisu": "2015-02-26",
+"datumVymazu": "2020-04-23",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2015-02-16",
+"zanikClenstvi": "2020-02-16"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "LADISLAV",
+"prijmeni": "SEMETKOVSKÝ"
+}
+},
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2015-02-12",
+"zanikClenstvi": "2015-02-16"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "PETR",
+"prijmeni": "LULÁK"
+}
+},
+{
+"datumZapisu": "2020-04-23",
+"datumVymazu": "2023-12-06",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2020-04-07"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "LADISLAV",
+"prijmeni": "SEMETKOVSKÝ"
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2026-06-24",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01",
+"zanikClenstvi": "2026-06-15"
+},
+"funkce": {
+"vznikFunkce": "2023-12-01",
+"zanikFunkce": "2026-06-15",
+"nazev": "předseda představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "LADISLAV",
+"prijmeni": "SEMETKOVSKÝ"
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2026-06-24",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01",
+"zanikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "PETR",
+"prijmeni": "KOVÁČ",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2023-12-06",
+"datumVymazu": "2025-08-27",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "ROMANA",
+"prijmeni": "WYLLIE"
+}
+},
+{
+"datumZapisu": "2025-08-27",
+"datumVymazu": "2026-06-24",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2023-12-01",
+"zanikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "ROMANA",
+"prijmeni": "WYLLIE"
+}
+},
+{
+"datumZapisu": "2026-06-24",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-06-15"
+},
+"funkce": {
+"vznikFunkce": "2026-06-15",
+"nazev": "předseda představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "LADISLAV",
+"prijmeni": "SEMETKOVSKÝ"
+}
+},
+{
+"datumZapisu": "2026-06-24",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "PETR",
+"prijmeni": "KOVÁČ",
+"titulPredJmenem": "Ing."
+}
+},
+{
+"datumZapisu": "2026-06-24",
+"datumVymazu": "2026-11-14",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "ROMANA",
+"prijmeni": "WYLLIE"
+}
+},
+{
+"datumZapisu": "2026-11-14",
+"typAngazma": "STATUTARNI_ORGAN_CLEN",
+"clenstvi": {
+"clenstvi": {
+"vznikClenstvi": "2026-06-15"
+},
+"funkce": {
+"nazev": "člen představenstva"
+}
+},
+"nazevAngazma": "Člen statutárního orgánu",
+"fyzickaOsoba": {
+"jmeno": "ROMANA",
+"prijmeni": "WYLLIE"
+}
+}
+],
+"typOrganu": "STATUTARNI_ORGAN",
+"zpusobJednani": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2023-12-06",
+"hodnota": "Společnost zastupuje každý člen představenstva samostatně."
+},
+{
+"datumZapisu": "2023-12-06",
+"hodnota": "Společnost zastupuje samostatně předseda představenstva nebo dva členové představenstva společně."
+}
+]
+}
+],
+"akcionari": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"clenoveOrganu": [
+{
+"datumZapisu": "2015-02-12",
+"datumVymazu": "2015-02-26",
+"typAngazma": "AKCIONAR",
+"clenstvi": {},
+"nazevAngazma": "Akcionář",
+"pravnickaOsoba": {
+"ico": "29137390",
+"obchodniJmeno": "SPOLEČNOSTI RAZ, DVA, TŘI, SE",
+"pravniForma": "932"
+}
+}
+],
+"typOrganu": "AKCIONAR",
+"typAkcionare": "OSOBA"
+}
+]
+}
+]
+}

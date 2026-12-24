@@ -7,3 +7,6 @@ companies/EOS/data/raw/*.pdf
 # 108 MB of screen pages; values used are in screen/screened.csv, re-download with shared/scripts/screen_fetch.py
 screen/raw/stats/
 companies/SLX/data/raw/*.pdf
+# company PDFs are the companies' own documents: names, sizes and hashes are in pdf_manifest.csv
+companies/PRIUA/data/raw/pdf/
+companies/ONWD/data/raw/**/*.pdf

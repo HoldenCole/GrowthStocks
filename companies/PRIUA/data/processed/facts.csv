@@ -1,0 +1,157 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,558,CZK,2026-12-23,reported,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,secondary
+px_52w_high,52-week high (intraday),1150,CZK,2026-01-29,reported,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,secondary; highest close also 1150 on 2026-01-02
+px_52w_low,52-week low (intraday),500,CZK,2026-12-18,reported,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,secondary; lowest close 510 on 2026-12-17
+px_ath_close,Highest close since Dec 2021,1250,CZK,2024-01-29,reported,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,secondary; day of Prime Market listing
+adv_20d,"Average traded value, 20 days",0.69,CZK m per day,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,close x volume; median 0.43
+adv_63d,"Average traded value, 63 days",1.25,CZK m per day,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,median 0.74
+eurczk,EUR/CZK central bank fixing,24.47,CZK per EUR,2026-12-23,reported,https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/year.txt?year=2026,
+eurczk_avg26,EUR/CZK average of 2026 fixings,24.311,CZK per EUR,2026 YTD,inference,https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/year.txt?year=2026,mean of daily fixings
+usdczk,USD/CZK central bank fixing,22.915,CZK per USD,2026-12-23,reported,https://www.cnb.cz/en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-rate-fixing/year.txt?year=2026,
+shares,Shares outstanding,4708910,shares,2026-11-15,reported,https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty-vr/03794393,"commercial register; also Q3 deck p13; one class, CZK 1 nominal"
+dilution,"Options, warrants, convertibles issued by the company",0,shares,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Primoco_financni_zprava_H1_2026_EN_825f08c749.pdf,none disclosed; EPS basic = diluted
+mcap,Market capitalisation,2627.6,CZK m,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/pra-priua/history?range=5Y&period=Daily,558 x 4708910
+net_cash,Cash less lease liabilities,193.7,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,205.379 - 11.669; no bank debt
+ev,Enterprise value,2433.9,CZK m,2026-12-23,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,mcap less net cash
+rev_2019,Revenue from own products and services (Czech GAAP),1.356,CZK m,FY2019,reported,https://www.uav-stol.com/en/for-investors,audited; Czech GAAP
+rev_2020,Revenue from own products and services (Czech GAAP),27.825,CZK m,FY2020,reported,https://media.uavonline.cz/primoco-cms/Primoco_UAV_vyrocni_zprava_2020_3bdff2e7ed.pdf,audited; Czech GAAP
+rev_2021,Revenue from own products and services (Czech GAAP),13.252,CZK m,FY2021,reported,https://media.uavonline.cz/primoco-cms/VZ_PRIMOCO_2021_4cb1fef3d2.pdf,audited; Czech GAAP
+rev_2022,Revenue from own products and services (Czech GAAP),102.766,CZK m,FY2022,reported,https://media.uavonline.cz/primoco-cms/Vyrocni_zprava_Primoco_UAV_2022_1_312e683e4d.pdf,audited; Czech GAAP
+rev_2023,Revenue from contracts (IFRS),597.533,CZK m,FY2023,reported,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,audited as restated comparative
+ebitda_2023,EBITDA (IFRS),284.7,CZK m,FY2023,reported,https://media.uavonline.cz/primoco-cms/Primoco_UAV_4_Q25_flash_301212dda1-1.pdf,company measure
+ni_2023,Profit after tax (IFRS),228.469,CZK m,FY2023,reported,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,
+rev_2024,Revenue from contracts (IFRS),444.387,CZK m,FY2024,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,audited
+ebitda_2024,EBITDA (IFRS),147.19,CZK m,FY2024,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,company measure
+ni_2024,Profit after tax (IFRS),122.086,CZK m,FY2024,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+rev_2025,Revenue from contracts (IFRS),389.294,CZK m,FY2025,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,audited
+ebitda_2025,EBITDA (IFRS),145.648,CZK m,FY2025,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,company measure
+ni_2025,Profit after tax (IFRS),104.149,CZK m,FY2025,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+rev_2023_cas,Revenue 2023 under Czech GAAP,493.8,CZK m,FY2023,reported,https://media.uavonline.cz/primoco-cms/Opravna_Vyrocni_zprava_2023_en_b27e55a634.pdf,"parent-company note, p29; do not mix with IFRS 597.5"
+rev_2023Q1,Quarterly revenue,87.8,CZK m,2023Q1,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2023Q2,Quarterly revenue,95.7,CZK m,2023Q2,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2023Q3,Quarterly revenue,124.1,CZK m,2023Q3,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2023Q4,Quarterly revenue,290.0,CZK m,2023Q4,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2024Q1,Quarterly revenue,0.5,CZK m,2024Q1,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2024Q2,Quarterly revenue,330.7,CZK m,2024Q2,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2024Q3,Quarterly revenue,113.1,CZK m,2024Q3,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2024Q4,Quarterly revenue,0.04,CZK m,2024Q4,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2025Q1,Quarterly revenue,0.9,CZK m,2025Q1,inference,https://media.uavonline.cz/primoco-cms/Investor_presentation_Q3_2025_EN_241d6892b9.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2025Q2,Quarterly revenue,248.2,CZK m,2025Q2,inference,https://media.uavonline.cz/primoco-cms/Investor_presentation_Q3_2025_EN_241d6892b9.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2025Q3,Quarterly revenue,5.6,CZK m,2025Q3,inference,https://media.uavonline.cz/primoco-cms/Investor_presentation_Q3_2025_EN_241d6892b9.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2025Q4,Quarterly revenue,134.6,CZK m,2025Q4,inference,https://media.uavonline.cz/primoco-cms/Investor_presentation_Q3_2025_EN_241d6892b9.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2026Q1,Quarterly revenue,100.5,CZK m,2026Q1,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2026Q2,Quarterly revenue,0.7,CZK m,2026Q2,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_2026Q3,Quarterly revenue,329.7,CZK m,2026Q3,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,difference of cumulative figures in accounts.csv; unaudited
+rev_9m26,"Revenue, nine months",430.906,CZK m,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,unaudited
+ebitda_9m26,"EBITDA, nine months",143.957,CZK m,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,unaudited
+ebitda_9m25,"EBITDA, nine months",74.898,CZK m,9M 2025,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,press release of 2 Nov 2026 uses 41.6 by mistake
+ni_9m26,"Profit after tax, nine months",107.876,CZK m,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+ttm_rev,"Revenue, last 12 months",565.5,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,FY25 - 9M25 + 9M26
+ttm_ebitda,"EBITDA, last 12 months",214.7,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,company EBITDA; StockAnalysis shows 202.2
+ttm_ni,"Profit after tax, last 12 months",162.3,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+ttm_cfo,"Operating cash flow, last 12 months",110.2,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,301.981+1.788-193.576
+ttm_fcf,"Free cash flow after capex and intangibles, last 12 months",19.8,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,110.2-86.5-3.8; 12.0 after lease payments
+cash_3q26,Cash,205.379,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+recv_3q26,Trade and other receivables,133.369,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+recv_h126,Trade and other receivables,295.882,CZK m,2026-06-30,reported,https://media.uavonline.cz/primoco-cms/Primoco_financni_zprava_H1_2026_EN_825f08c749.pdf,"no loss allowance, no ageing table"
+cl_3q26,Contract liabilities (customer advances),160.408,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+cl_h126,Contract liabilities (customer advances),462.399,CZK m,2026-06-30,reported,https://media.uavonline.cz/primoco-cms/Primoco_financni_zprava_H1_2026_EN_825f08c749.pdf,
+inv_3q26,Inventories,287.136,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+prov_3q26,Provisions,15.428,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,was 0.2; reason not disclosed
+eq_3q26,Equity,677.234,CZK m,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+sold_2022,Aircraft sold (contracts signed),22,aircraft,FY2022,reported,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+deliv_2022,Aircraft delivered,12,aircraft,FY2022,reported,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+sold_2023,Aircraft sold (contracts signed),33,aircraft,FY2023,reported,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+deliv_2023,Aircraft delivered,33,aircraft,FY2023,reported,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+sold_2024,Aircraft sold (contracts signed),26,aircraft,FY2024,reported,https://media.uavonline.cz/primoco-cms/IR_Primoco_UAV_Y2025_EN_8d6fef9231.pdf,
+deliv_2024,Aircraft delivered,24,aircraft,FY2024,reported,https://media.uavonline.cz/primoco-cms/IR_Primoco_UAV_Y2025_EN_8d6fef9231.pdf,
+sold_2025,Aircraft sold (contracts signed),42,aircraft,FY2025,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+deliv_2025,Aircraft delivered,16,aircraft,FY2025,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+sold_9m26,Aircraft sold,2,aircraft,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+deliv_9m26,Aircraft delivered,14,aircraft,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+rpu_2023,Revenue per delivered aircraft,18.1,CZK m,FY2023,inference,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,revenue incl. services and spares
+rpu_2024,Revenue per delivered aircraft,18.5,CZK m,FY2024,inference,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+rpu_2025,Revenue per delivered aircraft,24.3,CZK m,FY2025,inference,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+rpu_3q26,Revenue per delivered aircraft,27.5,CZK m,2026Q3,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,329.7 / 12
+rpu_backlog,Revenue per aircraft in remaining 2026 schedule,28.6,CZK m,2026Q4,inference,https://media.uavonline.cz/primoco-cms/Report%20for%20investors%203Q_2026_EN.pdf,515 / 18
+backlog_units,Aircraft still to deliver at 30 Sept,18,aircraft,2026-09-30,guidance,https://media.uavonline.cz/primoco-cms/Report%20for%20investors%203Q_2026_EN.pdf,2 Oct; 12 Nov; 4 Dec
+backlog_czk,Expected revenue from those 18,515,CZK m,2026Q4,guidance,https://media.uavonline.cz/primoco-cms/Report%20for%20investors%203Q_2026_EN.pdf,approximate
+orders_2027,Signed orders for delivery in 2027,0,aircraft,2026-11-02,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,none disclosed; Wood 1 Sep 2026 said none contracted beyond 2026
+gap_units,Aircraft sold 2022-9M26 less delivered less stated backlog,8,aircraft,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,125 sold - 99 delivered - 18 backlog; unexplained
+g26_units,2026 delivery plan,32,aircraft,FY2026,guidance,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+g26_rev_lo,"2026 revenue guidance, low",900,CZK m,FY2026,guidance,https://www.uav-stol.com/en/us-and-media/half-yearly-financial-report,
+g26_rev_hi,"2026 revenue guidance, high",1000,CZK m,FY2026,guidance,https://www.uav-stol.com/en/us-and-media/half-yearly-financial-report,
+g26_ebitda_lo,"2026 EBITDA guidance, low",225,CZK m,FY2026,guidance,https://www.uav-stol.com/en/us-and-media/half-yearly-financial-report,
+g26_ebitda_hi,"2026 EBITDA guidance, high",300,CZK m,FY2026,guidance,https://www.uav-stol.com/en/us-and-media/half-yearly-financial-report,
+g26_orders,2026 order target,50,aircraft,FY2026,guidance,https://media.uavonline.cz/primoco-cms/Primoco_UAV_4_Q25_flash_301212dda1-1.pdf,2 signed by 30 Sept
+gpast_units_2020,Management unit target given in year,18,aircraft,FY2020,guidance,https://media.uavonline.cz/primoco-cms/Primoco_15_05_2020_EN_0451ab7a3a.pdf,
+gpast_units_2021,Management unit target given in year,18,aircraft,FY2021,guidance,https://media.uavonline.cz/primoco-cms/Company_valuation_042021_EN_58abfd180f.pdf,
+gpast_units_2022,Management unit target given in year,40,aircraft,FY2022,guidance,https://media.uavonline.cz/primoco-cms/Primoco_UAV_analysis_2022_EN_f20da6edbc.pdf,
+gpast_units_2024,Management unit target given in year,55,aircraft (mid of 50 to 60),FY2024,guidance,https://www.uav-stol.com/en/us-and-media/primoco-uav-announces-2024-outlook-and-first-quarter-results,
+gpast_units_2025,Management unit target given in year,50,aircraft sold,FY2025,guidance,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+gpast_czk_2020,Management revenue or order target given in year,250,CZK m,FY2020,guidance,https://media.uavonline.cz/primoco-cms/Company_valuation_042021_EN_58abfd180f.pdf,mid of 200-300
+gpast_czk_2021,Management revenue or order target given in year,300,CZK m,FY2021,guidance,https://media.uavonline.cz/primoco-cms/Company_valuation_042021_EN_58abfd180f.pdf,
+gpast_czk_2022,Management revenue or order target given in year,500,CZK m,FY2022,guidance,https://media.uavonline.cz/primoco-cms/Primoco_UAV_analysis_2022_EN_f20da6edbc.pdf,
+gpast_czk_2023,Management revenue or order target given in year,1000,CZK m,FY2023,guidance,https://www.uav-stol.com/en/us-and-media/primoco-uav-delivered-ebitda-of-czk-65-9-million-in-q1-2023-and-expects-orders-of-czk-1-billion-in-2023,"orders, not revenue"
+gpast_czk_2024,Management revenue or order target given in year,1000,CZK m,FY2024,guidance,https://www.uav-stol.com/en/us-and-media/primoco-uav-announces-2024-outlook-and-first-quarter-results,orders; range 900-1100
+gpast_czk_2025,Management revenue or order target given in year,500,CZK m,FY2025,guidance,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+pipe_2020,Advanced negotiations claimed,150,aircraft,2020-05,guidance,https://media.uavonline.cz/primoco-cms/Primoco_15_05_2020_EN_0451ab7a3a.pdf,"EUR 86m, 37 customers"
+pipe_2021,Advanced negotiations claimed,233,aircraft,2021-04,guidance,https://media.uavonline.cz/primoco-cms/Company_valuation_042021_EN_58abfd180f.pdf,"EUR 236m, 40 customers"
+pipe_2023,Advanced deals claimed,78,aircraft,2023-10,guidance,https://media.uavonline.cz/primoco-cms/Start_Day_10102023_en_a6bc525efb.pdf,8 customers
+pipe_2025,Aircraft in tenders claimed,200,aircraft,2025-06,guidance,https://media.uavonline.cz/primoco-cms/PRIMOCO_odpovedi_ke_zverejneni_060625_final_bf98d4a3ea.pdf,plus >100 outside tenders
+pipe_2026,Aircraft in the two large deals,200,aircraft,2026-10-05,guidance,https://media.uavonline.cz/primoco-cms/Report%20for%20investors%203Q_2026_EN.pdf,up to; each > EUR 100m; not signed
+plant_build,"New plant, building part excluding technology",600,CZK m,2026-10-05,guidance,https://media.uavonline.cz/primoco-cms/Report%20for%20investors%203Q_2026_EN.pdf,no contractor signed
+plant_tech,Production technology for the plant,100,CZK m,2026-05,guidance,https://media.uavonline.cz/primoco-cms/IR_1_Q2026_EN_6464cbf335-1.pdf,May 2026 figure; Oct 2026 says still to be set
+cap_now,Current capacity,60,aircraft per year,2026,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,other company sources say 65-70; Wood says 50
+cap_new,Capacity after new plant,300,aircraft per year,2029,guidance,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+own_founder,Semetkovský stake,50.5,percent,2026-09-30,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,
+own_fulopp,Fülöpp stake,13,percent,2025-11-20,reported,https://www.jtbank.cz/clanky/comments/j3irae4ewy-primoco-uav-spoluzakladatel-g-fulopp-snizil-podil,secondary; company website says 12
+own_jt,J&T (Dalinton Limited) stake,8,percent,2025-11-28,reported,https://zpravy.kurzy.cz/838813-skupina-jt-se-stala-druhym-nejvetsim-minoritnim-akcionarem-primoco-uav/,secondary; 376713 shares
+vote_for,"Votes for lower thresholds, 30 Jan 2026",75.382,percent of all votes,2026-01-30,reported,https://media.uavonline.cz/primoco-cms/Primoco_UAV_SE_Zapis_z_jednani_valne_hromady_30_1_2026_web_79_99d6a6dae1.pdf,needed 75
+insider_buy,CEO bought shares,5967,shares,2026-09-24,reported,https://zpravy.kurzy.cz/876254-primoco-uav-l-semetkovsky-kupoval-akcie/,"secondary; CZK 3.83m, average 642"
+opt_2024,Founder option exercised: shares moved from Semetkovský to Fülöpp,324554,shares,2024-03-08,reported,https://media.uavonline.cz/primoco-cms/Oznameni_09302024_EN_3f8ca2ae6a.pdf,"CZK 294.42 a share; private, no dilution"
+dividend,Dividends ever paid,0,CZK,to 2026-12,reported,https://media.uavonline.cz/primoco-cms/zapis_z_VH_2026_oprava_93_0f1929b13c.pdf,AGM June 2026 again rejected CZK 13 a share
+ipo_px,IPO price Oct 2018,250,CZK,2018-10,reported,https://www.seznamzpravy.cz/clanek/ekonomika-finance-akcie-fondy-zakladatele-primoca-se-rozesli-cast-vyrobce-dronu-koupila-j-t-293186,secondary
+spo_2021,2021 share issue proceeds,90.5,CZK m,2021-05,reported,https://media.uavonline.cz/primoco-cms/VZ_PRIMOCO_2021_4cb1fef3d2.pdf,364200 new shares per register
+ukr_lux,"One 150 for Ukraine via Luxembourg/Benelux, listed",15,aircraft,2024-03-27,reported,https://wdocs-pub.chd.lu/docs/exped/0148/153/297530.pdf,9 own + 6 Benelux
+ukr_lux24,"Primoco drones, Benelux, Sept 2024 release",12,aircraft,2024-09-06,reported,https://defense.gouvernement.lu/en/actualites.gouvernement2024%2Bfr%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2024%2B09-septembre%2B06-backes-ramstein.html,may overlap with the 6
+ukr_ger,Primoco ONE delivered by Germany to Ukraine,18,aircraft,final list,reported,https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/military-support-ukraine-2054992,government list
+ukr_share,Share of 2022-24 deliveries bought as aid for Ukraine,65,percent,2022-2024,inference,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,45 of 69 at most; 39 of 69 = 57 if the Benelux 6 overlap; Wood says >65
+wood_rev_2026,Wood revenue estimate,920,CZK m,FY2026,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,"1 broker, paid by the company; weak"
+wood_ebitda_2026,Wood EBITDA estimate,369,CZK m,FY2026,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_units_2026,Wood delivery estimate,40,aircraft,FY2026,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_rev_2027,Wood revenue estimate,1242,CZK m,FY2027,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,"1 broker, paid by the company; weak"
+wood_ebitda_2027,Wood EBITDA estimate,499,CZK m,FY2027,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_units_2027,Wood delivery estimate,50,aircraft,FY2027,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_eps_2026,Wood EPS estimate,58.2,CZK,FY2026,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_eps_2027,Wood EPS estimate,76.5,CZK,FY2027,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,1 broker
+wood_pt,Wood price target,1099,CZK,2026-09-01,consensus,https://media.uavonline.cz/primoco-cms/Primoco_UAV_2_Q26_flash_f5db97b2b7.pdf,HOLD; paid research; set at a price of 1000
+wacc_wood,Wood discount rate,11.2,percent,2025-11-28,consensus,https://media.uavonline.cz/primoco-cms/WOOD_Primoco_Czech_Republic_Aerospace_Defence_Initiation_of_Coverage_1_db9357297f.pdf,
+tax,Czech corporate tax rate,21,percent,2026,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+comp_evs_csg,CSG EV/sales trailing,1.7,x,2026-12-24,reported,https://stockanalysis.com/quote/ams/CSG/statistics/,secondary
+comp_eve_csg,CSG EV/EBITDA trailing,6.56,x,2026-12-24,reported,https://stockanalysis.com/quote/ams/CSG/statistics/,secondary
+comp_evs_colt,Colt CZ EV/sales trailing,2.45,x,2026-12-24,reported,https://stockanalysis.com/quote/pra/COLT/statistics/,secondary
+comp_eve_colt,Colt CZ EV/EBITDA trailing,11.07,x,2026-12-24,reported,https://stockanalysis.com/quote/pra/COLT/statistics/,secondary
+comp_evs_mildef,MilDef EV/sales trailing,4.95,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/MILDEF/statistics/,secondary
+comp_eve_mildef,MilDef EV/EBITDA trailing,24.3,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/MILDEF/statistics/,secondary
+comp_evs_exa,Exail EV/sales trailing,3.94,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXA/statistics/,secondary
+comp_eve_exa,Exail EV/EBITDA trailing,31.71,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXA/statistics/,secondary
+comp_evs_r3nk,RENK EV/sales trailing,3.02,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/R3NK/statistics/,secondary
+comp_eve_r3nk,RENK EV/EBITDA trailing,18.41,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/R3NK/statistics/,secondary
+comp_evs_hag,Hensoldt EV/sales trailing,4.39,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/HAG/statistics/,secondary
+comp_eve_hag,Hensoldt EV/EBITDA trailing,27.99,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/HAG/statistics/,secondary
+comp_evs_exens,Exosens EV/sales trailing,7.31,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXENS/statistics/,secondary
+comp_eve_exens,Exosens EV/EBITDA trailing,33.63,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXENS/statistics/,secondary
+comp_evs_avav,AeroVironment EV/sales trailing,3.49,x,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+comp_eve_avav,AeroVironment EV/EBITDA trailing,31.58,x,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+self_evs,Primoco EV/sales trailing,4.3,x,2026-12-23,inference,https://stockanalysis.com/quote/pra/PRIUA/statistics/,
+self_eve,Primoco EV/EBITDA trailing,11.3,x,2026-12-23,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,11.7 on StockAnalysis EBITDA
+mat_9m26,"Materials net of inventory change, share of revenue",41.0,percent,9M 2026,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,(181.874-5.014)/430.906
+mat_2025,"Materials net of inventory change, share of revenue",35.5,percent,FY2025,inference,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+mat_2024,"Materials net of inventory change, share of revenue",43.7,percent,FY2024,inference,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+mat_2023,"Materials net of inventory change, share of revenue",41.2,percent,FY2023,inference,https://media.uavonline.cz/primoco-cms/Primoco_vyrocni_financni_zprava_2024_FINAL_EN_483aa34e08.pdf,
+fixed_ttm,"Staff, services and other running costs, last 12 months",151.7,CZK m,2026-09-30,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,78.5 staff + 68.0 services + 5.1 other
+be_units,Aircraft a year needed to cover those costs,9.2,aircraft,2026,inference,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,151.7 / (28 x 59%)
+capex_2024,Purchase of property and equipment,107.462,CZK m,FY2024,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+capex_2025,Purchase of property and equipment,42.0,CZK m,FY2025,reported,https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf,
+capex_9m26,Purchase of property and equipment,62.359,CZK m,9M 2026,reported,https://media.uavonline.cz/primoco-cms/Presentation%20Primoco%20UAV%20Q3%202026%20EN.pdf,lower than H1 figure 70.748: unexplained
