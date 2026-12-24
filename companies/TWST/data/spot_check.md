@@ -18,6 +18,11 @@ Each figure was read again from the filing, its XBRL data or the cited page. Row
 | 12 | AI revenue FY25 / FY26 ($M) | 21.5 / 59.1 | 21.5 / 59.1 | Yes, but only in a secondary transcript | Q4 FY26 call |
 | 13 | GenScript life science H1 2026 ($K) | 318,979 revenue, 184,514 adjusted gross profit | 318,979 / 184,514 | Yes | HKEX interim results, page 4 |
 
+| 14 | Unvested awards: cost not yet charged | 33.98 and 12.09 a unit (80.3 / 2.363 and 28.6 / 2.366) | 80.3M and 28.6M | Yes | 10-K R82 |
+| 15 | DexCom revenue 2015 / 2025 ($M) | 402.0 / 4,662.0 | 402.0 / 4,662.0; operating income 911.8 in 2025 | Yes | XBRL company facts, CIK 1093557 |
+| 16 | WuXi AppTec 2025 revenue (frontier case) | US$6,777M | RMB 45.46B at 0.2139 / 1.4347 | Yes | Company release on BioSpace; Bank of Canada rates, 22 Dec 2026 |
+| 17 | Management quotes on AI | "guaranteed, is $100 million"; "triple-digit percentage growth in orders and revenue"; "majority of revenue from some of the larger accounts" | Same words | Yes, but read through a summarising tool, twice | Q4 FY26 call and Evercore transcripts (secondary) |
+
 ## Correction to the dossier
 
 The dossier says management talks of doubling revenue by FY2031. In the transcripts I read, that phrase came from analysts. The chief executive did not confirm it, and later called the five-year view "kind of the floor for us". The model does not use it.
