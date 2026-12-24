@@ -18,6 +18,13 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  # second wave, picked by the owner from screen/shortlist.md
  'CAI':  ('Caris Life Sciences', 2019410, 's/CAI', 'USD', 'XBI'),
  'BEAM': ('Beam Therapeutics', 1745999, 's/BEAM', 'USD', 'XBI'),
+ # third wave: frontier picks from screen/frontier/
+ 'ASTS': ('AST SpaceMobile', 1780312, 's/ASTS', 'USD', 'ITA'),
+ 'FLY':  ('Firefly Aerospace', 1860160, 's/FLY', 'USD', 'ITA'),
+ 'VOYG': ('Voyager Technologies', 1788060, 's/VOYG', 'USD', 'ITA'),
+ 'QNT':  ('Quantinuum', 2110105, 's/QNT', 'USD', 'SPY'),
+ 'INFQ': ('Infleqtion', 2007825, 's/INFQ', 'USD', 'SPY'),
+ 'STDN': ('Standard Nuclear', 2086716, 's/STDN', 'USD', 'ITA'),
 }
 EXTRA_CIK = {'IRDM': 1418819}
 INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME'}

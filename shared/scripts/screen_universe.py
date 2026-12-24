@@ -2,7 +2,7 @@
 import re, html, csv, json
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]/'screen'; out = {}
-num = lambda s: None if s in ('-', '') else float(s.replace(',', '').rstrip('TBMK%').replace('$', ''))*({'T': 1e6, 'B': 1e3, 'M': 1, 'K': 1e-3}.get(s[-1], 1))
+num = lambda s: None if s in ('-', '') else float(s.replace(',', '').rstrip('TBMK%').replace('$', ''))*({'T': 1e6, 'B': 1e3, 'M': 1, 'K': 1e-3}.get(s[-1], 1e-6))  # no suffix = plain dollars
 for f in sorted((R/'raw').glob('ind_*.html')):
     t = f.read_text(errors='replace'); m = re.search(r'<table.*?</table>', t, re.S)
     if not m: print('no table', f.name); continue

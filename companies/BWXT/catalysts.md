@@ -10,6 +10,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | 19 Mar 2027 | US government stopgap budget ends | Full-year budget with two Virginia boats | Another stopgap, or a lapse | `nv_n` |
 | 28 Apr 2027 | Annual meeting; the chief executive also becomes chair | n/a | Weaker oversight | None |
 | By mid-2027 | Ontario Power Generation reports the new cost and date for Darlington unit 1 | Units 2 to 4 approved on the new cost | Units 2 to 4 paused | `sm_o`. A pause moves probability from base to bear |
+| Any time | Canada's Competition Bureau rules on the Kinectrics purchase (probe widened Nov 2025, no outcome found) | Closed without action | Forced sale of part of Kinectrics | `sv_o`, `cc_o` |
 | 2027 | Next multi-year naval pricing agreement | Prices rise with wages; margin above 21% | Smaller step than inflation | `nv_p`, `cv_nv` |
 | 2027 | More enrichment task orders; Pele micro-reactor delivered to Idaho | Orders above $150M a year | Only study money | `en_c`, `mr_pr` |
 | 2027 to 2028 | TVA decision to build at Clinch River; first AP1000 orders | Firm orders | Delay past 2028 | `sm_o`, `ap_o` |
