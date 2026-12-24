@@ -72,3 +72,14 @@ Confidence (low / medium / high) describes how much of the value rests on hard e
 - Do not edit anything in `shared/`. If the engine lacks something or looks wrong, use driver rows or an extra tab, and report the problem.
 - Scratch files go in your own folder `/tmp/claude-0/s/003028839919/scratchpad/T/`. Never delete anything outside it.
 - Nothing from memory. Every input has a source; judgments are labelled as judgments.
+
+## Lessons from the RKLB skeptic review (24 December)
+- Engine changed: fade and terminal flows now use mid-year timing (values rise a little); new scalar `am_ded` (share of acquired amortization that is deductible, default 1: set near 0 for share purchases); a `WARNING` prints when any XBRL debt tag exceeds model debt. Clear every warning.
+- Exit multiples must be blended when segments differ (show the sum in the reason). Do not put a growth multiple on a slow business, including in the bear case.
+- Show both the DCF and the exit value in the memo and explain the gap. If the bear DCF is near zero, say so.
+- `px_index` must follow the case's own year-5 and year-10 share prices, or raises dilute at prices the case contradicts.
+- Claims such as "a year behind plan" must be true in every year of the driver row. Growth that jumps or stalls between two years needs a reason.
+- `s2c` in the reverse DCF should match what the base case needs (revenue added / new plant and working capital).
+- State the gap with consensus on profit, not only on revenue. Pre-mortem numbers must come from the bear sheet.
+- Compare the buy price with a simple sum of the parts and explain any conflict.
+- If buyers are paying for a tail outcome that no case includes, say what a 5% chance of it would add.
