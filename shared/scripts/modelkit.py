@@ -677,7 +677,10 @@ class Model:
         for j, C in enumerate('DEF'): m.put(ws, r, 7+j, f'=IFERROR(IF({C}{r}>0,C{r}/{C}{r},"n/m"),"n/m")', 'x', bold=True)
         m.compr = r; r += 2; m.sec(ws, r, 'Value per share at the peer median', 6)
         for lab, C, j in (('EV / sales', 'D', 7), ('EV / gross profit', 'E', 8), ('EV / EBITDA', 'F', 9)):
-            r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 3, f"=IFERROR(({L(j)}{md}*{C}{m.compr}+{m.named['mktcap']}-C{m.compr})/{m.named['sh_fd']},\"n/m\")", 'px')
+            r += 1; m.put(ws, r, 1, lab); K, Pn, Nn, px = m.named['cv_k'], m.named['cv_p'], m.named['cv_n'], m.G['price']; eq = f"{L(j)}{md}*{C}{m.compr}+{m.named['mktcap']}-C{m.compr}"
+            m.put(ws, r, 4, f"=IFERROR(({eq})/{m.named['sh_fd']},\"n/m\")", 'px'); m.put(ws, r, 5, 'first pass: converts treated as at the current price', italic=True)
+            sw = lambda q: f"SUMPRODUCT(((D{r}>{K})-({px}>{K}))*{q})"  # a convert that is worth its shares today may be debt at this value, or the reverse
+            m.put(ws, r, 3, f"=IFERROR(({eq}+{sw(Pn)})/({m.named['sh_fd']}+{sw(Nn)}),\"n/m\")", 'px')
         m.put(ws, r+1, 1, 'Cross-check only. Peer multiples say what others pay, not what the business is worth.', italic=True)
         for j, w in enumerate((40, 9, 16, 14, 16, 14, 11, 14, 12, 14, 60)): ws.column_dimensions[L(1+j)].width = w
 

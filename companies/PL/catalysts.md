@@ -5,8 +5,9 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
 | 31 Jan 2027 | Quarter end; convertible price test resets (needs about $15.54 for 20 of 30 days) | n/a | n/a | Holder right only; no cash effect expected |
-| About 19 Mar 2027 (est.) | Q4 results, first FY28 guidance | Backlog above $1.2B, FY27 adjusted free cash flow near $100M, FY28 revenue guided at $570M or more | Backlog under $1B, milestone payment slips, guidance under $540M | `cl_pct`, `ex_cap`, `eu_rec`. A bad set takes bear to about 45% |
+| About 19 Mar 2027 (est.) | Q4 results, first FY28 guidance | Backlog above $1.2B, FY27 adjusted free cash flow near $100M, FY28 revenue guided at $570M or more | Backlog under $1B, milestone payment slips, guidance under $540M | `cl_pct`, `ex_cap`, `eu_rec`. A bad set takes bear to about 40% |
 | Early 2027, no date | Transporter-19 launch: two Pelicans, one Tanager, 12 SuperDoves | All healthy | Launch or satellite failure | `ex_cap`, `cx_f` |
+| 2027, no date | Second Suncatcher test satellite | Longer computing runs in orbit, a paid follow-on | Slips or fails; Google pauses | `my_odds` in the frontier case |
 | Overdue | Owl test satellite | Launches and returns one-metre images | Slips into 2028 | `d_ndr` in the bull case |
 | 2027 | Ukraine funding or ceasefire | Multi-year renewal | Funder stops paying | `ukr` input |
 | 2027 | US intelligence and NASA budgets | Awards renewed at the same size | More cuts | `d_ndr` |
@@ -19,6 +20,6 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 
 I am negative on the price, so the thesis breaks if:
 
-1. Planet signs more than $600M of sovereign programmes in FY28 **and** gross margin stays above 60%. The bull case then becomes my base case. That case is worth a little less than today's price, so it would make the stock fair, not cheap.
+1. Planet signs more than $600M of sovereign programmes in FY28 **and** gross margin stays above 60%. The bull case then becomes my base case. That case is still worth less than today's price, so good news alone does not make the stock cheap.
 2. Plain data growth, without Ukraine, returns above 15% for two quarters.
-3. Google moves Project Suncatcher from test satellites to a paid build order worth billions.
+3. Google moves Project Suncatcher from test satellites to a paid build order worth billions. That would raise my 7% odds of the frontier case.

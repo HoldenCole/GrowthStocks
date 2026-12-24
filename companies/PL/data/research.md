@@ -36,7 +36,7 @@ SEC base path used below: `https://www.sec.gov/Archives/edgar/data/1836833/`
 | Customer count and NDR for Q1 and Q2 FY26; NDR for FY25 interims | Not in the releases; those transcripts not opened |
 | MD&A text of all three FY27 10-Qs (cost-of-revenue drivers) | WebFetch text ends at about 45-48k characters, before the MD&A; retried with an offset. Q1 was not attempted beyond its R-pages |
 | Beneficial ownership table, May 2026 proxy | Not found in either part of the page read. Marshall from 13D/A instead; Schingler and institutions missing |
-| Investor Day October 2025 deck and transcript | PDF over the 10MB fetch limit; Seeking Alpha returned 403. Only a third-party summary (quartr) and management's later references |
+| Investor Day October 2025 deck and transcript | PDF over the 10MB fetch limit; Seeking Alpha returned 403. Only a third-party summary (quartr) and management's later references. CORRECTION 24 Dec 2026: the deck was later opened from its download address, and the Investor Day figures in model.py come from it |
 | Settlement amounts (Delaware class action, earnout dispute) | Not disclosed; inferred total only (section F) |
 | Suncatcher contract value | Not disclosed; funding received to date is disclosed |
 | Outcome of the 2026-12-10 Delaware settlement hearing | Not in the 10-Q; not searched further |
