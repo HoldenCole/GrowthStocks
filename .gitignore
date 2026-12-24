@@ -4,3 +4,5 @@ __pycache__/
 .~lock*
 # 175 MB of ASX PDFs: names, sizes and hashes are in pdf_manifest.csv, extracted text in raw/text
 companies/EOS/data/raw/*.pdf
+# 108 MB of screen pages; values used are in screen/screened.csv, re-download with shared/scripts/screen_fetch.py
+screen/raw/stats/
