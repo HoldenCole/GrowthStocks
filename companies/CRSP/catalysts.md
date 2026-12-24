@@ -4,7 +4,7 @@ Dates marked (est.) are my estimate from past patterns. Sources are in `data/res
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
-| Any day to early 2027 | CTX611 Phase 2 in knee surgery | Fewer clots than enoxaparin at two doses, no extra bleeding | No better than enoxaparin | `fxi_p1`. Good takes base from 45% to about 60%. Base still would not fund the late-stage trial unless `fxi_p2` also rises from 42% to about 49%, or a partner shares the cost. Bad takes `fxi_p1` near 10% |
+| Any day to early 2027 | CTX611 Phase 2 in knee surgery | Fewer clots than enoxaparin at two doses, no extra bleeding | No better than enoxaparin | `fxi_p1`. Good takes base from 45% to about 60%. Base still would not fund the late-stage trial unless `fxi_p2` also rises from 42% to about 52%, or a partner shares the cost. Bad takes `fxi_p1` near 10% |
 | Around year-end 2026 | Beam files risto-cel in the US | Delay or a request for more data | Priority review, launch in 2027 | `cg_init`. A 2027 launch moves weight from base to bear |
 | Feb 2027 (est.) | 4Q26 results; Vertex 2027 guidance | Casgevy above $110M in the quarter; CRSP charge below $38M | Below $90M, or fewer than 100 new starts | `cg_q4`, `cg_init`, `cg_fix` |
 | 1Q 2027 | Milvexian trial in atrial fibrillation | Fewer strokes than, or as few as, current drugs | Fails, as it did in secondary stroke prevention | `fxi_pop`, `fxi_p2`. A second failure would leave CTX611 with small uses only |

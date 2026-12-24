@@ -1,6 +1,6 @@
 # CRSP spot check, 2026-12-24
 
-Twelve key inputs, read back from the finished workbook and compared with the filing. US$ millions unless stated. All match, allowing for rounding.
+Fourteen key inputs, read back from the finished workbook and compared with the filing. US$ millions unless stated. All match, allowing for rounding.
 
 | Input | In the model | In the source | Source |
 |---|---|---|---|
@@ -15,6 +15,8 @@ Twelve key inputs, read back from the finished workbook and compared with the fi
 | Stock compensation, 3Q26 | 17.961 | 17.961 (8.118 R&D, 9.843 G&A) | https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/R20.htm |
 | Casgevy sales, 3Q26 | 99.2 | 99.2 | https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm |
 | CRSP share of Casgevy loss, 3Q26 | 41.3 | 41.284 | https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/crsp-ex99_1.htm |
+| Unbooked cost of unvested units | 74.0 | 74.0 (over 2.4 years) | https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/R20.htm |
+| Swiss tax losses, end 2025 | 2017.4 | 2,017.4 | FY2025 10-K, page F-29 |
 | Deferred costs owed to Vertex | 221.8 | 221.8 | FY2025 10-K, https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf (read from the decoded PDF text, not re-fetched) |
 
 ## Convertible notes and the history mapping
@@ -23,7 +25,7 @@ XBRL reports the notes under `LongTermDebt`. The shared mapping once missed that
 
 ## Independent recalculation
 
-I recomputed the whole rNPV in a separate Python script that reads only the inputs: Casgevy, all seven programmes, the decision to start Phase 3, company costs, tax with losses, the tax cap and the value after 2050. All 15 lines I rebuilt matched in every case to US$0.02m, and the three values per share matched to the cent. I took one line from the workbook: capital spending and working capital. This was repeated after the skeptic review. It checks the arithmetic, not the assumptions.
+I recomputed the whole rNPV in a separate Python script that reads only the inputs: Casgevy, all seven programmes, the decision to start Phase 3, company costs, tax with ten-year losses, working capital, the choice to close the company, and the value after 2050. The three values per share and all 21 go-or-stop figures matched. I took capital spending and the fourth quarter of 2026 working capital from the workbook. This was repeated after each round of changes. The same script raised each drug's odds, price and patients, and Casgevy's sales, step by step. No step lowered the value. It checks the arithmetic, not the assumptions.
 
 ## Plugs in the history
 

@@ -89,9 +89,9 @@ CRSP edits genes to treat disease. It has one approved product, sold by a partne
 | CTX460 (alpha-1 deficiency) | Phase 1/2 | 100% | {{R('w_p_c460','Base','FY26'):p}} | {{R('r_c460','Base','FY26'):m}} | yes | {{R('v_c460','Base','FY26')/shares:px}} |
 | CTX321 (Lp(a)) | Preclinical | 25% assumed | {{R('w_p_lpa','Base','FY26'):p}} | {{R('r_lpa','Base','FY26'):m}} | no | {{R('v_lpa','Base','FY26')/shares:px}} |
 
-A value near zero does not mean a bad drug. It means the expected profit about equals the cost of finding out. At the start of each late-stage trial the model asks whether the drug earns its keep from there. CTX611 is a close no: its trial would go ahead if the chance of success were about 49%, not 42%.
+A value near zero does not mean a bad drug. It means the expected profit about equals the cost of finding out. At the start of each late-stage trial the model asks whether the drug earns its keep from there. CTX611 is a close no: its trial would go ahead if the chance of success were about 52%, not 42%.
 
-**My odds are not why the value is low.** I give CTX310 {{R('x_wt','Base','FY26'):p}}, above its industry rates of 7% from Phase 1 and 15% from Phase 2. I give zugo-cel in lymphoma {{R('w_p_zon','Base','FY26'):p}}, well below the 39% rate for cell therapies in Phase 2, which rests on a small sample. With every drug at the industry rate nearest its stage, the weighted value is {{R('t_odds','Base','FY26'):px}}.
+**My odds are not why the value is low.** I give CTX310 {{R('x_wt','Base','FY26'):p}} if funded, and {{V('prob','Base')*K('c310_p1')*K('c310_p2')*K('c310_p3')+V('prob','Bull')*K('c310_p1','Bull')*K('c310_p2','Bull')*K('c310_p3','Bull'):p}} counting the bear case, which stops it. Its industry rates are 7% from Phase 1 and 15% from Phase 2. I give zugo-cel in lymphoma {{R('w_p_zon','Base','FY26'):p}}, well below the 39% rate for cell therapies in Phase 2, which rests on a small sample. With every drug at the industry rate nearest its stage, the weighted value is {{R('t_odds','Base','FY26'):px}}.
 
 **Casgevy.** The treatment works: all 45 sickle cell patients followed for a year were free of crises. The problem is the process, which takes months and needs harsh chemotherapy. About 64 people were infused in 2025 and about 128 in the first nine months of 2026. Sales must reach roughly {{R('cg_be','Base','FY27'):m}} a year at 2027 costs before CRSP makes a cent. Then half of my assumed profit share repays $222M of deferred costs to Vertex.
 
@@ -161,7 +161,7 @@ The usual reverse cash flow test says revenue must grow about {{REV(2)['g']:p}} 
 | Research not cut in base as programmes end | {{R('t_rd','Base','FY26'):px}} |
 | Notes deducted at what they are worth at an 8% rate, not at face value | {{R('x_note','Base','FY26'):px}} |
 
-**I changed the inputs twice after seeing results.** The first run gave $11.05. I then let some costs fall sooner, which gave $14.39. A skeptic review followed. Fixing its valid points gave {{V('val','W'):px}}: some raised the value and some cut it. The full list is in review.md.
+**I changed the model three times after seeing results.** The first run gave $11.05. Letting some costs fall sooner gave $14.39. A skeptic review took it to $15.95. A check against the Beam model then found six more faults here, and fixing them gave {{V('val','W'):px}}. The full list is in review.md.
 
 ## Catalysts and entry
 
@@ -196,9 +196,9 @@ The usual reverse cash flow test says revenue must grow about {{REV(2)['g']:p}} 
 - **Phase 3 size, cost and timing.** Not disclosed. Peak sales are my own estimates, not taken from published forecasts.
 - **CTX611 patents.** I assumed 11 years of protection.
 - **Early platform value.** The {{K('plat'):m}} in the base case is a judgment. Part of the {{-R('v_urd','Base','FY26'):m}} research charge pays for the same work, so its net value may be about zero.
-- **Stock pay.** Unvested awards are in the share count and new awards are charged as a cost. The overlap is worth about 2% of value.
+- **Stock pay.** Unvested stock units are in the share count, so I take their $74M of unbooked cost out of future stock pay. Awards not yet made are charged in full.
 - **Long-term Casgevy consensus.** I found only pages that copy each other with no named source, so I did not use them.
 - **The success rates** for cell therapy and siRNA rest on small samples.
-- **Tax.** The three statements do not expire old losses. The rNPV does, over seven years.
+- **Tax.** Swiss law lets losses offset all of the profit and, from 2028, for ten years. The value uses that. The three statements do not expire old losses.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

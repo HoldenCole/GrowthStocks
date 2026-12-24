@@ -343,3 +343,11 @@ Rows 356 onward in facts.csv. "Search summary" means I read a summary, not the p
 - **Opt-out right.** The 2021 contract with Vertex (10-Q exhibit, section 17.3.1) lets either party opt out of a shared product "after [***]". The trigger, the notice period and the royalty table are blacked out. Whether it applies to Casgevy today cannot be told from public documents.
 - **Common heart disease.** 24.0m US adults had atherosclerotic cardiovascular disease in 2019, and 27.4% of them had LDL below 70 (PMC8968014). Repatha passed $3bn in 2025, up 36%. Leqvio sold $1.198bn, up 57% in constant currency. Lipitor peaked at about $12.9bn in 2006 (secondary source). Search summaries, except the first.
 - **Lilly's VERVE-102.** One dose cut LDL by up to about 62% in a 35-person interim readout in May 2026. Phase 2 was planned to start by the end of 2026. Search summary.
+
+## Addendum after the check against the Beam model, 2026-12-24
+
+Rows 368 onward in facts.csv.
+
+- **Tax losses.** The 10-K (F-28 and risk factors) says CRSP has no US federal losses. It has $2,017.4m of Swiss federal losses and the same amount for Zug, plus $2.4m in the UK and $9.4m for US states. The filing says seven years and names no cap on use. The law has changed: losses from 2020 on last ten years, in force from 1 January 2028 (PwC page read; KPMG and others by search summary). A 2017 KPMG profile says there is generally no limit on the amount used in a year (search summary). The US 80% cap does not apply to these losses.
+- **Unvested awards.** The 3Q26 10-Q (R20) shows 1,976,199 unvested units with $74.0m of cost not yet booked, over 2.4 years on average. Options have $56.1m not yet booked, at an average strike of $56.07.
+- **Casgevy and the number of patients.** At 2% a year of decline for ever, the bull case would treat about 54,000 of the 60,000 people the company counts as eligible worldwide. My arithmetic.
