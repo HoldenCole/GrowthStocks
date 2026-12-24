@@ -25,9 +25,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $9.52 | -7% |
-| Start buying | $3.30 to $4.70 | 7% at the top, 11% in the middle |
-| Buy more | $2.50 to $3.30 | 18% in the middle |
+| Today | $9.52 | -6% |
+| Start buying | $3.30 to $4.70 | 8% at the top, 12% in the middle |
+| Buy more | $2.50 to $3.30 | 19% in the middle |
 
 Intellia has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs. Same method as CRSP.
 

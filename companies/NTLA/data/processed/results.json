@@ -8,7 +8,7 @@
  "ttm": 52.887,
  "verdict": "AVOID at this price. The price is about twice the top of my start-buying range. About two outcomes in three leave the shares worth less than $1. FDA approval alone does not close the gap: it also takes a net price for lonvo-z of about $2.5M, or much faster uptake than I expect. See the BuyZone tab and rNPV sections G to K.",
  "checks_pass": true,
- "checks_n": 142,
+ "checks_n": 143,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -12450,11 +12450,29 @@
    4.68976061700273,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   7.0484755041653,
+   null,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   10.8969090694434,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
    3.33169257450425,
    3.92923234440245,
    4.68976061700273,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    2.49876943087819,
@@ -12477,26 +12495,26 @@
   "today": [
    9.52,
    16.2597137171706,
-   -0.0700552837728206,
-   -0.0365576688631042
+   -0.0581061173589847,
+   null
   ],
   "at_hi": [
    4.68976061700273,
    2.86536702416935,
-   0.0714067688868221,
-   0.11
+   0.0845244808252208,
+   null
   ],
   "at_mid": [
    3.92923234440245,
    0.756407499534688,
-   0.11,
-   0.149983401057038
+   0.123422219010608,
+   null
   ],
   "at_more": [
    2.94692425830183,
    -1.96755171269086,
-   0.175738463564182,
-   0.218089835210013
+   0.189666314797082,
+   null
   ]
  },
  "zone_note": "Intellia has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs. Same method as CRSP."
