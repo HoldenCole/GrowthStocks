@@ -5,7 +5,7 @@ from concurrent.futures import ProcessPoolExecutor
 R = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(R/'shared/scripts'))
 import build; from modelkit import Model, CASES; from recalc import recalc; from openpyxl import load_workbook
 ST = {c: i for i, c in enumerate(CASES)}
-def run(job):
+def run(job, full=False):
     """job: {(case, key): value or function of the old value}; case None = every case."""
     case, ch = job; c = build.load_cfg('QNT'); keys = set()
     def new(v, f): return [f(x) for x in v] if callable(f) and isinstance(v, list) else f(v) if callable(f) else f
@@ -27,8 +27,15 @@ def run(job):
         p = Path(d)/'x.xlsx'; m.build(p); e = recalc(p); assert not e, e[:3]; wb = load_workbook(p, data_only=True)
         g = lambda k: wb[case][m.A[case][k]].value
         if case is None: return tuple(wb[n][m.A[n]['val']].value for n in CASES)
-        return g('val'), g('cust'), g('pvexit')
+        lc = wb['LongCurve'].cell(4+ST[case]*21+18, 2).value; y = lambda k, i: wb[case].cell(m.R[k], m.col['fy', i]).value
+        if full: return dict(value=(lc+g('pvexit'))/2, lc=lc, pvexit=g('pvexit'), p5=g('p5'), sh5=y('sh', 5), rev=y('rev', 10), ebit=y('ebit', 10), sh=y('sh', 10), market=y('mk_t', 10), share=y('ft_rev', 10)/y('fm_d', 10), raised=sum(y('raise_s', i)+y('raise_x', i) for i in range(11)), rev5=y('rev', 5))
+        return g('val'), lc, g('pvexit')
 SCR = sys.argv[1] if len(sys.argv) > 1 else None
+# The big idea run like the other cases: the bull's costs, dates and market (57B in 2036, the size Infleqtion's memo uses), with a 25% share instead of 14%. The only other change is the price at which shares are sold.
+IDEA = dict(ft_sh=.25, px_index=[1, 1.1, 1.3, 1.7, 2.3, 3.0, 3.3, 3.6, 3.9, 4.2, 4.5])
+if len(sys.argv) > 2 and sys.argv[2] == 'idea':
+    for nm, ch in (('idea', IDEA), ('idea, margin allowed to reach 35%', dict(IDEA, tm=.35, cm=.42)), ('idea at a 71B market', dict(IDEA, fm_cap=145))): print(nm, run(('Bull', ch), True))
+    sys.exit()
 if __name__ == '__main__':
     yrs = [2030, 2032, 2034, 2036]; caps = [35, 70, 115, 170]; shs = [.05, .10, .14, .20, .30]
     J = {}
@@ -37,7 +44,7 @@ if __name__ == '__main__':
     for s in shs:
         for k in caps: J['b', s, k] = ('Bull', dict(arr=2030, ft_sh=s, fm_cap=k))
     one = [('Base case as published', {}), ('Machines pay two years sooner (2030)', dict(arr=2030)), ('Machines pay two years later (2034)', dict(arr=2034)), ('Market half as big', dict(fm_cap=35)), ('Market 65% bigger', dict(fm_cap=115)), ('Share 5% instead of 10%', dict(ft_sh=.05)), ('Share 20% instead of 10%', dict(ft_sh=.20)),
-           ('Kept from each extra dollar after 2036: 5 points less', dict(cm=.28)), ('Kept from each extra dollar after 2036: 5 points more', dict(cm=.38)), ('Mature operating margin 30% instead of 22% (no effect: the margin stops near 21%)', dict(tm=.30)), ('Fixed R&D 20% lower', dict(rd=('x', .8))), ('Fixed R&D 20% higher', dict(rd=('x', 1.2))), ('Twice as many Helios and Sol orders', dict(pre_n=('x', 2))), ('Discount rate 11%', dict(wacc=.11)), ('Discount rate 13%', dict(wacc=.13)), ('Year-5 multiple 9x sales', dict(exit_s5=9)), ('Year-5 multiple 27x sales', dict(exit_s5=27))]
+           ('Kept from each extra dollar after 2036: 5 points less', dict(cm=.28)), ('Kept from each extra dollar after 2036: 5 points more', dict(cm=.38)), ('Mature operating margin 30% instead of 22% (little effect: the margin only reaches about 22%)', dict(tm=.30)), ('Fixed R&D 20% lower', dict(rd=('x', .8))), ('Fixed R&D 20% higher', dict(rd=('x', 1.2))), ('Twice as many Helios and Sol orders', dict(pre_n=('x', 2))), ('Discount rate 11%', dict(wacc=.11)), ('Discount rate 13%', dict(wacc=.13)), ('Year-5 multiple 9x sales', dict(exit_s5=9)), ('Year-5 multiple 27x sales', dict(exit_s5=27))]
     for a, d in one: J['o', a] = ('Base', d)
     for w in (.10, .11, .13): J['w', w] = (None, dict(wacc=w))
     with ProcessPoolExecutor(1) as ex: O = dict(zip(J, ex.map(run, J.values())))
