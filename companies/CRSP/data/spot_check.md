@@ -23,7 +23,7 @@ XBRL reports the notes under `LongTermDebt`. The shared mapping once missed that
 
 ## Independent recalculation
 
-I recomputed the value of Casgevy and all seven programmes in a separate Python script that reads only the Inputs tab. All 24 figures (eight programmes, three cases) matched the rNPV tabs to US$0.01m. That checks the arithmetic, not the assumptions.
+I recomputed the whole rNPV in a separate Python script that reads only the inputs: Casgevy, all seven programmes, the decision to start Phase 3, company costs, tax with losses, the tax cap and the value after 2050. All 15 lines I rebuilt matched in every case to US$0.02m, and the three values per share matched to the cent. I took one line from the workbook: capital spending and working capital. This was repeated after the skeptic review. It checks the arithmetic, not the assumptions.
 
 ## Plugs in the history
 

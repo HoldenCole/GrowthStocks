@@ -333,3 +333,13 @@ Found after the dossier was written. Rows 330 onward in facts.csv.
 - **CTX611.** A second search on 2026-12-24 found no Phase 2 result.
 - Aggregator pages claim consensus peak Casgevy sales of $10.2bn. No named source, copied across unrelated sites. Not used.
 - **Factor XI record.** Of four large Phase 3 trials found, one met its goal (asundexian, stroke). Asundexian in atrial fibrillation and milvexian after heart attack were stopped, and milvexian in stroke failed. In knee surgery, abelacimab, milvexian and an antisense drug matched or beat enoxaparin in Phase 2. From search summaries. https://www.biopharmadive.com/news/bayer-asundexian-factor-XIa-stroke-prevention-trial/806268/ ; https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2021/08/24/19/48/ANT-005-TKA
+
+## Addendum after the skeptic review, 2026-12-24
+
+Rows 356 onward in facts.csv. "Search summary" means I read a summary, not the page.
+
+- **CTX310 late-stage trial.** I re-read the Citi conference report. The chief executive said "from an outcome standpoint, the trial we have to do is against acute pancreatitis". My first model wrongly assumed a one-year triglyceride goal. Size, length and dose are not given. Olezarsen's two trials had 1,061 patients for 12 months. Their main goal was triglycerides at 6 months, and pancreatitis was a secondary measure (rate ratio 0.15). Search summary.
+- **Casgevy.** Same report: "multi-billion dollar potential in its current form", and "we are investing quite a bit in expanding capacity, sort of ahead of this demand".
+- **Opt-out right.** The 2021 contract with Vertex (10-Q exhibit, section 17.3.1) lets either party opt out of a shared product "after [***]". The trigger, the notice period and the royalty table are blacked out. Whether it applies to Casgevy today cannot be told from public documents.
+- **Common heart disease.** 24.0m US adults had atherosclerotic cardiovascular disease in 2019, and 27.4% of them had LDL below 70 (PMC8968014). Repatha passed $3bn in 2025, up 36%. Leqvio sold $1.198bn, up 57% in constant currency. Lipitor peaked at about $12.9bn in 2006 (secondary source). Search summaries, except the first.
+- **Lilly's VERVE-102.** One dose cut LDL by up to about 62% in a 35-person interim readout in May 2026. Phase 2 was planned to start by the end of 2026. Search summary.

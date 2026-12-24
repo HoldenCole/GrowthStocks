@@ -1,0 +1,110 @@
+[
+ [
+  "now",
+  "Model as it stands",
+  [
+   2.7382854664783,
+   7.55616836276893,
+   57.9559362409147
+  ]
+ ],
+ [
+  "vol_up",
+  "Casgevy: 50% more patients from 2028, same fixed cost, all cases",
+  [
+   4.37107411246641,
+   15.9725193134141,
+   80.1953988138298
+  ]
+ ],
+ [
+  "vol_flat",
+  "Casgevy: base patient starts stay at 450 a year",
+  [
+   2.7382854664783,
+   0.01,
+   57.9559362409147
+  ]
+ ],
+ [
+  "px_flat",
+  "Casgevy: price never rises (base and bull)",
+  [
+   2.7382854664783,
+   5.57063486714773,
+   51.8538345561028
+  ]
+ ],
+ [
+  "var55",
+  "Casgevy: 55% variable cost in every case (the raw fit), fixed cost 8% lower",
+  [
+   2.59760760606906,
+   4.0445939748539,
+   43.0755347101359
+  ]
+ ],
+ [
+  "var32",
+  "Casgevy: 32% variable cost in base and bear",
+  [
+   3.90091012789813,
+   10.0864773174328,
+   57.9559362409147
+  ]
+ ],
+ [
+  "odds",
+  "Every drug at the industry success rate nearest its stage",
+  [
+   2.7382854664783,
+   7.91648453663925,
+   43.5266602246126
+  ]
+ ],
+ [
+  "swap",
+  "Casgevy: royalty instead of 40% share from 2029, every case",
+  [
+   5.65230797048824,
+   9.21796510940494,
+   49.4695100594617
+  ]
+ ],
+ [
+  "plat0",
+  "Nothing for the early platform",
+  [
+   2.2331176604427,
+   5.03032933259089,
+   48.9895733595486
+  ]
+ ],
+ [
+  "plat600",
+  "Early platform worth 600 in base",
+  [
+   2.7382854664783,
+   11.0923430050182,
+   57.9559362409147
+  ]
+ ],
+ [
+  "c310",
+  "CTX310: old design (one-year endpoint, 240 of cost, 2032)",
+  [
+   2.7382854664783,
+   8.13227675639556,
+   58.6042751541037
+  ]
+ ],
+ [
+  "rd",
+  "Research not tied to a programme never cut below 150 in base",
+  [
+   2.7382854664783,
+   4.75454369843588,
+   57.9559362409147
+  ]
+ ]
+]
