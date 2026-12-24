@@ -17,6 +17,22 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 | 11 | Amortization, rest of 2026 / each year 2027 to 2030 | 6.14 / 19.562 | 6,140 / 19,562 | yes | 10-Q copy, intangibles note |
 | 12 | ING borrowings | 44.332 | 44,332 | yes | 10-Q copy, debt note |
 
+## Added in the revision round (24 December)
+
+| Input | In the model | In the source | Source |
+|---|---|---|---|
+| G&A, stock comp and deal costs, Q2 2026 | 60.346; 10.491; 7.919 | $60,346; $10,491; $7,919 thousand | [Q2 release](https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm) |
+| Same, Q1 2026 | 50.7; 8.8; 20.0 | $50,671; $8,842; $19,978 thousand | [Q1 release](https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm); [Q1 call](https://www.fool.com/earnings/call-transcripts/2026/06/02/lunr-q1-2026-earnings-transcript/) |
+| Lanteris stock grant | 6.3 a quarter in 2026 | 1,518,163 shares at $19.76, one-year vesting; $6.3 million a quarter | [10-Q stock comp note](https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm); Q1 call |
+| Relay minutes at NASA's minimum | 0.5 million a year | "roughly the bottom end at about 0.5 million minutes" | [Q2 call](https://www.fool.com/earnings/call-transcripts/2026/08/20/intuitive-machines-lunr-q2-2026-earnings-call-transcript/) |
+| Relay price per minute | 155 | Not disclosed. Worked out outside the workbook, before tax: base minutes to FY35, less running cost, repay the spending to end 2028 at 11%. The same sum gives about 215 at a flat 0.5 million minutes and 110 at 1 million | My arithmetic |
+| Tax agreement | 100.4 on a sale | $170.4M savings, $148.2M payments over 20 years, $100.4M on early termination, at a $10.00 share price | [February 2024 prospectus](https://www.sec.gov/Archives/edgar/data/1844452/000121390024010145/f424b30224_intuitive.htm); [agreement, 4.1(b)](https://www.sec.gov/Archives/edgar/data/1844452/000121390023011809/ea173674ex10-1_intuitive.htm) |
+| Three-satellite contract | 586.8 left | "Signed $600+ million contract"; $45.0 million authority to proceed; "estimated total program value" | Q2 release |
+| Revenue level | Base steps down, bull does not | "we are probably getting to a new level of revenue going forward versus seeing a decline over time" | [Q3 call](https://singjupost.com/?p=65204) |
+| Lunar market, present value to 2050 | 209 / 282 billion | Core lunar activity $209 to $282 billion at 7% real; $46 billion a year by 2050 (conservative case) | [Deloitte, August 2026](https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/deloitte-lunar-economy-report.pdf) |
+| Lunar market in 2036 | about 16 and 22 billion | Not published. I assume even growth to 46 in 2050 that adds up to 209 at 7% (growth 7.7% a year), then scale by 282/209 | My arithmetic |
+| Lunar communication revenue, 2036 to 2040 | 1.5 to 1.9 billion in total | Same | [PwC, January 2026, page 18](https://images.content.pwc.com/Web/PwCGlobal/%7Bfe86e29b-7590-4a9e-acf9-d7fdb3c55ba6%7D_FR_FY26_Lunar_Market_Assessment_Edition2_Download.pdf) |
+
 ## Facts taken from the third-party digest of the 10-Q
 
 34 facts in the dossier rest on this digest. I tested the ones that drive the model.
