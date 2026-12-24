@@ -59,7 +59,7 @@ Region pages: [Japan](japan.md), [South Korea](korea.md), [Germany and the Nordi
 
 ## Third search: the US and Australia
 
-Same method ([brief](../US_AU_BRIEF.md)). The two US searches are still running.
+Same method ([brief](../US_AU_BRIEF.md)). The US medicine search is still running.
 
 **Australia:** 1,826 companies listed, 436 descriptions read. **No new name is cheap.** The full table is on the [Australia page](australia.md).
 
@@ -71,3 +71,12 @@ Same method ([brief](../US_AU_BRIEF.md)). The two US searches are still running.
 | PolyNovo (PNV, ASX) | Skin repair | see page | 88% | 12% | Passed over: price needs too much |
 
 **One lesson.** Eight of the nine Australian share sales checked from 2026 now trade 19% to 80% below the sale price.
+
+**US technology, energy, defence and industry:** 5,540 symbols listed, 3,581 in the size range. **Nothing passes at today's price.** Full table and watch list on the [US technology page](us_tech.md).
+
+| Company | The big idea | Price | Odds the price needs | My odds | State |
+|---|---|---|---|---|---|
+| [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Being researched. Cheap on sales, but about ten months of cash |
+| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Being researched. Priced below its cash; the main loan is not approved |
+| Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
+| SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |

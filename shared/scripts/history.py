@@ -63,7 +63,7 @@ def build(t, tag_override=None):
         A[e]={'start':s,**{k:best(F,v,D(s),e,True) for k,v in fl.items()},**{k:best(F,v,None,e,False) for k,v in st.items()}}
     ends=sorted({e for _,e in qs}|set(ann))[-14:]
     for e in ends:
-        fy=[(s,x) for x,s in ann.items() if s<e<=x]; fs=D(fy[0][0]) if fy else D(max(ann))+dt.timedelta(1)
+        fy=[(s,x) for x,s in ann.items() if s<e<=x]; fs=D(fy[0][0]) if fy else D(max(ann))+dt.timedelta(1) if ann else D(e[:4]+'-01-01')  # no annual report yet: assume calendar years
         prev=[x for x in ends if x<e and D(x)>fs]; pe=prev[-1] if prev else None
         row={}
         for k,v in fl.items():
