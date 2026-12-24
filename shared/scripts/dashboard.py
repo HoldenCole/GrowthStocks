@@ -127,6 +127,12 @@ def main():
     for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None
     new=[dict(date=today,ticker=d['t'],status='off' if d['off'] else 'on',rank=d.get('rank',''),signal=d['signal'],score=d['score'],price=d['px']) for d in C]
     rows=[r for r in old if r['date']!=today]+new
+    recent=set(sorted({r['date'] for r in rows})[-5:]); keep=[]; seen={}  # short file: first row, every change, and the last five days
+    for r in rows:
+        q=seen.get(r['ticker'])
+        if not q or r['date'] in recent or (q['status'],q['signal'])!=(r['status'],r['signal']): keep.append(r)
+        seen[r['ticker']]=r
+    rows=keep
     with HIST.open('w',newline='') as f: w=csv.DictWriter(f,['date','ticker','status','rank','signal','score','price']); w.writeheader(); w.writerows(rows)
     log=[]; last={}
     for r in rows:

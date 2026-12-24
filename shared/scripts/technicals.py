@@ -1,7 +1,9 @@
 """Technical snapshot. Usage: python technicals.py [TICKER ...]. Writes technicals.md, charts and data/processed/technicals.json.
 A hand-written read of the chart lives in companies/T/technicals_note.md and is merged in."""
 import sys, json, numpy as np, pandas as pd
-from universe import *; from style import *; from market import cutoff
+from universe import *; from market import cutoff
+try: from style import *
+except ImportError: pass  # the daily dashboard update needs no matplotlib
 def frame(t):
     d=pd.DataFrame(json.loads((RAW/f'px_{t}.json').read_text())['data']); d['t']=pd.to_datetime(d.t); return d.sort_values('t').set_index('t')
 def pivots(c,w=10):
