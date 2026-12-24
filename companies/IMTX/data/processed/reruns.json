@@ -1,0 +1,576 @@
+{
+ "runs": [
+  [
+   "base",
+   "As modelled",
+   [
+    0.3156,
+    1.363,
+    9.5534,
+    2.6345
+   ]
+  ],
+  [
+   "win",
+   "SUPRAME wins and anzu-cel is approved, for certain",
+   [
+    0.7403,
+    2.213,
+    14.2267,
+    5.0905
+   ]
+  ],
+  [
+   "lose",
+   "SUPRAME fails, for certain",
+   [
+    0.0884,
+    0.4349,
+    0.4694,
+    0.2849
+   ]
+  ],
+  [
+   "phi",
+   "Chance the trial wins 10 points higher",
+   [
+    0.371,
+    1.5231,
+    10.8328,
+    2.9818
+   ]
+  ],
+  [
+   "plo",
+   "Chance the trial wins 10 points lower",
+   [
+    0.2602,
+    1.203,
+    8.2739,
+    2.2872
+   ]
+  ],
+  [
+   "p44",
+   "Chance of approval at the rate for all cancer drugs in Phase 3, 43.9%, in every case",
+   [
+    0.3746,
+    1.2155,
+    6.5089,
+    1.9798
+   ]
+  ],
+  [
+   "p65",
+   "Chance of approval at the rate for drugs with a patient test, 65.5%, in every case",
+   [
+    0.5154,
+    1.5995,
+    9.4804,
+    2.7963
+   ]
+  ],
+  [
+   "pt2",
+   "Twice the share of patients who get a cell therapy",
+   [
+    0.3156,
+    4.6782,
+    21.7989,
+    6.5754
+   ]
+  ],
+  [
+   "pth",
+   "Half the share of patients who get a cell therapy",
+   [
+    0.3156,
+    0.6949,
+    2.6728,
+    0.9577
+   ]
+  ],
+  [
+   "pt3",
+   "One third more patients",
+   [
+    0.3156,
+    2.1402,
+    13.6597,
+    3.8055
+   ]
+  ],
+  [
+   "pt7",
+   "One quarter fewer patients",
+   [
+    0.3156,
+    0.9615,
+    6.2813,
+    1.7994
+   ]
+  ],
+  [
+   "px",
+   "Net price 10% higher",
+   [
+    0.3156,
+    1.5526,
+    10.944,
+    2.9979
+   ]
+  ],
+  [
+   "pxl",
+   "Net price 10% lower",
+   [
+    0.3156,
+    1.1734,
+    8.1015,
+    2.2588
+   ]
+  ],
+  [
+   "px450",
+   "US net price held at $450,000, the RP1 list price",
+   [
+    0.3156,
+    0.9499,
+    5.6536,
+    1.6686
+   ]
+  ],
+  [
+   "teb1",
+   "Kimmtrak wins in the same patients, for certain",
+   [
+    0.3156,
+    1.1382,
+    8.3621,
+    2.2951
+   ]
+  ],
+  [
+   "teb0",
+   "Kimmtrak fails in the same patients, for certain",
+   [
+    0.3156,
+    1.547,
+    10.1779,
+    2.8422
+   ]
+  ],
+  [
+   "vc",
+   "Cost per patient 20% higher",
+   [
+    0.3156,
+    1.2678,
+    9.1047,
+    2.5019
+   ]
+  ],
+  [
+   "vcl",
+   "Cost per patient 20% lower",
+   [
+    0.3156,
+    1.4583,
+    9.9969,
+    2.7661
+   ]
+  ],
+  [
+   "late",
+   "Result and launch one year later",
+   [
+    0.3156,
+    1.3315,
+    9.1944,
+    2.5485
+   ]
+  ],
+  [
+   "cst",
+   "Research, selling and overhead 20% lower from 2028",
+   [
+    0.3156,
+    1.472,
+    10.2736,
+    2.8276
+   ]
+  ],
+  [
+   "csth",
+   "Research, selling and overhead 20% higher from 2028",
+   [
+    0.3156,
+    1.254,
+    8.7479,
+    2.4244
+   ]
+  ],
+  [
+   "buy",
+   "A buyer always comes after a win, at the price in each case",
+   [
+    0.4454,
+    2.4536,
+    10.3897,
+    3.338
+   ]
+  ],
+  [
+   "nob",
+   "No buyer comes after a win, ever",
+   [
+    0.3088,
+    1.0904,
+    8.9958,
+    2.3979
+   ]
+  ],
+  [
+   "repl",
+   "A buyer always comes after a win and pays what the market pays for Replimune, $2,050M",
+   [
+    4.2286,
+    6.5067,
+    8.9958,
+    6.2072
+   ]
+  ],
+  [
+   "new0",
+   "Next products (IMA203CD8 and the TCER drugs) never sell",
+   [
+    0.3156,
+    1.363,
+    8.7887,
+    2.4816
+   ]
+  ],
+  [
+   "new2",
+   "Twice the odds for the next products",
+   [
+    0.3156,
+    1.363,
+    10.3116,
+    2.7862
+   ]
+  ],
+  [
+   "free",
+   "Selling new shares costs nothing",
+   [
+    0.3156,
+    1.363,
+    9.6376,
+    2.6514
+   ]
+  ],
+  [
+   "fxu",
+   "Euro 10% stronger: euro cash, costs and European sales up 10%",
+   [
+    0.3404,
+    1.3854,
+    9.5319,
+    2.649
+   ]
+  ],
+  [
+   "fxd",
+   "Euro 10% weaker",
+   [
+    0.2908,
+    1.3407,
+    9.5697,
+    2.619
+   ]
+  ],
+  [
+   "usd",
+   "Cash at the company's own dollar figure, $536.3M",
+   [
+    0.437,
+    1.5399,
+    9.7277,
+    2.7914
+   ]
+  ],
+  [
+   "cl",
+   "After a failure the company closes at once, always",
+   [
+    0.3732,
+    1.4664,
+    9.6434,
+    2.7192
+   ]
+  ],
+  [
+   "dr",
+   "After a failure it always waits a year before it closes",
+   [
+    0.258,
+    1.2596,
+    9.4633,
+    2.5498
+   ]
+  ],
+  [
+   "iova",
+   "A buyer always comes after a win and pays what the market pays for Iovance, $2,560M",
+   [
+    5.119,
+    7.8405,
+    9.8132,
+    7.2825
+   ]
+  ],
+  [
+   "imcr",
+   "A buyer always comes after a win and pays what the market pays for Immunocore, $1,040M",
+   [
+    2.3955,
+    3.7679,
+    8.9958,
+    4.3331
+   ]
+  ],
+  [
+   "noeye",
+   "Eye and mucosal melanoma never sell",
+   [
+    0.3156,
+    1.1219,
+    7.7651,
+    2.1683
+   ]
+  ],
+  [
+   "bw1",
+   "Buyers pay a quarter more of what the drug is worth",
+   [
+    0.3156,
+    1.5577,
+    10.46,
+    2.9034
+   ]
+  ],
+  [
+   "bw0",
+   "Buyers pay a quarter less",
+   [
+    0.3156,
+    1.1683,
+    8.9958,
+    2.4354
+   ]
+  ],
+  [
+   "r9",
+   "Discount rate 9%",
+   [
+    0.3219,
+    1.6639,
+    12.0722,
+    3.2758
+   ]
+  ],
+  [
+   "r13",
+   "Discount rate 13%",
+   [
+    0.3096,
+    1.1559,
+    7.7727,
+    2.1831
+   ]
+  ],
+  [
+   "ml",
+   "Deal prices and market multiples 25% lower",
+   [
+    0.2987,
+    1.164,
+    7.9906,
+    2.2265
+   ]
+  ],
+  [
+   "mh",
+   "Deal prices and market multiples 50% higher",
+   [
+    0.3494,
+    1.761,
+    12.6849,
+    3.4518
+   ]
+  ]
+ ],
+ "need": {
+  "p": null,
+  "pen": 1.9663382288367068,
+  "pen_win": 1.3924297478845253,
+  "bp": 2180.3325031193763,
+  "bp_win": 675.8928675446866
+ },
+ "after_win": {
+  "low": 4.744955460853014,
+  "mid": 5.722896062711343,
+  "top": 6.326607281137352,
+  "post": [
+   0.262580054894785,
+   0.4775846294602013,
+   0.2598353156450137
+  ],
+  "odds": 0.05489478499542544
+ },
+ "after_fail": {
+  "low": 0.23042189206091743,
+  "mid": 0.2971625854900876,
+  "top": 0.30722918941455657,
+  "post": [
+   0.45534729878721053,
+   0.41675854465270123,
+   0.1278941565600882
+  ],
+  "odds": 0
+ },
+ "after_win_strict": {
+  "low": 3.1255118770458963,
+  "mid": 3.7251383036009553,
+  "top": 4.167349169394528,
+  "post": [
+   0.3499999999999999,
+   0.4500000000000001,
+   0.19999999999999993
+  ],
+  "odds": 0.054894784995425445
+ },
+ "flips": {
+  "bull": {
+   "label": "Odds of the bull case",
+   "watch": 0.36868369634761244,
+   "start": 0.5034956523690814
+  },
+  "pen": {
+   "label": "Share of patients who get a cell therapy, times mine",
+   "watch": 1.3888430157466858,
+   "start": 1.6607819070392944
+  },
+  "px": {
+   "label": "Net price, times mine",
+   "watch": 1.3359113332293675,
+   "start": 1.5712600448697107
+  },
+  "bp": {
+   "label": "Price of a buyer who is certain to come after a win ($m)",
+   "watch": 1074.369516028727,
+   "start": 1755.3607198432996
+  },
+  "P": {
+   "label": "Overall chance of approval",
+   "watch": 0.741424215523609,
+   "start": 0.9480843313526759
+  }
+ },
+ "watch_ends": {
+  "bull": 0.20718297621135984,
+  "pen": 1.0176897453631142,
+  "px": 1.0155874539958702,
+  "bp": 314.42203109587876
+ },
+ "headline": {
+  "start": [
+   2.655290806240927,
+   3.150990444537162,
+   3.5403877416545693
+  ],
+  "more": [
+   2.066410953581402,
+   2.3632428334028717,
+   2.655290806240927
+  ]
+ },
+ "given": {
+  "ok": {
+   "p": 0.488935,
+   "v": 5.090473235208752,
+   "vme": 5.996131024494641,
+   "me": 0.06135784920285927,
+   "top": 6.759163696822061
+  },
+  "no": {
+   "p": 0.511065,
+   "v": 0.284881633284922,
+   "vme": 0.284881633284922,
+   "me": 0,
+   "top": 0.29463260599774527
+  }
+ },
+ "top_sure": 6.759163696822061,
+ "undo": {
+  "o_p1": {
+   "label": "Trial odds back to 45/62/75%",
+   "w": 2.7734211427945135,
+   "aw": 6.266205305947594
+  },
+  "o_px": {
+   "label": "Typed buyer prices back: 286/1,500/3,250 early, 85/286/415 weak",
+   "w": 3.0192629396136748,
+   "aw": 7.041991328670973
+  },
+  "o_qw": {
+   "label": "Chance of a weak sale back to 80%",
+   "w": 2.7435282782453725,
+   "aw": 6.529317199923289
+  },
+  "o_wa": {
+   "label": "Price of the leftovers after a failure back to 20/55/102",
+   "w": 2.762059214298581,
+   "aw": 6.3993037503871815
+  },
+  "o_ey": {
+   "label": "Eye and mucosal melanoma left out again",
+   "w": 2.168349645910371,
+   "aw": 5.394946550994193
+  },
+  "o_co": {
+   "label": "My very first, higher costs",
+   "w": 2.5401315432986054,
+   "aw": 6.178246751090753
+  }
+ },
+ "undo_all": {
+  "w": 3.1762232835450233,
+  "aw": 6.763077290727402
+ },
+ "rate": {
+  "0.09": {
+   "today": 3.275848184808156,
+   "win": 6.833467913456991
+  },
+  "0.13": {
+   "today": 2.183061922983815,
+   "win": 4.939803283979398
+  }
+ },
+ "noidea_win": 5.262396183462909,
+ "strict": {
+  "w": 1.5559176343506156,
+  "start": [
+   1.790382799981639,
+   2.1047620935808555,
+   2.3871770666421854
+  ],
+  "more": [
+   1.4099037644583177,
+   1.5785715701856415,
+   1.790382799981639
+  ]
+ }
+}

@@ -49,7 +49,7 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 | [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Being modelled. First look: maybe: after the dry-eye result, early 2027 |
 | [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Being modelled. First look: maybe: after 2026 results |
 | [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Being modelled. First look: maybe: below about SEK 100 |
-| [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Being modelled. First look: maybe: trial result, first half of 2027 |
+| [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Model and review done: Avoid by 11 cents at $6.44. A trial win due in the first half of 2027 would lift my range to $4.74 to $6.33 |
 
 **Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.
 

@@ -1,0 +1,5 @@
+**Trend: down.** The price of $6.44 is below a falling 50-day average ($6.69) and a falling 200-day average ($8.94). It has lost 23% in three months, 32% in six and 37% in a year. It also lags small caps and other biotech stocks over the year. A 17% jump on 24 November 2026 came with no news that I could find.
+
+**What matters for entry.** Support is near $5.77, just above the 20 November low of $5.71. Below that the chart offers nothing down to my start-buying range of $2.66 to $3.54. Sellers may appear at $6.73, $7.22 and $7.69. A move above the 200-day average would be needed before the trend can be called repaired. Nothing here gives a reason to hurry.
+
+**Risk sizing.** The stock moves about 6% on an average day. The SUPRAME result in the first half of 2027 can halve it, or worse, or double it overnight, and a stop order does not protect against that. The Kimmtrak result may land in the same weeks. Anyone who owns the stock into those dates should hold only what they can afford to lose.
