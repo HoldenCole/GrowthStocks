@@ -17,7 +17,7 @@ Data: daily prices to 2026-12-23 (StockAnalysis). Currency CZK. Technicals here 
 | Average daily range (14-day) | 4.9% of price |
 | RSI (14-day) | 45 |
 | Beta to US small caps (1 year) | 0.1 |
-| Average daily value traded (20 days) | CZK 1m, volume 0.6x its one-year average |
+| Average daily value traded (20 days) | CZK 0.7m, volume 0.6x its one-year average |
 | Support | none below in the last 300 sessions |
 | Resistance | 590.00, 618.00, 708.00 |
 

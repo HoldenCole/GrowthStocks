@@ -61,7 +61,7 @@ Data: daily prices to {o['date']} (StockAnalysis). Currency {cur}. Technicals he
 | Average daily range (14-day) | {o['atr_pct']:.1%} of price |
 | RSI (14-day) | {o['rsi']:.0f} |
 | Beta to US small caps (1 year) | {o['beta_iwm']:.1f} |
-| Average daily value traded (20 days) | {cur} {o['adv20']:,.0f}m, volume {o['volratio']:.1f}x its one-year average |
+| Average daily value traded (20 days) | {cur} {o['adv20']:,.{0 if o['adv20']>=10 else 1}f}m, volume {o['volratio']:.1f}x its one-year average |
 | Support | {', '.join(m(x) for x in o['support']) or 'none below in the last 300 sessions'} |
 | Resistance | {', '.join(m(x) for x in o['resistance']) or 'none above in the last 300 sessions'} |
 

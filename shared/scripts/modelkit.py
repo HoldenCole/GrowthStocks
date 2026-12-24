@@ -170,7 +170,7 @@ class Model:
                 'assets': '=SUM({cash}:{onca})', 'liab_eq': '=SUM({ap}:{equity})', 'bs_chk': '=ROUND({assets}-{liab_eq},3)'}
         for fr, name in (('A', 'Hist_A'), ('Q', 'Hist_Q')):
             H = c['hist'][fr]; ends = sorted(H)[-(6 if fr == 'A' else 9 if m.ppy == 4 else 6):]
-            ws = m.title(name, f"{c['name']} - reported {'annual' if fr=='A' else 'quarterly' if m.ppy==4 else 'half-yearly'} history", f"{c['cur']} millions, {c['gaap']}. Blue = reported figure (source per figure on Sources tab). Fourth-quarter flows are full year less nine months.")
+            ws = m.title(name, f"{c['name']} - reported {'annual' if fr=='A' else 'quarterly' if m.ppy==4 else 'half-yearly'} history", f"{c['cur']} millions, {c['gaap']}. Blue = reported figure (source per figure on Sources tab). {'Fourth-quarter flows are full year less nine months.' if m.ppy==4 else 'Second-half flows are full year less first half.'}")
             m.head(ws, 3, ['Line'] + [dt.date.fromisoformat(e) for e in ends], fmt=F['d']); m.H[fr] = {'cols': {e: 2+i for i, e in enumerate(ends)}, 'rows': {}}
             rows = m.H[fr]['rows']; r = 3
             for ln in lines:
@@ -800,7 +800,13 @@ class Model:
         for n, f in m.c.get('extra_tabs', {}).items(): f(m, m.sheets[n])
         m.statements(); m.valuation()
         if m.c.get('frontier'): m.frontier()
-        m.buyzone(); m.guidance(); m.finish(); m.wb.save(path)
+        m.buyzone(); m.guidance(); m.finish()
+        if m.c['cur'] != 'USD':   # unit labels typed as '$m' in shared rows mean the company's own currency
+            for ws in m.wb:
+                for row in ws.iter_rows():
+                    for x in row:
+                        if x.value in ('$', '$m', '$m a year'): x.value = x.value.replace('$', m.c['cur']+' ' if len(x.value) > 1 else m.c['cur'])
+        m.wb.save(path)
         meta = {'V': m.V, 'V2': m.V2, 'P2': m.P2, 'R': m.R, 'A': m.A, 'col': {f'{a}{b}': L(c) for (a, b), c in m.col.items()}, 'fyl': m.fyl, 'fq': [m.ql(d) for d in m.fq], 'aq': [m.ql(d) for d in m.aq], 'sr': m.sr, 'G': m.G, 'named': m.named, 'compr': m.compr, 'fr': getattr(m, 'fr', None), 'zone': m.zone}
         return meta
 

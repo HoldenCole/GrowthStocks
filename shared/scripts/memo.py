@@ -14,18 +14,19 @@ def fm(v,f,cur):
     s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
     if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'
     if f=='px2': return f'{sg}{s}{a:,.2f}'
-    if f=='r': a=round(a,1) if a<20 else round(a) if a<100 else 5*round(a/5); return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'  # rounded: for prices that are only estimates
+    if f=='r': a=round(a,2) if a<2 else round(a,1) if a<20 else round(a) if a<100 else 5*round(a/5); return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'  # rounded: for prices that are only estimates
     if f=='m': return f'{sg}{s}{a/1000:,.1f}B' if a>=1000 else f'{sg}{s}{a:,.0f}M' if a>=10 else f'{sg}{s}{a:,.1f}M'
     if f=='p': return f'{v:.0%}'.replace('-0%','0%')
     if f=='pp': return f'{v:+.0%}'
     if f=='p1': return f'{v:.1%}'
-    if f=='x': return f'{v:,.1f}x'
+    if f=='x': return f'{v:,.1f}x' if v>=0 else 'n/m'
     if f=='n': return f'{v:,.0f}'
     if f=='n1': return f'{v:,.1f}'
     if f=='n2': return f'{v:,.2f}'
     if f=='d': return dt.date.fromisoformat(v).strftime('%-d %B %Y')
     return str(v)
 def rng_text(z,cur):
+    if z[2]<3: return f'{CUR[cur]}{z[0]:,.2f} to {CUR[cur]}{z[2]:,.2f}'
     q=lambda v:fm(v,'r',cur) if z[2]<20 or v>=20 else f'{CUR[cur]}{v:,.0f}'  # both ends rounded the same way
     return f'{q(z[0])} to {q(z[2])}'
 def strict_text(t,r,cur):

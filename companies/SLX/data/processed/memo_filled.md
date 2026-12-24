@@ -1,6 +1,6 @@
 # Silex Systems (ASX: SLX): a real licence, no plant, and a price that needs better odds than I can give
 
-> **Verdict: AVOID at A$3.19.** Start buying at **A$1.20 to A$1.80** and buy more at **A$0.90 to A$1.20**, counting my 3% odds that lasers become the way the West enriches uranium. Confidence: medium that the stock is too dear, low on the exact value, because the plant's cost, output and price all rest on company estimates made before a feasibility study. Prices as of 24 December 2026. All figures are Australian dollars unless marked US$. The plant is valued in US dollars and converted at A$1 = US$0.65, the central bank rate of 24 December 2026. What the chief executive said comes from machine-made transcripts, not from filings.
+> **Verdict: AVOID at A$3.19.** Start buying at **A$1.16 to A$1.82** and buy more at **A$0.87 to A$1.16**, counting my 3% odds that lasers become the way the West enriches uranium. Confidence: medium that the stock is too dear, low on the exact value, because the plant's cost, output and price all rest on company estimates made before a feasibility study. Prices as of 24 December 2026. All figures are Australian dollars unless marked US$. The plant is valued in US dollars and converted at A$1 = US$0.65, the central bank rate of 24 December 2026. What the chief executive said comes from machine-made transcripts, not from filings.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -29,10 +29,11 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 |  | Price | Return a year if I am right |
 |---|---|---|
 | Today | A$3.19 | -6% |
-| Start buying | A$1.20 to A$1.80 | 7% at the top, 11% in the middle |
-| Buy more | A$0.90 to A$1.20 | 19% in the middle |
+| Start buying | A$1.16 to A$1.82 | 7% at the top, 11% in the middle |
+| Buy more | A$0.87 to A$1.16 | 19% in the middle |
 
 Silex has no meaningful sales or profit, so a multiple says nothing. The range comes from the discount rate instead: 13% at the low end, 9% at the high end.
+
 
 
 ## The case in five points
@@ -213,7 +214,7 @@ Each project's cash flows are multiplied by the chance of getting that far, then
 
 **It is three years on and the stock is down 90%. What happened?** The full-size test ran into 2029 and output fell short. The study put the plant at US$2.1B. Uranium was US$75. The federal loan did not come and Cameco stopped paying its half. Silex had paid GLE about A$149M by June 2029 and had A$35M left. The money figures come from my bear case. The events are my illustration.
 
-**What would make me change my mind (up).** A signed federal loan for most of the plant. A feasibility study near US$1.3B with a cost below US$30 a pound shown to include building. Published test results. Or Cameco or another strategic buyer paying a price for part of GLE that values Silex's 51% above A$1B. A price near A$1.80 would also do it.
+**What would make me change my mind (up).** A signed federal loan for most of the plant. A feasibility study near US$1.3B with a cost below US$30 a pound shown to include building. Published test results. Or Cameco or another strategic buyer paying a price for part of GLE that values Silex's 51% above A$1B. A price near A$1.82 would also do it.
 
 **What I would sell on, if I owned it.** A test date moved past mid-2028. A share sale before the feasibility study. A cost estimate above US$1.8B for the first plant. Cameco cutting its payments.
 

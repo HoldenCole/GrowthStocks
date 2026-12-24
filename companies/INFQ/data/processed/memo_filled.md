@@ -1,6 +1,6 @@
 # Infleqtion (INFQ): real clocks, early computers, and a price that needs both to win big
 
-> **Verdict: AVOID at $9.11.** Start buying at **$1.60 to $2.20** and buy more at **$1.30 to $1.60**, counting my 2% odds that it becomes one of the leaders in quantum computing and sensing. Confidence: medium that the stock is priced far above fair value, low on the exact value, because the company reports one segment and does not publish units, prices or margins by product. Prices as of 23 December 2026.
+> **Verdict: AVOID at $9.11.** Start buying at **$1.63 to $2.18** and buy more at **$1.30 to $1.63**, counting my 2% odds that it becomes one of the leaders in quantum computing and sensing. Confidence: medium that the stock is priced far above fair value, low on the exact value, because the company reports one segment and does not publish units, prices or margins by product. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -26,17 +26,18 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $9.11 | 40.4x | -17% |
-| Start buying | $1.60 to $2.20 | -1.6x in the middle | 11% at the top, 14% in the middle |
-| Buy more | $1.30 to $1.60 | -4.3x in the middle | 21% in the middle |
+| Start buying | $1.63 to $2.18 | n/m in the middle | 11% at the top, 14% in the middle |
+| Buy more | $1.30 to $1.63 | n/m in the middle | 21% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
 | Bear | 0.9x | 1.2x | 1.8x |
 | Base | 2.9x | 3.8x | 5.7x |
 | Bull | 5.9x | 7.9x | 11.8x |
-| Fair value per share | $1.70 | $1.90 | $2.20 |
+| Fair value per share | $1.74 | $1.88 | $2.20 |
 
 To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 23.1x sales in my base case and proportionally more in the bull. I assume 3.8x.
+
 
 
 **What the range means.** It sits around or below net cash per share. At those prices you pay for the cash and get the business for almost nothing. The cash shrinks every quarter, so reset the range after each report.

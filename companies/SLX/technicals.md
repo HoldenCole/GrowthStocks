@@ -17,7 +17,7 @@ Data: daily prices to 2026-12-24 (StockAnalysis). Currency AUD. Technicals here 
 | Average daily range (14-day) | 6.2% of price |
 | RSI (14-day) | 54 |
 | Beta to US small caps (1 year) | -0.1 |
-| Average daily value traded (20 days) | AUD 7m, volume 1.8x its one-year average |
+| Average daily value traded (20 days) | AUD 7.2m, volume 1.8x its one-year average |
 | Support | 2.44 |
 | Resistance | 4.18, 4.89, 5.11 |
 
