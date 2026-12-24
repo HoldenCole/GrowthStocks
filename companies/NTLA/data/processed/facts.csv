@@ -179,8 +179,8 @@ id,description,value,unit,period_or_asof,type(reported|guidance|consensus|infere
 178,"Payer mix, Medicaid",10,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
 179,Priority HAE doctors targeted,1300,doctors,2026-11-12,guidance,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
 180,Top prescribers covering about half of patients,250,doctors,2026-09-14,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
-181,"Price multiple tested with payers, low",2,x yearly drug cost,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,price not set
-182,"Price multiple tested with payers, high",5,x yearly drug cost,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,resistance at the upper end
+181,"Price multiple tested with payers, low",2,x yearly drug cost,2026-09,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,price not set
+182,"Price multiple tested with payers, high",5,x yearly drug cost,2026-09,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,resistance at the upper end
 183,"Lonvo-z price implied, low",1.4,USD m,2026,inference,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,"2 x 0.7m; an arithmetic range, not a forecast"
 184,"Lonvo-z price implied, high",3.5,USD m,2026,inference,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,5 x 0.7m
 185,Doctors who would prescribe to at least one patient,88,percent,2026-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,"company survey, n=151"
@@ -219,7 +219,7 @@ id,description,value,unit,period_or_asof,type(reported|guidance|consensus|infere
 218,MAGNITUDE registry primary completion,202712,yyyymm,2026-11-04,reported,https://clinicaltrials.gov/study/NCT06128629,registry estimate; trial is event-driven
 219,MAGNITUDE-2 enrolled,67,patients,2026-11,reported,https://clinicaltrials.gov/study/NCT06672237,
 220,MAGNITUDE-2 registry primary completion,202707,yyyymm,2026-11,reported,https://clinicaltrials.gov/study/NCT06672237,18 months after the last patient would be about 2028-05
-221,MAGNITUDE patients on a stabiliser (approx),80,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,
+221,MAGNITUDE patients on a stabiliser (approx),80,percent,2026-08,reported,https://stockanalysis.com/stocks/ntla/transcripts/666508-q2-2026/,
 222,"Nex-z mean TTR reduction, all Phase 1",90,percent,2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
 223,"Nex-z TTR reduction at month 36, heart patients",87,percent,2025-08-23,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,9 patients
 224,"Death rate, nex-z Phase 1 heart patients",3.9,per 100 patient-years,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,"post hoc, matched"
@@ -288,3 +288,6 @@ id,description,value,unit,period_or_asof,type(reported|guidance|consensus|infere
 287,"US new ATTR-CM diagnoses a year, low",5000,patients,since 2021,reported,https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/the-burden-of-delayed-diagnosis-in-transthyretin-amyloid-cardiomyopathy,NOT NTLA; high end 8000
 288,"US ATTRv-PN prevalence, low",2488,patients,2020,reported,https://ojrd.biomedcentral.com/articles/10.1186/s13023-020-01623-1,NOT NTLA; high end 6400; search summary
 289,US list prices of the two sickle cell gene therapies,2.2 and 3.1,USD m,2026,reported,https://www.cms.gov/priorities/innovation/data-and-reports/2026/cgt-first-eval-report,NOT NTLA; search summary
+290,Unbooked cost of unvested stock units,50.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,1.75 years on average; added in the modelling step
+291,Exit fee accrued on the term loan,3.563,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R19.htm,principal 75.0 plus fee less 4.832 unamortised = 73.731 carried
+292,"Lilly purchase of Verve, cash paid (basic shares)",0.94,USD bn,2025-07,inference,https://www.sec.gov/Archives/edgar/data/1840574/000119312525163856/d948476dex99a5b.htm,NOT NTLA; $10.50 a share; taken from companies/CRSP/data/research.md; not re-opened here

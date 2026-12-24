@@ -109,7 +109,7 @@ function lists(){$('soon').innerHTML='<thead><tr><th>When</th><th>Stock</th><th>
 <p><b>Signal.</b> Start buying: the price is in the range around my fair value. Buy more: about 25% lower. Watch: up to 25% above the start range. A draft, or a stock with a new report I have not modelled, says "check first" and never says buy.</p>
 <p><b>Chart.</b> Falling means the price and its 50-day average are below the 200-day average. Rising is the reverse. The chart helps with timing only and does not change the score.</p>
 <p><b>Return a year.</b> What today's price would earn over five years if my weighted value, including the odds of the big idea, turns out right.</p>
-<p><b>Who is on the list.</b> A company joins when its model, memo and scores are finished and it fits a theme, has a big idea, and can grow at least ${pct(l.min_bull_growth)} a year in my bull case. It joins below $${l.max_cap_usd_m/1000}B of value and leaves above $${l.remove_cap_usd_m/1000}B. It also leaves if its price stops updating or its model fails a check.</p>`;
+<p><b>Who is on the list.</b> A company joins when its model, memo and scores are finished and it fits a theme, has a big idea, and can grow at least ${pct(l.min_bull_growth)} a year in my bull case, counting its share of the sales of a plant it part-owns. It joins below $${l.max_cap_usd_m/1000}B of value and leaves above $${l.remove_cap_usd_m/1000}B. It also leaves if its price stops updating or its model fails a check.</p>`;
  $('built').textContent='Data built '+new Date(M.built).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})+'.'}
 // ---------- charts
 const obs=[];function plot(el,draw){const f=()=>draw(el,Math.max(280,el.clientWidth));f();const o=new ResizeObserver(f);o.observe(el);obs.push(o)}

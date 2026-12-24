@@ -84,7 +84,10 @@ def company(t,rate):
     seg=[x[9:] for x in ha if x.startswith('Revenue: ')]; rk=list(R['rows']['Base']); i=rk.index('rev'); sk=rk[i-len(seg):i]
     if seg and all(x.startswith('rev_') for x in sk): fin['seg']=dict(names=seg,a=[[sig(ha['Revenue: '+s].get(d)) or 0 for d in ad] for s in seg],f={n:[[sig(R['rows'][n][q].get(y)) or 0 for y in fy] for q in sk] for n in ('Bear','Base','Bull')})
     memo=(P/'memo_filled.md').read_text(); ev,cat=events(t); last=max(hq['Total revenue']); note=c/'technicals_note.md'; V=R['V']
-    title=re.match(r'# (.*)',memo)[1]; g=lambda n:(R['rows'][n]['rev'][fy[5]]/R['rows'][n]['rev'][fy[0]])**.2-1 if R['rows'][n]['rev'].get(fy[0],0)>0 else None
+    title=re.match(r'# (.*)',memo)[1]; J=RULES['joint_ventures'].get(t)
+    # sales of a plant the company part-owns never reach its own revenue line, so the growth test adds its share
+    sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(rate if J['usd'] else 1) if J else 0)
+    g=lambda n:(sales(n,fy[5])/sales(n,fy[0]))**.2-1 if sales(n,fy[0])>0 else None
     fr=R.get('frontier'); x=lambda i:p0*(1+z['today'][i])**(5 if i==2 else 10) if isinstance(z['today'][i],(int,float)) else None
     return dict(t=t,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=x(2),x10=x(3),zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap')},znote=R.get('zone_note'),
