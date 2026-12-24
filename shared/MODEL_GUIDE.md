@@ -38,7 +38,7 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Working capital uses trailing-12-month revenue ratios that glide from today's ratio to the year target.
 - Stock comp is a cash-like cost in the DCF (never added back). In exit values and IRR it shows up as share count growth instead. Today's value per share uses fully diluted shares (treasury method, converts if-converted).
 - Interest is on opening balances, so there is no circularity. If cash falls below `min_cash` the model issues equity at the scenario share price path and dilutes: that is how a forced raise shows up.
-- Terminal value = NOPAT x (1 - g / return on new capital) / (WACC - g).
+- After year 10, growth fades in even steps over `fade` years (default 10) from the final-year rate (capped at 20%) to terminal growth, with reinvestment = growth / return on new capital; then terminal value = NOPAT x (1 - g / RONIC) / (WACC - g). `tvs` = share of value after year 10, `tvs2` = share after the fade.
 - Buy price = lower of (weighted value x (1 - margin of safety)) and the price at which the weighted year-5 price returns 15% a year. Same rule for every company.
 
 ## Judgment rules
@@ -47,3 +47,28 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Bear must include a realistic way to lose most of the money, with named events. Probabilities need a sentence of justification each.
 - Check implied market share and implied terminal multiple against peers. Compare with consensus and explain gaps.
 - Every reason column says why, not just what. Sources are URLs or filing + table.
+
+## Verdict rule (same for every company)
+- **Buy now**: price at or below the buy price in the model.
+- **Buy below $X**: a business worth owning, price within about 50% above X, and nothing important unresolved.
+- **Watch**: worth following, but either the price is far above X or a dated event must resolve first. Name the event or price.
+- **Avoid**: weighted expected return is negative or the odds of a large loss are not paid for. A good company can be an Avoid at the wrong price: say so.
+Confidence (low / medium / high) describes how much of the value rests on hard evidence, not how strongly you feel.
+
+## Lessons already learned
+- All checks can pass on a wrong model. Always run `python shared/scripts/show.py T Base` (also Bear, Bull) and read every line: margins, growth, cash, share count, implied multiples. The engine now rejects duplicate row keys because one such clash halved launch costs unnoticed.
+- `cost` percentages are CASH costs: reported (non-GAAP) margins include depreciation, so add it back before you calibrate. Test Q-one of the forecast against guidance.
+- If DCF and exit values differ by more than about 2x, find out why before publishing (usually return on capital, fade, or an exit multiple that is too generous).
+- Bear cases: management cuts spending after a failure. Do not model a company that burns cash for ten years without reacting; use a break-up or liquidation value if that is what would happen.
+- Bull margins drift too high because fixed costs are fixed. Raise R&D and SG&A with success.
+
+## Files you write for each company (RKLB is the example for all of them)
+- `model.py` (config), `memo.md` (memo source), `technicals_note.md` (3 short paragraphs), `catalysts.md` (dated table + what breaks the thesis), `scorecard.json` (size, confidence, four 1-5 ranks with reasons), `review.md` (skeptic objections and what was done about each).
+- `python shared/scripts/build.py T` makes everything else: model.xlsx, results.json, charts, technicals.md, writeup.docx. Never hand-edit generated files.
+- Memo numbers that come from the model are tokens: `{{V('val','Base'):px}}`, `{{R('rev','Base','FY30'):m}}`, `{{K('wacc'):p1}}`, `{{HA('Total revenue','2025-12-31'):m}}`, `{{C('EV / sales','peer'):x}}`, `{{REV(2)['g']:p}}`, `{{price:px2}}`, `{{buy:px}}`. Formats are listed at the top of `memo.py`. The build prints an error for a bad token. Look at `data/processed/memo_filled.md` afterwards.
+- Memo: 5 to 8 pages, plain words, short sentences, no em-dashes, no jargon that is not explained. Lead with verdict, price, buy price, scenario table. Follow the section order of RKLB's memo.md.
+
+## Working rules
+- Do not edit anything in `shared/`. If the engine lacks something or looks wrong, use driver rows or an extra tab, and report the problem.
+- Scratch files go in your own folder `/tmp/claude-0/s/003028839919/scratchpad/T/`. Never delete anything outside it.
+- Nothing from memory. Every input has a source; judgments are labelled as judgments.

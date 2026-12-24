@@ -1,0 +1,123 @@
+{
+ "_note": "FMP connector, symbol CRSP, retrieved 2026-12-24. Transcribed from the tool response: revenue, net income, EPS and analyst counts. The ebitda, ebit and sgaExpense fields were left out; sgaExpense was plainly broken (e.g. 311,536,357,481 for 2030).",
+ "financial-estimates": [
+  {
+   "date": "2030-12-31",
+   "revenueLow": 566361575,
+   "revenueHigh": 32373405701,
+   "revenueAvg": 6029081125,
+   "netIncomeLow": -272550415,
+   "netIncomeHigh": 10235792975,
+   "netIncomeAvg": 1532211450,
+   "epsAvg": 17.03875,
+   "epsHigh": 113.82575,
+   "epsLow": -3.03086,
+   "numAnalystsRevenue": 6,
+   "numAnalystsEps": 4
+  },
+  {
+   "date": "2029-12-31",
+   "revenueLow": 222087145,
+   "revenueHigh": 12694571058,
+   "revenueAvg": 2364181250,
+   "netIncomeLow": -58464809,
+   "netIncomeHigh": 2195690595,
+   "netIncomeAvg": 328676273,
+   "epsAvg": 3.655,
+   "epsHigh": 24.41688,
+   "epsLow": -0.65015,
+   "numAnalystsRevenue": 10,
+   "numAnalystsEps": 4
+  },
+  {
+   "date": "2028-12-31",
+   "revenueLow": 37996766,
+   "revenueHigh": 3302452003,
+   "revenueAvg": 490833455,
+   "netIncomeLow": -583509644,
+   "netIncomeHigh": 783835809,
+   "netIncomeAvg": -216662960,
+   "epsAvg": -1.97587,
+   "epsHigh": 8.71654,
+   "epsLow": -6.48884,
+   "numAnalystsRevenue": 12,
+   "numAnalystsEps": 10
+  },
+  {
+   "date": "2027-12-31",
+   "revenueLow": 2091300,
+   "revenueHigh": 532235911,
+   "revenueAvg": 120626198,
+   "netIncomeLow": -445131088,
+   "netIncomeHigh": -171907133,
+   "netIncomeAvg": -368140540,
+   "epsAvg": -3.55552,
+   "epsHigh": -1.91167,
+   "epsLow": -4.95002,
+   "numAnalystsRevenue": 14,
+   "numAnalystsEps": 16
+  },
+  {
+   "date": "2026-12-31",
+   "revenueLow": 16270088,
+   "revenueHigh": 60741663,
+   "revenueAvg": 36444998,
+   "netIncomeLow": -461530730,
+   "netIncomeHigh": -331724734,
+   "netIncomeAvg": -440206950,
+   "epsAvg": -4.52091,
+   "epsHigh": -3.6889,
+   "epsLow": -5.13239,
+   "numAnalystsRevenue": 15,
+   "numAnalystsEps": 15
+  },
+  {
+   "date": "2025-12-31",
+   "revenueLow": 3757687,
+   "revenueHigh": 21949665,
+   "revenueAvg": 7050137,
+   "netIncomeLow": -605442378,
+   "netIncomeHigh": -518067545,
+   "netIncomeAvg": -568534000,
+   "epsAvg": -6.21257,
+   "epsHigh": -5.7611,
+   "epsLow": -6.73274,
+   "numAnalystsRevenue": 17,
+   "numAnalystsEps": 15
+  },
+  {
+   "date": "2024-12-31",
+   "revenueLow": 1048933,
+   "revenueHigh": 59957382,
+   "revenueAvg": 11166200,
+   "netIncomeLow": -2908503576,
+   "netIncomeHigh": 77445052,
+   "netIncomeAvg": -467798000,
+   "epsAvg": -5.16101,
+   "epsHigh": 0.91804,
+   "epsLow": -34.47764,
+   "numAnalystsRevenue": 27,
+   "numAnalystsEps": 26
+  },
+  {
+   "date": "2023-12-31",
+   "revenueLow": 173238326,
+   "revenueHigh": 377048121,
+   "revenueAvg": 293210962,
+   "netIncomeLow": -318964800,
+   "netIncomeHigh": -212643199,
+   "netIncomeAvg": -265803999,
+   "epsAvg": -2.91734,
+   "epsHigh": -1.6041,
+   "epsLow": -4.16007,
+   "numAnalystsRevenue": 18,
+   "numAnalystsEps": 18
+  }
+ ],
+ "price-target-consensus": {
+  "targetHigh": 110,
+  "targetLow": 52,
+  "targetConsensus": 74.5,
+  "targetMedian": 75
+ }
+}

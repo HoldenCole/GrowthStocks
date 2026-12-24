@@ -98,6 +98,7 @@ class Model:
                 ('valdate', 'Valuation date', 'date', dt.date.fromisoformat(c['price_date']), 'd', 'Date of the share price', c['price_src']),
                 ('ppy', 'Reporting periods per year', '#', m.ppy, 'i', 'Quarterly = 4, half-yearly = 2', 'Filing calendar'),
                 ('mos', 'Margin of safety required on weighted value', '%', c.get('mos', .25), 'p', 'Wide range of outcomes; 25% is the project-wide rule', 'Judgment'),
+                ('fade', 'Years for growth to fade from the final-year rate to terminal growth', '#', c.get('fade', 10), 'i', 'Growth companies do not stop growing in year 11. Growth falls in even steps over this period; new growth must still be paid for', 'Judgment'),
                 ('hurdle', 'Required 5-year return on expected value', '%', c.get('hurdle', .15), 'p', 'Project-wide hurdle: roughly 10-year Treasury plus 10 points', 'Judgment; UST 5.03% on 2026-12-23')] + list(c.get('globals', []))
         for k, lab, u, v, f, why, src in glob:
             r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 2, k); m.put(ws, r, 3, u); m.put(ws, r, 5, v, f, BLUE, fill=KEYF if k in ('selector', 'price') else None)
@@ -134,8 +135,13 @@ class Model:
         for k, lab, u, f, vals, why, src in qin:
             r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 2, k); m.put(ws, r, 3, u); m.QI[k] = r
             if len(vals) != m.nq: raise ValueError(f'{k}: {len(vals)} quarterly values, need {m.nq}')
-            for i, v in enumerate(vals): m.put(ws, r, 5+i, v, f, BLUE)
+            for i, v in enumerate(vals): m.put(ws, r, 5+i, v, f, BLUE)  # strings with {q.x}/{g.x} become formulas below
             m.put(ws, r, 5+m.nq, why); m.put(ws, r, 6+m.nq, src)
+        for k, rr in m.QI.items():
+            for i in range(m.nq):
+                x = ws.cell(rr, 5+i)
+                if isinstance(x.value, str) and x.value.startswith('='):
+                    x.value = re.sub(r'\{(\w)\.(\w+)\}', lambda z: f'{L(5+i)}{m.QI[z[2]]}' if z[1] == 'q' else m.G[z[2]].split('!')[1], x.value); x.font = Font(name='Arial', size=10, color=BLACK)
         for col, w in {'A': 52, 'B': 20, 'C': 9, 'D': 12}.items(): ws.column_dimensions[col].width = w
         for i in range(5, 5+m.Y): ws.column_dimensions[L(i)].width = 11
         ws.freeze_panes = 'E4'
@@ -347,7 +353,9 @@ class Model:
         for x in R:
             r += 1
             if isinstance(x, str): r += 1; layout.append((r, x))
-            else: layout.append((r, x)); pos[x.key] = r
+            else:
+                if x.key in pos: raise ValueError(f'duplicate row key {x.key!r} ({x.label}): rename it in model.py')
+                layout.append((r, x)); pos[x.key] = r
         tl = {'pstart': 4, 'pend': 5}; m.pos = pos
         # timeline
         m.put(ws, 3, 1, 'Case number'); m.put(ws, 3, 4, si+1, 'i', bold=True); case = '$D$3'
@@ -435,10 +443,18 @@ class Model:
         def v(k, lab, f, fmt='m', note='', bold=False):
             nonlocal r; r += 1; m.put(ws, r, 1, lab, bold=bold); m.put(ws, r, 4, f, fmt, bold=bold); m.put(ws, r, 5, note, italic=True); A[k] = f'$D${r}'
         v('pvf', 'Present value of forecast cash flows', f"=SUMPRODUCT({rng('ufcf')},{rng('flag')},IF(ISNUMBER({rng('df')}),{rng('df')},0))".replace('IF(ISNUMBER('+rng('df')+'),'+rng('df')+',0)', rng('df')))
-        v('tnopat', 'Terminal-year operating profit after tax', f"={T}{pos['rev']}*(1+{s('tg')})*{s('tm')}*(1-{s('tax_rate')})", note='Final-year revenue x terminal operating margin, fully taxed')
-        v('tv', 'Terminal value at final year', f"={A['tnopat']}*(1-{s('tg')}/{s('ronic')})/({s('wacc')}-{s('tg')})", note='Growth must be paid for: reinvestment = growth / return on new capital')
-        v('pvtv', 'Present value of terminal value', f"={A['tv']}/(1+{s('wacc')})^(({T}$5-{m.G['valdate']})/365)")
-        v('ev', 'Enterprise value', f"={A['pvf']}+{A['pvtv']}", bold=True); v('tvs', 'Share of enterprise value from the terminal period', f"=IF({A['ev']}=0,0,{A['pvtv']}/{A['ev']})", 'p')
+        Tp = L(m.lastcol-1); fd = m.G['fade']
+        r += 1; m.put(ws, r, 1, 'Fade year number'); kr = r
+        for j in range(20): m.put(ws, r, 6+j, j+1, 'i', '808080')
+        K = f'$F${kr}:$Y${kr}'
+        v('g0', 'Revenue growth in the final forecast year', f"={T}{pos['rev']}/{Tp}{pos['rev']}-1", 'p', note='Starting point of the fade, capped between terminal growth and 20%')
+        v('d', 'Growth to fade away (log)', f"=LN(1+MIN(0.2,MAX({s('tg')},{A['g0']})))-LN(1+{s('tg')})", 'p')
+        v('tnopat', 'Final-year revenue at terminal margin, after tax', f"={T}{pos['rev']}*{s('tm')}*(1-{s('tax_rate')})", note='Terminal operating margin, fully taxed')
+        v('fade0', 'Fade-period cash flows, valued at the final forecast year', '='+m.fade_sum(A['tnopat'], s('wacc'), s('tg'), s('ronic'), A['d'], fd, K), note='Years 11 to 20. Reinvestment = growth / return on new capital')
+        v('tv', 'Terminal value after the fade, valued at the final forecast year', '='+m.fade_tv(A['tnopat'], s('wacc'), s('tg'), s('ronic'), A['d'], fd))
+        v('pvtv', 'Present value of everything after the final forecast year', f"=({A['fade0']}+{A['tv']})/(1+{s('wacc')})^(({T}$5-{m.G['valdate']})/365)")
+        v('ev', 'Enterprise value', f"={A['pvf']}+{A['pvtv']}", bold=True); v('tvs', 'Share of enterprise value from after the final forecast year', f"=IF({A['ev']}<=0,0,{A['pvtv']}/{A['ev']})", 'p')
+        v('tvs2', 'of which after the fade', f"=IF({A['ev']}<=0,0,{A['tv']}/({A['fade0']}+{A['tv']})*{A['tvs']})", 'p')
         lq = L(m.col['aq', m.ppy-1]); v('cash0', 'Cash and securities at last balance sheet', f"={lq}{pos['cash']}")
         v('dealc', 'Less cash paid for deals after that date', f"=-{L(m.col['fq',0])}{pos['acq']}" if 'acq_cash' in m.QI else '=0')
         v('debt0', 'Less debt excluding converts (incl. debt taken on in deals)', '=-('+f"{lq}{pos['debt']}"+(''.join(f"+Inputs!$E${m.QI[k]}" for k in m.QI if k.startswith('adj_debt_')))+f"-SUM({m.named['cv_p']})*{m.G['cv_carry']})" if 'cv_carry' in m.G else '=-('+f"{lq}{pos['debt']}"+(''.join(f"+Inputs!$E${m.QI[k]}" for k in m.QI if k.startswith('adj_debt_')))+')')
@@ -464,7 +480,7 @@ class Model:
         v('pvexit', 'Year-5 exit price discounted to today', f"={A['p5']}/(1+{s('wacc')})^{A['y5']}", 'px')
         cus = c.get('custom_value'); v('cust', 'Company-specific method value per share', cus(m, si) if cus else '=0', 'px', note=c.get('custom_note', 'Not used'))
         v('val', 'Scenario value per share', f"={s('w_dcf')}*{A['dcf']}+{s('w_exit')}*{A['pvexit']}+{s('w_cust')}*{A['cust']}", 'px', bold=True, note='Weights on Inputs')
-        v('imp', 'Terminal value as multiple of final-year EBITDA before stock comp', f"=IF({T}{pos['ebitda_adj']}>0,{A['tv']}/{T}{pos['ebitda_adj']},0)", 'x')
+        v('imp', 'Value at final forecast year as multiple of its EBITDA before stock comp', f"=IF({T}{pos['ebitda_adj']}>0,({A['fade0']}+{A['tv']})/{T}{pos['ebitda_adj']},0)", 'x')
         fc = f"{L(m.col['fq',0])}"
         m.checks += [(f'{name}: balance sheet balances in every forecast period', f"=SUMPRODUCT(ABS({name}!{fc}{pos['bs_chk']}:{T}{pos['bs_chk']}))<0.01"),
             (f'{name}: opening balance sheet balances', f"=ABS({name}!{lq}{pos['assets']}-{name}!{lq}{pos['liab_eq']})<0.6"),
@@ -476,6 +492,14 @@ class Model:
             (f'{name}: discount rate above terminal growth', f"={name}!{s('wacc')}>{name}!{s('tg')}")]
         m.R = pos; m.A = getattr(m, 'A', {}); m.A[name] = A
         ws.column_dimensions['A'].width = 58; ws.column_dimensions['B'].width = 8; ws.column_dimensions['C'].width = 14; ws.column_dimensions['D'].width = 13; ws.freeze_panes = 'E6'
+    # value at year 10 of growth fading in even steps to terminal growth (closed form in log growth, so it can sit in one cell)
+    @staticmethod
+    def fade_sum(np_, w, g, ro, d, n, K):
+        lv = f'EXP({K}*LN(1+{g})+{d}*({K}-{K}*({K}+1)/(2*({n}+1))))'; gk = f'(EXP(LN(1+{g})+{d}*(1-{K}/({n}+1)))-1)'
+        return f'SUMPRODUCT(({K}<={n})*{np_}*{lv}*(1-{gk}/{ro})/(1+{w})^{K})'
+    @staticmethod
+    def fade_tv(np_, w, g, ro, d, n):
+        return f'{np_}*EXP({n}*LN(1+{g})+{d}*{n}/2)*(1+{g})*(1-{g}/{ro})/({w}-{g})/(1+{w})^{n}'
     def ref(m, name, k, kd, i): return f'{name}!{L(m.col[kd,i])}{m.R[k]}'
     def val(m, name, k): return f'{name}!{m.A[name][k]}'
     def sel(m, f): return '=CHOOSE('+m.G['selector']+','+','.join(f(n) for n in CASES)+')'
@@ -537,7 +561,7 @@ class Model:
     # ---------- Valuation, sensitivity, reverse DCF, comps, guidance, checks, summary
     def valuation(m):
         c = m.c; ws = m.title('Valuation', f"{c['name']} - valuation by scenario", c['val_note']); m.head(ws, 4, ['', *CASES, 'Probability-weighted', 'Selected case'])
-        rows = [('Probability', 'prob', 'p'), None, ('Discount rate', 's:wacc', 'p'), ('Terminal growth', 's:tg', 'p'), ('Terminal operating margin', 's:tm', 'p'), ('Present value of forecast cash flows', 'pvf', 'm0'), ('Present value of terminal value', 'pvtv', 'm0'), ('Enterprise value (DCF)', 'ev', 'm0'), ('Share of value from terminal period', 'tvs', 'p'), ('Terminal value / final-year EBITDA', 'imp', 'x'), ('Equity value before converts', 'eq0', 'm0'), ('Diluted shares used (m)', 'dsh', 'm'), None,
+        rows = [('Probability', 'prob', 'p'), None, ('Discount rate', 's:wacc', 'p'), ('Terminal growth', 's:tg', 'p'), ('Terminal operating margin', 's:tm', 'p'), ('Present value of forecast cash flows', 'pvf', 'm0'), ('Present value of cash flows after that (fade, then terminal)', 'pvtv', 'm0'), ('Enterprise value (DCF)', 'ev', 'm0'), ('Share of value from after year 10', 'tvs', 'p'), ('   of which after year 20', 'tvs2', 'p'), ('Implied year-10 value / year-10 EBITDA', 'imp', 'x'), ('Equity value before converts', 'eq0', 'm0'), ('Diluted shares used (m)', 'dsh', 'm'), None,
                 ('DCF value per share', 'dcf', 'px'), ('Year-5 exit value, discounted, per share', 'pvexit', 'px'), ('Company-specific method per share', 'cust', 'px'), ('Weight: DCF', 's:w_dcf', 'p'), ('Weight: year-5 exit', 's:w_exit', 'p'), ('Weight: company-specific', 's:w_cust', 'p'), ('SCENARIO VALUE PER SHARE', 'val', 'px'), ('Upside / (downside) to current price', 'UP', 'p'), None, ('Year-5 share price', 'p5', 'px'), ('5-year IRR', 'irr5', 'p'), ('Year-10 share price', 'p10', 'px'), ('10-year IRR', 'irr10', 'p')]
         r = 4; V = {}
         for x in rows:
@@ -582,13 +606,16 @@ class Model:
         m.put(ws, 8, 1, 'Margin change phase-in (full after 3 years)')
         e = L(1+len(src))
         for j in range(len(src)): m.put(ws, 8, 2+j, f'=MIN(1,{L(2+j)}7/3)', '0.00')
-        X = {}; rr = 9
+        X = {}; rr = 10
         for k, lab, f, fmt in [('wacc', 'Discount rate', lambda z: f'{z}!$D${m.sr["wacc"]}', 'p'), ('tg', 'Terminal growth', lambda z: f'{z}!$D${m.sr["tg"]}', 'p'), ('tm', 'Terminal operating margin', lambda z: f'{z}!$D${m.sr["tm"]}', 'p'), ('ronic', 'Return on new capital', lambda z: f'{z}!$D${m.sr["ronic"]}', 'p'), ('tax', 'Tax rate', lambda z: f'{z}!$D${m.sr["tax_rate"]}', 'p'),
-                          ('net', 'Net cash and other claims after converts', lambda z: f"({m.val(z,'eq0')}-{m.val(z,'ev')}-{m.val(z,'cvd')})", 'm'), ('sh', 'Diluted shares', lambda z: m.val(z, 'dsh'), 'm'), ('T', 'Years to terminal date', lambda z: f"({z}!{L(m.lastcol)}$5-{m.G['valdate']})/365", '0.00'), ('dcf', 'DCF value per share (model)', lambda z: m.val(z, 'dcf'), 'px')]:
+                          ('net', 'Net cash and other claims after converts', lambda z: f"({m.val(z,'eq0')}-{m.val(z,'ev')}-{m.val(z,'cvd')})", 'm'), ('sh', 'Diluted shares', lambda z: m.val(z, 'dsh'), 'm'), ('g0', 'Final-year growth used in fade', lambda z: f"EXP({m.val(z,'d')}+LN(1+{z}!$D${m.sr['tg']}))-1", 'p'), ('T', 'Years to terminal date', lambda z: f"({z}!{L(m.lastcol)}$5-{m.G['valdate']})/365", '0.00'), ('dcf', 'DCF value per share (model)', lambda z: m.val(z, 'dcf'), 'px')]:
             rr += 1; m.put(ws, rr, 1, lab); m.put(ws, rr, 2, m.sel(f), fmt); X[k] = f'$B${rr}'
         u, rv, t, ph = (f'$B${q}:${e}${q}' for q in (5, 6, 7, 8)); lastrev = f'${e}$6'
+        m.put(ws, 9, 1, 'Fade year'); K9 = f'$B$9:${L(21)}$9'
+        for j in range(20): m.put(ws, 9, 2+j, j+1, 'i')
         def px(w=X['wacc'], g=X['tg'], tm=X['tm'], dg='0', dm='0'):
-            return f"=MAX(0,(SUMPRODUCT(({u}*(1+{dg})^{t}+{rv}*(1+{dg})^{t}*{dm}*{ph}*(1-{X['tax']}))/(1+{w})^{t})+{lastrev}*(1+{dg})^{X['T']}*(1+{g})*({tm}+{dm})*(1-{X['tax']})*(1-{g}/{X['ronic']})/({w}-{g})/(1+{w})^{X['T']}+{X['net']})/{X['sh']})"
+            np_ = f"({lastrev}*(1+{dg})^{X['T']}*({tm}+{dm})*(1-{X['tax']}))"; d = f"MAX(0,LN(1+{X['g0']}+{dg})-LN(1+{g}))"; fd = m.G['fade']
+            return f"=MAX(0,(SUMPRODUCT(({u}*(1+{dg})^{t}+{rv}*(1+{dg})^{t}*{dm}*{ph}*(1-{X['tax']}))/(1+{w})^{t})+({m.fade_sum(np_, w, g, X['ronic'], d, fd, K9)}+{m.fade_tv(np_, w, g, X['ronic'], d, fd)})/(1+{w})^{X['T']}+{X['net']})/{X['sh']})"
         def table(r, ttl, rl, cl, rs, cs, f, rf='p', cf='p', base_r=None, base_c=None):
             m.sec(ws, r, ttl, 9); m.put(ws, r+1, 1, f'{rl} (down) / {cl} (across)', italic=True)
             for j, d in enumerate(cs): m.put(ws, r+1, 3+j, f'={base_c}+({d})' if base_c else d, cf, bold=True)
@@ -604,7 +631,7 @@ class Model:
         ws.column_dimensions['A'].width = 48; ws.freeze_panes = 'B5'
         m.sens = {'r': r}
         # Reverse DCF
-        ws = m.title('ReverseDCF', 'Reverse DCF: what must happen for today\'s price to be fair?', 'Independent of my forecast. Revenue grows at one constant rate for 10 years, operating margin moves in a straight line from today to the target, and growth needs capital. The table solves for the growth rate that gives today\'s enterprise value.')
+        ws = m.title('ReverseDCF', 'Reverse DCF: what must happen for today\'s price to be fair?', 'Independent of my forecast. Revenue grows at one constant rate for 10 years, then growth fades to the terminal rate over the next 10. Operating margin moves in a straight line from today to the target, and growth needs capital. The table solves for the growth rate that gives today\'s enterprise value.')
         g = c['reverse']; P = {}; r = 3
         fwd = m.G
         items = [('ev', 'Enterprise value at current price', f"={N(m,'mktcap')}-({m.val('Base','cash0')}+{m.val('Base','dealc')}+{m.val('Base','debt0')}+{m.val('Base','oth')})+SUMPRODUCT(({m.G['price']}<={m.named['cv_k']})*{m.named['cv_p']})", 'm0', 'Diluted market value less net cash (after deals)'),
@@ -612,15 +639,16 @@ class Model:
         for k, lab, v, f, why in items: r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 2, v, f, BLUE if not isinstance(v, str) else None); m.put(ws, r, 3, why, italic=True); P[k] = f'$B${r}'
         r += 2; m.put(ws, r, 1, 'Year'); yr = r
         for j in range(10): m.put(ws, r, 2+j, j+1, 'i')
-        Yv = f'$B${yr}:$K${yr}'; r += 2; mg = g['margins']; m.sec(ws, r, 'Enterprise value by growth rate (down) and year-10 operating margin (across)', 8); r += 1; hr = r
+        Yv = f'$B${yr}:$K${yr}'; r += 3; mg = g['margins']; m.sec(ws, r, 'Enterprise value by growth rate (down) and year-10 operating margin (across)', 8); r += 1; hr = r
         m.put(ws, r, 1, 'Constant revenue growth', bold=True)
         for j, x in enumerate(mg): m.put(ws, r, 2+j, x, 'p', BLUE, bold=True)
-        r0 = r+1
+        r0 = r+1; m.put(ws, yr+1, 1, 'Fade year'); KR = f'$B${yr+1}:$U${yr+1}'
+        for j in range(20): m.put(ws, yr+1, 2+j, j+1, 'i')
         for i in range(41):
             r += 1; m.put(ws, r, 1, f'=A{r-1}+0.02' if i else -.1, 'p', None if i else BLUE)
             for j in range(len(mg)):
                 G = f'$A{r}'; M = f'{L(2+j)}${hr}'
-                m.put(ws, r, 2+j, f"=SUMPRODUCT({P['r0']}*(1+{G})^{Yv}*(({P['m0']}+({M}-{P['m0']})*{Yv}/10)*(1-{P['tax']}*(({P['m0']}+({M}-{P['m0']})*{Yv}/10)>0))-{G}/(1+{G})/{P['s2c']})/(1+{P['w']})^({Yv}-0.5))+{P['r0']}*(1+{G})^10*(1+{P['tg']})*{M}*(1-{P['tax']})*(1-{P['tg']}/{P['ron']})/({P['w']}-{P['tg']})/(1+{P['w']})^10", 'm0')
+                m.put(ws, r, 2+j, f"=SUMPRODUCT({P['r0']}*(1+{G})^{Yv}*(({P['m0']}+({M}-{P['m0']})*{Yv}/10)*(1-{P['tax']}*(({P['m0']}+({M}-{P['m0']})*{Yv}/10)>0))-{G}/(1+{G})/{P['s2c']})/(1+{P['w']})^({Yv}-0.5))+("+m.fade_sum(f"({P['r0']}*(1+{G})^10*{M}*(1-{P['tax']}))", P['w'], P['tg'], P['ron'], f"MAX(0,LN(1+MIN(0.2,{G}))-LN(1+{P['tg']}))", m.G['fade'], KR)+"+"+m.fade_tv(f"({P['r0']}*(1+{G})^10*{M}*(1-{P['tax']}))", P['w'], P['tg'], P['ron'], f"MAX(0,LN(1+MIN(0.2,{G}))-LN(1+{P['tg']}))", m.G['fade'])+f")/(1+{P['w']})^10", 'm0')
         r1 = r; r += 2; m.sec(ws, r, 'Growth needed to justify today\'s price', 8); V2 = {}
         for lab, k in (('Implied revenue growth per year for 10 years', 'g'), ('Implied revenue in year 10', 'rev'), ('Implied year-10 revenue as multiple of today', 'mult')):
             r += 1; m.put(ws, r, 1, lab, bold=True); V2[k] = r

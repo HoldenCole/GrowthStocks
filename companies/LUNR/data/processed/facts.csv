@@ -1,0 +1,393 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+LUNR001,Total revenue,54662,USD thousand,Q4-24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR002,Total revenue,62524,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,
+LUNR003,Total revenue,50313,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,
+LUNR004,Total revenue,52437,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,
+LUNR005,Total revenue,44785,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR006,Total revenue,186730,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,
+LUNR007,Total revenue,206168,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,
+LUNR008,Total revenue,269348,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR009,Total revenue,79551,USD thousand,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR010,Total revenue,228000,USD thousand,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR011,Total revenue,210059,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR012,Total revenue,165274,USD thousand,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR013,Total revenue,662246,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR014,Product revenue (all Lanteris),141600,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,Q1 rounded to 0.1M
+LUNR015,Product revenue (all Lanteris),166735,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,Q1 rounded to 0.1M
+LUNR016,Product revenue (all Lanteris),215118,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,Q1 rounded to 0.1M
+LUNR017,Service revenue,50987,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,Q1-26 rounded to 0.1M
+LUNR018,Service revenue,43308,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,Q1-26 rounded to 0.1M
+LUNR019,Service revenue,42100,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,Q1-26 rounded to 0.1M
+LUNR020,Service revenue,36677,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,Q1-26 rounded to 0.1M
+LUNR021,Service revenue,54138,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,Q1-26 rounded to 0.1M
+LUNR022,Grant revenue,1450,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,Q1-26 rounded; Texas Space Commission grant now in close-out
+LUNR023,Grant revenue,1477,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,Q1-26 rounded; Texas Space Commission grant now in close-out
+LUNR024,Grant revenue,3100,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,Q1-26 rounded; Texas Space Commission grant now in close-out
+LUNR025,Grant revenue,2756,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,Q1-26 rounded; Texas Space Commission grant now in close-out
+LUNR026,Grant revenue,92,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,Q1-26 rounded; Texas Space Commission grant now in close-out
+LUNR027,Product revenue (all Lanteris),523407,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR028,Service revenue,132891,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR029,Grant revenue,5948,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR030,Cost of revenue excl. D&A,53983,USD thousand,Q4-24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR031,Cost of revenue excl. D&A,55847,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR032,Cost of revenue excl. D&A,62156,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR033,Cost of revenue excl. D&A,46769,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR034,Cost of revenue excl. D&A,36297,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR035,Cost of revenue excl. D&A,156623,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR036,Cost of revenue excl. D&A,170302,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR037,Cost of revenue excl. D&A,200046,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,includes affiliated (KBR) cost; Q1-26 = 9M less Q2 and Q3
+LUNR038,Gross profit excl. D&A,679,USD thousand,Q4-24,inference,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,revenue less cost of revenue
+LUNR039,Gross profit excl. D&A,6677,USD thousand,Q1-25,inference,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,revenue less cost of revenue
+LUNR040,Gross profit excl. D&A,-11843,USD thousand,Q2-25,inference,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,revenue less cost of revenue
+LUNR041,Gross profit excl. D&A,5668,USD thousand,Q3-25,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,revenue less cost of revenue
+LUNR042,Gross profit excl. D&A,8488,USD thousand,Q4-25,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,revenue less cost of revenue
+LUNR043,Gross profit excl. D&A,30107,USD thousand,Q1-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,revenue less cost of revenue
+LUNR044,Gross profit excl. D&A,35866,USD thousand,Q2-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,revenue less cost of revenue
+LUNR045,Gross profit excl. D&A,69302,USD thousand,Q3-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,revenue less cost of revenue
+LUNR046,Cost of revenue excl. D&A,225231,USD thousand,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,190369 non-related + 34862 affiliated
+LUNR047,Cost of revenue excl. D&A,201069,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,177247 + 23822
+LUNR048,Operating loss,-13397,USD thousand,Q4-24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR049,Operating loss,-10077,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,
+LUNR050,Operating loss,-28640,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,
+LUNR051,Operating loss,-15419,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,
+LUNR052,Operating loss,-33095,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR053,Operating loss,-39201,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,
+LUNR054,Operating loss,-47136,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,
+LUNR055,Operating loss,-34249,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR056,Operating loss,-57396,USD thousand,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR057,Operating loss,-87231,USD thousand,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR058,Operating loss,-120586,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR059,Adjusted EBITDA,-11239,USD thousand,Q4-24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR060,Adjusted EBITDA,-6610,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR061,Adjusted EBITDA,-25368,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR062,Adjusted EBITDA,-13164,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR063,Adjusted EBITDA,-19077,USD thousand,Q4-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR064,Adjusted EBITDA,2700,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR065,Adjusted EBITDA,-13799,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR066,Adjusted EBITDA,8255,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,Company non-GAAP. Definition changed Q3-26; H1-26 recast to about -11.2M
+LUNR067,Adjusted EBITDA,-54506,USD thousand,FY23,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR068,Adjusted EBITDA,-41695,USD thousand,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR069,Adjusted EBITDA,-64243,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR070,Adjusted EBITDA,-2983,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR071,Adjusted EBITDA TTM,-22060,USD thousand,TTM Q3-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,9M-26 -2983 plus Q4-25 -19077
+LUNR072,Revenue - commercial,10078,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR073,Revenue - commercial,2106,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR074,Revenue - commercial,6525,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR075,Revenue - commercial,61089,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR076,Revenue - commercial,66279,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR077,Revenue - commercial,96725,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR078,Revenue - civil,52091,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR079,Revenue - civil,46509,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR080,Revenue - civil,41539,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR081,Revenue - civil,71673,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR082,Revenue - civil,76281,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR083,Revenue - civil,103082,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR084,Revenue - national security,355,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR085,Revenue - national security,1698,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR086,Revenue - national security,2923,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR087,Revenue - national security,50868,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR088,Revenue - national security,60852,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR089,Revenue - national security,69449,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,Q1-26 as first reported; H1 split slightly recast later
+LUNR090,Revenue - commercial,18709,USD thousand,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR091,Revenue - commercial,227193,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR092,Revenue - civil,140139,USD thousand,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR093,Revenue - civil,247936,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR094,Revenue - national security,4976,USD thousand,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR095,Revenue - national security,181169,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR096,Revenue - fixed price,38183,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR097,Revenue - fixed price,27534,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR098,Revenue - fixed price,30275,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR099,Revenue - fixed price,162087,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR100,Revenue - fixed price,180018,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR101,Revenue - fixed price,234159,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR102,Revenue - cost reimbursable,22597,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR103,Revenue - cost reimbursable,21090,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR104,Revenue - cost reimbursable,19190,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR105,Revenue - cost reimbursable,19304,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR106,Revenue - cost reimbursable,21194,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR107,Revenue - cost reimbursable,32879,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR108,Revenue - time and materials,1744,USD thousand,Q1-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR109,Revenue - time and materials,1689,USD thousand,Q2-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR110,Revenue - time and materials,1522,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR111,Revenue - time and materials,2239,USD thousand,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/R11.htm,
+LUNR112,Revenue - time and materials,2200,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R11.htm,
+LUNR113,Revenue - time and materials,2218,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR114,Revenue - fixed price,74681,USD thousand,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR115,Revenue - fixed price,120308,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR116,Revenue - cost reimbursable,146516,USD thousand,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR117,Revenue - cost reimbursable,80102,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR118,Revenue - time and materials,6803,USD thousand,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR119,Revenue - time and materials,6722,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R55.htm,
+LUNR120,Lanteris product revenue - commercial satellites,92.9,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,10-Q MD&A read through secondary digest
+LUNR121,Lanteris product cost - commercial satellites,74.6,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR122,Lanteris gross margin - commercial satellites,19.7,%,Q3-26,inference,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,excl. D&A
+LUNR123,Lanteris product revenue - commercial satellites,220.6,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR124,Lanteris product revenue - national security,67.6,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,10-Q MD&A read through secondary digest
+LUNR125,Lanteris product cost - national security,53.8,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR126,Lanteris gross margin - national security,20.4,%,Q3-26,inference,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,excl. D&A
+LUNR127,Lanteris product revenue - national security,172.9,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR128,Lanteris product revenue - civil,54.5,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,10-Q MD&A read through secondary digest
+LUNR129,Lanteris product cost - civil,24.2,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR130,Lanteris gross margin - civil,55.6,%,Q3-26,inference,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,excl. D&A
+LUNR131,Lanteris product revenue - civil,130.0,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR132,Lanteris gross margin total,29.1,%,Q3-26,inference,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,"215.1M revenue, 152.6M cost"
+LUNR133,Legacy (non-Lanteris) gross profit,6.8,USD million,Q3-26,inference,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,69.3M total less 62.5M Lanteris; 12.5% margin on 54.2M
+LUNR134,Lanteris operating income contribution,0.2,USD million,Q1-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026035236/lunr-20260331.htm,
+LUNR135,Lanteris operating income contribution,24.5,USD million,Q2-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,9M less Q1 and Q3
+LUNR136,Lanteris operating income contribution,23.2,USD million,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR137,Lanteris operating income contribution,47.9,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR138,KinetX revenue,1.4,USD million,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR139,KinetX revenue,4.4,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR140,Goonhilly revenue since close,2.5,USD million,Aug 3-Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR141,Organic revenue (ex Lanteris KinetX Goonhilly),50.3,USD million,Q3-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,vs 52.4M Q3-25: -4%
+LUNR142,Organic revenue (ex Lanteris KinetX Goonhilly),131.9,USD million,9M-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,vs 165.3M: -20%
+LUNR143,Pro forma revenue,198413,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR144,Pro forma revenue,620002,USD thousand,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR145,Pro forma revenue,675362,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,+8.9% yoy
+LUNR146,Pro forma revenue,811059,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex992.htm,
+LUNR147,Pro forma operating loss,-191369,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex992.htm,
+LUNR148,Pro forma net loss,-189905,USD thousand,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex992.htm,
+LUNR149,Contracted backlog,268.6,USD million,Dec 31 2023,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR150,Contracted backlog,328.345,USD million,Dec 31 2024,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR151,Contracted backlog,272.3,USD million,Mar 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000040/lunr-20250331xexx991.htm,
+LUNR152,Contracted backlog,256.9,USD million,Jun 30 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000051/lunr-20250630xexx991.htm,
+LUNR153,Contracted backlog,235.9,USD million,Sep 30 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR154,Contracted backlog,213.07,USD million,Dec 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR155,Contracted backlog,1055.4,USD million,Mar 31 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026034807/lunr-20260331xexx991.htm,
+LUNR156,Contracted backlog,1762.0,USD million,Jun 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,
+LUNR157,Contracted backlog,1866.758,USD million,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR158,Backlog bridge - acquired with Lanteris,612.8,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR159,Backlog bridge - acquired with Goonhilly,31.7,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR160,Backlog bridge - new awards,1770.0,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR161,Backlog bridge - revenue recognised,-662.2,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR162,Backlog bridge - adjustments (PPE and IM-4 rideshare descoping),-94.7,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR163,Book-to-bill,2.67,x,9M-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,1770.0/662.2
+LUNR164,Remaining performance obligation (fixed price),1004.3,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,R12 states $1.0 billion; gap to backlog 862.5M
+LUNR165,Backlog not in RPO - three-satellite GEO programme,586.8,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,secondary digest
+LUNR166,Backlog not in RPO - cost-type funded value,226.8,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR167,Backlog not in RPO - constrained revenue,48.9,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR168,"Backlog conversion in Q4-26, low",13,%,as of Sep 30 2026,guidance,https://singjupost.com/?p=65204,
+LUNR169,"Backlog conversion in Q4-26, high",15,%,as of Sep 30 2026,guidance,https://singjupost.com/?p=65204,
+LUNR170,"Backlog conversion in 2027, low",40,%,as of Sep 30 2026,guidance,https://singjupost.com/?p=65204,
+LUNR171,"Backlog conversion in 2027, high",45,%,as of Sep 30 2026,guidance,https://singjupost.com/?p=65204,
+LUNR172,"2027 revenue already in backlog, low",746.7,USD million,2027,inference,https://singjupost.com/?p=65204,40% x 1866.8
+LUNR173,"2027 revenue already in backlog, high",840.0,USD million,2027,inference,https://singjupost.com/?p=65204,45% x 1866.8
+LUNR174,IM-3 estimated fixed-price revenue excl. constrained,91.3,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR175,IM-3 constrained revenue,9.7,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR176,IM-3 percent complete,94,%,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR177,IM-3 additional contract losses,9.1,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR178,IM-4 estimated fixed-price revenue excl. constrained,124.5,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR179,IM-4 constrained revenue,16.2,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR180,IM-4 percent complete,53,%,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR181,IM-4 additional contract losses,17.6,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR182,IM-5 base-period fixed price,68.6,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,"awarded Jun 2026, ends Aug 2027"
+LUNR183,IM-5 unexercised option,79.7,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,not in backlog
+LUNR184,IM-6 estimated fixed-price revenue excl. constrained,160.1,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,"awarded Mar 2026, ends May 2031"
+LUNR185,IM-6 constrained revenue,18.3,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR186,IM-5 revenue,12.9,USD million,Q3-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR187,Net losses on customer contracts,4.1,USD million,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR188,Net losses on customer contracts,26.6,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR189,Net losses on customer contracts,23.9,USD million,9M-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR190,Net losses on customer contracts,22.6,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R12.htm,
+LUNR191,Net losses on customer contracts,28.1,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R12.htm,
+LUNR192,"Contract loss provision, current",11847,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR193,"Contract loss provision, long-term",694,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR194,CLPS revenue change yoy,-12.3,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR195,LTV revenue change yoy,-12.8,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR196,NSN revenue change yoy,-8.9,USD million,9M-26,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR197,OMES III revenue change yoy,-71.9,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,OSAM cancelled
+LUNR198,NSN services IDIQ ceiling,4820,USD million,2024-2034,reported,https://www.nasa.gov/news-release/nasa-selects-lunar-relay-contractor-for-near-space-network-services,"ceiling, not a commitment; base ordering ends Sep 30 2029"
+LUNR199,"CLPS 2 IDIQ ceiling, base",10000,USD million,"Nov 2026, 10 years",reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,eight vendors; no money obligated
+LUNR200,CLPS 2 option,5000,USD million,5 years,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR201,"FY26 revenue guidance, low",920,USD million,FY26,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR202,"FY26 revenue guidance, high",950,USD million,FY26,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR203,"FY26 revenue guidance, initial (Mar-Aug 2026), low",900,USD million,FY26,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR204,"FY26 revenue guidance, initial (Mar-Aug 2026), high",1000,USD million,FY26,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm,
+LUNR205,"Implied Q4-26 revenue, low",257.8,USD million,Q4-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR206,"Implied Q4-26 revenue, high",287.8,USD million,Q4-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR207,Minimum Q4-26 adjusted EBITDA for positive FY26,2.983,USD million,Q4-26,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR208,"FY25 revenue guidance, low",250,USD million,given Mar 2025,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,actual 210.1M: missed
+LUNR209,"FY25 revenue guidance, high",300,USD million,given Mar 2025,guidance,https://www.sec.gov/Archives/edgar/data/1844452/000184445225000016/lunr-20241231xexx991earnin.htm,
+LUNR210,Consensus revenue (stockanalysis),934.08,USD million,FY26,consensus,https://stockanalysis.com/stocks/lunr/forecast/,"10-11 analysts, updated Dec 22 2026"
+LUNR211,Consensus EPS (stockanalysis),-0.34,USD/share,FY26,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR212,Consensus revenue (stockanalysis),1160,USD million,FY27,consensus,https://stockanalysis.com/stocks/lunr/forecast/,"10-11 analysts, updated Dec 22 2026"
+LUNR213,Consensus EPS (stockanalysis),-0.18,USD/share,FY27,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR214,Price target average,24.09,USD/share,Dec 22 2026,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR215,Price target low,11,USD/share,Dec 22 2026,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR216,Price target median,25,USD/share,Dec 22 2026,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR217,Price target high,38,USD/share,Dec 22 2026,consensus,https://stockanalysis.com/stocks/lunr/forecast/,
+LUNR218,Consensus revenue (FMP),933.7,USD million,FY26,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,8 analysts
+LUNR219,Consensus EBITDA (FMP),-36.0,USD million,FY26,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,8 analysts; FMP EBITDA is formula-like and not company-adjusted
+LUNR220,Consensus revenue (FMP),1147.2,USD million,FY27,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,8 analysts
+LUNR221,Consensus EBITDA (FMP),23.7,USD million,FY27,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,8 analysts; FMP EBITDA is formula-like and not company-adjusted
+LUNR222,Consensus revenue (FMP),1380.0,USD million,FY28,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,5 analysts
+LUNR223,Consensus EBITDA (FMP),96.2,USD million,FY28,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,5 analysts; FMP EBITDA is formula-like and not company-adjusted
+LUNR224,Consensus revenue (FMP),1722.4,USD million,FY29,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,WEAK: under 4 analysts
+LUNR225,Consensus EBITDA (FMP),164.6,USD million,FY29,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,WEAK: under 4 analysts; FMP EBITDA is formula-like and not company-adjusted
+LUNR226,Consensus revenue (FMP),2118.7,USD million,FY30,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,WEAK: under 4 analysts
+LUNR227,Consensus EBITDA (FMP),267.2,USD million,FY30,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=LUNR&period=annual,WEAK: under 4 analysts; FMP EBITDA is formula-like and not company-adjusted
+LUNR228,Class A shares,177394607,shares,Nov 5 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm,
+LUNR229,Class C shares (paired with OpCo units),55037064,shares,Nov 5 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm,
+LUNR230,Economic basic shares (A + C),232431671,shares,Nov 5 2026,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm,"OpCo units exchange 1:1; use this, not Class A alone"
+LUNR231,Noncontrolling interest in OpCo,23.7,%,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,32.6% at Dec 31 2025
+LUNR232,Redeemable NCI,783728,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,at redemption value; do not add on top of economic shares
+LUNR233,Options outstanding,546720,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm,
+LUNR234,Options average strike,4.17,USD/share,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm,
+LUNR235,Unvested RSUs and restricted shares,4614178,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm,incl. 1518163 Lanteris restricted shares that may already be in issued Class A
+LUNR236,Vested unissued RSUs,267439,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm,
+LUNR237,Conversion Series A warrants,4150780,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R21.htm,
+LUNR238,Conversion Series A warrant strike,2.57,USD/share,exp Jan 29 2029,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526254159/d145327d424b5.htm,
+LUNR239,Preferred Investor Warrants,706522,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R21.htm,
+LUNR240,Preferred Investor Warrant strike,11.5,USD/share,exp Feb 13 2028,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R21.htm,
+LUNR241,Warrant liability fair value,51428,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R24.htm,
+LUNR242,Series A preferred carrying value,7120,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR243,Series A preferred as-converted shares,2338300,shares,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R92.htm,
+LUNR244,Series A preferred conversion price,3.0,USD/share,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR245,Series A preferred dividend,10,%,cumulative,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R18.htm,
+LUNR246,Convertible notes principal,345,USD million,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR247,Convertible notes coupon,2.5,%,due Oct 1 2030,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR248,Convertible notes conversion price,13.1125,USD/share,,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR249,Convertible notes underlying shares,26310770,shares,,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR250,Capped call cap price,20.98,USD/share,,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR251,Capped call cost,36.8,USD million,Aug 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR252,Convertible notes fair value,508.2,USD million,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR253,"Diluted economic shares at $10.11 (treasury method, notes unconverted)",243068442,shares,Dec 23 2026,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R22.htm,"options and Series A warrants net, RSU/RSS gross, preferred as converted"
+LUNR254,"Diluted shares if notes convert (above $13.11, before capped call)",269379212,shares,,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,TSM at $10.11 for the rest
+LUNR255,Share price,10.11,USD/share,Dec 23 2026,reported,https://stockanalysis.com/api/symbol/s/LUNR/history?range=5Y&period=Daily,
+LUNR256,Market cap on economic basic shares,2349.9,USD million,Dec 23 2026,inference,https://stockanalysis.com/api/symbol/s/LUNR/history?range=5Y&period=Daily,
+LUNR257,52-week high (intraday),46.75,USD/share,May 28 2026,reported,https://stockanalysis.com/api/symbol/s/LUNR/history?range=5Y&period=Daily,
+LUNR258,52-week low (intraday),8.005,USD/share,Nov 25 2026,reported,https://stockanalysis.com/api/symbol/s/LUNR/history?range=5Y&period=Daily,
+LUNR259,Cash and equivalents,463810,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR260,Restricted cash,13171,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR261,Securitisation liabilities,44332,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,
+LUNR262,"Pension and post-retirement liability, non-current",43049,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR263,Lease liabilities,172716,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R17.htm,
+LUNR264,"Orbital receivables, non-current",208246,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR265,ATM programme size,500,USD million,Jun 2 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR266,ATM shares sold,14094950,shares,Q2-Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR267,ATM net proceeds,331.8,USD million,Q2-Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR268,ATM gross proceeds,337,USD million,through Q3-26,reported,https://singjupost.com/?p=65204,VWAP 23.90
+LUNR269,ATM capacity left,163,USD million,Sep 30 2026,inference,https://singjupost.com/?p=65204,
+LUNR270,PIPE shares,11574069,shares,Feb 27 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR271,PIPE price,15.12,USD/share,Feb 27 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR272,PIPE gross proceeds,175.0,USD million,Feb 27 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R20.htm,
+LUNR273,Revolver size,40,USD million,matures Apr 30 2027,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R18.htm,borrowing halted since Jan 12 2026
+LUNR274,ING orbital receivables facility,250,USD million,through Dec 1 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,renewal MISSING
+LUNR275,Lanteris headline price,800,USD million,Nov 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312525263400/d17822d8k.htm,450 cash + 350 stock
+LUNR276,Lanteris total consideration,853.3,USD million,Jan 13 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR277,Lanteris cash paid to seller,405.6,USD million,Jan 13 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR278,Lanteris transaction bonuses paid,43.7,USD million,Jan 13 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR279,Lanteris Class A shares issued,22991028,shares,Jan 13 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR280,Lanteris share value for accounting,17.57,USD/share,Jan 13 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR281,Lanteris PPA - net identifiable assets,475.5,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR282,Lanteris PPA - goodwill,377.7,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR283,Lanteris PPA - intangibles,269.0,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR284,Lanteris PPA - customer relationships (15y),110.0,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR285,Lanteris PPA - developed technology (15y),154.0,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR286,Lanteris PPA - PP&E,165.8,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR287,Lanteris PPA - contract liabilities,161.7,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR288,Lanteris PPA - pension liability,54.8,USD million,as adjusted Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR289,Lanteris standalone revenue,722,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR290,Lanteris standalone revenue,601,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR291,Lanteris standalone gross profit excl. D&A,114,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR292,Lanteris standalone gross profit excl. D&A,122,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR293,Lanteris standalone SG&A,59,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR294,Lanteris standalone SG&A,55,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR295,Lanteris standalone D&A,38,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR296,Lanteris standalone D&A,34,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR297,Lanteris standalone operating income,14,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR298,Lanteris standalone operating income,-2,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,35M impairment in FY25
+LUNR299,Lanteris standalone operating cash flow,87,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR300,Lanteris standalone operating cash flow,-29,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR301,Lanteris standalone capex,32,USD million,FY24,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR302,Lanteris standalone capex,14,USD million,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,
+LUNR303,Lanteris standalone EBITDA before impairment,67,USD million,FY25,inference,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,-2 + 34 + 35
+LUNR304,Price / Lanteris FY25 revenue,1.42,x,,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,853.3/601
+LUNR305,KinetX consideration,31.3,USD million,Oct 1 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,
+LUNR306,KinetX shares issued,1104178,shares,Oct 1 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,plus 329827 escrow
+LUNR307,KinetX goodwill,18.8,USD million,Oct 1 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,
+LUNR308,Goonhilly consideration,32.2,USD million,Aug 3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR309,Goonhilly cash,20.4,USD million,Aug 3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,plus 8.9M loan repaid
+LUNR310,Goonhilly shares issued,960649,shares,Aug 3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR311,Goonhilly goodwill,10.2,USD million,Aug 3 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R11.htm,
+LUNR312,Goonhilly annual revenue,14,USD million,approx.,reported,https://www.fool.com/earnings/call-transcripts/2026/06/02/lunr-q1-2026-earnings-transcript/,
+LUNR313,D&A,815,USD thousand,Q3-25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828025052039/R4.htm,
+LUNR314,D&A,14927,USD thousand,Q2-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,
+LUNR315,D&A,13180,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR316,D&A,41155,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,"depreciation 23.1M, amortisation 18.1M"
+LUNR317,R&D,7458,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR318,R&D,20776,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR319,G&A excl. D&A and R&D,82913,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR320,G&A excl. D&A and R&D,193930,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR321,Share-based compensation,8798,USD thousand,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR322,Share-based compensation,8609,USD thousand,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR323,Share-based compensation,8842,USD thousand,Q1-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,held in G&A
+LUNR324,Share-based compensation,10491,USD thousand,Q2-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,held in G&A
+LUNR325,Share-based compensation,10610,USD thousand,Q3-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,held in G&A
+LUNR326,Transaction and integration costs,37.5,USD million,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR327,Transaction and integration costs,9.6,USD million,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR328,Non-recurring legal expense,10.3,USD million,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR329,Credit loss reserve (Hughes),9.5,USD million,Q3-26,reported,https://singjupost.com/?p=65204,not added back
+LUNR330,Net favourable one-time programme adjustments,19,USD million,Q3-26,reported,https://singjupost.com/?p=65204,in gross profit; not removed from adjusted EBITDA
+LUNR331,Gross margin excluding favourable adjustments,18.7,%,Q3-26,inference,https://singjupost.com/?p=65204,(69.3-19)/269.3
+LUNR332,Adjusted EBITDA excl. 19M favourable and 9.5M reserve,-1.2,USD million,Q3-26,inference,https://singjupost.com/?p=65204,
+LUNR333,Scheduled intangible amortisation,6.14,USD million,Q4-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R16.htm,
+LUNR334,Scheduled intangible amortisation,19.56,USD million,FY27,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R16.htm,
+LUNR335,Scheduled intangible amortisation,19.56,USD million,FY28,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R16.htm,
+LUNR336,Scheduled intangible amortisation,19.56,USD million,FY29,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R16.htm,
+LUNR337,Scheduled intangible amortisation,19.56,USD million,FY30,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R16.htm,
+LUNR338,Federal NOL,73.9,USD million,Dec 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R17.htm,no expiry; excludes Lanteris
+LUNR339,Valuation allowance,353.9,USD million,Dec 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R17.htm,
+LUNR340,Lanteris federal NOL (pre-deal entity),269,USD million,Dec 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,transfer to LUNR not confirmed
+LUNR341,Lanteris state NOL (pre-deal entity),132,USD million,Dec 31 2025,reported,https://www.sec.gov/Archives/edgar/data/1844452/000119312526137898/d132144dex991.htm,expires from 2045
+LUNR342,Operating cash flow,-54768,USD thousand,Q1-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,Q2 = 6M less Q1 from XBRL; Q2 release showed -59802
+LUNR343,Operating cash flow,-57110,USD thousand,Q2-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,Q2 = 6M less Q1 from XBRL; Q2 release showed -59802
+LUNR344,Operating cash flow,66172,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,Q2 = 6M less Q1 from XBRL; Q2 release showed -59802
+LUNR345,Capex,9876,USD thousand,Q1-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR346,Capex,24065,USD thousand,Q2-26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR347,Capex,32700,USD thousand,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR348,Operating cash flow,-14318,USD thousand,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR349,Capex,41634,USD thousand,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001844452.json,
+LUNR350,Free cash flow,-112347,USD thousand,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm,
+LUNR351,"Capex per quarter, floor",31,USD million,Q4-26 and Q1-27,guidance,https://singjupost.com/?p=65204,"""at or slightly above"" current 31-33M"
+LUNR352,"Contract liabilities, current",293506,USD thousand,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR353,Non-cancelable purchase commitments,41.5,USD million,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R26.htm,
+LUNR354,Customer 1 share of revenue,36,%,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR355,Customer 1 share of revenue,36,%,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR356,Customer 2 share of revenue,25,%,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR357,Customer 2 share of revenue,26,%,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR358,Customer 3 share of revenue,15,%,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR359,Customer 3 share of revenue,10,%,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R10.htm,
+LUNR360,NASA share of revenue,78,%,FY25,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/R10.htm,one major customer; 90% in FY24
+LUNR361,Foreign revenue share,0.9,%,Q3-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR362,Foreign revenue share,0.6,%,9M-26,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R12.htm,
+LUNR363,NASA FY26 enacted budget,24.4,USD billion,FY26,reported,https://www.everycrsreport.com/files/2026-12-03_R49530_6770d0f400cc4909f8d3286aeebacdd5b82f3e3d.html,
+LUNR364,NASA FY27 request,18.8,USD billion,FY27,reported,https://www.everycrsreport.com/files/2026-12-03_R49530_6770d0f400cc4909f8d3286aeebacdd5b82f3e3d.html,
+LUNR365,"Insider sales - Advent, shares",11495514,shares,Dec 24 2025-Dec 23 2026,reported,https://www.sec.gov/Archives/edgar/data/1034196/000114036126030049/xslF345X06/form4.xml,
+LUNR366,"Insider sales - Advent, value",147.6,USD million,Dec 24 2025-Dec 23 2026,reported,https://www.sec.gov/Archives/edgar/data/1034196/000114036126030049/xslF345X06/form4.xml,average 12.84
+LUNR367,"Insider sales - Ghaffarian, shares",1941121,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR368,"Insider sales - Ghaffarian, value",43.8,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 22.54
+LUNR369,"Insider sales - Altemus, shares",1100554,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR370,"Insider sales - Altemus, value",20.8,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 18.88
+LUNR371,"Insider sales - Crain, shares",681673,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR372,"Insider sales - Crain, value",12.7,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 18.6
+LUNR373,"Insider sales - McGrath, shares",50095,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR374,"Insider sales - McGrath, value",1.03,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 20.46
+LUNR375,"Insider sales - Liquori, shares",32204,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR376,"Insider sales - Liquori, value",0.69,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 21.38
+LUNR377,"Insider sales - Jones, shares",21690,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR378,"Insider sales - Jones, value",0.41,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 18.83
+LUNR379,"Insider sales - Vontur, shares",9706,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR380,"Insider sales - Vontur, value",0.15,USD million,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,average 15.51
+LUNR381,Insider open-market purchases,0,shares,Dec 24 2025-Dec 23 2026,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=LUNR,
+LUNR382,Advent shares remaining,11495514,shares,Jul 28 2026,reported,https://www.sec.gov/Archives/edgar/data/1034196/000114036126030049/xslF345X06/form4.xml,lock-up on second half ends about Jan 13 2027
+LUNR383,Short interest,36.13,million shares,Dec 2026,reported,https://stockanalysis.com/stocks/lunr/statistics/,
+LUNR384,Short interest share of float,26.62,%,Dec 2026,reported,https://stockanalysis.com/stocks/lunr/statistics/,
+LUNR385,Legal accruals,13.1,USD million,Sep 30 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/R26.htm,2.1M at Dec 31 2025
+LUNR386,Typical 130 kg CLPS task order,150,USD million,Nov 2026,reported,https://singjupost.com/?p=65204,
+LUNR387,"Three-satellite GEO contract, floor",600,USD million,Aug 2026,reported,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,over about 30 months; customer undisclosed
+LUNR388,"Revenue per GEO satellite, floor",200,USD million,,inference,https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm,600/3
+LUNR389,Peer Q3-26 revenue - Rocket Lab,267.8,USD million,Q3-26,reported,https://247wallst.com/investing/2026/11/13/intuitive-machines-falls-7-despite-record-quarter-as-space-stocks-slide-ast-spacemobile-sinks-9-rocket-lab-drops-5/,
+LUNR390,Peer backlog - Rocket Lab,3570,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
+LUNR391,Peer backlog - Firefly,1700,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,approx.
+LUNR392,Peer backlog - Redwire,620,USD million,Sep 30 2026,reported,https://sec-api.io/insights/intuitive-machines-lunr-q3-2026-earnings-revenue-269-3m-backlog-1-87bn-free-cash-flow-33-5m-sec-filing-analysis,
