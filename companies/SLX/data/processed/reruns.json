@@ -1,0 +1,301 @@
+{
+ "tests": {
+  "now": [
+   "Model as it stands",
+   [
+    0.01,
+    0.0641,
+    3.9767,
+    0.8277
+   ]
+  ],
+  "fail": [
+   "The test fails for certain",
+   [
+    0.01,
+    0.1772,
+    0.5955,
+    0.2024
+   ]
+  ],
+  "mg1": [
+   "Management's plan works for certain, first plant only",
+   [
+    2.5901,
+    2.5869,
+    2.8145,
+    2.6335
+   ]
+  ],
+  "mg3": [
+   "Management's plan works for certain, plus all 6M SWU",
+   [
+    6.4745,
+    6.366,
+    6.5016,
+    6.4311
+   ]
+  ],
+  "works": [
+   "My inputs, but the first plant is certain to be funded and work",
+   [
+    0.01,
+    0.2888,
+    5.2808,
+    1.1896
+   ]
+  ],
+  "fund": [
+   "Funding chance 20 points higher in every case",
+   [
+    0.01,
+    0.0224,
+    4.5103,
+    0.9156
+   ]
+  ],
+  "u60": [
+   "Uranium spot US$60 in every case",
+   [
+    0.01,
+    0.01,
+    1.7627,
+    0.3605
+   ]
+  ],
+  "u80": [
+   "Uranium spot US$80",
+   [
+    0.01,
+    0.01,
+    2.4931,
+    0.5066
+   ]
+  ],
+  "u100": [
+   "Uranium spot US$100",
+   [
+    0.01,
+    0.0641,
+    3.156,
+    0.6635
+   ]
+  ],
+  "u120": [
+   "Uranium spot US$120",
+   [
+    0.01,
+    0.24,
+    3.7094,
+    0.8534
+   ]
+  ],
+  "mkt": [
+   "Cameco pays the full spot price",
+   [
+    0.01,
+    0.1236,
+    4.4879,
+    0.9567
+   ]
+  ],
+  "leg0": [
+   "Cameco pays only what its 2030 table shows",
+   [
+    0.01,
+    0.01,
+    3.2063,
+    0.6493
+   ]
+  ],
+  "c20": [
+   "Running cost US$20 a pound: true if the US$30 includes building the plant, or if conversion earns today's full price",
+   [
+    0.01,
+    0.2843,
+    4.4228,
+    1.016
+   ]
+  ],
+  "c30": [
+   "Running cost US$30 a pound",
+   [
+    0.01,
+    0.1159,
+    3.9271,
+    0.8411
+   ]
+  ],
+  "c40": [
+   "Running cost US$40",
+   [
+    0.01,
+    0.01,
+    3.4259,
+    0.6932
+   ]
+  ],
+  "c50": [
+   "Running cost US$50",
+   [
+    0.01,
+    0.01,
+    2.9116,
+    0.5903
+   ]
+  ],
+  "k13": [
+   "Capital cost US$1.3B",
+   [
+    0.01,
+    0.231,
+    3.9767,
+    0.9028
+   ]
+  ],
+  "k18": [
+   "Capital cost US$1.76B",
+   [
+    0.01,
+    0.0104,
+    3.4762,
+    0.7034
+   ]
+  ],
+  "k23": [
+   "Capital cost US$2.3B",
+   [
+    0.01,
+    0.01,
+    2.8726,
+    0.5825
+   ]
+  ],
+  "late": [
+   "Everything two years later",
+   [
+    0.01,
+    0.0292,
+    3.1551,
+    0.6476
+   ]
+  ],
+  "noswu": [
+   "No enrichment buildings",
+   [
+    0.01,
+    0.0366,
+    2.6365,
+    0.5473
+   ]
+  ],
+  "swu2": [
+   "Enrichment price 20% higher",
+   [
+    0.01,
+    0.1515,
+    4.6569,
+    1.003
+   ]
+  ],
+  "debt50": [
+   "Project debt pays half the cost, not 65% to 70%",
+   [
+    0.01,
+    0.01,
+    3.4737,
+    0.7027
+   ]
+  ],
+  "tax5": [
+   "US tax write-off over 5 years, not 15",
+   [
+    0.01,
+    0.0664,
+    4.0753,
+    0.8484
+   ]
+  ],
+  "roy": [
+   "Silex gives away its 51% before building and keeps the royalty",
+   [
+    0.01,
+    0.23,
+    1.122,
+    0.3314
+   ]
+  ],
+  "sbig": [
+   "Stake sells for US$150M if the test works and no plant is funded",
+   [
+    0.01,
+    0.2245,
+    4.0254,
+    0.9096
+   ]
+  ],
+  "fx60": [
+   "A$1 = US$0.60",
+   [
+    0.01,
+    0.0748,
+    4.3079,
+    0.8987
+   ]
+  ],
+  "fx72": [
+   "A$1 = US$0.72",
+   [
+    0.01,
+    0.0517,
+    3.6141,
+    0.7496
+   ]
+  ],
+  "r9": [
+   "Discount rate 9%",
+   [
+    0.01,
+    0.3521,
+    6.6465,
+    1.4913
+   ]
+  ],
+  "mg1r9": [
+   "Management's plan works for certain, first plant only, discount rate 9%",
+   [
+    4.1031,
+    4.0958,
+    4.3807,
+    4.1553
+   ]
+  ],
+  "mg1u": [
+   "The same plan at 12%, with uranium at US$130 (2026 money), paid in full",
+   [
+    4.6233,
+    4.6201,
+    4.8477,
+    4.6668
+   ]
+  ],
+  "nogo": [
+   "Paducah is dropped now: no more payments, small company",
+   [
+    0.3131,
+    0.3639,
+    0.6256,
+    0.3985
+   ]
+  ],
+  "opt": [
+   "Cameco takes its option for certain",
+   [
+    0.01,
+    0.0641,
+    3.8362,
+    0.7996
+   ]
+  ]
+ }
+}
