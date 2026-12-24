@@ -1,0 +1,531 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 316.2,
+   "fair": 365.6,
+   "start": [
+    327.6,
+    436.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "signed",
+   "label": "Deal A is signed: certain in base and bull, odds 10/50/40, plant built in full",
+   "cases": [
+    34.4,
+    405.7,
+    961.8
+   ],
+   "weighted": 591.0,
+   "fair": 626.7,
+   "start": [
+    552.2,
+    775.7
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "silence",
+   "label": "No order above 20 aircraft by the end of 2027: odds 60/35/5",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 155.7,
+   "fair": 213.1,
+   "start": [
+    184.2,
+    245.6
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "nolarge",
+   "label": "No large deal in any case",
+   "cases": [
+    34.4,
+    170.7,
+    661.1
+   ],
+   "weighted": 221.1,
+   "fair": 275.2,
+   "start": [
+    239.9,
+    319.9
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "odds1",
+   "label": "Bull odds 25%, bear 30%",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 362.6,
+   "fair": 409.6,
+   "start": [
+    368.5,
+    491.8
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "odds2",
+   "label": "Bull odds 15%, bear 40%",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 269.8,
+   "fair": 321.5,
+   "start": [
+    286.3,
+    381.7
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "rate_lo",
+   "label": "Large deals at 12% of the claim, the low end of the record: odds 40/48/12, deals 10% and 3% in the base case",
+   "cases": [
+    34.4,
+    214.8,
+    961.8
+   ],
+   "weighted": 232.3,
+   "fair": 285.8,
+   "start": [
+    252.1,
+    336.2
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "rate_hi",
+   "label": "Large deals at 31% of the claim, the high end: odds 28/42/30, deals 30% and 10% in the base case",
+   "cases": [
+    34.4,
+    290.8,
+    961.8
+   ],
+   "weighted": 420.3,
+   "fair": 464.5,
+   "start": [
+    415.9,
+    561.5
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "aid0",
+   "label": "Aid ends and nothing replaces it, all cases",
+   "cases": [
+    30.9,
+    151.8,
+    774.7
+   ],
+   "weighted": 234.0,
+   "fair": 287.5,
+   "start": [
+    256.2,
+    341.6
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "aid14",
+   "label": "Aid returns to its 2022 to 2024 pace of 14 a year in base and bull",
+   "cases": [
+    34.4,
+    427.6,
+    1109.3
+   ],
+   "weighted": 426.3,
+   "fair": 470.2,
+   "start": [
+    422.9,
+    563.9
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "oth10",
+   "label": "Non-aid orders stay at 10 a year in the base case",
+   "cases": [
+    34.4,
+    154.3,
+    961.8
+   ],
+   "weighted": 273.8,
+   "fair": 325.3,
+   "start": [
+    290.5,
+    387.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "oth26",
+   "label": "Non-aid orders rise to 26 a year in the base case, my first version",
+   "cases": [
+    34.4,
+    326.7,
+    961.8
+   ],
+   "weighted": 351.4,
+   "fair": 399.0,
+   "start": [
+    358.1,
+    477.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "ord+5",
+   "label": "Five more ordinary aircraft a year in the base case",
+   "cases": [
+    34.4,
+    347.0,
+    961.8
+   ],
+   "weighted": 360.5,
+   "fair": 407.7,
+   "start": [
+    366.1,
+    488.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "ord-5",
+   "label": "Five fewer ordinary aircraft a year in the base case",
+   "cases": [
+    34.4,
+    149.9,
+    961.8
+   ],
+   "weighted": 271.9,
+   "fair": 323.5,
+   "start": [
+    289.0,
+    385.3
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "plant",
+   "label": "Management builds the whole plant with no large order, base case",
+   "cases": [
+    34.4,
+    184.4,
+    961.8
+   ],
+   "weighted": 287.3,
+   "fair": 338.2,
+   "start": [
+    303.4,
+    407.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "noplant",
+   "label": "The plant is not built without a large order, base case",
+   "cases": [
+    34.4,
+    313.6,
+    961.8
+   ],
+   "weighted": 345.5,
+   "fair": 393.4,
+   "start": [
+    349.2,
+    465.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "slip",
+   "label": "The four December aircraft slip into 2027 in the base case",
+   "cases": [
+    34.4,
+    248.9,
+    961.8
+   ],
+   "weighted": 316.4,
+   "fair": 365.8,
+   "start": [
+    327.7,
+    436.9
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "price-10",
+   "label": "Price of every new aircraft 10% lower, same parts cost",
+   "cases": [
+    21.9,
+    157.6,
+    709.5
+   ],
+   "weighted": 220.5,
+   "fair": 274.7,
+   "start": [
+    243.6,
+    324.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "mat46",
+   "label": "Materials 46% of ordinary sales in the base case, the average of the clean batches",
+   "cases": [
+    34.4,
+    271.6,
+    961.8
+   ],
+   "weighted": 326.6,
+   "fair": 375.5,
+   "start": [
+    336.7,
+    448.9
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "mat51",
+   "label": "Materials 51% of ordinary sales in base and bull, the latest batch",
+   "cases": [
+    34.4,
+    233.1,
+    885.2
+   ],
+   "weighted": 294.0,
+   "fair": 344.5,
+   "start": [
+    308.0,
+    410.6
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "opex+15",
+   "label": "Fixed cost 15% higher from 2027",
+   "cases": [
+    23.2,
+    215.4,
+    901.9
+   ],
+   "weighted": 285.4,
+   "fair": 336.4,
+   "start": [
+    301.1,
+    401.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "opex-15",
+   "label": "Fixed cost 15% lower from 2027",
+   "cases": [
+    46.1,
+    281.5,
+    1021.7
+   ],
+   "weighted": 347.2,
+   "fair": 395.0,
+   "start": [
+    354.1,
+    472.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    36.3,
+    290.2,
+    1133.5
+   ],
+   "weighted": 370.0,
+   "fair": 429.6,
+   "start": [
+    380.6,
+    507.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "cases": [
+    32.8,
+    218.4,
+    839.0
+   ],
+   "weighted": 277.6,
+   "fair": 318.3,
+   "start": [
+    285.8,
+    383.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "csg",
+   "label": "Buyers pay 6.6x EBITDA in 2031, as for CSG, in base and bull",
+   "cases": [
+    34.4,
+    207.1,
+    802.5
+   ],
+   "weighted": 265.7,
+   "fair": 317.7,
+   "start": [
+    273.6,
+    364.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "czech",
+   "label": "Buyers pay 8x and 9x, my first version",
+   "cases": [
+    34.4,
+    224.2,
+    914.9
+   ],
+   "weighted": 295.9,
+   "fair": 346.3,
+   "start": [
+    305.8,
+    407.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "ctrl",
+   "label": "Buyers pay 13.5x, the middle of the controlled peers, no cuts",
+   "cases": [
+    34.4,
+    291.1,
+    1125.7
+   ],
+   "weighted": 368.2,
+   "fair": 414.9,
+   "start": [
+    367.0,
+    510.8
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "all13",
+   "label": "Buyers pay 22.7x, the middle of all 13 European peers, no cuts",
+   "cases": [
+    34.4,
+    403.0,
+    1556.6
+   ],
+   "weighted": 504.7,
+   "fair": 544.7,
+   "start": [
+    464.3,
+    705.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "halfcash",
+   "label": "Buyers in 2031 count only half of the cash that has piled up",
+   "cases": [
+    32.3,
+    237.3,
+    925.4
+   ],
+   "weighted": 303.2,
+   "fair": 353.2,
+   "start": [
+    317.7,
+    424.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "me0",
+   "label": "No odds on the big idea",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 316.2,
+   "fair": 316.2,
+   "start": [
+    278.8,
+    391.1
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "me15",
+   "label": "Big idea at 15%, as on the first-look page",
+   "cases": [
+    34.4,
+    248.5,
+    961.8
+   ],
+   "weighted": 316.2,
+   "fair": 464.4,
+   "start": [
+    396.0,
+    528.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  }
+ ]
+}

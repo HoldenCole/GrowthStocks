@@ -496,3 +496,31 @@ Its 2026 EBITDA is 23% above the top of guidance. The 11.2% discount rate and th
 [c6]: https://stockanalysis.com/quote/etr/HAG/statistics/
 [c7]: https://stockanalysis.com/stocks/avav/statistics/
 [c8]: https://stockanalysis.com/quote/epa/ALDRV/statistics/
+
+## Added after review, 24 December 2026
+
+Added by the modeler while answering `data/skeptic_raw.md`. The dossier above is unchanged.
+
+- **Large contracts.** The June 2026 letter said "final-stage negotiations are underway regarding several additional significant contracts, which we expect to conclude during the current year". None was found by 24 December 2026.
+- **Cash.** The half-year report, signed 28 August 2026, gives "approximately CZK 275 million in bank accounts and a further CZK 132 million in receivables". The balance sheet for 30 September shows 205.4M. No aircraft was delivered in September. No reason is given.
+- **Leases.** Published repayments for 2025 are 11.4M for six months, 14.9M for nine months and 5.0M for the year. A running total cannot fall, so the "12M after lease payments" above is not reliable, and the derived fourth quarter shows a payment coming in. The lease table in the 2025 report is the better source: 5.6M due in 2026 (935K + 4,700K), 22.6M in all.
+- **Supervisory board.** Jan Sechter resigned as chair on 25 February 2026 and as a member on 28 February. Vladan Sevcik (quality director) became chair. Lenka Holsteinova (legal director) joined on 1 March. Jakub Fojtik (sales director) is the third member. Source: 2025 annual report, note 30 and governance statement.
+- **Wrong citation above.** The 100M for plant machines is in the half-year report of August 2026, not in the May deck.
+- **Fourth quarter of 2025.** Two aircraft delivered, 134.6M of revenue, about half of the year's EBITDA. What was billed is not disclosed.
+- **Peer multiples, StockAnalysis, 24 December 2026** (value to sales, value to EBITDA, shares that trade freely). Pages are `https://stockanalysis.com/quote/<exchange>/<ticker>/statistics/`.
+
+| Company | EV / sales | EV / EBITDA | Free float |
+|---|---|---|---|
+| CSG | 1.70 | 6.56 | 15% |
+| Colt CZ | 2.45 | 11.07 | 24% |
+| Dassault Aviation | 2.11 | 13.51 | 22% |
+| Theon | 6.77 | 25.60 | 30% |
+| Kongsberg | 9.03 | 39.66 | 46% |
+| Avon Technologies | 2.99 | 17.73 | 82% |
+| RENK | 3.02 | 18.41 | 77% |
+| Chemring | 3.45 | 20.02 | 81% |
+| Invisio | 4.66 | 22.66 | 99% |
+| MilDef | 4.95 | 24.30 | 89% |
+| Exail | 3.94 | 31.71 | 58% |
+| Exosens | 7.31 | 33.63 | 64% |
+| Bittium | 9.83 | 43.36 | 52% |
