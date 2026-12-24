@@ -8,7 +8,7 @@
  "ttm": 25.172,
  "verdict": "AVOID at this price. See the BuyZone tab. The market pays for about three times the Casgevy sales in my base case, or for an odds-defying pipeline.",
  "checks_pass": true,
- "checks_n": 146,
+ "checks_n": 147,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -13043,11 +13043,29 @@
    23.3110372143809,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   32.9942319887698,
+   null,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   52.4275707334803,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
    17.4832779107856,
    20.4866723976438,
    23.3110372143809,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    13.7897569212814,
@@ -13070,26 +13088,26 @@
   "today": [
    39.97,
    90.0395745129509,
-   -0.0288855113551028,
-   -0.00347437982634091
+   -0.0374768746238915,
+   null
   ],
   "at_hi": [
    23.3110372143809,
    24.5360642817503,
-   0.0816953027339022,
-   0.11
+   0.0716371788769619,
+   null
   ],
   "at_mid": [
    20.4866723976438,
    13.4305823828723,
-   0.11,
-   0.139045345658765
+   0.0995586589881234,
+   null
   ],
   "at_more": [
    15.3650042982329,
    -6.70796063855685,
-   0.175738463564182,
-   0.206503986157449
+   0.164395607996489,
+   null
   ]
  },
  "zone_note": "CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs."

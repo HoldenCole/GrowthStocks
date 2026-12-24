@@ -1,6 +1,6 @@
 # Fervo Energy (FRVO): real power from hot rock, at a price that needs far cheaper wells
 
-> **Verdict: AVOID at $17.64.** Start buying at **$6.90 to $9.20** and buy more at **$5.10 to $6.90**, counting my 5% odds that drilled heat becomes the next big power source. Confidence: medium that the stock is above fair value, low on the exact value, because no outsider has seen how fast the Utah rock cools. Prices as of 23 December 2026.
+> **Verdict: AVOID at $17.64.** Start buying at **$6.60 to $8.80** and buy more at **$5.10 to $6.60**, counting my 5% odds that drilled heat becomes the next big power source. Confidence: medium that the stock is above fair value, low on the exact value, because no outsider has seen how fast the Utah rock cools. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $17.64 | -6% |
-| Start buying | $6.90 to $9.20 | 7% at the top, 10% in the middle |
-| Buy more | $5.10 to $6.90 | 17% in the middle |
+| Today | $17.64 | -7% |
+| Start buying | $6.60 to $8.80 | 7% at the top, 9% in the middle |
+| Buy more | $5.10 to $6.60 | 15% in the middle |
 
 The range uses year-5 EBITDA multiples 25% below and 50% above mine, the same rule as for the other companies. Last year's sales were $0.4M, so a sales multiple would mean nothing.
 

@@ -44,3 +44,5 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Not verified.** Medicare's final 2027 list was not posted on 24 December 2026. The quarterly report does not mention the founder's pledged shares, so the April proxy is the only source, and it gives no loan size. The data theft claim has no company confirmation. Call comments come from third-party transcripts.
 
 **Strongest argument against my verdict, which I accept as unresolved:** growth is rising, the high tissue price is backed by what private insurers really paid, and the stock has halved on news that may prove small. If cases grow 3.5 points a year faster than I assume to 2031, today's price is already inside the start range. The opposite is just as easy: 2.5 points slower and the verdict is Avoid. The signal is a close call, not a firm one.
+
+**Later change, 24 December.** The shared range formula was corrected: the 7% test now uses my own 2031 share price forecast. Start buying moved from $11.24-14.98 to $11.45-15.36 and buy more from $8.59-11.24 to $8.59-11.45. Both return figures now use that forecast, so objection 12 is settled at the source.

@@ -721,22 +721,26 @@ class Model:
             line('w', 'Weighted value (bear, base, bull)', ['='+'+'.join(f"{S(n,'prob')}*{L(2+i)}{Z['v'+n]}" for n in CASES) for i in range(3)], 'px', 'The middle column ties to Valuation')
         F = getattr(m, 'fr', None) or {}; me, pv = (f"Frontier!$B${F['me']}", f"Frontier!$B${F['pv']}") if 'me' in F else ('0', '0')
         line('fv', 'Fair value, counting my odds of the big idea', [f"={me}*{pv}+(1-{me})*{L(2+i)}{Z['w']}" for i in range(3)], 'px', f"My odds and the big idea's value are on Frontier" if 'me' in F else 'No big-idea case for this company', bold=True)
+        big = f"{pv}*(1+{S('Base','wacc')})^" ; V5, V10 = V['p5'], V['p10']; line('yrs', 'Years from the price date to the year-5 price', [None, f"={A('Base','y5')}"], 'n2')
+        p5 = lambda i: '('+'+'.join(f"{S(n,'prob')}*{L(2+i)}{Z['p'+n]}" for n in CASES)+')' if not alt else f"Valuation!E{V5}"
+        line('px5', f'My share price forecast in {m.fyl[5]}, counting the big idea', [f"={me}*{big}C{Z['yrs']}+(1-{me})*{p5(i)}" if i == 1 or (i == 2 and not alt) else None for i in range(3)], 'px', 'Odds times the year-5 price in each case. The big idea counts at what it would be worth that year', bold=True)
+        line('px10', f'My share price forecast in {m.fyl[10]}, counting the big idea', [None, f"={me}*{big}(C{Z['yrs']}+5)+(1-{me})*Valuation!E{V10}"], 'px', 'Same, ten years out')
         r += 1; r += 1; m.sec(ws, r, 'The two prices', 5); r += 1; m.head(ws, r, ['', 'From', 'Middle', 'To', 'What to do'])
         v, mos = Z['fv'], g['mos']
-        line('start', 'START BUYING', [f'=MIN(B{v},D{r+1}*(1-{mos}))', f'=C{v}', f"=MIN(D{v},C{v}*((1+{S('Base','wacc')})/(1+{g['zr']}))^5)"], 'px', 'A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower', bold=True)
+        line('start', 'START BUYING', [f'=MIN(B{v},D{r+1}*(1-{mos}))', f'=MIN(C{v},D{r+1})', f"=MIN(D{v},C{Z['px5']}/(1+{g['zr']})^C{Z['yrs']})"], 'px', 'A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower', bold=True)
         line('more', 'BUY MORE', [f'=B{v}*(1-{mos})', f'=C{v}*(1-{mos})', f"=B{Z['start']}"], 'px', 'Add. Below this range, check first whether something broke', bold=True); st, mo = Z['start'], Z['more']
         pr = g['price']; line('signal', 'Signal at the current price', [f'=IF({pr}>D{st},"Too dear",IF({pr}>B{st},"Start buying","Buy more"))'], None, '', True); line('gap', 'Fall needed to reach the top of the start range', [f'=MIN(0,D{st}/{pr}-1)'], 'p')
         r += 2; m.sec(ws, r, 'What you pay and what you can expect', 5); r += 1; m.head(ws, r, ['At a price of', 'Price', 'EV / trailing sales', 'Return a year, my multiples', 'Return a year, high multiples'])
-        K, Pn, Nn, sh = m.named['cv_k'], m.named['cv_p'], m.named['cv_n'], m.named['sh_fd']; w = S('Base', 'wacc')
+        K, Pn, Nn, sh = m.named['cv_k'], m.named['cv_p'], m.named['cv_n'], m.named['sh_fd']
         for k, lab, q in (('today', 'Today', f'={pr}'), ('at_hi', 'Top of the start range', f'=D{st}'), ('at_mid', 'Middle of the start range', f'=C{st}'), ('at_more', 'Middle of the buy-more range', f'=C{mo}')):
             r += 1; Z[k] = r; sw = lambda z: f"SUMPRODUCT(((B{r}>{K})-({pr}>{K}))*{z})"; m.put(ws, r, 1, lab); m.put(ws, r, 2, q, 'px')
             m.put(ws, r, 3, f"=(B{r}*({sh}+{sw(Nn)})-{sw(Pn)}-({m.named['mktcap']}-ReverseDCF!{m.P2['ev']}))/ReverseDCF!{m.P2['r0']}", 'x')
-            for j, cc in ((4, 'C'), (5, 'D')): m.put(ws, r, cc and j, f"=(1+{w})*({cc}{v}/B{r})^(1/5)-1", 'p')
-        r += 1; m.put(ws, r, 1, 'Returns assume the price reaches fair value over five years and fair value grows at the discount rate.', italic=True)
+            for j, cc in ((4, 'C'),)+(((5, 'D'),) if not alt else ()): m.put(ws, r, j, f"=({cc}{Z['px5']}/B{r})^(1/C{Z['yrs']})-1", 'p')
+        r += 1; m.put(ws, r, 1, 'Returns compare the price you pay with my own share price forecast five years out, big idea included.', italic=True)
         if not alt:
             yr = A('Base', 'y5'); nc = '+'.join(f"{S(n,'prob')}*({X(n,'cash')}-{X(n,'debt')}+{S(n,'other_claims')})/{X(n,'sh')}" for n in CASES); ev = '+'.join(f"{S(n,'prob')}*{A(n,'e5')}/{X(n,'sh')}" for n in CASES)
             r += 1; line('need', 'Multiple needed for 10% a year from today, against mine', [f"=({pr}*1.1^{yr}-({nc}))/({ev})"], 'x', 'Weighted year-5 price, big idea left out'); line('needs', f'   that is, base EV / sales in {m.fyl[5]}', [f"=B{Z['need']}*C{Z['sBase']}"], 'x')
-        m.checks += [('Buy zone: middle column ties to the weighted value', f"=ABS(BuyZone!C{Z['w']}-Valuation!E{V['val']})<0.005"), ('Buy zone: ranges run from low to high', f'=AND(BuyZone!B{mo}<=BuyZone!D{mo},BuyZone!B{st}<=BuyZone!C{st},BuyZone!C{st}<=BuyZone!D{st})')]
+        m.checks += [('Buy zone: middle column ties to the weighted value', f"=ABS(BuyZone!C{Z['w']}-Valuation!E{V['val']})<0.005"), ('Buy zone: ranges run from low to high', f'=AND(BuyZone!B{mo}<=BuyZone!D{mo},BuyZone!B{st}<=BuyZone!C{st},BuyZone!C{st}<=BuyZone!D{st})'), ('Buy zone: the top of the start range returns at least the minimum a year', f"=BuyZone!D{Z['at_hi']}>={g['zr']}-0.0001")]
         ws.column_dimensions['A'].width = 58; ws.column_dimensions['E'].width = 74
         for x in 'BCD': ws.column_dimensions[x].width = 20
 

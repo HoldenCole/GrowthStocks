@@ -4,297 +4,441 @@
    "Model as it stands",
    [
     0.01,
-    0.0641,
-    3.9767,
-    0.8277
+    0.4027,
+    5.1779,
+    1.2203
    ]
   ],
   "fail": [
    "The test fails for certain",
    [
     0.01,
-    0.1772,
-    0.5955,
-    0.2024
+    0.1724,
+    0.4489,
+    0.1709
    ]
   ],
   "mg1": [
    "Management's plan works for certain, first plant only",
    [
-    2.5901,
-    2.5869,
-    2.8145,
-    2.6335
+    3.7931,
+    3.7887,
+    4.0329,
+    3.8391
    ]
   ],
   "mg3": [
    "Management's plan works for certain, plus all 6M SWU",
    [
-    6.4745,
-    6.366,
-    6.5016,
-    6.4311
-   ]
-  ],
-  "works": [
-   "My inputs, but the first plant is certain to be funded and work",
-   [
-    0.01,
-    0.2888,
-    5.2808,
-    1.1896
-   ]
-  ],
-  "fund": [
-   "Funding chance 20 points higher in every case",
-   [
-    0.01,
-    0.0224,
-    4.5103,
-    0.9156
-   ]
-  ],
-  "u60": [
-   "Uranium spot US$60 in every case",
-   [
-    0.01,
-    0.01,
-    1.7627,
-    0.3605
-   ]
-  ],
-  "u80": [
-   "Uranium spot US$80",
-   [
-    0.01,
-    0.01,
-    2.4931,
-    0.5066
-   ]
-  ],
-  "u100": [
-   "Uranium spot US$100",
-   [
-    0.01,
-    0.0641,
-    3.156,
-    0.6635
-   ]
-  ],
-  "u120": [
-   "Uranium spot US$120",
-   [
-    0.01,
-    0.24,
-    3.7094,
-    0.8534
-   ]
-  ],
-  "mkt": [
-   "Cameco pays the full spot price",
-   [
-    0.01,
-    0.1236,
-    4.4879,
-    0.9567
-   ]
-  ],
-  "leg0": [
-   "Cameco pays only what its 2030 table shows",
-   [
-    0.01,
-    0.01,
-    3.2063,
-    0.6493
-   ]
-  ],
-  "c20": [
-   "Running cost US$20 a pound: true if the US$30 includes building the plant, or if conversion earns today's full price",
-   [
-    0.01,
-    0.2843,
-    4.4228,
-    1.016
-   ]
-  ],
-  "c30": [
-   "Running cost US$30 a pound",
-   [
-    0.01,
-    0.1159,
-    3.9271,
-    0.8411
-   ]
-  ],
-  "c40": [
-   "Running cost US$40",
-   [
-    0.01,
-    0.01,
-    3.4259,
-    0.6932
-   ]
-  ],
-  "c50": [
-   "Running cost US$50",
-   [
-    0.01,
-    0.01,
-    2.9116,
-    0.5903
-   ]
-  ],
-  "k13": [
-   "Capital cost US$1.3B",
-   [
-    0.01,
-    0.231,
-    3.9767,
-    0.9028
-   ]
-  ],
-  "k18": [
-   "Capital cost US$1.76B",
-   [
-    0.01,
-    0.0104,
-    3.4762,
-    0.7034
-   ]
-  ],
-  "k23": [
-   "Capital cost US$2.3B",
-   [
-    0.01,
-    0.01,
-    2.8726,
-    0.5825
-   ]
-  ],
-  "late": [
-   "Everything two years later",
-   [
-    0.01,
-    0.0292,
-    3.1551,
-    0.6476
-   ]
-  ],
-  "noswu": [
-   "No enrichment buildings",
-   [
-    0.01,
-    0.0366,
-    2.6365,
-    0.5473
-   ]
-  ],
-  "swu2": [
-   "Enrichment price 20% higher",
-   [
-    0.01,
-    0.1515,
-    4.6569,
-    1.003
-   ]
-  ],
-  "debt50": [
-   "Project debt pays half the cost, not 65% to 70%",
-   [
-    0.01,
-    0.01,
-    3.4737,
-    0.7027
-   ]
-  ],
-  "tax5": [
-   "US tax write-off over 5 years, not 15",
-   [
-    0.01,
-    0.0664,
-    4.0753,
-    0.8484
-   ]
-  ],
-  "roy": [
-   "Silex gives away its 51% before building and keeps the royalty",
-   [
-    0.01,
-    0.23,
-    1.122,
-    0.3314
-   ]
-  ],
-  "sbig": [
-   "Stake sells for US$150M if the test works and no plant is funded",
-   [
-    0.01,
-    0.2245,
-    4.0254,
-    0.9096
-   ]
-  ],
-  "fx60": [
-   "A$1 = US$0.60",
-   [
-    0.01,
-    0.0748,
-    4.3079,
-    0.8987
-   ]
-  ],
-  "fx72": [
-   "A$1 = US$0.72",
-   [
-    0.01,
-    0.0517,
-    3.6141,
-    0.7496
+    8.9602,
+    8.8371,
+    8.9778,
+    8.9083
    ]
   ],
   "r9": [
    "Discount rate 9%",
    [
     0.01,
-    0.3521,
-    6.6465,
-    1.4913
+    0.6615,
+    7.2535,
+    1.7519
+   ]
+  ],
+  "r10": [
+   "Discount rate 10%",
+   [
+    0.01,
+    0.5161,
+    6.1096,
+    1.4577
+   ]
+  ],
+  "r12": [
+   "Discount rate 12%",
+   [
+    0.01,
+    0.3175,
+    4.414,
+    1.0292
    ]
   ],
   "mg1r9": [
-   "Management's plan works for certain, first plant only, discount rate 9%",
+   "Management's plan, first plant only, rate 9%",
    [
-    4.1031,
-    4.0958,
-    4.3807,
-    4.1553
+    5.0566,
+    5.0493,
+    5.3342,
+    5.1088
+   ]
+  ],
+  "mg1r10": [
+   "Management's plan, first plant only, rate 10%",
+   [
+    4.3703,
+    4.3645,
+    4.6277,
+    4.4192
+   ]
+  ],
+  "mg1r12": [
+   "Management's plan, first plant only, rate 12%",
+   [
+    3.3053,
+    3.3021,
+    3.5297,
+    3.3487
+   ]
+  ],
+  "mg3r9": [
+   "Management's plan plus all 6M SWU, rate 9%",
+   [
+    13.0414,
+    12.8811,
+    13.0332,
+    12.9676
+   ]
+  ],
+  "mg3r10": [
+   "Management's plan plus all 6M SWU, rate 10%",
+   [
+    10.782,
+    10.6418,
+    10.788,
+    10.7201
+   ]
+  ],
+  "mg3r12": [
+   "Management's plan plus all 6M SWU, rate 12%",
+   [
+    7.4819,
+    7.3734,
+    7.509,
+    7.4385
+   ]
+  ],
+  "failr9": [
+   "The test fails for certain, rate 9%",
+   [
+    0.01,
+    0.1625,
+    0.48,
+    0.1726
+   ]
+  ],
+  "failr10": [
+   "The test fails for certain, rate 10%",
+   [
+    0.01,
+    0.1675,
+    0.4633,
+    0.1715
+   ]
+  ],
+  "failr12": [
+   "The test fails for certain, rate 12%",
+   [
+    0.01,
+    0.1772,
+    0.4365,
+    0.1705
    ]
   ],
   "mg1u": [
-   "The same plan at 12%, with uranium at US$130 (2026 money), paid in full",
+   "Management's first plant, with uranium at US$130 (2026 money), paid in full",
    [
-    4.6233,
-    4.6201,
-    4.8477,
-    4.6668
+    6.074,
+    6.0696,
+    6.3138,
+    6.12
+   ]
+  ],
+  "mg1c": [
+   "Management's first plant, if the US$30 leaves out building",
+   [
+    3.1381,
+    3.1337,
+    3.3779,
+    3.1841
+   ]
+  ],
+  "mg3c": [
+   "Management's full site, if the US$30 leaves out building",
+   [
+    8.3052,
+    8.1821,
+    8.3228,
+    8.2533
+   ]
+  ],
+  "works": [
+   "My inputs, but the first plant is certain to be funded and work",
+   [
+    0.0683,
+    1.1305,
+    6.9187,
+    1.9164
+   ]
+  ],
+  "nofund": [
+   "The test works but nobody funds a plant",
+   [
+    0.01,
+    0.4541,
+    1.1431,
+    0.4365
+   ]
+  ],
+  "flop": [
+   "A plant is funded, Silex pays its half, and it does not work",
+   [
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ]
+  ],
+  "fund": [
+   "Funding chance 20 points higher in every case",
+   [
+    0.01,
+    0.4276,
+    5.9042,
+    1.3768
+   ]
+  ],
+  "force": [
+   "Silex always pays its half",
+   [
+    0.01,
+    0.4027,
+    5.1779,
+    1.2203
+   ]
+  ],
+  "up20": [
+   "Uranium 20% higher in every case",
+   [
+    0.01,
+    0.5997,
+    5.962,
+    1.4658
+   ]
+  ],
+  "dn20": [
+   "Uranium 20% lower in every case",
+   [
+    0.01,
+    0.3299,
+    4.3789,
+    1.0277
+   ]
+  ],
+  "u60": [
+   "Uranium spot US$60 in every case",
+   [
+    0.01,
+    0.3299,
+    2.7496,
+    0.7019
+   ]
+  ],
+  "mkt": [
+   "Cameco pays the full spot price",
+   [
+    0.01,
+    0.4688,
+    5.7552,
+    1.3655
+   ]
+  ],
+  "leg0": [
+   "Cameco pays only what its 2030 table shows",
+   [
+    0.01,
+    0.3299,
+    4.3105,
+    1.0141
+   ]
+  ],
+  "aisc": [
+   "The US$30 leaves out building the plant: running cost 48, 38 and 30",
+   [
+    0.01,
+    0.3299,
+    4.7032,
+    1.0926
+   ]
+  ],
+  "c21": [
+   "Running cost US$21 a pound in every case, as management says",
+   [
+    0.01,
+    0.5102,
+    5.1779,
+    1.2686
+   ]
+  ],
+  "k13": [
+   "Capital cost US$1.3B",
+   [
+    0.01,
+    0.553,
+    5.1779,
+    1.2879
+   ]
+  ],
+  "k18": [
+   "Capital cost US$1.76B",
+   [
+    0.01,
+    0.3549,
+    4.7267,
+    1.1085
+   ]
+  ],
+  "k23": [
+   "Capital cost US$2.3B",
+   [
+    0.01,
+    0.3299,
+    4.1871,
+    0.9894
+   ]
+  ],
+  "front": [
+   "All building cost is paid before first output",
+   [
+    0.01,
+    0.2803,
+    4.9122,
+    1.1121
+   ]
+  ],
+  "own0": [
+   "The building budget covers all GLE costs",
+   [
+    0.01,
+    0.4906,
+    5.3097,
+    1.2862
+   ]
+  ],
+  "late": [
+   "Everything two years later",
+   [
+    0.01,
+    0.3076,
+    4.3625,
+    1.0144
+   ]
+  ],
+  "noswu": [
+   "No enrichment buildings",
+   [
+    0.01,
+    0.3393,
+    3.428,
+    0.8418
+   ]
+  ],
+  "swu2": [
+   "Enrichment price 20% higher",
+   [
+    0.01,
+    0.505,
+    5.9772,
+    1.4262
+   ]
+  ],
+  "debt50": [
+   "Project debt pays half the cost",
+   [
+    0.01,
+    0.2803,
+    4.784,
+    1.0864
+   ]
+  ],
+  "loan": [
+   "A federal loan: 80% of cost at 6%",
+   [
+    0.01,
+    0.5706,
+    5.376,
+    1.3355
+   ]
+  ],
+  "tax5": [
+   "US tax write-off over 5 years, not 15",
+   [
+    0.01,
+    0.4128,
+    5.3149,
+    1.2522
+   ]
+  ],
+  "roy": [
+   "Silex gives away its 51% before building and keeps the royalty",
+   [
+    0.01,
+    0.1792,
+    0.9693,
+    0.278
+   ]
+  ],
+  "slow": [
+   "Stake sells for the 2021 price if no plant is funded (US$13M)",
+   [
+    0.01,
+    0.2723,
+    5.0913,
+    1.1443
+   ]
+  ],
+  "s263": [
+   "Stake sells for the 2008 price if no plant is funded (US$263M)",
+   [
+    0.2967,
+    0.6469,
+    5.2493,
+    1.4448
+   ]
+  ],
+  "fx60": [
+   "A$1 = US$0.60",
+   [
+    0.01,
+    0.4445,
+    5.6319,
+    1.3299
+   ]
+  ],
+  "fx72": [
+   "A$1 = US$0.72",
+   [
+    0.01,
+    0.3562,
+    4.6809,
+    1.1
    ]
   ],
   "nogo": [
    "Paducah is dropped now: no more payments, small company",
    [
-    0.3131,
-    0.3639,
-    0.6256,
-    0.3985
+    0.3086,
+    0.361,
+    0.6399,
+    0.3984
    ]
   ],
   "opt": [
    "Cameco takes its option for certain",
    [
     0.01,
-    0.0641,
-    3.8362,
-    0.7996
+    0.3948,
+    4.9744,
+    1.1761
    ]
   ]
  }

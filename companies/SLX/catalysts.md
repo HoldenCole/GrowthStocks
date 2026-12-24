@@ -8,10 +8,10 @@ Dates marked (est.) are not published by the company. Sources are in `data/resea
 | By Mar 2027 | Quantum silicon samples to buyers | A firm order with a price | No order | `q_kg`, `q_px`. Small |
 | 2027, no date | Contract signed for the US$28.5M award | Signed | Cut or dropped | Lowers `gle_pay` a little. Not in the plant budget |
 | About May 2027 | Licence decision on Orano's Tennessee plant | Delay | Licence on time | `pe2`, `p_swu` |
-| 2027 to 2028, no date | Federal loan for the plant | Signed terms for more than half of the cost | Refusal, or silence at the decision date | `pf`, `dshare`, `drate`. The most useful single event for the shares |
+| 2027 to 2028, no date | Federal loan for the plant | Signed terms for more than half of the cost. The programme is open and lends up to 80% | Refusal, or silence at the decision date | `pf`, `dshare`, `drate`. The most useful single event for the shares |
 | **End of 2027** | **Full-size equipment test (level 7)** | Passed, with output figures | Moved past mid-2028, or passed without figures | `pt`, `yt`. A pass takes base from 75% to 100% |
 | 1 Jan 2028 | Russian import waivers end | Prices rise as supply tightens | Waivers extended, or a peace deal eases the ban | `u_spot`, `p_swu` |
-| **Late 2027 to mid-2028** | **Feasibility study and investment decision** | Cost near US$1.3B, running cost below US$30 | Cost above US$1.8B, or no decision | `cap1`, `cost_lb`, `yc1`, `pf` |
+| **Late 2027 to mid-2028** | **Feasibility study and investment decision** | Cost near US$1.3B, and US$30 a pound shown to include building | Cost above US$1.8B, or no decision | `cap1`, `cost_lb`, `yc1`, `pf` |
 | **April 2028** | **Cameco's option to reach 75% ends** | It lapses and Cameco keeps paying its half, or it buys at a high price | Lapses and Cameco cuts spending | `q_opt`, `stake` |
 | By mid-2028 (est.) | Share sale. The guided cash runway ends in June 2028 | Above A$4, after the study | Below today's price, before the study | Share count, `disc` |
 

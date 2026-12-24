@@ -34,7 +34,7 @@ GLE = Global Laser Enrichment, the US company that would build the plant. PLEF =
 | Price terms of the Cameco option beyond "fair market value" | Same, plus the 2019 and 2021 notices |
 | Whether the royalty on natural-grade output is charged on SWU or on total revenue | Company wording differs (section D) |
 | Signed contract for the US$28.5M award | Searches to 24 Dec 2026 found only "subject to final contract negotiations" |
-| $2B government loan pool that names laser enrichment | CEO claim only. I could not find the solicitation on energy.gov |
+| $2B government loan pool that names laser enrichment | **Corrected 24 Dec 2026 after review.** The notice exists: solicitation DE-SOL-0007791, restated 16 January 2020, sets aside US$2,000,000,000 for the front end of the fuel cycle and names "laser isotope separation" of tails, up to 80% of project cost. [R] [2020 notice](https://www.energy.gov/sites/prod/files/2020/01/f70/DOE-LPO_Advanced_Nuclear_Loan_Guarantee_Solicitation_16Jan20.pdf) Its last application date was 16 March 2022. The current guidance (13 May 2026) describes an open programme, lists the "front-end" nuclear fuel cycle and allows up to 80% of eligible cost, but names neither laser enrichment nor a US$2B sum. [R] [2026 guidance](https://www.energy.gov/documents/doe-edf-title-17-energy-financing-program-guidance-2026-05-13) |
 | Quarterly cash reports (Appendix 4C) | Silex does not file them. None in the 2022 to 2026 ASX lists |
 | Analyst estimates beyond FY2027; FMP estimates | Paid page; FMP refused on this plan (`raw/fmp_estimates.json`) |
 | Current spot and long-term SWU price in a free primary source | UxC and TradeTech are behind logins. Company slides quote UxC |
@@ -209,7 +209,7 @@ The 50,000 options at A$3.47 were due to expire on 18 December 2026 and may be g
 | Jan 2026 | LEU task order, up to US$900M | **Refused.** Went to Orano. Centrus and General Matter got US$900M each for HALEU [R] [DOE](https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment) |
 | Jan 2026 | Next-generation technology | Up to US$28.5M, subject to contract [R] [03047388](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047388) |
 | Mar 2026 | Kentucky and county incentives | Up to US$98.9M, tied to jobs and spending [R] [03076524](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076524) |
-| Open | Energy department loan | CEO cites a "$2 billion" facility that names laser enrichment. Not verified [G, S] [AGM, Oct 2026](https://stockanalysis.com/quote/asx/SLX/transcripts/752162-agm-2026/) |
+| Open | Energy department loan | CEO cites a "$2 billion" facility that names laser enrichment. The [2020 notice](https://www.energy.gov/sites/prod/files/2020/01/f70/DOE-LPO_Advanced_Nuclear_Loan_Guarantee_Solicitation_16Jan20.pdf) does; its last application date passed in March 2022. The [May 2026 guidance](https://www.energy.gov/documents/doe-edf-title-17-energy-financing-program-guidance-2026-05-13) keeps the programme open for the front end of the fuel cycle, without that sum [G, S] [AGM, Oct 2026](https://stockanalysis.com/quote/asx/SLX/transcripts/752162-agm-2026/) |
 
 ## F. Costs, cash and tax
 
@@ -381,3 +381,11 @@ Standard enrichment formula for 2,000 tonnes of uranium at 0.711%. It assumes th
 
 **Funding sum [I].** US$1.3B x 30% equity x 51% = US$199M = A$305M. Cash of A$180.7M less about A$75M to the decision leaves about A$105M. The gap is about A$200M. If Cameco exercises, Silex's share drops to 25% (about A$150M) and it receives cash.
 
+## Added after the review, 24 December 2026
+
+- **Broker uranium prices.** Canaccord raised its long-term figure to US$110 a pound, reported 10 February 2026. [S] [FNArena](https://fnarena.com/index.php/2026/02/10/uranium-week-volatility-kicks-up-a-gear) UBS uses US$100. Shaw uses US$175 for 2027, US$200 for 2028 and US$120 from 2032. [S] [FNArena, 24 February 2026](https://fnarena.com/index.php/2026/02/24/uranium-week-burgeoning-supercycle/)
+- **Shaw's loss forecasts.** 19.7 cents a share in FY27 and 13.2 cents in FY28, on 7 December 2026. [S] [FNArena](https://fnarena.com/stock-price-analysis/uranium/SLX)
+- **What the US$30 a pound covers.** AGM, October 2026: "We converted our costs, which includes CapEx, sustaining CapEx, OpEx, payments to the Department of Energy for the feed" and "royalty payments from GLE back to Silex". AGM, November 2024: "less than $30 a pound includes everything". September 2026: "All in sustaining costs of around $30 a pound or maybe a bit less"; without conversion it "would be 1/3 higher". [G, S] StockAnalysis machine transcripts, read through a page-summarising tool.
+- **IPO.** September 2026: "At Silex, we have even discussed an IPO, but at this point, it is early days." October 2026: "no option is off the table"; the chair said it "would have to be something extraordinary" before level 7. [G, S] Same transcripts.
+- **Funding by Cameco.** GLE received about A$108.0M from its owners in FY26. Silex paid A$55.1M, so Cameco paid about A$53M. [Mine, from the Annual Report]
+- **Price of a stake in GLE.** A broker note of 27 July 2021 assumed A$160M for Cameco's option on 26%, and says it took the value from Cameco's 2008 purchase. [R] [Note](https://www2.asx.com.au/content/dam/asx/documents/unlinked-docs/broker-reports/2021/slx-initiation-july-21.pdf)

@@ -18,25 +18,25 @@
 | One change at a time | Weighted value | Start buying | Verdict |
 |---|---|---|---|
 | **As built** | {{V('val','W'):px2}} | {{ZV('start',0):px2}} to {{ZV('start',2):px2}} | **Watch** |
-| Cases grow 3.5 points a year faster to FY31 | $13.97 | $13.15 to $17.53 | **Start** |
-| Odds 20% bear, 50% base, 30% bull | $14.11 | $13.27 to $17.69 | **Start** |
-| All test prices 10% higher from 2027 | $13.92 | $13.11 to $17.48 | **Start** |
+| Cases grow 3.5 points a year faster to FY31 | $13.97 | $13.31 to $18.16 | **Start** |
+| Odds 20% bear, 50% base, 30% bull | $14.11 | $13.45 to $18.28 | **Start** |
+| All test prices 10% higher from 2027 | $13.92 | $13.31 to $18.02 | **Start** |
 | Odds of the big idea 6%, not 2% | $11.75 | $12.94 to $17.26 | **Start** |
-| Tissue price grows 2 points a year faster | $13.53 | $12.77 to $17.03 | Watch, by 15 cents |
-| Year-five sale value only, no cash flow model | $13.29 | $11.65 to $16.75 | Watch |
-| Odds 25% bear, 50% base, 25% bull | $12.93 | $12.25 to $16.34 | Watch |
-| Stock pay stays at 6.7% of sales, all cases | $11.57 | $11.07 to $14.77 | Watch |
-| Running costs 5% higher by FY30 | $11.21 | $10.76 to $14.35 | Watch |
-| No rise in the blood test price | $10.76 | $10.38 to $13.84 | Watch, by 10 cents |
-| Odds 35% bear, 50% base, 15% bull | $10.58 | $10.22 to $13.63 | **Avoid** |
-| Cases grow 2.5 points a year slower to FY31 | $10.30 | $9.98 to $13.30 | **Avoid** |
-| Tissue price falls 2 points a year | $10.06 | $9.77 to $13.03 | **Avoid** |
+| Tissue price grows 2 points a year faster | $13.53 | $12.98 to $17.54 | **Start** |
+| Year-five sale value only, no cash flow model | $13.29 | $11.65 to $16.76 | Watch |
+| Odds 25% bear, 50% base, 25% bull | $12.93 | $12.45 to $16.82 | Watch |
+| Stock pay stays at 6.7% of sales, all cases | $11.57 | $11.28 to $15.16 | Watch |
+| Running costs 5% higher by FY30 | $11.21 | $10.99 to $14.68 | Watch |
+| No rise in the blood test price | $10.76 | $10.60 to $14.13 | Watch |
+| Odds 35% bear, 50% base, 15% bull | $10.58 | $10.43 to $13.90 | Watch, by 20 cents |
+| Cases grow 2.5 points a year slower to FY31 | $10.30 | $10.15 to $13.54 | **Avoid** |
+| Tissue price falls 2 points a year | $10.06 | $9.98 to $13.30 | **Avoid** |
 
 The market values the company at about {{mktcap:m}}, or {{ev:m}} after its net cash. I count {{shares:n1}}M shares, with options and stock units by the accounting method. Counting every award in full gives 300.4M.
 
 {{BUYZONE}}
 
-**Why two different returns?** The first table gives {{V('irr5','W'):p}} a year from today, this one {{ZV('today',2):p}}. The first uses the share price I expect in 2031 and leaves out the big idea. This one assumes the price drifts to my fair value, which includes the cautious cash flow model and the big idea, while that value grows {{K('wacc'):p1}} a year. On the first measure the top of the range would be about $15.35. The signal would be the same.
+**Why two different returns?** The first table gives {{V('irr5','W'):p}} a year from today, this one {{ZV('today',2):p}}. Both use the share price I expect in 2031. This one also counts my {{FR('me'):p}} odds of the big idea.
 
 ## The case in five points
 

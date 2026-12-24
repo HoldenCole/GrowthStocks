@@ -1,19 +1,26 @@
-# Silex Systems (ASX: SLX): a real licence, no plant, and a price that needs more than the plan
+# Silex Systems (ASX: SLX): a real licence, no plant, and a price that needs better odds than I can give
 
-> **Verdict: AVOID at A$3.19.** Start buying at **A$0.80 to A$1.20** and buy more at **A$0.60 to A$0.80**, counting my 3% odds that lasers become the way the West enriches uranium. Confidence: medium that the stock is too dear, low on the exact value, because the plant's cost, output and price all rest on company estimates made before a feasibility study. Prices as of 24 December 2026. All figures are Australian dollars unless marked US$. The plant is valued in US dollars and converted at A$1 = US$0.65, the central bank rate of 24 December 2026. What the chief executive said comes from machine-made transcripts, not from filings.
+> **Verdict: AVOID at A$3.19.** Start buying at **A$1.20 to A$1.80** and buy more at **A$0.90 to A$1.20**, counting my 3% odds that lasers become the way the West enriches uranium. Confidence: medium that the stock is too dear, low on the exact value, because the plant's cost, output and price all rest on company estimates made before a feasibility study. Prices as of 24 December 2026. All figures are Australian dollars unless marked US$. The plant is valued in US dollars and converted at A$1 = US$0.65, the central bank rate of 24 December 2026. What the chief executive said comes from machine-made transcripts, not from filings.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 35% | 45% | 20% | |
-| Value per share today | A$0.01 | A$0.06 | A$3.98 | A$0.83 |
-| Against price | -100% | -98% | +25% | -74% |
-| Share price in 5 years | A$0.01 | A$0.37 | A$6.73 | A$1.52 |
-| Yearly return, 5 years | -72% | -38% | 18% | -15% |
-| Yearly return, 10 years | -45% | -13% | 14% | -2% |
+| Value per share today | A$0.01 | A$0.40 | A$5.18 | A$1.22 |
+| Against price | -100% | -87% | +62% | -62% |
+| Share price in 5 years | A$0.01 | A$0.70 | A$8.41 | A$2.00 |
+| Yearly return, 5 years | -72% | -29% | 24% | -10% |
+| Yearly return, 10 years | -45% | -10% | 17% | 0% |
 
-The last column is the return on the average price. The average of the three five-year returns, weighted by their odds, is -39% a year.
+The last column is the return on the average price. The average of the three five-year returns, weighted by their odds, is -33% a year. "When to buy" below shows a slightly better return at today's price, because it uses the same forecast plus my odds of the big idea.
 
-**How exact is this?** Not very. The weighted value runs from A$0.36 if uranium falls to US$60 to A$1.49 at a 9% discount rate. A$0.01 in the bear case means "nothing left": the sums go below zero and shareholders cannot lose more than all of it. The base case is close to nothing too, because the cash is spent getting to a plant that then earns about what its money costs.
+**How exact is this?** Not very. The weighted value runs from A$0.70 if uranium falls to US$60 to A$1.75 at a 9% discount rate. The bear sums to -A$0.08 a share before I limit it at zero, because shareholders cannot lose more than they own. The base is an average of very different ends, not a forecast:
+
+| Base case, how it can end | Chance | Value per share |
+|---|---|---|
+| The plant is funded and works | 28% | A$1.13 |
+| It is funded and does not work | 9% | nothing |
+| The test works, nobody funds a plant, Silex sells its stake | 38% | A$0.45 |
+| The test fails | 25% | A$0.17 |
 
 ## When to buy: two prices, each a range
 
@@ -21,56 +28,58 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | A$3.19 | -11% |
-| Start buying | A$0.80 to A$1.20 | 7% at the top, 12% in the middle |
-| Buy more | A$0.60 to A$0.80 | 19% in the middle |
+| Today | A$3.19 | -6% |
+| Start buying | A$1.20 to A$1.80 | 7% at the top, 11% in the middle |
+| Buy more | A$0.90 to A$1.20 | 19% in the middle |
 
-Silex has no meaningful sales or profit, so a multiple says nothing. The range comes from the discount rate instead: 14% at the low end, 10% at the high end.
+Silex has no meaningful sales or profit, so a multiple says nothing. The range comes from the discount rate instead: 13% at the low end, 9% at the high end.
 
 
 ## The case in five points
 
 1. **The licence is real and came early.** The US regulator licensed the Paducah plant in Kentucky on 30 November 2026, for 40 years. Silex owns 51% of the plant company, Global Laser Enrichment (GLE). Cameco owns 49% and has agreed to buy all output.
 2. **There is no plant, no funding and no decision.** The chief executive aims to decide in late 2027 or early 2028 (machine transcript). The licence bans building until the money is available or committed. I give 35% odds that the first plant is funded, and 28% that it is funded and works.
-3. **Even the full plan does not carry the price.** Take management's figures for the first plant and remove every risk. At a 12% discount rate the shares are worth A$2.81. The price also needs the enrichment buildings that come later, or much dearer uranium, or a lower rate.
-4. **Cash runs out before the plant pays.** Silex held A$181M in June and uses about A$50M a year. Its 51% of the plant's equity comes on top. In my bull case it must sell A$261M of new shares.
-5. **The royalty is the safer asset.** Silex gets at least 7% of GLE's enrichment sales and pays nothing for it. In my base case the stake in the first plant is worth slightly less than nothing (-A$0.06 a share) after the equity paid in. The royalty is worth A$0.16.
+3. **The price needs better odds than I can give.** Take management's figures and remove every risk. At 11% the first plant is worth A$4.03 a share and the whole licensed site A$8.98. Today's price needs 32% odds of the whole site, or 76% odds of the first plant alone. I give them 6% and 28%.
+4. **Cash runs out before the plant pays.** Silex held A$181M in June and uses about A$50M a year. Its 51% of the plant's equity comes on top. In my bull case it must sell A$238M of new shares.
+5. **The royalty is the safer asset.** Silex gets at least 7% of GLE's enrichment sales and pays nothing for it. In my base case the royalty on the first plant is worth A$0.18 a share. The 51% stake in the same plant is worth A$0.14 after the equity paid in.
 
-![My value against management's plan with every risk removed, A$ per share](charts/plan.png)
+![My value against management's plan with every risk removed, A$ per share. The dotted line is the average broker target](charts/plan.png)
 
 ## Where I differ from the market, and why the market may be right
 
-**The market's view.** Four brokers rate it a strong buy, with targets from A$6.20 to A$12.80 and an average of A$9.25. They see the only new US enrichment licence, a buyer for all output and a coming shortage. J.P. Morgan and Canaccord ran Silex's share sale in August 2025. Shaw, the highest, assumes uranium at US$175 a pound in 2027, according to a secondary source. The November price was US$90.
+**The market's view.** Four brokers rate it a strong buy, with targets from A$6.20 to A$12.80 and an average of A$9.25. They see the only new US enrichment licence, a buyer for all output and a coming shortage. J.P. Morgan and Canaccord ran Silex's share sale in August 2025. Their uranium prices differ. The long-term figure is US$110 a pound at Canaccord, US$100 at UBS and US$120 at Shaw, according to press reports from February. Shaw has the highest target and uses US$175 for 2027. The November spot price was US$90.
 
-**My view.** The whole site working perfectly, with no risk at any step, is worth A$6.50 on management's figures at 12%. The average target is above that. I cannot get there without much higher uranium prices.
+**My view.** I differ on risk, not on size. With no risk at any step, the whole site on management's figures is worth A$7.51 at a 12% rate, A$8.98 at 11% and A$10.79 at 10%. The average target of A$9.25 sits inside that span. So brokers appear to pay for the whole site with little allowance for failure. That is my inference: I have not seen their models. No laser enrichment plant has ever run commercially, so I do not pay for certainty.
 
-**On the near term I am close to consensus.** Only one analyst publishes figures for FY2027. They have a net loss of A$41.7M. I have A$48M. I book nearly all payments to GLE as losses, and I expect less interest as cash is spent. They have revenue of A$1.0M. I have A$6.1M, because GLE has paid Silex A$4M to A$7M a year for its work and I assume it goes on. I could not find estimates beyond FY2027.
+**On the near term I am close to consensus.** Only one analyst publishes figures for FY2027. They have a net loss of A$41.7M. I have A$48M. I book nearly all payments to GLE as losses, and I expect less interest as cash is spent. They have revenue of A$1.0M. I have A$6.1M, because GLE has paid Silex A$4M to A$7M a year for its work and I assume it goes on. For FY2028 Shaw expects a loss of 13.2 cents a share. I have 18.3 cents.
 
 **Why the market may be right.**
 
-- **A lower discount rate.** I use 12%. At 9% the weighted value is A$1.49 and management's first plant, with no risk, is worth A$4.38. If you believe the plan and accept 9%, today's price is reasonable. I do not think 9% fits an unfunded plant using a process never run at full size.
-- **Uranium.** At US$130 a pound in today's money, management's plan with no risk is worth A$4.85. My bull case has 130 in 2030 money, or about 120 today.
-- **The US$30 cost may be better than I read it.** The company slide calls it "all-in". If it includes building the plant, or if conversion earns today's full price, running cost is nearer US$20. That lifts the weighted value only to A$1.02.
-- **Strategic value.** The site, the licence and the process may be worth more to a government or a large nuclear company than cash flows show. Cameco knows this asset best. It carries its own stake at zero and says it has "no plans" to use its option to buy more.
+- **A lower discount rate.** I use 11%. At 9% the weighted value is A$1.75 and the price needs 22% odds of the whole site. I do not think 9% fits an unfunded plant with one site and one customer.
+- **Federal money.** The energy department's loan programme is open, covers the front end of the fuel cycle and lends up to 80% of cost. A signed loan would settle the largest doubt in my odds.
+- **Strategic value.** The site, the licence and the process may be worth more to a government or a large nuclear company than cash flows show. Cameco paid US$123.8M for 24% in 2008. Its zero book value dates from a 2014 write-off and is not a view of today. It paid about A$53M into GLE in FY26 and agreed to buy all output. Against that, it says it has "no plans" to use its option to own more.
+- **A public listing.** The chief executive says an IPO has been discussed as one way to raise the plant money, but "it is early days". The chair said it would take "something extraordinary" before the full-size test is passed (machine transcripts).
 
-For today's price to be fair on my three cases, the bull would need odds of about 80%. I give it 20%.
+For today's price to be fair on my three cases, the bull would need odds of about 60%. I give it 20%.
 
 ## If the future arrives: lasers enrich the West's uranium
 
-Suppose the laser proves cheaper than the centrifuge. Paducah is filled and then doubled. By 2040 GLE sells 12M units of enrichment work (SWU) a year, close to all that US utilities bought in 2025, plus 5M pounds of uranium. Silex keeps its 51% and the royalty. Its share of sales is A$2.7B, at a 45% margin.
+Suppose the laser proves cheaper than the centrifuge. Paducah is filled and then doubled. By 2040 GLE sells 12M units of enrichment work (SWU) a year, close to all that US utilities bought in 2025, plus 5M pounds of uranium. Silex keeps its 51% and the royalty. Its share of sales is A$2.7B, at a 55% margin.
 
 | If it happens | |
 |---|---|
-| Share price in 2040 | A$30 |
-| Times your money | 9.5x |
-| Return a year | 17% |
+| Share price in 2040 | A$47 |
+| Times your money | 14.7x |
+| Return a year | 21% |
 | Growth needed | From almost no revenue to A$2.7B in 14 years |
-| Worth today | A$6.22 |
-| Chance the current price needs | 44% |
+| Worth today | A$10.91 |
+| Chance the current price needs | 20% |
 
-**I give it 3%.** That is 28% that one plant works, times one in three that the laser beats centrifuges on cost, times one in two that Silex still owns 51% and can pay its share, times two in three that buyers take the volume. It lifts the weighted value from A$0.83 to A$0.99. At 10% odds it would be A$1.37.
+**I give it 3%.** That is 28% that one plant works, times one in three that the laser beats centrifuges on cost, times one in two that Silex still owns 51% and can pay its share, times two in three that buyers take the volume. It lifts the weighted value from A$1.22 to A$1.51. At 10% odds it would be A$2.19.
 
 **The cost lead is a claim, not yet a number.** The chief executive says the first enrichment building would cost about the same as the first plant. That is about US$650 per yearly SWU. Orano's centrifuge plan in Tennessee works out at about US$680.
+
+**Why it is worth more than the plan above.** It has twice the enrichment and the same unit costs. It also uses a market multiple instead of a cash flow that ends with the feed.
 
 **What would raise my odds by 2029:** published output and power figures from the full-size test, a feasibility study with a capital cost under US$500 per yearly SWU, a signed federal loan, and Cameco letting its option lapse while still paying its half.
 
@@ -80,8 +89,8 @@ Suppose the laser proves cheaper than the centrifuge. Paducah is filled and then
 
 | Line | What it is | Weighted value per share |
 |---|---|---|
-| 51% of GLE | First plant turns US government waste uranium into natural-grade uranium. Later buildings would make reactor fuel | A$0.53, before the A$0.42 it pays in first |
-| Royalty | 7% to 12% of GLE's enrichment sales, with no end date | A$0.30 |
+| 51% of GLE | First plant turns US government waste uranium into natural-grade uranium. Later buildings would make reactor fuel | A$0.91, before the A$0.46 it pays in first |
+| Royalty | 7% to 12% of GLE's enrichment sales, with no end date | A$0.35 |
 | Quantum silicon | Very pure silicon for quantum chips. First run in December 2026, up to 20 kg a year | A$0.05 |
 | Medical isotopes | Lab stage, no revenue | A$0.04, an allowance and not a calculation |
 
@@ -95,16 +104,18 @@ Suppose the laser proves cheaper than the centrifuge. Paducah is filled and then
 | First output | FY2036 | FY2033 | FY2031 | before end 2030 |
 | Output, million pounds a year | 4.0 | 4.6 | 5.0 | up to 5 |
 | Price received, US$ a pound, 2030 money | 73 | 93 | 114 | 95 in 2026 money, or 103 |
-| Running cost, US$ a pound, 2026 money | 42 | 33 | 29 | under 30 |
-| Yearly return on all capital, if it works | a loss | 11% | 18% | not given |
-| Yearly return on owners' equity, if it works | a loss | 13% | 29% | not given |
+| Running cost, US$ a pound, 2026 money | 34 | 27 | 21 | under 30 with building, so about 21 |
+| Yearly return on all capital, if it works | a loss | 12% | 22% | not given |
+| Yearly return on owners' equity, if it works | a loss | 16% | 37% | not given |
 
 - **Building cost.** The US$1.3B is a spoken figure from the chief executive, read from a machine transcript that mixes up US and Australian dollars. The US$1.76B in the press is not an overrun. It adds works for later buildings. In a RAND study of 44 first-of-a-kind plants, preliminary estimates averaged 78% of the final cost. That turns 1.3 into about 1.65, my base.
 - **Price.** Cameco pays its own average contract price, less selling costs. It does not pay the market price. Its table shows US$76 in 2030 if spot is US$80, and US$88 if spot is US$100. Older contracts are left out for GLE, so I close 60% of the gap between the table and spot.
-- **Running cost.** The figure already nets off the value of conversion, the step that turns uranium into gas. So I do not add conversion to sales. The slide that shows US$110M a year of conversion would count it twice.
+- **Running cost.** The company says under US$30 "all-in". In November 2024 and October 2026 the chief executive said that includes building the plant, the feed and the royalty. In September 2026 they called it "all in sustaining", which normally leaves building out. I follow the latest and most detailed version. Building is about US$9 a pound over 30 years, so US$21 is left to run the plant. That is my bull. Base and bear add the same overrun as for building. If the US$30 leaves building out, the weighted value falls to A$1.09.
+- **Conversion.** The figure already nets off the value of conversion, the step that turns uranium into gas. The chief executive puts that at a third of the cost, or US$10. At today's price it would be about US$21. I add nothing for the gap.
+- **Building in stages.** The company plans one lead line first and parallel lines later. I put 65% of the cost before first output. No split is published.
 - **Feed.** The regulator's report describes the waste as about 0.25% uranium-235. The chief executive says 0.30% to 0.35% on average. At 0.25%, and with only 70% of the waste usable, it lasts 15 years, not 30.
 
-**The right to the waste is not settled.** The US audit office calls the energy department's authority to sell this waste "doubtful". The nuclear regulator replied that no court case is pending. General Matter, next door, holds a lease that gives it at least 7,600 of the site's cylinders. I found no proof that the claims overlap.
+**The waste, and the right to it.** In 2016 the deal covered about 300,000 tonnes. It is now "over 200,000". The US audit office calls the energy department's authority to sell this waste "doubtful". The nuclear regulator replied that no court case is pending. General Matter, next door, holds a lease that gives it at least 7,600 of the site's cylinders. I found no proof that the claims overlap.
 
 **History.** USEC, GE and Hitachi all left. A larger GLE plant was licensed in 2012 and never built. In 2016 Silex spoke of Paducah in the early 2020s. Of the four big US enrichment plants licensed since 2006 before this one, one was built at full size.
 
@@ -117,22 +128,23 @@ Suppose the laser proves cheaper than the centrifuge. Paducah is filled and then
 | Base case, A$, after chances | FY26 actual | FY27 | FY28 | FY30 | FY33 | FY36 |
 |---|---|---|---|---|---|---|
 | Revenue | A$14M | A$6.1M | A$6.7M | A$8.2M | A$8.8M | A$14M |
-| Net result | -A$39M | -A$48M | -A$52M | -A$3.1M | -A$109M | A$10.0M |
-| Free cash flow after payments to GLE | -A$47M | -A$46M | -A$51M | -A$38M | -A$35M | A$16M |
-| Cash, year end | A$181M | A$135M | A$84M | A$20M | A$20M | A$36M |
+| Net result | -A$39M | -A$48M | -A$52M | -A$3.1M | -A$73M | A$17M |
+| Free cash flow after payments to GLE | -A$47M | -A$46M | -A$51M | A$6.2M | -A$33M | A$28M |
+| Cash, year end | A$181M | A$135M | A$84M | A$47M | A$20M | A$48M |
 
 These are averages across success and failure. No real year will look like them. The FY33 loss is the write-off if a funded plant does not work, times its chance.
 
 - **Growth so far is an accident of timing.** FY26 contract revenue rose 89% to A$13.7M. A$7.6M of it was a one-time payment from GLE. Without that it fell 16%.
 - **Data sites flatter the cash flow.** They show A$8M of free cash flow because payments to GLE sit under investing. True cash use was about A$47M.
-- **The funding hole is large.** If the plant goes ahead in my base case, Silex must find A$709M by FY2034. That is its share of building cost, start-up losses and debt service. The whole company is worth A$893M today. At the share price that path supports, a normal share sale would not work. Cameco, a government or a new partner would have to step in, and they would want part of the stake.
-- **Project debt.** I assume 50%, 65% and 70% of building cost comes from lenders. The chief executive hopes for "maybe 70%", from a US$2B federal programme I could not find.
+- **The funding hole is large.** If Silex paid its half in my base case, it would have to find A$622M by FY2034, mostly at under A$1 a share. The whole company is worth A$893M today. A normal share sale of that size would not work.
+- **So a sale of part of GLE is more likely.** Cameco, a government or a new partner would step in for part of the 51%. At a fair price that leaves my value the same. My model makes Silex pay its half only when the stake is worth more than a sale. In the bear case it is not, so Silex sells and keeps the royalty. In the base case it is, but only just: A$0.07 a share, after the cost of selling new shares at a discount.
+- **Project debt.** I assume 50%, 65% and 70% of building cost comes from lenders. The chief executive hopes for "maybe 70%". The federal guidance of May 2026 allows up to 80%.
 
 ![Free cash flow and net cash by scenario](charts/cash.png)
 
 ## Valuation and scenarios
 
-Each project's cash flows are multiplied by the chance of getting that far, then discounted at 12%. This is risk-adjusted net present value. A normal cash flow model stops before the plant pays, and a sales multiple means nothing here.
+Each project's cash flows are multiplied by the chance of getting that far, then discounted at 11%. This is risk-adjusted net present value. A normal cash flow model stops before the plant pays, and a sales multiple means nothing here.
 
 ![Weighted value per share, part by part. The last step reflects that shareholders cannot lose more than they own](charts/parts.png)
 
@@ -145,33 +157,40 @@ Each project's cash flows are multiplied by the chance of getting that far, then
 | Then 2M SWU of enrichment follows | 10%, and it fails the return test | 35% | 65% |
 | Then the next 4M SWU | 0% | 30% | 50% |
 
-- **Bear (35%).** The test slips to 2029 and may fail. Uranium drifts to US$75. The cost estimate grows to US$2.1B and lenders stay away. Silex spends most of its cash first and ends as a small isotope company.
+- **Bear (35%).** The test slips to 2029 and may fail. Uranium drifts to US$75. The cost estimate grows to US$2.1B and lenders stay away. Silex spends most of its cash first, sells its stake for little and ends as a small isotope company.
 - **Base (45%).** The test probably works. The study says US$1.65B. Half the time the money is found, in mid-2029. Uranium keeps today's price after inflation.
 - **Bull (20%).** All goes as management says: decision in early 2028, output before the end of 2030, US$1.3B. Uranium rises to US$130 in 2030 money. This is the case that assumes management delivers on time.
 
 **Why these odds.** Bear: thirty years of backers without a plant, a US$900M federal award refused in January 2026, and technical dates that slipped by one to two years each time. Bull: it needs the test, the money and the start date together. The licence is the only early result so far.
 
-**What the price needs.** The chance of the first plant that the price implies is 117% at 12%. Above 100% means the first plant cannot do it alone. For the full site, the chance is 44%. No laser enrichment plant has ever run commercially, so there is no record to support such odds.
+**What the price needs.** The answer moves with the discount rate, so I show four. The conclusion does not move: the price needs far better odds than mine.
 
-**Cross-checks.** The same plant value seen from FY31 and discounted back gives A$0.91 weighted. The standard ten-year cash flow model gives A$0.09, because it stops in FY36 and misses the plant. I give it no weight. The usual reverse test says sales must grow 50% a year for ten years. It starts from fees that GLE pays Silex, so it says little.
+| Odds the price needs, on management's plan | 9% | 10% | 11% (mine) | 12% | My odds |
+|---|---|---|---|---|---|
+| The whole site, 5M pounds and 6M SWU | 22% | 26% | 32% | 39% | 6% |
+| The first plant alone | 56% | 65% | 76% | 89% | 28% |
 
-**What moves the weighted value of A$0.83.** Each line reruns the whole model with one change.
+**Cross-checks.** The same plant value seen from FY31 and discounted back gives A$1.25 weighted. The standard ten-year cash flow model gives A$0.16, because it stops in FY36 and misses the plant. I give it no weight. The usual reverse test, at 47% sales growth a year for ten years, starts from fees GLE pays Silex, so it says little.
+
+**What moves the weighted value of A$1.22.** Each line reruns the whole model with one change.
 
 | Change | Weighted | Bull case |
 |---|---|---|
-| Uranium spot US$60 in every case, or US$120 | A$0.36 / A$0.85 | A$1.76 / A$3.71 |
-| Cameco pays only its table, or full spot | A$0.65 / A$0.96 | A$3.21 / A$4.49 |
-| Running cost US$50, 40, 30 or 20 a pound | A$0.59 / A$0.69 / A$0.84 / A$1.02 | A$2.91 / A$3.43 / A$3.93 / A$4.42 |
-| Building cost US$1.3B, 1.76B or 2.3B | A$0.90 / A$0.70 / A$0.58 | A$3.98 / A$3.48 / A$2.87 |
-| First plant certain to be funded and work | A$1.19 | A$5.28 |
-| Everything two years later | A$0.65 | A$3.16 |
-| No enrichment buildings | A$0.55 | A$2.64 |
-| A$1 = US$0.60, or US$0.72 | A$0.90 / A$0.75 | A$4.31 / A$3.61 |
-| Cameco uses its option for certain | A$0.80 | A$3.84 |
+| Uranium 20% lower, or 20% higher | A$1.03 / A$1.47 | A$4.38 / A$5.96 |
+| Discount rate 9%, 10% or 12% | A$1.75 / A$1.46 / A$1.03 | A$7.25 / A$6.11 / A$4.41 |
+| Cameco pays only its table, or full spot | A$1.01 / A$1.37 | A$4.31 / A$5.76 |
+| Running cost US$21 in every case, or US$30 leaves out building | A$1.27 / A$1.09 | A$5.18 / A$4.70 |
+| Building cost US$1.3B, 1.76B or 2.3B | A$1.29 / A$1.11 / A$0.99 | A$5.18 / A$4.73 / A$4.19 |
+| A federal loan: 80% of cost at 6% | A$1.34 | A$5.38 |
+| Stake sells at the 2021 or the 2008 price if no plant is funded | A$1.14 / A$1.44 | A$5.09 / A$5.25 |
+| First plant certain to be funded and work | A$1.92 | A$6.92 |
+| Everything two years later | A$1.01 | A$4.36 |
+| No enrichment buildings | A$0.84 | A$3.43 |
+| A$1 = US$0.60, or US$0.72 | A$1.33 / A$1.10 | A$5.63 / A$4.68 |
 
-**Is it fair to value it below its cash of A$0.65 a share in the base case?** I assume management does what it says: spend about A$50M a year until it can decide. If Silex dropped Paducah in mid-2027, the base case would be worth A$0.36 and the bear A$0.31. With perfect foresight about when to stop, the weighted value is A$1.07. That is still far below A$3.19.
+**Is it fair to value it below its cash of A$0.65 a share in the base case?** I assume management does what it says and spends about A$50M a year until it can decide. If Silex dropped Paducah now, the base would be worth A$0.36, less than going on. The bear would be worth A$0.31, which adds about A$0.10 to the weighted value. Nobody can know before the test which case they are in.
 
-**What I changed after seeing results.** An earlier draft gave A$0.73. I let Cameco's price move closer to the market, because its table covers only contracts signed by now. I raised the price of the stake if no plant is funded, because uranium has tripled since GE-Hitachi sold. I split the tax losses between Australia and the US. I took the US$28.5M federal award out of the building budget, because it pays for development. I also cut my odds of the big idea from 4% to 3%, because the reasons I gave multiplied to 3%.
+**What changed after an independent review.** The first version gave A$0.83. I corrected two errors: the bull case skipped a year of payments to GLE, and I had missed the loan notice. I cut the rate from 12% to 11%, because building risk was counted twice. I also changed the running cost, the pace of building, GLE's costs and the price of the stake. I set every input before looking at the new total. The verdict did not change. The review file lists each point.
 
 ## Catalysts and entry
 
@@ -194,19 +213,18 @@ Each project's cash flows are multiplied by the chance of getting that far, then
 
 **It is three years on and the stock is down 90%. What happened?** The full-size test ran into 2029 and output fell short. The study put the plant at US$2.1B. Uranium was US$75. The federal loan did not come and Cameco stopped paying its half. Silex had paid GLE about A$149M by June 2029 and had A$35M left. The money figures come from my bear case. The events are my illustration.
 
-**What would make me change my mind (up).** A signed federal loan for most of the plant. A feasibility study near US$1.3B with running cost confirmed below US$30. Published test results. Or Cameco or another strategic buyer paying a price for part of GLE that values Silex's 51% above A$1B. A price near A$1.20 would also do it.
+**What would make me change my mind (up).** A signed federal loan for most of the plant. A feasibility study near US$1.3B with a cost below US$30 a pound shown to include building. Published test results. Or Cameco or another strategic buyer paying a price for part of GLE that values Silex's 51% above A$1B. A price near A$1.80 would also do it.
 
 **What I would sell on, if I owned it.** A test date moved past mid-2028. A share sale before the feasibility study. A cost estimate above US$1.8B for the first plant. Cameco cutting its payments.
 
 ## What I could not verify
 
-- **The plant's cost, running cost and timing.** The chief executive's figures come from machine-made transcripts of talks in November 2024, September 2026 and October 2026. The AGM slide confirms "all-in cost currently <US$30/lb" as a Silex estimate. No study exists.
-- **What the US$30 includes.** In 2024 it covered building the plant. In September 2026 they called it "all-in sustaining cost", which normally does not. I treat it as running cost.
-- **The feed contract.** The price GLE pays for the waste is secret.
-- **The Cameco purchase deal.** Floor, ceiling, end date and the list of older contracts are not published.
+- **The plant's cost, running cost and timing.** They come from machine-made transcripts of talks in November 2024, September 2026 and October 2026, which I read through a summarising tool. The AGM slide confirms "all-in cost currently <US$30/lb" as a Silex estimate. No study exists.
+- **My own fill-ins.** 65% of building cost before first output, US$35M a year of GLE costs while it builds, and US$100M for the stake if no plant is funded (base), between the prices of 2008 and 2021.
+- **Two contracts.** The price GLE pays for the waste is secret. So are the floor, ceiling and end date of the Cameco deal.
 - **The royalty base.** The Annual Report says enrichment sales. Older notices say all revenue. I charge it on the enrichment work done, at the enrichment price.
-- **The federal loan programme.** The "US$2B facility" is the chief executive's claim.
-- **Tax.** US tax of 25%, a 5% withholding on payments to Silex and the split of tax losses are my assumptions. Writing the plant off over five years and not fifteen gives A$0.85.
+- **The federal loan.** A 2020 notice set aside US$2B for such plants and named "laser isotope separation". Its last application date was 16 March 2022. The May 2026 guidance keeps the programme open but names no such sum. I found no sign that GLE has applied.
+- **Tax.** US tax of 25%, a 5% withholding on payments to Silex and the split of tax losses are my assumptions. Writing the plant off over five years and not fifteen gives A$1.25.
 - **Enrichment running costs.** Not disclosed. My figures leave base margins well above Urenco's 38%, so the enrichment value is generous.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

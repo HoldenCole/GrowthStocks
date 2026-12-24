@@ -1,6 +1,6 @@
 # Intuitive Machines (LUNR): a fair satellite business carrying an expensive head office and a moon option
 
-> **Verdict: AVOID at $10.11.** Start buying at **$3.60 to $4.80** and buy more at **$2.70 to $3.60**, counting my 5% odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 23 December 2026.
+> **Verdict: AVOID at $10.11.** Start buying at **$3.60 to $4.90** and buy more at **$2.70 to $3.60**, counting my 5% odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $10.11 | 2.7x | -8% |
-| Start buying | $3.60 to $4.80 | 1.0x in the middle | 7% at the top, 11% in the middle |
-| Buy more | $2.70 to $3.60 | 0.7x in the middle | 18% in the middle |
+| Today | $10.11 | 2.7x | -6% |
+| Start buying | $3.60 to $4.90 | 1.0x in the middle | 9% at the top, 13% in the middle |
+| Buy more | $2.70 to $3.60 | 0.7x in the middle | 20% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

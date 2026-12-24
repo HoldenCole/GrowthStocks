@@ -2,7 +2,7 @@
 
 > **YARDSTICK, not a frontier idea.** BWXT is a mature company with a 70-year record of building reactors. Its market value is about $12.7B, above the small and mid cap range you asked for. I model it only so the young, fast-growing names have something solid to be measured against.
 
-> **Verdict: WATCH at $141.30.** Start buying at **$90 to $120** and buy more at **$73 to $90**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of 23 December 2026.
+> **Verdict: WATCH at $141.30.** Start buying at **$97 to $130** and buy more at **$73 to $97**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@ The signal today is **too dear**. Start with a small position near fair value. T
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $141.30 | 3.8x | 4% |
-| Start buying | $90 to $120 | 3.1x in the middle | 7% at the top, 8% in the middle |
-| Buy more | $73 to $90 | 2.4x in the middle | 15% in the middle |
+| Today | $141.30 | 3.8x | 5% |
+| Start buying | $97 to $130 | 3.1x in the middle | 7% at the top, 10% in the middle |
+| Buy more | $73 to $97 | 2.4x in the middle | 17% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -35,6 +35,7 @@ The signal today is **too dear**. Start with a small position near fair value. T
 | Fair value per share | $97 | $110 | $145 |
 
 To earn 10% a year from today's price, buyers in FY31 must pay about 3.7x sales in my base case and proportionally more in the bull. I assume 3.0x.
+
 
 
 ## The case in five points
@@ -47,7 +48,7 @@ To earn 10% a year from today's price, buyers in FY31 must pay about 3.7x sales 
 
 ![Value per share by scenario against today's price](charts/value.png)
 
-**Why the range stops at $120.** High multiples alone would stretch it to $143, about today's price. But on my own multiples today's price returns only 4% a year, less than a ten-year Treasury at 5%. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
+**Why the range stops at $130.** High multiples alone would stretch it to $143, about today's price. But on my own multiples today's price returns only 5% a year, about what a ten-year Treasury pays. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
 
 ## Where I differ from the market, and why the market may be right
 

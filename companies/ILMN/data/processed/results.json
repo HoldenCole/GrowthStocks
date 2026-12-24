@@ -8,7 +8,7 @@
  "ttm": 4575,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 115,
+ "checks_n": 116,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -12512,16 +12512,34 @@
    174.506967996846,
    "No big-idea case for this company"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   252.964246094715,
+   374.510001285168,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   369.683612476824,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
-   117.854004709571,
+   118.018558119085,
    136.848028078339,
-   157.138672946094,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   174.506967996846,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    88.5139185893138,
    102.636021058754,
-   117.854004709571,
+   118.018558119085,
    "Add. Below this range, check first whether something broke"
   ],
   "signal": [
@@ -12531,7 +12549,7 @@
    null
   ],
   "gap": [
-   -0.322415277710775,
+   -0.247522883890965,
    null,
    null,
    null
@@ -12539,26 +12557,26 @@
   "today": [
    231.91,
    7.97210153879781,
-   -0.0101337916486683,
-   0.0391813514827548
+   0.0174569383878,
+   0.100152465944521
   ],
   "at_hi": [
-   157.138672946094,
-   5.43820889544125,
-   0.0699999999999998,
-   0.123307409330104
+   174.506967996846,
+   6.02679541370673,
+   0.0767453303833583,
+   0.164259621928097
   ],
   "at_mid": [
    136.848028078339,
    4.7505881484897,
-   0.1,
-   0.154802009591696
+   0.130156577701282,
+   0.222011958394636
   ],
   "at_more": [
    102.636021058754,
    3.59119247748749,
-   0.165146225153693,
-   0.223193820250604
+   0.196797773967536,
+   0.294069530208912
   ],
   "need": [
    1.4989282297599,

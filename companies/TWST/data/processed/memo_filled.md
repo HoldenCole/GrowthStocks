@@ -1,6 +1,6 @@
 # Twist Bioscience (TWST): real growth, priced for what about 1 company in 100 does
 
-> **Verdict: AVOID at $124.91.** Start buying at **$50 to $66** and buy more at **$38 to $50**, counting my 5% odds that Twist becomes the default test lab for AI-designed biology. Confidence: medium that the stock is overpriced, low on the exact value, because Twist does not yet earn a profit and 90% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
+> **Verdict: AVOID at $124.91.** Start buying at **$50 to $68** and buy more at **$38 to $50**, counting my 5% odds that Twist becomes the default test lab for AI-designed biology. Confidence: medium that the stock is overpriced, low on the exact value, because Twist does not yet earn a profit and 90% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $124.91 | 18.2x | -6% |
-| Start buying | $50 to $66 | 7.5x in the middle | 7% at the top, 10% in the middle |
-| Buy more | $38 to $50 | 5.2x in the middle | 17% in the middle |
+| Today | $124.91 | 18.2x | -3% |
+| Start buying | $50 to $68 | 7.5x in the middle | 10% at the top, 14% in the middle |
+| Buy more | $38 to $50 | 5.2x in the middle | 22% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

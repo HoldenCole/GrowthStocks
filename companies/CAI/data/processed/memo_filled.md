@@ -1,6 +1,6 @@
 # Caris Life Sciences (CAI): a frontier business, a little too dear
 
-> **Verdict: WATCH at $17.18.** Start buying at **$11.20 to $15.00** and buy more at **$8.60 to $11.20**, counting my 2% odds that one blood draw becomes the normal way to find cancer early. Wait for the December quarter results, due in late February or early March. Confidence: medium that the price is a little high, low on the exact value, because two numbers decide it (the price per test and future costs) and Caris explains neither well. Prices as of 23 December 2026.
+> **Verdict: WATCH at $17.18.** Start buying at **$11.50 to $15.40** and buy more at **$8.60 to $11.50**, counting my 2% odds that one blood draw becomes the normal way to find cancer early. Wait for the December quarter results, due in late February or early March. Confidence: medium that the price is a little high, low on the exact value, because two numbers decide it (the price per test and future costs) and Caris explains neither well. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,26 +11,26 @@
 | Yearly return, 5 years | -20% | 3% | 24% | 5% |
 | Yearly return, 10 years | -9% | 7% | 17% | 7% |
 
-**Why watch and not buy?** The price is 15% above the top of my range. The weighted return is about 5% a year, against 4.9% on a five-year Treasury bond. The plain average of the three returns is about 0%. There is a 30% chance of losing about two thirds of the money over five years.
+**Why watch and not buy?** The price is 12% above the top of my range. The weighted return is about 5% a year, against 4.9% on a five-year Treasury bond. The plain average of the three returns is about 0%. There is a 30% chance of losing about two thirds of the money over five years.
 
 **How sure is that signal? Not very.** Small changes move it both ways. "Start" means the price falls inside the start-buying range. "Avoid" means it sits more than 25% above the top.
 
 | One change at a time | Weighted value | Start buying | Verdict |
 |---|---|---|---|
-| **As built** | $11.75 | $11.24 to $14.98 | **Watch** |
-| Cases grow 3.5 points a year faster to FY31 | $13.97 | $13.15 to $17.53 | **Start** |
-| Odds 20% bear, 50% base, 30% bull | $14.11 | $13.27 to $17.69 | **Start** |
-| All test prices 10% higher from 2027 | $13.92 | $13.11 to $17.48 | **Start** |
+| **As built** | $11.75 | $11.45 to $15.36 | **Watch** |
+| Cases grow 3.5 points a year faster to FY31 | $13.97 | $13.31 to $18.16 | **Start** |
+| Odds 20% bear, 50% base, 30% bull | $14.11 | $13.45 to $18.28 | **Start** |
+| All test prices 10% higher from 2027 | $13.92 | $13.31 to $18.02 | **Start** |
 | Odds of the big idea 6%, not 2% | $11.75 | $12.94 to $17.26 | **Start** |
-| Tissue price grows 2 points a year faster | $13.53 | $12.77 to $17.03 | Watch, by 15 cents |
-| Year-five sale value only, no cash flow model | $13.29 | $11.65 to $16.75 | Watch |
-| Odds 25% bear, 50% base, 25% bull | $12.93 | $12.25 to $16.34 | Watch |
-| Stock pay stays at 6.7% of sales, all cases | $11.57 | $11.07 to $14.77 | Watch |
-| Running costs 5% higher by FY30 | $11.21 | $10.76 to $14.35 | Watch |
-| No rise in the blood test price | $10.76 | $10.38 to $13.84 | Watch, by 10 cents |
-| Odds 35% bear, 50% base, 15% bull | $10.58 | $10.22 to $13.63 | **Avoid** |
-| Cases grow 2.5 points a year slower to FY31 | $10.30 | $9.98 to $13.30 | **Avoid** |
-| Tissue price falls 2 points a year | $10.06 | $9.77 to $13.03 | **Avoid** |
+| Tissue price grows 2 points a year faster | $13.53 | $12.98 to $17.54 | **Start** |
+| Year-five sale value only, no cash flow model | $13.29 | $11.65 to $16.76 | Watch |
+| Odds 25% bear, 50% base, 25% bull | $12.93 | $12.45 to $16.82 | Watch |
+| Stock pay stays at 6.7% of sales, all cases | $11.57 | $11.28 to $15.16 | Watch |
+| Running costs 5% higher by FY30 | $11.21 | $10.99 to $14.68 | Watch |
+| No rise in the blood test price | $10.76 | $10.60 to $14.13 | Watch |
+| Odds 35% bear, 50% base, 15% bull | $10.58 | $10.43 to $13.90 | Watch, by 20 cents |
+| Cases grow 2.5 points a year slower to FY31 | $10.30 | $10.15 to $13.54 | **Avoid** |
+| Tissue price falls 2 points a year | $10.06 | $9.98 to $13.30 | **Avoid** |
 
 The market values the company at about $5.0B, or $4.7B after its net cash. I count 293.3M shares, with options and stock units by the accounting method. Counting every award in full gives 300.4M.
 
@@ -40,9 +40,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $17.18 | 4.5x | 4% |
-| Start buying | $11.20 to $15.00 | 3.2x in the middle | 7% at the top, 10% in the middle |
-| Buy more | $8.60 to $11.20 | 2.3x in the middle | 17% in the middle |
+| Today | $17.18 | 4.5x | 6% |
+| Start buying | $11.50 to $15.40 | 3.2x in the middle | 9% at the top, 13% in the middle |
+| Buy more | $8.60 to $11.50 | 2.3x in the middle | 20% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -54,7 +54,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 3.2x sales in my base case and proportionally more in the bull. I assume 2.4x.
 
 
-**Why two different returns?** The first table gives 5% a year from today, this one 4%. The first uses the share price I expect in 2031 and leaves out the big idea. This one assumes the price drifts to my fair value, which includes the cautious cash flow model and the big idea, while that value grows 10.5% a year. On the first measure the top of the range would be about $15.35. The signal would be the same.
+
+**Why two different returns?** The first table gives 5% a year from today, this one 6%. Both use the share price I expect in 2031. This one also counts my 2% odds of the big idea.
 
 ## The case in five points
 

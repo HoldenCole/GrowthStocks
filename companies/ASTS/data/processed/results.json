@@ -8,7 +8,7 @@
  "ttm": 142.88,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 126,
+ "checks_n": 127,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -13546,11 +13546,29 @@
    10.65,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   19.357769029214,
+   null,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   36.1681777568866,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
    7.6,
    9.22389263423005,
    10.65,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    5.7,
@@ -13573,26 +13591,26 @@
   "today": [
    28.56,
    90.6228141010426,
-   -0.106593249005322,
-   -0.080532668168208
+   -0.074530377845317,
+   null
   ],
   "at_hi": [
    10.65,
    39.4873219021008,
-   0.0882556959588559,
-   0.12
+   0.126371929128587,
+   null
   ],
   "at_mid": [
    9.22389263423005,
    35.4157048252527,
-   0.12,
-   0.152670282046864
+   0.159087241224448,
+   null
   ],
   "at_more": [
    6.91791947567254,
    28.83202121454,
-   0.18633070197467,
-   0.220935843612497
+   0.227434372813294,
+   null
   ]
  },
  "zone_note": "These prices hold when the stock gets there. AST must sell shares in every case. Near today's price it sells few, and fair value runs from $8.10 to $11.40. After a fall it must sell more, so each share is worth less. The range is where price and value meet once new shares are sold from that lower price. Its ends use year-5 multiples 25% below and 50% above mine, the same rule as for the other companies."

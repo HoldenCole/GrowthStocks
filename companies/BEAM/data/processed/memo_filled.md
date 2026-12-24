@@ -25,8 +25,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $26.23 | 4% |
-| Start buying | $16 to $22 | 8% at the top, 11% in the middle |
+| Today | $26.23 | 5% |
+| Start buying | $16 to $22 | 9% at the top, 12% in the middle |
 | Buy more | $12.30 to $16.30 | 18% in the middle |
 
 Beam has no product sales, so a sales multiple means nothing. The range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs.

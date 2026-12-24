@@ -23,9 +23,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $39.97 | -3% |
-| Start buying | $17 to $23 | 8% at the top, 11% in the middle |
-| Buy more | $13.80 to $17.50 | 18% in the middle |
+| Today | $39.97 | -4% |
+| Start buying | $17 to $23 | 7% at the top, 10% in the middle |
+| Buy more | $13.80 to $17.50 | 16% in the middle |
 
 CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs.
 

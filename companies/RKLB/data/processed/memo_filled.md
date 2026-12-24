@@ -1,6 +1,6 @@
 # Rocket Lab (RKLB): a very good company at a price that needs perfection
 
-> **Verdict: AVOID at $57.40.** Start buying at **$17 to $22** and buy more at **$12.80 to $16.60**, counting my 5% odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
+> **Verdict: AVOID at $57.40.** Start buying at **$17 to $23** and buy more at **$12.80 to $17.00**, counting my 5% odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $57.40 | 23.8x | -12% |
-| Start buying | $17 to $22 | 7.9x in the middle | 7% at the top, 10% in the middle |
-| Buy more | $12.80 to $16.60 | 5.9x in the middle | 17% in the middle |
+| Today | $57.40 | 23.8x | -10% |
+| Start buying | $17 to $23 | 7.9x in the middle | 8% at the top, 12% in the middle |
+| Buy more | $12.80 to $17.00 | 5.9x in the middle | 19% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

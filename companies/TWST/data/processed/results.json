@@ -8,7 +8,7 @@
  "ttm": 459.433,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 108,
+ "checks_n": 109,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -9932,16 +9932,34 @@
    68.2229041754561,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   4.76933607118412,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   106.85982403744,
+   145.575217731753,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   179.119713261406,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
-   49.5088214368589,
+   50.1870935487824,
    56.1990304243403,
-   66.0117619158118,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   68.2229041754561,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    37.6403201615868,
    42.1492728182552,
-   49.5088214368589,
+   50.1870935487824,
    "Add. Below this range, check first whether something broke"
   ],
   "signal": [
@@ -9951,7 +9969,7 @@
    null
   ],
   "gap": [
-   -0.471525402963639,
+   -0.453823519530413,
    null,
    null,
    null
@@ -9959,26 +9977,26 @@
   "today": [
    124.91,
    18.2436382839718,
-   -0.0581351252162575,
-   -0.0208958825234726
+   -0.0321951349360641,
+   0.0326215736049558
   ],
   "at_hi": [
-   66.0117619158118,
-   8.99418085176353,
-   0.0700000000000001,
-   0.112305420605507
+   68.2229041754561,
+   9.34142156510886,
+   0.0986564881086163,
+   0.172236710679343
   ],
   "at_mid": [
    56.1990304243403,
    7.45317648259513,
-   0.105,
-   0.148689242774847
+   0.144238781179872,
+   0.220871782581624
   ],
   "at_more": [
    42.1492728182552,
    5.24678391233563,
-   0.170442344358937,
-   0.216719031903424
+   0.215382325782071,
+   0.296780017424094
   ],
   "need": [
    2.2740236733761,

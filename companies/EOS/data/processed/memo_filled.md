@@ -1,6 +1,6 @@
 # Electro Optic Systems (ASX: EOS): real orders, thin proof of profit, and one contract that can sink it
 
-> **Verdict: WATCH at A$7.52.** Start buying at **A$4.60 to A$6.20** and buy more at **A$3.50 to A$4.60**, counting my 5% odds that lasers become standard kit. Confidence: medium that the stock is too dear, low on the exact value, because half the order book is one contract with no disclosed margin. Two dates could change this: the 2026 result in late February and the Kuwait export licences, due about 9 April 2027. Prices as of 24 December 2026. All figures are Australian dollars; A$7.52 is about US$4.90.
+> **Verdict: WATCH at A$7.52.** Start buying at **A$4.60 to A$6.30** and buy more at **A$3.50 to A$4.60**, counting my 5% odds that lasers become standard kit. Confidence: medium that the stock is too dear, low on the exact value, because half the order book is one contract with no disclosed margin. Two dates could change this: the 2026 result in late February and the Kuwait export licences, due about 9 April 2027. Prices as of 24 December 2026. All figures are Australian dollars; A$7.52 is about US$4.90.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | A$7.52 | 6.9x | 3% |
-| Start buying | A$4.60 to A$6.20 | 4.5x in the middle | 7% at the top, 11% in the middle |
-| Buy more | A$3.50 to A$4.60 | 3.1x in the middle | 18% in the middle |
+| Today | A$7.52 | 6.9x | 7% |
+| Start buying | A$4.60 to A$6.30 | 4.5x in the middle | 11% at the top, 15% in the middle |
+| Buy more | A$3.50 to A$4.60 | 3.1x in the middle | 22% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -139,7 +139,7 @@ I weight a ten-year cash flow model equally with a year-five exit value. The dis
 
 **Why these odds.** I put Kuwait failing at about 20%, and a cash squeeze or order drought without it at 10%. The licences cover other firms' parts. The date is fixed, and since 1 December a miss would be a breach of a live contract. MARSS has never delivered a job this size. In its favour, the UK government announced the contract itself and Australia's export agency amended its funding ten days after it came into force. The bull case has management delivering Kuwait on time and winning at least two more large contracts.
 
-**Why wait, and not buy now?** The weighted value is 44% below the price. The five-year return is positive but small, about 4% a year, less than a government bond pays. That does not pay for a 30% chance of losing about 94%. But the gap is within reach: a fall of about 17% takes the stock to the top of my start-buying range.
+**Why wait, and not buy now?** The weighted value is 44% below the price. The five-year return is positive but small, about 4% a year, less than a government bond pays. That does not pay for a 30% chance of losing about 94%. But the gap is within reach: a fall of about 16% takes the stock to the top of my start-buying range.
 
 **If the licences arrive,** I would move the odds to about 12% bear, 58% base and 30% bull. Fair value becomes about A$6.28, counting my odds of the big idea, so the whole start-buying range moves up by about 21%. That brings the top of the range close to A$7.52, so the licences are the event to watch.
 

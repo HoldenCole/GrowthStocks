@@ -23,9 +23,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $7.00 | 5.8x | 5% |
-| Start buying | $4.50 to $6.00 | 4.0x in the middle | 8% at the top, 12% in the middle |
-| Buy more | $3.50 to $4.50 | 2.7x in the middle | 18% in the middle |
+| Today | $7.00 | 5.8x | 8% |
+| Start buying | $4.50 to $6.00 | 4.0x in the middle | 11% at the top, 15% in the middle |
+| Buy more | $3.50 to $4.50 | 2.7x in the middle | 21% in the middle |
 
 | If buyers in FY32 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

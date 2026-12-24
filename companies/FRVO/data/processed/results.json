@@ -8,7 +8,7 @@
  "ttm": 68.381,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 121,
+ "checks_n": 122,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -16438,16 +16438,34 @@
    10.4298202778889,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   12.4262063065438,
+   null,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   23.1348164317224,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
-   6.85945145070433,
+   6.6352525810773,
    8.0495743930992,
-   9.24309583173808,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   8.84700344143641,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    5.14458858802825,
    6.0371807948244,
-   6.85945145070433,
+   6.6352525810773,
    "Add. Below this range, check first whether something broke"
   ],
   "signal": [
@@ -16457,7 +16475,7 @@
    null
   ],
   "gap": [
-   -0.476014975525052,
+   -0.498469192662335,
    null,
    null,
    null
@@ -16465,26 +16483,26 @@
   "today": [
    17.64,
    65.6198267302321,
-   -0.0597408840041881,
-   -0.00974205847189325
+   -0.0673974611654659,
+   null
   ],
   "at_hi": [
-   9.24309583173808,
-   25.8441336350181,
-   0.0699999999999998,
-   0.126897872521976
+   8.84700344143641,
+   23.9678648294817,
+   0.0700000000000001,
+   null
   ],
   "at_mid": [
    8.0495743930992,
    20.1904853981722,
-   0.1,
-   0.158493139975863
+   0.0903194577357889,
+   null
   ],
   "at_more": [
    6.0371807948244,
    10.6578828403988,
-   0.165146225153693,
-   0.227103553553933
+   0.154611604867894,
+   null
   ]
  },
  "zone_note": "The range uses year-5 EBITDA multiples 25% below and 50% above mine, the same rule as for the other companies. Last year's sales were $0.4M, so a sales multiple would mean nothing."

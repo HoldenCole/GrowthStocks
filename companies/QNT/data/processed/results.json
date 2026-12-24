@@ -8,7 +8,7 @@
  "ttm": 29.308,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 98,
+ "checks_n": 99,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -10102,11 +10102,29 @@
    13.4097605443486,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   22.6176771769218,
+   30.0403342213853,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   39.0209661536303,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
    10.0573204082615,
    11.5058439208824,
    13.4097605443486,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    7.91541420686194,
@@ -10129,26 +10147,26 @@
   "today": [
    62.59,
    512.956040251467,
-   -0.201820208449619,
-   -0.176997343720596
+   -0.183488674372024,
+   -0.13600864932093
   ],
   "at_hi": [
    13.4097605443486,
    57.4814092871079,
-   0.086219296761215,
-   0.12
+   0.10972028421491,
+   0.174250371233247
   ],
   "at_mid": [
    11.5058439208824,
    39.8486012516327,
-   0.12,
-   0.15483126081469
+   0.144083780889744,
+   0.21061210067198
   ],
   "at_more": [
    8.62938294066179,
    13.2087349567401,
-   0.18633070197467,
-   0.223224803843379
+   0.211546213345244,
+   0.281997464607372
   ],
   "need": [
    6.37564690507198,

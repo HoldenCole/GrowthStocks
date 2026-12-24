@@ -8,7 +8,7 @@
  "ttm": 146.644,
  "verdict": "WATCH, close to the limit with AVOID. See the BuyZone tab for the buying ranges and GoStop for the two events that could close the gap: FDA's decision on risto-cel and the BEAM-302 data in 1H28.",
  "checks_pass": true,
- "checks_n": 149,
+ "checks_n": 150,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -12424,11 +12424,29 @@
    21.7022170187388,
    "My odds and the big idea's value are on Frontier"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   32.7824008171804,
+   null,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   49.5464484937374,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
    16.2766627640541,
    18.7432867507573,
    21.7022170187388,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    12.2731182374686,
@@ -12451,26 +12469,26 @@
   "today": [
    26.23,
    13.2512717411555,
-   0.0378449359132966,
-   0.068720502583917
+   0.0454099924123605,
+   null
   ],
   "at_hi": [
    21.7022170187388,
    9.86017314052695,
-   0.0779318597130616,
-   0.11
+   0.0856152463961051,
+   null
   ],
   "at_mid": [
    18.7432867507573,
    7.6440721629323,
-   0.11,
-   0.143022157567527
+   0.117773485991097,
+   null
   ],
   "at_more": [
    14.057465063068,
    4.1346099308242,
-   0.175738463564182,
-   0.210716320142577
+   0.18368449666951,
+   null
   ]
  },
  "zone_note": "Beam has no product sales, so a sales multiple means nothing. The range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs."

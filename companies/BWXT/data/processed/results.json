@@ -8,7 +8,7 @@
  "ttm": 3569.156,
  "verdict": "Watch",
  "checks_pass": true,
- "checks_n": 119,
+ "checks_n": 120,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -13477,16 +13477,34 @@
    143.18983004324,
    "No big-idea case for this company"
   ],
+  "yrs": [
+   null,
+   5.02121834360027,
+   null,
+   null
+  ],
+  "px5": [
+   null,
+   184.138033847408,
+   276.799569309373,
+   "Odds times the year-5 price in each case. The big idea counts at what it would be worth that year"
+  ],
+  "px10": [
+   null,
+   247.084164684852,
+   null,
+   "Same, ten years out"
+  ],
   "start": [
-   90.4018564723959,
+   97.0516664514846,
    112.431054315403,
-   120.535808629861,
-   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+   131.099531020136,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower"
   ],
   "more": [
    72.7887498386134,
    84.3232907365522,
-   90.4018564723959,
+   97.0516664514846,
    "Add. Below this range, check first whether something broke"
   ],
   "signal": [
@@ -13496,7 +13514,7 @@
    null
   ],
   "gap": [
-   -0.146951106653495,
+   -0.0721901555545927,
    null,
    null,
    null
@@ -13504,26 +13522,26 @@
   "today": [
    141.3,
    3.83781954357924,
-   0.0365220909626058,
-   0.0878868834429607
+   0.0541516063615397,
+   0.143293796449336
   ],
   "at_hi": [
-   120.535808629861,
-   3.31597806286633,
+   131.099531020136,
+   3.58146340904306,
    0.0700000000000001,
-   0.123023788333289
+   0.160482377314927
   ],
   "at_mid": [
    112.431054315403,
    3.1122910077396,
-   0.085,
-   0.138767112468803
+   0.10324092766879,
+   0.196534256534769
   ],
   "at_more": [
    84.3232907365522,
    2.40589234746671,
-   0.149257867537961,
-   0.20620927492927
+   0.168295006581715,
+   0.267089501535614
   ],
   "need": [
    1.23681727761163,

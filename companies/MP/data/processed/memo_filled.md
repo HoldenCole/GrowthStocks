@@ -1,6 +1,6 @@
 # MP Materials (MP): a strategic mine at a price that already assumes the good outcome
 
-> **Verdict: AVOID at $40.08.** Start buying at **$14.30 to $19.00** and buy more at **$11.30 to $14.30**, counting my 10% odds that MP becomes the West's main magnet maker. I would start at up to about $22 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of 23 December 2026. On 24 December the stock was indicated about 6% lower after the US and China extended their truce to 10 July 2027.
+> **Verdict: AVOID at $40.08.** Start buying at **$14.60 to $19.40** and buy more at **$11.30 to $14.60**, counting my 10% odds that MP becomes the West's main magnet maker. I would start at up to about $22 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of 23 December 2026. On 24 December the stock was indicated about 6% lower after the US and China extended their truce to 10 July 2027.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -24,9 +24,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $40.08 | 20.6x | -8% |
-| Start buying | $14.30 to $19.00 | 6.7x in the middle | 7% at the top, 10% in the middle |
-| Buy more | $11.30 to $14.30 | 4.3x in the middle | 17% in the middle |
+| Today | $40.08 | 20.6x | -7% |
+| Start buying | $14.60 to $19.40 | 6.7x in the middle | 8% at the top, 11% in the middle |
+| Buy more | $11.30 to $14.60 | 4.3x in the middle | 18% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

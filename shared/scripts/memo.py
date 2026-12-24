@@ -28,7 +28,12 @@ def fm(v,f,cur):
 def rng_text(z,cur):
     q=lambda v:fm(v,'r',cur) if z[2]<20 or v>=20 else f'{CUR[cur]}{v:,.0f}'  # both ends rounded the same way
     return f'{q(z[0])} to {q(z[2])}'
-def zone_text(r,cur):
+def strict_text(t,r,cur):
+    p=ROOT/f'companies/{t}/strict.json'
+    if not p.exists(): return ''
+    s=json.loads(p.read_text()); q=lambda k:f"{fm(s[k][0],'px2',cur)} to {fm(s[k][1],'px2',cur)}"
+    return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from {fm(r['V']['val']['W'],'px2',cur)} to {fm(s['weighted'],'px2',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
+def zone_text(t,r,cur):
     z=r['zone']; q=lambda v:fm(v,'r',cur); rg=lambda k:rng_text(z[k],cur); P=lambda k,i,f:fm(z[k][i],f,cur); rnpv='f' not in z; odds='Both ranges count my odds of the big idea. ' if r.get('frontier',{}).get('me') else ''
     o=['## When to buy: two prices, each a range','',f"The signal today is **{z['signal'][0].lower()}**. {odds}Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.",'']
     row=lambda a,b,c,d:f'| {a} | {b} |'+('' if rnpv else f' {c} |')+f' {d} |'
@@ -38,12 +43,12 @@ def zone_text(r,cur):
     else:
         y=r['fyl'][5]; lone=' without the big idea' if odds else ''; o+=[f'| If buyers in {y} pay this many times sales | Low | Mine | High |','|---|---|---|---|']+[f"| {n} | "+' | '.join(P('s'+n,i,'x') for i in range(3))+' |' for n in('Bear','Base','Bull')]+['| Fair value per share | '+' | '.join(q(z['fv'][i]) for i in range(3))+' |','']
         o+=[f"To earn 10% a year from today's price{lone}, buyers in {y} must pay about {P('needs',0,'x')} sales in my base case and proportionally more in the bull. I assume {P('sBase',1,'x')}." if z['need'][0]>1 else f"Today's price earns 10% a year if buyers in {y} pay {P('needs',0,'x')} sales in my base case. I assume {P('sBase',1,'x')}.",'']
-    return '\n'.join(o)
+    return '\n'.join(o+[strict_text(t,r,cur)])
 def fill(t,text):
     r=json.loads((ROOT/f'companies/{t}/data/processed/results.json').read_text()); T=json.loads((ROOT/f'companies/{t}/data/processed/technicals.json').read_text()); cur=U[t][3]
     ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
         FR=lambda k:r['frontier'][k],ZN=lambda k:rng_text(r['zone'][k],cur),ZV=lambda k,i=1:r['zone'][k][i],price=r['price'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
-    text=text.replace('{{BUYZONE}}',zone_text(r,cur))
+    text=text.replace('{{BUYZONE}}',zone_text(t,r,cur))
     def sub(z):
         e,f=z[1].rsplit(':',1) if not re.fullmatch(r"ZN\('\w+'\)",z[1].strip()) else (z[1],'s'); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
     return re.sub(r'\{\{(.+?)\}\}',sub,text)

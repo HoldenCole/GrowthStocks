@@ -29,7 +29,7 @@ Returns include dividends. The last column is the return on the weighted price. 
 
 ![Value per share by scenario against today's price](charts/value.png)
 
-**Why the range stops at {{ZV('start',2):r}}.** High multiples alone would stretch it to {{ZV('fv',2):px}}, about today's price. But on my own multiples today's price returns only {{ZV('today',2):p}} a year, less than a ten-year Treasury at 5%. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
+**Why the range stops at {{ZV('start',2):r}}.** High multiples alone would stretch it to {{ZV('fv',2):px}}, about today's price. But on my own multiples today's price returns only {{ZV('today',2):p}} a year, about what a ten-year Treasury pays. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
 
 ## Where I differ from the market, and why the market may be right
 

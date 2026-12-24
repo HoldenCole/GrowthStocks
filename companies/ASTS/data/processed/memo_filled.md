@@ -21,9 +21,9 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $28.56 | -11% |
-| Start buying | $7.60 to $10.70 | 9% at the top, 12% in the middle |
-| Buy more | $5.70 to $7.60 | 19% in the middle |
+| Today | $28.56 | -7% |
+| Start buying | $7.60 to $10.70 | 13% at the top, 16% in the middle |
+| Buy more | $5.70 to $7.60 | 23% in the middle |
 
 These prices hold when the stock gets there. AST must sell shares in every case. Near today's price it sells few, and fair value runs from $8.10 to $11.40. After a fall it must sell more, so each share is worth less. The range is where price and value meet once new shares are sold from that lower price. Its ends use year-5 multiples 25% below and 50% above mine, the same rule as for the other companies.
 

@@ -1,7 +1,7 @@
 # Illumina (ILMN): a mature yardstick, priced for growth it has not shown
 
 > **This is a yardstick, not a frontier idea.** Illumina is a mature company that has led its market for years. At about $36.0B it is also far above the small and mid cap size you asked for. I modelled it in full so you can hold smaller, faster companies against it.
-> **Verdict: AVOID at $231.91.** Start buying at **$120 to $155** and buy more at **$89 to $120**. Confidence: medium to high that the price is too high, medium on the value itself. The accounts are clean and the company makes money, but the split between volume and price is my own estimate. Prices as of 23 December 2026.
+> **Verdict: AVOID at $231.91.** Start buying at **$120 to $175** and buy more at **$89 to $120**. Confidence: medium to high that the price is too high, medium on the value itself. The accounts are clean and the company makes money, but the split between volume and price is my own estimate. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -22,9 +22,9 @@ The signal today is **too dear**. Start with a small position near fair value. T
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $231.91 | 8.0x | -1% |
-| Start buying | $120 to $155 | 4.8x in the middle | 7% at the top, 10% in the middle |
-| Buy more | $89 to $120 | 3.6x in the middle | 17% in the middle |
+| Today | $231.91 | 8.0x | 2% |
+| Start buying | $120 to $175 | 4.8x in the middle | 8% at the top, 13% in the middle |
+| Buy more | $89 to $120 | 3.6x in the middle | 20% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
