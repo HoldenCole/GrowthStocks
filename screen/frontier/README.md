@@ -14,7 +14,7 @@
 | 7 | [Quantinuum](../ideas/QNT.md) (QNT) | Error-corrected quantum computers | $62.59 | 55-85% | 25% | Model done, review in progress |
 | 8 | [Silex](../ideas/SLX.md) (SLX, ASX) | Laser uranium enrichment | A$3.16 | 43-73% | not given | Model done, review in progress |
 | 9 | [Standard Nuclear](../ideas/STDN.md) (STDN) | Fuel for small reactors | $7.81 | about 61% | not given | Model done, review in progress. Lock-up ends about 12 January |
-| 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model running |
+| 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model done, review in progress |
 | 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Maybe: rests on two biopsies at the chosen dose |
 | 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Maybe |
 
