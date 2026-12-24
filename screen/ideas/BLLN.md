@@ -23,7 +23,7 @@ TTM means the last 12 months: FY2025 minus nine months 2025 plus nine months 202
 
 - **It grows fast and makes money.** Q3 had [206,000 tests, up 25%, at $589 each, up 18%][q3].
 - **Cancer is just starting.** Cancer test sales were $17.1m, [up 96%][q3]. The core pregnancy business still grew 41% to $104.3m.
-- **Guidance keeps rising.** 2026 sales are now seen at [$460m to $470m][q3].
+- **Guidance rose in November.** 2026 sales are now seen at [$460m to $470m][q3]. In August it was only kept, and the shares fell 39% in a day.
 
 ## What could go wrong
 

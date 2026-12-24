@@ -22,7 +22,7 @@ TTM means the last 12 months: FY2025 minus nine months 2025 plus nine months 202
 ## Why it could be much bigger
 
 - **Kits follow machines.** Q3 kit sales grew 79% to $17.8m and are already the [largest line][q3]. The company targets over [$400,000 a year of kits per machine][qt] (search excerpt).
-- **Big studies are choosing it.** UK Biobank picked it for [80,000 samples][q3]. GSK plans [60,000][qt].
+- **Big studies are choosing it.** UK Biobank picked it for [80,000 samples][qt]. GSK plans 60,000 (both search excerpts).
 - **Drug firms are buying.** They became the [largest customer group][q3] in Q3. Blood tests for Alzheimer's could open a clinical market.
 
 ## What could go wrong

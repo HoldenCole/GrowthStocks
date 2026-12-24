@@ -21,11 +21,11 @@ TTM means the last 12 months: FY2025 minus nine months 2025 plus nine months 202
 
 - **Sickle cell drug (risto-cel) works.** The pivotal trial [met its main goal][bio]. In 49 patients there were [no severe pain crises after engraftment][hcp]. A US filing could come [as early as year-end 2026][q3].
 - **Lung and liver drug (BEAM-302) is the bigger prize.** One 60 mg dose lifted the missing protein to [14.4 and 13.5 uM, above the 11 uM protective level][ers]. Over 100,000 Americans may have the disease, but only about 10% are diagnosed. The roughly 50-patient pivotal group should be [fully dosed in 1H27][q3].
-- **Money for now.** The company says cash lasts [into mid-2029][q3], counting $200m of loans it has not yet drawn.
+- **Money for now.** The company says cash lasts [into mid-2029][q3], counting $200m of loans that come with conditions.
 
 ## What could go wrong
 
-- **Good trial, weak sales.** The approved rival Casgevy made only [$99m in 3Q26][vx], years after launch. Risto-cel also needs harsh chemotherapy, and [one patient died][hcp] from it.
+- **Good trial, weak sales.** The approved rival Casgevy made only [$99m in 3Q26][vx], though up from $17m a year earlier. Risto-cel also needs harsh chemotherapy, and [one patient died][hcp] from it.
 - **Competition.** Beam lost an [arbitration in July][prme], so Prime Medicine can develop its own drug for the same lung disease.
 - **Dilution.** Beam burns about $400m a year. It just paid Editas [$30m in new shares][ed]. One 60 mg patient had a serious but temporary [liver enzyme rise][ers].
 

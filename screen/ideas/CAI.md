@@ -23,7 +23,7 @@ TTM means the last 12 months: FY2025 minus nine months 2025 plus nine months 202
 
 - **Volume is speeding up.** Q3 cases rose 21% to about 61,500. Growth was 15%, then 18%, then 21% [over three quarters][call].
 - **Price per test is rising too.** The underlying price was up about 19%. The blood test rate goes to [$5,250 in January 2027][call].
-- **New markets.** A relapse-tracking test is due about now. A multi-cancer screening test is coming, with [no sales in Q4 guidance][call].
+- **New markets.** A relapse-tracking test was due by year-end. A multi-cancer screening test is coming, with [no sales in Q4 guidance][call].
 
 ## What could go wrong
 

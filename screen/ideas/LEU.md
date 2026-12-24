@@ -6,7 +6,7 @@ Supplies enriched uranium for nuclear plants and is building a US enrichment pla
 |---|---|---|---|
 | Price | $79.49, down 69% from $258.05 a year ago | 23 Dec 2026 | [Price history][px] |
 | Market cap | $1.64bn basic, about $1.80bn diluted | 23 Dec 2026 | Price x shares |
-| Diluted shares | About 22.6m: 20.6m plus 2.0m warrants at $0.10. Left out: 7.0m warrants at $227 to $363, and converts at $97.50 and $229.62 | 1 Nov 2026 | [10-Q][q], [offering][off], [10-K][k], [2032 notes][cb] |
+| Diluted shares | About 22.6m: 20.6m plus 2.0m warrants at $0.10. Left out: 7.0m warrants at $227 to $363, and converts at $97.50 and $229.62 | 1 Nov 2026 | [10-Q][q], [offering][off], [10-K][k], [2032 notes][cb] (search excerpt) |
 | Net cash | About $934m: $2,236m cash, less $1,207.5m converts and $95m paid for Westerman | 30 Sep, adjusted to Oct 2026 | [XBRL][xb], [8-K][west] |
 | Revenue, TTM | $454.5m | 30 Sep 2026 | [XBRL][xb] |
 | Growth | 9M +2%, Q3 -26% | 30 Sep 2026 | [XBRL][xb] |
@@ -21,7 +21,7 @@ TTM means the last 12 months: FY2025 minus nine months 2025 plus nine months 202
 
 ## Why it could be much bigger
 
-- **Law favours it.** Russian fuel is banned, and waivers stop on [1 January 2028][wnn].
+- **Law favours it.** Russian fuel is banned, and waivers stop on [1 January 2028][inf].
 - **Orders and aid.** The backlog is [$7.0bn to 2040][inf], but $5.4bn is contingent. The Energy Department signed a [$900m fixed-price award][doe].
 - **Faster build.** It now wants all 96 machine groups running [by 2033, not 2046][inf].
 
@@ -52,7 +52,6 @@ Diluted value $1.80bn x 1.10^10 = $4.7bn. The build needs funding, so assume 5% 
 [k]: https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm
 [cb]: https://www.sec.gov/Archives/edgar/data/0001065059/000106505925000072/convertiblenotespricing.htm
 [west]: https://www.sec.gov/Archives/edgar/data/1065059/000162828026066212/leu-20261016.htm
-[wnn]: https://world-nuclear-news.org/Articles/Centrus-receives-uranium-import-waiver
 [inf]: https://theinference.org/article/centrus-accelerates-its-enrichment-buildout-to-96-cascades-by-2033-still-without-a-total-price
 [doe]: https://www.sec.gov/Archives/edgar/data/1065059/000162828026046801/leu-20260630.htm
 [feb]: https://www.fool.com/investing/2026/02/11/why-centrus-energy-stock-is-in-free-fall-today
