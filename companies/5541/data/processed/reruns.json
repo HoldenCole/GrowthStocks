@@ -1,0 +1,514 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    793.1,
+    2057.1,
+    4573.9
+   ],
+   "weighted": 2118.1,
+   "fair": 2186.8,
+   "start": [
+    1411.6,
+    1882.1
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "ni_spot",
+   "label": "Nickel stays at today's 14,880, then rises with costs, all cases",
+   "cases": [
+    919.1,
+    1554.3,
+    2181.0
+   ],
+   "weighted": 1457.3,
+   "fair": 1539.3,
+   "start": [
+    873.7,
+    1165.0
+   ],
+   "signal": "Avoid",
+   "signal_div": "Avoid"
+  },
+  {
+   "key": "ni_up",
+   "label": "Nickel 10% higher in every case from FY28",
+   "cases": [
+    965.4,
+    2504.2,
+    5111.2
+   ],
+   "weighted": 2487.0,
+   "fair": 2548.4,
+   "start": [
+    1711.5,
+    2282.0
+   ],
+   "signal": "Start buying",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "ni_dn",
+   "label": "Nickel 10% lower in every case from FY28",
+   "cases": [
+    656.3,
+    1610.0,
+    3676.0
+   ],
+   "weighted": 1689.4,
+   "fair": 1766.7,
+   "start": [
+    1096.8,
+    1462.4
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "ore_old",
+   "label": "Ore price back to its 2022 to 2024 link to nickel from FY28, all cases",
+   "cases": [
+    720.6,
+    1487.1,
+    3324.4
+   ],
+   "weighted": 1586.3,
+   "fair": 1665.7,
+   "start": [
+    981.4,
+    1308.5
+   ],
+   "signal": "Avoid",
+   "signal_div": "Avoid"
+  },
+  {
+   "key": "ore_now",
+   "label": "Ore keeps today's link to nickel, all cases",
+   "cases": [
+    1149.8,
+    2378.8,
+    4812.3
+   ],
+   "weighted": 2435.4,
+   "fair": 2497.8,
+   "start": [
+    1695.1,
+    2260.1
+   ],
+   "signal": "Start buying",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "disc0",
+   "label": "No discount for the minority stakes",
+   "cases": [
+    1005.7,
+    2630.6,
+    5543.4
+   ],
+   "weighted": 2644.4,
+   "fair": 2702.6,
+   "start": [
+    1593.5,
+    2124.6
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "disc45",
+   "label": "Discount of 45%, the top of the studies",
+   "cases": [
+    623.1,
+    1598.3,
+    3798.2
+   ],
+   "weighted": 1697.0,
+   "fair": 1774.1,
+   "start": [
+    1266.1,
+    1688.1
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "mine4",
+   "label": "Mine stakes at half of my value (discount of 62.5%)",
+   "cases": [
+    474.3,
+    1196.9,
+    3119.6
+   ],
+   "weighted": 1328.5,
+   "fair": 1413.0,
+   "start": [
+    1138.7,
+    1518.3
+   ],
+   "signal": "Avoid",
+   "signal_div": "Avoid"
+  },
+  {
+   "key": "shut28",
+   "label": "The board shuts the smelter in FY28, bear and base",
+   "cases": [
+    1430.3,
+    2756.3,
+    4573.9
+   ],
+   "weighted": 2655.7,
+   "fair": 2713.7,
+   "start": [
+    1730.7,
+    2307.5
+   ],
+   "signal": "Start buying",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "shut2",
+   "label": "The smelter shuts two years later than I assume, bear and base",
+   "cases": [
+    269.0,
+    1748.5,
+    4573.9
+   ],
+   "weighted": 1795.8,
+   "fair": 1871.0,
+   "start": [
+    1085.2,
+    1446.9
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "shut4",
+   "label": "Four years later",
+   "cases": [
+    0.0,
+    1484.2,
+    4573.9
+   ],
+   "weighted": 1582.7,
+   "fair": 1662.1,
+   "start": [
+    1008.9,
+    1345.2
+   ],
+   "signal": "Avoid",
+   "signal_div": "Avoid"
+  },
+  {
+   "key": "nobull",
+   "label": "Matte works no better in the bull case than in the base case; the plant shuts in FY31",
+   "cases": [
+    793.1,
+    2057.1,
+    4325.6
+   ],
+   "weighted": 2068.4,
+   "fair": 2138.1,
+   "start": [
+    1369.4,
+    1825.8
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "clo+",
+   "label": "Closing costs 50% more",
+   "cases": [
+    525.9,
+    1901.3,
+    4556.9
+   ],
+   "weighted": 1951.0,
+   "fair": 2023.1,
+   "start": [
+    1299.3,
+    1732.3
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "clo-",
+   "label": "Closing costs half as much",
+   "cases": [
+    1060.3,
+    2212.9,
+    4590.8
+   ],
+   "weighted": 2285.0,
+   "fair": 2350.4,
+   "start": [
+    1533.0,
+    2044.1
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "fix+",
+   "label": "Fixed cost of the plant 15% higher",
+   "cases": [
+    716.9,
+    1951.7,
+    4358.4
+   ],
+   "weighted": 2000.8,
+   "fair": 2071.9,
+   "start": [
+    1354.6,
+    1806.1
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "fix-",
+   "label": "Fixed cost of the plant 15% lower",
+   "cases": [
+    869.3,
+    2162.5,
+    4786.2
+   ],
+   "weighted": 2234.7,
+   "fair": 2301.1,
+   "start": [
+    1480.7,
+    1974.3
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "nod0",
+   "label": "No nodule work in any case",
+   "cases": [
+    793.1,
+    2048.0,
+    4010.0
+   ],
+   "weighted": 2001.2,
+   "fair": 2072.3,
+   "start": [
+    1319.0,
+    1758.7
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "nod1",
+   "label": "Nodule work certain where it beats closing, on my terms",
+   "cases": [
+    793.1,
+    2139.3,
+    5263.0
+   ],
+   "weighted": 2292.9,
+   "fair": 2358.1,
+   "start": [
+    1616.7,
+    2155.5
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "nodm",
+   "label": "Same odds, but PAMCO earns half on top of cost instead of 8% to 15%",
+   "cases": [
+    793.1,
+    2176.6,
+    5474.2
+   ],
+   "weighted": 2351.9,
+   "fair": 2415.9,
+   "start": [
+    1606.4,
+    2141.8
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "nod1m",
+   "label": "Nodule work certain and earning half on top of cost",
+   "cases": [
+    793.1,
+    3334.0,
+    7263.7
+   ],
+   "weighted": 3230.6,
+   "fair": 3277.1,
+   "start": [
+    2402.7,
+    3203.6
+   ],
+   "signal": "Buy more",
+   "signal_div": "Buy more"
+  },
+  {
+   "key": "nodpay",
+   "label": "PAMCO pays the whole refit and gets nothing back",
+   "cases": [
+    793.1,
+    2048.0,
+    4010.0
+   ],
+   "weighted": 2001.2,
+   "fair": 2072.3,
+   "start": [
+    1319.0,
+    1758.7
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "cash80",
+   "label": "Cash and the other stakes counted at 80%, because the board keeps them",
+   "cases": [
+    505.3,
+    1749.6,
+    4243.0
+   ],
+   "weighted": 1812.8,
+   "fair": 1887.6,
+   "start": [
+    1354.4,
+    1805.9
+   ],
+   "signal": "Watch",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "yen",
+   "label": "Yen at 140 per dollar from FY28",
+   "cases": [
+    743.1,
+    1769.0,
+    3635.6
+   ],
+   "weighted": 1783.2,
+   "fair": 1858.7,
+   "start": [
+    1150.1,
+    1533.4
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "r8",
+   "label": "Discount rate 8%",
+   "cases": [
+    773.5,
+    2152.2,
+    5054.6
+   ],
+   "weighted": 2250.1,
+   "fair": 2339.2,
+   "start": [
+    1466.7,
+    1955.6
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "r12",
+   "label": "Discount rate 12%",
+   "cases": [
+    812.7,
+    1977.6,
+    4183.7
+   ],
+   "weighted": 2011.1,
+   "fair": 2063.2,
+   "start": [
+    1363.8,
+    1818.3
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "odds1",
+   "label": "Bull odds 10%, bear 45%",
+   "cases": [
+    793.1,
+    2057.1,
+    4573.9
+   ],
+   "weighted": 1740.0,
+   "fair": 1816.3,
+   "start": [
+    1104.8,
+    1473.0
+   ],
+   "signal": "Avoid",
+   "signal_div": "Watch"
+  },
+  {
+   "key": "odds2",
+   "label": "Bull odds 30%, bear 25%",
+   "cases": [
+    793.1,
+    2057.1,
+    4573.9
+   ],
+   "weighted": 2496.1,
+   "fair": 2557.3,
+   "start": [
+    1718.4,
+    2291.2
+   ],
+   "signal": "Start buying",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "me0",
+   "label": "No odds on the big idea",
+   "cases": [
+    793.1,
+    2057.1,
+    4573.9
+   ],
+   "weighted": 2118.1,
+   "fair": 2118.1,
+   "start": [
+    1342.0,
+    1789.4
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  },
+  {
+   "key": "me5",
+   "label": "Big idea at 5%",
+   "cases": [
+    793.1,
+    2057.1,
+    4573.9
+   ],
+   "weighted": 2118.1,
+   "fair": 2289.9,
+   "start": [
+    1515.9,
+    2021.2
+   ],
+   "signal": "Watch",
+   "signal_div": "Start buying"
+  }
+ ]
+}
