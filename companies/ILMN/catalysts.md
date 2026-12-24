@@ -1,6 +1,6 @@
 # ILMN catalysts, next 12 to 24 months
 
-Illumina is a comparison point: it is far above the small and mid cap size range. Dates marked (est.) are vendor estimates or my reading of last year's pattern. Sources are in `data/research.md` sections B, C, D, G, I and K.
+Illumina is a yardstick, not a frontier idea: a mature company, far above the small and mid cap size range. Dates marked (est.) are vendor estimates or my reading of last year's pattern. Sources are in `data/research.md` sections B, C, D, G, I and K.
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
@@ -8,7 +8,8 @@ Illumina is a comparison point: it is far above the small and mid cap size range
 | About 4 Feb 2027 (est.) | Q4 results and first formal 2027 guidance | Sales guided at $4.95B or more, margin 26% or more | Below $4.85B, or margin below 25% | Moves probability between base and bull or bear |
 | Late Apr 2027 (est.) | Q1 results, first quarter against an easy comparison | Clinical growth 15% or more, research flat | Clinical below 12% | `g_vc`, `g_vr` |
 | First half 2027 | New enterprise software goes live | No disruption | Late shipments or a control weakness | `oneoff`, timing |
-| 2027 | Clinical use of NovaSeq X moves from 78% to 80-85% | X share of sales rises faster than X share of output | X share of sales stalls near 60%: X prices are falling | `v_c`, `dp_x` |
+| 2027 | Clinical use of NovaSeq X moves from 78% to 80-85% | X share of sales rises faster than X share of output | X share of sales stalls near 60%: X prices are falling again | `v_c`, `dp_x`: 9% instead of 6% |
+| Each quarter of 2027 | Consumables per NovaSeq X, as told on the calls | Stays at $1.3M or more | Company stops giving it, or it slips below $1.2M | `x_n`, `g_vc`: about $120M of 2027 sales |
 | 2027 | Roche, Element and Ultima ramp up | Placements stay above 75 a quarter | A top cancer or prenatal lab names a second supplier | `dp_x`, `x_n`; bear odds to 40-45% |
 | 2027 (no date) | China response to the US import listing of BGI and MGI | None | New export ban | `cn`: about 5% of sales |
 | 2027 (no date) | Munich patent ruling: appeal or enforcement | Overturned or settled | Injunction enforced or copied elsewhere | `g_mt` |

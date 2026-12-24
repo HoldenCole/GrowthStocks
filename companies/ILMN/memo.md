@@ -1,6 +1,6 @@
-# Illumina (ILMN): a repaired leader priced for growth it has not shown
+# Illumina (ILMN): a mature yardstick, priced for growth it has not shown
 
-> **Comparison point, not a candidate.** At about {{mktcap:m}}, Illumina is far above the small and mid cap size you asked for. I modelled it in full so you can hold smaller companies against it.
+> **This is a yardstick, not a frontier idea.** Illumina is a mature company that has led its market for years. At about {{mktcap:m}} it is also far above the small and mid cap size you asked for. I modelled it in full so you can hold smaller, faster companies against it.
 > **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**. Confidence: medium to high that the price is too high, medium on the value itself. The accounts are clean and the company makes money, but the split between volume and price is my own estimate. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
@@ -12,13 +12,15 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
+**Two ways to state the return.** The weighted column is the return on the average future price: {{V('irr5','W'):p1}} a year over five years. The average of the three returns is lower, {{(V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull')):p1}} a year, because one big win lifts the average price more than it lifts the average return.
+
 **How exact is this?** A fair range for the weighted value is $115 to $170. Two methods feed it. My cash flow model gives {{V('dcf','Base'):px}} in the base case and the year-five sale value gives {{V('pvexit','Base'):px}}. The gap is there because buyers of lab companies accept lower returns than the {{K('wacc'):p}} a year I ask for.
 
 ## The case in five points
 
 1. **The business is healthy again.** Sales excluding tariff refunds rose 7.6% in the third quarter. The operating margin was 25%, up from 21% for all of 2024. Net debt is under half a billion dollars.
 2. **All of the growth is clinical.** Clinical consumables grew 14% last quarter outside China. Research fell 6%. Without the SomaLogic purchase and currency, total sales grew about 5%.
-3. **Customers sequence far more and pay far less per unit.** Volume grows more than 30% a year, yet consumables sales grow about 6%. Price per unit of output falls 18-19% a year.
+3. **Customers sequence far more and pay far less per unit.** Volume grows more than 30% a year, yet consumables sales grow about 6%. So sales per unit of output fall 18-19% a year. Part of that ends when customers finish moving to the newest machine. Part does not.
 4. **The price needs a much faster company.** To earn {{K('wacc'):p}} a year from here, sales must grow about {{REV(2)['g']:p}} a year for ten years, at a margin equal to the best of the last eight. My base case grows about {{(R('rev','Base','FY36')/R('rev','Base','FY26'))**.1-1:p}}.
 5. **A well-informed holder has mostly gone.** Funds run by a sitting director (Corvex) sold 3.6 million shares for $719M between May and November 2026, about 94% of their stake. The average price was $198.52.
 
@@ -28,9 +30,19 @@
 
 **The market's view.** The average analyst target is about $247. The argument goes like this. Customers are moving to the NovaSeq X, a new machine that cuts the cost of sequencing by about two thirds. That move hides strong demand, because each customer who switches pays less per unit. Once they have all switched, volume growth should turn into sales growth.
 
-**What I found.** The company discloses what share of output and what share of sales run on the NovaSeq X. From those two numbers I can work out relative prices. A unit of output on the NovaSeq X cost about 36% of the older machines' price at the end of 2024. It is about 29% now. Averaged over the last four quarters, that ratio was about 15% lower than a year before. So the new machine is getting cheaper too, and I estimate about a third of the total price fall will not end when the switch ends. **This is weaker evidence than I would like.** The inputs are rounded, and the latest quarter alone shows a drop of only 3%. I assume 9% for 2027, between the two. If 3% is the true rate, my base case is too low.
+**What I found.** The company discloses what share of output and what share of sales run on the NovaSeq X. From those two numbers I can work out its price against the older machines.
 
-**Against consensus.**
+| | Q4 24 | Q1 25 | Q2 25 | Q3 25 | Q4 25 | Q1 26 | Q2 26 | Q3 26 |
+|---|---|---|---|---|---|---|---|---|
+| NovaSeq X price as a share of older machines' | 36% | 36% | 35% | 29% | 31% | 27% | 29% | 29% |
+
+- **It fell in one step, not steadily.** Nearly all of the drop came in the third quarter of 2025. There has been no clear trend since. My first draft read this as a trend and cut the price 9% in 2027. That was too harsh.
+- **Management agrees that most of the drag is over.** In November it said pricing headwinds on the NovaSeq X were "largely behind the business in research and substantially behind in clinical" (Quartr's summary of the UBS conference). In October the finance chief said the drag from the switch would be lower in 2027 than in 2026.
+- **But the price is still falling.** Output grew more than 30% this year while clinical sales rose and research sales shrank. In my fit, those facts go together only if the NovaSeq X price fell at least about 6% (Evidence tab). I use 6% for 2027, then 7% for two years as cheaper rivals and Illumina's own larger flow cell arrive. That last step is my judgment.
+
+**How the pieces add up.** On this measure the average price fell 11% in the latest quarter, and between 24% and 29% in the three before. The 18-19% a year above is a different measure. It also moves with which customers and machines are growing, and mine holds older machines' prices flat. The NovaSeq X itself getting cheaper explains about a third of the fall over four quarters, but only about an eighth in the latest one.
+
+**Against consensus.** My base case is close to consensus: sales are {{1-R('rev','Base','FY27')/4943.8:p1}} lower in 2027 and {{1-R('rev','Base','FY28')/5322.3:p1}} lower in 2028. Earnings are slightly higher because I use an adjusted operating margin of about 25.3% for 2027. Analysts seem to use about 24.5%. My figure comes from the company's aim of 500 basis points of expansion since 2024, before deals, less about a point for SomaLogic. **So I do not disagree with the forecasts very much. I disagree with paying {{price/((R('ni','Base','FY27')+(R('amort','Base','FY27')+R('c_one','Base','FY27'))*.79)/R('sh','Base','FY27')):n}} times 2027 earnings for them.**
 
 | | My base case | Consensus |
 |---|---|---|
@@ -39,20 +51,22 @@
 | Adjusted earnings per share 2027 | {{(R('ni','Base','FY27')+(R('amort','Base','FY27')+R('c_one','Base','FY27'))*.79)/R('sh','Base','FY27'):px}} | $6.17 |
 | Adjusted earnings per share 2028 | {{(R('ni','Base','FY28')+(R('amort','Base','FY28')+R('c_one','Base','FY28'))*.79)/R('sh','Base','FY28'):px}} | $7.08 |
 
-My sales are 2-4% lower through 2030. My earnings are slightly higher, because I accept the company's 25.5% starting margin for 2027 while analysts seem to use about 24.5%. **So I do not disagree with the forecasts very much. I disagree with paying {{price/((R('ni','Base','FY27')+(R('amort','Base','FY27')+R('c_one','Base','FY27'))*.79)/R('sh','Base','FY27')):n}} times 2027 earnings for them.**
+**My three cases together are more cautious.** Weighted by their odds, sales are {{1-(V('prob','Bear')*R('rev','Bear','FY27')+V('prob','Base')*R('rev','Base','FY27')+V('prob','Bull')*R('rev','Bull','FY27'))/4943.8:p}} below consensus in 2027 and {{1-(V('prob','Bear')*R('rev','Bear','FY28')+V('prob','Base')*R('rev','Base','FY28')+V('prob','Bull')*R('rev','Bull','FY28'))/5322.3:p}} below in 2028. Only the bull case has management reaching its high single digit aim on time ({{R('rev','Bull','FY27')/(R('rev','Bull','FY26')+37)-1:p}} growth in 2027).
 
 **Why the market may be right.**
 
-- The company says the price drag from switching will be smaller in 2027 than in 2026. It also says customers who finished switching saw growth speed up in the second year.
+- Customers who finished switching saw growth speed up in the second year, the company says.
 - About 360 NovaSeq X machines were placed in the last four quarters, even as three rivals launched cheaper ones. That is more than in the launch year.
-- Growth of this kind has been done from this size. Intuitive Surgical went from $4.5B of sales in 2019 to $10.1B in 2025, 14.5% a year. Illumina would have to do it while its price per unit keeps falling.
+- Growth of this kind has been done from this size. Intuitive Surgical went from $4.5B of sales in 2019 to $10.1B in 2025, 14.5% a year. But Thermo Fisher managed 10.1% a year from 2015 to 2025 with large purchases. Illumina's own sales fell between 2021 and 2025.
 - If you give a 5% chance to a company worth $600 a share today (sequencing becomes routine medical care and Illumina keeps its lead), the weighted value rises to {{.95*V('val','W')+.05*600:px}}. You need about a {{(price-V('val','W'))/(600-V('val','W')):p}} chance of that outcome to justify today's price.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
 ## The business
 
-Illumina sells machines that read DNA, and the chemicals and flow cells each run uses up. The machine is the razor and the consumables are the blades. A NovaSeq X costs about $1M and uses about $1.3M of consumables a year. I have that slipping to about ${{R('pt','Base','FY27'):n1}}M in 2027, because machines are being added faster than work.
+Illumina sells machines that read DNA, and the chemicals and flow cells each run uses up. The machine is the razor and the consumables are the blades. A NovaSeq X costs about $1M.
+
+**Use per machine is a place where I differ from management.** In April the chief executive said each NovaSeq X uses "around or above $1.3 million" of consumables a year and should stay "at that level, if not above". My estimate of the average slipped about 7% this year, because machines were added faster than work. The company does not disclose this split. I have it going from ${{R('pt','Base','FY26'):n2}}M in 2026 to ${{R('pt','Base','FY27'):n2}}M in 2027. New clinical machines take at least six to nine months to fill, so management may be right. If use held at the 2026 level, 2027 sales would be about ${{(R('pt','Base','FY26')-R('pt','Base','FY27'))*(R('xb','Base','FY26')+R('xb','Base','FY27'))/2:n}}M higher, enough to reach the company's aim.
 
 | Business | First nine months of 2026, before refund credits | What to know |
 |---|---|---|
@@ -88,22 +102,23 @@ Complete Genomics and its former parent MGI matter less in the US now, because o
 | Adjusted operating margin | 28.8% | 25.0% |
 | Adjusted earnings per share | $1.62 | $1.44 |
 
-I use the clean figures throughout. The fourth quarter also has an extra week worth about $22M, which drops out in 2027.
+The forecast starts from the clean figures. The fourth quarter also has an extra week. I take it as worth about $22M, from the company's "maybe half a point" of the year in July. In October it called the effect "quite minimal".
 
-| Base case | FY25 actual | FY26 | FY27 | FY28 | FY31 | FY36 |
+| Base case | FY25 actual | FY26 without refunds | FY27 | FY28 | FY31 | FY36 |
 |---|---|---|---|---|---|---|
-| Sales | ${{HA('Total revenue','2025-12-31'):n}}M | ${{R('rev','Base','FY26'):n}}M | ${{R('rev','Base','FY27'):n}}M | ${{R('rev','Base','FY28'):n}}M | ${{R('rev','Base','FY31'):n}}M | ${{R('rev','Base','FY36'):n}}M |
-| Growth in output (DNA read) | | | {{R('g_vt','Base','FY27'):p}} | {{R('g_vt','Base','FY28'):p}} | {{R('g_vt','Base','FY31'):p}} | {{R('g_vt','Base','FY36'):p}} |
-| Change in price per unit | | | {{R('g_rg','Base','FY27'):p}} | {{R('g_rg','Base','FY28'):p}} | {{R('g_rg','Base','FY31'):p}} | {{R('g_rg','Base','FY36'):p}} |
-| Gross margin | {{HA('Gross profit','2025-12-31')/HA('Total revenue','2025-12-31'):p}} | {{R('gp','Base','FY26')/R('rev','Base','FY26'):p}} | {{R('gp','Base','FY27')/R('rev','Base','FY27'):p}} | {{R('gp','Base','FY28')/R('rev','Base','FY28'):p}} | {{R('gp','Base','FY31')/R('rev','Base','FY31'):p}} | {{R('gp','Base','FY36')/R('rev','Base','FY36'):p}} |
-| Operating margin | {{HA('Operating income','2025-12-31')/HA('Total revenue','2025-12-31'):p}} | {{R('ebit','Base','FY26')/R('rev','Base','FY26'):p}} | {{R('ebit','Base','FY27')/R('rev','Base','FY27'):p}} | {{R('ebit','Base','FY28')/R('rev','Base','FY28'):p}} | {{R('ebit','Base','FY31')/R('rev','Base','FY31'):p}} | {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} |
-| Free cash flow | ${{HA('Free cash flow (CFO less capex)','2025-12-31'):n}}M | ${{R('fcf','Base','FY26'):n}}M | ${{R('fcf','Base','FY27'):n}}M | ${{R('fcf','Base','FY28'):n}}M | ${{R('fcf','Base','FY31'):n}}M | ${{R('fcf','Base','FY36'):n}}M |
+| Sales | ${{HA('Total revenue','2025-12-31'):n}}M | ${{R('rev','Base','FY26')+37:n}}M | ${{R('rev','Base','FY27'):n}}M | ${{R('rev','Base','FY28'):n}}M | ${{R('rev','Base','FY31'):n}}M | ${{R('rev','Base','FY36'):n}}M |
+| Growth in output (DNA read) | | {{R('g_vt','Base','FY26'):p}} | {{R('g_vt','Base','FY27'):p}} | {{R('g_vt','Base','FY28'):p}} | {{R('g_vt','Base','FY31'):p}} | {{R('g_vt','Base','FY36'):p}} |
+| Change in price per unit | | {{R('g_rg','Base','FY26'):p}} | {{R('g_rg','Base','FY27'):p}} | {{R('g_rg','Base','FY28'):p}} | {{R('g_rg','Base','FY31'):p}} | {{R('g_rg','Base','FY36'):p}} |
+| Gross margin | {{HA('Gross profit','2025-12-31')/HA('Total revenue','2025-12-31'):p1}} | {{(R('gp','Base','FY26')-42)/(R('rev','Base','FY26')+37):p1}} | {{R('gp','Base','FY27')/R('rev','Base','FY27'):p1}} | {{R('gp','Base','FY28')/R('rev','Base','FY28'):p1}} | {{R('gp','Base','FY31')/R('rev','Base','FY31'):p1}} | {{R('gp','Base','FY36')/R('rev','Base','FY36'):p1}} |
+| Operating margin | {{HA('Operating income','2025-12-31')/HA('Total revenue','2025-12-31'):p1}} | {{(R('ebit','Base','FY26')-33)/(R('rev','Base','FY26')+37):p1}} | {{R('ebit','Base','FY27')/R('rev','Base','FY27'):p1}} | {{R('ebit','Base','FY28')/R('rev','Base','FY28'):p1}} | {{R('ebit','Base','FY31')/R('rev','Base','FY31'):p1}} | {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p1}} |
+| Free cash flow | ${{HA('Free cash flow (CFO less capex)','2025-12-31'):n}}M | ${{R('fcf','Base','FY26')-32:n}}M | ${{R('fcf','Base','FY27'):n}}M | ${{R('fcf','Base','FY28'):n}}M | ${{R('fcf','Base','FY31'):n}}M | ${{R('fcf','Base','FY36'):n}}M |
 | Diluted shares, millions | {{HA('Weighted diluted shares (m)','2025-12-31'):n}} | {{R('sh','Base','FY26'):n}} | {{R('sh','Base','FY27'):n}} | {{R('sh','Base','FY28'):n}} | {{R('sh','Base','FY31'):n}} | {{R('sh','Base','FY36'):n}} |
 
-FY26 is as reported, so its sales include the $37M refund credit. Output and price rows cover high-volume machines outside China. Operating margin here is after stock compensation and all other costs.
+FY26 leaves out the refunds: $37M added back to sales, $33M taken off operating profit and $32M of refund cash taken off free cash flow. As reported, the FY26 operating margin would be {{R('ebit','Base','FY26')/R('rev','Base','FY26'):p1}}. Output and price rows cover high-volume machines outside China, and FY26 is my fit to reported growth. That is why the price fall is 17% here and 18-19% for all consumables. Operating margin here is after stock compensation and all other costs.
 
 - **Adjusted earnings already include stock compensation.** Illumina does not add it back, unlike many technology companies. I checked: every listed adjustment last quarter came to $20M, against $74M of stock compensation. I do not deduct it a second time.
-- **2027 looks slow in my model.** Growth is {{R('rev','Base','FY27')/(R('rev','Base','FY26')+37)-1:p1}}, or about 5% without the extra week. Machine sales fall from a record year. The company's aim is high single digits. The last two quarters outside China, on its own like-for-like measure, were 8.1% and then 4.7%.
+- **2027 is slower than the company's aim.** Growth is {{R('rev','Base','FY27')/(R('rev','Base','FY26')+37)-1:p1}}, or about 6% without the extra week. The aim is high single digits. Machine sales fall from a record year. Outside China, the company's own like-for-like growth was 8.1% in the second quarter and 4.7% in the third. Its guidance for the fourth is about 4.5%, in a quarter with an extra week. The company's definition of like-for-like does not mention that week. If it is worth the $22M I use, growth without it is nearer 2.5%. If it is "quite minimal", 4.5% stands.
+- **The base case already assumes some recovery.** High-volume clinical sales grow {{R('g_ch','Base','FY27'):p}} in 2027, the same as my estimate for 2026. But reported clinical growth, which includes smaller machines, slowed from 20% to 14% during the year. The adjusted margin rises from 23.6% to about 25.3%. That needs about 55 cents of profit from each extra dollar of sales. It is possible because consumables earn about 85 cents before overhead, but it leaves no room for a price cut. One point less margin every year takes about $4 to $5 off the base value.
 - **Capital spending has to rise.** It was 3.4% of sales in 2025, well below depreciation. That cannot last with output up more than 20% a year.
 - **Buybacks are the main use of cash.** The company bought 7.8 million shares in 2025 at about $96. It nearly stopped at $191 in the third quarter. I assume it spends most of its free cash flow on them.
 - **Debt is easy to carry.** There is $1.8B of fixed-rate notes, the next due in December 2027, against $1.3B of cash. I assume each is replaced when due.
@@ -117,22 +132,22 @@ I weight two methods equally: ten years of cash flow plus a ten-year fade, and a
 
 | | What happens | Sales 2031 | Operating margin 2031 | Price in 2031, EBITDA multiple |
 |---|---|---|---|---|
-| Bear ({{V('prob','Bear'):p}}) | Price war. Big labs add a second supplier. China bans it again. A class action is settled. R&D and overhead are cut by about a fifth | {{R('rev','Bear','FY31'):m}} | {{R('ebit','Bear','FY31')/R('rev','Bear','FY31'):p}} | {{K('exit_eb5','Bear'):x}} |
+| Bear ({{V('prob','Bear'):p}}) | Orders in hand carry 2027. From 2028 a price war, second suppliers at big labs, a new China ban and a class action settlement. R&D and overhead are cut by about a fifth | {{R('rev','Bear','FY31'):m}} | {{R('ebit','Bear','FY31')/R('rev','Bear','FY31'):p}} | {{K('exit_eb5','Bear'):x}} |
 | Base ({{V('prob','Base'):p}}) | High-volume clinical sales grow {{R('ch','Base','FY27')/R('ch','Base','FY26')-1:p}} in 2027, fading to about {{R('ch','Base','FY31')/R('ch','Base','FY30')-1:p}} by 2031. Research is flat. Prices keep slipping | {{R('rev','Base','FY31'):m}} | {{R('ebit','Base','FY31')/R('rev','Base','FY31'):p}} | {{K('exit_eb5','Base'):x}} |
-| Bull ({{V('prob','Bull'):p}}) | Rivals stay small. Cancer-recurrence tests and national genome projects scale. New products become a second business | {{R('rev','Bull','FY31'):m}} | {{R('ebit','Bull','FY31')/R('rev','Bull','FY31'):p}} | {{K('exit_eb5','Bull'):x}} |
+| Bull ({{V('prob','Bull'):p}}) | Management hits its 2027 aim on time. Rivals stay small. Cancer-recurrence tests and national genome projects scale. New products become a second business | {{R('rev','Bull','FY31'):m}} | {{R('ebit','Bull','FY31')/R('rev','Bull','FY31'):p}} | {{K('exit_eb5','Bull'):x}} |
 
-These multiples apply before stock compensation. On the basis used for peers they are about 11x, 18x and 22x.
+These multiples apply before stock compensation. After it, which is the basis used for peers, they are about 11x, 18x and 22x. My 18x is a fifth below Danaher, Agilent and Thermo Fisher. That is not because Illumina will grow more slowly than they do. It is because today's multiples for lab companies are high and I do not want the value to rest on them lasting. It is still generous: my own cash flow model supports only about 12x at that date.
 
-**Why these odds.** Bear at {{V('prob','Bear'):p}}: three cheaper rivals arrived within months, prices are already falling, and sales in 2025 were below 2021. Bull at {{V('prob','Bull'):p}}: it needs strong clinical growth, firm prices and new products together. The Valuation tab shows other odds. With 10 points moved from bear to bull, the weighted value is still well short of the price.
+**Why these odds.** Bear at {{V('prob','Bear'):p}}: three cheaper rivals arrived within months, buyers are few and large, and sales in 2025 were below 2021. I did not cut these odds after deciding that price had fallen in a step, because that finding is already in the base case. Bull at {{V('prob','Bull'):p}}: it needs strong clinical growth, firm prices and new products together. The Valuation tab shows other odds. With 25% bear, 55% base and 20% bull it is about ${{.25*V('val','Bear')+.55*V('val','Base')+.2*V('val','Bull'):n}}. With 10 points moved from bear to bull it is still well short of the price.
 
-**The bear case is not a bankruptcy.** Illumina still makes money in it. Sales fall about a fifth, the operating margin drops to {{R('ebit','Bear','FY28')/R('rev','Bear','FY28'):p}} in 2028, and the multiple shrinks with it. That is enough to lose {{abs(V('UP','Bear')):p}} of value. The stock has already fallen 83% from a peak once in the past five years.
+**The bear case is not a bankruptcy.** Illumina still makes money in it. Sales fall about a fifth, the operating margin drops to {{R('ebit','Bear','FY29')/R('rev','Bear','FY29'):p}} in 2029, and the multiple shrinks with it. That is enough to lose {{abs(V('UP','Bear')):p}} of value. The stock has already fallen 83% from a peak once in the past five years.
 
 ![Free cash flow and net cash by scenario](charts/cash.png)
 
 **What moves the answer.**
 
 - **Growth matters most.** Three points more growth every year lifts the base cash flow value by about a third. It takes about six more points to reach today's price.
-- **The discount rate.** At 8% instead of {{K('wacc'):p}}, the base cash flow value is about $185, still short of the price.
+- **The discount rate.** At 8% instead of {{K('wacc'):p}}, the base cash flow value is about $190, still short of the price.
 - **Margins matter less.** Three points more margin every year adds about a tenth.
 
 **Peers.** Thermo Fisher, Danaher and Agilent trade at 23 to 25 times EBITDA after stock compensation. Illumina trades at {{C('EV / EBITDA'):n}} times. At the peer multiple it would be worth about $183 a share.
@@ -143,7 +158,7 @@ These multiples apply before stock compensation. On the basis used for peers the
 
 - **11 January 2027:** J.P. Morgan conference. Last year the company gave early fourth-quarter figures that week.
 - **About 4 February 2027:** fourth-quarter results and the first formal 2027 guidance. This is the main test. High single digits needs like-for-like growth to nearly double.
-- **During 2027:** clinical use of the NovaSeq X should pass 80%. Watch whether its share of sales catches up with its share of output.
+- **During 2027:** clinical use of the NovaSeq X should pass 80%. Watch whether its share of sales catches up with its share of output. That would show use per machine and price holding together.
 - **20 March 2028:** trial date for a class action in California. The company has set aside nothing and gives no estimate.
 
 **Chart.** The stock is {{abs(T['dd_high']):p}} below its October high and {{T['price']/T['sma200']-1:p}} above its 200-day average. It fell 18.6% after third-quarter results that beat guidance, which shows how much was expected. It has since recovered to its 50-day average. The chart gives no buy signal near a price I would pay.
@@ -156,7 +171,7 @@ These multiples apply before stock compensation. On the basis used for peers the
 - **China.** About 5% of sales can stop on one decision, as machine sales did in 2025.
 - **Patents and lawsuits.** By Element's account, a Munich court ruled in July 2026 that some Illumina machines infringe its patent. The 10-Q does not mention it.
 
-**It is three years on and the stock is down 70%. What happened?** Two of the largest cancer and prenatal test makers qualified Roche and Ultima for new products in 2027. Illumina cut prices to keep the rest. Then China shut it out again. Sales in 2029 were {{R('rev','Bear','FY29'):m}} and adjusted earnings were about {{(R('ni','Bear','FY29')+(R('amort','Bear','FY29')+R('c_one','Bear','FY29'))*.79)/R('sh','Bear','FY29'):px}} a share instead of the $7.90 analysts expected. Investors stopped paying a growth multiple. Nothing on that list is exotic.
+**It is three years on and the stock has halved, to about ${{R('px_index','Bear','FY29')*price:n}}. What happened?** During 2027 two of the largest cancer and prenatal test makers qualified Roche and Ultima for new products. In 2028 they moved volume and Illumina cut prices to keep the rest. Then China shut it out again. Sales in 2029 were {{R('rev','Bear','FY29'):m}} and adjusted earnings were about {{(R('ni','Bear','FY29')+(R('amort','Bear','FY29')+R('c_one','Bear','FY29'))*.79)/R('sh','Bear','FY29'):px}} a share instead of the $7.90 analysts expected. By 2031 the multiple had shrunk too, and the price was {{V('p5','Bear'):px}}. Nothing on that list is exotic.
 
 **What would make me change my mind (up).** Two quarters in a row of like-for-like growth above 8%, with NovaSeq X's share of sales rising faster than its share of output. That would show price is holding. Or a price near {{buy:px}}. The stock was at $113 in February 2026.
 
@@ -165,10 +180,10 @@ These multiples apply before stock compensation. On the basis used for peers the
 ## What I could not verify
 
 - **Clinical and research sales in dollars.** The company gives growth rates and a rough share. My split of consumables is an estimate built from the NovaSeq X figures.
-- **Price per unit of output.** Not disclosed. I worked it out from rounded shares. One point of rounding moves the NovaSeq X price ratio between 27% and 31%.
+- **Price per unit of output.** Not disclosed. I worked it out from rounded shares. One point of rounding moves the latest NovaSeq X price ratio between 27% and 31%, which is as large as most of the moves since the step.
 - **Margins by product.** Not disclosed. I fitted costs to the clean third-quarter margin.
 - **SomaLogic sales.** Not disclosed. I inferred about $26M a quarter.
-- **Call details.** Machine counts, volume growth and the 25.5% margin floor for 2027 come from third-party transcripts and articles, not filings.
+- **Call details.** Machine counts, volume growth, use per machine and pricing comments come from third-party transcripts and summaries, not filings. A 25.5% margin "starting point" for 2027 appears in one article as the company's. The transcript extract shows the conference moderator said it. The chief executive repeated only the 500 basis point aim and declined to guide.
 - **Market share.** Analysts quoted by Reuters say about 70% of a $7.3B market. My sales figure divided by that market gives about 58%, so one of the two is defined differently.
 - **Rival prices.** These are makers' claims. They leave out sample preparation and labour, and are not like for like.
 - **The German ruling and its cost.** I have only Element's version.
