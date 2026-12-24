@@ -9,9 +9,9 @@
 | Against price | {{V('UP','Bear'):pp}} | {{V('UP','Base'):pp}} | {{V('UP','Bull'):pp}} | {{V('UP','W'):pp}} |
 | Share price in 5 years | {{V('p5','Bear'):px}} | {{V('p5','Base'):px}} | {{V('p5','Bull'):px}} | {{V('p5','W'):px}} |
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
-| Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
+| Yearly return, 10 years | near total loss | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A fair range for the weighted value, before the big idea, is $4 to $10. The two ends come from discount rates two points higher and two points lower. A rough cross-check, valuing Fervo's first 491 MW at what buyers pay for Ormat's plants and taking off the spending still to come, gives about {{(R('x_sop','Base','FY31')+mktcap-ev)/shares:px}} a share before overheads and before any later plants. Both answers sit far below {{price:px}}.
+**How exact is this?** Not very. A fair range for the weighted value, before the big idea, is $4.40 to $7.50, which is one point either way on the discount rates. A rough cross-check, valuing Fervo's first 491 MW at what buyers pay for Ormat's plants and taking off the spending still to come, gives about {{(R('x_sop','Base','FY31')+mktcap-ev)/shares:px}} a share before any later plants. Both answers sit far below {{price:px}}.
 
 The average of the three yearly returns is {{V('irr5avg','W'):p}}. The market values the company at about {{mktcap:m}} with every option counted ({{shares:n1}}M shares), or {{ev:m}} after cash, debt, unpaid building bills and outside owners.
 
@@ -21,9 +21,9 @@ The average of the three yearly returns is {{V('irr5avg','W'):p}}. The market va
 
 1. **It works, so far.** The first 33 MW plant in Utah opened on 30 September 2026, one day before its deadline. Blocks 2 and 3 are due by 1 January 2027. No plant of this kind has run at this size before.
 2. **Signed is not the same as dated.** Contracts total 1,054 MW. Only about 604 MW of them have a date before 2031. Around 400 MW is being renegotiated for "circling 2032", and by size I read that as the California contracts.
-3. **A plant at today's cost earns about what the money costs.** At $5,500 per kilowatt (kW), the target for the next plants, a new plant earns {{R('x_r55','Base','FY31'):p1}} a year before tax and overheads in my base cooling case. At $3,000, the long-term goal, it earns {{R('x_r3','Base','FY31'):p}}. The stock is a bet on that fall in cost.
+3. **A plant at today's cost earns about what the money costs.** Blocks 1 to 3 cost about $7,000 per kilowatt (kW). A plant at that cost earns {{R('x_r7','Base','FY31'):p1}} a year before tax and overheads. The Google blocks earn about {{R('x_gt','Base','FY31'):p1}} after tax on their whole cost in my base case. At $3,000 per kW, the long-term goal, a new plant earns {{R('x_r3','Base','FY31'):p}} before tax. The stock is a bet on that fall in cost.
 4. **The one long test well is cooling.** The Nevada pilot held steady for about two years, with long stops, then lost about 12F between November 2025 and May 2026. That is about 25F a year. Utah wells flow about three times harder and may behave better. No outside report says so.
-5. **The price needs plants that nobody has ordered.** After giving full credit for the first 491 MW and charging for overheads, {{R('x_need','Base','FY31'):m}} of today's value has to come from plants not yet started. At the value each adds in my base case, no realistic number is enough. At bull case economics it takes about {{R('x_mwu','Base','FY31')/1000:n1}} GW, seven times the first 491 MW.
+5. **The price needs plants that nobody has ordered.** After giving full credit for the first 491 MW and charging for overheads, {{R('x_need','Base','FY31'):m}} of today's value has to come from plants not yet started. At the value each adds in my base case, that takes about {{R('x_mwb','Base','FY31')/1000:n}},000 MW, three times all US geothermal. At bull case economics it takes about {{R('x_mwu','Base','FY31')/1000:n}},000 MW.
 
 ![Value per share by scenario against today's price](charts/value.png){4.8}
 
@@ -39,7 +39,7 @@ The average of the three yearly returns is {{V('irr5avg','W'):p}}. The market va
 | My base case | {{R('rev','Base','FY27'):m}} | {{R('rev','Base','FY28'):m}} | {{R('rev','Base','FY29'):m}} | {{R('rev','Base','FY30'):m}} |
 | My bull case, all on the company's dates | {{R('rev','Bull','FY27'):m}} | {{R('rev','Bull','FY28'):m}} | {{R('rev','Bull','FY29'):m}} | {{R('rev','Bull','FY30'):m}} |
 
-- **2028.** The company plans first Google power in mid 2028 and all 396 MW by December. Even on that plan I get only {{R('rev','Bull','FY28'):m}}. Consensus needs the units to open in the first half.
+- **2028.** The company plans first Google power in mid 2028 and all 396 MW by December. Even on that plan I get only {{R('rev','Bull','FY28'):m}}. Consensus needs all 396 MW running by about late July. This gap hardly matters: two units in 2028 instead of one adds about $0.03 to the weighted value.
 - **2029 and 2030.** Every dated contract at full output earns about $380M in 2029, or about $473M with the Corsac plant in Nevada. Consensus for 2030 needs plants that have no dated contract today.
 
 **My view on profit.** For 2030 I expect EBITDA before stock pay of {{R('ebitda_adj','Base','FY30'):m}} against a consensus of $485M, and net income of about {{R('ni','Base','FY30'):m}} against $163M. My figure includes {{R('ptc_d','Base','FY30'):m}} from selling tax credits. The analyst profit series looks machine-made, so I trust the revenue gap more.
@@ -48,14 +48,12 @@ The average of the three yearly returns is {{V('irr5avg','W'):p}}. The market va
 
 **Why the market may be right.**
 
-- **My discount rate could be too high.** Contracts run 15 years and Alphabet stands behind Google's payments. At 8% for the whole company, two points lower for each project, and nothing else changed, the weighted value is about $10.
-- **Costs could fall as they did for shale.** The company says drilling time fell 75% from 2022 to 2025. If costs reach $3,000 per kW by 2033, my base case is worth about $5.25 a share instead of {{V('val','Base'):px}}.
-- **Block 1 was on time and at full size.** My base case still puts the Google blocks about nine months late, because drilling was only 18% done in November and 83 of 179 permits were open. If they arrive on time and on budget, my base value rises to about $4.05.
-- **The land may be worth more than I count.** Fervo's own heat estimate for the Utah site is 8.4 GW, and the county has approved 4 GW more. I give no value to plants after 2036.
+- **My discount rate could be too high.** Contracts run 15 years and Alphabet stands behind Google's payments. Lazard's power cost study uses 7.7% after tax. At 8% for the whole company, and two points lower for each project, the weighted value is $9.80. Most of that jump comes from the cash flow methods, where plants earning about 10% suddenly beat the rate.
+- **Costs could fall as they did for shale.** The company says drilling time fell 75% from 2022 to 2025. If costs reach $3,000 per kW by 2033, my base case is worth about $5.65 a share instead of {{V('val','Base'):px}}.
+- **Block 1 was on time and at full size.** My base case still puts the Google blocks about nine months late, because drilling was only 18% done in November and 83 of 179 permits were open. If they arrive on time and on budget, my base value rises to about $4.50.
+- **The land may be worth more than I count.** Fervo's own heat estimate for the Utah site is 8.4 GW, and the county has approved 4 GW more. I give no value to plants that open after 2036, in any case.
 
-**What the price assumes.** This table already grants Fervo its $3,000 per kW goal. Even so, at a 50% operating margin revenue must grow about {{REV(2)['g']:p}} a year for ten years, to {{REV(2)['rev']:m}}. That is about 7,000 MW. All geothermal plants in the United States add up to about 4,000 MW after decades of building. At my own base costs the sum has no answer at all: growth that earns only the cost of money adds no value, however fast it is.
-
-![Growth needed to justify today's price if build cost falls to $3,000 per kW](charts/reverse.png){3.9}
+**What the price assumes.** The ReverseDCF tab grants Fervo its $3,000 per kW goal. Even so, at a 50% operating margin revenue must grow about {{REV(2)['g']:p}} a year for ten years, to {{REV(2)['rev']:m}}. That is about 7,000 MW. All geothermal plants in the United States add up to about 4,000 MW after decades of building. At my own base costs no growth rate works in that table. New plants add so little that the price needs the {{R('x_mwb','Base','FY31')/1000:n}},000 MW above.
 
 ## If the future arrives: the first big new power source since shale gas
 
@@ -135,7 +133,8 @@ FY36 is not a normal year for cash: I stop paying for plants that would open aft
 
 - **Cash is enough for the Google blocks.** Fervo held $1.92B on 30 September. My base case still has {{R('cash','Base','FY29'):m}} at the end of 2029.
 - **It is not enough for what comes next.** In the base case Fervo sells {{R('raise_x','Base','FY31')+R('raise_x','Base','FY32')+R('raise_x','Base','FY33')+R('raise_x','Base','FY34')+R('raise_x','Base','FY35'):m}} of new stock from 2031 to 2035, and the share count rises to {{R('sh','Base','FY36'):n}}M.
-- **Overheads are heavy.** They run near $112M a year in cash, with stock pay on top. Ormat runs 1,358 MW on about $119M a year of selling and administration. I hold Fervo's cash overheads near {{R('ga','Base','FY31'):m}} by FY31. Over the life of the plants, overheads cost {{abs(R('nv_oh','Base','FY31')):m}} in today's money, more than all of my base case plants add.
+- **Overheads are heavy.** They run near $112M a year in cash, with stock pay on top. Ormat runs 1,358 MW on about $119M a year. The finance chief says outside help is filling gaps and "hopefully, some of that service work will come down". I hold cash overheads near {{R('ga','Base','FY31'):m}}. With land and test wells they cost {{abs(R('nv_oh','Base','FY31')):m}} in today's money, against {{R('nv_p1','Base','FY31')+R('nv_gg','Base','FY31')+R('nv_cor','Base','FY31')+R('nv_ca','Base','FY31')+R('nv_nx','Base','FY31'):m}} for all base case plants.
+- **Land and test wells are my estimate.** Early this year the company planned about $135M over 12 months outside its Utah blocks. I count half, or $67M a year to 2028, as I judge the rest is for plants I already charge in full. It then falls. Counting all $135M every year would take the weighted value to $4.90.
 - **Outside owners get paid first at blocks 1-3.** Catalyst and Centaurus put in $175M. Centaurus takes 60% of the cash until it is repaid and 53.6% until it earns 12.5%. I count their stakes, $219M on the books, like debt.
 
 ![Revenue by project group in the base case](charts/revenue.png){4.4}
@@ -144,7 +143,7 @@ FY36 is not a normal year for cash: I stop paying for plants that would open aft
 
 ## Valuation and scenarios
 
-I value each group of plants on its own: megawatts, hours, price, running cost, replacement wells, build cost, tax and tax credits, out to 2065. The Projects tab shows every line. Those plant cash flows also feed the full company accounts.
+I value each group of plants on its own, out to 2065. The Projects tab shows every line, and those cash flows feed the company accounts.
 
 **Three methods.** Half the weight goes to what a buyer would pay in five years. A quarter goes to the project values added up. A quarter goes to one cash flow for the whole company.
 
@@ -154,15 +153,19 @@ I value each group of plants on its own: megawatts, hours, price, running cost, 
 | Projects added up | {{V('cust','Bear'):px}} | {{V('cust','Base'):px}} | {{V('cust','Bull'):px}} |
 | One company cash flow at {{K('wacc'):p}} | {{V('dcf','Bear'):px}} | {{V('dcf','Base'):px}} | {{V('dcf','Bull'):px}} |
 
-| Base, value today | Blocks 1-3 | Google 396 MW | Corsac | Late contracts | Not signed | Overheads, land | Net cash |
+**Why the sale is worth more than the cash flow.** In the base case it is {{V('pvexit','Base'):px}} against {{V('dcf','Base'):px}}. About $0.45 of the gap is that the cash flow method counts more tax and working capital, and a little less after 2036. About $0.35 is price: a buyer at my FY31 value earns {{R('z_b5','Base','FY31'):p1}} a year, a little under {{K('wacc'):p}}. The rest is loans and new shares. The bull goes the other way, because its plants keep adding value after FY31. In the bear the sale price is kind: its plants earn far less than that.
+
+**The ten-year price uses the plants' own cash flows**, {{R('z_e10','Base','FY31'):m}} in the base case. At peer multiples it would be {{R('z_m10','Base','FY31'):m}}, and the ten-year return {{R('z_im','Base','FY31'):p}} instead of {{V('irr10','Base'):p}} (bull {{R('z_im','Bull','FY31'):p}} instead of {{V('irr10','Bull'):p}}). That buyer would earn only {{R('z_b10','Base','FY31'):p1}} a year, so I do not count on one.
+
+| Base | Blocks 1-3 | Google 396 MW | Corsac | Late contracts | Not signed | Overheads, land | Net cash |
 |---|---|---|---|---|---|---|---|
 | US$ | {{R('nv_p1','Base','FY31'):m}} | {{R('nv_gg','Base','FY31'):m}} | {{R('nv_cor','Base','FY31'):m}} | {{R('nv_ca','Base','FY31'):m}} | {{R('nv_nx','Base','FY31'):m}} | {{R('nv_oh','Base','FY31'):m}} | {{mktcap-ev:m}} |
 
-The first two plant figures are after what is still to be spent. About $600M has already gone into the Google blocks, by my estimate, so those blocks do not add value on their full cost.
+These are values today. The first two are after what is still to be spent. About $600M has already gone into the Google blocks, by my estimate, so those blocks do not add value on their full cost.
 
-**Discount rates.** Signed plants get {{K('dr_gg'):p}}, a mix of 65% debt at 6.1% and owners who want 14%. Plants with no buyer get {{K('dr_nx'):p1}}. The whole company gets {{K('wacc'):p}}. I do not go higher for unsigned plants because my cases already decide how many get built.
+**Discount rates.** Signed plants get {{K('dr_gg'):p}}, a mix of 65% debt at 6.1% and owners who want 14%. Plants with no buyer get {{K('dr_nx'):p1}}. The whole company gets {{K('wacc'):p}}. These rates already pay the lenders, so interest while building is left out of both cash flow methods. I do not go higher for unsigned plants because my cases already decide how many get built.
 
-**Exit multiples.** A sales multiple means nothing for a company with $0.4M of sales, so I use EBITDA after stock pay and without tax credits: {{K('mx_op5','Bear'):n}}, {{K('mx_op5','Base'):n}} and {{K('mx_op5','Bull'):n}} times. Ormat trades at 17 times on the same basis and the peer median is {{C('EV / EBITDA','peer'):n}}. Tax credits get about 6 times, since they stop after ten years. Unfinished plants count at cost.
+**Exit multiples.** A sales multiple means nothing for a company with $0.4M of sales, so I use EBITDA after stock pay and without tax credits: {{K('mx_op5','Bear'):n1}}, {{K('mx_op5','Base'):n1}} and {{K('mx_op5','Bull'):n1}} times. Ormat trades at 14.9 times without its own $1.1B of unfinished plants. That is the fair yardstick, because I add Fervo's unfinished plants at cost. Tax credits get about 6 times, since they stop after ten years.
 
 | | What happens | MW FY31 | EBITDA before stock pay FY31 |
 |---|---|---|---|
@@ -176,34 +179,34 @@ The first two plant figures are after what is still to be spent. About $600M has
 
 | Change in every case | Kinder | Harsher |
 |---|---|---|
-| Discount rates two points lower / higher | $10.15 | $3.90 |
-| Build cost 10% lower / higher | $7.10 | $4.85 |
-| Cooling two points a year slower / faster | $6.50 | $5.35 |
-| Hours run five points higher | $7.45 | |
-| Overheads 25% lower | $6.90 | |
-| Exit multiples 25% higher | $6.85 | |
-| Price of unsigned power $10 per MWh higher | $6.70 | |
-| Tax credits a quarter smaller | | $4.95 |
+| Discount rates one point lower / higher (two points) | $7.45 ($9.80) | $4.40 ($3.65) |
+| Build cost 10% lower / higher | $6.90 | $4.60 |
+| Cooling two points a year slower / faster | $6.30 | $5.15 |
+| Exit multiples 25% higher / lower | $6.55 | $4.90 |
+| Hours run five points higher | $7.20 | |
+| Overheads and land 25% lower | $6.55 | |
+| Price of unsigned power $10 per MWh higher | $6.45 | |
+| Tax credits a quarter smaller | | $4.75 |
 
-No single change gets near {{price:px2}}. All of the kind changes at once (costs and overheads lower, slower cooling, higher multiples) give about $10.
+**The best case for the stock.** Take 10% off build cost, two points off cooling, 25% off overheads and 25% onto multiples, all at once. That gives $9.40. Take two points off the discount rates as well and it is $14.00, or $16.45 with my odds of the big idea. So it takes all the kind changes together to get close to today's price.
 
-**Peers.** At today's price, buyers pay about ${{R('x_pmw','Base','FY31'):n1}}M for each MW of the first 491 once finished. Ormat trades near ${{R('x_ora','Base','FY31'):n1}}M per MW. The extra is a payment for plants not yet built.
+**Peers.** At today's price, buyers pay about ${{R('x_pmw','Base','FY31'):n1}}M for each MW of the first 491 once finished. Ormat trades near ${{R('x_ora','Base','FY31'):n1}}M per MW. The extra is a payment for plants not yet started.
 
 ## Catalysts and entry
 
 - **1 January 2027:** blocks 2 and 3 due. A miss would hurt trust more than profit.
-- **February or March 2027:** fourth quarter results and the first formal guidance. Look for any Utah temperature figure.
+- **February or March 2027:** results and first formal guidance. Look for Utah temperatures.
 - **Mid 2027:** debt for the Google blocks. The lenders' engineer will have tested the wells, so the size of the loan is the best outside verdict on the rock.
 - **30 September 2027:** last day to take up the $2.9B second part of the federal offer. It needs a signed contract for about 600 MW.
 
-**Chart.** The stock has more than doubled from its November low of $7.64. It is still {{abs(T['dd_high']):p}} below its May high. It sits {{T['price']/T['sma50']-1:p}} above its 50-day average. The November low was inside my start-buying range, so the range is not out of reach for a stock that moves about {{T['atr_pct']:p}} a day.
+**Chart.** The stock has more than doubled from its November low of $7.64. It is still {{abs(T['dd_high']):p}} below its May high and {{T['price']/T['sma50']-1:p}} above its 50-day average. The November low was inside my start-buying range, so the range is not out of reach for a stock that moves about {{T['atr_pct']:p}} a day.
 
 ## Main risks to owning it
 
 - **The rock.** Faster cooling costs twice: less power now, more wells later. Contracts add penalties, and the Nevada buyer can call a default below 80% of promised supply.
 - **One buyer and one site.** Google stands behind 48% of contracted MW. Every plant due before 2030 sits in one Utah county.
 - **Earthquakes, water and flat prices.** New state rules are due by mid 2027, and a water lease ends in June. The one published price is flat for 15 years.
-- **The IPO lawsuit.** Buyers claim the prospectus left out pilot temperatures and water loss. I have put no cost on it.
+- **The IPO lawsuit.** It says the prospectus left out pilot data. I put no cost on it.
 
 **It is three years on and the stock is down 80%. What happened?** The Utah wells began to cool in their second year. The federal loan did not close, and banks lent {{K('L_go','Bear'):m}} instead of $1.9B. Google's blocks opened one to two years late and over budget, and the last unit was dropped. Sales were {{R('rev','Bear','FY29'):m}} in 2029 against the $504M analysts once expected. By then the company owed {{R('debt','Bear','FY29'):m}} and held {{R('cash','Bear','FY29'):m}} of cash, with little profit to pay for new wells.
 
@@ -214,8 +217,8 @@ No single change gets near {{price:px2}}. All of the kind changes at once (costs
 ## What I could not verify
 
 - **How the Utah plants run.** The company says block 1 meets its targets, on a few weeks of data. It gives no numbers, and no filing states the cooling its lenders assume. My rates are judgment.
-- **Prices.** Only Corsac's is public. Google's $109 is worked out from the jump in backlog, and Edison's $99 comes from an analyst quoted by a short seller. Call comments come from third-party transcripts.
-- **Money already spent on the Google blocks.** I assume $600M. If it is $500M, the base value falls by about $0.25.
-- **Interest while building.** I assume the $5,500 target leaves it out, as the federal offer lists it on its own line. If the target includes it, the base value rises by about $0.40.
+- **Prices.** Only Corsac's is public. Google's $109 is worked out from the jump in backlog, and Edison's $99 comes from an analyst quoted by a short seller. Call quotes are from a third-party transcript.
+- **Money already spent on the Google blocks.** I assume $600M. If it is $500M, the base value falls by about $0.25. Land and test wells after 2028 are also my guess.
+- **Interest while building.** I assume the $5,500 target leaves it out, as the federal offer lists it apart. It may not: the $514M moved into service for block 1 includes interest. If the target includes it, the base value rises by about $0.40.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

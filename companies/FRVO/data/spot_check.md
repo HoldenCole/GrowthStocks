@@ -17,6 +17,10 @@ Sources were opened again on 2026-12-24. Dollar values in millions unless shown.
 | 11 | Build cost target | $5,500 per kW, before my own additions | $5,500 target; about $7,000 for blocks 1 to 3 | Yes | [Q3 release](https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm) |
 | 12 | Q4 2026 spending | 461.9 in the base case | Guidance of $450M to $500M | In range | Same release |
 | 13 | Ormat size and 2026 EBITDA | 1,358 MW; 645 | 1,358 MW; $640M to $650M | Yes (middle) | Ormat Q3 2026 release, linked on the ValuePerMW tab |
+| 14 | Ormat's own unfinished plants | 1,093.232 | $1,093,232 thousand, construction in process | Yes | Same Ormat release |
+| 15 | Company spending plan behind the land and test well estimate | about 135 outside Cape | About $1.2B over 12 months, of which $125.0M for Cape Phase I and $940.0M for Phase II. The $135M is what is left; the split between new land and signed plants is not given | Yes for the total, my estimate for the half I use | Fervo prospectus draft (link in the `devx` row of the Inputs tab) |
+| 16 | Interest inside the company's cost figures | Not in the $5,500 target (assumed) | The $514.3M moved into service for block 1 includes "capitalized interest and financing costs". Nothing says whether the target does | Open question | Same Q3 release |
+| 17 | Typical cost of money for power plants | Used as a comparison only | 60% debt at 8% and 40% equity at 12%, 7.7% after tax | Yes | [Lazard](https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf) |
 
 **Not checked again.** Options (30.196M) and share awards (2.860M) come from the dossier. The stock pay page I opened lists grants, not the totals. The $2.43 option price dates from May. The Nevada contract price ($107) and the state's monthly pilot record were not opened again for this check.
 
