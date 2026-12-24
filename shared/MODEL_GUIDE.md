@@ -116,3 +116,6 @@ The owner wants high-growth frontier companies that could help build a "sci-fi" 
 - Never let the memo's sell trigger fire in its own base case.
 - When a company deals with another one in this project (Firefly and AST, Beam and CRISPR), both models must use the same facts.
 - State which changes flip the signal, in both directions, to the cent, when the price is within 25% of a range.
+
+## Accounts in one currency, shares in another
+Model in the currency the shares trade in, because the buying ranges are in it. Translate every reported figure at one stated rate: the latest European Central Bank rate in `shared/data/raw/ecb_fx.xml` (`market.py`). Using one rate keeps growth and margins as reported. Say so at the top of Inputs and in the memo, name the rate and date, and show the effect of a 10% move in the rate on the weighted value. Tie the untranslated figures to the filings in `data/spot_check.md`.

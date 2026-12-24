@@ -31,6 +31,15 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  # fourth wave: second search of Japan, South Korea and Europe
  'PRIUA':('Primoco UAV', None, 'a/PRA-PRIUA', 'CZK', 'ITA'),
  'ONWD': ('ONWARD Medical', None, 'a/EBR-ONWD', 'EUR', 'XBI'),
+ # fifth wave: the remaining names marked 'maybe' or better on the idea pages
+ 'DTIL': ('Precision BioSciences', 1357874, 's/DTIL', 'USD', 'XBI'),
+ 'MOBI': ('Mobia Medical', 1489993, 's/MOBI', 'USD', 'XBI'),
+ 'ZEAL': ('Zealand Pharma', None, 'a/CPH-ZEAL', 'DKK', 'XBI'),
+ '504A': ('Innovacell', None, 'a/TYO-504A', 'JPY', 'XBI'),
+ '475040':('StradVision', None, 'a/KOSDAQ-475040', 'KRW', 'SPY'),
+ '304360':('S.Biomedics', None, 'a/KOSDAQ-304360', 'KRW', 'XBI'),
+ 'OCS':  ('Oculis Holding', 1953530, 's/OCS', 'USD', 'XBI'),
+ 'IMTX': ('Immatics', 1809196, 's/IMTX', 'USD', 'XBI'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
