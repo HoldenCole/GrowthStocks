@@ -15,8 +15,8 @@
 | 8 | [Silex](../ideas/SLX.md) (SLX, ASX) | Laser uranium enrichment | A$3.16 | 43-73% | not given | Model and review done |
 | 9 | [Standard Nuclear](../ideas/STDN.md) (STDN) | Fuel for small reactors | $7.81 | about 61% | not given | Model and review done. Lock-up ends about 12 January |
 | 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model and review done |
-| 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Maybe: rests on two biopsies at the chosen dose |
-| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Maybe |
+| 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Being modelled |
+| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Being modelled |
 
 Values, signals and shared risks for the modelled names are in [summary.md](../../summary.md).
 
@@ -26,7 +26,7 @@ Values, signals and shared risks for the modelled names are in [summary.md](../.
 - [Cerebras](../ideas/CBRS.md): real and growing fast, but worth about $41B, above the small and mid cap limit.
 - [Centrus](../ideas/LEU.md): start once its plant lease is signed.
 - [X-energy](../ideas/XE.md): the price needs nearly every planned reactor ordered.
-- [Ambiq](../ideas/AMBQ.md), [PYC](../ideas/PYC.md) and [QPS](../ideas/464A.md): maybes. PYC waits for data due in early 2027.
+- [Ambiq](../ideas/AMBQ.md), [PYC](../ideas/PYC.md) and [QPS](../ideas/464A.md): being modelled. PYC has data due in early 2027.
 
 **One bet, not two.** AST pays Firefly $900M in cash plus 10M to 14M of its shares. Standard Nuclear, Silex, Centrus and X-energy all need the same new reactors. Intellia, Beam, CRISPR and Precision share the fate of gene editing.
 
@@ -40,19 +40,34 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 |---|---|---|---|---|---|
 | [Primoco UAV](../ideas/PRIUA.md) (PRIUA, Prague) | Certified patrol drones | CZK 558 | 49% | 15% | Model and review done: a narrow Avoid. The full model needs 24% and gives 5% for the big idea |
 | ONWARD Medical (ONWD, Brussels) | Spinal implants after paralysis | €2.00 | 49% | 8% | Model and review done: Avoid. The full model needs 53% and gives 3% for the big idea |
-| [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Maybe: trial report due mid-2028. Interesting near ¥200 |
-| [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | ₩20,350 | 33% | 10% | Maybe: 12 patients, no control group, no sales before about 2032 |
-| [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Held: priced near its cash, but not a frontier company |
-| [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | ¥2,183 | 41%, counting its stakes | 12% | Maybe: no signed contract, no mining permit |
+| [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Being modelled. First look: maybe: trial report due mid-2028. Interesting near ¥200 |
+| [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | ₩20,350 | 33% | 10% | Being modelled. First look: maybe: 12 patients, no control group, no sales before about 2032 |
+| [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Being modelled. First look: held: priced near its cash, but not a frontier company |
+| [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | ¥2,183 | 41%, counting its stakes | 12% | Being modelled. First look: maybe: no signed contract, no mining permit |
 | AC Immune (ACIU, Nasdaq) | Vaccine against Parkinson's | $1.73 | 20% | 5% | Watch: early stage |
 | ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
-| [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Maybe: after the dry-eye result, early 2027 |
-| [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Maybe: after 2026 results |
-| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Maybe: below about SEK 100 |
-| [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Maybe: trial result, first half of 2027 |
+| [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Being modelled. First look: maybe: after the dry-eye result, early 2027 |
+| [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Being modelled. First look: maybe: after 2026 results |
+| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Being modelled. First look: maybe: below about SEK 100 |
+| [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Being modelled. First look: maybe: trial result, first half of 2027 |
 
 **Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.
 
 Region pages: [Japan](japan.md), [South Korea](korea.md), [Germany and the Nordics](german_nordic.md), [rest of Europe](uk_west_south.md).
 
 **Weak spots.** Norwegian, Danish and Finnish word searches were thin. Shares listed only in Frankfurt or Stuttgart, and the Canadian junior markets, were not covered well. Some option counts are missing; each page says which. No broker account was tested. The Tel Aviv, KONEX and smallest Nordic markets are the likeliest to be closed to you.
+
+## Third search: the US and Australia
+
+Same method ([brief](../US_AU_BRIEF.md)). The two US searches are still running.
+
+**Australia:** 1,826 companies listed, 436 descriptions read. **No new name is cheap.** The full table is on the [Australia page](australia.md).
+
+| Company | The big idea | Price | Odds the price needs | My odds | State |
+|---|---|---|---|---|---|
+| Dimerix (DXB, ASX) | Kidney drug in a final-stage trial | US$75M value | 33% | 12% | Being researched. Smaller than the search's US$100M floor, but the best sum |
+| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Being researched. Two trial results due in the first half of 2027 |
+| EBR Systems (EBR, ASX) | Wireless heart pacer | A$0.205 | 50% | 7% | Passed over: it warns it may not be able to keep going |
+| PolyNovo (PNV, ASX) | Skin repair | see page | 88% | 12% | Passed over: price needs too much |
+
+**One lesson.** Eight of the nine Australian share sales checked from 2026 now trade 19% to 80% below the sale price.

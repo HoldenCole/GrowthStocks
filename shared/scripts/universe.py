@@ -45,6 +45,9 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'AMBQ': ('Ambiq Micro', 1500412, 's/AMBQ', 'USD', 'SPY'),
  'PYC':  ('PYC Therapeutics', None, 'a/ASX-PYC', 'AUD', 'XBI'),
  '464A': ('QPS Holdings', None, 'a/TYO-464A', 'JPY', 'ITA'),
+ # sixth wave: third search, US and Australia
+ 'CU6':  ('Clarity Pharmaceuticals', None, 'a/ASX-CU6', 'AUD', 'XBI'),
+ 'DXB':  ('Dimerix', None, 'a/ASX-DXB', 'AUD', 'XBI'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),

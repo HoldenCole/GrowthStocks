@@ -5,7 +5,7 @@ from universe import *; from market import cutoff
 try: from style import *
 except ImportError: pass  # the daily dashboard update needs no matplotlib
 def frame(t):
-    d=pd.DataFrame(json.loads((RAW/f'px_{t}.json').read_text())['data']); d['t']=pd.to_datetime(d.t); return d.sort_values('t').set_index('t')
+    d=pd.DataFrame(json.loads((RAW/f'px_{t}.json').read_text())['data']); d['t']=pd.to_datetime(d.t); d=d.sort_values('t').set_index('t'); return d[d.v.cumsum()>0] if d.v.sum()>0 else d  # drop listing-price rows before the first real trade
 def pivots(c,w=10):
     hi=c[(c==c.rolling(2*w+1,center=True).max())]; lo=c[(c==c.rolling(2*w+1,center=True).min())]; return hi,lo
 def cluster(v,tol=.04):
@@ -29,7 +29,7 @@ def run(t,cut=None,write=True):
      rsi=float(rsi.iloc[-1]),vol60=float(lr.iloc[-60:].std()*252**.5),vol252=float(lr.iloc[-252:].std()*252**.5),atr_pct=float(atr/p),adv20=float((d.v*c).iloc[-20:].mean()/1e6),volratio=float(d.v.iloc[-20:].mean()/d.v.iloc[-252:].mean()),
      ret={k:float(ret(c,n)) for k,n in (('1m',21),('3m',63),('6m',126),('12m',252))},rel={ixn:{k:float((1+ret(c,n))/(1+ret(s,n))-1) for k,n in (('1m',21),('3m',63),('6m',126),('12m',252))} for ixn,s in ix.items()},
      support=[x[0] for x in sup],resistance=[x[0] for x in res],beta_iwm=float(np.cov(lr.iloc[-252:].fillna(0),np.log(ix['IWM']).diff().iloc[-252:].fillna(0))[0,1]/np.log(ix['IWM']).diff().iloc[-252:].var()))
-    trend='downtrend' if p<o['sma200'] and o['sma50']<o['sma200'] else 'uptrend' if p>o['sma200'] and o['sma50']>o['sma200'] else 'in transition'; o['trend']=trend
+    trend='too newly listed to say' if o['sma200']!=o['sma200'] else 'downtrend' if p<o['sma200'] and o['sma50']<o['sma200'] else 'uptrend' if p>o['sma200'] and o['sma50']>o['sma200'] else 'in transition'; o['trend']=trend
     if not write: return o
     out=ROOT/f'companies/{t}'; ch=out/'charts'; ch.mkdir(parents=True,exist_ok=True); w=slice(c.index[-504 if len(c)>504 else 0],None)
     f,a=plt.subplots(3,1,figsize=(8.2,7),sharex=True,gridspec_kw={'height_ratios':[3.2,1,1.5],'hspace':.16})
@@ -40,7 +40,7 @@ def run(t,cut=None,write=True):
     a[1].bar(d.v[w].index,d.v[w]/1e6,color='#b8c4d6',width=1.4); a[1].set_title('Daily volume (millions of shares)')
     for i,(k,s) in enumerate(ix.items()): r=(c/s)[w]; a[2].plot(r/r.iloc[0]*100,color=C[i],lw=1.4,label=f'vs {k}'+(' (US small caps)' if k=='IWM' else ' (sector)'))
     a[2].set_title('Relative strength (start = 100; rising = beating the index)'); a[2].legend(loc='upper left',fontsize=8,ncol=2); f.savefig(ch/'technicals.png'); plt.close(f)
-    P=lambda x:f'{x:+.0%}' if x==x else 'n/a'; m=lambda x:f'{x:,.2f}'
+    P=lambda x:f'{x:+.0%}' if x==x else 'n/a'; m=lambda x:f'{x:,.0f}' if cur in ('JPY','KRW') and abs(x)>=100 else f'{x:,.2f}'
     note=out/'technicals_note.md'
     md=f"""# {t} technicals
 
@@ -53,7 +53,7 @@ Data: daily prices to {o['date']} (StockAnalysis). Currency {cur}. Technicals he
 | Close | {m(p)} |
 | Trend | {trend} |
 | 50-day average | {m(o['sma50'])} ({P(p/o['sma50']-1)} price vs average; average {P(o['sma50_slope'])} over the last month) |
-| 200-day average | {m(o['sma200'])} ({P(p/o['sma200']-1)} price vs average; average {P(o['sma200_slope'])} over the last month) |
+| 200-day average | {'n/a: fewer than 200 trading days' if o['sma200']!=o['sma200'] else f"{m(o['sma200'])} ({P(p/o['sma200']-1)} price vs average; average {P(o['sma200_slope'])} over the last month)"} |
 | 52-week high / low | {m(o['hi52'])} on {o['hi52_date']} / {m(o['lo52'])} on {o['lo52_date']} |
 | Drawdown from 52-week high | {P(o['dd_high'])} |
 | Worst drawdown in 5 years | {P(o['maxdd'])} |

@@ -35,3 +35,16 @@ Goal: a model and memo a portfolio manager could stress test line by line and us
 
 ## Hand back (under 350 words)
 Verdict, price, both buying ranges from the BuyZone tab (start buying, buy more), odds the price needs, value per case, weighted value, IRRs; the three assumptions that matter most; where you differ from consensus; what you could not verify; engine problems; anything you are unsure about.
+
+## Three more mistakes found on 24 December 2026
+- **Win, failure and weighted value must tie.** If the odds differ by case, average the wins by each case's own odds before showing them beside one overall chance.
+- **Odds used twice.** Published approval rates already include failed trials. A typical drug run through your own chain must give back the published rate.
+- **A buyer who ignores worth.** What a buyer pays must follow what the asset is worth in that case. An input that changes nothing when you move it is a fault or an irrelevance: find out which.
+
+## After the review: how to revise
+1. Read `data/skeptic_raw.md`. Settle each assumption on evidence first, write down the value and why, then change everything together and rerun once. Do not aim for or away from any verdict. If a later look makes you change an input again, say so in `review.md` with the size of the effect.
+2. The reviewer can be wrong too. Check their claims at source before adopting them, and reject with a reason where the evidence is against them.
+3. Rebuild with the current shared scripts and the latest price file. Rerun what-if tables, second calculation and typed numbers last. If the signal is Watch or closer, do the stricter test (`strict.json`); if it is no longer, remove any stale one.
+4. Look at every page of `writeup.docx` as an image. Update `scorecard.json`, `catalysts.md` and `technicals_note.md` where reasons changed.
+5. Write `review.md` in the form of `companies/ONWD/review.md`: before and after table, each objection, accepted or not, what changed.
+6. Hand back in under 300 words: old and new value per case, value if the key event succeeds, weighted value, both ranges, strict range if any, signal, the three changes that moved value most, objections rejected and why, anything unverified.

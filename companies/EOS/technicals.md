@@ -24,8 +24,8 @@ Data: daily prices to 2026-12-24 (StockAnalysis). Currency AUD. Technicals here 
 | Return | 1 month | 3 months | 6 months | 12 months |
 |---|---|---|---|---|
 | EOS | +8% | -29% | -23% | -20% |
-| Relative to IWM | +9% | -25% | -14% | -25% |
-| Relative to ITA | -1% | -34% | -17% | -22% |
+| Relative to IWM | +8% | -26% | -14% | -25% |
+| Relative to ITA | -2% | -35% | -18% | -23% |
 
 Support and resistance are averages of clustered swing highs and lows over the last 300 sessions, not precise levels.
 
