@@ -1,0 +1,150 @@
+"""Build the dashboard data: python dashboard.py
+Finds every finished company folder, applies shared/dashboard_rules.json, ranks, and writes dashboard/data.js, prices.js and history.csv.
+A company joins by having a finished folder. It leaves by breaking a rule. Nothing is deleted: it moves to the 'Off the list' table with the reason."""
+import json, re, html, math, csv, datetime as dt
+from universe import *; import technicals
+RULES=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); OUT=ROOT/'dashboard'; HIST=OUT/'history.csv'
+NEED={'data/processed/results.json':'model','scorecard.json':'scores','catalysts.md':'catalysts','data/processed/memo_filled.md':'memo','writeup.docx':'memo'}
+MET=[('rev','Revenue','Total revenue'),('gp','Gross profit','Gross profit'),('ebitda','EBITDA after stock pay','EBITDA (after stock comp)'),('ni','Net income','Net income'),('fcf','Free cash flow','Free cash flow (CFO less capex)'),('cash','Cash and securities','Cash, restricted cash and marketable securities'),('sh','Diluted shares','Weighted diluted shares (m)')]
+# ---------- small markdown reader (our own files only; text is escaped)
+def inline(s):
+    s=html.escape(s,quote=False); s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s); s=re.sub(r'(?<![\w*])\*([^*]+?)\*(?!\w)',r'<i>\1</i>',s); s=re.sub(r'`([^`]+)`',r'<code>\1</code>',s)
+    return re.sub(r'\[([^\]]+)\]\((https://[^)\s]+)\)',lambda m:f'<a href="{m[2].replace(chr(34),"%22")}">{m[1]}</a>',re.sub(r'\[([^\]]+)\]\((?!https://)[^)]*\)',r'\1',s))
+def md(t):
+    o=[]; L=t.strip().split('\n'); i=0
+    while i<len(L):
+        l=L[i].rstrip()
+        if not l or l.startswith('!['): i+=1; continue
+        if l.startswith('|'):
+            rows=[]
+            while i<len(L) and L[i].startswith('|'): rows.append([c.strip() for c in L[i].strip().strip('|').split('|')]); i+=1
+            rows=[r for r in rows if not all(re.fullmatch(r':?-+:?',c) for c in r)]; h=rows[0]
+            o.append('<div class="scroll"><table><thead><tr>'+''.join(f'<th>{inline(c)}</th>' for c in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{inline(c)}</td>' for c in r)+'</tr>' for r in rows[1:])+'</tbody></table></div>'); continue
+        m=re.match(r'(#+) (.*)',l)
+        if m: o.append(f'<h4>{inline(m[2])}</h4>'); i+=1; continue
+        m=re.match(r'(- |\d+\. )',l)
+        if m:
+            tag='ul' if m[1]=='- ' else 'ol'; it=[]
+            while i<len(L) and L[i].strip():
+                k=re.match(r'\s*(- |\d+\. )(.*)',L[i])
+                if k: it.append(k[2])
+                else: it[-1]+=' '+L[i].strip()
+                i+=1
+            o.append(f'<{tag}>'+''.join(f'<li>{inline(x)}</li>' for x in it)+f'</{tag}>'); continue
+        p=[]
+        while i<len(L) and L[i].strip() and not re.match(r'(\||#|- |\d+\. |!\[)',L[i]): p.append(re.sub(r'^>\s?','',L[i].strip())); i+=1
+        if not p: p=[l]; i+=1
+        o.append(f'<p>{inline(" ".join(p))}</p>')
+    return ''.join(o)
+def sections(t):
+    p=re.split(r'^## (.+)$',t,flags=re.M); return [('Verdict',md(re.sub(r'^# .*$','',p[0],count=1,flags=re.M)))]+[(p[i],md(p[i+1])) for i in range(1,len(p),2)]
+# ---------- catalysts
+MON={m:i+1 for i,m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
+def when(s):
+    """Latest plausible date of a free-text 'When' cell, or None when it gives no date."""
+    x=re.sub(r'[*]','',s).lower(); best=None
+    for m in re.finditer(r'(?:(\d{1,2}) )?(?:(late|early|mid)[- ]?)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?: (20\d\d))?',x):
+        y=m[4] or (re.search(r'20\d\d',x[m.end():]) or [None])[0]
+        if not y: continue
+        mo=MON[m[3]]; d=int(m[1]) if m[1] and int(m[1])<32 else {'late':28,'early':8,'mid':15}.get(m[2],28)
+        try: best=max(best or dt.date.min,dt.date(int(y),mo,min(d,28) if not m[1] else d))
+        except ValueError: pass
+    if best: return best
+    m=re.search(r'(?:q([1-4])|([1-4])q)\s*(20\d\d)',x)
+    if m: return dt.date(int(m[3]),3*int(m[1] or m[2]),28)
+    m=re.search(r'(?:(1h|h1|first half|mid|early|spring)|(2h|h2|second half|late|summer))[- ]*(?:of )?(?:20)?(\d\d)\b',x)
+    if m: return dt.date(2000+int(m[3]),6 if m[1] else 12,28)
+    m=re.findall(r'20\d\d',x); return dt.date(int(m[-1]),12,28) if m else None
+def events(t):
+    s=(ROOT/f'companies/{t}/catalysts.md').read_text(); o=[]; intable=False
+    for l in s.split('\n'):
+        if re.match(r'\| *When',l): intable=True; continue
+        if intable and not l.startswith('|'): break
+        if intable and not re.match(r'\|[ :-]+\|',l):
+            c=[x.strip() for x in l.strip().strip('|').split('|')]; d=when(c[0]); o.append(dict(when=re.sub(r'\*','',c[0]),what=re.sub(r'\*','',c[1]),good=c[2] if len(c)>2 else '',bad=c[3] if len(c)>3 else '',d=str(d) if d else None))
+    return o,md(re.sub(r'^# .*$','',s,count=1,flags=re.M))
+# ---------- one company
+def fx():
+    return float((RAW/'rba_fx.csv').read_text(errors='replace').strip().splitlines()[-1].split(',')[1])
+def newer_report(t,last):
+    p=RAW/f'sub_{t}.json'
+    if not U[t][1] or not p.exists():
+        return 'A newer half-year report is probably out' if (dt.date.today()-dt.date.fromisoformat(last)).days>245 else None
+    r=json.loads(p.read_text())['filings']['recent']
+    for f,d,e in zip(r['form'],r['filingDate'],r['reportDate']):
+        if f in ('10-Q','10-K','20-F','40-F') and e>last and (dt.date.fromisoformat(e)-dt.date.fromisoformat(last)).days>20: return f'{f} for the period to {e} was filed on {d}'
+def sig(v): return float(f'{v:.6g}') if isinstance(v,(int,float)) else None
+def company(t,rate):
+    c=ROOT/f'companies/{t}'; P=c/'data/processed'; R=json.loads((P/'results.json').read_text()); T=technicals.run(t,write=False); S=json.loads((c/'scorecard.json').read_text())
+    k=rate if U[t][3]=='AUD' else 1; z=R['zone']; p0=R['price']; fy=R['fyl']; f0=int(re.search(r'\d+',fy[0])[0])
+    ha=R['hist']['A']; hq=R['hist']['Q']; ad=sorted(ha['Total revenue']); lab={d:f'FY{f0-len(ad)+i}' for i,d in enumerate(ad)}
+    fin={'years':[lab[d] for d in ad]+fy,'na':len(ad),'q':sorted(hq.get('Total revenue',{}))[-8:],'m':{}}
+    for key,name,h in MET:
+        fin['m'][key]=dict(name=name,a=[sig(ha.get(h,{}).get(d)) for d in ad],f={n:[sig(R['rows'][n].get(key,{}).get(y)) for y in fy] for n in ('Bear','Base','Bull')},q=[sig(hq.get(h,{}).get(d)) for d in fin['q']])
+    seg=[x[9:] for x in ha if x.startswith('Revenue: ')]; rk=list(R['rows']['Base']); i=rk.index('rev'); sk=rk[i-len(seg):i]
+    if seg and all(x.startswith('rev_') for x in sk): fin['seg']=dict(names=seg,a=[[sig(ha['Revenue: '+s].get(d)) or 0 for d in ad] for s in seg],f={n:[[sig(R['rows'][n][q].get(y)) or 0 for y in fy] for q in sk] for n in ('Bear','Base','Bull')})
+    memo=(P/'memo_filled.md').read_text(); ev,cat=events(t); last=max(hq['Total revenue']); note=c/'technicals_note.md'; V=R['V']
+    title=re.match(r'# (.*)',memo)[1]; g=lambda n:(R['rows'][n]['rev'][fy[5]]/R['rows'][n]['rev'][fy[0]])**.2-1 if R['rows'][n]['rev'].get(fy[0],0)>0 else None
+    fr=R.get('frontier'); x=lambda i:p0*(1+z['today'][i])**(5 if i==2 else 10) if isinstance(z['today'][i],(int,float)) else None
+    return dict(t=t,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
+        modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=x(2),x10=x(3),zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap')},znote=R.get('zone_note'),
+        val={a:{b:sig(V[a][b]) for b in V[a]} for a in ('prob','val','p5','irr5','irr10','dcf','pvexit') if a in V},rev=R['reverse'],comps=R['comps'],fr=dict(title=R.get('frontier_title'),**{a:sig(fr[a]) for a in fr}) if fr else None,
+        growth={n:sig(g(n)) for n in ('Bear','Base','Bull')},checks=[R['checks_n'],R['checks_pass']],tech={a:T[a] for a in ('support','resistance','maxdd','vol60','vol252','atr_pct','adv20','beta_iwm')},technote=md(note.read_text()) if note.exists() else '',
+        fin=fin,events=ev,cat=cat,memo=sections(memo),reviewed=(c/'review.md').exists(),review=md(re.sub(r'^# .*$','',(c/'review.md').read_text(),count=1,flags=re.M)) if (c/'review.md').exists() else '',newer=newer_report(t,last) or (None if .4<T['price']/p0<2.5 else 'The price is far from the one the model used, which can mean a share split'),px=T['price'],pxDate=T['date'])
+# ---------- rules, score, signal (dashboard/index.html repeats score and signal so that live prices move them)
+def score(d,p):
+    w=RULES['weights']; q=RULES['price_score']; r=p/d['zone']['start'][2]; v=max(0,min(1,math.log(q['zero']/r)/math.log(q['zero']/q['full'])))
+    return 100*(w['price']*v+sum(w[a]*(d['ranks'][a]['score']-1)/4 for a in ('runway','business','balance')))
+def signal(d,p):
+    s,m=d['zone']['start'],d['zone']['more']
+    if p>s[2]*RULES['watch_above']: return 'Too dear'
+    if p>s[2]: return 'Watch'
+    if not d['reviewed'] or d['newer']: return 'In range, check first'
+    return 'Start buying' if p>s[0] else 'Buy more' if p>=m[0] else 'Below range, check first'
+def broken(d,theme,was_off):
+    L=RULES['limits']; o=[]; cap=d['px']*d['shares']*d['fx']; lim=L['max_cap_usd_m'] if was_off else L['remove_cap_usd_m']
+    if not theme: o.append('It fits none of the frontier themes')
+    if not d['fr']: o.append('No big idea: it is a mature company')
+    if cap>lim: o.append(f'Too large at ${cap/1000:.0f}B, over the ${lim/1000:.0f}B limit')
+    if d['growth']['Bull'] is not None and d['growth']['Bull']<L['min_bull_growth']: o.append(f"Too slow: {d['growth']['Bull']:.0%} a year even in my bull case, under the {L['min_bull_growth']:.0%} floor")
+    if (dt.date.today()-dt.date.fromisoformat(d['pxDate'])).days>L['max_price_age_days']: o.append(f"No price since {d['pxDate']}: it may be delisted or bought")
+    if not d['checks'][1]: o.append('Its model fails a check')
+    return o
+def main():
+    OUT.mkdir(exist_ok=True); rate=fx(); today=str(dt.date.today()); th={t:k for k,v in RULES['themes'].items() for t in v}
+    old=list(csv.DictReader(HIST.open())) if HIST.exists() else []; prev={}; 
+    for r in old:
+        if r['date']<today: prev[r['ticker']]=r
+    C=[]; pipe=[]; off=[]
+    for t in U:
+        c=ROOT/f'companies/{t}'
+        if not c.exists() or t in RULES['manual'] and RULES['manual'][t].get('off'): continue
+        miss=sorted({v for k,v in NEED.items() if not (c/k).exists()})
+        if miss:
+            pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),state='Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
+        d=company(t,rate); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
+    on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
+    for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None
+    new=[dict(date=today,ticker=d['t'],status='off' if d['off'] else 'on',rank=d.get('rank',''),signal=d['signal'],score=d['score'],price=d['px']) for d in C]
+    rows=[r for r in old if r['date']!=today]+new
+    with HIST.open('w',newline='') as f: w=csv.DictWriter(f,['date','ticker','status','rank','signal','score','price']); w.writeheader(); w.writerows(rows)
+    log=[]; last={}
+    for r in rows:
+        q=last.get(r['ticker'])
+        if q and q['status']!=r['status']: log.append((r['date'],r['ticker'],'Left the list' if r['status']=='off' else 'Back on the list'))
+        elif q and q['signal']!=r['signal']: log.append((r['date'],r['ticker'],f"{q['signal']} to {r['signal']}"))
+        elif not q and r['date']>rows[0]['date']: log.append((r['date'],r['ticker'],'Added'))
+        last[r['ticker']]=r
+    gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
+    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=list(RULES['themes']),pipe=pipe,gone=gone,log=log[::-1][:30])
+    dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
+    (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
+    L=['window.PX={']
+    for t in [d['t'] for d in C]+sorted({d['etf'] for d in C}|{'IWM'}):
+        x=technicals.frame(t); x=x[:technicals.cutoff(t)]; L.append(f'"{t}":{{"d":'+dump([str(i.date()) for i in x.index])+',\n"c":'+dump([sig(v) for v in x.c])+(',\n"v":'+dump([round(v/1e3) for v in x.v]) if t in U else '')+'},')
+    (OUT/'prices.js').write_text('\n'.join(L)+'\n};\n')
+    for d in on: print(d['rank'],d['t'],d['score'],d['signal'],round(d['px'],2),d['newer'] or '', 'reviewed' if d['reviewed'] else 'draft')
+    for d in C:
+        if d['off']: print('off',d['t'],'; '.join(d['off']))
+    print('pipeline',[p['t']+': '+p['state'] for p in pipe]); return C
+if __name__=='__main__': main()

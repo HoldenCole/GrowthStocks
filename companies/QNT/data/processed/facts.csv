@@ -1,0 +1,353 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+rev_Q1_25,"Revenue, net",19085000,USD,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_Q2_25,"Revenue, net",2108000,USD,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_Q3_25,"Revenue, net",2715000,USD,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_Q4_25,"Revenue, net",7023000,USD,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+rev_Q1_26,"Revenue, net",5237000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_Q2_26,"Revenue, net",7998000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_Q3_26,"Revenue, net",9050000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_hw_Q1_25,Specialised hardware revenue (sales-type lease),16526000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_hw_Q2_25,Specialised hardware revenue (sales-type lease),0,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_hw_Q3_25,Specialised hardware revenue (sales-type lease),0,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_hw_Q4_25,Specialised hardware revenue (sales-type lease),0,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,derived by subtraction; RIKEN Reimei only
+rev_hw_Q1_26,Specialised hardware revenue (sales-type lease),0,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_hw_Q2_26,Specialised hardware revenue (sales-type lease),0,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_hw_Q3_26,Specialised hardware revenue (sales-type lease),0,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,RIKEN Reimei only
+rev_cloud_Q1_25,"Cloud platform, research and support revenue",2840000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,Q1 2026 from ATLAS secondary
+rev_cloud_Q2_25,"Cloud platform, research and support revenue",2130000,USD,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,derived by subtraction; Q1 2026 from ATLAS secondary
+rev_cloud_Q3_25,"Cloud platform, research and support revenue",2742000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,Q1 2026 from ATLAS secondary
+rev_cloud_Q4_25,"Cloud platform, research and support revenue",7068000,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,derived by subtraction; Q1 2026 from ATLAS secondary
+rev_cloud_Q1_26,"Cloud platform, research and support revenue",5302000,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,Q1 2026 from ATLAS secondary
+rev_cloud_Q2_26,"Cloud platform, research and support revenue",7966000,USD,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,derived by subtraction; Q1 2026 from ATLAS secondary
+rev_cloud_Q3_26,"Cloud platform, research and support revenue",8834000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,Q1 2026 from ATLAS secondary
+cogs_Q1_25,Cost of revenue excluding amortization,1465000,USD,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+cogs_Q2_25,Cost of revenue excluding amortization,1205000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+cogs_Q3_25,Cost of revenue excluding amortization,1058000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+cogs_Q4_25,Cost of revenue excluding amortization,1002000,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+cogs_Q1_26,Cost of revenue excluding amortization,1112000,USD,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+cogs_Q2_26,Cost of revenue excluding amortization,10312000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+cogs_Q3_26,Cost of revenue excluding amortization,3194000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+rd_Q1_25,"Research and development, net",35773000,USD,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+rd_Q2_25,"Research and development, net",39667000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+rd_Q3_25,"Research and development, net",42382000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+rd_Q4_25,"Research and development, net",47599000,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+rd_Q1_26,"Research and development, net",54659000,USD,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+rd_Q2_26,"Research and development, net",367292000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+rd_Q3_26,"Research and development, net",97482000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+sm_Q1_25,Sales and marketing,3389000,USD,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+sm_Q2_25,Sales and marketing,3413000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+sm_Q3_25,Sales and marketing,3977000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+sm_Q4_25,Sales and marketing,8084000,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+sm_Q1_26,Sales and marketing,13736000,USD,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+sm_Q2_26,Sales and marketing,29328000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+sm_Q3_26,Sales and marketing,14856000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+ga_Q1_25,General and administrative,5498000,USD,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+ga_Q2_25,General and administrative,6071000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+ga_Q3_25,General and administrative,5334000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+ga_Q4_25,General and administrative,12952000,USD,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+ga_Q1_26,General and administrative,8696000,USD,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; 
+ga_Q2_26,General and administrative,151907000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+ga_Q3_26,General and administrative,22149000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+oploss_Q1_25,Operating income (loss),-29879000,USD,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+oploss_Q2_25,Operating income (loss),-51087000,USD,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_Q3_25,Operating income (loss),-52875000,USD,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_Q4_25,Operating income (loss),-65454000,USD,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+oploss_Q1_26,Operating income (loss),-77151000,USD,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+oploss_Q2_26,Operating income (loss),-555026000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_Q3_26,Operating income (loss),-132815000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_Q1_25,Net income (loss),-30489000,USD,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_Q2_25,Net income (loss),-56917000,USD,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_Q3_25,Net income (loss),-52036000,USD,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_Q4_25,Net income (loss),-53119000,USD,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+netloss_Q1_26,Net income (loss),-136593000,USD,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,derived by subtraction; 
+netloss_Q2_26,Net income (loss),-596520000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_Q3_26,Net income (loss),-117851000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+adjebitda_Q2_25,Adjusted EBITDA,-43453000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,company definition; June S-1/A gave Q1 2026 as -68197 (ATLAS secondary)
+adjebitda_Q3_25,Adjusted EBITDA,-45280000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,company definition; June S-1/A gave Q1 2026 as -68197 (ATLAS secondary)
+adjebitda_Q1_26,Adjusted EBITDA,-59016000,USD,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,derived by subtraction; company definition; June S-1/A gave Q1 2026 as -68197 (ATLAS secondary)
+adjebitda_Q2_26,Adjusted EBITDA,-68310000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,company definition; June S-1/A gave Q1 2026 as -68197 (ATLAS secondary)
+adjebitda_Q3_26,Adjusted EBITDA,-80495000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,company definition; June S-1/A gave Q1 2026 as -68197 (ATLAS secondary)
+rev_FY24,"Revenue, net",22979000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_FY25,"Revenue, net",30931000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_9M25,"Revenue, net",23908000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_9M26,"Revenue, net",22285000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rev_hw_FY24,Specialised hardware revenue,0,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_hw_FY25,Specialised hardware revenue,16526000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_hw_9M25,Specialised hardware revenue,16526000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_hw_9M26,Specialised hardware revenue,0,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_cloud_FY24,"Cloud platform, research and support revenue",23256000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_cloud_FY25,"Cloud platform, research and support revenue",14780000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_cloud_9M25,"Cloud platform, research and support revenue",7712000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+rev_cloud_9M26,"Cloud platform, research and support revenue",22102000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R118.htm,
+cogs_FY24,Cost of revenue excluding amortization,10807000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+cogs_FY25,Cost of revenue excluding amortization,4730000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+cogs_9M25,Cost of revenue excluding amortization,3728000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+cogs_9M26,Cost of revenue excluding amortization,14618000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+amort_FY24,Amortization expense,11357000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+amort_FY25,Amortization expense,11357000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+amort_9M25,Amortization expense,8517000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+amort_9M26,Amortization expense,12554000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rd_FY24,"Research and development, net",122242000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rd_FY25,"Research and development, net",165421000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rd_9M25,"Research and development, net",117822000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rd_9M26,"Research and development, net",519433000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sm_FY24,Sales and marketing,10279000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sm_FY25,Sales and marketing,18863000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sm_9M25,Sales and marketing,10779000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sm_9M26,Sales and marketing,57920000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+ga_FY24,General and administrative,21048000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+ga_FY25,General and administrative,29855000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+ga_9M25,General and administrative,16903000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+ga_9M26,General and administrative,182752000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+oploss_FY24,Operating income (loss),-152754000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_FY25,Operating income (loss),-199295000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_9M25,Operating income (loss),-133841000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+oploss_9M26,Operating income (loss),-764992000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_FY24,Net income (loss),-144071000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_FY25,Net income (loss),-192561000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_9M25,Net income (loss),-139442000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+netloss_9M26,Net income (loss),-850964000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+intinc_FY24,Interest income,10025000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+intinc_FY25,Interest income,12682000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+intinc_9M25,Interest income,5415000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+intinc_9M26,Interest income,23807000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+warrantloss_FY24,Loss on warrant fair value,700000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,warrants gone after IPO
+warrantloss_FY25,Loss on warrant fair value,2900000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,warrants gone after IPO
+warrantloss_9M25,Loss on warrant fair value,9900000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,warrants gone after IPO
+warrantloss_9M26,Loss on warrant fair value,111815000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,warrants gone after IPO
+adjebitda_FY24,Adjusted EBITDA,-120245000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162827926000199/filename1.htm,
+adjebitda_FY25,Adjusted EBITDA,-171195000,USD,FY2025,reported,https://www.atlaspeakresearch.com/report/9c1600,"secondary, cites S-1/A"
+adjebitda_9M25,Adjusted EBITDA,-111293000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+adjebitda_9M26,Adjusted EBITDA,-207821000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+cfo_FY24,Operating cash flow,-120910000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cfo_FY25,Operating cash flow,-160273000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cfo_9M25,Operating cash flow,-96859000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cfo_9M26,Operating cash flow,-229912000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+capex_FY24,Capital expenditure,13982000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,positive = cash out
+capex_FY25,Capital expenditure,65077000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,positive = cash out
+capex_9M25,Capital expenditure,61021000,USD,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,positive = cash out
+capex_9M26,Capital expenditure,64705000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,positive = cash out
+fcf_FY24,Free cash flow (operating cash flow less capex),-134892000,USD,FY2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,capex from 424B3
+fcf_FY25,Free cash flow (operating cash flow less capex),-225350000,USD,FY2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,capex from 424B3
+fcf_9M25,Free cash flow (operating cash flow less capex),-157880000,USD,9M 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,capex from 424B3
+fcf_9M26,Free cash flow (operating cash flow less capex),-294617000,USD,9M 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,capex from 424B3
+sbc_9M25,Stock-based compensation,0,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+sbc_9M26,Stock-based compensation,484699000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cfo_Q3_26,Operating cash flow,-100827000,USD,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,9M less H1
+capex_Q3_26,Capital expenditure,25528000,USD,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,9M less H1
+fcf_Q3_26,Free cash flow,-126355000,USD,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+fcf_ttm,"Free cash flow, 12 months",-362087000,USD,12 months to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+runway_ttm,Cash runway at 12-month burn,5.3,years,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+runway_q3,Cash runway at Q3 2026 burn annualised,3.8,years,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+sbc_Q3_26_cogs,"Stock-based compensation, cogs",746000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sbc_Q3_26_rd,"Stock-based compensation, rd",27001000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,R&D line
+sbc_Q3_26_sm,"Stock-based compensation, sm",3950000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sbc_Q3_26_ga,"Stock-based compensation, ga",5542000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sbc_Q3_26_total,"Stock-based compensation, total",37239000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sbc_catchup_2023plan,"IPO stock compensation catch-up, 2023 Plan",103800000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sbc_catchup_2026plan,"IPO stock compensation catch-up, 2026 Plan",327900000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+rd_ex_sbc_Q3_26,R&D less stock compensation,70481000,USD,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,about 282M annualised
+rd_ex_sbc_9M26,R&D less stock compensation,197531000,USD,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+tax_withholding_9M26,Tax paid on staff share settlement,130780000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+tax_withholding_Q3_26,Tax paid on staff share settlement,38800000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+adj_gm_Q2_25,Adjusted gross margin,62.3,percent,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,excludes stock compensation and acquired amortization
+adj_gm_Q3_25,Adjusted gross margin,66.1,percent,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,excludes stock compensation and acquired amortization
+adj_gm_Q2_26,Adjusted gross margin,61.7,percent,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,excludes stock compensation and acquired amortization
+adj_gm_Q3_26,Adjusted gross margin,74.6,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,excludes stock compensation and acquired amortization
+adj_gm_H1_25,Adjusted gross margin,91.6,percent,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,excludes stock compensation and acquired amortization
+adj_gm_H1_26,Adjusted gross margin,73.6,percent,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,excludes stock compensation and acquired amortization
+gaap_gm_Q3_26,GAAP gross margin,33.3,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+gaap_gm_Q2_26,GAAP gross margin,-64.4,percent,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,
+cash_dec24,Cash and equivalents,172343000,USD,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cash_dec25,Cash and equivalents,762642000,USD,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cash_jun26,Cash and equivalents,2106686000,USD,2026-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+cash_sep26,Cash and equivalents,1936114000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+assets_sep26,Total assets,3084876000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+equity_sep26,Total equity,2919836000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+ppe_sep26,"Property and equipment, net",162598000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+goodwill_sep26,Goodwill,771506000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+leases_sep26,Lease liabilities,31995000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+cip_sep26,Construction in progress,74892000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R20.htm,
+debt_sep26,Borrowings,0,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+license_nc,"Licence obligation, non-current",55345000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,10M a year for 10 years
+license_cur,"Licence obligation, current",4607000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+nol_dta,Deferred tax asset from UK losses,54546000,USD,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,"fully reserved, no expiry"
+wip_transfer,Cost moved to inventory for a system being sold,8100000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R18.htm,"partial cost, not a finished system"
+wip_sep26,Inventory work in progress,8057000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R18.htm,
+fut_amort_26,Future intangible amortization,16.7,USD millions,2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+fut_amort_27,Future intangible amortization,15.7,USD millions,2027,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+fut_amort_28,Future intangible amortization,15.7,USD millions,2028,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+fut_amort_29,Future intangible amortization,15.1,USD millions,2029,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+fut_amort_30,Future intangible amortization,5.7,USD millions,2030,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+fut_amort_later,Future intangible amortization,43.0,USD millions,after 2030,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R21.htm,
+bookings_Q1_25,Bookings,1.9,USD millions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026032836/quantinuum-sx1.htm,
+bookings_9M25,Bookings,12.2,USD millions,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+bookings_FY25,Bookings,79.3,USD millions,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+bookings_Q4_25,Bookings,67.1,USD millions,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+bookings_Q1_26,Bookings,1.3,USD millions,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026032836/quantinuum-sx1.htm,
+bookings_Q2_26,Bookings,4.3,USD millions,Q2 2026,reported,https://stockanalysis.com/stocks/qnt/transcripts/717325-q2-2026/,
+bookings_9M26,Bookings,89.6,USD millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+bookings_Q3_26_filing,Bookings,84.0,USD millions,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+bookings_Q3_26_call,Bookings,98,USD millions,Q3 2026,reported,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+bookings_ytd_aug11,Bookings,81,USD millions,2026 to 2026-08-11,reported,https://stockanalysis.com/stocks/qnt/transcripts/717325-q2-2026/,
+bookings_ytd_nov5,Bookings,104,USD millions,2026 to 2026-11-05,reported,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+bookings_gap,Call bookings less prospectus bookings,14.4,USD millions,2026 year to date,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,not explained by the company
+rpo_dec25,Remaining performance obligations,80.7,USD millions,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rpo_mar26,Remaining performance obligations,76.8,USD millions,2026-03-31,reported,https://www.atlaspeakresearch.com/report/9c1600,
+rpo_jun26,Remaining performance obligations,74.2,USD millions,2026-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rpo_sep26,Remaining performance obligations,149.4,USD millions,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json,
+rpo_pct_12m,"RPO expected within 12 months, cumulative",46.9,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_usd_12m,"RPO expected within 12 months, cumulative",70.1,USD millions,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_pct_24m,"RPO expected within 24 months, cumulative",82.6,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_usd_24m,"RPO expected within 24 months, cumulative",123.4,USD millions,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_pct_36m,"RPO expected within 36 months, cumulative",94.1,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_usd_36m,"RPO expected within 36 months, cumulative",140.6,USD millions,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_pct_48m,"RPO expected within 48 months, cumulative",99.2,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+rpo_usd_48m,"RPO expected within 48 months, cumulative",148.2,USD millions,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R120.htm,
+cust_riken_FY24,RIKEN share of revenue,63,percent,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_riken_FY25,RIKEN share of revenue,60,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_riken_Q1_26,RIKEN share of revenue,7,percent,Q1 2026,reported,https://www.atlaspeakresearch.com/report/9c1600,
+cust_riken_9M25,RIKEN share of revenue,76,percent,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+cust_riken_9M26,RIKEN share of revenue,17,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+cust_riken_Q3_26,RIKEN share of revenue,19,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_usgov_FY25,US government share of revenue,16,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_usgov_Q1_26,US government share of revenue,24,percent,Q1 2026,reported,https://www.atlaspeakresearch.com/report/9c1600,
+cust_usgov_9M26,US government share of revenue,30,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_usgov_Q3_25,US government share of revenue,44,percent,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_usgov_Q3_26,US government share of revenue,32,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+cust_A_Q1_26,Customer A (government-affiliated research) share of revenue,47,percent,Q1 2026,reported,https://www.atlaspeakresearch.com/report/9c1600,
+cust_A_9M26,Customer A (government-affiliated research) share of revenue,24,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+cust_A_Q3_26,Customer A (government-affiliated research) share of revenue,16,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R17.htm,
+geo_US_FY24,"Revenue, US",5586000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_US_FY25,"Revenue, US",7659000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_UK_FY24,"Revenue, UK",2604000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_UK_FY25,"Revenue, UK",2206000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Japan_FY24,"Revenue, Japan",14616000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Japan_FY25,"Revenue, Japan",18763000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Singapore_FY24,"Revenue, Singapore",0,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Singapore_FY25,"Revenue, Singapore",2303000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Other_FY24,"Revenue, Other",173000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+geo_Other_FY25,"Revenue, Other",0,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R38.htm,
+riken_net_invest,RIKEN lease net investment at start,21600000,USD,2025-02,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R27.htm,45-month sales-type lease
+riken_cost,RIKEN machine carrying cost,5074000,USD,2025-02,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R27.htm,21.6M less 16.526M revenue; not disclosed
+riken_pay_2026,RIKEN lease payments still due,1444000,USD,2026 remainder,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R100.htm,
+riken_pay_2027,RIKEN lease payments still due,5773000,USD,2027,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R100.htm,
+riken_pay_2028,RIKEN lease payments still due,4329000,USD,2028,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R100.htm,
+oracle_ceiling,Upper bound for Oracle deal plus other deals signed Jul 1 to Aug 11 2026,75.4,USD millions,2026-08-11,inference,https://stockanalysis.com/stocks/qnt/transcripts/717325-q2-2026/,81 less 5.6; Oracle price not disclosed
+comp_quera_aist,QuEra system sale to AIST,41,USD millions,2024-04-30,reported,https://www.quera.com/press-releases/aist-selects-quera0,6.5 billion yen; rival
+comp_ionq_sdt,IonQ sale to SDT (256-qubit machine plus network memory),33,USD millions,Q3 2026,reported,https://stockanalysis.com/stocks/ionq/transcripts/725344-q3-2026/,rival
+comp_iqm_exa,IQM two systems for Euro-Q-Exa,25,EUR millions,2024-10-15,reported,https://eurohpc-ju.europa.eu/signature-procurement-contract-eurohpc-quantum-computer-located-germany-2024-10-15_en,rival
+systems_live,Commercial systems operating,4,count,2026-12-11,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+nexus_orgs,Organisations on Nexus,215,count,2026-11-05,reported,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+guide_rev26_low,"2026 revenue, low",31,USD millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+guide_rev26_high,"2026 revenue, high",34,USD millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+guide_rev26_low_old,"2026 revenue, low, first guide",28,USD millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,
+guide_rev26_high_old,"2026 revenue, high, first guide",32,USD millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm,
+guide_book26,"2026 bookings, more than",120,USD millions,FY2026,guidance,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+guide_growth27,"2027 revenue growth, more than",100,percent,FY2027,guidance,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+guide_gm_lt,"Long-term gross margin, above",50,percent,long term,guidance,https://stockanalysis.com/stocks/qnt/transcripts/717325-q2-2026/,
+guide_fcf,Positive free cash flow from,2030,year,2030 and beyond,guidance,https://stockanalysis.com/stocks/qnt/transcripts/717325-q2-2026/,
+q4_rev_low,"Q4 2026 revenue implied by guidance, low",8.7,USD millions,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+q4_rev_high,"Q4 2026 revenue implied by guidance, high",11.7,USD millions,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026071000/q32026earningspressrelease.htm,
+cons_rev26,Consensus revenue,32.87,USD millions,FY2026,consensus,https://stockanalysis.com/stocks/qnt/forecast/,14 analysts
+cons_rev27,Consensus revenue,66.89,USD millions,FY2027,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_eps26,"Consensus EPS, non-GAAP",-1.32,USD,FY2026,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_eps27,"Consensus EPS, non-GAAP",-1.73,USD,FY2027,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_fcf26,Consensus free cash flow,-417.14,USD millions,FY2026,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_pt_avg,Average price target,73.08,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/qnt/forecast/,14 analysts
+cons_pt_med,Median price target,65,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_pt_low,Low price target,50,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_pt_high,High price target,155,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/qnt/forecast/,
+cons_fmp_rev26,"Consensus revenue, FMP",31.99,USD millions,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=QNT&period=annual,"9 analysts; read through the FMP connector, saved in data/raw/fmp_estimates.json"
+cons_fmp_rev27,"Consensus revenue, FMP",68.97,USD millions,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=QNT&period=annual,"9 analysts; read through the FMP connector, saved in data/raw/fmp_estimates.json"
+cons_ms_ebitda26,Morgan Stanley adjusted EBITDA,-303,USD millions,FY2026,consensus,https://christophergannatti.substack.com/p/quantinuum-three-months-on-where,"one broker, second hand"
+cons_ms_ebitda27,Morgan Stanley adjusted EBITDA,-364,USD millions,FY2027,consensus,https://christophergannatti.substack.com/p/quantinuum-three-months-on-where,"one broker, second hand"
+sh_classA,Class A shares outstanding,43313266,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,includes 2369528 Commerce shares
+sh_classB,Class B shares with paired units,222338654,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sh_classA_nov,Class A shares outstanding,45555575,shares,2026-11-09,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sh_classB_nov,Class B shares outstanding,220260482,shares,2026-11-09,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sh_units,Common Units outstanding,263282392,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sh_units_inc,Common Units held by the listed company,40943738,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,
+sh_rsu26,2026 Plan stock units,5584728,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,grant value 60.87
+sh_rsu23,2023 Plan stock units,189452,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,grant value 47.06
+sh_options,CEO options,122791,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,strike 60.00
+sh_restricted,Unvested restricted shares,939755,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,treated as already in Class A count
+sh_basic,Basic economic shares,265651920,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,Class A plus Class B
+sh_diluted,"Diluted shares, all awards",271548891,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,first look had 273.9M and counted Commerce shares twice
+sh_diluted_tsm,"Diluted shares, treasury method",271431181,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm,at 62.59
+sh_plan_avail,2026 Plan shares still available,32684286,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,
+sh_redeemed,Units swapped into Class A,9226478,shares,2026-09-27 to 2026-12-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sh_resale_total,Shares registered for resale,126998257,shares,2026-12-11,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,no completed sale found
+sh_hon_units,Honeywell units,124628729,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+sh_commerce_shares,Commerce Department shares,2369528,shares,2026-09-09,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,
+sh_cqh,Cambridge Quantum Holdings beneficial holding,82884823,shares,2026-06-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000149315226029497/xslSCHEDULE_13G_X02/primary_doc.xml,
+sh_ipo_shares,IPO shares sold,28500000,shares,2026-06-05,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+hon_votes,Honeywell share of votes,47.4,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+hon_value,Honeywell stake at 62.59,7800.5,USD millions,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,
+hon_carry,Honeywell carrying value of stake,7113,USD millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/hon-20260930.htm,
+lockup_end,IPO lock-up expiry,2026-12-02,date,2026-12-02,reported,https://www.sec.gov/Archives/edgar/data/0002110105/000162828026077513/qnt-20261204.htm,
+px,"Share price, close",62.59,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,
+px_low,Lowest close since listing,27.74,USD,2026-11-20,reported,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,
+px_high,Highest trade since listing,86.79,USD,2026-07-06,reported,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,
+mcap,"Equity value, treasury-method shares",16989,USD millions,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,
+ev,Enterprise value,15053,USD millions,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/qnt/history?range=1Y&period=Daily,equity value less Sept 30 cash
+ipo_price,IPO price,60,USD,2026-06-03,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026041003/quantinuum-424b4.htm,
+ipo_net,IPO net proceeds,1628.8,USD millions,2026-06-05,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+serA,Series A price,14.31,USD,2023-12,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R29.htm,
+serB,Series B price,26.77,USD,2025-08 to 2025-11,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R29.htm,
+serB_raised,Series B raised,838.8,USD millions,2025-08 to 2025-11,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R16.htm,
+commerce_price,Price of shares issued to Commerce,42.2,USD,2026-09-09,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,
+chips_total,CHIPS award ceiling,100,USD millions,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,none drawn at 2026-09-30
+chips_sign,CHIPS award at signing,56,USD millions,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,none drawn at 2026-09-30
+chips_m1,CHIPS milestone 1,32,USD millions,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,none drawn at 2026-09-30
+chips_m2,CHIPS milestone 2,12,USD millions,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm,none drawn at 2026-09-30
+tra_pct,Tax savings paid to pre-IPO owners,85,percent,2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+tra_est,Tax agreement payments on full exchange at $54,2997,USD millions,2026-06-01,reported,https://www.atlaspeakresearch.com/report/9c1600,"secondary, cites S-1/A"
+unrec_sbc_1,"Unrecognised stock compensation, 2023 Plan",22.6,USD millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,1.5 years
+unrec_sbc_2,"Unrecognised stock compensation, 2026 Plan",183.3,USD millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/R36.htm,2.4 years
+monarch,Convertible note bought from Monarch Quantum,40,USD millions,2026-12,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,option for up to 20M more
+rp_honeywell_FY24,Purchases from Honeywell,3.2,USD millions,FY2024,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rp_honeywell_FY25,Purchases from Honeywell,4.1,USD millions,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rp_honeywell_9M26,Purchases from Honeywell,4.1,USD millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,
+rp_markup,Honeywell Aerospace trap supply markup over cost,15,percent,2026-03,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,ten-year agreement
+insider_buys,Shares bought by eleven insiders at the IPO price,411032,shares,2026-06-05,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026041630/xslF345X06/wk-form4_1780950696.xml,"sum of eleven Form 4s, all at 60.00; largest is Hal Barron 250000"
+insider_buys_usd,Value of insider purchases,24.66,USD millions,2026-06-05,inference,https://www.sec.gov/Archives/edgar/data/2110105/000162828026041630/xslF345X06/wk-form4_1780950696.xml,
+ceo_sale,CEO shares sold,21625,shares,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026080954/xslF345X06/wk-form4_1797977388.xml,at 60.00; plan adopted 2026-09-14
+ceo_hold,CEO shares held after sale,762880,shares,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026080954/xslF345X06/wk-form4_1797977388.xml,
+ceo_pay,CEO total pay,705275,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2110105/000162828026032836/quantinuum-sx1.htm,
+helios_pq,Helios physical qubits,98,count,2025-11-05,reported,https://www.quantinuum.com/press-releases/quantinuum-announces-commercial-launch-of-new-helios-quantum-computer-that-offers-unprecedented-accuracy-to-enable-generative-quantum-ai-genqai,
+helios_lq,Helios logical qubits (error corrected),48,count,2025-11-05,reported,https://www.quantinuum.com/press-releases/quantinuum-announces-commercial-launch-of-new-helios-quantum-computer-that-offers-unprecedented-accuracy-to-enable-generative-quantum-ai-genqai,company claim
+helios_2q,Helios two-qubit gate error,0.00079,rate,2025-11,reported,https://www.scientificamerican.com/article/why-this-98-qubit-quantum-computer-is-a-big-deal,"peer reviewed, Nature"
+mem_err,Logical memory error per cycle,0.000005,rate,2026-10,reported,https://arxiv.org/abs/2610.24077,own preprint; three failures
+gate_err,Logical two-qubit gate error,0.00007,rate,2026-10,reported,https://arxiv.org/abs/2610.24077,own preprint
+lambda,Error suppression per code step,12,ratio,2026-10,reported,https://arxiv.org/abs/2610.24077,own preprint
+sol_pq,Sol physical qubits,192,count,H2 2027,guidance,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+sol_lq,Sol logical qubits,100,count,H2 2027,guidance,https://stockanalysis.com/stocks/qnt/transcripts/730312-q3-2026/,
+sol_err,Sol logical error target,0.00001,rate,H2 2027,guidance,https://christophergannatti.substack.com/p/quantinuum-three-months-on-where,
+apollo_err_filing,"Apollo best logical error target, prospectus",0.0000000001,rate,2029,guidance,https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm,down to
+apollo_err_call,"Apollo logical error, CEO on Dec 10",0.00000001,rate,2029,guidance,https://stockanalysis.com/stocks/qnt/transcripts/834990-investor-update/,softer than prospectus
+apollo_lq,"Apollo logical qubits, CEO on Dec 10, at least",100,count,2029,guidance,https://stockanalysis.com/stocks/qnt/transcripts/834990-investor-update/,could be 125 or 150; prospectus says 100s
+qbi_b,DARPA Stage B award ceiling,15,USD millions,2026-10-08,reported,https://www.darpa.mil/research/programs/quantum-benchmarking-initiative,Quantinuum is here
+qbi_c,DARPA Stage C award ceiling,300,USD millions,2026-10-08,reported,https://www.darpa.mil/research/programs/quantum-benchmarking-initiative,
+mkt_tqi25,"Vendor revenue, Quantum Insider",1.79,USD billions,2025,reported,https://thequantuminsider.com/how-big-is-the-quantum-computing-market/,third-party estimate
+mkt_tqi30,"Vendor revenue, Quantum Insider base",5.41,USD billions,2030,consensus,https://thequantuminsider.com/how-big-is-the-quantum-computing-market/,"third-party forecast; bear 3.2, bull 9.5"
+mkt_tqi35,"Vendor revenue, Quantum Insider base",15.2,USD billions,2035,consensus,https://thequantuminsider.com/how-big-is-the-quantum-computing-market/,third-party forecast
+mkt_bcg30l,"Provider market, BCG low",1,USD billions,2030,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,third-party forecast
+mkt_bcg30h,"Provider market, BCG high",2,USD billions,2030,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,third-party forecast
+mkt_bcg40l,"Provider market, BCG low",90,USD billions,2040,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,third-party forecast
+mkt_bcg40h,"Provider market, BCG high",170,USD billions,2040,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,third-party forecast
+mkt_bcg40vl,"User value, BCG low",450,USD billions,2040,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,not vendor revenue
+mkt_bcg40vh,"User value, BCG high",850,USD billions,2040,consensus,https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright,not vendor revenue
+mkt_mck35l,"Quantum computing market, McKinsey low",43,USD billions,2035,consensus,https://postquantum.com/industry-news/mckinsey-quantum-monitor-2026/,second hand
+mkt_mck35h,"Quantum computing market, McKinsey high",71,USD billions,2035,consensus,https://postquantum.com/industry-news/mckinsey-quantum-monitor-2026/,second hand
+mkt_mm30,"Market, MarketsandMarkets",20.2,USD billions,2030,consensus,https://www.marketsandmarkets.com/Market-Reports/quantum-computing-market-144888301.html,third-party forecast
+mkt_ibm,IBM own quantum revenue potential,30,USD billions,within a decade of 2026,guidance,https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade,"IBM target, not a market size"
+mkt_idc21,IDC 2021 forecast for 2027 spending,8.6,USD billions,2027,consensus,https://www.helpnetsecurity.com/2021/12/06/quantum-computing-market-2027/,cut in 2023
+mkt_idc23,IDC 2023 forecast for 2027 spending,7.6,USD billions,2027,consensus,https://www.tvtechnology.com/news/idc-worldwide-quantum-computing-market-to-hit-dollar76b-in-2027,
+ionq_rev,IonQ revenue,173.8,USD millions,Q3 2026,reported,https://stockanalysis.com/stocks/ionq/transcripts/725344-q3-2026/,90.3 excluding foundry
+ionq_g_low,"IonQ 2026 revenue guide, low",505,USD millions,FY2026,guidance,https://stockanalysis.com/stocks/ionq/transcripts/725344-q3-2026/,
+ionq_g_high,"IonQ 2026 revenue guide, high",515,USD millions,FY2026,guidance,https://stockanalysis.com/stocks/ionq/transcripts/725344-q3-2026/,
+ionq_rpo,IonQ RPO,1200,USD millions,2026-09-30,reported,https://stockanalysis.com/stocks/ionq/transcripts/725344-q3-2026/,479 from SkyWater
+ionq_mcap,IonQ equity value,14.53,USD billions,2026-12-24,reported,https://stockanalysis.com/stocks/ionq/,secondary
+iqm_mcap,IQM equity value,2.75,USD billions,2026-12-24,reported,https://stockanalysis.com/stocks/iqmx/,secondary
+iqm_backlog,IQM order backlog,102.5,EUR millions,2026-09-30,reported,https://quantumcomputingreport.com/iqm-quantum-computers-reports-q3-2026-results-backlog-expands-to-e102-5m-q3-revenue-up-51-and-fy-2026-guidance-reaffirmed/,secondary

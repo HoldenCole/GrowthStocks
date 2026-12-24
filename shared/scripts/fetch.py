@@ -17,7 +17,7 @@ def save(job):
         return f"{name},{url},{dt.datetime.now(dt.UTC):%Y-%m-%dT%H:%M:%SZ},ok,{len(b)}"
     except Exception as e: return f"{name},{url},{dt.datetime.now(dt.UTC):%Y-%m-%dT%H:%M:%SZ},FAILED {str(e)[:80]},0"
 def main(a):
-    kinds = [x for x in a if x in ('prices','sec','macro')] or ['prices','sec','macro']
+    kinds = [x for x in a if x in ('prices','sec','macro','daily')] or ['prices','sec','macro']
     tk = [x for x in a if x in U] or list(U)
     jobs = []
     if 'prices' in kinds:
@@ -29,6 +29,9 @@ def main(a):
         if tk==list(U) or 'peers' in a:
             for t in PEERS: jobs += [(f'stats_{t}.html', f'https://stockanalysis.com/stocks/{t.lower()}/statistics/'), (f'overview_{t}.html', f'https://stockanalysis.com/stocks/{t.lower()}/')]
         jobs += [(f'px_{i}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily') for i,s in INDEX.items()]
+    if 'daily' in kinds:  # small daily set for the dashboard: prices, list of filings, Australian dollar
+        jobs += [(f'px_{t}.json', f'https://stockanalysis.com/api/symbol/{U[t][2]}/history?range=5Y&period=Daily') for t in tk]+[(f'px_{i}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily') for i,s in INDEX.items()]
+        jobs += [(f'sub_{t}.json', f'https://data.sec.gov/submissions/CIK{U[t][1]:010d}.json') for t in tk if U[t][1]]+[('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv')]
     if 'sec' in kinds:
         for t in tk + (list(EXTRA_CIK) if tk==list(U) else []):
             c = U[t][1] if t in U else EXTRA_CIK[t]
@@ -44,5 +47,5 @@ def main(a):
     with LOG.open('a') as f:
         if new: f.write('file,url,fetched_utc,status,bytes\n')
         f.write('\n'.join(rows)+'\n')
-    bad = [r for r in rows if 'FAILED' in r]; print(len(rows),'files,',len(bad),'failed'); print('\n'.join(bad))
+    bad = [r for r in rows if 'FAILED' in r]; print(len(rows),'files,',len(bad),'failed'); print('\n'.join(bad)); return bad
 if __name__ == '__main__': main(sys.argv[1:])

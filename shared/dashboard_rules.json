@@ -1,0 +1,25 @@
+{
+ "about": "Rules for who is on the dashboard and how it ranks. Edit here; the next update applies them.",
+ "limits": {
+  "max_cap_usd_m": 20000, "remove_cap_usd_m": 25000,
+  "min_bull_growth": 0.15,
+  "max_price_age_days": 12,
+  "why": "Joins below $20B of fully diluted value and leaves above $25B, so a name near the line does not flip every day. Growth is five-year yearly revenue growth in my bull case. A company also needs a theme below and a written 'big idea' in its model."
+ },
+ "weights": {"price": 0.40, "runway": 0.25, "business": 0.20, "balance": 0.15},
+ "price_score": {"full": 0.6, "zero": 2.5},
+ "watch_above": 1.25,
+ "themes": {
+  "Space": ["RKLB","PL","LUNR","ASTS","FLY","VOYG"],
+  "New defence": ["LASR","EOS","LPTH"],
+  "Gene editing and biology": ["CRSP","BEAM","NTLA","TWST","CAI"],
+  "Quantum": ["QNT","INFQ"],
+  "Nuclear and new energy": ["STDN","SLX","FRVO"],
+  "Critical materials": ["MP"],
+  "Self-driving and robots": ["PONY"]
+ },
+ "manual": {
+  "MDA": {"off": "Dropped at your request: an established company, not a frontier one", "name": "MDA Space", "date": "2026-12-24"},
+  "AVAV": {"off": "Dropped at your request: an established company, not a frontier one", "name": "AeroVironment", "date": "2026-12-24"}
+ }
+}

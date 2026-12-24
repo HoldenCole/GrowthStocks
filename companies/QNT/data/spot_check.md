@@ -1,0 +1,23 @@
+# QNT spot check, 24 December 2026
+
+Inputs read again after the model was built. US$ millions unless stated. "Company facts" is the SEC XBRL file (accession 0001628280-26-072454). The other pages were opened again on 24 December.
+
+| # | Input | In the model | In the filing | Match | Source |
+|---|---|---|---|---|---|
+| 1 | Revenue, Q3 2026 / nine months | 9.050 / 22.285 | 9,050 / 22,285 (thousands) | yes | Company facts |
+| 2 | R&D, Q3 2026 | 97.482 | 97,482 | yes | Company facts |
+| 3 | Cash, 30 Sep 2026 | 1,936.114 | 1,936,114 | yes | Company facts |
+| 4 | Operating cash flow / capex, nine months | -229.912 / 64.705 | -229,912 / 64,705 | yes | Company facts |
+| 5 | Plant and equipment | 162.598 | 162,598 | yes | Company facts |
+| 6 | Class A / Class B shares, 30 Sep 2026 | 43.313266m / 222.338654m | 43,313,266 / 222,338,654 | yes | 10-Q balance sheet |
+| 7 | Stock units, 2026 plan / 2023 plan; options | 5.584728m / 0.189452m; 0.122791m at $60 | 5,584,728 / 189,452; 122,791 at $60.00 | yes | Stock pay note (R36) |
+| 8 | Unexpensed awards | 205.9 | $183.3 million plus $22.6 million | yes | Stock pay note (R36) |
+| 9 | Stock pay, Q3 2026, total / R&D part | 37.239 / 27.001 | 37,239 / 27,001 | yes | Stock pay note (R36) |
+| 10 | Firm backlog and share due within 1, 2, 3, 4 years | 149.4; 46.9% / 82.6% / 94.1% / 99.2% | 149,400; the same | yes | Backlog note (R120) |
+| 11 | Licence obligation, current / long-term | 4.607 / 55.345 | 4,607 / 55,345 | yes | 10-Q balance sheet and note 7 |
+| 12 | Total equity | 2,919.836 | 2,919,836 | yes | 10-Q balance sheet |
+| 13 | Nine-month bookings; Honeywell resale; total resale | 89.6; 124,628,729; 126,998,257 | the same | yes | Prospectus, 11 December |
+
+**$89.6M is bookings, not backlog.** Bookings are orders signed in nine months. Firm backlog, the work signed and not yet delivered, is $149.4M. The model uses the backlog.
+
+**Not checked again:** the yearly schedule of future amortization. The page I opened did not show it. The figures in the model come from the dossier. The amounts are small.

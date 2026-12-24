@@ -1,0 +1,160 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+P001,Share price close,2.94,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/pony/history?range=1Y&period=Daily,
+P002,52-week high,17.666,USD,2026-01-09,reported,https://stockanalysis.com/api/symbol/s/pony/history?range=1Y&period=Daily,intraday
+P003,52-week low,2.66,USD,2026-12-16,reported,https://stockanalysis.com/api/symbol/s/pony/history?range=1Y&period=Daily,intraday
+P004,Class A shares outstanding,354115466,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,
+P005,Class B shares outstanding,81088770,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,
+P006,Total ordinary shares outstanding,435204236,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,
+P007,Options outstanding,1044929,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,"1,029,929 plus 15,000"
+P008,RSUs outstanding,15293765,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,"3,998,342 plus 11,295,423"
+P009,Fully diluted shares,451542930,shares,2026-11-30,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,sum of the lines above; no treasury method; first look used about 445M
+P010,Shares still available for grant under 2026 scheme,32016125,shares,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,
+P011,2026 share scheme limit,43354155,shares,2026-02-05,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0205/2026020501230.pdf,
+P012,Market value fully diluted,1327536214,USD,2026-12-23,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,"451,542,930 x 2.94"
+P013,Average exercise price of options,1.69,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,range 0.0005 to 5.60
+P014,Exercise price of the 15000 newer options,10.36,USD,2026-11-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400531.pdf,
+P015,Unvested RSUs,13268793,shares,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P016,Unrecognised share-based pay,122500000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,over 3.3 years
+P017,CEO votes,51.54,percent,2025-12-31 to 2026-03,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,60.0M Class B at 10 votes
+P018,CTO votes,18.11,percent,2025-12-31 to 2026-03,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,"21,088,770 Class B"
+P019,Cash measure new definition,1154000000,USD,2026-09-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"cash, restricted cash, short and long-term debt instruments"
+P020,Cash measure new definition,1206100000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,restated
+P021,Cash measure old definition,1390500000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,as first published
+P022,Restatement gap,184400000,USD,2026-06-30,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,matches listed equity securities below
+P023,Listed equity securities in short-term investments,184393000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,note 5
+P024,of which Moore Threads locked-up stake,174580000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,"1,864,663 shares; cost 2.0M; part belongs to minority holders"
+P025,Trading loss on listed shares,-77018000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P026,Cash per share outstanding,2.65,USD,2026-09-30,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"1,154.0M / 435.2M"
+P027,Cash per diluted share,2.56,USD,2026-09-30,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P028,Net assets of Chinese units that cannot be moved up,918900000,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,restricted net assets note 17
+P029,Parent-only cash,205457000,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P030,Parent-only short-term investments,637160000,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P031,Parent-only long-term investments,330667000,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P032,Share of cash and short-term investments in RMB held by Chinese units,21.2,percent,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P033,Operating cash flow last 12 months,-207337000,USD,Q4 2025 to Q3 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,sum of four quarters in quarters.csv
+P034,Capital spending last 12 months,68958000,USD,Q4 2025 to Q3 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P035,Free cash flow last 12 months,-276295000,USD,Q4 2025 to Q3 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P036,Years of cash at that pace,4.2,years,2026-09-30,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,burn may rise
+P037,Hong Kong listing net proceeds,829351000,USD,2025-11,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,"48,249,000 shares at HKD 139"
+P038,Hong Kong offer price,139,HKD,2025-11-06,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1105/2025110502018.pdf,
+P039,Hong Kong proceeds used,713000000,HKD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,"of HKD 6,454.4M"
+P040,Revenue,44574000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P041,Robotaxi revenue,17763000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P042,Robotruck revenue,17952000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P043,Intelligent solutions revenue,8859000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P044,Service revenue,25192000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P045,Product revenue,19382000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P046,Gross profit,7913000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P047,Loss from operations,-68730000,USD,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P048,Robotaxi revenue,38406000,USD,9M 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P049,Largest customer (Sinotrans),32.9,percent of revenue,FY2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201658.pdf,
+P050,Five largest customers,65.2,percent of revenue,FY2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201658.pdf,
+P051,Gross margin,17.8,percent,Q3 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P052,Revenue,90001000,USD,FY2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P053,Robotaxi revenue,16607000,USD,FY2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P054,Virtual driver operation revenue (fares plus freight),25337000,USD,H1 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,interim report p.52; includes software licensing recognised over time
+P055,Revenue from Sinotrans,19797000,USD,H1 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P056,Robotruck revenue,23524000,USD,H1 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,Q1 plus Q2
+P057,Robotaxi fares ceiling,5540000,USD,H1 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,"25,337 less 19,797; true figure lower because other freight customers are inside"
+P058,Robotaxi revenue,20643000,USD,H1 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,
+P059,Fares as share of robotaxi revenue at most,26.8,percent,H1 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P060,Average fleet,1506,vehicles,H1 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,"average of 1,159; 1,446; 1,975 weighted by quarter"
+P061,Fare ceiling per fleet car per day,20.3,USD,H1 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,"fleet includes test, overseas and partner cars so a busy car earns more"
+P062,Robotaxi fares estimate,4700000,USD,Q3 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"service 25,192 less Sinotrans-like 15,100 less engineering 5,400; soft"
+P063,Fare estimate per fleet car per day,21.5,USD,Q3 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"average fleet 2,372"
+P064,Fare revenue growth,400,percent,Q3 2026 YoY,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"""nearly 400%""; no dollar amount ever given"
+P065,Fare revenue growth,849.3,percent,Q2 2026 YoY,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,
+P066,Fare revenue growth,456.5,percent,Q1 2026 YoY,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0526/2026052600656.pdf,
+P067,Net revenue per Gen-7 car per day Guangzhou,299,RMB,two weeks to 2025-11-23,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1125/2025112500581.pdf,company claim; 23 orders a day
+P068,Net revenue per Gen-7 car per day Shenzhen,338,RMB,2026-02,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,company claim; 23 orders a day; figure repeated in https://www.mrjjxw.com/articles/2026-03-03/4276740.html
+P069,Record net revenue per car per day Shenzhen,394,RMB,2026-03-22,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,company claim; 25 orders
+P070,Orders per car per day national average,15,orders,Jan to Oct 2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,fare-charging cars only
+P071,Net revenue per order Shenzhen,14.7,RMB,2026-02,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,338 / 23
+P072,Cars supported by one remote helper,20,cars per helper,2025-12-17,reported,https://www.cls.cn/detail/2232067,secondary; CFO; target 30 by end 2025; result not reported
+P073,Ground staff per 100 cars,3,people,Q2 2026,reported,https://www.tradingkey.com/news/transcripts/262115898-tradingkey,"company claim, secondary transcript"
+P074,Vehicle life for depreciation Gen-7,6,years,Q3 2025,reported,https://www.fool.com/earnings/call-transcripts/2025/11/25/pony-ai-pony-q3-2025-earnings-call-transcript/,company statement on call; policy range 3 to 10 years
+P075,Depreciation share of daily car cost,50,percent,Q3 2026,reported,https://www.earningswhispers.com/transcript/PONY/Q32026,"company claim ""about half"""
+P076,Car cost implied by breakeven at RMB299,327405,RMB,2025-11,inference,https://www.earningswhispers.com/transcript/PONY/Q32026,299 x 50% x 365 x 6; assumes cost equals revenue
+P077,Total car cost target 2027 model,230000,RMB,2026-04-24,guidance,https://www.autohome.com.cn/tech/202604/1313894.html,"secondary; includes car, kit and battery; ""under"""
+P078,Self-driving kit cost cut Gen-7 v Gen-6,70,percent,2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,no RMB amount
+P079,Further kit cost cut planned,20,percent,2026,guidance,https://www.fool.com/earnings/call-transcripts/2026/03/26/pony-ai-pony-q4-2025-earnings-call-transcript,
+P080,Insurance against a human taxi,40,percent,2026-11,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,about 50% in 2025
+P081,Insurance premium change on renewal,-19,percent,Q3 2026 YoY,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P082,Robotaxi fleet,262,vehicles,2022-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,
+P083,Robotaxi fleet,252,vehicles,2023-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,
+P084,Robotaxi fleet,270,vehicles,2024-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,
+P085,Robotaxi fleet,726,vehicles,2025-10-21,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,
+P086,Robotaxi fleet,961,vehicles,2025-11-23,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1125/2025112500581.pdf,
+P087,Robotaxi fleet,1159,vehicles,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201684.pdf,
+P088,Robotaxi fleet,1446,vehicles,2026-03-25,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600940.pdf,
+P089,Robotaxi fleet,1776,vehicles,2026-05-24,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0526/2026052600656.pdf,
+P090,Robotaxi fleet,1975,vehicles,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0818/2026081800816.pdf,
+P091,Robotaxi fleet,2768,vehicles,2026-09-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P092,Fare-charging cars in fleet,120,vehicles,2024-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,of 270
+P093,Fare-charging cars in fleet,202,vehicles,2025-10-21,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,of 726; figure not updated since
+P094,Fleet target,3500,vehicles,2026-12-31,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"raised from 3,000 in May 2026"
+P095,City target,20,cities,2026-12-31,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P096,Robotaxi revenue target,3.5,times FY2025,FY2026,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,
+P097,Robotaxi revenue target in dollars,58124500,USD,FY2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,3.5 x 16.607M
+P098,Robotaxi revenue needed in Q4,19718500,USD,Q4 2026,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,against 17.8M in Q3
+P099,Robotruck fleet,210,vehicles,2026-03-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,
+P100,Sinotrans revenue cap,58000000,USD,FY2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501203.pdf,raised from 39M
+P101,Sinotrans revenue cap,93000000,USD,FY2027,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501203.pdf,raised from 47M
+P102,Uber Europe plan,2000,vehicles,2026-08-14,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400193.pdf,"""more than""; five cities; funding ""can sit with different partners""; no dates"
+P103,Overseas pipeline,4000,vehicles,2026-09-30,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"""under agreements in negotiation"""
+P104,Zagreb distance driven,200000,km,2026-04-08 to 2026-10-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800596.pdf,"""several thousand"" trips"
+P105,Revenue outside China,1090000,USD,H1 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P106,Prepayment for an unnamed joint venture written off,25000000,USD,Q2 2026,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,interim report note 17; partner not named
+P107,Accumulated deficit,1532300000,USD,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P108,Chinese tax losses carried forward,1056100000,USD,2025-12-31,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,expire 2026 to 2035
+P109,Revenue from Sinotrans,29625000,USD,FY2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,32.9% of revenue
+P110,Employees,1793,people,2026-06-30,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300694.pdf,
+P111,CEO forward sale (collar) on shares,3000000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1969302/000110465926113258/0001104659-26-113258.txt,Goldman Sachs; market value 19.62M per Form 144; 3.0M Class B pledged; settles 2028; cash received not stated
+P112,CTO forward sale (collar) on shares,2500000,shares,2026-03-30,reported,https://www.sec.gov/Archives/edgar/data/1969302/000195824426000182/xsl144X01/primary_doc.xml,IWAY LLC; Goldman Sachs; market value 22.85M; same number of Class B pledged
+P113,CFO sale,13751,shares,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1969302/000110465926111926/0001104659-26-111926-index.htm,at 7.10 USD; sold on vesting
+P114,Guangzhou ride-hailing orders per car per day,13.49,orders,H1 2026,reported,https://news.dayoo.com/guangzhou/202608/24/139995_54994556.htm,secondary; city transport bureau
+P115,Guangzhou taxi revenue per car per day,559.65,RMB,H1 2026,reported,https://news.dayoo.com/guangzhou/202608/24/139995_54994556.htm,secondary; 20.10 trips
+P116,Shenzhen ride-hailing revenue per car per day,548.9,RMB,H2 2025,reported,https://news.qq.com/rain/a/20260610A03WPL00,secondary
+P117,Ride-hailing driver pay tier-one city,11557,RMB per month,2025,reported,https://news.qq.com/rain/a/20260610A03WPL00,secondary; more than 8 hours a day
+P118,Apollo Go driverless rides,3200000,rides,Q1 2026,reported,https://www.caixinglobal.com/2026-05-28/china-robotaxi-firms-expand-fleets-despite-regulatory-pause-102448697.html,secondary
+P119,Apollo Go driverless rides,1000000,rides,Q2 2026,reported,https://www.tradingkey.com/news/transcripts/262115894-tradingkey,secondary transcript; regulators cut operations
+P120,Apollo Go vehicle cost,204600,RMB,2025-12,reported,https://eu.36kr.com/zh/p/3607846186861061,secondary; Gen-6
+P121,WeRide robotaxi fleet,2300,vehicles,2026-10-31,reported,https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430,"""over"""
+P122,WeRide orders per car per day China,21,orders,Q3 2026,reported,https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430,
+P123,Waymo fleet,4000,vehicles,2026-09-24,reported,https://techcrunch.com/2026/09/24/waymo-is-scaling-fast-heres-what-the-fleet-data-shows/,secondary estimate
+P124,Waymo paid rides,500000,rides per week,2026-03,reported,https://techcrunch.com/2026/09/24/waymo-is-scaling-fast-heres-what-the-fleet-data-shows/,secondary
+P125,Tesla driverless miles,3100000,miles,2026-10-18,reported,https://notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data,secondary
+P126,Consensus revenue,152990000,USD,FY2026,consensus,https://stockanalysis.com/stocks/pony/forecast/,16 analysts; range 133.5M to 167.3M
+P127,Consensus revenue,300900000,USD,FY2027,consensus,https://stockanalysis.com/stocks/pony/forecast/,
+P128,Consensus loss per share (non-GAAP),-0.68,USD,FY2026,consensus,https://stockanalysis.com/stocks/pony/forecast/,
+P129,Consensus loss per share (non-GAAP),-0.56,USD,FY2027,consensus,https://stockanalysis.com/stocks/pony/forecast/,
+P130,Consensus revenue,157122885,USD,FY2026,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),secondary; 17 analysts
+P131,Consensus revenue,324928784,USD,FY2027,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),secondary; 16 analysts
+P132,Consensus revenue,666139655,USD,FY2028,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),secondary; 13 analysts
+P133,Consensus net loss,-246628977,USD,FY2026,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),secondary; 6 analysts
+P134,Consensus net loss,-238464618,USD,FY2027,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),secondary; 6 analysts
+P135,Consensus net loss,-169563357,USD,FY2028,consensus,FMP connector: analyst/financial-estimates (saved in companies/PONY/data/raw/fmp_estimates.json),"secondary; 3 analysts, weak"
+P136,Average price target,13.88,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/pony/forecast/,"19 analysts; low 3.80, high 32.80"
+P137,Short interest,33620000,shares,2026-12,reported,https://stockanalysis.com/stocks/pony/statistics/,secondary
+P138,China robotaxi market forecast,39.4,USD billion,2030,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"Frost & Sullivan, paid for by Pony"
+P139,China robotaxi market forecast,183.0,USD billion,2035,guidance,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"Frost & Sullivan, paid for by Pony"
+P140,Revenue per robotaxi per day (fare-charging cars),3.7,USD,FY2022,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.9; company figure; no update since
+P141,Revenue per robotaxi per day (fare-charging cars),4.9,USD,FY2023,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.9; company figure; no update since
+P142,Revenue per robotaxi per day (fare-charging cars),13.8,USD,FY2024,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.9; company figure; no update since
+P143,Revenue per robotaxi per day (fare-charging cars),27.4,USD,Jan to 21 Oct 2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.9; company figure; no update since
+P144,Revenue per robotruck per day,342,USD,FY2022,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.11; excludes third-party trucks
+P145,Revenue per robotruck per day,398,USD,FY2023,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.11; excludes third-party trucks
+P146,Revenue per robotruck per day,370,USD,FY2024,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.11; excludes third-party trucks
+P147,Revenue per robotruck per day,358,USD,Jan to 21 Oct 2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,key operating data p.11; excludes third-party trucks
+P148,Public robotaxi orders,146000,orders,FY2022,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"""over"""
+P149,Public robotaxi orders,138000,orders,FY2023,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"""over"""
+P150,Public robotaxi orders,329000,orders,FY2024,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"""over"""
+P151,Public robotaxi orders,426000,orders,Jan to 21 Oct 2025,reported,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,"""over"""
+P152,Fare revenue estimate low,466000,USD,FY2024,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,13.8 x 92.5 average cars x 365
+P153,Fare revenue estimate high,604000,USD,FY2024,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800087.pdf,13.8 x 120 year-end cars x 365
+P154,Fare revenue estimate low,2300000,USD,FY2025,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,about 5 x FY2024
+P155,Fare revenue estimate high,3000000,USD,FY2025,inference,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201812.pdf,about 5 x FY2024
+P156,Goldman China robotaxi fleet forecast,14000,vehicles,2026-12-31,consensus,https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-resets-china-robotaxi-191300539.html,secondary; one broker
+P157,Goldman China robotaxi fleet forecast,3100000,vehicles,2035,consensus,https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-resets-china-robotaxi-191300539.html,secondary; one broker
+P158,Counterpoint world robotaxi services forecast,168,USD billion,2035,consensus,https://counterpointresearch.com/en/insights/robotaxi-services-market-to-hit-168-billion-dollar-valuation-by-2035-as-industry-reaches-inflection-point-led-by-china-us,secondary; one firm
+P159,Deutsche Bank price target,7.0,USD,2026-11-19,consensus,https://www.itiger.com/news/2684944858,cut from 14.10; warns on domestic fleet growth from 2027

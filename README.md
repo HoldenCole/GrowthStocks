@@ -14,6 +14,15 @@ Start with `summary.md`, then open any `companies/TICKER/writeup.docx`.
 | `screen/` | New ideas: criteria, full list, one-page summaries |
 | `shared/` | Market data, model engine, scripts, guides |
 
+## Dashboard
+
+`dashboard/index.html` is the front page of the project: ranking, signals, chart readings and a full page per stock. It opens from disk too, but needs the other files in the folder beside it.
+
+- **Update it:** `python3 shared/scripts/update.py` (prices, filings, ranks, signals), then `node shared/tests/dashboard.js`.
+- **Add a company:** put it in `shared/scripts/universe.py`, give it a theme in `shared/dashboard_rules.json`, and finish its folder. It joins at the next update. Without `review.md` it shows as a draft and never gives a buy signal.
+- **Remove a company:** it leaves by itself when it breaks a rule in `shared/dashboard_rules.json`. To drop one by hand, add it under `manual` with a reason. No files are deleted.
+- **Ranges and values** change only when a model is rebuilt. The daily update moves prices, signals, ranks and chart readings.
+
 ## Change an assumption
 Open `model.xlsx`, edit a blue cell on **Inputs**, and pick the case shown in the statements with the selector. Values for all three cases update at once.
 To keep your change when data is refreshed, save the file, then run the refresh below: it copies your edited inputs into `inputs_override.json` first.

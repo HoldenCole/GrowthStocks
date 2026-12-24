@@ -12,7 +12,7 @@ def cluster(v,tol=.04):
         if out and x/np.mean(out[-1])-1<tol: out[-1].append(x)
         else: out.append([x])
     return [(float(np.mean(o)),len(o)) for o in out]
-def run(t,cut=None):
+def run(t,cut=None,write=True):
     d=frame(t); cut=cut or cutoff(t); d=d[:cut] if cut else d; cur=U[t][3]
     c=d.c; p=c.iloc[-1]; s50=c.rolling(50).mean(); s200=c.rolling(200).mean(); y=d.iloc[-252:]
     ix={k:frame(k).c.reindex(c.index).ffill() for k in ('IWM',U[t][4])}
@@ -28,6 +28,7 @@ def run(t,cut=None):
      ret={k:float(ret(c,n)) for k,n in (('1m',21),('3m',63),('6m',126),('12m',252))},rel={ixn:{k:float((1+ret(c,n))/(1+ret(s,n))-1) for k,n in (('1m',21),('3m',63),('6m',126),('12m',252))} for ixn,s in ix.items()},
      support=[x[0] for x in sup],resistance=[x[0] for x in res],beta_iwm=float(np.cov(lr.iloc[-252:].fillna(0),np.log(ix['IWM']).diff().iloc[-252:].fillna(0))[0,1]/np.log(ix['IWM']).diff().iloc[-252:].var()))
     trend='downtrend' if p<o['sma200'] and o['sma50']<o['sma200'] else 'uptrend' if p>o['sma200'] and o['sma50']>o['sma200'] else 'in transition'; o['trend']=trend
+    if not write: return o
     out=ROOT/f'companies/{t}'; ch=out/'charts'; ch.mkdir(parents=True,exist_ok=True); w=slice(c.index[-504 if len(c)>504 else 0],None)
     f,a=plt.subplots(3,1,figsize=(8.2,7),sharex=True,gridspec_kw={'height_ratios':[3.2,1,1.5],'hspace':.16})
     a[0].plot(c[w],color=C[0],label='Close'); a[0].plot(s50[w],color=C[1],lw=1.2,label='50-day average'); a[0].plot(s200[w],color=C[2],lw=1.2,label='200-day average')

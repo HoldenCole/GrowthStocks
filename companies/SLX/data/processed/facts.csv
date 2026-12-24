@@ -1,0 +1,120 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price,3.19,AUD,2026-12-24,reported,https://stockanalysis.com/quote/asx/SLX/statistics/,secondary; delayed 14:10 AEDT
+px_prev,"Share price, close",3.16,AUD,2026-12-23,reported,https://stockanalysis.com/quote/asx/SLX/history/,secondary
+px_52w_high,52-week high (intraday),10.09,AUD,2026-01-05,reported,https://stockanalysis.com/quote/asx/SLX/history/,secondary; day before the US$900m refusal
+px_52w_low,52-week low (intraday),2.375,AUD,2026-11-23,reported,https://stockanalysis.com/quote/asx/SLX/history/,secondary
+px_5y_high,Five-year high (intraday),10.85,AUD,2025-10-29,reported,https://stockanalysis.com/quote/asx/SLX/history/,secondary
+px_move_award,One-day move on award refusal,-33.3,%,2026-01-06,reported,https://stockanalysis.com/quote/asx/SLX/history/,computed from closes
+fx_audusd,US dollars per A$1,0.6519,USD,2026-12-24,reported,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,
+sh_basic,Ordinary shares,278809702,shares,2026-12-09,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,
+sh_options,Options outstanding,2114300,shares,2026-12-09,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,50000 at A$3.47 expired or due 18 Dec 2026
+sh_options_itm,Options priced below A$3.19,478500,shares,2026-12-09,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,400000 at 0.94; 78500 at 1.19
+sh_rights,Performance rights,925000,shares,2026-12-09,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,
+sh_fd_max,"All shares, options and rights",281849002,shares,2026-12-09,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,sum
+sh_2022,Shares,204974961,shares,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700878,
+sh_2025,Shares,238105724,shares,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+sh_2026,Shares,278438291,shares,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+mcap,Market value,889.4,AUD m,2026-12-24,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176972,price x basic shares
+cash_td,Cash and term deposits,180.74,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,16.03 cash + 164.71 deposits
+cash_td_h1,"Cash, deposits and investments",201.7,AUD m,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064556,
+lease_debt,Lease liabilities,0.64,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,no borrowings
+ev,Enterprise value,709.3,AUD m,2026-12-24,inference,https://stockanalysis.com/quote/asx/SLX/statistics/,market value less cash plus leases
+rev_contract_fy26,Revenue from contracts,13.71,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,includes one-off milestone
+rev_ex_milestone_fy26,Contract revenue without milestone,6.13,AUD m,FY2026,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,down 16%
+rev_milestone_fy26,GLE milestone revenue,7.58,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,US$5m on level 6
+rev_recover_fy26,Costs recovered from GLE,5.71,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+interest_fy26,Interest income,7.88,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_loss_fy26,Share of GLE loss,-45.47,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+ni_fy26,Net loss,-38.62,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+ni_fy25,Net loss,-42.56,AUD m,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+ni_fy24,Net loss,-22.73,AUD m,FY2024,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986254,
+eps_fy26,Loss per share,-0.142,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+ocf_fy26,Operating cash flow,8.18,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,flattered by milestone; GLE payments sit in investing
+gle_contrib_fy26,Cash paid into GLE,-55.09,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_contrib_fy25,Cash paid into GLE,-35.85,AUD m,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_contrib_fy24,Cash paid into GLE,-33.17,AUD m,FY2024,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986254,
+cash_use_fy26,Operating cash flow plus GLE payments,-46.91,AUD m,FY2026,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,true cash use
+burn_guide,"Cash use a year, this year and next",50,AUD m,FY2027-FY2028,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,spoken; transcript
+sbc_fy26,Share-based pay,3.49,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+staff_fy26,Employee costs,12.66,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+nol,"Unused tax losses, gross",235.56,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,not recognised; continuity tests apply
+gle_own,Silex stake in GLE,51,%,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,joint control; equity method
+gle_own_post,Silex stake if Cameco exercises,25,%,until 2028-04,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,fair market value
+gle_opt_expiry,Months from level 6 to option expiry,30,months,2028-04,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,expires April 2028
+gle_carry,Silex carrying value of GLE,17.0,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_loss100_fy26,"GLE net loss, 100%",-89.15,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_capital100_fy26,"Capital paid into GLE, 100%",108.02,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+gle_commit,Silex commitment to fund GLE if called,25.99,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+cco_gle_carry,Cameco carrying value of GLE,0,CAD m,2026-09-30,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,written off 2014
+cco_impair,Cameco write-off of GLE,183.6,CAD m,2014,reported,https://www.cameco.com/sites/default/files/documents/CCO-2025-Q4-MDA-FS-Notes.pdf,
+cco_paid,Cameco price for first 24%,123.8,USD m,2008,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00853136,
+ge_price,Deferred price for GE-Hitachi 76%,20,USD m,after GLE earns US$50m a year,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185735,Silex share about US$13.4m
+roy_min,Royalty minimum,7,%,perpetual,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,of enrichment SWU revenue
+roy_max,Royalty maximum,12,%,perpetual,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,moves with plant cost per unit
+roy_example,Royalty at 8M SWU and US$180,100,USD m a year,undated,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,needs the full site
+roy_pl1_low,"Royalty, first plant, low estimate",21,USD m a year,full rate,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,"0.35% feed, 0.15% waste, US$180, 7%"
+roy_pl1_mid,"Royalty, first plant, middle estimate",26,USD m a year,full rate,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,"0.30% feed, 0.15% waste, US$180, 7%"
+roy_pl1_high,"Royalty, first plant, high estimate",33,USD m a year,full rate,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,"0.25% feed, 0.15% waste, US$180, 7%"
+milestone_left,Milestones still to come,15,USD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131000,
+pl1_mlb,First plant uranium output,5,Mlb a year,full rate,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,up to
+pl1_conv,First plant conversion output,2,M kgU a year,full rate,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,
+pl2_swu,Second stage enrichment,2,M SWU a year,after first plant,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,
+lic_swu,Licensed enrichment,6,M SWU a year,2026-11-30,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,
+lic_nat,Licensed natural-grade output,2000,tU a year,2026-11-30,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,
+lic_assay,Licensed enrichment limit,8,% U-235,2026-11-30,reported,https://www.nrc.gov/docs/ML2624/ML26244A185.pdf,
+lic_expiry,Licence expiry year,2066,year,2066-11-30,reported,https://www.nrc.gov/docs/ML2624/ML26244A185.pdf,
+lic_full_year,Year of full licensed capacity,2036,year,2026-10,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,projection in regulator report
+start_year,"First commercial output, target",2030,year,2026-10-16,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/752162-agm-2026/,before the end of
+ramp_years,Years from start to full rate,3.5,years,2026-09-28,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,three or four
+fid_date,"Investment decision, target",2028,year,2026-09-28,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,end of 2027 or early 2028
+capex_pl1,First plant capital cost,1300,USD m,2026-10-16,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/752162-agm-2026/,"spoken, plus or minus; currency read as US$"
+capex_gov,Investment figure used by Kentucky,1760,USD m,2026,reported,https://www.neimagazine.com/news/construction-licence-for-paducah-laser-enrichment/,secondary; includes expansion infrastructure per CEO
+debt_share,Hoped-for debt share,70,%,2026-09-28,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,"""maybe"""
+eq_need_silex,Silex 51% of 30% equity,305,AUD m,before decision,inference,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,US$199m at 0.6519
+fund_gap,Silex funding gap,200,AUD m,at decision,inference,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,305 less about 105 cash left
+aisc,"All-in sustaining cost, net of conversion",30,USD per lb,2026-09-28,guidance,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,"""or maybe a bit less"""
+aisc_gross,Same cost without conversion credit,40,USD per lb,2026-09-28,inference,https://stockanalysis.com/quote/asx/SLX/transcripts/751884-mining-forum-americas-2026/,CEO: one third higher
+tails_t,Tails available,200000,tonnes,2026-10-16,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,over; price not disclosed
+tails_years,Company feed life,30,years,2026-10-16,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,up to
+tails_years_low,"Feed life at 0.25% feed, 0.15% waste",18,years,full rate,inference,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,
+power_kwh,Electricity use,25,kWh per SWU,2026-10,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,regulator assumption
+staff_ops,"Workers at full rate, licensed site",350,people,2036 on,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,annual payroll US$42m
+payroll_ops,Annual operating payroll,42,USD m,2030 on,reported,https://www.nrc.gov/docs/ML2628/ML26286A042.pdf,
+arp_spot80_2030,Cameco average price if spot is US$80,76,USD per lb,2030,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,"sensitivity table at 30 Sep 2026, not a forecast"
+arp_spot100_2030,Cameco average price if spot is US$100,88,USD per lb,2030,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,same
+arp_spot60_2030,Cameco average price if spot is US$60,63,USD per lb,2030,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,same
+arp_spot120_2030,Cameco average price if spot is US$120,94,USD per lb,2030,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,same
+arp_now,Cameco average price now,65.78,USD per lb,Q3 2026,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,spot averaged 88.56
+u_spot,Uranium spot,89.78,USD per lb,2026-11,reported,https://www.cameco.com/invest/markets/uranium-price,UxC and TradeTech average
+u_term,Uranium long-term price,98.5,USD per lb,2026-11,reported,https://www.cameco.com/invest/markets/uranium-price,
+u_spot_2020,Uranium spot,30.2,USD per lb,2020-12,reported,https://www.cameco.com/invest/markets/uranium-price,
+conv_term,Conversion long-term price,54,USD per kgU,2026-09-30,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,North America
+conv_spot,Conversion spot price,62,USD per kgU,2026-09-30,reported,https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf,North America
+swu_term,Enrichment long-term price,180,USD per SWU,2026-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130981,"company, citing UxC; about"
+swu_paid_us,Average price US utilities paid,108.7,USD per SWU,2025,reported,https://www.eia.gov/uranium/marketing/,
+u_paid_us,Average price US utilities paid,58.46,USD per lb,2025,reported,https://www.eia.gov/uranium/marketing/,
+us_u_dem,US uranium purchases,46.9,Mlb,2025,reported,https://www.eia.gov/uranium/marketing/,
+us_swu_dem,US enrichment purchases,13,M SWU,2025,reported,https://www.eia.gov/uranium/marketing/,
+ru_cap26,Cap on Russian imports,464183,kg LEU,2026,reported,https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm,
+ru_cap27,Cap on Russian imports,459083,kg LEU,2027,reported,https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm,
+ru_waiver_end,"Waivers end, year",2028,year,2028-01-01,reported,https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm,
+ru_ban_end,"Ban itself ends, year",2040,year,2040-12-31,reported,https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm,
+award_big,Large award sought and refused,900,USD m,2026-01-06,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047388,
+award_small,"Award selected, up to",28.5,USD m,2026-01-06,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047388,signed contract not found
+ky_incent,"Kentucky incentives, up to",98.9,USD m,2026-03-27,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076524,preliminary; tied to jobs and spending
+rival_awards,Awards to each of three rivals,900,USD m,2026-01-05,reported,https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment,Orano; Centrus; General Matter
+urenco_us,Urenco USA capacity,4.65,M SWU a year,2026-04,reported,https://fissilematerials.org/blog/2026/06/plans_to_expand_the_enric.html,secondary; plan 7.1 by 2036
+orano_us,Orano Oak Ridge planned capacity,7.4,M SWU a year,application 2026,reported,https://www.ans.org/news/article-8071/nrc-announces-accelerated-review-of-oak-ridge-enrichment-facility/,secondary; cost about US$5bn
+qsi_kg,Quantum silicon capacity,20,kg a year,2026-12-14,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178375,up to
+qsi_price,Past price of quantum silicon,500000,USD per kg,historical,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,company claim
+qsi_rev,Quantum silicon sales at full output,10,USD m a year,full rate,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153222,capacity x past price
+raise_2025_px,Placement price,3.9,AUD,2025-08-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02977880,"33,333,334 shares"
+raise_2025_amt,Placement plus holder offer,149.4,AUD m,2025-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064556,130.0 + 19.4
+raise_2023_px,Placement price,4.05,AUD,2023-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700878,"29,746,098 shares"
+short_pct,Shares sold short,11.67,%,2026-12-18,reported,https://download.asic.gov.au/short-selling/RR20261218-001-SSDailyAggShortPos.csv,8.0% on 5 Jan 2026
+insider_sales,"Director sales, Dec 2025 to Feb 2026",15.05,AUD m,2025-12 to 2026-02,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03067410,"sum of 03042666, 03067408, 03067410, 03067412"
+pt_mean,Average price target,9.25,AUD,2026-12-08,consensus,https://stockanalysis.com/quote/asx/SLX/forecast/,4 analysts; range 6.20 to 12.80
+pt_median,Median price target,8.99,AUD,2026-12-08,consensus,https://stockanalysis.com/quote/asx/SLX/forecast/,4 analysts
+cons_rev_fy27,Revenue estimate,1.0,AUD m,FY2027,consensus,https://stockanalysis.com/quote/asx/SLX/forecast/,1 analyst; weak
+cons_ni_fy27,Net income estimate,-41.73,AUD m,FY2027,consensus,https://stockanalysis.com/quote/asx/SLX/forecast/,1 analyst; weak
+cons_fcf_fy27,Free cash flow estimate,-54.0,AUD m,FY2027,consensus,https://stockanalysis.com/quote/asx/SLX/forecast/,1 analyst; weak

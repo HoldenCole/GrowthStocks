@@ -1,0 +1,6 @@
+{"source":"FMP connector, financial-estimates (annual) and price-target-consensus, pulled 2026-12-24","estimates":[
+{"date":"2028-12-31","revenueLow":267499999,"revenueHigh":388599200,"revenueAvg":350098780,"ebitdaLow":160958761,"ebitdaHigh":276887772,"ebitdaAvg":218923267,"ebitAvg":137284355,"netIncomeAvg":108454640.5,"sgaExpenseAvg":501670017,"epsAvg":0.74746,"epsHigh":0.96,"epsLow":0.39,"numAnalystsRevenue":6,"numAnalystsEps":4},
+{"date":"2027-12-31","revenueLow":52500000,"revenueHigh":62600000,"revenueAvg":57550000,"ebitdaLow":-73846501,"ebitdaHigh":12917211,"ebitdaAvg":-30464644,"ebitAvg":-44988591,"netIncomeAvg":-44988591.5,"sgaExpenseAvg":82465610,"epsAvg":-0.28,"epsHigh":-0.01,"epsLow":-0.55,"numAnalystsRevenue":6,"numAnalystsEps":4},
+{"date":"2026-12-31","revenueLow":17200000,"revenueHigh":18300000,"revenueAvg":17750000,"ebitdaLow":-50861571,"ebitdaHigh":-41221158,"ebitdaAvg":-46041364,"ebitAvg":-49808797,"netIncomeAvg":-49808797.5,"sgaExpenseAvg":25434658,"epsAvg":-0.31,"epsHigh":-0.28,"epsLow":-0.34,"numAnalystsRevenue":6,"numAnalystsEps":4}],
+"price_target":{"targetHigh":20,"targetLow":13,"targetConsensus":16.75,"targetMedian":17},
+"note":"FMP SG&A, EBITDA, EBIT and net income fields look like ratio-derived values, not analyst inputs; use revenue and EPS only."}

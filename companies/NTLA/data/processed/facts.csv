@@ -1,0 +1,290 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price,9.52,USD,2026-12-23,reported,https://stockanalysis.com/stocks/ntla/history/,close
+2,52-week high,18.48,USD,2026-07-02,reported,https://stockanalysis.com/stocks/ntla/history/,intraday
+3,52-week low,8.785,USD,2026-12-16,reported,https://stockanalysis.com/stocks/ntla/history/,intraday
+4,Common shares outstanding,140.358512,m shares,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526470525/d150437ds3asr.htm,
+5,Weighted average shares,140.186,m shares,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R21.htm,
+6,"Market capitalisation, basic",1336.2,USD m,2026-12-23,inference,https://stockanalysis.com/stocks/ntla/history/,140.358512m x 9.52
+7,Cash and marketable securities,614.807,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,
+8,"Restricted cash, long term",15.4,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R17.htm,not in the 614.8
+9,Term loan principal drawn (OrbiMed),75,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+10,Term loan carrying value,73.731,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R19.htm,
+11,"Enterprise value, basic, leases excluded",796.4,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,1336.2 + 75.0 - 614.8
+12,Options outstanding,5.70049,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+13,Options average strike,36.57,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+14,Options exercisable,4.444287,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+15,Options exercisable average strike,42.92,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+16,RSUs and performance units outstanding,6.298156,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,5.223689m service; 0.713805m market; 0.352662m performance
+17,Plan shares available for grant,9.816122,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+18,Inducement plan shares available,1.03109,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+19,ESPP shares available,1.330666,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+20,ATM remaining capacity,368.503261,USD m,2026-11-18,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526470525/d150437ds3asr.htm,Jefferies; commission up to 3%
+21,"ATM shares sold, cumulative",28.925501,m shares,2026-11-18,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526470525/d150437ds3asr.htm,"unchanged since 2026-09-30, so no use in 4Q26 to that date"
+22,ATM shares sold,2.612344,m shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R22.htm,
+23,ATM average price,13.21,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R22.htm,
+24,ATM net proceeds,33.6,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R22.htm,
+25,ATM shares sold,11.790624,m shares,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+26,ATM net proceeds,128.2,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+27,Public offering shares,19.255815,m shares,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197489/d308328d8k.htm,
+28,Public offering price,10.75,USD,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197489/d308328d8k.htm,
+29,Public offering net proceeds,194.6,USD m,2026-04,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+30,"Loan facility, maximum",400,USD m,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,includes 100 uncommitted
+31,Loan tranche on lonvo-z approval,75,USD m,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+32,"Loan tranches on revenue targets, total",120,USD m,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,3 x 40
+33,Loan tranche on equity raise target,30,USD m,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+34,Loan margin over 1M SOFR,6.15,percent,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,SOFR floor 3.00%
+35,Loan effective interest rate,11.1,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R19.htm,
+36,Loan undrawn fee,0.5,percent,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,to no later than 2029-03-31
+37,"Loan exit fee, low",3.75,percent,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+38,"Loan exit fee, high",4.75,percent,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+39,Loan minimum liquidity until approval,50,USD m,2026-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,
+40,Loan maturity year,2031,year,2031-09-04,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526383645/d110798d8k.htm,bullet
+41,Lease liability,156.413,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+42,Lease payments due,32.53,USD m,FY2027,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+43,Lease payments due,25.461,USD m,FY2028,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+44,Lease payments due,26.221,USD m,FY2029,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+45,Lease payments due,27.005,USD m,FY2030,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+46,"Fifth-floor lease signed, not commenced",33.9,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R18.htm,
+47,Federal NOL,1671.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+48,Federal NOL with no expiry (80% of income cap),1634.4,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+49,State NOL,1678.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+50,Federal tax credits,175.5,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+51,State tax credits,86.4,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+52,Unamortised domestic R&D for tax,517.2,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+53,Collaboration revenue,16.6,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+54,R&D expense,108.4,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+55,G&A expense,29.0,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+56,Collaboration revenue,14.2,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+57,R&D expense,97.0,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+58,G&A expense,27.2,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+59,Collaboration revenue,13.8,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+60,R&D expense,94.7,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+61,G&A expense,30.5,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+62,Collaboration revenue,23.0,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+63,R&D expense,88.7,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+64,G&A expense,33.1,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+65,Collaboration revenue,15.0,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+66,R&D expense,80.7,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+67,G&A expense,34.8,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+68,Collaboration revenue,7.7,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+69,R&D expense,82.6,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+70,G&A expense,37.8,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+71,Collaboration revenue,7.2,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+72,R&D expense,83.3,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+73,G&A expense,46.1,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,includes launch spending
+74,"External R&D, nex-z",54.454,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,gross; Regeneron share comes back as revenue
+75,"External R&D, lonvo-z",24.56,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+76,"Other R&D (staff, facility, research)",356.055,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+77,"External R&D, nex-z",69.793,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,gross; Regeneron share comes back as revenue
+78,"External R&D, lonvo-z",42.173,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+79,"Other R&D (staff, facility, research)",354.345,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+80,"External R&D, nex-z",90.458,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,gross; Regeneron share comes back as revenue
+81,"External R&D, lonvo-z",47.748,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+82,"Other R&D (staff, facility, research)",250.655,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+83,"External R&D, nex-z",67.032,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+84,"External R&D, lonvo-z",37.79,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+85,"Other R&D (staff, facility, research)",195.387,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+86,"External R&D, nex-z",59.961,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+87,"External R&D, lonvo-z",27.927,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+88,"Other R&D (staff, facility, research)",158.79,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+89,"External R&D, nex-z",19.944,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+90,"External R&D, lonvo-z",15.069,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+91,"Other R&D (staff, facility, research)",59.734,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+92,"External R&D, nex-z",21.449,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+93,"External R&D, lonvo-z",10.216,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+94,"Other R&D (staff, facility, research)",51.681,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R23.htm,
+95,Stock compensation,80.219,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+96,Stock compensation,154.273,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+97,Stock compensation in R&D,24.375,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+98,Stock compensation in G&A,21.575,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,
+99,Net loss,127.485,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,positive number = loss; includes 10.4 investment loss
+100,Net loss,330.35,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,positive number = loss
+101,Operating cash used,117.3,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+102,Operating cash used,83.1,USD m,2Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,difference of year-to-date figures
+103,Operating cash used,85.4,USD m,3Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,difference of year-to-date figures
+104,Operating cash used,394.7,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,company says about 65 was one-off
+105,Capital expenditure,2.776,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,
+106,"Quarters of cash at the 3Q26 burn, before covenant",7.2,quarters,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,614.8/85.4; lands mid-2028
+107,"Quarters of cash at the 3Q26 burn, above 50m covenant",6.6,quarters,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652130.json,(614.8-50)/85.4
+108,Full-time employees,377,people,2026-02-13,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+109,R&D employees,263,people,2026-02-13,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+110,Workforce cut announced,27,percent,2025-01-09,reported,https://www.biopharmadive.com/news/intellia-layoffs-restructuring-aatd-discontinuation/736987/,secondary
+111,ATTR co-development income from Regeneron,31.9,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+112,ATTR co-development income from Regeneron,21.8,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R16.htm,
+113,ATTR co-development income from Regeneron,6.8,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R16.htm,
+114,"Cash runway, reaches at least year",2028,year,2026-11-05,guidance,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,"""at least into 2028""; excludes lonvo-z sales and future loan draws"
+115,Net cash use baseline named by management,400,USD m per year,2026-02-26,guidance,https://stockanalysis.com/stocks/ntla/transcripts/413899-q4-2025/,call; loose wording
+116,"US launch of lonvo-z, quarter",1,quarter of 2027,2026-11-05,guidance,https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm,was 1H27
+117,"Revenue consensus, average",43.489,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+118,"Revenue consensus, low",30.134,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+119,"Revenue consensus, high",81.731,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+120,"EPS consensus, average",-3.3209,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,secondary (FMP)
+121,"Revenue consensus, average",81.463,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+122,"Revenue consensus, low",17.935,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+123,"Revenue consensus, high",334.497,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 13 revenue analysts"
+124,"EPS consensus, average",-2.95779,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,secondary (FMP)
+125,"Revenue consensus, average",209.599,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 11 revenue analysts"
+126,"Revenue consensus, low",33.973,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 11 revenue analysts"
+127,"Revenue consensus, high",542.766,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 11 revenue analysts"
+128,"EPS consensus, average",-2.21372,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,secondary (FMP)
+129,"Revenue consensus, average",595.2,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+130,"Revenue consensus, low",207.313,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+131,"Revenue consensus, high",1732.965,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+132,"EPS consensus, average",-0.37712,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary (FMP); only 3 EPS analysts, weak"
+133,"Revenue consensus, average",1327.475,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+134,"Revenue consensus, low",462.37,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+135,"Revenue consensus, high",3865.032,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+136,"EPS consensus, average",2.78556,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,"secondary (FMP); only 3 EPS analysts, weak"
+137,Revenue consensus,43.15,USD m,FY2026,consensus,https://stockanalysis.com/stocks/ntla/forecast/,secondary; 17 analysts
+138,Revenue consensus,87.21,USD m,FY2027,consensus,https://stockanalysis.com/stocks/ntla/forecast/,secondary
+139,EPS consensus,-3.27,USD,FY2026,consensus,https://stockanalysis.com/stocks/ntla/forecast/,
+140,EPS consensus,-2.9,USD,FY2027,consensus,https://stockanalysis.com/stocks/ntla/forecast/,
+141,"Price target, average",20.94,USD,2026-12-15,consensus,https://stockanalysis.com/stocks/ntla/forecast/,secondary; 19 analysts
+142,"Price target, median",15,USD,2026-12-15,consensus,https://stockanalysis.com/stocks/ntla/forecast/,
+143,"Price target, low",8,USD,2026-12-15,consensus,https://stockanalysis.com/stocks/ntla/forecast/,
+144,"Price target, high",49,USD,2026-12-15,consensus,https://stockanalysis.com/stocks/ntla/forecast/,
+145,"Price target, median",13,USD,2026-12-24,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NTLA,secondary (FMP)
+146,Lonvo-z 2027 sales estimate quoted by an analyst on stage,23,USD m,FY2027,consensus,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,"management called expectations ""reasonably low"""
+147,"Lonvo-z peak sales estimate, Evercore (upper end)",500,USD m,2026-04-27,consensus,https://biopharmadive.com/news/intellia-gene-editing-hereditary-angioedema-lonvo-z-results/818503,secondary; one broker
+148,HAELO patients,80,patients,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,"52 lonvo-z, 28 placebo"
+149,"Attack rate cut vs placebo, weeks 5-28",87,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,95% CI 78-93
+150,"Monthly attacks, lonvo-z",0.26,attacks,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+151,"Monthly attacks, placebo",2.1,attacks,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+152,"Attack-free and therapy-free, lonvo-z",62,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+153,"Attack-free and therapy-free, placebo",11,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+154,Moderate or severe attack cut,91,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+155,On-demand-treated attack cut,89,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex991.htm,
+156,Median follow-up in HAELO,7.5,months,2026-02-10,reported,https://www.healio.com/news/allergy-asthma/20260624/onetime-lonvoz-infusion-lowers-monthly-hereditary-angioedema-attacks-through-week-28,secondary
+157,Lonvo-z patients with full week-28 data,43,patients,2026-02-10,reported,https://www.healio.com/news/allergy-asthma/20260624/onetime-lonvoz-infusion-lowers-monthly-hereditary-angioedema-attacks-through-week-28,secondary; the other patients had at least 20 weeks
+158,"Infusion reactions, lonvo-z arm",62,percent,2026-02-10,reported,https://www.vidal.fr/actualites/37960-la-therapie-par-edition-du-genome-lonvoguran-ziclumeran-confirme-son-benefice-dans-l-angi-deme-hereditaire-en-phase-iii.html,secondary; 18% on placebo
+159,"Liver enzyme rise, lonvo-z arm",15,percent,2026-02-10,reported,https://www.vidal.fr/actualites/37960-la-therapie-par-edition-du-genome-lonvoguran-ziclumeran-confirme-son-benefice-dans-l-angi-deme-hereditaire-en-phase-iii.html,secondary; 11% on placebo; worst was one Grade 2
+160,"Lonvo-z patients dosed, all trials",117,patients,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+161,Patients at one 50 mg dose,93,patients,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+162,"Mean follow-up, all trials",7.6,months,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+163,Longest follow-up,46.5,months,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+164,"Infusion reactions, all trials",55,percent,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+165,Attack rate cut vs own prior preventive drug,81,percent,2026-02-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526270358/ntla-ex99_1.htm,35 patients
+166,"FDA decision date, lonvo-z",20270310,yyyymmdd,2026-09-08,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526385194/ntla-ex99_1.htm,priority review; no advisory committee planned
+167,"US treated HAE patients, type 1 and 2",7500,patients,2018-2025 claims,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,company analysis of IQVIA data; 10-K says about 7000
+168,Share on long-term prevention,65,percent,2018-2025 claims,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+169,Share on on-demand drugs only,35,percent,2018-2025 claims,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+170,"US HAE patients on prevention, BioCryst view",80,percent,2026-01,reported,https://stockanalysis.com/stocks/bcrx/transcripts/537694-44th-annual-j-p-morgan-healthcare-conference/,NOT NTLA; rival estimate
+171,"US HAE patients, BioCryst view (more than)",10000,patients,2026-01,reported,https://stockanalysis.com/stocks/bcrx/transcripts/537694-44th-annual-j-p-morgan-healthcare-conference/,NOT NTLA; rival estimate
+172,"Diagnosed HAE prevalence, Europe",1.64,per 100000,2026,reported,https://karger.com/iaa/article/doi/10.1159/000553023/953095/Prevalence-and-Incidence-of-Hereditary-Angioedema,secondary; CI 1.02-2.64
+173,"Diagnosed HAE prevalence, North America",1.43,per 100000,2026,reported,https://karger.com/iaa/article/doi/10.1159/000553023/953095/Prevalence-and-Incidence-of-Hereditary-Angioedema,secondary; CI 0.99-2.08
+174,Yearly cost per US patient on prevention,641,USD k,2018-2025 claims,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,total cost; CI 560-737
+175,Yearly cost per US on-demand-only patient,465,USD k,2018-2025 claims,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,CI 360-570
+176,"Payer mix, commercial",70,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
+177,"Payer mix, Medicare",20,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
+178,"Payer mix, Medicaid",10,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
+179,Priority HAE doctors targeted,1300,doctors,2026-11-12,guidance,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,
+180,Top prescribers covering about half of patients,250,doctors,2026-09-14,reported,https://stockanalysis.com/stocks/ntla/transcripts/746169-morgan-stanley-24th-annual-global-healthcare-conference/,
+181,"Price multiple tested with payers, low",2,x yearly drug cost,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,price not set
+182,"Price multiple tested with payers, high",5,x yearly drug cost,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,resistance at the upper end
+183,"Lonvo-z price implied, low",1.4,USD m,2026,inference,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,"2 x 0.7m; an arithmetic range, not a forecast"
+184,"Lonvo-z price implied, high",3.5,USD m,2026,inference,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,5 x 0.7m
+185,Doctors who would prescribe to at least one patient,88,percent,2026-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,"company survey, n=151"
+186,Patients choosing lonvo-z first,44,percent,2026-07,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,"company survey, n=107"
+187,Patients who would raise it within six months,68,percent,2026-10,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm,"company survey, n=156"
+188,Patients on Phase 3 entry using prevention,71,percent,2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526179401/d138980dex992.htm,57 of 80
+189,Patients moving between HAE drugs each year,20,percent,2025,reported,https://medcitynews.com/2025/08/ionis-dawnzera-fda-approval-hereditary-angioedema-hae-prophylaxis-donidalorsen-ions/,"NOT NTLA; Ionis estimate, secondary"
+190,Takhzyro sales,223.9,JPY bn,FY to 2026-03,reported,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; sum of quarters
+191,Takhzyro sales,115.6,JPY bn,6M to 2026-09,reported,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; -7.5% constant currency
+192,Takhzyro US sales,67.7,JPY bn,6M to 2026-09,reported,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; -8.5% reported
+193,Takhzyro US sales,31.6,JPY bn,Jul-Sep 2026,reported,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; -18.7% reported
+194,Takhzyro sales forecast,236.0,JPY bn,FY to 2027-03,guidance,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; cut from 239.0
+195,Cinryze sales,13.3,JPY bn,FY to 2026-03,reported,https://assets-dam.takeda.com/image/upload/v1793241842/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_qfr_en.pdf,NOT NTLA; 
+196,Orladeyo sales,174.8,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000882796/000117184326007097/exh_991.htm,NOT NTLA; includes a one-off stock build
+197,Orladeyo sales,481.4,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0000882796/000117184326007097/exh_991.htm,NOT NTLA; 
+198,"Orladeyo guidance, low",625,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0000882796/000117184326007097/exh_991.htm,NOT NTLA; 
+199,"Orladeyo guidance, high",645,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0000882796/000117184326007097/exh_991.htm,NOT NTLA; 
+200,Orladeyo US patients,1600,patients,2026-01,reported,https://stockanalysis.com/stocks/bcrx/transcripts/537694-44th-annual-j-p-morgan-healthcare-conference/,NOT NTLA; 
+201,Orladeyo patients still on drug at 12 months,60,percent,2026-01,reported,https://stockanalysis.com/stocks/bcrx/transcripts/537694-44th-annual-j-p-morgan-healthcare-conference/,NOT NTLA; 
+202,Andembry sales,240,USD m,FY to 2026-06,reported,https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf,NOT NTLA; first full year
+203,Dawnzera sales,16,USD m,1Q26,reported,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+204,Dawnzera sales,26,USD m,2Q26,reported,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+205,Dawnzera sales,37,USD m,3Q26,reported,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+206,"Dawnzera guidance, low",110,USD m,FY2026,guidance,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+207,"Dawnzera guidance, high",120,USD m,FY2026,guidance,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+208,Dawnzera list price per dose,57462,USD,2025-08,reported,https://medcitynews.com/2025/08/ionis-dawnzera-fda-approval-hereditary-angioedema-hae-prophylaxis-donidalorsen-ions/,NOT NTLA; secondary
+209,"Dawnzera list price per year, every 4 weeks",747,USD k,2025-08,reported,https://medcitynews.com/2025/08/ionis-dawnzera-fda-approval-hereditary-angioedema-hae-prophylaxis-donidalorsen-ions/,NOT NTLA; secondary
+210,"Orladeyo average wholesale price, 28 capsules",58185.51,USD,2026-10,reported,https://www.biocryst.com/wp-content/uploads/Vermont-AWP-Disclosure-Orladeyo-Long-Form.pdf,"NOT NTLA; AWP is a published benchmark, not a net price"
+211,Orladeyo yearly average wholesale price,758.5,USD k,2026-10,inference,https://www.biocryst.com/wp-content/uploads/Vermont-AWP-Disclosure-Orladeyo-Long-Form.pdf,NOT NTLA; 2078.05 x 365
+212,Takhzyro yearly average wholesale price at launch,688.584,USD k,2018-11,reported,https://www.pharmacytimes.com/view/takhzyro-for-hereditary-angioedema,NOT NTLA; secondary and old
+213,"Andembry yearly cost, Canada",417.206,CAD k,2026-01,reported,https://www.canjhealthtechnol.ca/index.php/cjht/article/download/SR0860/SR0860,"NOT NTLA; submitted price, later years"
+214,"Deucrictibant attack cut, Phase 3",83,percent,2026,reported,https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update,"NOT NTLA; 87% in type 1 and 2, post hoc"
+215,Onvuzosiran Phase 3 patients,101,patients,2026-12-21,reported,https://www.biospace.com/press-releases/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema,NOT NTLA; dosed every 3 or 6 months
+216,MAGNITUDE target enrolment,1200,patients,2026-11-04,reported,https://clinicaltrials.gov/study/NCT06128629,about
+217,MAGNITUDE enrolled (more than),650,patients,2026-02-26,reported,https://stockanalysis.com/stocks/ntla/transcripts/413899-q4-2025/,same figure repeated in Aug 2026
+218,MAGNITUDE registry primary completion,202712,yyyymm,2026-11-04,reported,https://clinicaltrials.gov/study/NCT06128629,registry estimate; trial is event-driven
+219,MAGNITUDE-2 enrolled,67,patients,2026-11,reported,https://clinicaltrials.gov/study/NCT06672237,
+220,MAGNITUDE-2 registry primary completion,202707,yyyymm,2026-11,reported,https://clinicaltrials.gov/study/NCT06672237,18 months after the last patient would be about 2028-05
+221,MAGNITUDE patients on a stabiliser (approx),80,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/801025-jefferies-global-healthcare-conference/,
+222,"Nex-z mean TTR reduction, all Phase 1",90,percent,2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+223,"Nex-z TTR reduction at month 36, heart patients",87,percent,2025-08-23,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,9 patients
+224,"Death rate, nex-z Phase 1 heart patients",3.9,per 100 patient-years,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,"post hoc, matched"
+225,"Death rate, matched outside group",12.7,per 100 patient-years,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+226,Share of patients with HLA-C*05:01,12,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/666508-q2-2026/,10-12%; 1-2% in African Americans
+227,Grade 4 liver enzyme events (below),1,percent,2026,reported,https://stockanalysis.com/stocks/ntla/transcripts/666508-q2-2026/,
+228,Regeneron share of ATTR costs and profits,25,percent,2026,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,approx; Intellia leads and keeps 75%
+229,Alnylam TTR sales,1150.0,USD m,3Q26,reported,https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress,NOT NTLA; 
+230,Amvuttra sales,1130.4,USD m,3Q26,reported,https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress,NOT NTLA; 
+231,"Alnylam TTR guidance, low",4200,USD m,FY2026,guidance,https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress,NOT NTLA; cut from 4400-4700
+232,"Alnylam TTR guidance, high",4500,USD m,FY2026,guidance,https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress,NOT NTLA; 
+233,Attruby US sales,253.2,USD m,3Q26,reported,https://biospace.com/press-releases/bridgebio-reports-third-quarter-2026-financial-results-and-corporate-updates,NOT NTLA; 
+234,Wainua global sales,68,USD m,3Q26,reported,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT NTLA; 
+235,Tafamidis worldwide sales,6400,USD m,FY2025,reported,https://www.biopharmadive.com/news/pfizer-tafamidis-vyndamax-settlement-generic-patents-ttr-cardiomyopathy/818705/,"NOT NTLA; secondary; ""nearly"""
+236,Generic tafamidis US entry,20310601,yyyymmdd,2026-04-28,reported,https://www.biopharmadive.com/news/pfizer-tafamidis-vyndamax-settlement-generic-patents-ttr-cardiomyopathy/818705/,NOT NTLA; subject to pending cases
+237,Amvuttra list price per syringe,119351,USD,2026-01,reported,https://www.managedhealthcareexecutive.com/view/what-to-know-about-attr-cm-and-treatment-options,NOT NTLA; secondary
+238,Attruby list price per month at launch,18759,USD,2026-01,reported,https://www.managedhealthcareexecutive.com/view/what-to-know-about-attr-cm-and-treatment-options,NOT NTLA; secondary
+239,Tafamidis list price per 30 capsules,22332.29,USD,2025,reported,https://www.managedhealthcareexecutive.com/view/what-to-know-about-attr-cm-and-treatment-options,NOT NTLA; secondary
+240,US people with ATTR-CM (approx),120000,people,2026-01,reported,https://www.managedhealthcareexecutive.com/view/what-to-know-about-attr-cm-and-treatment-options,NOT NTLA; secondary
+241,"Eplontersen heart trial, rate ratio",0.89,ratio,2026-12-02,reported,https://www.ajmc.com/view/eplontersen-misses-attr-cm-end-point-shows-less-functional-decline,NOT NTLA; missed; CI 0.73-1.09; P=.28
+242,"Eplontersen rate ratio, on stabiliser",1.14,ratio,2026-12-02,reported,https://www.ajmc.com/view/eplontersen-misses-attr-cm-end-point-shows-less-functional-decline,NOT NTLA; CI 0.85-1.53
+243,"Eplontersen rate ratio, not on stabiliser",0.71,ratio,2026-12-02,reported,https://www.ajmc.com/view/eplontersen-misses-attr-cm-end-point-shows-less-functional-decline,NOT NTLA; CI 0.54-0.93
+244,Eplontersen patients on stabiliser at baseline,57.2,percent,2026-12-02,reported,https://www.ajmc.com/view/eplontersen-misses-attr-cm-end-point-shows-less-functional-decline,NOT NTLA; 
+245,"Regeneron milestone cap per target, 2016 deal",320,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,"25 development, 110 regulatory, 185 sales"
+246,"Rewrite milestones owed, maximum",130,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,"100 on an approval using Rewrite technology, 30 research"
+247,AvenCell stake written down,7.9,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R17.htm,
+248,Earliest expiry of own patents,2037,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197422/d25958dars.pdf,
+249,Zolgensma sales,361,USD m,FY2019,reported,https://www.statnews.com/2020/01/29/novartis-gene-therapy-for-fatal-childhood-disease-delivers-strong-sales-during-fourth-quarter/,NOT NTLA; secondary
+250,Zolgensma sales,920,USD m,FY2020,reported,https://www.sec.gov/Archives/edgar/data/1590877/000156459021009847/rgnx-ex991_15.htm,NOT NTLA; 
+251,Zolgensma sales,1350,USD m,FY2021,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT NTLA; secondary
+252,Zolgensma sales,1210,USD m,FY2023,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT NTLA; secondary
+253,Zolgensma sales,1214,USD m,FY2024,reported,https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf,NOT NTLA; restated presentation
+254,Zolgensma sales,1232,USD m,FY2025,reported,https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf,NOT NTLA; 
+255,Zolgensma patients treated in about 7 months (approx),200,patients,2019-06 to 2020-01,reported,https://www.statnews.com/2020/01/29/novartis-gene-therapy-for-fatal-childhood-disease-delivers-strong-sales-during-fourth-quarter/,NOT NTLA; secondary
+256,"Zolgensma patients treated, cumulative (more than)",3700,patients,2024-01,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT NTLA; secondary
+257,"Hemgenix commercial patients, cumulative (more than)",100,patients,2026-07-24,reported,https://newsroom.csl.com/2026-07-24-Our-Continued-Commitment-to-the-Hemophilia-B-Community-An-Update-on-HEMGENIX-R-etranacogene-dezaparvovec-drlb-Supply-and-Patient-Access,NOT NTLA; approved November 2022
+258,Roctavian sales,3.5,USD m,FY2023,reported,https://biopharmadive.com/news/biomarin-divest-roctavian-hemophilia-gene-therapy/803931,NOT NTLA; secondary
+259,Roctavian sales,26,USD m,FY2024,reported,https://biopharmadive.com/news/biomarin-divest-roctavian-hemophilia-gene-therapy/803931,NOT NTLA; secondary
+260,Roctavian sales,23,USD m,9M 2025,reported,https://biopharmadive.com/news/biomarin-divest-roctavian-hemophilia-gene-therapy/803931,NOT NTLA; secondary
+261,Elevidys sales,200.356,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017025058059/2025_ars.pdf,NOT NTLA; 
+262,Elevidys sales,820.791,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017025058059/2025_ars.pdf,NOT NTLA; 
+263,Elevidys sales,898.7,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/873303/000119312526071566/srpt-ex99_1.htm,NOT NTLA; 
+264,Elevidys sales,384.2,USD m,4Q24,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017025027717/srpt-ex99_1.htm,NOT NTLA; peak quarter
+265,Elevidys sales,110.4,USD m,4Q25,reported,https://www.sec.gov/Archives/edgar/data/873303/000119312526071566/srpt-ex99_1.htm,NOT NTLA; 
+266,Elevidys sales,83.5,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm,NOT NTLA; 
+267,"Elevidys patients, trials plus commercial (more than)",1200,patients,2026-02-25,reported,https://www.fool.com/earnings/call-transcripts/2026/02/25/sarepta-srpt-q4-2025-earnings-call-transcript,NOT NTLA; 
+268,Casgevy sales,10.0,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532025000029/ex-991_q42024.htm,NOT NTLA; 
+269,Casgevy sales,115.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm,NOT NTLA; 
+270,Casgevy sales,218.5,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT NTLA; 
+271,Casgevy patients infused,64,patients,FY2025,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm,NOT NTLA; 
+272,"Casgevy patients infused, cumulative (approx)",200,patients,3Q26,reported,https://stockanalysis.com/stocks/vrtx/transcripts/722769-q3-2026/,NOT NTLA; call transcript
+273,"Lyfgenia patients treated, cumulative",76,patients,2026-05-19,reported,https://thalassaemia.org.cy/?p=39054,"NOT NTLA; secondary; from the BEAM dossier, page would not reload"
+274,"Genetix US patients treated, all products (more than)",100,patients,FY2025,reported,https://www.genetixbiotx.com/press-release-2026-03-02.html,NOT NTLA; 
+275,State Street holding,5.6,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000009375126000674/xslSCHEDULE_13G_X02/primary_doc.xml,
+276,Director Fred Cohen open-market purchase,150000,shares,2026-01-05,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526006288/xslF345X05/ownership.xml,weighted average 9.35
+277,CEO total pay,5063.899,USD k,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197283/ntla-20260430.htm,
+278,CFO total pay,2168.505,USD k,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197283/ntla-20260430.htm,
+279,Say-on-pay support,71.1,percent,2025 meeting,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526197283/ntla-20260430.htm,
+280,"Eplontersen heart trial, events on drug / placebo",381 / 392,events,2026-12-02,reported,https://www.ajmc.com/view/eplontersen-misses-attr-cm-end-point-shows-less-functional-decline,"NOT NTLA; 1432 patients, 140 weeks; added by modeler"
+281,"Vutrisiran heart trial (HELIOS-B), hazard ratio, all patients",0.72,ratio,2024-08,reported,https://pubmed.ncbi.nlm.nih.gov/40380962/,NOT NTLA; CI 0.56-0.93; 655 patients; read in a search summary of the NEJM and JACC abstracts
+282,"Vutrisiran heart trial, rate ratio, on tafamidis",0.79,ratio,2026-09-04,reported,https://www.ajmc.com/view/vutrisiran-effects-consistent-with-without-tafamidis-in-attr-cm,NOT NTLA; CI 0.51-1.21; 259 patients
+283,"Vutrisiran heart trial, rate ratio, not on tafamidis",0.67,ratio,2026-09-04,reported,https://www.ajmc.com/view/vutrisiran-effects-consistent-with-without-tafamidis-in-attr-cm,NOT NTLA; CI 0.49-0.93; 395 patients
+284,US adults eligible for Hemgenix (ICER),860,patients,2022-11,reported,https://www.managedhealthcareexecutive.com/view/fda-approves-hemgenix-3-5-million-hemophilia-b-gene-therapy,NOT NTLA; list price 3.5m
+285,"BioCryst sales and marketing expense, non-GAAP",36.0,USD m,3Q26,reported,https://www.webull.com/news/15866696934333440,"NOT NTLA; call transcript, secondary"
+286,"US HAE patients under 12, diagnosed and treated (BioCryst)",500,patients,2026-11,reported,https://www.webull.com/news/15866696934333440,"NOT NTLA; call transcript, secondary"
+287,"US new ATTR-CM diagnoses a year, low",5000,patients,since 2021,reported,https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/the-burden-of-delayed-diagnosis-in-transthyretin-amyloid-cardiomyopathy,NOT NTLA; high end 8000
+288,"US ATTRv-PN prevalence, low",2488,patients,2020,reported,https://ojrd.biomedcentral.com/articles/10.1186/s13023-020-01623-1,NOT NTLA; high end 6400; search summary
+289,US list prices of the two sickle cell gene therapies,2.2 and 3.1,USD m,2026,reported,https://www.cms.gov/priorities/innovation/data-and-reports/2026/cgt-first-eval-report,NOT NTLA; search summary
