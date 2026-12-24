@@ -11,6 +11,27 @@ def load():
         if (p/'results.json').exists() and (ROOT/f'companies/{t}/review.md').exists():  # only companies that have been through the skeptic review
             o[t]=dict(r=json.loads((p/'results.json').read_text()),t=json.loads((p/'technicals.json').read_text()),s=json.loads((ROOT/f'companies/{t}/scorecard.json').read_text()) if (ROOT/f'companies/{t}/scorecard.json').exists() else {})
     return o
+def risks(D): return [{**a,'H':[t for t in a['H'] if t in D],'M':[t for t in a['M'] if t in D]} for a in json.loads((ROOT/'shared/risk_map.json').read_text())]
+def links(T):
+    import pandas as pd, technicals
+    X={}
+    for t in T: x=technicals.frame(t); X[t]=x[:technicals.cutoff(t)].c
+    return pd.DataFrame(X).resample('W-WED').last().pct_change(fill_method=None).iloc[-53:].corr(min_periods=20)  # weekly, so Sydney and New York days line up
+def write_md(D,R,C):
+    """summary.md: the plain-words front page. Ranks and signals come from the dashboard data, so the two never disagree."""
+    s=(ROOT/'dashboard/data.js').read_text(); S=json.loads(s[s.index('window.STOCKS=')+14:].rstrip().rstrip(';')); on=[d for d in S if not d['off']]; off=[d for d in S if d['off']]
+    cur=lambda d:'A$' if d['cur']=='AUD' else '$'; m=lambda d,v:f"{cur(d)}{v:,.2f}"; rg=lambda d,z:f"{m(d,z[0])} to {m(d,z[1] if len(z)==2 else z[2])}"
+    pr=sorted(((C.loc[a,b],a,b) for i,a in enumerate(C) for b in list(C)[i+1:] if C.loc[a,b]==C.loc[a,b]),reverse=True); buys=[d['name'] for d in on if d['signal'] in('Start buying','Buy more')]
+    o=['# Growth stock summary','',f"US prices are the close of {max(d['pxDate'] for d in on if d['cur']=='USD')}, Australian prices the close of {max(d['pxDate'] for d in on if d['cur']=='AUD')}. "+('In a buying range: '+', '.join(buys)+'.' if buys else 'Nothing is in a buying range today.')+' The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.','',
+       '## Ranking','','| | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |','|---|---|---|---|---|---|---|---|']
+    for i,d in enumerate(on): r=(d['x5']/d['px'])**(1/d['y5'])-1; o.append(f"| {i+1} | [{d['name']} ({d['t']})](companies/{d['t']}/writeup.docx) | {m(d,d['px'])} | {d['signal']} | {rg(d,d['zone']['start'])} | {rg(d,d['zone']['more'])} | {rg(d,d['strict']['start']) if d['strict'] else ''} | {r:.0%} |")
+    o+=['','The return is what today\'s price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.','','## Four separate marks','','5 is best. These are my judgments. The reasons are in `summary.xlsx`.','','| Company | Business quality | Growth runway | Balance sheet safety | Valuation |','|---|---|---|---|---|']
+    k=lambda d,q:D[d['t']]['s']['ranks'][q]['score']
+    o+=[f"| {d['name']} | {k(d,'business')} | {k(d,'runway')} | {k(d,'balance')} | {k(d,'valuation')} |" for d in on]
+    o+=['','## Shared risks','','Stocks on the same line can fall for the same reason. Bold means the case depends on it.','','| If this happens | These are hit | Why |','|---|---|---|']
+    o+=[f"| {a['risk']} | {', '.join(['**'+t+'**' for t in a['H']]+a['M'])} | {a['what']} |" for a in R]
+    o+=['','**Pairs that moved together most** in weekly prices over the last year (1 = always together): '+', '.join(f"{a} and {b} {v:.2f}" for v,a,b in pr[:10])+f". The average pair is {sum(x[0] for x in pr)/len(pr):.2f}.",'','## Off the list','']+[f"- **{d['name']} ({d['t']}):** {'. '.join(d['off'])}." for d in off]
+    (ROOT/'summary.md').write_text('\n'.join(o)+'\n'); print('summary.md written')
 def main():
     D=load(); wb=Workbook(); fx=None
     fx=float((RAW/'rba_fx.csv').read_text(errors='replace').strip().splitlines()[-1].split(',')[1])
@@ -40,8 +61,8 @@ def main():
     if fr: sheet('If the future arrives',['Company','Ticker','The big idea','Price','Share price if it works','Times your money','Return a year','Revenue growth a year it needs','Odds the price needs','My odds','Value without it','Fair value with my odds'],fr,[None]*3+[d,d,x,p,p,p,p,d,d],[26,8,44]+[12]*9,'The big idea fully working, usually ten years out. It is outside the main weighted value. Odds near or above 100% mean even this outcome does not justify the price.')
     sheet('Rankings',['Company','Ticker','Business quality (1-5)','Why','Growth runway (1-5)','Why','Balance sheet safety (1-5)','Why','Valuation (1-5)','Why'],rk,[None]*10,[26,8,11,46,11,46,11,46,11,46],'5 = best. Four separate judgments, not added into one score.')
     sheet('Technicals',['Company','Ticker','Date','Price','Trend','vs 50-day','vs 200-day','From 52-week high','RSI','1y volatility','3m vs US small caps','12m vs US small caps','Nearest support','Nearest resistance'],tl,[None,None,None,d,None,p,p,p,'0',p,p,p,d,d],[26,8,12,10,14]+[11]*9,'Entry timing only.')
-    f=ROOT/'shared/data/processed/risk_map.json'
-    if f.exists():
-        R=json.loads(f.read_text()); sheet('Shared risks',['Shared risk']+list(D)+['What would happen'],[[a['risk']]+[a['exposure'].get(t,'') for t in D]+[a['what']] for a in R],[None]*(len(D)+2),[34]+[9]*len(D)+[70],'H = thesis depends on it, M = meaningful, L = small, blank = none.')
-    wb.save(ROOT/'summary.xlsx'); print('summary.xlsx',len(rows),'companies')
+    R=risks(D); lev=lambda a,t:'H' if t in a['H'] else 'M' if t in a['M'] else ''
+    sheet('Shared risks',['Shared risk']+list(D)+['What would happen'],[[a['risk']]+[lev(a,t) for t in D]+[a['what']] for a in R],[None]*(len(D)+2),[34]+[7]*len(D)+[80],'H = the case depends on it, M = it matters, blank = little or none. My judgment, except the market line, which is measured.')
+    C=links(list(D)); sheet('Move together',['']+list(C.columns),[[a]+[None if C.loc[a,b]!=C.loc[a,b] else round(float(C.loc[a,b]),2) for b in C.columns] for a in C.index],[None]+['0.00']*len(C.columns),[8]+[7]*len(C.columns),'How closely weekly moves matched over the last year. 1 = always together, 0 = no link. Blank = under 20 weeks of prices.')
+    wb.save(ROOT/'summary.xlsx'); print('summary.xlsx',len(rows),'companies'); write_md(D,R,C)
 if __name__=='__main__': main()

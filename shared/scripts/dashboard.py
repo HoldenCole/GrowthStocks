@@ -146,7 +146,8 @@ def main():
         elif not q and r['date']>rows[0]['date']: log.append((r['date'],r['ticker'],'Added'))
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
-    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,log=log[::-1][:30])
+    ids={d['t'] for d in on}; risk=[{**r,'H':[t for t in r['H'] if t in ids],'M':[t for t in r['M'] if t in ids]} for r in json.loads((ROOT/'shared/risk_map.json').read_text())]; risk=[r for r in risk if r['H'] or r['M']]
+    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']

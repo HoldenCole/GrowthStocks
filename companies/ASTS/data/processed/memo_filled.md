@@ -27,6 +27,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 These prices hold when the stock gets there. AST must sell shares in every case. Near today's price it sells few, and fair value runs from $8.10 to $11.40. After a fall it must sell more, so each share is worth less. The range is where price and value meet once new shares are sold from that lower price. Its ends use year-5 multiples 25% below and 50% above mine, the same rule as for the other companies.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $6.10 to $4.36. I would then start buying at $6.38 to $8.46 and buy more at $4.78 to $6.38. The satellite fleet and its cost, phone use with pay per user, and government work are drawn apart, not all from the same case. The truth is probably between the two.
+
 
 ## The case in five points
 

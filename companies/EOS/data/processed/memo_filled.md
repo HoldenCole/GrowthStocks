@@ -34,6 +34,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 3.0x sales in my base case and proportionally more in the bull. I assume 2.1x.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from A$4.24 to A$3.50. I would then start buying at A$4.05 to A$5.42 and buy more at A$3.03 to A$4.05. Kuwait with the MARSS business, weapon stations and lasers are drawn apart, not all from the same case. The truth is probably between the two.
+
 
 ## The case in five points
 

@@ -53,6 +53,7 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 3.2x sales in my base case and proportionally more in the bull. I assume 2.4x.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $11.75 to $9.52. I would then start buying at $9.49 to $12.65 and buy more at $7.15 to $9.49. Test volumes, insurer prices and the new tests (relapse and screening) are drawn apart, not all from the same case. The truth is probably between the two.
 
 
 **Why two different returns?** The first table gives 5% a year from today, this one 6%. Both use the share price I expect in 2031. This one also counts my 2% odds of the big idea.

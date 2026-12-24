@@ -36,6 +36,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 To earn 10% a year from today's price without the big idea, buyers in FY32 must pay about 3.1x sales in my base case and proportionally more in the bull. I assume 2.2x.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $4.11 to $3.58. I would then start buying at $4.06 to $5.41 and buy more at $3.14 to $4.06. Camera and defence programmes, drone lenses and the Lockheed missile win are drawn apart, not all from the same case. The truth is probably between the two.
+
 
 ## The case in five points
 

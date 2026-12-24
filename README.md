@@ -13,6 +13,8 @@ Start with `summary.md`, then open any `companies/TICKER/writeup.docx`.
 | `companies/TICKER/data/` | `raw` downloads, `processed` figures with source and date, `research.md` |
 | `screen/` | New ideas: criteria, full list, one-page summaries |
 | `shared/` | Market data, model engine, scripts, guides |
+| `shared/risk_map.json` | Which stocks share which risk. Edit it by hand; the dashboard and summary both read it |
+| `shared/strict/` | The stricter test: what a stock is worth if unrelated good things do not all arrive together |
 
 ## Dashboard
 
@@ -23,6 +25,7 @@ Start with `summary.md`, then open any `companies/TICKER/writeup.docx`.
 - **Add a company:** put it in `shared/scripts/universe.py`, give it a theme in `shared/dashboard_rules.json`, and finish its folder, including `about.json` (country, what it does, how it earns, why it could be big: this opens its page). It joins at the next update. Without `review.md` it shows as a draft and never gives a buy signal.
 - **Countries:** only companies run from the US, Australia, Europe, Japan or South Korea. None from China. The list is in `shared/dashboard_rules.json`.
 - **Remove a company:** it leaves by itself when it breaks a rule in `shared/dashboard_rules.json`. To drop one by hand, add it under `manual` with a reason. No files are deleted.
+- **Stricter test:** any stock on Watch or closer needs `strict.json`. Rerun `shared/strict/` after rebuilding its model; nothing does this by itself.
 - **Ranges and values** change only when a model is rebuilt. The daily update moves prices, signals, ranks and chart readings.
 
 ## Change an assumption

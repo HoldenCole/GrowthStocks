@@ -29,6 +29,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $16.83 to $13.55. I would then start buying at $14.61 to $19.48 and buy more at $11.86 to $14.61. Casgevy uptake, all prices with Casgevy cost of goods, and the results of three drug families (liver editing, zugo-cel, CTX611) are drawn apart, not all from the same case. The truth is probably between the two.
+
 
 ## The case in five points
 

@@ -31,6 +31,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 Beam has no product sales, so a sales multiple means nothing. The range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs.
 
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $17.21 to $10.25. I would then start buying at $10.34 to $13.79 and buy more at $7.83 to $10.34. BEAM-302 price, approval, patient pool and rivals, risto-cel market, price and approval, and the two small drugs are drawn apart, not all from the same case. The truth is probably between the two.
+
 
 ## The case in five points
 
