@@ -394,7 +394,8 @@ https://www.orbitalintel.org/satellites/starlink-cell-phone-plans/ , https://sta
 ### Market size
 
 - Omdia: 411M monthly users and $12.0B of revenue by 2030, or about $2.43 a user a month [I]. https://omdia.tech.informa.com/pr/2026/mar/smartphone-satellite-direct-to-device-service-revenue-to-approach12-billion-dollars-by-2030
-- Others range from $2.6B to $13.8B for 2030-31; ResearchAndMarkets puts carrier wholesale spending at $3.8B in 2030. https://techblog.comsoc.org/2026/05/11/analyst-firms-wide-forecasts-for-the-leo-satellite-direct-to-device-d2d-market/
+- Others range from $2.6B (MarketsandMarkets, 2030) to $13.8B (Mordor, 2031). Juniper expects monthly users to top 150 million by 2031. https://techblog.comsoc.org/2026/05/11/analyst-firms-wide-forecasts-for-the-leo-satellite-direct-to-device-d2d-market/
+- ResearchAndMarkets (October 2026) puts what carriers and others pay satellite operators at $0.91B in 2025 and $3.79B in 2030. Seen only as a search extract of https://www.foreignpolicyjournal.com/?p=56487 ; the page would not open. An earlier version of this file cited the ComSoc page, which does not carry the figure.
 - Consensus 2030 revenue for AST (3.3B, two analysts) would be about 27% of Omdia's whole retail market. [I]
 
 ## J. Bull and bear

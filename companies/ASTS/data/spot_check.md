@@ -23,7 +23,18 @@ Filings were opened again on 2026-12-24. Dollar values in millions unless shown.
 
 - The $2.10 a month that Deutsche Bank expected per AST user in 2030 comes from a June 2024 note, not a recent one. The model note now says so.
 - The $1 to $2 per active user that T-Mobile is thought to pay SpaceX is not in the December article first cited. It comes from a June 2026 analyst post, seen only as a search extract.
-- The year-5 multiple in the base case is 20x (it was 17x), so that it agrees with the year-10 multiple (now 10x, was 11x) at the 12% discount rate. The old note called it "about 25x after stock pay"; it is about 40x.
+- The year-5 multiple in the base case is now 15x EBITDA before stock pay (it was 20x), and 16x in the bull (was 18x). See review.md.
 - The bear case now restructures the notes in 2030, not 2032. Nobody would keep funding those losses for two more years.
 
 **Could not confirm.** Whether the $400M reached Firefly. Launch price per contract. Any price or volume in the three-carrier agreement.
+
+## Second pass, after the skeptical review (24 December 2026)
+
+| Item | Finding | Source |
+|---|---|---|
+| Firefly shares | 10,000,000 issued on 17 November 2026. Total "estimated" at 10,000,000 to 14,000,000, set by "a forward calculation based on the volume-weighted average prices" over "the specified period". The filing gives neither the period nor a formula. My 12.0M is a midpoint | [Prospectus](https://www.sec.gov/Archives/edgar/data/1780312/000149315226052716/form424b5.htm) ; [8-K](https://www.sec.gov/Archives/edgar/data/1780312/000149315226052865/form8-k.htm) |
+| $3.79B market forecast for 2030 | Not on the page first cited. ResearchAndMarkets, October 2026, seen only as a search extract | https://www.foreignpolicyjournal.com/?p=56487 (would not open) |
+| Juniper users | "the number of monthly active users will top 150 million by 2031" | [ComSoc, 11 May 2026](https://techblog.comsoc.org/2026/05/11/analyst-firms-wide-forecasts-for-the-leo-satellite-direct-to-device-d2d-market/) |
+| FCC deadline | 50% of 248 satellites by 2 August 2030, the rest by 2 August 2033. A miss "may result in" a smaller licence and "will also result in forfeiture" of the bond | [DA 26-391](https://docs.fcc.gov/public/attachments/DA-26-391A1.pdf) |
+| BlueBird 7 | AST "expects a replacement launch pursuant to the terms of the applicable contract" | [10-Q property note](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/R16.htm) |
+| US share of capacity | A 53-degree, 520 km orbit has the lower 48 states in view 7% to 8% of the time at 20 to 30 degrees above the horizon (my geometry). My 20% fits only if the company's 1M GB is earned in the part of each orbit over useful land | Own calculation |

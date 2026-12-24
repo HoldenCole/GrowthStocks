@@ -11,7 +11,7 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $4 to $11. The base value is small because debt and new shares take almost everything, so a modest change in users moves it a lot. If the base case had twice my users, it would be worth about $23. The {{V('irr5','W'):p}} a year in the last column is the return on the average price. The average of the three returns is {{V('irr5avg','W'):p}}.
+**How exact is this?** Not very. The likely range for the weighted value is $4 to $9, and single changes take it from about $1 to $13. Almost all of it comes from good outcomes: the bull case supplies {{.2*V('val','Bull')/V('val','W'):p}} of the {{V('val','W'):px}}. Bull and big idea together, 24 points of odds, supply {{(.95*.2*V('val','Bull')+FR('me')*FR('pv'))/FR('vme'):p}} of the {{FR('vme'):px}} that counts both. The {{V('irr5','W'):p}} a year in the last column is the return on the average price. The average of the three returns is {{V('irr5avg','W'):p}}.
 
 **What you pay.** About {{mktcap:m}} for the shares and {{ev:m}} with net debt. I count {{shares:n}}M shares. Data sites that show about 311M leave out 89M Class B and C shares, which have the same claim on profits.
 
@@ -19,13 +19,13 @@
 
 ## The case in five points
 
-1. **The technology works on ordinary phones.** The company reports up to 98.9 Mbps from its oldest satellites. I found no independent test. The US regulator has approved commercial service with up to 248 satellites.
-2. **There are 12 satellites up. The company says steady service needs 45 to 60.** The target of about 45 moved from the end of 2026 to mid-2027 within seven months. AST put up six in 2026 and lost one. Meeting mid-2027 needs 33 more in about six months.
+1. **The technology works on ordinary phones.** The company reports up to 98.9 Mbps from its oldest satellites. I found no independent test.
+2. **There are 12 satellites up. The company says steady service needs 45 to 60.** The target of about 45 moved from the end of 2026 to mid-2027 within seven months. AST put up six in 2026 and lost one. Meeting mid-2027 needs 33 more in six months.
 3. **Each satellite costs about twice what management says, so far.** The company quotes $21M to $23M for parts and launch. The accounts point to $45M to $68M. A Falcon 9 at list price costs $24.7M per satellite before any hardware.
-4. **No phone has ever earned AST a dollar.** Revenue over the last twelve months was {{ttm:m}}, from ground equipment and government work. Customers so far treat satellite coverage as a free extra.
+4. **No phone has ever earned AST a dollar.** Revenue over the last twelve months was {{ttm:m}}, from ground equipment and government work. Customers so far treat it as a free extra.
 5. **The cash is mostly spoken for.** AST reported $3.2B. After locked money and the Firefly licence, $2.4B is free. My base case still needs {{(R('raise_x','Base','FY27')+R('raise_s','Base','FY27')+R('raise_x','Base','FY28')+R('raise_s','Base','FY28')+R('raise_x','Base','FY29')+R('raise_s','Base','FY29')+R('raise_x','Base','FY30')+R('raise_s','Base','FY30')+R('raise_x','Base','FY31')+R('raise_s','Base','FY31')):m}} of new shares by 2031.
 
-![Value per share by scenario against today's price](charts/value.png){3.9}
+![Value per share by scenario against today's price](charts/value.png){3.6}
 
 ## Where I differ from the market, and why the market may be right
 
@@ -39,25 +39,33 @@
 | EBITDA before stock pay, 2030 | $2.1B | {{R('ebitda_adj','Bear','FY30'):m}} | {{R('ebitda_adj','Base','FY30'):m}} | {{R('ebitda_adj','Bull','FY30'):m}} |
 | Operating result, 2030 | $1.1B | {{R('ebit','Bear','FY30'):m}} | {{R('ebit','Base','FY30'):m}} | {{R('ebit','Bull','FY30'):m}} |
 
-**We agree on costs. We disagree on customers.** Consensus for 2030 leaves about $1.2B of yearly cash cost, though the provider does not say how it treats stock pay. Mine is {{R('rev','Base','FY30')-R('ebitda_adj','Base','FY30'):m}}. Nearly the whole cash gap is revenue. One forecast puts everything carriers will pay all satellite suppliers at $3.8B in 2030. Consensus gives AST 87% of that. My base case gives its phone service {{R('rev_phone','Base','FY30')/3790:p}} and my bull case {{R('rev_phone','Bull','FY30')/3790:p}}.
+**We agree on costs. We disagree on customers.** Consensus for 2030 leaves about $1.2B of yearly cash cost. So does my base. Nearly the whole gap is revenue. One forecast, seen only as a search extract, puts what satellite operators earn from this service at $3.8B in 2030. Consensus gives AST 87% of that. My base case gives its phone service {{R('rev_phone','Base','FY30')/3790:p}} and my bull case {{R('rev_phone','Bull','FY30')/3790:p}}.
+
+**User forecasts differ too.** Juniper expects just over 150M monthly users of all such services by 2031. My base gives AST alone {{R('users','Base','FY31'):n}}M ({{R('users','Base','FY31')/150:p}} of that) and my bull {{R('users','Bull','FY31'):n}}M ({{R('users','Bull','FY31')/150:p}}). Omdia expects 411M by 2030. My base is generous against Juniper and cautious against Omdia.
+
+**Management says more.** In November it said revenue is "approaching a billion dollars in the 12 months following commercial service launch". In March that figure was for 2027. I have {{R('rev','Base','FY28'):m}} in 2028.
 
 **Why the market may be right.**
 
 - Three carriers with about 310M phones want this service. If they pay a fixed yearly amount for coverage, the number of users stops mattering.
 - Use is small but growing fast. SpaceX's monthly phone users rose 37% in one quarter, to 22M.
 - Market forecasts vary fivefold. Omdia sees $12B of retail spending by 2030. Press extracts say Deutsche Bank and Berenberg have AST at $4.5B in 2030, above even my bull case.
-- Extra users cost AST almost nothing. If demand beats my base by half, the base value goes from {{V('val','Base'):px}} to about $11.
+- Extra users cost AST little until the satellites are full. If AST earned half as much again in the base, that case would go from {{V('val','Base'):px}} to about $7.60.
 - A buyer could step in. Amazon agreed to pay $11.6B for Globalstar, mainly for airwaves and an Apple contract.
 
-If you move ten points of odds from bear to bull, the weighted value is {{.3*V('val','Bear')+.4*V('val','Base')+.3*V('val','Bull'):px}}. Even at 50% bull and no bear it is only {{.5*V('val','Base')+.5*V('val','Bull'):px}}.
+**What would make today's price a buy?** AST earning about 2.9 times what I assume in the base: $6 a month per active US user in 2030, where I have ${{R('us_net','Base','FY30'):n2}}, on {{R('users','Base','FY30'):n}}M users. Or about 155M users at my price, with twice the satellites. Either puts 2030 revenue near $3.2B, close to consensus. Today's price would then sit at the top of my start range, so **it would be a buy, if only just**. Put simply: if consensus revenue is right, the shares are worth about $27 (my bull) to $37 (that base). I doubt the revenue, because nobody has shown that carriers will pay that much for something most customers get free.
 
-![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.2}
+If you move ten points of odds from bear to bull, the weighted value is {{.3*V('val','Bear')+.4*V('val','Base')+.3*V('val','Bull'):px}}. At 50% bull and no bear it is only {{.5*V('val','Base')+.5*V('val','Bull'):px}}.
 
-**What the price needs.** On cash flows alone, with a 35% final operating margin, revenue must grow about {{REV(3)['g']:p}} a year for ten years, to about {{REV(3)['rev']:m}}. At a 25% margin the growth needed is {{REV(1)['g']:p}}. My bull case reaches {{R('rev','Bull','FY36'):m}}. It is worth about today's price only because half its value uses a hopeful 2031 multiple. In a long study of US companies that started this small, 7.7% grew faster than 30% a year after inflation for ten years. AST starts from almost nothing, which makes high growth rates easier, so judge the revenue figure instead.
+![Revenue in my three cases against analyst consensus](charts/scenarios.png){3.7}
+
+**What the price needs.** On cash flows alone, with a 35% final operating margin, revenue must grow about {{REV(3)['g']:p}} a year for ten years, to about {{REV(3)['rev']:m}}. At a 25% margin the growth needed is {{REV(1)['g']:p}}. My bull case reaches {{R('rev','Bull','FY36'):m}}. Its {{V('val','Bull'):px}} leans on a hopeful 2031 multiple, which supplies {{.5*V('pvexit','Bull')/V('val','Bull'):p}} of that. In a long study, 7.7% of US companies this small grew faster than 30% a year after inflation for ten years.
 
 ## If the future arrives: every phone on Earth, always connected
 
-Suppose phones simply never lose signal. Carriers everywhere include space coverage, and AST runs one of the two networks that can supply it. By 2036 a billion people use it each month and AST serves 400M of them at $2.70. That is $13B. Governments use the same large antennas for sensing and secure links, worth $2B more. Total: {{FR('rev'):m}} of revenue at a {{FR('mg'):p}} operating margin. For scale, SpaceX's Starlink connectivity business sells about $21B a year today.
+Suppose phones simply never lose signal. Carriers everywhere include space coverage, and AST runs one of the two networks that can supply it. By 2036 a billion people use it each month and AST serves 400M of them at $2.70. That is $13B. Governments pay $2B more for sensing and secure links. Total: {{FR('rev'):m}}. SpaceX's Starlink connectivity business sells about $21B a year today.
+
+I ran this through my own model, with about 360 satellites, higher costs and the share sales it needs. It ends 2036 with a {{FR('mg'):p}} operating margin, $22B of cash and {{FR('sh'):n}}M shares. That is worth $57 a share today on cash flows and $80 at a market multiple. I use the middle. My first, simpler sum gave $72.
 
 | If it happens | |
 |---|---|
@@ -68,15 +76,15 @@ Suppose phones simply never lose signal. Carriers everywhere include space cover
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is what buyers are paying for.** Few listed companies aim at something this large. But today's price needs about a {{FR('odds'):p}} chance of it. I give it {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}} and at 20% it is {{FR('v20'):px}}.
+**This is what buyers are paying for.** But today's price needs about a {{FR('odds'):p}} chance of it. I give it {{FR('me'):p}}, separate from the bull, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}}.
 
 **Why only {{FR('me'):p}}?** SpaceX has about 650 phone satellites up, its own rockets, its own airwaves and 22M monthly users. AST has 12 satellites and buys every launch from others. In its favour, the hardware works and three large carriers want a second supplier.
 
-**What would raise my odds by 2029.** A carrier contract with fixed payments. Satellites that cost under $30M each in the accounts. One phone in ten on a partner network using AST each month. Download speeds confirmed by an outside tester, indoors as well.
+**What would raise my odds by 2029.** A carrier contract that pays AST over $4 per active user. Satellites that cost under $30M each in the accounts. One phone in ten on a partner network using AST each month. Download speeds confirmed by an outside tester, indoors as well.
 
 ## The satellites: when, and at what cost?
 
-**No satellite date in the record was met.** The first large satellite was promised for the winter of 2024-25 and flew in December 2025. In August 2025 the company expected 45 to 60 during 2026.
+**No original satellite date in the record was met.** The first large satellite was promised for the winter of 2024-25 and flew in December 2025. In August 2025 the company expected 45 to 60 during 2026.
 
 | Satellites in orbit, year end | 2026 | 2027 | 2028 | 2029 | 2031 | 2036 |
 |---|---|---|---|---|---|---|
@@ -84,9 +92,11 @@ Suppose phones simply never lose signal. Carriers everywhere include space cover
 | Base | {{R('fl','Base','FY26'):n}} | {{R('fl','Base','FY27'):n}} | {{R('fl','Base','FY28'):n}} | {{R('fl','Base','FY29'):n}} | {{R('fl','Base','FY31'):n}} | {{R('fl','Base','FY36'):n}} |
 | Bull | {{R('fl','Bull','FY26'):n}} | {{R('fl','Bull','FY27'):n}} | {{R('fl','Bull','FY28'):n}} | {{R('fl','Bull','FY29'):n}} | {{R('fl','Bull','FY31'):n}} | {{R('fl','Bull','FY36'):n}} |
 
-None of my cases has 45 satellites by mid-2027. The bull gets there in the autumn, the base about a year late. The base already assumes {{R('nl','Base','FY27'):n}} launched in 2027, almost four times this year's six.
+**The licence has a deadline, and my base case misses it.** The US regulator wants 124 satellites working by 2 August 2030 and 248 by 2 August 2033. After a miss it can cut the licence to the satellites in use, and AST loses a bond. My base has only {{R('fl','Base','FY30'):n}} at the end of 2030, so it needs an extension or a new licence. The bull meets the first date and just misses the second. If the base fleet were held at about 100, my value would hardly change, because demand is the limit there.
 
-**Rockets are the bottleneck.** Three finished satellites have waited since September for a SpaceX date. The press now says 30 December. Blue Origin's New Glenn, which lost a satellite in April, had its pad blown up in May. It should return in January with three AST satellites, not the eight it could hold. AST's answer is Blacklift, its own rocket, planned for late 2028. New rockets usually take about five years. I assume 2030.
+None of my cases has 45 by mid-2027. The bull gets there in the autumn, the base a year late.
+
+**Rockets are the bottleneck.** Three finished satellites have waited since September for a SpaceX date, now 30 December in the press. Blue Origin's New Glenn lost a satellite in April and had its pad blown up in May. It should return in January with three AST satellites, not the eight it could hold. Launches may get scarcer: SpaceX is reported to be winding down Falcon 9, and the list price of Rocket Lab's Neutron rose from $50-55M to $70M. AST expects a replacement launch for BlueBird 7 under its contract, and I count $70M for it. AST's own rocket, Blacklift, is planned for late 2028. New rockets usually take about five years, so I assume 2030.
 
 **What does one cost?** The company's figure is an average for more than 90 satellites, and covers direct materials and launch only.
 
@@ -100,11 +110,11 @@ None of my cases has 45 satellites by mid-2027. The bull gets there in the autum
 | My base case for 2027, 2029, 2031 | {{R('uc','Base','FY27'):n}} / {{R('uc','Base','FY29'):n}} / {{R('uc','Base','FY31'):n1}} |
 | My bull case for 2027, 2029, 2031 | {{R('uc','Bull','FY27'):n}} / {{R('uc','Bull','FY29'):n1}} / {{R('uc','Bull','FY31'):n}} |
 
-Cost matters less than it seems. If every satellite cost $22M from 2027 in all three cases, the weighted value would rise by only about $0.80. If cost stayed at $45M, it would fall by about $1.45. Satellites also last about seven years, so the fleet must be bought again and again.
+If every satellite cost $22M from 2027 in all three cases, the weighted value would rise by only about $0.80. If cost stayed at $45M, it would fall by about $1.50. If launch never fell below $25M (base) and $20M (bull), it would fall by about $0.50. Satellites last about seven years, so the fleet must be bought again and again.
 
 ## Who will use it, and what does AST get?
 
-**Usage today is tiny.** SpaceX counts 22M people who connect at least once a month, worldwide. One analyst puts that below 10% of those with access. T-Mobile charges $10 a month or includes it free. T-Mobile's chief executive says "pretty much no one buys satellite standalone". AST's satellites are built to be fast enough to change that habit.
+**Usage today is tiny.** SpaceX counts 22M people who connect at least once a month, worldwide. One analyst puts that below 10% of those with access. T-Mobile charges $10 a month or includes it free. T-Mobile's chief executive says "pretty much no one buys satellite standalone".
 
 **AST's share is undisclosed.** An old Vodafone filing shows a 50/50 split. Half of $10 would be $5, but most users pay nothing extra. An analyst estimate seen in a press extract puts what T-Mobile pays SpaceX at $1 to $2 per active user a month.
 
@@ -116,15 +126,15 @@ Cost matters less than it seems. If every satellite cost $22M from 2027 in all t
 | Users per satellite, base | {{R('users','Base','FY28')/R('flavg','Base','FY28')*1000:n}}K | {{R('users','Base','FY31')/R('flavg','Base','FY31')*1000:n}}K | {{R('users','Base','FY36')/R('flavg','Base','FY36')*1000:n}}K |
 | Phone revenue per satellite, base | {{R('rev_phone','Base','FY28')/R('flavg','Base','FY28'):m}} | {{R('rev_phone','Base','FY31')/R('flavg','Base','FY31'):m}} | {{R('rev_phone','Base','FY36')/R('flavg','Base','FY36'):m}} |
 
-**Capacity is not the limit.** The company once said a satellite can sell about 1M GB a month. On that figure my base case uses {{R('util','Base','FY36'):p}} of US capacity in 2036. The fleet could then give each US user about {{R('gbmax','Base','FY36'):n1}} GB a month. That covers messages, calls and light data, not video for everyone.
+**Capacity is enough for my numbers, not for much more.** The company once said a satellite can sell about 1M GB a month. On that figure my base case uses {{R('util','Base','FY36'):p}} of US capacity in 2036. The fleet could then give each US user about {{R('gbmax','Base','FY36'):n1}} GB a month. That is messages, calls and light data, not video for everyone. Twice my users would need more satellites. With them, the base would be worth about $13 and the weighted value $11.
 
-**The carriers buy together.** AT&T's chief executive said in May that the venture will "keep pricing in check, so there isn't a bottleneck of any particular single provider." The December deal is an agreement in principle, with no price and no exclusivity. SpaceX plans better satellites from 2027 and its own US mobile service in 2028. That makes it a rival of the carriers, which helps AST. It also sets the price.
+**The carriers buy together.** AT&T's chief executive said in May that they will "keep pricing in check, so there isn't a bottleneck of any particular single provider". The December deal is an agreement in principle, with no price and no exclusivity. SpaceX plans better satellites from 2027 and its own US mobile service in 2028. That makes it the carriers' rival, which helps AST.
 
 ## Government work, a separate line
 
-Services, mostly for the US government, made {{HQ('Revenue: US government','2026-09-30'):m}} last quarter. AST has 16 awards, one worth about $100M from the Space Force. Management says over $100M is already contracted for 2027. I have {{R('rev_gov','Base','FY27'):m}} in 2027 and {{R('rev_gov','Base','FY31'):m}} in 2031, or {{R('rev_gov','Bull','FY31'):m}} in the bull case. This is the most solid revenue AST has. If awards doubled in every case, the weighted value would rise by about $3, mostly through the bull case.
+Services, mostly for the US government, made {{HQ('Revenue: US government','2026-09-30'):m}} last quarter. AST has 16 awards, one worth about $100M from the Space Force. Management says over $100M is already contracted for 2027. I have {{R('rev_gov','Base','FY27'):m}} in 2027 and {{R('rev_gov','Base','FY31'):m}} in 2031, or {{R('rev_gov','Bull','FY31'):m}} in the bull case. This is the most solid revenue AST has. The starting backlog of $165M is my own estimate, because AST gives no figure. At $100M or $250M the weighted value moves by 3 cents. If awards doubled in every case, it would rise by about $2.90, mostly through the bull.
 
-Gateways, the ground stations sold to carriers, add {{R('rev_gate','Base','FY27'):m}} in 2027, including part of a one-time software fee from Japan. They sold for less than they cost last quarter.
+Gateways, the ground stations sold to carriers, add {{R('rev_gate','Base','FY27'):m}} in 2027, including part of a one-time software fee from Japan. They sold for less than they cost last quarter, so they earn nothing yet. I assume a small margin on them from 2027.
 
 ## Which cash is truly free?
 
@@ -139,17 +149,17 @@ Gateways, the ground stations sold to carriers, add {{R('rev_gate','Base','FY27'
 | Orders for satellite parts, gateways and services | -850 | 399 |
 | Japan, first estimate, three years | -1,400 | -1,001 |
 
-The last two lines overlap with the fleet AST would build anyway, and the orders can be cancelled for a fee. So this is a cautious view, not a forecast. I could not confirm that the Firefly cash has been paid.
+The last two lines overlap with the fleet AST would build anyway, and the orders can be cancelled for a fee. I could not confirm that the Firefly cash has been paid. Firefly also gets AST shares: 10.0M were issued on 17 November, and the total is "estimated" at 10M to 14M, set by a later average price. I count 12.0M, which is a midpoint and not a disclosed figure.
 
-**Japan helps less than the headline.** The government grant of up to about $938M goes to a venture that Rakuten controls with 51% of the votes. AST pays everything above the grant, about $1.4B by its own first estimate, through preferred shares with no coupon. The venture keeps all revenue in its three home markets. AST gets satellites whose spare capacity it can use elsewhere. I count that capacity in the fleet, and {{(R('grant','Base','FY27')+R('grant','Base','FY28')+R('grant','Base','FY29')):m}} of grant.
+**Japan helps less than the headline.** The government grant of up to about $938M goes to a venture that Rakuten controls with 51% of the votes. AST pays the rest, about $1.4B by its own first estimate, for preferred shares with no coupon. The venture keeps the revenue in its three home markets. AST can use the spare capacity elsewhere, so I count those satellites in the fleet, and {{(R('grant','Base','FY27')+R('grant','Base','FY28')+R('grant','Base','FY29')):m}} of grant.
 
-**The notes are debt at this price.** AST owes $3.7B of convertible notes. All but $3.5M convert at $72 or more. No large note falls due before October 2032, which buys time. Interest is low, at about $74M a year. In my bull case the notes turn into about 40M shares between 2032 and 2036.
+**The notes are debt at this price.** AST owes $3.7B of convertible notes. All but $3.5M convert at $72 or more. No large note falls due before October 2032, which buys time. In my bull case three of the four turn into about 31M shares between 2032 and 2035.
 
-**Dilution pays for the fleet.** The base case adds {{R('draw_qg','Base','FY27')+R('draw_qg','Base','FY28'):m}} of government-backed loans, out of $1.2B that management calls "very serious" but that nobody has signed. The share count goes from {{shares:n}}M to {{R('sh','Base','FY31'):n}}M in 2031 and {{R('sh','Base','FY36'):n}}M in 2036. The bull case needs {{R('sh','Bull','FY31'):n}}M in 2031.
+**Dilution pays for the fleet.** The base adds {{R('draw_qg','Base','FY27')+R('draw_qg','Base','FY28'):m}} of government-backed loans, out of $1.2B that management calls "very serious" but that nobody has signed. The share count goes from {{shares:n}}M to {{R('sh','Base','FY31'):n}}M in 2031 and {{R('sh','Base','FY36'):n}}M in 2036. The bull case needs {{R('sh','Bull','FY31'):n}}M in 2031.
+
+**Three costs to owners outside my value.** AST must pay former holders of its operating company 85% of some future tax savings. It gives no figure. It matters mainly if AST does well. Counting all 11.4M unvested share units in full would take the weighted value to $5.94. And 5M of founder Abel Avellan's shares go to a bank in March 2027 and March 2028 at this price, unless they settle in cash.
 
 ## Growth, margins and cash
-
-![Revenue by business in the base case](charts/revenue.png){4.2}
 
 | Base case | 2025 actual | 2026 | 2027 | 2028 | 2029 | 2031 | 2036 |
 |---|---|---|---|---|---|---|---|
@@ -158,9 +168,9 @@ The last two lines overlap with the fleet AST would build anyway, and the orders
 | EBITDA before stock pay | {{HA('EBITDA before stock comp','2025-12-31'):m}} | {{R('ebitda_adj','Base','FY26'):m}} | {{R('ebitda_adj','Base','FY27'):m}} | {{R('ebitda_adj','Base','FY28'):m}} | {{R('ebitda_adj','Base','FY29'):m}} | {{R('ebitda_adj','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY36'):m}} |
 | Free cash flow | {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} | {{R('fcf','Base','FY26'):m}} | {{R('fcf','Base','FY27'):m}} | {{R('fcf','Base','FY28'):m}} | {{R('fcf','Base','FY29'):m}} | {{R('fcf','Base','FY31'):m}} | {{R('fcf','Base','FY36'):m}} |
 
-- **Costs are nearly all fixed.** Cash engineering and administration run at about $540M a year on fourth-quarter guidance. I grow engineering slowly from there. Headcount doubled to 2,250 in 2026.
+- **Costs are nearly all fixed.** Engineering and administration cost about $540M a year in cash.
 - **The base burns {{abs((R('fcf','Base','FY27')+R('fcf','Base','FY28')+R('fcf','Base','FY29')+R('fcf','Base','FY30')+R('fcf','Base','FY31'))):m}} from 2027 to 2031** before free cash flow turns positive in 2032. A press extract gives Deutsche Bank's figure as about $4.6B, with a turn in 2029.
-- **For 2026 I am at the low end of guidance** ($150M to $200M), because revenue missed consensus in all three quarters so far.
+- **For 2026 I am near the low end of guidance** ($150M to $200M), because revenue missed consensus in all three quarters so far. AST says recent contracts could add to it.
 
 ## Valuation and scenarios
 
@@ -172,7 +182,7 @@ I weight a ten-year cash flow model (plus ten years of fading growth) equally wi
 | Year-five exit, discounted | {{V('pvexit','Bear'):px}} | {{V('pvexit','Base'):px}} | {{V('pvexit','Bull'):px}} |
 | Chance of a rescue bid | {{V('cust','Bear'):px}} | not used | not used |
 
-**Why the methods disagree.** On cash flows the base business is not worth its debt, even after ten years. The exit value assumes buyers in 2031 pay {{K('exit_eb5'):n}}x EBITDA before stock pay, or {{ZV('sBase',1):x}} sales, because growth is still fast. Viasat, which hardly grows, trades at 10x.
+**Why the methods disagree.** On cash flows the base business is not worth its debt, even after ten years. The exit value assumes buyers in 2031 pay {{K('exit_eb5'):n}}x EBITDA before stock pay in the base, or {{K('exit_eb5')*R('ebitda_adj','Base','FY31')/R('rev','Base','FY31'):x}} sales, and {{K('exit_eb5','Bull'):n}}x in the bull. A buyer who wants 12% a year could pay 18x, but my own cash flows support only 12x. I use the middle. Viasat, which hardly grows, trades at 10x after stock pay.
 
 | | What happens | Revenue 2031 | EBITDA before stock pay 2031 |
 |---|---|---|---|
@@ -180,25 +190,22 @@ I weight a ten-year cash flow model (plus ten years of fading growth) equally wi
 | Base ({{V('prob','Base'):p}}) | The network works, a year late, as one of two suppliers. AST sells shares in most years to 2034 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
 | Bull ({{V('prob','Bull'):p}}) | About 100 satellites by the end of 2028 at falling cost. Carriers put AST in most plans. Government work passes $500M in 2030 | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** Bear at {{V('prob','Bear'):p}}: of five earlier ventures to build low-orbit phone or internet fleets (Iridium, Globalstar, ICO, Teledesic, OneWeb), four went bankrupt and one never started service. AST has more cash, no early debt wall and three carriers behind it, so its odds are better than theirs. Bull at {{V('prob','Bull'):p}}: launches must rise almost sevenfold in a year, costs must halve and people must use it, all while SpaceX improves.
+**Why these odds.** Bear at {{V('prob','Bear'):p}}: of five earlier low-orbit phone or internet ventures, four went bankrupt and one never started service. AST has more cash, no early debt wall and three carriers behind it, so its odds are better. Bull at {{V('prob','Bull'):p}}: launches must rise almost sevenfold in a year, costs must halve and people must use it, all while SpaceX improves.
 
 **What moves the answer.** I ran each change separately on 24 December.
 
 | Change | Base | Weighted |
 |---|---|---|
 | As it stands | {{V('val','Base'):px}} | {{V('val','W'):px}} |
-| Base users 20% lower / 25% higher | $0.12 / $5.72 | $6.23 / $8.47 |
-| Base users 50% higher / double | $11 / $23 | $10.57 / $15.43 |
-| Bull case: AST earns half as much per user | unchanged (bull $4.08) | $2.07 |
-| Engineering and administration 25% lower in the base | $4.13 | $7.83 |
-| Exit multiple 10x / 25x in base and bull | $0.38 / $3.16 | $4.42 / $9.12 |
-| Discount rate 10% / 14% | $2.44 / $2.04 | $8.96 / $5.82 |
+| Base: AST earns 20% less / 25% more per user | $0.01 / $3.69 | $5.70 / $7.17 |
+| Base: AST earns double / 2.9 times as much per user | $18 / $37 | $12.96 / $20 |
+| Bull: AST earns half as much per user | unchanged (bull $2.31) | $1.22 |
+| Bull users 40% lower / 50% higher | unchanged (bull $4.98 / $55) | $1.76 / $11.76 |
+| Engineering and administration 25% lower in the base | $2.70 | $6.78 |
+| Exit multiple 10x / 25x in base and bull | $0.16 / $3.42 | $4.23 / $9.44 |
+| Discount rate 10% / 14% | $1.10 / $0.92 | $7.89 / $4.93 |
 
-**One bias to know about.** Shareholders cannot lose more than everything, but they keep all the gains. So the average of many outcomes is higher than the value at the middle one. Averaging five base cases, from 40% fewer to 50% more users, gives $3.81 instead of {{V('val','Base'):px}}, and about {{.4*V('val','Bear')+.4*3.81+.2*V('val','Bull'):px}} weighted. That does not change the verdict.
-
-**Cross-check.** Book equity, with the Firefly shares added, is about {{(HQ('Equity (incl. mezzanine and minorities)','2026-09-30')+365)/shares:px}} a share. It is close to my weighted value and well below the price.
-
-![Free cash flow and net cash by scenario](charts/cash.png){3.8}
+**One bias to know about.** Shareholders cannot lose more than everything, but they keep all the gains. So an average over many outcomes beats the value at the middle one. Averaging five base cases, with AST earning 40% less to 50% more, gives $2.46 instead of {{V('val','Base'):px}}, and about {{.4*V('val','Bear')+.4*2.46+.2*V('val','Bull'):px}} weighted.
 
 ## Catalysts and entry
 
@@ -206,29 +213,29 @@ I weight a ten-year cash flow model (plus ten years of fading growth) equally wi
 - **January to March 2027:** New Glenn's return with three more, then the first trials with ordinary users.
 - **About 1 March 2027:** fourth-quarter results and the first full plan for 2027.
 - **No date:** the signed contract with the carrier venture. It matters more than any launch.
-- **Mid-2027:** the 45-satellite target and the larger government-backed loan.
+- **Mid-2027:** the 45-satellite target and the larger government loan.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its falling 200-day average. The carrier news faded in two days. The December low was {{T['lo52']:px2}}. The stock last closed inside my start-buying range in July 2024.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its falling 200-day average. The December low was {{T['lo52']:px2}}. The stock last closed inside my start-buying range in June 2024.
 
 ## Main risks to owning it
 
 - **Dependence on rivals.** SpaceX is both AST's main launcher and its main competitor.
-- **Airwaves.** AST owns no US mobile licence. It leases from AT&T and Verizon, and waits for the regulator on the Ligado band. Approval costs at least $80M a year. A refusal should bring back $520M.
+- **Airwaves.** AST owns no US mobile licence. It leases from AT&T and Verizon, and waits for the regulator on the Ligado band. Approval costs at least $80M a year.
 - **Control.** Founder Abel Avellan holds about 72% of the votes and is both chair and chief executive.
-- **Insiders and partners.** Rakuten sold half its stake at $65 to $91 this spring. One director bought in November.
+- **Partners.** Rakuten sold half its stake at $65 to $91 this spring.
 - **Legal and accounts.** A securities class action was filed in September. The chief accounting officer leaves on 20 January, just before the audit.
 
-**It is three years on and the stock is down about 90%. What happened?** Rockets stayed scarce, and another launch failed. AST had {{R('fl','Bear','FY28'):n}} satellites at the end of 2028, near the minimum for constant service, but SpaceX's new satellites were already up. Carriers paid for their contract minimums and little else. Phone revenue in 2029 was {{R('rev_phone','Bear','FY29'):m}}. The company sold {{R('raise_s','Bear','FY27'):m}} of shares in 2027 and {{R('raise_x','Bear','FY29'):m}} more in 2029, near $3.40. Lenders then stepped back.
+**It is three years on and the stock is down about 90%. What happened?** Rockets stayed scarce, and another launch failed. AST had {{R('fl','Bear','FY28'):n}} satellites at the end of 2028, near the minimum for constant service. But SpaceX's new satellites were already up. Carriers paid for their contract minimums and little else. Phone revenue in 2029 was {{R('rev_phone','Bear','FY29'):m}}. The company sold {{R('raise_s','Bear','FY27'):m}} of shares in 2027 and {{R('raise_x','Bear','FY29'):m}} more in 2029, near $3.40. Lenders then stepped back.
 
-**What would make me change my mind (up).** A signed carrier contract with fixed payments of $500M a year or more. Or 30 satellites launched in 2027 with a full cost under $30M each. Or a price in my start-buying range with the fleet still growing.
+**What would make me change my mind (up).** A signed contract that pays AST about $6 or more per active US user a month, or payments on top of usage that lift 2030 revenue towards $3.2B. A fixed minimum alone does little: $500M a year adds about a cent to my value and $1B adds 12 cents, because usage in my base already passes $500M in 2029. It would help only by raising the odds of the bull, at {{.1*(V('val','Bull')-V('val','Bear')):px}} for ten points. Or 30 satellites launched in 2027 with a full cost under $30M each. Or a price in my start-buying range with the fleet still growing.
 
-**What I would sell on, if I owned it.** Fewer than 25 satellites in orbit by September 2027. A carrier contract that is pay-per-use only. A SpaceX deal with the same venture. A large share sale below $8.
+**What I would sell on, if I owned it.** Fewer than 25 satellites in orbit by September 2027. A carrier contract at $1 or less per active user. A SpaceX deal with the same venture. A large share sale below $8.
 
 ## What I could not verify
 
 - **The three numbers that matter most.** What carriers will pay, how many people will use the service, and the true cost per satellite. None is disclosed. Mine are estimates.
-- **Capacity.** The 1M GB a month is a 2025 conference comment. The first 33 satellites have about a tenth of full capacity. I assume a fifth of capacity falls on the US.
-- **Japan.** The number of satellites and the accounting are not disclosed. I found no sign that the $1.4B comes on top of the main fleet, so I count one fleet. If it did, AST would need much more cash.
-- **Several broker and price figures** (Deutsche Bank, Berenberg, the $1 to $2 per user, the 30 December launch date, short interest) came from search extracts, because the pages would not open. Call comments come from an automated transcript.
+- **Capacity.** The 1M GB a month is a 2025 conference comment. I assume a fifth of it falls on the US, and a tenth of full capacity for the first 33 satellites.
+- **Japan.** The number of satellites and the accounting are not disclosed. I found no sign that the $1.4B comes on top of the main fleet, so I count one fleet.
+- **Several figures** (Deutsche Bank, Berenberg, the $1 to $2 per user, the 30 December launch, the $3.8B market) came from search extracts, because the pages would not open. Call comments come from an automated transcript.
 
 _(Sources are in the Sources and Inputs tabs of model.xlsx, in data/research.md and in data/spot_check.md. This is research, not personal financial advice.)_
