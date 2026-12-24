@@ -50,6 +50,10 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'DXB':  ('Dimerix', None, 'a/ASX-DXB', 'AUD', 'XBI'),
  'AIRO': ('AIRO Group', 1927958, 's/AIRO', 'USD', 'ITA'),
  'NB':   ('NioCorp Developments', 1512228, 's/NB', 'USD', 'XME'),
+ 'ALLO': ('Allogene Therapeutics', 1737287, 's/ALLO', 'USD', 'XBI'),
+ 'FDMT': ('4D Molecular Therapeutics', 1650648, 's/FDMT', 'USD', 'XBI'),
+ 'RNAC': ('Cartesian Therapeutics', 1453687, 's/RNAC', 'USD', 'XBI'),
+ 'TMDX': ('TransMedics', 1756262, 's/TMDX', 'USD', 'XBI'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),

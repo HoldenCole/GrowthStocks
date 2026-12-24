@@ -85,9 +85,10 @@ def company(t):
     title=re.match(r'# (.*)',memo)[1]; J=RULES['joint_ventures'].get(t)
     # sales of a plant the company part-owns never reach its own revenue line, so the growth test adds its share
     sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(k if J['usd'] else 1) if J else 0)
-    g=lambda n:(sales(n,fy[5])/sales(n,fy[0]))**.2-1 if sales(n,fy[0])>0 else None
+    yr=10 if t in RULES['no_product_yet']['tickers'] else 5
+    g=lambda n:(sales(n,fy[yr])/sales(n,fy[0]))**(1/yr)-1 if sales(n,fy[0])>0 else None
     fr=R.get('frontier')
-    return dict(t=t,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
+    return dict(t=t,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=z['px5'][1],x10=z['px10'][1],y5=z['yrs'][1],zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap','px5','px10','yrs')},znote=R.get('zone_note'),
         val={a:{b:sig(V[a][b]) for b in V[a]} for a in ('prob','val','p5','irr5','irr10','dcf','pvexit') if a in V},rev=R['reverse'],comps=R['comps'],fr=dict(title=R.get('frontier_title'),**{a:sig(fr[a]) for a in fr}) if fr else None,
         growth={n:sig(g(n)) for n in ('Bear','Base','Bull')},checks=[R['checks_n'],R['checks_pass']],tech={a:T[a] for a in ('support','resistance','maxdd','vol60','vol252','atr_pct','adv20','beta_iwm')},technote=md(note.read_text()) if note.exists() else '',
@@ -98,7 +99,8 @@ def score(d,p):
     return 100*(w['price']*v+sum(w[a]*(d['ranks'][a]['score']-1)/4 for a in ('runway','business','balance')))
 def signal(d,p):
     s,m=d['zone']['start'],d['zone']['more']
-    if p>s[2]*RULES['watch_above']: return 'Too dear'
+    e=d['event']  # a dated event that could lift the start range to today's price also earns Watch (MODEL_GUIDE.md)
+    if p>s[2]*RULES['watch_above']: return 'Watch' if e and p<=e['win'][1] and str(dt.date.today())<=e['by'] else 'Too dear'
     if p>s[2]: return 'Watch'
     if not d['reviewed'] or d['newer']: return 'In range, check first'
     return 'Start buying' if p>s[0] else 'Buy more' if p>=m[0] else 'Below range, check first'

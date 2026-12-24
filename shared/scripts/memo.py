@@ -99,7 +99,7 @@ def build(t):
                     c=tb.cell(a,b); c.width=Inches(w[b]); p=c.paragraphs[0]; p.paragraph_format.space_after=Pt(1); p.paragraph_format.space_before=Pt(1); p.paragraph_format.line_spacing=1.0; txt=r[b] if b<len(r) else ''
                     runs(p,txt if a else f'**{txt}**' if txt else '',9.5,'FFFFFF' if a==0 else None); 
                     if a==0: shade(c,'1F3864')
-                    if b and re.match(r'^[-+(]?(?:[AC]?\$|[€£¥₩]|[A-Z]{3} )?[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+                    if b and re.match(r'^[-+(]?(?:(?:US|[AC])?\$|[€£¥₩]|[A-Z]{3} )?[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
             sp=D.add_paragraph(); sp.paragraph_format.space_after=Pt(4); sp.paragraph_format.line_spacing=.7
         elif re.match(r'^[-*] ',x): p=D.add_paragraph(style='List Bullet'); p.paragraph_format.space_after=Pt(3); runs(p,x[2:])
         elif re.match(r'^\d+\. ',x):

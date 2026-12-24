@@ -26,7 +26,7 @@ def run(t):
     if p.exists():
         E=[x for x in csv.DictReader(l for l in p.open() if not l.startswith('#'))]; k={int(e['year']):float(e['rev_avg']) for e in E}; pts=[(y,k[2000+int(y[2:])]) for y in fys if 2000+int(y[2:]) in k]
         if pts: a.plot([q[0] for q in pts],[q[1] for q in pts],'o',ms=6,color=INK,label='Analyst consensus')
-    a.legend(loc='upper left',fontsize=8); a.set_title(f'Revenue: my scenarios vs consensus ({cur} millions)'); a.set_ylim(bottom=0); out('scenarios.png')
+    a.legend(loc='upper left',fontsize=8); a.set_title('Revenue: my scenarios'+(' vs consensus' if any(l.get_label()=='Analyst consensus' for l in a.lines) else '')+f' ({cur} millions)'); a.set_ylim(bottom=0); out('scenarios.png')
     # 4 cash and FCF small multiples
     f,ax=plt.subplots(1,2,figsize=(7.6,2.8))
     for c in cs: ax[0].plot(fys,[r['rows'][c]['fcf'][y] for y in fys],color=CASE[c],label=c); ax[1].plot(fys,[r['rows'][c]['cash'][y]-r['rows'][c]['debt'][y] for y in fys],color=CASE[c])

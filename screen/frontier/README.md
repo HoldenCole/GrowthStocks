@@ -15,7 +15,7 @@
 | 8 | [Silex](../ideas/SLX.md) (SLX, ASX) | Laser uranium enrichment | A$3.16 | 43-73% | not given | Model and review done |
 | 9 | [Standard Nuclear](../ideas/STDN.md) (STDN) | Fuel for small reactors | $7.81 | about 61% | not given | Model and review done. Lock-up ends about 12 January |
 | 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model and review done |
-| 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Being modelled |
+| 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Model and review done: a narrow Watch at $7.52, waiting for trial data in the second half of 2027 |
 | 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Being modelled |
 
 Values, signals and shared risks for the modelled names are in [summary.md](../../summary.md).
@@ -59,7 +59,7 @@ Region pages: [Japan](japan.md), [South Korea](korea.md), [Germany and the Nordi
 
 ## Third search: the US and Australia
 
-Same method ([brief](../US_AU_BRIEF.md)). The US medicine search is still running.
+Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 **Australia:** 1,826 companies listed, 436 descriptions read. **No new name is cheap.** The full table is on the [Australia page](australia.md).
 
@@ -80,3 +80,15 @@ Same method ([brief](../US_AU_BRIEF.md)). The US medicine search is still runnin
 | [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Being researched. Priced below its cash; the main loan is not approved |
 | Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
 | SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |
+
+**US medicines, biology and devices:** 1,038 companies listed, 680 read, 25 scored. Full tables on the [US health page](us_health.md).
+
+| Company | The big idea | Price | Odds the price needs | My odds | State |
+|---|---|---|---|---|---|
+| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Being researched. Priced near its cash |
+| [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Being researched. Two final trials report in 2027 |
+| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Next in line. Final trial due in the first quarter of 2027 |
+| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Next in line. Profitable, but fully priced |
+| [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
+
+No listed company makes only brain links.

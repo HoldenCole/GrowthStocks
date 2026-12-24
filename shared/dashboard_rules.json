@@ -4,10 +4,13 @@
   "max_cap_usd_m": 20000, "remove_cap_usd_m": 25000,
   "min_bull_growth": 0.15,
   "max_price_age_days": 12,
-  "why": "Joins below $20B of fully diluted value and leaves above $25B, so a name near the line does not flip every day. Growth is five-year yearly revenue growth in my bull case. A company also needs a theme below and a written 'big idea' in its model."
+  "why": "Joins below $20B of fully diluted value and leaves above $25B, so a name near the line does not flip every day. Growth is five-year yearly revenue growth in my bull case, or ten-year for the companies under no_product_yet. A company also needs a theme below and a written 'big idea' in its model."
  },
  "joint_ventures": {
   "SLX": {"row": "x_rev", "share": 0.51, "usd": true, "why": "Silex owns 51% of the company that would run the Paducah plant. That plant's sales are not in Silex's own revenue, so the growth test adds 51% of them, in the case where the plant is built."}
+ },
+ "no_product_yet": {
+  "tickers": ["DTIL"], "why": "These companies sell no product of their own yet and could not start within five years, so growth is measured over ten years in the bull case, from today's partner income. The horizon asked for is five to ten years or more."
  },
  "countries": {
   "allowed": ["US", "Australia", "Japan", "South Korea", "UK", "Ireland", "Germany", "France", "Netherlands", "Belgium", "Luxembourg", "Switzerland", "Austria", "Italy", "Spain", "Portugal", "Greece", "Sweden", "Norway", "Denmark", "Finland", "Iceland", "Poland", "Czechia", "Slovakia", "Slovenia", "Hungary", "Romania", "Bulgaria", "Croatia", "Estonia", "Latvia", "Lithuania", "Cyprus", "Malta"],
@@ -19,7 +22,7 @@
  "themes": {
   "Space": ["RKLB","PL","LUNR","ASTS","FLY","VOYG","464A"],
   "New defence": ["LASR","EOS","LPTH","PRIUA","AIRO"],
-  "Gene editing and biology": ["CRSP","BEAM","NTLA","TWST","CAI","DTIL","ZEAL","504A","304360","OCS","IMTX","XVIVO","PYC","CU6","DXB"],
+  "Gene editing and biology": ["CRSP","BEAM","NTLA","TWST","CAI","DTIL","ZEAL","504A","304360","OCS","IMTX","XVIVO","PYC","CU6","DXB","ALLO","FDMT","RNAC","TMDX"],
   "Brain and body implants": ["ONWD","MOBI"],
   "Quantum": ["QNT","INFQ"],
   "Nuclear and new energy": ["STDN","SLX","FRVO"],
