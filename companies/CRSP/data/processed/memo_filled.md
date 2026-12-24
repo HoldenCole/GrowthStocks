@@ -1,6 +1,6 @@
 # CRISPR Therapeutics (CRSP): real science, but the cash is already being spent
 
-> **Verdict: AVOID at $39.97.** Buy below **$11.96**, or $14.72 if you count my 3% odds of gene editing becoming a normal way to prevent heart disease. Confidence: medium that the stock is overpriced, low on the exact value, because most of it rests on trials that have not started and on costs the company does not disclose. Prices as of 23 December 2026.
+> **Verdict: AVOID at $39.97.** Start buying at **$17 to $22** and buy more at **$13.20 to $16.80**, counting my 3% odds of gene editing becoming a normal way to prevent heart disease. Confidence: medium that the stock is overpriced, low on the exact value, because most of it rests on trials that have not started and on costs the company does not disclose. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -16,6 +16,19 @@ The average of the three five-year returns, weighted by their odds, is -18% a ye
 **How exact is this?** Not very. A reasonable range for the weighted value is $10.19 to $25. The low end uses 50% bear and 10% bull odds. The high end gives Casgevy 50% more patients in every case at no extra fixed cost. Nothing I tested on its own gets near $40.
 
 The value comes from a programme-by-programme model. Each drug's cash flows are multiplied by its chance of getting that far. This is called risk-adjusted net present value, or rNPV. A normal cash flow model does not suit a company with almost no revenue.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | Return a year if I am right |
+|---|---|---|
+| Today | $39.97 | -4% |
+| Start buying | $17 to $22 | 8% at the top, 11% in the middle |
+| Buy more | $13.20 to $16.80 | 18% in the middle |
+
+CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs.
+
 
 ## The case in five points
 
@@ -66,7 +79,7 @@ Suppose a single infusion that edits the liver becomes a normal way to prevent h
 | Worth today | $139 |
 | Chance the current price needs | 20% |
 
-**This is the real bet.** At today's price you need about a 20% chance of it. I give it 3%: a 25% chance that a liver edit proves safe enough for common disease, 30% that CRSP is a leader, and 40% that payers fund it at this scale. That lifts the weighted value from $15.95 to $19.63 and the buy price from $11.96 to $14.72. Even at 10% the value is $28.
+**This is the real bet.** At today's price you need about a 20% chance of it. I give it 3%: a 25% chance that a liver edit proves safe enough for common disease, 30% that CRSP is a leader, and 40% that payers fund it at this scale. That lifts the weighted value from $15.95 to $19.63. Even at 10% the value is $28.
 
 **Lilly is ahead.** Its one-time edit cut LDL by up to about 62% in an early trial, and its mid-stage trial was due to start this year. CRSP starts with CTX310, which lowers triglycerides and LDL, in a much smaller group.
 

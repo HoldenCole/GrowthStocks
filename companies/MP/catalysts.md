@@ -19,7 +19,7 @@
 
 ## What would break the thesis
 
-I would pay up to $14 with all three triggers in hand: notes converted, mine cost under $55 for two quarters, and more than one year of floor money. I am negative on the price, so the thesis breaks if:
+I would start at up to about $22 with all three triggers in hand: notes converted, mine cost under $55 for two quarters, and more than one year of floor money. I am negative on the price, so the thesis breaks if:
 
 1. China's NdPr price holds above $140 for a year **and** output passes 6,000 tonnes. That is my bull case. It would support a price close to today's, not far above it.
 2. Mine cost falls below $50 a kilo within two years. Management's target in the 40s would then be within reach. On its own this adds about $2 to my base value.

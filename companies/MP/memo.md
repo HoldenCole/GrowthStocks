@@ -1,6 +1,6 @@
 # MP Materials (MP): a strategic mine at a price that already assumes the good outcome
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds that MP becomes the West's main magnet maker. I would pay up to $14 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of {{date:d}}. On 24 December the stock was indicated about 6% lower after the US and China extended their truce to 10 July 2027.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that MP becomes the West's main magnet maker. I would start at up to about $22 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of {{date:d}}. On 24 December the stock was indicated about 6% lower after the US and China extended their truce to 10 July 2027.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -14,9 +14,11 @@
 
 **How exact is this?** Not very. A fair range for the base case alone is $4 to $13, and for the weighted value $10 to $17. The low ends assume that costs stop falling. The high ends assume that management reaches its cost and magnet targets. In the base case the cash flow model gives {{V('dcf','Base'):px}}, and that is a thin remainder: ten years of heavy spending, then a larger value after 2036. The year-five exit gives {{V('pvexit','Base'):px}}. The last column of returns is the return on the weighted price. The plain average of the three five-year returns is {{.25*((V('val','Bear')*1.1**3.02/price)**.2-1)+.5*V('irr5','Base')+.25*V('irr5','Bull'):p}}.
 
-{{buy:px}} is just below the lowest close of the last five years, $10.49 in August 2024. MP then had no floor and no magnet sales. So do not expect to see that price without bad news. That is why I add the trigger above. With those three things in hand I would shift ten points from bear to bull and lift the base to $12. That is worth about $18, less a quarter for safety.
+The lowest close of the last five years was $10.49 in August 2024, when MP had no floor and no magnet sales. So do not expect the buy-more range without bad news. That is why I add the trigger above. With those three things in hand I would shift ten points from bear to bull and lift the base to $12. That is worth about $18, or about $21 to $22 counting my odds of the big idea.
 
 The market values MP at about {{mktcap:m}} once every share is counted. Many data sites show about $7B because they miss 58M shares from notes, preferred stock, a warrant and staff awards.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -26,7 +28,7 @@ The market values MP at about {{mktcap:m}} once every share is counted. Many dat
 4. **The new Texas magnet plant (10X) roughly breaks even for shareholders.** The guarantee is $140M of EBITDA a year in 2025 dollars on a plant costing over $1.25B. Finishing it costs {{abs(R('txn','Base','FY27')):px}} a share in my base case and adds {{R('txn','Bull','FY27'):px}} in the bull. Management says its share could beat the guarantee by over $100M a year. I count $35M, because no resale is signed.
 5. **The good case is in the price.** My bull case has Chinese NdPr prices near {{R('np_q','Bull','FY30'):n}} dollars in 2030, {{R('np_t','Bull','FY34'):n}} tonnes a year by 2034, mine cost at management's target and 10X on time. It is worth {{V('val','Bull'):px}}.
 
-![Value per share by scenario against today's price](charts/value.png)
+![Value per share by scenario against today's price](charts/value.png){4.4}
 
 ## Where I differ from the market, and why the market may be right
 
@@ -77,13 +79,13 @@ Suppose robots, drones and electric cars built outside China need non-Chinese ma
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet, and the price already pays for most of it.** Even if it all happens you earn about {{FR('ret'):p}} a year. I give it {{FR('me'):p}}. GM and Apple have signed, the government is owner and buyer, and the chief executive says customers now ask for more than 10X can make. But MP had not shipped a finished magnet by its November report, and at least four rivals want the same role with the same government money. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. Bought there, the same future pays {{FR('px')/FR('buyme'):n}} times your money.
+**This is the real bet, and the price already pays for most of it.** Even if it all happens you earn about {{FR('ret'):p}} a year. I give it {{FR('me'):p}}. GM and Apple have signed, the government is owner and buyer, and the chief executive says customers now ask for more than 10X can make. But MP had not shipped a finished magnet by its November report, and at least four rivals want the same role with the same government money. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. Bought near {{ZV('start'):r}}, the same future pays {{FR('px')/ZV('start'):n}} times your money.
 
 **What would raise my odds by 2029:** a signed robot or drone maker with volumes, a second large plant that customers help pay for, first-plant magnets at a disclosed margin above 25%, and 10X on time.
 
 **What growth alone would need.** At a 30% margin, revenue must grow about {{REV(2)['g']:p}} a year for ten years to earn {{K('wacc'):p}} on the stock. That would be about {{REV(2)['rev']:m}}, some 30 times what Lynas sells today and three quarters of what Freeport, one of the largest copper miners, sells. New plants bring in only about 50 cents of revenue per dollar spent.
 
-![Growth needed to justify today's price at different final margins](charts/reverse.png)
+![Growth needed to justify today's price at different final margins](charts/reverse.png){4.4}
 
 ## The business
 
@@ -116,7 +118,7 @@ Suppose robots, drones and electric cars built outside China need non-Chinese ma
 
 ## Growth, margins and cash
 
-![Revenue by segment in the base case](charts/revenue.png)
+![Revenue by segment in the base case](charts/revenue.png){4.4}
 
 | Base case, US$ | FY25 actual | FY26 | FY27 | FY28 | FY31 | FY36 |
 |---|---|---|---|---|---|---|
@@ -134,7 +136,7 @@ My EBITDA includes floor payments and is after start-up costs, which the company
 - **Volume targets have slipped.** The goal of about 6,000 tonnes a year by the end of 2026 was missed. Guidance for 2027 is 5,000 to 6,000, with the higher rate in the second half. I use {{R('np_t','Base','FY27'):n}}.
 - **Cash looks ample but is spoken for.** MP held $1.34B at 30 September. I have it at {{R('cash','Base','FY28'):m}} by the end of 2028, after borrowing $400M. The company has not given a 2027 capex figure. My {{R('capex','Base','FY27'):m}} is an estimate.
 
-![Free cash flow and net cash by scenario. In the bear case the plants are sold in 2029](charts/cash.png)
+![Free cash flow and net cash by scenario. In the bear case the plants are sold in 2029](charts/cash.png){4.4}
 
 ## Shares and claims
 
@@ -181,7 +183,7 @@ Jefferies says each $10 is worth about $7 a share. I get about {{R('w_hi','Base'
 - **Mid 2027:** Apple magnet production. **10 July:** the US-China truce ends.
 - **30 September 2027:** the law behind the government deal expires unless Congress renews it.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It bounced from $31.63 on 16 December on trade headlines, and those headlines have now reversed. The trend is down. My buy price is far below any support level on the chart.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It bounced from $31.63 on 16 December on trade headlines, and those headlines have now reversed. The trend is down. My buying ranges are far below any support level on the chart.
 
 ## Main risks to owning it
 

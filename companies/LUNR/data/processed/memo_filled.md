@@ -1,6 +1,6 @@
 # Intuitive Machines (LUNR): a fair satellite business carrying an expensive head office and a moon option
 
-> **Verdict: AVOID at $10.11.** Buy below **$2.35**, or $3.03 if you count my 5% odds of a Moon-base boom. With kinder inputs I could stretch to about $4, not further. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 23 December 2026.
+> **Verdict: AVOID at $10.11.** Start buying at **$3.60 to $4.80** and buy more at **$2.70 to $3.60**, counting my 5% odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,9 +11,29 @@
 | Yearly return, 5 years | -52% | -19% | 16% | -10% |
 | Yearly return, 10 years | -34% | -1% | 13% | 1% |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $2.50 to $5, which gives a buy price between about $2 and $4. The bull case is worth a little more than the price, so this stock can work. But you pay today for the good outcome. The -10% a year in the last column is the return on the average price. The average of the three returns is -22%.
+**How exact is this?** Not very. A reasonable range for the weighted value is $2.50 to $5. The bull case is worth a little more than the price, so this stock can work. But you pay today for the good outcome. The -10% a year in the last column is the return on the average price. The average of the three returns is -22%.
 
 The market values the company at about $2.5B once every share is counted. Data sites that show only Class A stock (177M shares) miss 55M Class C shares, held mostly by the founders and chairman. I use 243M, including options, stock units, warrants and preferred.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $10.11 | 2.7x | -8% |
+| Start buying | $3.60 to $4.80 | 1.0x in the middle | 7% at the top, 11% in the middle |
+| Buy more | $2.70 to $3.60 | 0.7x in the middle | 18% in the middle |
+
+| If buyers in FY31 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 0.5x | 0.7x | 1.1x |
+| Base | 0.8x | 1.0x | 1.5x |
+| Bull | 1.7x | 2.3x | 3.4x |
+| Fair value per share | $3.60 | $4.00 | $4.90 |
+
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 2.7x sales in my base case and proportionally more in the bull. I assume 1.0x.
+
 
 ## The case in five points
 
@@ -23,7 +43,7 @@ The market values the company at about $2.5B once every share is counted. Data s
 4. **2027 forecasts need orders that do not exist.** Consensus of $1.15B requires $307M to $400M won and earned inside the year. The last nine months of 2026 should deliver $62M to $115M on the same measure.
 5. **Cash goes out before it comes in.** I expect free cash flow of -$212M in 2027 as the company builds relay satellites and works off customer advances. Cash falls from $477M in September to about $223M at the end of 2027, against $345M of convertible notes due in 2030.
 
-![Value per share by scenario against today's price](charts/value.png){5.0}
+![Value per share by scenario against today's price](charts/value.png){4.4}
 
 ## Where I differ from the market, and why the market may be right
 
@@ -55,7 +75,7 @@ My figures leave out one-off costs. The data provider does not define its EBITDA
 
 If you put bull odds at 40% and bear at 10%, the weighted value rises to $5.30. To justify the price with only base and bull outcomes, bull odds must be 90%.
 
-![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.6}
+![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.4}
 
 **What the price needs.** On cash flows alone, at a 10% operating margin, revenue must grow about 25% a year for ten years, to about $7.8B. The bull case gets there with only $3.2B, because it assumes a 12% margin and buyers who still pay 16x EBITDA in 2031. That growth is rare. About 5% of US companies of this size have grown faster than 20% a year after inflation for ten years. BWX Technologies, a well-run government supplier, grew 8% a year from 2016 to 2025.
 
@@ -72,13 +92,11 @@ Suppose people live on the Moon by 2036. This company lands a fifth of the cargo
 | Worth today | $21 |
 | Chance the current price needs | 39% |
 
-**This is the real bet.** Today's price needs roughly a 39% chance of this. I would give it about 5%. That lifts the weighted value from $3.13 to $4.03 and the buy price from $2.35 to $3.03. Even at 10% the value is $4.94. My three cases leave this outcome out.
+**This is the real bet.** Today's price needs roughly a 39% chance of this. I would give it about 5%. That lifts the weighted value from $3.13 to $4.03. Even at 10% the value is $4.94. My three cases leave this outcome out.
 
 **Why only 5%?** About one company in twenty of this size grows this fast for ten years. The market must also exist: NASA plans about $20B over seven years for its Moon base, or $3B a year. A $20B market needs about seven times that. And the phone network alone is small. PwC expects only $0.3B to $0.4B a year of lunar communication revenue in the late 2030s, so most of the money must come from deliveries, where SpaceX and Blue Origin fly bigger landers.
 
 **What would raise my odds by 2029.** An upright landing in 2027 and a second one after it. A signed relay price, with minutes above NASA's minimum. Two or more deliveries a year for paying customers. A power contract on the surface. A Moon-base budget that Congress has funded, not only planned.
-
-![Growth needed to justify today's price at different final margins](charts/reverse.png){4.4}
 
 ## The business
 
@@ -171,11 +189,11 @@ The bear cash flow value is really below zero; $0.01 is a floor. The base method
 
 Even four upgrades at once leave the base case far below the price. The relay network matters most, and its price is a guess. I use $155 a minute, the price at which my minutes earn 11% on the building cost by 2035. At NASA's minimum of 0.5M minutes it would take about $215. The unnamed programme matters less for value, because it is one contract at a thin margin.
 
-**Sum of the parts.** Simple sales multiples give about $2.85 to $7.22 a share, above my buy price of $2.35. The gap is overhead, which the sum ignores. The group plans to spend about $123M a year more on overhead and research than Lanteris spent on overhead alone. Each $50M a year of that takes about $1.60 off the share value at eight times. A buyer who could remove it would pay more than I would. That is the best argument for the top of my range.
+**Sum of the parts.** Simple sales multiples give about $2.85 to $7.22 a share, against a fair value of $4.03 counting my odds of the big idea. The gap is overhead, which the sum ignores. The group plans to spend about $123M a year more on overhead and research than Lanteris spent on overhead alone. Each $50M a year of that takes about $1.60 off the share value at eight times. A buyer who could remove it would pay more than I would. That is the best argument for the top of my range.
 
 **Peers.** The company trades at 2.7x trailing sales, including Lanteris before the deal. York, the closest listed satellite maker, trades at 1.1x, which would put this company at about $4.50. Redwire trades at 2.7x and Firefly at 8.1x. Lanteris itself changed hands at 1.4x eleven months ago.
 
-![Free cash flow and net cash by scenario](charts/cash.png){4.6}
+![Free cash flow and net cash by scenario](charts/cash.png){4.4}
 
 ## Catalysts and entry
 
@@ -184,7 +202,7 @@ Even four upgrades at once leave the base case far below the price. The relay ne
 - **March or April 2027:** third moon landing attempt, with the first relay satellite on the same rocket. This is the largest single event.
 - **During 2027:** first awards under NASA's new lunar delivery contract, and firm authorisation, or not, for the unnamed programme.
 
-**Chart.** The stock is 45% below its falling 200-day average and slightly below its 50-day average of $10.52. About 27% of the freely traded shares are sold short, so good news can cause sharp rallies. None of the support levels is near my buy price.
+**Chart.** The stock is 45% below its falling 200-day average and slightly below its 50-day average of $10.52. About 27% of the freely traded shares are sold short, so good news can cause sharp rallies. None of the support levels is near my buying ranges.
 
 ## Main risks to owning it
 

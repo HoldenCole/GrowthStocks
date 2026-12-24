@@ -22,4 +22,4 @@ Goal: a model and memo a portfolio manager could stress test line by line and us
 - Text numbers that come from the model must be tokens so a refresh updates them.
 
 ## Hand back (under 350 words)
-Verdict, price, both buy prices (without and with your frontier odds), odds the price needs, value per case, weighted value, IRRs; the three assumptions that matter most; where you differ from consensus; what you could not verify; engine problems; anything you are unsure about.
+Verdict, price, both buying ranges from the BuyZone tab (start buying, buy more), odds the price needs, value per case, weighted value, IRRs; the three assumptions that matter most; where you differ from consensus; what you could not verify; engine problems; anything you are unsure about.

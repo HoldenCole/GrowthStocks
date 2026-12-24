@@ -1,6 +1,6 @@
 # nLIGHT (LASR): a real frontier laser company, priced for orders it does not have yet
 
-> **Verdict: AVOID at $42.95.** Buy below **$14.80**, or $18.06 if you count my 7% odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 65% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
+> **Verdict: AVOID at $42.95.** Start buying at **$21 to $28** and buy more at **$17 to $21**, counting my 7% odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 65% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -12,6 +12,26 @@
 | Yearly return, 10 years | -13% | 2% | 14% | 2% |
 
 The company is worth about $2.7B with share awards counted, and $2.4B after its cash. The weighted return is the return on the weighted price. The average of the three returns is worse, -7% a year over five years.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $42.95 | 7.4x | -1% |
+| Start buying | $21 to $28 | 3.7x in the middle | 8% at the top, 11% in the middle |
+| Buy more | $17 to $21 | 2.6x in the middle | 18% in the middle |
+
+| If buyers in FY31 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 0.8x | 1.0x | 1.5x |
+| Base | 2.7x | 3.7x | 5.5x |
+| Bull | 3.9x | 5.2x | 7.8x |
+| Fair value per share | $22 | $24 | $28 |
+
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 7.5x sales in my base case and proportionally more in the bull. I assume 3.7x.
+
 
 ## The case in five points
 
@@ -60,7 +80,7 @@ Suppose every ship, air base and brigade carries a laser against drones and crui
 | Worth today | $82 |
 | Chance the current price needs | 37% |
 
-**I would give it about 7%.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from $19.73 to $24. At 20% it is $32. Bought near $14.80, the same dream would pay 16 times your money.
+**I would give it about 7%.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from $19.73 to $24. At 20% it is $32. Bought near $24, the same dream would pay 10 times your money.
 
 **What would raise my odds by 2028:** a production order for nLIGHT's HADES laser, purchase money for JLWS in a budget request, or a foreign navy or army choosing nLIGHT by name.
 
@@ -155,7 +175,7 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 | Year-five multiple of 20, or of 12 | +$2.20 or -$2.20 |
 | Follow-on production two years earlier | +$0.70 |
 
-**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $18 to $34 a share, with $24 in the middle. My buy price is below the low end because it keeps a 25% margin of safety. Between the two the stock would be fairly priced, not cheap.
+**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $18 to $34 a share, with $24 in the middle. My start-buying range is $21 to $28, below the middle of that, because the sum ignores the bear case.
 
 ## Catalysts and entry
 
@@ -164,7 +184,7 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 - **19 March 2027:** the stopgap budget ends. Watch the Golden Dome laser line.
 - **First half of 2027:** the delayed $15M ships, or slips a third time.
 
-**Chart.** The stock is 51% below its May high and 22% below its 200-day average. It has bounced from $28.70 in November. I found no news behind the December rise. My buy price is far below any support on the chart.
+**Chart.** The stock is 51% below its May high and 22% below its 200-day average. It has bounced from $28.70 in November. I found no news behind the December rise. My start-buying range is just below the November low.
 
 ## Main risks to owning it
 

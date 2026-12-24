@@ -39,7 +39,11 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Stock comp is a cash-like cost in the DCF (never added back). In exit values and IRR it shows up as share count growth instead. Today's value per share uses fully diluted shares (treasury method, converts if-converted).
 - Interest is on opening balances, so there is no circularity. If cash falls below `min_cash` the model issues equity at the scenario share price path and dilutes: that is how a forced raise shows up.
 - After year 10, growth fades in even steps over `fade` years (default 10) from the final-year rate (capped at 20%) to terminal growth, with reinvestment = growth / return on new capital; then terminal value = NOPAT x (1 - g / RONIC) / (WACC - g). `tvs` = share of value after year 10, `tvs2` = share after the fade.
-- Buy price = lower of (weighted value x (1 - margin of safety)) and the price at which the weighted year-5 price returns 15% a year. Same rule for every company.
+- **Two prices, each a range (BuyZone tab, same rule for every company).** Fair value = weighted value including `my_odds` of the Frontier case. The range comes from year-5 multiples at 0.75x (low) and 1.5x (high) of yours; sales and margins do not move.
+  - *Start buying* (small first position): middle = fair value, with no extra discount, because the discount rate and the bear case already pay for risk. Top = fair value at high multiples, or the price that still returns 7% a year on your own multiples if that is lower. Bottom = fair value at low multiples.
+  - *Buy more*: 25% below.
+  - The first standard (25% below weighted value, or 15% a year if lower) counted safety twice: it needed 17% to 24% a year. The user changed it on 24 December 2026.
+  - A company valued by rNPV has no useful multiple. Give the config `zone_alt=(three column names, lambda m: (low cell, high cell), note)` with the weighted value at a discount rate two points higher and two points lower. CRSP is the example.
 
 ## Judgment rules
 - Discount rates: start at 10% for a profitable, moderate-risk business and go up for earlier stage. With the 10-year Treasury at 5.0%, below 9% needs an argument. Same rate across cases; risk belongs in the scenarios.
@@ -49,10 +53,11 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Every reason column says why, not just what. Sources are URLs or filing + table.
 
 ## Verdict rule (same for every company)
-- **Buy now**: price at or below the buy price in the model.
-- **Buy below $X**: a business worth owning, price within about 50% above X, and nothing important unresolved.
-- **Watch**: worth following, but either the price is far above X or a dated event must resolve first. Name the event or price.
-- **Avoid**: weighted expected return is negative or the odds of a large loss are not paid for. A good company can be an Avoid at the wrong price: say so.
+- **Buy more**: price in or below the buy-more range, and the facts in the memo still hold.
+- **Start buying**: price inside the start-buying range, and the facts still hold.
+- **Watch**: price up to about 25% above the top of the start-buying range, so a normal fall for these stocks reaches it, or a dated event that could move the range up to the price. Name it.
+- **Avoid**: further away than that. A good company can be an Avoid at the wrong price: say so.
+Never move an input to reach a verdict.
 Confidence (low / medium / high) describes how much of the value rests on hard evidence, not how strongly you feel.
 
 ## Lessons already learned
@@ -65,8 +70,8 @@ Confidence (low / medium / high) describes how much of the value rests on hard e
 ## Files you write for each company (RKLB is the example for all of them)
 - `model.py` (config), `memo.md` (memo source), `technicals_note.md` (3 short paragraphs), `catalysts.md` (dated table + what breaks the thesis), `scorecard.json` (size, confidence, four 1-5 ranks with reasons), `review.md` (skeptic objections and what was done about each).
 - `python shared/scripts/build.py T` makes everything else: model.xlsx, results.json, charts, technicals.md, writeup.docx. Never hand-edit generated files.
-- Memo numbers that come from the model are tokens: `{{V('val','Base'):px}}`, `{{R('rev','Base','FY30'):m}}`, `{{K('wacc'):p1}}`, `{{HA('Total revenue','2025-12-31'):m}}`, `{{C('EV / sales','peer'):x}}`, `{{REV(2)['g']:p}}`, `{{price:px2}}`, `{{buy:px}}`. Formats are listed at the top of `memo.py`. The build prints an error for a bad token. Look at `data/processed/memo_filled.md` afterwards.
-- Memo: 5 to 8 pages, plain words, short sentences, no em-dashes, no jargon that is not explained. Lead with verdict, price, buy price, scenario table. Follow the section order of RKLB's memo.md.
+- Memo numbers that come from the model are tokens: `{{V('val','Base'):px}}`, `{{R('rev','Base','FY30'):m}}`, `{{K('wacc'):p1}}`, `{{HA('Total revenue','2025-12-31'):m}}`, `{{C('EV / sales','peer'):x}}`, `{{REV(2)['g']:p}}`, `{{price:px2}}`, `{{ZN('start')}}` and `{{ZN('more')}}` (ranges as text), `{{ZV('start',1):px}}` (0 from, 1 middle, 2 to). Put `{{BUYZONE}}` alone on a line just before the second section: it writes the whole "When to buy" section. Formats are listed at the top of `memo.py`. The build prints an error for a bad token. Look at `data/processed/memo_filled.md` afterwards.
+- Memo: 5 to 8 pages, plain words, short sentences, no em-dashes, no jargon that is not explained. Lead with verdict, price, both buying ranges, scenario table. Follow the section order of RKLB's memo.md.
 
 ## Working rules
 - Do not edit anything in `shared/`. If the engine lacks something or looks wrong, use driver rows or an extra tab, and report the problem.

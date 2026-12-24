@@ -6,9 +6,9 @@
  "mktcap": 1981.05882654,
  "ev": 1743.28132654,
  "ttm": 253.17,
- "verdict": "Avoid at this price",
+ "verdict": "Watch",
  "checks_pass": true,
- "checks_n": 165,
+ "checks_n": 167,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -160,11 +160,7 @@
    "Base": null,
    "Bull": null,
    "W": -0.046934636607377
-  },
-  "b1": 3.17695362587608,
-  "b2": 4.49159883556107,
-  "buy": 3.17695362587608,
-  "buyup": -0.577532762516478
+  }
  },
  "rows": {
   "Bear": {
@@ -9285,11 +9281,150 @@
   "odds": 0.170389197932629,
   "me": 0.05,
   "vme": 5.19963242545542,
-  "buyme": 3.89972431909156,
   "v5": 5.19963242545542,
   "v10": 6.16332668307606,
   "v20": 8.09071519831734,
   "v30": 10.0181037135586
  },
- "frontier_title": "lasers become standard kit"
+ "frontier_title": "lasers become standard kit",
+ "zone": {
+  "f": [
+   0.75,
+   1,
+   1.5,
+   "Set on Inputs, same for every company"
+  ],
+  "sBear": [
+   0.525,
+   0.7,
+   1.05,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBase": [
+   1.60981239758037,
+   2.14641653010716,
+   3.21962479516074,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBull": [
+   2.29128673338948,
+   3.05504897785264,
+   4.58257346677895,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "ebBase": [
+   10.5,
+   14,
+   21,
+   "Zero means no EBITDA that year"
+  ],
+  "pBear": [
+   0.660900481382938,
+   0.813710335383897,
+   1.11933004338582,
+   null
+  ],
+  "pBase": [
+   6.33729923830209,
+   8.08077481889412,
+   11.5677259800782,
+   null
+  ],
+  "pBull": [
+   17.406556904366,
+   22.4304042418654,
+   32.4780989168643,
+   null
+  ],
+  "vBear": [
+   0.388543247616056,
+   0.418411706552115,
+   0.478148624424233,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBase": [
+   3.2809757209282,
+   3.79731288887945,
+   4.82998722478197,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBull": [
+   8.91082447950683,
+   10.3986566782137,
+   13.3743210756273,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "w": [
+   3.65181270582185,
+   4.23593816783478,
+   5.40418909186063,
+   "The middle column ties to Valuation"
+  ],
+  "fv": [
+   4.64471323654314,
+   5.19963242545542,
+   6.30947080327998,
+   "My odds and the big idea's value are on Frontier"
+  ],
+  "start": [
+   4.64471323654314,
+   5.19963242545542,
+   6.2469589037284,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+  ],
+  "more": [
+   3.48353492740735,
+   3.89972431909156,
+   4.64471323654314,
+   "Add. Below this range, check first whether something broke"
+  ],
+  "signal": [
+   "Too dear",
+   null,
+   null,
+   null
+  ],
+  "gap": [
+   -0.169287379823351,
+   null,
+   null,
+   null
+  ],
+  "today": [
+   7.52,
+   6.88581319484931,
+   0.0310362607348098,
+   0.0717117633981428
+  ],
+  "at_hi": [
+   6.2469589037284,
+   5.56113705620382,
+   0.0700000000000001,
+   0.112212664585384
+  ],
+  "at_mid": [
+   5.19963242545542,
+   4.47133060831846,
+   0.11,
+   0.153790708121286
+  ],
+  "at_more": [
+   3.89972431909156,
+   3.11869772319386,
+   0.175738463564182,
+   0.222122625622657
+  ],
+  "need": [
+   1.38667978875867,
+   null,
+   null,
+   "Weighted year-5 price, big idea left out"
+  ],
+  "needs": [
+   2.97639242055711,
+   null,
+   null,
+   null
+  ]
+ }
 }

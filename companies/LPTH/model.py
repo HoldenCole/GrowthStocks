@@ -130,7 +130,7 @@ def programmes(m, ws):
     ws.column_dimensions['F'].width = 24
 
 def sotp(m, ws):
-    m.title('SumOfParts', 'Simple sum of the parts', 'FY27 base-case revenue by product group at sales multiples, plus net cash. Cross-check on the buy price: no weight in the value.')
+    m.title('SumOfParts', 'Simple sum of the parts', 'FY27 base-case revenue by product group at sales multiples, plus net cash. Cross-check on the buying ranges: no weight in the value.')
     m.head(ws, 4, ['Product group', 'FY27 base revenue', 'EV / sales low', 'Middle', 'High', 'Value low', 'Value middle', 'Value high', 'Why']); r = 4
     for lab, k, a, b, c, why in [('Assemblies, cameras and modules', 'rev_am', 2.5, 4, 6, 'Leonardo DRS 2.6x, Kratos 3.1x, Mercury 5.6x, nLIGHT 6.8x'), ('Infrared components', 'rev_ir', 1.5, 2.5, 4, 'IPG Photonics 1.7x; own glass deserves more, Syntec Optics 9.2x looks speculative'), ('Visible components', 'rev_vis', .6, 1, 1.5, 'Mature. The China unit sold for 1.0x its outside revenue, paid over five years'), ('Engineering services', 'rev_es', .5, 1, 1.5, 'Contract engineering')]:
         r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 2, '='+m.ref('Base', k, 'fy', 0), 'm')
@@ -250,7 +250,7 @@ def config():
         case_story={'Bear': 'The large camera customer gives most new work to a second supplier. The rest of its backlog ships late, into FY29. Drone and tower orders do not repeat. Lockheed loses NGSRI. Germanium gets cheap again. Revenue falls by about a quarter in FY29, inventory is written down and costs are cut a year late.',
             'Base': 'Backlog ships late but ships. The camera customer keeps ordering about 35 a year, the recent pace. Drone lens volume grows several-fold at a low price. NGSRI is counted at a 40% chance. Revenue passes 200 by FY32 and reaches the company target of 300 in FY37, about six years late.',
             'Bull': 'The backlog ships on time. Counter-drone cameras and lenses go into volume, tower orders repeat, Lockheed wins a large NGSRI share and the germanium rule bites. Revenue reaches the company target of 300 a year in FY31, on time.'},
-        val_note='Half ten-year cash flow model, half year-5 exit value, in every case. Stock comp is a real cost. The company has almost no debt, so value turns on revenue growth and on how much margin survives volume pricing.', verdict='Avoid at this price', extra_tabs={'SumOfParts': sotp, 'Programmes': programmes, 'Stress': stress},
+        val_note='Half ten-year cash flow model, half year-5 exit value, in every case. Stock comp is a real cost. The company has almost no debt, so value turns on revenue growth and on how much margin survives volume pricing.', verdict='Watch', extra_tabs={'SumOfParts': sotp, 'Programmes': programmes, 'Stress': stress},
         frontier=dict(title='the eyes of every machine', story='Drones, robots, vehicles and border towers all need to see heat, and buyers want it made without Chinese germanium. LightPath becomes the main independent Western supplier, from glass to finished camera. In ten years it is as big as FLIR Systems was when Teledyne bought it.',
             rev=1924, rev_why='FLIR Systems revenue in 2020, its last full year on its own (10-K, XBRL). Also about 12% of the 15.7bn thermal camera market forecast for 2034 that LightPath cites (Precedence Research). LightPath had 77 in the last 12 months',
             margin=.20, margin_why='Judgment. FLIR earned 16.5% in 2020 and 17.9% in 2018. A supplier with its own glass and higher volume could do a little better. Bull case is about 19%',

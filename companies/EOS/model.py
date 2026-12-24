@@ -157,7 +157,7 @@ def sotp(m, ws):
 
 def whatif(m, ws):
     m.title('WhatIf', 'How the answer changes after the Kuwait licence date, and two other ways to read the price', 'A$ per share. Uses the live value of each case with other odds.')
-    m.head(ws, 4, ['Situation', 'Bear', 'Base', 'Bull', 'Weighted value', 'Buy price at 25% margin of safety', 'Against price', 'Why'])
+    m.head(ws, 4, ['Situation', 'Bear', 'Base', 'Bull', 'Weighted value', 'Buy-more price without the big idea', 'Against price', 'Why'])
     m.WI = []
     for i, (lab, o, why) in enumerate([('Today', None, 'Odds used in the model'), ('Licences arrive by about 9 April 2027', (.12, .58, .30), 'Removes the most likely cause of failure. Delivery, warranty and damages risk remain'), ('Licences refused, or contract taken back', (.75, .25, 0), 'The bond is at risk and follow-on orders in the Gulf are doubtful')]):
         r = 5+i; m.put(ws, r, 1, lab)
@@ -290,7 +290,7 @@ def config():
         case_story={'Bear': f'Kuwait export licences come late or not at all. In 2028 the customer takes the work back, calls the A${BOND:.0f}m bond and claims damages. Other Gulf buyers wait. EOS cuts almost a third of its overhead and has to sell shares at a low price to repay its lender in February 2028.',
             'Base': 'Kuwait goes ahead about a year slower than the company expects and at a thin margin. Weapon stations grow steadily. The Dutch laser is delivered and leads to about two systems a year. Overhead grows about half as fast as sales outside Kuwait until 2031.',
             'Bull': 'Kuwait is delivered on time and neighbours buy the same system. EOS wins a share of the German vehicle programme, and lasers reach serial production in Singapore.'},
-        val_note='DCF and year-5 exit weighted equally (bear: about one third each for DCF, year-5 exit and break-up value). Most value rests on contracts not yet signed.', verdict='Avoid at this price', custom_note='Break-up value at end FY28, discounted to today (used in Bear only)', custom_value=breakup, extra_tabs={'OrderBook': orderbook, 'Covenant': covenant, 'SumOfParts': sotp, 'WhatIf': whatif, 'Hist8': hist8},
+        val_note='DCF and year-5 exit weighted equally (bear: about one third each for DCF, year-5 exit and break-up value). Most value rests on contracts not yet signed.', verdict='Watch', custom_note='Break-up value at end FY28, discounted to today (used in Bear only)', custom_value=breakup, extra_tabs={'OrderBook': orderbook, 'Covenant': covenant, 'SumOfParts': sotp, 'WhatIf': whatif, 'Hist8': hist8},
         inputs_note='Periods are half-years. History shows continuing operations; 2H23 still includes EM Solutions because the company never split that half. R&D is not disclosed as a line and sits inside overhead. Cost of revenue is materials only, which is why gross margin looks high against peers.',
         comps_note='Enterprise value and trailing results as published by StockAnalysis. EOS gross margin is margin on materials only, so compare EBITDA and sales multiples, not gross margin.',
         frontier=dict(title='lasers become standard kit', story='Every air base, port and brigade needs a laser against drones, as they once needed radar. EOS becomes one of three or four suppliers in the world and sells its guns and MARSS software around each laser.',

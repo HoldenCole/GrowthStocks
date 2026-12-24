@@ -2,7 +2,7 @@
 
 > **YARDSTICK, not a frontier idea.** BWXT is a mature company with a 70-year record of building reactors. Its market value is about {{mktcap:m}}, above the small and mid cap range you asked for. I model it only so the young, fast-growing names have something solid to be measured against.
 
-> **Verdict: WATCH at {{price:px2}}.** Buy below **{{buy:px}}**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Returns include dividends. The last column is the return on the weighted price. 
 
 **How exact is this?** A fair range for the weighted value is $95 to $130. The base case cash flow model gives {{V('dcf','Base'):px}}. The year-five exit value gives {{V('pvexit','Base'):px}}. The exit is higher because big defence companies trade at multiples that my cash flows do not support at a {{K('wacc'):p1}} return. A third check, adding up today's businesses at peer multiples, gives $74, $98 or $119 a share. None of these reaches {{price:px}}.
 
+{{BUYZONE}}
+
 ## The case in five points
 
 1. **Nobody else can do the core job.** Management says BWXT is the only supplier of reactors and fuel for US submarines and aircraft carriers, with 425 delivered. Backlog is $8.6B.
@@ -27,7 +29,7 @@ Returns include dividends. The last column is the return on the weighted price. 
 
 ![Value per share by scenario against today's price](charts/value.png)
 
-**Why the buy price is {{buy:px}}.** Every company in this project gets the same 25% margin of safety. For a business this steady that is strict: at {{buy:px}} the weighted return would be about {{((V('p5','W')+5.9)/buy)**0.2-1:p}} a year. If 15% a year is enough for you, the price is about {{V('b2'):px}}. Both are below the November low close of $108.54.
+**Why the range stops at {{ZV('start',2):r}}.** High multiples alone would stretch it to {{ZV('fv',2):px}}, about today's price. But on my own multiples today's price returns only {{ZV('today',2):p}} a year, less than a ten-year Treasury at 5%. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
 
 ## Where I differ from the market, and why the market may be right
 
@@ -159,7 +161,7 @@ I weight a ten-year cash flow model equally with a year-five exit value.
 
 **It is three years on and the stock is down 60%. What happened?** Congress bought one Virginia submarine instead of two for two years running. A safety finding stopped a fuel plant, and one-off costs reached {{R('c_one','Bear','FY28'):m}} in 2028. Ontario paused its next three small reactors after the first ran far over budget. Free cash flow fell to {{R('fcf','Bear','FY28'):m}} from {{R('fcf','Bear','FY26'):m}} in 2026. The company still earned {{R('ni','Bear','FY29'):m}} in 2029, but the shares had gone from 30 to about {{0.4*price/R('eps','Bear','FY29'):n}} times earnings.
 
-**What would make me change my mind (up).** Signed orders for at least two more small reactors or one AP1000 set with a dollar value. Or a naval pricing agreement that holds government margin above 22%. Or a price near {{buy:px}}.
+**What would make me change my mind (up).** Signed orders for at least two more small reactors or one AP1000 set with a dollar value. Or a naval pricing agreement that holds government margin above 22%. Or a price in my start-buying range.
 
 **What I would sell on, if I owned it.** Orders below revenue for four quarters in a row. Government margin below 19%. A fuel plant stopped for more than three months. A budget with one Virginia submarine a year. A purchase above $1B while organic growth slows.
 

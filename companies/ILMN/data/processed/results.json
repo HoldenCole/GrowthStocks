@@ -8,7 +8,7 @@
  "ttm": 4575,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 113,
+ "checks_n": 115,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -160,11 +160,7 @@
    "Base": null,
    "Bull": null,
    "W": -0.0147016223940642
-  },
-  "b1": 102.636021058754,
-  "b2": 125.395523546567,
-  "buy": 102.636021058754,
-  "buyup": -0.557431671515872
+  }
  },
  "rows": {
   "Bear": {
@@ -12436,5 +12432,145 @@
    "peer": 0.085,
    "self": null
   }
+ },
+ "zone": {
+  "f": [
+   0.75,
+   1,
+   1.5,
+   "Set on Inputs, same for every company"
+  ],
+  "sBear": [
+   1.76459336619035,
+   2.35279115492046,
+   3.5291867323807,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBase": [
+   4.44485372676975,
+   5.92647163569299,
+   8.88970745353949,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBull": [
+   5.91858520514629,
+   7.89144694019505,
+   11.8371704102926,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "ebBase": [
+   11.625,
+   15.5,
+   23.25,
+   "Zero means no EBITDA that year"
+  ],
+  "pBear": [
+   56.451972467094,
+   71.193843805216,
+   100.67758648146,
+   null
+  ],
+  "pBase": [
+   212.164457670047,
+   280.165618188515,
+   416.167939225453,
+   null
+  ],
+  "pBull": [
+   345.867739621686,
+   457.616419294464,
+   681.113778640018,
+   null
+  ],
+  "vBear": [
+   35.6113580597079,
+   40.1788828254951,
+   49.3139323570696,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBase": [
+   130.460791706499,
+   151.529825457132,
+   193.667892958397,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBull": [
+   210.523774239616,
+   245.147252510622,
+   314.394209052634,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "w": [
+   118.018558119085,
+   136.848028078339,
+   174.506967996846,
+   "The middle column ties to Valuation"
+  ],
+  "fv": [
+   118.018558119085,
+   136.848028078339,
+   174.506967996846,
+   "No big-idea case for this company"
+  ],
+  "start": [
+   117.854004709571,
+   136.848028078339,
+   157.138672946094,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+  ],
+  "more": [
+   88.5139185893138,
+   102.636021058754,
+   117.854004709571,
+   "Add. Below this range, check first whether something broke"
+  ],
+  "signal": [
+   "Too dear",
+   null,
+   null,
+   null
+  ],
+  "gap": [
+   -0.322415277710775,
+   null,
+   null,
+   null
+  ],
+  "today": [
+   231.91,
+   7.97210153879781,
+   -0.0101337916486683,
+   0.0391813514827548
+  ],
+  "at_hi": [
+   157.138672946094,
+   5.43820889544125,
+   0.0699999999999998,
+   0.123307409330104
+  ],
+  "at_mid": [
+   136.848028078339,
+   4.7505881484897,
+   0.1,
+   0.154802009591696
+  ],
+  "at_more": [
+   102.636021058754,
+   3.59119247748749,
+   0.165146225153693,
+   0.223193820250604
+  ],
+  "need": [
+   1.4989282297599,
+   null,
+   null,
+   "Weighted year-5 price, big idea left out"
+  ],
+  "needs": [
+   8.88335563761159,
+   null,
+   null,
+   null
+  ]
  }
 }

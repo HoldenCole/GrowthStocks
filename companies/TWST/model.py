@@ -138,7 +138,7 @@ def sotp_tab(m, ws):
     for j in range(3): m.put(ws, r, 6+j, f"={L(6+j)}{r-1}/{m.named['sh_fd']}", 'px', bold=True)
     r += 1; m.put(ws, r, 1, 'Against price')
     for j in range(3): m.put(ws, r, 6+j, f"={L(6+j)}{r-1}/{m.G['price']}-1", 'p')
-    m.put(ws, r+2, 1, 'The buy price sits near the low column. That is by design: it needs a 25% margin of safety, and these multiples are from a market that already pays up for AI exposure.', italic=True)
+    m.put(ws, r+2, 1, 'The buying ranges on the BuyZone tab sit in or below the low and middle columns. These multiples are from a market that already pays up for AI exposure.', italic=True)
     ws.column_dimensions['A'].width = 48
     for c in 'BCDEFGH': ws.column_dimensions[c].width = 15
     ws.column_dimensions['I'].width = 90

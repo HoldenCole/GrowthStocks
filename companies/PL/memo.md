@@ -1,6 +1,6 @@
 # Planet Labs (PL): real demand, a hardware-heavy future, and a price ahead of both
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or **{{FR('buyme'):px}}** if you count my {{FR('me'):p}} odds of the big future described below. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what it earns on sovereign contracts, and in the base case all of the cash flow value comes after year 10. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of the big future described below. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what it earns on sovereign contracts, and in the base case all of the cash flow value comes after year 10. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -16,6 +16,8 @@
 Counting every share, Planet is worth {{mktcap:m}} in the market. Take off net cash and buyers pay {{ev:m}}, or {{ev/ttm:x}} the last twelve months of revenue.
 
 Planet's fiscal year ends on 31 January. FY27 means the year to January 2027.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -55,7 +57,7 @@ Suppose artificial intelligence turns a daily picture of the planet into answers
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet.** Today's price needs roughly a {{FR('odds'):p}} chance of this future. I would give it about {{FR('me'):p}}. A Credit Suisse study of large listed companies from 1950 to 2015 is my starting point. Among companies of Planet's size (under $325M of sales in 2015 dollars), 12% grew faster than 25% a year after inflation for ten years, and 8% grew faster than 30%. This case needs about 28%, and a margin Planet has never come near. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}}, and at 20% it is {{FR('v20'):px}}. Bought near {{buy:px}}, the same dream would pay {{(FR('px')/buy):n}} times your money.
+**This is the real bet.** Today's price needs roughly a {{FR('odds'):p}} chance of this future. I would give it about {{FR('me'):p}}. A Credit Suisse study of large listed companies from 1950 to 2015 is my starting point. Among companies of Planet's size (under $325M of sales in 2015 dollars), 12% grew faster than 25% a year after inflation for ten years, and 8% grew faster than 30%. This case needs about 28%, and a margin Planet has never come near. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}}, and at 20% it is {{FR('v20'):px}}. Bought near {{ZV('start'):r}}, the same dream would pay {{(FR('px')/ZV('start')):n}} times your money.
 
 **The science is real and early.** In September Planet launched the first test satellite for Google's Project Suncatcher, which aims to put computing in orbit. It ran a first basic test of Google's AI chips in space. Separately, a Pelican ran an outside company's AI model in orbit and had the answer on the ground in under eight minutes. Planet opened its AI app to everyone in November. The company discloses no revenue from any of this. Google's $9.7M in nine months is booked as lower research cost. I leave computing in orbit out of the table because I found no published market size or price.
 
@@ -139,7 +141,7 @@ In the bear case the cash flow model says the shares are worth nothing, so I use
 
 **Peers.** The median space and defence peer trades at {{C('EV / sales','peer'):x}} sales. Planet trades at {{C('EV / sales'):x}}. The closest peers are BlackSky at 5.6 and Spire at 3.6. At {{C('EV / sales','peer'):x}} Planet would be worth about {{(C('EV / sales','peer')*ttm+HQ('Cash, restricted cash and marketable securities','2026-10-31')-460)/367.1:px}} a share.
 
-**Why my buy price is below the middle sum of the parts.** The sum of the parts ignores central costs and gives no weight to the bear case. My buy price also asks for a 25% margin of safety.
+**Why my fair value is below the middle sum of the parts.** The sum of the parts ignores central costs and gives no weight to the bear case.
 
 ## Catalysts and entry
 

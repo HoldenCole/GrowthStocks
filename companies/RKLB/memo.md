@@ -1,6 +1,6 @@
 # Rocket Lab (RKLB): a very good company at a price that needs perfection
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about {{V('tvs','Base'):p}} of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about {{V('tvs','Base'):p}} of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@
 **How exact is this?** Not very. A reasonable range for the weighted value is $12 to $20. My cash flow model gives {{V('dcf','Base'):px}} for the base case and the year-five exit method gives {{V('pvexit','Base'):px}}. Priced at today's peer multiples, the businesses that already have revenue are worth about $14 a share at the low end and $22 in the middle, with nothing for Neutron. No version gets near {{price:px}}.
 
 The market values the company at about {{mktcap:m}} once every share is counted, not the smaller figure many data sites show. They miss the chief executive's preferred shares and the shares issued for Iridium on 17 December. That also puts it well above the small and mid cap size you asked for.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -52,7 +54,7 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. Even at 10% it is {{FR('v10'):px}}. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near {{buy:px}} would pay {{(FR('px')/buy):n}} times your money.
+**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. Even at 10% it is {{FR('v10'):px}}. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near {{ZV('start'):r}} would pay {{(FR('px')/ZV('start')):n}} times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
@@ -125,7 +127,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **March 2027:** Iridium's government airtime contract ($110.5M a year) reaches the end of its extension with no signed successor.
 - **2027:** Neutron's first flight; 18 military satellites due to launch.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. That is a downtrend with a rally in it. The chart gives no reason to hurry, and my buy price is far below any support level on it.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. That is a downtrend with a rally in it. The chart gives no reason to hurry, and my buying ranges are far below any support level on it.
 
 ## Main risks to owning it
 

@@ -59,7 +59,7 @@ class Model:
         m.nn = {0: m.stub, 1: m.ppy, 2: m.ppy}
         m.sheets = {}; m.I = {}; m.G = {}; m.S = {}; m.QI = {}; m.H = {}; m.R = {}; m.named = {}; m.checks = []
         for n in ['Summary', 'Inputs', 'Shares', 'Hist_A', 'Hist_Q', 'Bear', 'Base', 'Bull', 'IS', 'BS', 'CF', 'Valuation', 'Sensitivity', 'ReverseDCF',
-                  *(['Frontier'] if cfg.get('frontier') else []), 'Comps', *cfg.get('extra_tabs', {}), 'Metrics', 'Guidance', 'Checks', 'Sources']:
+                  *(['Frontier'] if cfg.get('frontier') else []), 'BuyZone', 'Comps', *cfg.get('extra_tabs', {}), 'Metrics', 'Guidance', 'Checks', 'Sources']:
             ws = m.wb.create_sheet(n); m.sheets[n] = ws; ws.sheet_view.showGridLines = False
 
     # ---------- cell helpers
@@ -97,9 +97,11 @@ class Model:
                 ('price', 'Share price', c['cur'], c['price'], 'px', 'Last close', c['price_src']),
                 ('valdate', 'Valuation date', 'date', dt.date.fromisoformat(c['price_date']), 'd', 'Date of the share price', c['price_src']),
                 ('ppy', 'Reporting periods per year', '#', m.ppy, 'i', 'Quarterly = 4, half-yearly = 2', 'Filing calendar'),
-                ('mos', 'Margin of safety required on weighted value', '%', c.get('mos', .25), 'p', 'Wide range of outcomes; 25% is the project-wide rule', 'Judgment'),
-                ('fade', 'Years for growth to fade from the final-year rate to terminal growth', '#', c.get('fade', 10), 'i', 'Growth companies do not stop growing in year 11. Growth falls in even steps over this period; new growth must still be paid for', 'Judgment'),
-                ('hurdle', 'Required 5-year return on expected value', '%', c.get('hurdle', .15), 'p', 'Project-wide hurdle: roughly 10-year Treasury plus 10 points', 'Judgment; UST 5.03% on 2026-12-23')] + list(c.get('globals', []))
+                ('mos', 'Extra discount for the buy-more price', '%', c.get('mos', .25), 'p', 'Start buying at fair value, because the discount rate and the bear case already pay for risk. Buy more 25% lower. Project-wide rule', 'Judgment'),
+                ('zl', 'Buy zone: low year-5 multiples, against mine', 'x', .75, 'n2', 'Buyers pay a quarter less than I assume. Project-wide rule', 'Judgment'),
+                ('zh', 'Buy zone: high year-5 multiples, against mine', 'x', 1.5, 'n2', 'Lifts my base exits to about what the market pays today for companies growing at that speed. Project-wide rule', 'Judgment; peer multiples on Comps'),
+                ('zr', 'Buy zone: lowest yearly return I accept at the top of the start range, on my own multiples', '%', .07, 'p', 'About 2 points over the 5.0% ten-year Treasury. Stops the range from reaching prices that only work if buyers pay high multiples. Project-wide rule', 'Judgment; UST 5.03% on 2026-12-23'),
+                ('fade', 'Years for growth to fade from the final-year rate to terminal growth', '#', c.get('fade', 10), 'i', 'Growth companies do not stop growing in year 11. Growth falls in even steps over this period; new growth must still be paid for', 'Judgment')] + list(c.get('globals', []))
         for k, lab, u, v, f, why, src in glob:
             r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 2, k); m.put(ws, r, 3, u); m.put(ws, r, 5, v, f, BLUE, fill=KEYF if k in ('selector', 'price') else None)
             m.put(ws, r, 8, why); m.put(ws, r, 9, src); m.G[k] = f'Inputs!$E${r}'
@@ -580,17 +582,13 @@ class Model:
                 n = k[3:]; m.put(ws, r, 5, f"=((E{V['p'+n]}+{m.val('Base','y'+n)}*({'+'.join(L(2+i)+str(V['prob'])+'*'+n_+'!$D$'+str(m.sr['div_ps']) for i,n_ in enumerate(CASES))}))/{m.G['price']})^(1/{m.val('Base','y'+n)})-1", f, bold=True)
         r += 1; m.put(ws, r, 1, 'Simple average of scenario 5-year IRRs, probability-weighted'); m.put(ws, r, 5, f"=SUMPRODUCT($B${V['prob']}:$D${V['prob']},B{V['irr5']}:D{V['irr5']})", 'p'); V['irr5avg'] = r
         r += 1; m.put(ws, r, 1, 'The weighted IRR above is the return on the probability-weighted future price. It is higher than the average of the IRRs because one big winner lifts the mean.', italic=True)
-        r += 2; m.sec(ws, r, 'Buy price', 6)
-        r += 1; m.put(ws, r, 1, 'Weighted value less margin of safety'); m.put(ws, r, 2, f"=E{V['val']}*(1-{m.G['mos']})", 'px'); V['b1'] = r
-        r += 1; m.put(ws, r, 1, 'Price at which the expected 5-year return meets the hurdle'); m.put(ws, r, 2, f"=(E{V['p5']}+{m.val('Base','y5')}*({'+'.join(L(2+i)+str(V['prob'])+'*'+n_+'!$D$'+str(m.sr['div_ps']) for i,n_ in enumerate(CASES))}))/(1+{m.G['hurdle']})^{m.val('Base','y5')}", 'px'); V['b2'] = r
-        r += 1; m.put(ws, r, 1, 'BUY BELOW (lower of the two)', bold=True); m.put(ws, r, 2, f'=MIN(B{r-2},B{r-1})', 'px', bold=True); V['buy'] = r
-        r += 1; m.put(ws, r, 1, 'Buy price vs current price'); m.put(ws, r, 2, f"=B{r-1}/{m.G['price']}-1", 'p'); V['buyup'] = r
+        r += 2; m.put(ws, r, 1, 'When to buy: see the BuyZone tab.', bold=True)
         r += 1; m.put(ws, r, 1, 'Bear case loss from current price'); m.put(ws, r, 2, f"=B{V['UP']}", 'p')
-        r += 2; m.sec(ws, r, 'How sensitive is the answer to the probabilities?', 6); r += 1; m.head(ws, r, ['Bear probability', 'Bull probability', 'Base probability', 'Weighted value', 'vs price', 'Buy-below signal'])
+        r += 2; m.sec(ws, r, 'How sensitive is the answer to the probabilities?', 6); r += 1; m.head(ws, r, ['Bear probability', 'Bull probability', 'Base probability', 'Weighted value', 'vs price', 'Signal, big idea left out'])
         for bp in (.2, .3, .4, .5, .6):
             for up in (.1, .2, .3):
                 if bp+up > .95: continue
-                r += 1; m.put(ws, r, 1, bp, 'p', BLUE); m.put(ws, r, 2, up, 'p', BLUE); m.put(ws, r, 3, f'=1-A{r}-B{r}', 'p'); m.put(ws, r, 4, f"=A{r}*$B${V['val']}+C{r}*$C${V['val']}+B{r}*$D${V['val']}", 'px'); m.put(ws, r, 5, f"=D{r}/{m.G['price']}-1", 'p'); m.put(ws, r, 6, f"=IF(D{r}*(1-{m.G['mos']})>={m.G['price']},\"Buy\",\"Too dear\")")
+                r += 1; m.put(ws, r, 1, bp, 'p', BLUE); m.put(ws, r, 2, up, 'p', BLUE); m.put(ws, r, 3, f'=1-A{r}-B{r}', 'p'); m.put(ws, r, 4, f"=A{r}*$B${V['val']}+C{r}*$C${V['val']}+B{r}*$D${V['val']}", 'px'); m.put(ws, r, 5, f"=D{r}/{m.G['price']}-1", 'p'); m.put(ws, r, 6, f"=IF(D{r}*(1-{m.G['mos']})>={m.G['price']},\"Buy more\",IF(D{r}>={m.G['price']},\"Start buying\",\"Too dear\"))")
         ws.column_dimensions['A'].width = 62
         for x in 'BCDEF': ws.column_dimensions[x].width = 17
         m.V = V; m.checks += [('Probabilities sum to 100%', f"=ABS(Valuation!E{V['prob']}-1)<0.0001"), ('Method weights sum to 100% in each case', f"=ABS(SUM(Valuation!B{V['s:w_dcf']}:D{V['s:w_cust']})-3)<0.0001")]
@@ -700,11 +698,47 @@ class Model:
         line('w', 'My weighted value (bear, base, bull)', '='+W, 'px'); line('odds', 'Chance of this outcome the price needs', f"=IF({W}>={pr},0,IF({b('pv')}<={pr},1,({pr}-{W})/({b('pv')}-{W})))", 'p', 'The rest of the odds are spread over my three cases as weighted. 100% means that even this outcome does not justify the price', bold=True)
         if 'my_odds' in f:
             line('me', 'My odds of it', f['my_odds'], 'p', f['my_odds_why']); line('vme', 'Weighted value including those odds', f"={b('me')}*{b('pv')}+(1-{b('me')})*{W}", 'px', bold=True)
-            line('buyme', 'Buy below, including those odds', f"={b('vme')}*(1-{m.G['mos']})", 'px', 'Same margin of safety as the main buy price. The main buy price leaves this outcome out', bold=True)
         r += 1; m.head(ws, r+1, ['If you give it this chance', 'Value per share', 'Against today\'s price']); r += 1
         for q in (.05, .1, .2, .3): r += 1; m.put(ws, r, 1, q, 'p', BLUE); m.put(ws, r, 2, f"=A{r}*{b('pv')}+(1-A{r})*{W}", 'px'); m.put(ws, r, 3, f"=B{r}/{pr}-1", 'p'); F_[f'v{int(q*100)}'] = r
         for t in f.get('notes', []): r += 1; m.put(ws, r+1, 1, t)
         ws.column_dimensions['A'].width = 48; ws.column_dimensions['B'].width = 16; ws.column_dimensions['C'].width = 110
+
+    def buyzone(m):
+        """Two prices as ranges. Start buying at fair value (my odds of the big idea included), buy more a margin of safety below. The range comes from low and high year-5 multiples."""
+        c = m.c; g = m.G; V = m.V; y = m.col['fy', 5]; C = L(y); ws = m.title('BuyZone', 'When to buy: two prices, each a range', 'An exact price is false precision, so each price is a range. It moves only the year-5 multiples; sales and margins stay as in each case.'); Z = m.zone = {}; r = 3
+        alt = c.get('zone_alt'); hd = alt[0] if alt else ['Low multiples', 'My multiples', 'High multiples']; m.head(ws, r, ['', *hd, 'How it works']); f = [g['zl'], '1', g['zh']]
+        def line(k, lab, vals, fmt, why='', bold=False):
+            nonlocal r; r += 1; Z[k] = r; m.put(ws, r, 1, lab, bold=bold); [m.put(ws, r, 2+i, v, fmt, bold=bold) for i, v in enumerate(vals) if v is not None]; m.put(ws, r, 5, why, wrap=True); return r
+        S = lambda n, k: f'{n}!$D${m.sr[k]}'; A = lambda n, k: f'{n}!{m.A[n][k]}'; X = lambda n, k: f'{n}!{C}{m.R[k]}'
+        if alt:
+            line('w', 'Weighted value (bear, base, bull)', ['='+alt[1](m)[0], f"=Valuation!E{V['val']}", '='+alt[1](m)[1]], 'px', alt[2])
+        else:
+            line('f', 'Year-5 multiple against mine', ['='+x for x in f], 'n2', 'Set on Inputs, same for every company')
+            for n in CASES: line('s'+n, f'{n}: EV / sales in {m.fyl[5]}', [f"={x}*{A(n,'e5')}/{X(n,'rev')}" for x in f], 'x', 'What a buyer pays that year, per dollar of that year\'s sales')
+            line('ebBase', f'Base: EV / EBITDA before stock comp in {m.fyl[5]}', [f"=IF({X('Base','ebitda_adj')}>0,{x}*{A('Base','e5')}/{X('Base','ebitda_adj')},0)" for x in f], 'x', 'Zero means no EBITDA that year')
+            for n in CASES: line('p'+n, f'{n}: share price in {m.fyl[5]}', [f"=MAX(0.01,({x}*{A(n,'e5')}+{X(n,'cash')}-{X(n,'debt')}+{S(n,'other_claims')})/{X(n,'sh')})" for x in f], 'px')
+            for n in CASES: line('v'+n, f'{n}: value per share today', [f"={A(n,'val')}+{S(n,'w_exit')}*({L(2+i)}{Z['p'+n]}/(1+{S(n,'wacc')})^{A(n,'y5')}-{A(n,'pvexit')})" for i in range(3)], 'px', 'Same method and weights as Valuation. The cash flow part does not move')
+            line('w', 'Weighted value (bear, base, bull)', ['='+'+'.join(f"{S(n,'prob')}*{L(2+i)}{Z['v'+n]}" for n in CASES) for i in range(3)], 'px', 'The middle column ties to Valuation')
+        F = getattr(m, 'fr', None) or {}; me, pv = (f"Frontier!$B${F['me']}", f"Frontier!$B${F['pv']}") if 'me' in F else ('0', '0')
+        line('fv', 'Fair value, counting my odds of the big idea', [f"={me}*{pv}+(1-{me})*{L(2+i)}{Z['w']}" for i in range(3)], 'px', f"My odds and the big idea's value are on Frontier" if 'me' in F else 'No big-idea case for this company', bold=True)
+        r += 1; r += 1; m.sec(ws, r, 'The two prices', 5); r += 1; m.head(ws, r, ['', 'From', 'Middle', 'To', 'What to do'])
+        v, mos = Z['fv'], g['mos']
+        line('start', 'START BUYING', [f'=MIN(B{v},D{r+1}*(1-{mos}))', f'=C{v}', f"=MIN(D{v},C{v}*((1+{S('Base','wacc')})/(1+{g['zr']}))^5)"], 'px', 'A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower', bold=True)
+        line('more', 'BUY MORE', [f'=B{v}*(1-{mos})', f'=C{v}*(1-{mos})', f"=B{Z['start']}"], 'px', 'Add. Below this range, check first whether something broke', bold=True); st, mo = Z['start'], Z['more']
+        pr = g['price']; line('signal', 'Signal at the current price', [f'=IF({pr}>D{st},"Too dear",IF({pr}>B{st},"Start buying","Buy more"))'], None, '', True); line('gap', 'Fall needed to reach the top of the start range', [f'=MIN(0,D{st}/{pr}-1)'], 'p')
+        r += 2; m.sec(ws, r, 'What you pay and what you can expect', 5); r += 1; m.head(ws, r, ['At a price of', 'Price', 'EV / trailing sales', 'Return a year, my multiples', 'Return a year, high multiples'])
+        K, Pn, Nn, sh = m.named['cv_k'], m.named['cv_p'], m.named['cv_n'], m.named['sh_fd']; w = S('Base', 'wacc')
+        for k, lab, q in (('today', 'Today', f'={pr}'), ('at_hi', 'Top of the start range', f'=D{st}'), ('at_mid', 'Middle of the start range', f'=C{st}'), ('at_more', 'Middle of the buy-more range', f'=C{mo}')):
+            r += 1; Z[k] = r; sw = lambda z: f"SUMPRODUCT(((B{r}>{K})-({pr}>{K}))*{z})"; m.put(ws, r, 1, lab); m.put(ws, r, 2, q, 'px')
+            m.put(ws, r, 3, f"=(B{r}*({sh}+{sw(Nn)})-{sw(Pn)}-({m.named['mktcap']}-ReverseDCF!{m.P2['ev']}))/ReverseDCF!{m.P2['r0']}", 'x')
+            for j, cc in ((4, 'C'), (5, 'D')): m.put(ws, r, cc and j, f"=(1+{w})*({cc}{v}/B{r})^(1/5)-1", 'p')
+        r += 1; m.put(ws, r, 1, 'Returns assume the price reaches fair value over five years and fair value grows at the discount rate.', italic=True)
+        if not alt:
+            yr = A('Base', 'y5'); nc = '+'.join(f"{S(n,'prob')}*({X(n,'cash')}-{X(n,'debt')}+{S(n,'other_claims')})/{X(n,'sh')}" for n in CASES); ev = '+'.join(f"{S(n,'prob')}*{A(n,'e5')}/{X(n,'sh')}" for n in CASES)
+            r += 1; line('need', 'Multiple needed for 10% a year from today, against mine', [f"=({pr}*1.1^{yr}-({nc}))/({ev})"], 'x', 'Weighted year-5 price, big idea left out'); line('needs', f'   that is, base EV / sales in {m.fyl[5]}', [f"=B{Z['need']}*C{Z['sBase']}"], 'x')
+        m.checks += [('Buy zone: middle column ties to the weighted value', f"=ABS(BuyZone!C{Z['w']}-Valuation!E{V['val']})<0.005"), ('Buy zone: ranges run from low to high', f'=AND(BuyZone!B{mo}<=BuyZone!D{mo},BuyZone!B{st}<=BuyZone!C{st},BuyZone!C{st}<=BuyZone!D{st})')]
+        ws.column_dimensions['A'].width = 58; ws.column_dimensions['E'].width = 74
+        for x in 'BCD': ws.column_dimensions[x].width = 20
 
     def guidance(m):
         c = m.c; ws = m.title('Guidance', 'My forecast vs company guidance vs analyst consensus', 'Model column is the base case.'); m.head(ws, 4, ['Metric', 'Period', 'Guidance low', 'Guidance high', 'Consensus', 'Model (base)', 'Model vs guidance midpoint', 'Model vs consensus', 'Why different', 'Source'])
@@ -737,7 +771,7 @@ class Model:
         ws.freeze_panes = 'A5'
         # Summary
         ws = m.title('Summary', f"{c['name']} ({c['ticker']})", f"{c['cur']} millions unless stated. {c['gaap']}. Colours: blue = input, black = formula, green = link to another tab."); V = m.V
-        kv = [('Verdict', c['verdict'], None), ('Model checks', '=Checks!D2', None), ('Share price', '='+m.G['price'], 'px'), ('Price date', '='+m.G['valdate'], 'd'), ('Buy below', f"=Valuation!B{V['buy']}", 'px'), ('Fully diluted shares (m)', '='+m.named['sh_fd'], 'm'), ('Diluted market value', '='+m.named['mktcap'], 'm0'), ('Enterprise value', f"=ReverseDCF!{m.P2['ev']}", 'm0'), ('EV / trailing revenue', f"=ReverseDCF!{m.P2['ev']}/ReverseDCF!{m.P2['r0']}", 'x'), ('Growth per year implied by price (at %s margin)' % format(c['reverse']['margins'][len(c['reverse']['margins'])//2], '.0%'), f"=ReverseDCF!{L(m.midm+1)}{m.V2['g']}", 'p')]
+        kv = [('Verdict', c['verdict'], None), ('Model checks', '=Checks!D2', None), ('Share price', '='+m.G['price'], 'px'), ('Price date', '='+m.G['valdate'], 'd'), ('Start buying, from', f"=BuyZone!B{m.zone['start']}", 'px'), ('Start buying, up to', f"=BuyZone!D{m.zone['start']}", 'px'), ('Buy more, from', f"=BuyZone!B{m.zone['more']}", 'px'), ('Signal', f"=BuyZone!B{m.zone['signal']}", None), ('Fully diluted shares (m)', '='+m.named['sh_fd'], 'm'), ('Diluted market value', '='+m.named['mktcap'], 'm0'), ('Enterprise value', f"=ReverseDCF!{m.P2['ev']}", 'm0'), ('EV / trailing revenue', f"=ReverseDCF!{m.P2['ev']}/ReverseDCF!{m.P2['r0']}", 'x'), ('Growth per year implied by price (at %s margin)' % format(c['reverse']['margins'][len(c['reverse']['margins'])//2], '.0%'), f"=ReverseDCF!{L(m.midm+1)}{m.V2['g']}", 'p')]
         for i, (a, b, f) in enumerate(kv): m.put(ws, 4+i, 1, a, bold=True); m.put(ws, 4+i, 2, b, f, bold=i < 5)
         r = 4+len(kv)+1; m.head(ws, r, ['Scenario', *CASES, 'Weighted']);
         for lab, k, f in [('Probability', 'prob', 'p'), ('Value per share', 'val', 'px'), ('vs price', 'UP', 'p'), ('Terminal share of DCF value', 'tvs', 'p'), ('5-year IRR', 'irr5', 'p'), ('10-year IRR', 'irr10', 'p')]:
@@ -762,8 +796,8 @@ class Model:
         for n, f in m.c.get('extra_tabs', {}).items(): f(m, m.sheets[n])
         m.statements(); m.valuation()
         if m.c.get('frontier'): m.frontier()
-        m.guidance(); m.finish(); m.wb.save(path)
-        meta = {'V': m.V, 'V2': m.V2, 'P2': m.P2, 'R': m.R, 'A': m.A, 'col': {f'{a}{b}': L(c) for (a, b), c in m.col.items()}, 'fyl': m.fyl, 'fq': [m.ql(d) for d in m.fq], 'aq': [m.ql(d) for d in m.aq], 'sr': m.sr, 'G': m.G, 'named': m.named, 'compr': m.compr, 'fr': getattr(m, 'fr', None)}
+        m.buyzone(); m.guidance(); m.finish(); m.wb.save(path)
+        meta = {'V': m.V, 'V2': m.V2, 'P2': m.P2, 'R': m.R, 'A': m.A, 'col': {f'{a}{b}': L(c) for (a, b), c in m.col.items()}, 'fyl': m.fyl, 'fq': [m.ql(d) for d in m.fq], 'aq': [m.ql(d) for d in m.aq], 'sr': m.sr, 'G': m.G, 'named': m.named, 'compr': m.compr, 'fr': getattr(m, 'fr', None), 'zone': m.zone}
         return meta
 
 

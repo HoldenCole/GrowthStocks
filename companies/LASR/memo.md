@@ -1,6 +1,6 @@
 # nLIGHT (LASR): a real frontier laser company, priced for orders it does not have yet
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about {{V('tvs','Base'):p}} of base cash flow value sits beyond year 10. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about {{V('tvs','Base'):p}} of base cash flow value sits beyond year 10. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
 The company is worth about {{mktcap:m}} with share awards counted, and {{ev:m}} after its cash. The weighted return is the return on the weighted price. The average of the three returns is worse, {{V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull'):p}} a year over five years.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -60,7 +62,7 @@ Suppose every ship, air base and brigade carries a laser against drones and crui
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**I would give it about {{FR('me'):p}}.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 20% it is {{FR('v20'):px}}. Bought near {{buy:px}}, the same dream would pay {{(FR('px')/buy):n}} times your money.
+**I would give it about {{FR('me'):p}}.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 20% it is {{FR('v20'):px}}. Bought near {{ZV('start'):r}}, the same dream would pay {{(FR('px')/ZV('start')):n}} times your money.
 
 **What would raise my odds by 2028:** a production order for nLIGHT's HADES laser, purchase money for JLWS in a budget request, or a foreign navy or army choosing nLIGHT by name.
 
@@ -155,7 +157,7 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 | Year-five multiple of 20, or of 12 | +$2.20 or -$2.20 |
 | Follow-on production two years earlier | +$0.70 |
 
-**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about ${{(R('rev_defp','Base','FY27')*3.5+R('rev_dev','Base','FY27')*0.8+R('rev_comm','Base','FY27')*1.3+V('eq0','Base')-V('ev','Base'))/shares:n}} to ${{(R('rev_defp','Base','FY27')*9+R('rev_dev','Base','FY27')*1.3+R('rev_comm','Base','FY27')*2.3+V('eq0','Base')-V('ev','Base'))/shares:n}} a share, with ${{(R('rev_defp','Base','FY27')*5.5+R('rev_dev','Base','FY27')*1+R('rev_comm','Base','FY27')*1.7+V('eq0','Base')-V('ev','Base'))/shares:n}} in the middle. My buy price is below the low end because it keeps a 25% margin of safety. Between the two the stock would be fairly priced, not cheap.
+**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about ${{(R('rev_defp','Base','FY27')*3.5+R('rev_dev','Base','FY27')*0.8+R('rev_comm','Base','FY27')*1.3+V('eq0','Base')-V('ev','Base'))/shares:n}} to ${{(R('rev_defp','Base','FY27')*9+R('rev_dev','Base','FY27')*1.3+R('rev_comm','Base','FY27')*2.3+V('eq0','Base')-V('ev','Base'))/shares:n}} a share, with ${{(R('rev_defp','Base','FY27')*5.5+R('rev_dev','Base','FY27')*1+R('rev_comm','Base','FY27')*1.7+V('eq0','Base')-V('ev','Base'))/shares:n}} in the middle. My start-buying range is {{ZN('start')}}, below the middle of that, because the sum ignores the bear case.
 
 ## Catalysts and entry
 
@@ -164,7 +166,7 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 - **19 March 2027:** the stopgap budget ends. Watch the Golden Dome laser line.
 - **First half of 2027:** the delayed $15M ships, or slips a third time.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $28.70 in November. I found no news behind the December rise. My buy price is far below any support on the chart.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $28.70 in November. I found no news behind the December rise. My start-buying range is just below the November low.
 
 ## Main risks to owning it
 

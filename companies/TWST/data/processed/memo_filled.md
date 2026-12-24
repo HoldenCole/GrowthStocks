@@ -1,6 +1,6 @@
 # Twist Bioscience (TWST): real growth, priced for what about 1 company in 100 does
 
-> **Verdict: AVOID at $124.91.** Buy below **$35**, or $42 if you count my 5% odds that Twist becomes the default test lab for AI-designed biology. Confidence: medium that the stock is overpriced, low on the exact value, because Twist does not yet earn a profit and 90% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
+> **Verdict: AVOID at $124.91.** Start buying at **$50 to $66** and buy more at **$38 to $50**, counting my 5% odds that Twist becomes the default test lab for AI-designed biology. Confidence: medium that the stock is overpriced, low on the exact value, because Twist does not yet earn a profit and 90% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -14,6 +14,26 @@
 **How exact is this?** Not very. A fair range for the weighted value is about $40 to $60. The last column is the return on the weighted price. The average of the three five-year returns is -10%.
 
 Twist makes DNA on silicon chips and sells it to drug makers, test makers and labs. The business is getting better fast. The share price has run further: up 269% in a year in which sales rose 22%.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $124.91 | 18.2x | -6% |
+| Start buying | $50 to $66 | 7.5x in the middle | 7% at the top, 10% in the middle |
+| Buy more | $38 to $50 | 5.2x in the middle | 17% in the middle |
+
+| If buyers in FY31 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 1.5x | 2.0x | 3.0x |
+| Base | 4.0x | 5.3x | 8.0x |
+| Bull | 6.3x | 8.4x | 12.7x |
+| Fair value per share | $50 | $56 | $68 |
+
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 12.1x sales in my base case and proportionally more in the bull. I assume 5.3x.
+
 
 ## The case in five points
 
@@ -51,7 +71,7 @@ Suppose AI designs medicines, enzymes and materials by the million, every design
 | Worth today | $230 |
 | Chance the current price needs | 42% |
 
-**This is the real bet, and the idea is a good one.** But today's price needs roughly a 42% chance of it. I give it 5%. That is above the 1% base rate, because Twist already grows fast and says demand exceeds capacity. It lifts weighted value from $47 to $56. At 10% it would be $65. Bought near $35, the same dream would pay 18 times your money.
+**This is the real bet, and the idea is a good one.** But today's price needs roughly a 42% chance of it. I give it 5%. That is above the 1% base rate, because Twist already grows fast and says demand exceeds capacity. It lifts weighted value from $47 to $56. At 10% it would be $65. Bought near $56, the same dream would pay 11 times your money.
 
 **What would raise my odds by 2029:** AI sales above $250M in FY28, data rather than DNA as the larger part of AI sales, multi-year contracts with named drug makers, and gross margin above 58% while all that is built.
 
@@ -162,7 +182,7 @@ A stock that moves twice as much as the market could justify a rate well above 1
 
 **Market share.** My base case needs 7% of the company's own $13B estimate for 2030, against 3.5% if today's sales are set against the same figure. It also needs 31% of the $1B AI portion, and the bull case needs 53%. Against outside estimates, base sales would be about 11% of the gene synthesis market and 10% of sequencing preparation in 2030. I saw those estimates in search summaries only. The base case is plausible. The bull case needs the AI market to be much larger than the figure Twist has published. Twist does say later models put it "significantly larger".
 
-**Is $35 too low?** It is about 4 times trailing sales. On 31 December 2025, before the AI surge, the stock closed at $31.72, about 4.5 times. At the median peer multiple of 8.5x Twist would be worth $63 today, and at GenScript's 12.6 times $89. A sum of the parts gives $33 to $79. Those peers earn money and I do not trust multiples set in this year's AI rally, so I keep my 25% margin of safety. If you trust them more, treat $35 to $46 as the buying range.
+**Are my prices too low?** The middle of my start-buying range pays 7.5x trailing sales. On 31 December 2025, before the AI surge, the stock closed at $31.72, about 4.5 times. At the median peer multiple of 8.5x Twist would be worth $63 today, and at GenScript's 12.6 times $89. A sum of the parts gives $33 to $79. Those peers earn money, and their multiples were set in this year's AI rally. That is why the high column in the buy table is as far as I go.
 
 ## Catalysts and entry
 
@@ -171,7 +191,7 @@ A stock that moves twice as much as the market could justify a rate well above 1
 - **May and August 2027:** two flat quarters of AI sales would be the first sign of pull-forward.
 - **About November 2027:** FY28 guidance, and whether Twist keeps reporting AI sales.
 
-**Chart.** The stock is 43% below its October high, sits on its 50-day average, and is 22% above its 200-day average. It moves about 8% on an average day. Support near $103 and $85 is far above my buy price. 
+**Chart.** The stock is 43% below its October high, sits on its 50-day average, and is 22% above its 200-day average. It moves about 8% on an average day. Support near $103 and $85 is far above my buying ranges. 
 
 ## Main risks to owning it
 
@@ -183,7 +203,7 @@ A stock that moves twice as much as the market could justify a rate well above 1
 
 **It is three years on and the stock is down 80%. What happened?** This is my bear case. In 2028 three AI labs finished building their training sets and took their repeat testing in-house. Sales fell from $548M to $492M just as the new machines arrived. Gross margin fell to 48%. Twist cut staff and stopped the second half of its building plan. It never ran out of money, with $458M still in the bank. But buyers who had paid 18 times sales for growth now pay about two.
 
-**What would make me change my mind (up).** AI sales above $140M in FY27, with signed volume contracts and disclosed concentration. Or four quarters in which 75% of new sales reaches gross profit while selling cost grows at half the pace of sales. Either would lift my odds of the bull case. A price below $35 with the facts unchanged would also do it.
+**What would make me change my mind (up).** AI sales above $140M in FY27, with signed volume contracts and disclosed concentration. Or four quarters in which 75% of new sales reaches gross profit while selling cost grows at half the pace of sales. Either would lift my odds of the bull case. A price in my start-buying range with the facts unchanged would also do it.
 
 **What I would sell on, if I owned it.** AI sales flat for two quarters. Twist stops reporting AI. Gross margin under 51% for two quarters. Selling cost growing faster than sales in FY27. A second share sale within a year.
 

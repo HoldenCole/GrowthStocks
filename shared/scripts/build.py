@@ -16,7 +16,7 @@ def load_cfg(t):
 def build(t,do_memo=True):
     s=time.time(); m=Model(load_cfg(t)); p=ROOT/f'companies/{t}/model.xlsx'; meta=m.build(p); e=recalc(p); r=results.extract(t,meta)
     print(f"{t}: {time.time()-s:.0f}s | formula errors {len(e)} {e[:8]} | checks {r['checks_n']-len(r['checks_failed'])}/{r['checks_n']} pass"); [print('   FAILED',x) for x in r['checks_failed']]
-    V=r['V']; print('   price',r['price'],'| value',{k:round(x,2) for k,x in V['val'].items() if x is not None},'| buy below',round(V['buy'],2),'| irr5',{k:round(x,3) for k,x in V['irr5'].items() if x is not None},'| irr10',{k:round(x,3) for k,x in V['irr10'].items() if x is not None},'| terminal share',{k:round(x,2) for k,x in V['tvs'].items() if x is not None})
+    V=r['V']; print('   price',r['price'],'| value',{k:round(x,2) for k,x in V['val'].items() if x is not None},'| start',[round(x,2) for x in r['zone']['start'][:3]],'more',[round(x,2) for x in r['zone']['more'][:3]],r['zone']['signal'][0],'| irr5',{k:round(x,3) for k,x in V['irr5'].items() if x is not None},'| irr10',{k:round(x,3) for k,x in V['irr10'].items() if x is not None},'| terminal share',{k:round(x,2) for k,x in V['tvs'].items() if x is not None})
     technicals.run(t); charts.run(t)
     if do_memo and (ROOT/f'companies/{t}/memo.md').exists(): memo.build(t); print('   writeup.docx rebuilt')
     return e or r['checks_failed']

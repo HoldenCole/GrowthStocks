@@ -21,4 +21,4 @@ I am negative on the price, not on the company. The thesis breaks if:
 
 1. AI revenue passes $140M in FY27 **and** management shows the five largest accounts are under a third of it **and** signs contracts with committed volumes. That moves me toward the bull case, which is still worth less than today's price.
 2. Incremental gross margin holds at 75% or more for four quarters while SG&A grows less than half as fast as sales. Then GenScript-like margins arrive years earlier than I assume.
-3. The price falls to my buy price without a change in the facts.
+3. The price falls into my start-buying range without a change in the facts.

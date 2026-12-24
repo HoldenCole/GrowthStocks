@@ -1,6 +1,6 @@
 # CRISPR Therapeutics (CRSP): real science, but the cash is already being spent
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds of gene editing becoming a normal way to prevent heart disease. Confidence: medium that the stock is overpriced, low on the exact value, because most of it rests on trials that have not started and on costs the company does not disclose. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of gene editing becoming a normal way to prevent heart disease. Confidence: medium that the stock is overpriced, low on the exact value, because most of it rests on trials that have not started and on costs the company does not disclose. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -16,6 +16,8 @@ The average of the three five-year returns, weighted by their odds, is {{V('irr5
 **How exact is this?** Not very. A reasonable range for the weighted value is {{.5*V('val','Bear')+.4*V('val','Base')+.1*V('val','Bull'):px}} to {{R('t_vol_up','Base','FY26'):px}}. The low end uses 50% bear and 10% bull odds. The high end gives Casgevy 50% more patients in every case at no extra fixed cost. Nothing I tested on its own gets near {{price:px}}.
 
 The value comes from a programme-by-programme model. Each drug's cash flows are multiplied by its chance of getting that far. This is called risk-adjusted net present value, or rNPV. A normal cash flow model does not suit a company with almost no revenue.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -66,7 +68,7 @@ Suppose a single infusion that edits the liver becomes a normal way to prevent h
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet.** At today's price you need about a {{FR('odds'):p}} chance of it. I give it {{FR('me'):p}}: a 25% chance that a liver edit proves safe enough for common disease, 30% that CRSP is a leader, and 40% that payers fund it at this scale. That lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. Even at 10% the value is {{FR('v10'):px}}.
+**This is the real bet.** At today's price you need about a {{FR('odds'):p}} chance of it. I give it {{FR('me'):p}}: a 25% chance that a liver edit proves safe enough for common disease, 30% that CRSP is a leader, and 40% that payers fund it at this scale. That lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. Even at 10% the value is {{FR('v10'):px}}.
 
 **Lilly is ahead.** Its one-time edit cut LDL by up to about 62% in an early trial, and its mid-stage trial was due to start this year. CRSP starts with CTX310, which lowers triglycerides and LDL, in a much smaller group.
 

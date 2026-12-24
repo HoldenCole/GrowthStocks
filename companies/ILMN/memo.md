@@ -1,7 +1,7 @@
 # Illumina (ILMN): a mature yardstick, priced for growth it has not shown
 
 > **This is a yardstick, not a frontier idea.** Illumina is a mature company that has led its market for years. At about {{mktcap:m}} it is also far above the small and mid cap size you asked for. I modelled it in full so you can hold smaller, faster companies against it.
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**. Confidence: medium to high that the price is too high, medium on the value itself. The accounts are clean and the company makes money, but the split between volume and price is my own estimate. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. Confidence: medium to high that the price is too high, medium on the value itself. The accounts are clean and the company makes money, but the split between volume and price is my own estimate. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -16,6 +16,8 @@
 
 **How exact is this?** A fair range for the weighted value is $115 to $170. Two methods feed it. My cash flow model gives {{V('dcf','Base'):px}} in the base case and the year-five sale value gives {{V('pvexit','Base'):px}}. The gap is there because buyers of lab companies accept lower returns than the {{K('wacc'):p}} a year I ask for.
 
+{{BUYZONE}}
+
 ## The case in five points
 
 1. **The business is healthy again.** Sales excluding tariff refunds rose 7.6% in the third quarter. The operating margin was 25%, up from 21% for all of 2024. Net debt is under half a billion dollars.
@@ -24,7 +26,7 @@
 4. **The price needs a much faster company.** To earn {{K('wacc'):p}} a year from here, sales must grow about {{REV(2)['g']:p}} a year for ten years, at a margin equal to the best of the last eight. My base case grows about {{(R('rev','Base','FY36')/R('rev','Base','FY26'))**.1-1:p}}.
 5. **A well-informed holder has mostly gone.** Funds run by a sitting director (Corvex) sold 3.6 million shares for $719M between May and November 2026, about 94% of their stake. The average price was $198.52.
 
-![Value per share by scenario against today's price](charts/value.png)
+![Value per share by scenario against today's price](charts/value.png){4.1}
 
 ## Where I differ from the market, and why the market may be right
 
@@ -60,7 +62,7 @@
 - Growth of this kind has been done from this size. Intuitive Surgical went from $4.5B of sales in 2019 to $10.1B in 2025, 14.5% a year. But Thermo Fisher managed 10.1% a year from 2015 to 2025 with large purchases. Illumina's own sales fell between 2021 and 2025.
 - If you give a 5% chance to a company worth $600 a share today (sequencing becomes routine medical care and Illumina keeps its lead), the weighted value rises to {{.95*V('val','W')+.05*600:px}}. You need about a {{(price-V('val','W'))/(600-V('val','W')):p}} chance of that outcome to justify today's price.
 
-![Growth needed to justify today's price at different final margins](charts/reverse.png)
+![Growth needed to justify today's price at different final margins](charts/reverse.png){4.1}
 
 ## The business
 
@@ -124,7 +126,7 @@ FY26 leaves out the refunds: $37M added back to sales, $33M taken off operating 
 - **Debt is easy to carry.** There is $1.8B of fixed-rate notes, the next due in December 2027, against $1.3B of cash. I assume each is replaced when due.
 - **What is left of GRAIL is small.** The stake is sold and the EU fine is cancelled. A duty to pay a share of GRAIL's sales until 2033 is on the books at $36M, and I deduct it.
 
-![Revenue by segment in the base case](charts/revenue.png)
+![Revenue by segment in the base case](charts/revenue.png){4.1}
 
 ## Valuation and scenarios
 
@@ -142,7 +144,7 @@ These multiples apply before stock compensation. After it, which is the basis us
 
 **The bear case is not a bankruptcy.** Illumina still makes money in it. Sales fall about a fifth, the operating margin drops to {{R('ebit','Bear','FY29')/R('rev','Bear','FY29'):p}} in 2029, and the multiple shrinks with it. That is enough to lose {{abs(V('UP','Bear')):p}} of value. The stock has already fallen 83% from a peak once in the past five years.
 
-![Free cash flow and net cash by scenario](charts/cash.png)
+![Free cash flow and net cash by scenario](charts/cash.png){4.1}
 
 **What moves the answer.**
 
@@ -152,7 +154,7 @@ These multiples apply before stock compensation. After it, which is the basis us
 
 **Peers.** Thermo Fisher, Danaher and Agilent trade at 23 to 25 times EBITDA after stock compensation. Illumina trades at {{C('EV / EBITDA'):n}} times. At the peer multiple it would be worth about $183 a share.
 
-**A simple sum of the parts says about {{(10*R('ch','Base','FY27')+4*(R('rh','Base','FY27')+R('mt','Base','FY27')+R('cn_cons','Base','FY27'))+R('rev_inst','Base','FY27')+3*R('rev_svc','Base','FY27')+2*R('rev_arr','Base','FY27')+V('eq0','Base')-V('ev','Base'))/shares:px}}.** It uses 2027 sales: 10 times for high-volume clinical consumables, 4 times for other consumables, 3 times for service, 2 for arrays and 1 for machines. The multiples are my judgment. This is higher than my buy price for two reasons. It uses today's generous multiples, and it has no bear case and no margin of safety.
+**A simple sum of the parts says about {{(10*R('ch','Base','FY27')+4*(R('rh','Base','FY27')+R('mt','Base','FY27')+R('cn_cons','Base','FY27'))+R('rev_inst','Base','FY27')+3*R('rev_svc','Base','FY27')+2*R('rev_arr','Base','FY27')+V('eq0','Base')-V('ev','Base'))/shares:px}}.** It uses 2027 sales: 10 times for high-volume clinical consumables, 4 times for other consumables, 3 times for service, 2 for arrays and 1 for machines. The multiples are my judgment. This is higher than my fair value for two reasons. It uses today's generous multiples, and it has no bear case.
 
 ## Catalysts and entry
 
@@ -173,7 +175,7 @@ These multiples apply before stock compensation. After it, which is the basis us
 
 **It is three years on and the stock has halved, to about ${{R('px_index','Bear','FY29')*price:n}}. What happened?** During 2027 two of the largest cancer and prenatal test makers qualified Roche and Ultima for new products. In 2028 they moved volume and Illumina cut prices to keep the rest. Then China shut it out again. Sales in 2029 were {{R('rev','Bear','FY29'):m}} and adjusted earnings were about {{(R('ni','Bear','FY29')+(R('amort','Bear','FY29')+R('c_one','Bear','FY29'))*.79)/R('sh','Bear','FY29'):px}} a share instead of the $7.90 analysts expected. By 2031 the multiple had shrunk too, and the price was {{V('p5','Bear'):px}}. Nothing on that list is exotic.
 
-**What would make me change my mind (up).** Two quarters in a row of like-for-like growth above 8%, with NovaSeq X's share of sales rising faster than its share of output. That would show price is holding. Or a price near {{buy:px}}. The stock was at $113 in February 2026.
+**What would make me change my mind (up).** Two quarters in a row of like-for-like growth above 8%, with NovaSeq X's share of sales rising faster than its share of output. That would show price is holding. Or a price in my start-buying range. The stock was at $113 in February 2026.
 
 **What I would sell on, if I owned it.** Clinical growth below 10%. NovaSeq X placements below 60 in a quarter. A large customer naming a second supplier. Operating margin guided below 25% for 2027.
 

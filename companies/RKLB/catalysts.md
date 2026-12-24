@@ -21,6 +21,6 @@ Dates marked (est.) are my estimate from last year's pattern or legal deadlines.
 
 I am negative on the price, so the thesis breaks if:
 
-1. Neutron reaches orbit in 2027 **and** a booster is recovered in 2028 **and** disclosed Neutron pricing holds near $70M. The bull case then becomes my base case. It would still not support the current price, but it would support one about three times my buy price.
+1. Neutron reaches orbit in 2027 **and** a booster is recovered in 2028 **and** disclosed Neutron pricing holds near $70M. The bull case then becomes my base case. It would still not support the current price, but it would support one about twice the middle of my start-buying range.
 2. A customer signs for several years of Neutron capacity with payment due even if flights slip.
 3. Rocket Lab wins a prime role on a national missile-defence satellite network worth several billion dollars.

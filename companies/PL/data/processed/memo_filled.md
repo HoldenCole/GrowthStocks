@@ -1,6 +1,6 @@
 # Planet Labs (PL): real demand, a hardware-heavy future, and a price ahead of both
 
-> **Verdict: AVOID at $12.82.** Buy below **$3.16**, or **$4.43** if you count my 7% odds of the big future described below. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what it earns on sovereign contracts, and in the base case all of the cash flow value comes after year 10. Prices as of 23 December 2026.
+> **Verdict: AVOID at $12.82.** Start buying at **$5.20 to $6.90** and buy more at **$4.10 to $5.20**, counting my 7% odds of the big future described below. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what it earns on sovereign contracts, and in the base case all of the cash flow value comes after year 10. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -16,6 +16,26 @@
 Counting every share, Planet is worth $5.4B in the market. Take off net cash and buyers pay $4.5B, or 11.3x the last twelve months of revenue.
 
 Planet's fiscal year ends on 31 January. FY27 means the year to January 2027.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $12.82 | 11.3x | -5% |
+| Start buying | $5.20 to $6.90 | 4.6x in the middle | 8% at the top, 11% in the middle |
+| Buy more | $4.10 to $5.20 | 3.2x in the middle | 18% in the middle |
+
+| If buyers in FY32 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 1.1x | 1.5x | 2.2x |
+| Base | 2.1x | 2.8x | 4.2x |
+| Bull | 4.1x | 5.5x | 8.3x |
+| Fair value per share | $5.40 | $5.90 | $6.90 |
+
+To earn 10% a year from today's price without the big idea, buyers in FY32 must pay about 7.7x sales in my base case and proportionally more in the bull. I assume 2.8x.
+
 
 ## The case in five points
 
@@ -55,7 +75,7 @@ Suppose artificial intelligence turns a daily picture of the planet into answers
 | Worth today | $28 |
 | Chance the current price needs | 36% |
 
-**This is the real bet.** Today's price needs roughly a 36% chance of this future. I would give it about 7%. A Credit Suisse study of large listed companies from 1950 to 2015 is my starting point. Among companies of Planet's size (under $325M of sales in 2015 dollars), 12% grew faster than 25% a year after inflation for ten years, and 8% grew faster than 30%. This case needs about 28%, and a margin Planet has never come near. My odds lift the weighted value from $4.22 to $5.91. At 10% it is $6.64, and at 20% it is $9.06. Bought near $3.16, the same dream would pay 26 times your money.
+**This is the real bet.** Today's price needs roughly a 36% chance of this future. I would give it about 7%. A Credit Suisse study of large listed companies from 1950 to 2015 is my starting point. Among companies of Planet's size (under $325M of sales in 2015 dollars), 12% grew faster than 25% a year after inflation for ten years, and 8% grew faster than 30%. This case needs about 28%, and a margin Planet has never come near. My odds lift the weighted value from $4.22 to $5.91. At 10% it is $6.64, and at 20% it is $9.06. Bought near $5.90, the same dream would pay 14 times your money.
 
 **The science is real and early.** In September Planet launched the first test satellite for Google's Project Suncatcher, which aims to put computing in orbit. It ran a first basic test of Google's AI chips in space. Separately, a Pelican ran an outside company's AI model in orbit and had the answer on the ground in under eight minutes. Planet opened its AI app to everyone in November. The company discloses no revenue from any of this. Google's $9.7M in nine months is booked as lower research cost. I leave computing in orbit out of the table because I found no published market size or price.
 
@@ -139,7 +159,7 @@ In the bear case the cash flow model says the shares are worth nothing, so I use
 
 **Peers.** The median space and defence peer trades at 3.1x sales. Planet trades at 11.3x. The closest peers are BlackSky at 5.6 and Spire at 3.6. At 3.1x Planet would be worth about $4.28 a share.
 
-**Why my buy price is below the middle sum of the parts.** The sum of the parts ignores central costs and gives no weight to the bear case. My buy price also asks for a 25% margin of safety.
+**Why my fair value is below the middle sum of the parts.** The sum of the parts ignores central costs and gives no weight to the bear case.
 
 ## Catalysts and entry
 

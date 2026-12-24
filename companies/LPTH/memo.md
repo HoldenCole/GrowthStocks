@@ -1,6 +1,6 @@
 # LightPath Technologies (LPTH): real orders, but the price needs nearly everything to go right
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds that it grows as big as FLIR Systems was. Confidence: medium that the stock is priced above fair value, low on the exact value, because one undisclosed customer holds about half the backlog by my estimate, and the company does not publish margins by product. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that it grows as big as FLIR Systems was. Confidence: medium that the stock is priced above fair value, low on the exact value, because one undisclosed customer holds about half the backlog by my estimate, and the company does not publish margins by product. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,11 +11,13 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $3.50 to $6. Fair value is nearer $4 to $5; {{buy:px}} is a price with no regrets, not my estimate of worth. The cash flow model gives {{V('dcf','Base'):px}} for the base case and the year-five exit method gives {{V('pvexit','Base'):px}}. A simple sum of the product lines at peer sales multiples, plus cash, gives about $3.40, $4.80 and $6.80 for low, middle and high multiples. My buy price sits a little below the low end on purpose.
+**How exact is this?** Not very. A reasonable range for the weighted value is $3.50 to $6. The cash flow model gives {{V('dcf','Base'):px}} for the base case and the year-five exit method gives {{V('pvexit','Base'):px}}. A simple sum of the product lines at peer sales multiples, plus cash, gives about $3.40, $4.80 and $6.80 for low, middle and high multiples.
 
-**Why avoid and not just watch?** The weighted five-year price implies about {{V('irr5','W'):p}} a year. The plain average of the three returns is about {{V('irr5avg','W'):p}}, because the first figure leans on the bull case. Both are below the {{K('wacc'):p1}} a stock like this should earn, and there is a {{V('prob','Bear'):p}} chance of losing about three quarters of the money. No dated event I can name would make today's price a buy.
+**Why watch and not buy now?** The weighted five-year price implies about {{V('irr5','W'):p}} a year. The plain average of the three returns is about {{V('irr5avg','W'):p}}, because the first figure leans on the bull case. Both are below the {{K('wacc'):p1}} a stock like this should earn, and there is a {{V('prob','Bear'):p}} chance of losing most of the money. A fall of about {{-ZV('gap',0):p}} takes the stock to the top of my start-buying range, and it was below that in November.
 
 The market values the company at about {{mktcap:m}} once every share is counted. Many data sites show 70.1M shares. The full count is {{shares:n1}}M, with preferred stock, share awards and shares owed to the sellers of G5 Infrared, a camera maker bought in February 2025.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -59,7 +61,7 @@ Suppose drones, robots, vehicles and border towers all need to see heat, and buy
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the bet you are looking for, and the price asks a lot for it.** The theme fits: machines that see in the dark are part of any robot future. But today's price needs about a {{FR('odds'):p}} chance of a second FLIR. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. At 10% it is {{FR('v10'):px}}. My odds are low because LightPath makes the glass and lenses but buys in the detectors, the part that does the seeing. It also needs to grow faster than any company in the comparison above. Bought near {{buy:px}}, the same dream would pay about {{(FR('px')/buy):n}} times your money.
+**This is the bet you are looking for, and the price asks a lot for it.** The theme fits: machines that see in the dark are part of any robot future. But today's price needs about a {{FR('odds'):p}} chance of a second FLIR. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}}. My odds are low because LightPath makes the glass and lenses but buys in the detectors, the part that does the seeing. It also needs to grow faster than any company in the comparison above. Bought near {{ZV('start'):r}}, the same dream would pay about {{(FR('px')/ZV('start')):n}} times your money.
 
 **What would raise my odds in two to three years:** volume orders from two or more robot or drone makers, its own glass designed into a large weapons programme after December 2027, gross margin above 45%, and growth paid for by its own cash.
 
@@ -144,7 +146,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **First half of 2027:** camera orders for 2028 from the main customer. This matters most.
 - **September and December 2027:** Army awards for the Stinger replacement, then the germanium rule on 18 December.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $4.89 in late November on two order announcements. That is a rally inside a downtrend. My buy price is below the November low.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $4.89 in late November on two order announcements. That is a rally inside a downtrend. The November low sits inside my start-buying range, so an ordinary pullback could reach it.
 
 ## Main risks to owning it
 
@@ -155,7 +157,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 
 **It is three years on and the stock is down about 70%. What happened?** The main customer gave its 2028 orders to a second supplier and took the last of its old ones late. Revenue fell from {{R('rev','Bear','FY28'):m}} in FY28 to {{R('rev','Bear','FY29'):m}} in FY29. About {{R('writeoff','Bear','FY29'):m}} of inventory was written off. Management kept spending for a year, waiting for the missile award that went to others, and the operating loss reached {{abs(R('ebit','Bear','FY29')):m}}.
 
-**What would make me change my mind (up).** New orders of $40M or more from the main customer for 2028, with gross margin still above 42%. Or quarterly revenue of $30M by June 2027 without a jump in costs. Or a price near {{buy:px}} with the backlog intact.
+**What would make me change my mind (up).** New orders of $40M or more from the main customer for 2028, with gross margin still above 42%. Or quarterly revenue of $30M by June 2027 without a jump in costs. Or a price in my start-buying range with the backlog intact.
 
 **What I would sell on, if I owned it.** No repeat camera order by the end of 2027. Gross margin below 37% for two quarters. A share sale below $6. Inventory still above 40% of yearly revenue in June 2027.
 

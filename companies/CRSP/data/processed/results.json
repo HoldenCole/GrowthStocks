@@ -6,9 +6,9 @@
  "mktcap": 3956.11116964,
  "ev": 2266.47616964,
  "ttm": 25.172,
- "verdict": "AVOID at this price. See the buy price on the Valuation tab. The market pays for about three times the Casgevy sales in my base case, or for an odds-defying pipeline.",
+ "verdict": "AVOID at this price. See the BuyZone tab. The market pays for about three times the Casgevy sales in my base case, or for an odds-defying pipeline.",
  "checks_pass": true,
- "checks_n": 144,
+ "checks_n": 146,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -160,11 +160,7 @@
    "Base": null,
    "Bull": null,
    "W": -0.181221195435569
-  },
-  "b1": 11.9623971935223,
-  "b2": 12.8863928303247,
-  "buy": 11.9623971935223,
-  "buyup": -0.700715606867094
+  }
  },
  "rows": {
   "Bear": {
@@ -12983,11 +12979,73 @@
   "odds": 0.195638425942795,
   "me": 0.03,
   "vme": 19.6332094287713,
-  "buyme": 14.7249070715784,
   "v5": 22.0887737648212,
   "v10": 28.227684604946,
   "v20": 40.5055062851957,
   "v30": 52.7833279654454
  },
- "frontier_title": "one infusion that ends high cholesterol for life"
+ "frontier_title": "one infusion that ends high cholesterol for life",
+ "zone": {
+  "w": [
+   13.7883915591303,
+   15.9498629246964,
+   18.856520697108,
+   "CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs."
+  ],
+  "fv": [
+   17.5365822041721,
+   19.6332094287713,
+   22.4526674680106,
+   "My odds and the big idea's value are on Frontier"
+  ],
+  "start": [
+   16.8395006010079,
+   19.6332094287713,
+   22.4526674680106,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+  ],
+  "more": [
+   13.1524366531291,
+   14.7249070715784,
+   16.8395006010079,
+   "Add. Below this range, check first whether something broke"
+  ],
+  "signal": [
+   "Too dear",
+   null,
+   null,
+   null
+  ],
+  "gap": [
+   -0.438262009807091,
+   null,
+   null,
+   null
+  ],
+  "today": [
+   39.97,
+   90.0395745129509,
+   -0.0371150271661832,
+   -0.010923831012379
+  ],
+  "at_hi": [
+   22.4526674680106,
+   21.1609302960946,
+   0.0806066846596054,
+   0.11
+  ],
+  "at_mid": [
+   19.6332094287713,
+   10.0747419843479,
+   0.11,
+   0.140192835645946
+  ],
+  "at_more": [
+   14.7249070715784,
+   -9.22484093745017,
+   0.175738463564182,
+   0.207719434909236
+  ]
+ },
+ "zone_note": "CRSP has too little revenue for a sales multiple to mean anything, so the range comes from the discount rate instead: 13% at the low end, 9% at the high end. Practitioners use about 10% to 13% for such drugs."
 }

@@ -1,6 +1,6 @@
 # Electro Optic Systems (ASX: EOS): real orders, thin proof of profit, and one contract that can sink it
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px2}}**, or {{FR('buyme'):px2}} if you count my {{FR('me'):p}} odds that lasers become standard kit. Confidence: medium that the stock is too dear, low on the exact value, because half the order book is one contract with no disclosed margin. Two dates could change this: the 2026 result in late February and the Kuwait export licences, due about 9 April 2027. Prices as of {{date:d}}. All figures are Australian dollars; {{price:px2}} is about US${{price*.6519:n2}}.
+> **Verdict: WATCH at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that lasers become standard kit. Confidence: medium that the stock is too dear, low on the exact value, because half the order book is one contract with no disclosed margin. Two dates could change this: the 2026 result in late February and the Kuwait export licences, due about 9 April 2027. Prices as of {{date:d}}. All figures are Australian dollars; {{price:px2}} is about US${{price*.6519:n2}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@
 This is EOS the Australian weapons maker, not Eos Energy. It is worth about {{mktcap:m}} (US${{mktcap*.6519/1000:n2}}B) once every share is counted. Many data sites show less because they miss 23 million shares issued this week for the MARSS deal. I also count 14 million that may follow.
 
 **How exact is this?** Not very. A reasonable range for the weighted value is $3.50 to $5.50. No single change I tested gets it to {{price:px2}}. The weighted return above is the return on the weighted price. The plain average of the three yearly returns is about {{.3*V('irr5','Bear')+.48*V('irr5','Base')+.22*V('irr5','Bull'):p}}.
+
+{{BUYZONE}}
 
 ## The case in five points
 
@@ -57,7 +59,7 @@ Suppose every air base, port and brigade needs a laser against drones, as they o
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet, and I give it about {{FR('me'):p}}.** That lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. At 10% the value is {{FR('v10'):px}}. EOS did sell the first 100kW laser for export. But a rival is ahead on orders. AeroVironment won [US$465M from the US Army](https://www.defensenews.com/industry/2026/09/03/us-army-launches-laser-production-with-465m-contract-award/) in September and [US$405M from the Middle East](https://asdnews.com/news/defense/2026/11/11/av-awarded-landmark-405m-international-order-locust-x3-laser-defense-systems) in November, the region EOS was counting on. The market size is also unsettled. One research firm puts directed-energy weapons against drones at [US$25-30B in 2035](https://www.marketsandmarketsblog.com/?p=74290) and, in another report, laser weapons of all kinds at [US$4.5B](https://www.marketsandmarkets.com/Market-Reports/high-energy-laser-weapons-market-148933520.html).
+**This is the real bet, and I give it about {{FR('me'):p}}.** That lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% the value is {{FR('v10'):px}}. EOS did sell the first 100kW laser for export. But a rival is ahead on orders. AeroVironment won [US$465M from the US Army](https://www.defensenews.com/industry/2026/09/03/us-army-launches-laser-production-with-465m-contract-award/) in September and [US$405M from the Middle East](https://asdnews.com/news/defense/2026/11/11/av-awarded-landmark-405m-international-order-locust-x3-laser-defense-systems) in November, the region EOS was counting on. The market size is also unsettled. One research firm puts directed-energy weapons against drones at [US$25-30B in 2035](https://www.marketsandmarketsblog.com/?p=74290) and, in another report, laser weapons of all kinds at [US$4.5B](https://www.marketsandmarkets.com/Market-Reports/high-energy-laser-weapons-market-148933520.html).
 
 **What would raise my odds to 10% or more by 2029:** a paid laser order from a second country, a firm Dutch follow-on above €100M, the UAE venture's first funded order, and the Dutch system passing its acceptance firings.
 
@@ -119,9 +121,9 @@ I weight a ten-year cash flow model equally with a year-five exit value. The dis
 
 **Why these odds.** I put Kuwait failing at about 20%, and a cash squeeze or order drought without it at 10%. The licences cover other firms' parts. The date is fixed, and since 1 December a miss would be a breach of a live contract. MARSS has never delivered a job this size. In its favour, the UK government announced the contract itself and Australia's export agency amended its funding ten days after it came into force. The bull case has management delivering Kuwait on time and winning at least two more large contracts.
 
-**Why avoid, and not just wait?** The weighted value is {{1-V('val','W')/price:p}} below the price. The five-year return is positive but small, about {{V('irr5','W'):p}} a year, less than a government bond pays. That does not pay for a {{V('prob','Bear'):p}} chance of losing about {{1-V('val','Bear')/price:p}}. Good news in April would not close the gap either.
+**Why wait, and not buy now?** The weighted value is {{1-V('val','W')/price:p}} below the price. The five-year return is positive but small, about {{V('irr5','W'):p}} a year, less than a government bond pays. That does not pay for a {{V('prob','Bear'):p}} chance of losing about {{1-V('val','Bear')/price:p}}. But the gap is within reach: a fall of about {{-ZV('gap',0):p}} takes the stock to the top of my start-buying range.
 
-**If the licences arrive,** I would move the odds to about 12% bear, 58% base and 30% bull. The weighted value becomes about {{.12*V('val','Bear')+.58*V('val','Base')+.30*V('val','Bull'):px}} and my buy price about {{.75*(.12*V('val','Bear')+.58*V('val','Base')+.30*V('val','Bull')):px}}. Good news alone does not make {{price:px2}} cheap.
+**If the licences arrive,** I would move the odds to about 12% bear, 58% base and 30% bull. Fair value becomes about {{FR('me')*FR('pv')+(1-FR('me'))*(.12*V('val','Bear')+.58*V('val','Base')+.30*V('val','Bull')):px}}, counting my odds of the big idea, so the whole start-buying range moves up by about {{(FR('me')*FR('pv')+(1-FR('me'))*(.12*V('val','Bear')+.58*V('val','Base')+.30*V('val','Bull')))/ZV('start')-1:p}}. That brings the top of the range close to {{price:px2}}, so the licences are the event to watch.
 
 **What moves the answer,** one change at a time:
 
@@ -141,7 +143,7 @@ I hold the bull case to an 18% EBITDA margin before stock pay. That is about 17%
 
 ![Free cash flow and net cash by scenario](charts/cash.png)
 
-**Sum of the parts.** Mid-range sales multiples on each business, plus net cash, give about {{(2.2*R('rev_def','Base','FY27')+1.5*R('rev_marss','Base','FY27')+.5*(K('kw_val')*.24-10)+.8*83.25+1.5*R('rev_space','Base','FY27')+V('eq0','Base')-V('ev','Base'))/shares:px}} a share. The high end is about $6.70, still below the price. The middle figure is above my buy price because sales multiples assume a normal profit margin. EOS last earned one in 2021.
+**Sum of the parts.** Mid-range sales multiples on each business, plus net cash, give about {{(2.2*R('rev_def','Base','FY27')+1.5*R('rev_marss','Base','FY27')+.5*(K('kw_val')*.24-10)+.8*83.25+1.5*R('rev_space','Base','FY27')+V('eq0','Base')-V('ev','Base'))/shares:px}} a share. The high end is about $6.70, still below the price. The middle figure sits in or near my start-buying range. I do not lean on it, because sales multiples assume a normal profit margin. EOS last earned one in 2021.
 
 **Peers.** The median EV to sales multiple of listed defence peers is {{C('EV / sales','peer'):x}}. EOS trades at {{C('EV / sales'):x}} trailing sales and {{ev/R('rev','Base','FY27'):x}} my 2027 sales.
 
@@ -165,7 +167,7 @@ I hold the bull case to an 18% EBITDA margin before stock pay. That is about 17%
 
 **It is three years on and the stock is down 70%. What happened?** Export licences for two of the bought-in parts arrived in late 2027. Kuwait had lost patience, took back the work and called the bond. Even after a first share sale, cash was down to about {{R('cash','Bear','FY27'):m}} just before the Soul Patts loan came due. EOS sold more shares at around {{R('px','Bear','FY28'):px}} to repay it. Other Gulf buyers waited. Revenue in 2029 was {{R('rev','Bear','FY29'):m}}, not a billion. Nothing on that list is exotic.
 
-**What would change my mind (up).** Licences granted, the first Kuwait milestone paid, and a second-half underlying EBITDA above $20M. Or a price near {{buy:px2}}.
+**What would change my mind (up).** Licences granted, the first Kuwait milestone paid, and a second-half underlying EBITDA above $20M. Or a price in my start-buying range.
 
 **What I would sell on, if I owned it.** No licences by the end of April 2027. Free cash below $100M before the Soul Patts loan is refinanced. Another share sale at a discount. A second regulator case.
 

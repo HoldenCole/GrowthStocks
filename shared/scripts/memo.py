@@ -1,6 +1,7 @@
 """companies/T/memo.md -> writeup.docx. Every number that comes from the model is a token {{expr:fmt}}, filled from results.json.
 Helpers in expr: V('val','Base'), R('rev','Base','FY30'), K('wacc','Base'), HA('Total revenue','2025-12-31'), HQ(...), REV(i) reverse-DCF column i,
-price, buy, shares, mktcap, ev, ttm, T (technicals). Formats: px, m, p, p1, x, n, n1, d."""
+ZN('start') / ZN('more') = buy ranges as text, ZV('start',1) = one zone number (0 from, 1 middle, 2 to), {{BUYZONE}} alone on a line = the standard buy section,
+price, shares, mktcap, ev, ttm, T (technicals). Formats: px, m, p, p1, x, n, n1, d."""
 import re, json, sys, datetime as dt
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor
@@ -13,6 +14,7 @@ def fm(v,f,cur):
     s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
     if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'
     if f=='px2': return f'{sg}{s}{a:,.2f}'
+    if f=='r': a=round(a,1) if a<20 else round(a) if a<100 else 5*round(a/5); return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'  # rounded: for prices that are only estimates
     if f=='m': return f'{sg}{s}{a/1000:,.1f}B' if a>=1000 else f'{sg}{s}{a:,.0f}M' if a>=10 else f'{sg}{s}{a:,.1f}M'
     if f=='p': return f'{v:.0%}'.replace('-0%','0%')
     if f=='pp': return f'{v:+.0%}'
@@ -23,12 +25,27 @@ def fm(v,f,cur):
     if f=='n2': return f'{v:,.2f}'
     if f=='d': return dt.date.fromisoformat(v).strftime('%-d %B %Y')
     return str(v)
+def rng_text(z,cur):
+    q=lambda v:fm(v,'r',cur) if z[2]<20 or v>=20 else f'{CUR[cur]}{v:,.0f}'  # both ends rounded the same way
+    return f'{q(z[0])} to {q(z[2])}'
+def zone_text(r,cur):
+    z=r['zone']; q=lambda v:fm(v,'r',cur); rg=lambda k:rng_text(z[k],cur); P=lambda k,i,f:fm(z[k][i],f,cur); rnpv='f' not in z; odds='Both ranges count my odds of the big idea. ' if r.get('frontier',{}).get('me') else ''
+    o=['## When to buy: two prices, each a range','',f"The signal today is **{z['signal'][0].lower()}**. {odds}Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.",'']
+    row=lambda a,b,c,d:f'| {a} | {b} |'+('' if rnpv else f' {c} |')+f' {d} |'
+    o+=[row('','Price','EV / sales you pay','Return a year if I am right'),'|---|---|---|'+('' if rnpv else '---|'),row('Today',P('today',0,'px2'),P('today',1,'x'),P('today',2,'p')),
+       row('Start buying',rg('start'),P('at_mid',1,'x')+' in the middle',f"{P('at_hi',2,'p')} at the top, {P('at_mid',2,'p')} in the middle"),row('Buy more',rg('more'),P('at_more',1,'x')+' in the middle',P('at_more',2,'p')+' in the middle'),'']
+    if rnpv: o+=[r['zone_note'],'']
+    else:
+        y=r['fyl'][5]; lone=' without the big idea' if odds else ''; o+=[f'| If buyers in {y} pay this many times sales | Low | Mine | High |','|---|---|---|---|']+[f"| {n} | "+' | '.join(P('s'+n,i,'x') for i in range(3))+' |' for n in('Bear','Base','Bull')]+['| Fair value per share | '+' | '.join(q(z['fv'][i]) for i in range(3))+' |','']
+        o+=[f"To earn 10% a year from today's price{lone}, buyers in {y} must pay about {P('needs',0,'x')} sales in my base case and proportionally more in the bull. I assume {P('sBase',1,'x')}." if z['need'][0]>1 else f"Today's price earns 10% a year if buyers in {y} pay {P('needs',0,'x')} sales in my base case. I assume {P('sBase',1,'x')}.",'']
+    return '\n'.join(o)
 def fill(t,text):
     r=json.loads((ROOT/f'companies/{t}/data/processed/results.json').read_text()); T=json.loads((ROOT/f'companies/{t}/data/processed/technicals.json').read_text()); cur=U[t][3]
     ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
-        FR=lambda k:r['frontier'][k],price=r['price'],buy=r['V']['buy'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
+        FR=lambda k:r['frontier'][k],ZN=lambda k:rng_text(r['zone'][k],cur),ZV=lambda k,i=1:r['zone'][k][i],price=r['price'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
+    text=text.replace('{{BUYZONE}}',zone_text(r,cur))
     def sub(z):
-        e,f=z[1].rsplit(':',1); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
+        e,f=z[1].rsplit(':',1) if not re.fullmatch(r"ZN\('\w+'\)",z[1].strip()) else (z[1],'s'); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
     return re.sub(r'\{\{(.+?)\}\}',sub,text)
 def shade(c,h):
     p=c._tc.get_or_add_tcPr(); s=OxmlElement('w:shd'); s.set(qn('w:val'),'clear'); s.set(qn('w:color'),'auto'); s.set(qn('w:fill'),h); p.append(s)

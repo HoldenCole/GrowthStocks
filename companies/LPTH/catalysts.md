@@ -25,4 +25,4 @@ I am negative on the price, so the thesis breaks if:
 1. The main camera customer places new orders of $40M or more for 2028 **and** gross margin holds above 42%. That moves the largest risk out of the bear case and supports a value of about $6 (odds of roughly 10% bear, 50% base, 40% bull).
 2. Quarterly revenue reaches $30M by June 2027 with cash operating costs still near $10M to $11M a quarter. The company would then earn real profit a year before I expect it.
 3. Lockheed Martin wins a firm production award for the Stinger replacement missile and the filing shows LightPath's content at $10,000 or more per missile.
-4. The stock falls to the buy price (about $3.10) with the backlog intact. Then the price pays for the risk.
+4. The stock falls into the start-buying range on the BuyZone tab (about $4.50 to $6) with the backlog intact. Then the price pays for the risk.

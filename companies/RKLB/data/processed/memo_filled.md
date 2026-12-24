@@ -1,6 +1,6 @@
 # Rocket Lab (RKLB): a very good company at a price that needs perfection
 
-> **Verdict: AVOID at $57.40.** Buy below **$11.02**, or $14.16 if you count my 5% odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
+> **Verdict: AVOID at $57.40.** Start buying at **$17 to $22** and buy more at **$12.80 to $16.60**, counting my 5% odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -14,6 +14,26 @@
 **How exact is this?** Not very. A reasonable range for the weighted value is $12 to $20. My cash flow model gives $11.12 for the base case and the year-five exit method gives $14.22. Priced at today's peer multiples, the businesses that already have revenue are worth about $14 a share at the low end and $22 in the middle, with nothing for Neutron. No version gets near $57.
 
 The market values the company at about $42.3B once every share is counted, not the smaller figure many data sites show. They miss the chief executive's preferred shares and the shares issued for Iridium on 17 December. That also puts it well above the small and mid cap size you asked for.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $57.40 | 23.8x | -12% |
+| Start buying | $17 to $22 | 7.9x in the middle | 7% at the top, 10% in the middle |
+| Buy more | $12.80 to $16.60 | 5.9x in the middle | 17% in the middle |
+
+| If buyers in FY31 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 1.4x | 1.9x | 2.9x |
+| Base | 3.2x | 4.3x | 6.4x |
+| Bull | 6.0x | 8.0x | 12.0x |
+| Fair value per share | $17.00 | $18.90 | $23 |
+
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 15.1x sales in my base case and proportionally more in the bull. I assume 4.3x.
+
 
 ## The case in five points
 
@@ -52,7 +72,7 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 | Worth today | $98 |
 | Chance the current price needs | 51% |
 
-**This is the real bet.** At today's price you need roughly a 51% chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from $14.70 to $18.88 and the buy price from $11.02 to $14.16. Even at 10% it is $23. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near $11.02 would pay 24 times your money.
+**This is the real bet.** At today's price you need roughly a 51% chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from $14.70 to $18.88. Even at 10% it is $23. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near $18.90 would pay 14 times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
@@ -125,7 +145,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **March 2027:** Iridium's government airtime contract ($110.5M a year) reaches the end of its extension with no signed successor.
 - **2027:** Neutron's first flight; 18 military satellites due to launch.
 
-**Chart.** The stock is 62% below its May high and 25% below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. That is a downtrend with a rally in it. The chart gives no reason to hurry, and my buy price is far below any support level on it.
+**Chart.** The stock is 62% below its May high and 25% below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. That is a downtrend with a rally in it. The chart gives no reason to hurry, and my buying ranges are far below any support level on it.
 
 ## Main risks to owning it
 

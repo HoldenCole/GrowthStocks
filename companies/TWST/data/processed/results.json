@@ -8,7 +8,7 @@
  "ttm": 459.433,
  "verdict": "Avoid at this price",
  "checks_pass": true,
- "checks_n": 106,
+ "checks_n": 108,
  "checks_failed": [],
  "V": {
   "prob": {
@@ -160,11 +160,7 @@
    "Base": null,
    "Bull": null,
    "W": -0.0995080490208995
-  },
-  "b1": 35.2693554137507,
-  "b2": 47.7285823042085,
-  "buy": 35.2693554137507,
-  "buyup": -0.71764185882835
+  }
  },
  "rows": {
   "Bear": {
@@ -9851,11 +9847,150 @@
   "odds": 0.424519228588445,
   "me": 0.05,
   "vme": 56.1990304243403,
-  "buyme": 42.1492728182552,
   "v5": 56.1990304243403,
   "v10": 65.3722536303463,
   "v20": 83.7187000423583,
   "v30": 102.06514645437
  },
- "frontier_title": "the test lab for AI-designed biology"
+ "frontier_title": "the test lab for AI-designed biology",
+ "zone": {
+  "f": [
+   0.75,
+   1,
+   1.5,
+   "Set on Inputs, same for every company"
+  ],
+  "sBear": [
+   1.5,
+   2,
+   3,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBase": [
+   3.98499805436907,
+   5.31333073915876,
+   7.96999610873815,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "sBull": [
+   6.33575360449583,
+   8.44767147266111,
+   12.6715072089917,
+   "What a buyer pays that year, per dollar of that year's sales"
+  ],
+  "ebBase": [
+   18.75,
+   25,
+   37.5,
+   "Zero means no EBITDA that year"
+  ],
+  "pBear": [
+   15.9951748362405,
+   19.3887443137597,
+   26.175883268798,
+   null
+  ],
+  "pBase": [
+   68.8041114921189,
+   87.7709240618659,
+   125.70454920136,
+   null
+  ],
+  "pBull": [
+   153.680880174644,
+   199.162798745974,
+   290.126635888636,
+   null
+  ],
+  "vBear": [
+   7.10425657513363,
+   8.15820042200518,
+   10.2660881157483,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBase": [
+   38.4426631937135,
+   44.3332027966522,
+   56.1142820025297,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "vBull": [
+   88.8896185607903,
+   103.014977873372,
+   131.265696498534,
+   "Same method and weights as Valuation. The cash flow part does not move"
+  ],
+  "w": [
+   40.6974526124839,
+   47.0258072183343,
+   59.6825164300352,
+   "The middle column ties to Valuation"
+  ],
+  "fv": [
+   50.1870935487824,
+   56.1990304243403,
+   68.2229041754561,
+   "My odds and the big idea's value are on Frontier"
+  ],
+  "start": [
+   49.5088214368589,
+   56.1990304243403,
+   66.0117619158118,
+   "A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that returns the minimum on my own multiples if that is lower"
+  ],
+  "more": [
+   37.6403201615868,
+   42.1492728182552,
+   49.5088214368589,
+   "Add. Below this range, check first whether something broke"
+  ],
+  "signal": [
+   "Too dear",
+   null,
+   null,
+   null
+  ],
+  "gap": [
+   -0.471525402963639,
+   null,
+   null,
+   null
+  ],
+  "today": [
+   124.91,
+   18.2436382839718,
+   -0.0581351252162575,
+   -0.0208958825234726
+  ],
+  "at_hi": [
+   66.0117619158118,
+   8.99418085176353,
+   0.0700000000000001,
+   0.112305420605507
+  ],
+  "at_mid": [
+   56.1990304243403,
+   7.45317648259513,
+   0.105,
+   0.148689242774847
+  ],
+  "at_more": [
+   42.1492728182552,
+   5.24678391233563,
+   0.170442344358937,
+   0.216719031903424
+  ],
+  "need": [
+   2.2740236733761,
+   null,
+   null,
+   "Weighted year-5 price, big idea left out"
+  ],
+  "needs": [
+   12.082639885324,
+   null,
+   null,
+   null
+  ]
+ }
 }

@@ -2,7 +2,7 @@
 
 > **YARDSTICK, not a frontier idea.** BWXT is a mature company with a 70-year record of building reactors. Its market value is about $12.7B, above the small and mid cap range you asked for. I model it only so the young, fast-growing names have something solid to be measured against.
 
-> **Verdict: WATCH at $141.30.** Buy below **$84**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of 23 December 2026.
+> **Verdict: WATCH at $141.30.** Start buying at **$90 to $120** and buy more at **$73 to $90**. Confidence: medium on the range, low on the exact value, because the largest growth pieces after 2030 are not signed yet. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -17,6 +17,26 @@ Returns include dividends. The last column is the return on the weighted price. 
 
 **How exact is this?** A fair range for the weighted value is $95 to $130. The base case cash flow model gives $100. The year-five exit value gives $127. The exit is higher because big defence companies trade at multiples that my cash flows do not support at a 8.5% return. A third check, adding up today's businesses at peer multiples, gives $74, $98 or $119 a share. None of these reaches $141.
 
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | EV / sales you pay | Return a year if I am right |
+|---|---|---|---|
+| Today | $141.30 | 3.8x | 4% |
+| Start buying | $90 to $120 | 3.1x in the middle | 7% at the top, 8% in the middle |
+| Buy more | $73 to $90 | 2.4x in the middle | 15% in the middle |
+
+| If buyers in FY31 pay this many times sales | Low | Mine | High |
+|---|---|---|---|
+| Bear | 1.1x | 1.5x | 2.2x |
+| Base | 2.3x | 3.0x | 4.5x |
+| Bull | 3.0x | 4.0x | 6.0x |
+| Fair value per share | $97 | $110 | $145 |
+
+To earn 10% a year from today's price, buyers in FY31 must pay about 3.7x sales in my base case and proportionally more in the bull. I assume 3.0x.
+
+
 ## The case in five points
 
 1. **Nobody else can do the core job.** Management says BWXT is the only supplier of reactors and fuel for US submarines and aircraft carriers, with 425 delivered. Backlog is $8.6B.
@@ -27,7 +47,7 @@ Returns include dividends. The last column is the return on the weighted price. 
 
 ![Value per share by scenario against today's price](charts/value.png)
 
-**Why the buy price is $84.** Every company in this project gets the same 25% margin of safety. For a business this steady that is strict: at $84 the weighted return would be about 18% a year. If 15% a year is enough for you, the price is about $94. Both are below the November low close of $108.54.
+**Why the range stops at $120.** High multiples alone would stretch it to $143, about today's price. But on my own multiples today's price returns only 4% a year, less than a ten-year Treasury at 5%. So I stop where I still expect 7%. The November low close of $108.54 was inside the range.
 
 ## Where I differ from the market, and why the market may be right
 
@@ -159,7 +179,7 @@ I weight a ten-year cash flow model equally with a year-five exit value.
 
 **It is three years on and the stock is down 60%. What happened?** Congress bought one Virginia submarine instead of two for two years running. A safety finding stopped a fuel plant, and one-off costs reached $90M in 2028. Ontario paused its next three small reactors after the first ran far over budget. Free cash flow fell to $141M from $338M in 2026. The company still earned $251M in 2029, but the shares had gone from 30 to about 20 times earnings.
 
-**What would make me change my mind (up).** Signed orders for at least two more small reactors or one AP1000 set with a dollar value. Or a naval pricing agreement that holds government margin above 22%. Or a price near $84.
+**What would make me change my mind (up).** Signed orders for at least two more small reactors or one AP1000 set with a dollar value. Or a naval pricing agreement that holds government margin above 22%. Or a price in my start-buying range.
 
 **What I would sell on, if I owned it.** Orders below revenue for four quarters in a row. Government margin below 19%. A fuel plant stopped for more than three months. A budget with one Virginia submarine a year. A purchase above $1B while organic growth slows.
 
