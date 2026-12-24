@@ -4,12 +4,12 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
-| Any day | First production order for the Next Generation Interceptor (management: possibly before the end of 2026) | $50M or more a year, with options | No order by mid-2027 | `or_n`. About 50 cents of base value if it slips past 2031 |
+| Any day | First production order for the Next Generation Interceptor (management: possibly before the end of 2026) | $50M or more a year, with options | No order by mid-2027 | `or_n`. About 75 cents of base value if it slips past 2031 |
 | About March 2027 (est.) | Q4 results, 2027 guide, first auditor opinion on controls | Gross margin 15% or more; guide above $485M | Margin below 12%; guide below $440M | `df_c`, `or_i`, `sg_a`, all 2027 inputs |
 | 19 Mar 2027 | Temporary US government funding ends | Full-year NASA and defence budgets | Shutdown or cuts | `aw_n`, `or_i`, `sl_na` |
-| About 15 Apr 2027 | First NASA station awards, at least two winners | Starlab wins with more than the $100M minimum | Starlab is not picked: the station is worth nothing | `sl_a`. With no station in any case, weighted value falls from $8.70 to $5.68 |
+| About 15 Apr 2027 | First NASA station awards, at least two winners | Starlab wins with more than the $100M minimum | Starlab is not picked: the station is worth nothing | `sl_a`. With no station in any case, weighted value falls from $7.38 to $4.13 |
 | Spring 2027 | Pueblo plant: first units | Volume orders named | Plant opens without orders | `df_c`, `cx_c` |
-| 2027 | Griffin-1 Moon landing | Upright landing | Lost, or tips over | `aw_n`, `ln_c`. About 75 cents of base value; takes bear odds to about 45% |
+| 2027 | Griffin-1 Moon landing | Upright landing | Lost, or tips over | `aw_n`, `ln_c`. About 55 cents of base value; takes bear odds to about 45% |
 | 2027 | Next phase of space-based interceptors | Voyager's customers are among the few chosen | Dropped | `or_i`. The largest driver of the base case |
 | Q4 2027 | Company promise: positive EBITDA | Zero or better | Below -$15M | `sg_a`, `df_c`; bull odds |
 | No date | Investor day, postponed from 3 December 2026 | Full plan with Astrobotic and station prices | Postponed again | All |

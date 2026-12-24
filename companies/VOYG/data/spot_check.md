@@ -18,6 +18,12 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 | 12 | Customer advances | 113.975 | 74,233 + 39,742 | yes | Company facts |
 | 13 | Operating cash flow / capex, nine months | -113.731 / 114.839 | -113,731 / 114,839 | yes | Company facts |
 | 14 | Firm contracts | 608.0 | 608,000 | yes | Company facts |
+| 15 | Firm contracts by year: rest of 2026, 2027, later | 93.8; 335.3; 178.9 | same | yes. No split between Astrobotic and the rest | [R19](https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/R19.htm) |
+| 16 | Earn-out at purchase; settled in Q3; most still payable | 116.2; 69.5 (38.2 cash, 31.3 stock); 59.3 | same | yes. The 46.7 left at fair value is my subtraction | [R11](https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/R11.htm) |
+| 17 | Earn-outs in current payables | 24.507, of which ExoTerra 7.395 | 24,507; 7,395 in June | yes. The split is my inference | [R15](https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/R15.htm) |
+| 18 | Other long-term liabilities, June and September | 3.633; 66.144 | 3,633; 66,144 | yes. 29.6 of earn-out and 32.9 of contract losses is my split | [R2](https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/R2.htm) |
+| 19 | Outside money into the station venture: 2025, Q1, Q2, Q3 2026 | 81.72; 7.039; 12.028; 2.011 | same (quarters by subtraction) | yes. The price per stake is my arithmetic | Cash flow statements |
+| 20 | Voyager's stake: Dec 2024, Dec 2025, Mar, Jun, Sep 2026 | 66.9%, 61.9%, 61.8%, 61.2%, 61.1% | same | yes, but June was read only in a search extract | 10-K and 10-Q notes; [R23](https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/R23.htm) |
 
 ## History corrections made in model.py
 
@@ -29,4 +35,4 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 | Balance sheets for December 2023 and March 2025 | Not in SEC data because the company was private. From the FMP service | Total assets 188.9 and 365.5 |
 | June 2025 listing proceeds moved out of other financing | Separate XBRL tag | 409.4 |
 | Station venture taken out in Q4 2026 | It has its own owners and cash, and I value it separately. All lines sum to zero | Cash 45.3, plant 159.4, equity 171.8 of which 49.1 belongs to others |
-| Long-dated contract losses moved to current liabilities in Q4 2026 | So that using them costs cash in the cash flow model | 30.8, my estimate |
+| Long-dated contract losses moved to current liabilities in Q4 2026 | So that using them costs cash in the cash flow model | 32.9, my estimate |
