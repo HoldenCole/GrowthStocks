@@ -1,0 +1,916 @@
+line,freq,period_end,value,tag,form,accession,filed
+revenue,A,2020-12-31,35160000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0000950170-23-006499,2023-03-07
+cogs,A,2020-12-31,46977000,CostOfRevenue,10-K,0000950170-23-006499,2023-03-07
+gross_profit,A,2020-12-31,-11817000,GrossProfit,10-K,0000950170-23-006499,2023-03-07
+rnd,A,2020-12-31,19142000,ResearchAndDevelopmentExpense,10-K,0000950170-23-006499,2023-03-07
+sga,A,2020-12-31,23993000,SellingGeneralAndAdministrativeExpense,10-K,0000950170-23-006499,2023-03-07
+opex,A,2020-12-31,43135000,OperatingExpenses,10-K,0000950170-23-006499,2023-03-07
+op_income,A,2020-12-31,-54952000,OperatingIncomeLoss,10-K,0000950170-23-006499,2023-03-07
+pretax,A,2020-12-31,-54538000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0000950170-23-006499,2023-03-07
+tax,A,2020-12-31,467000,IncomeTaxExpenseBenefit,10-K,0000950170-23-006499,2023-03-07
+net_income,A,2020-12-31,-55005000,ProfitLoss,10-K,0000950170-23-006499,2023-03-07
+ni_parent,A,2020-12-31,-55005000,NetIncomeLoss,10-K,0000950170-23-006499,2023-03-07
+cfo,A,2020-12-31,-27757000,NetCashProvidedByUsedInOperatingActivities,10-K,0000950170-23-006499,2023-03-07
+cfi,A,2020-12-31,-37329000,NetCashProvidedByUsedInInvestingActivities,10-K,0000950170-23-006499,2023-03-07
+cff,A,2020-12-31,21478000,NetCashProvidedByUsedInFinancingActivities,10-K,0000950170-23-006499,2023-03-07
+fx,A,2020-12-31,-153000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0000950170-23-006499,2023-03-07
+dcash,A,2020-12-31,-43761000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0000950170-23-006499,2023-03-07
+capex,A,2020-12-31,25121000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0000950170-23-006499,2023-03-07
+acq,A,2020-12-31,12208000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0000950170-23-006499,2023-03-07
+da,A,2020-12-31,9339000,DepreciationAndAmortization,10-K,0000950170-23-006499,2023-03-07
+sbc,A,2020-12-31,4218000,ShareBasedCompensation,10-K,0000950170-23-006499,2023-03-07
+shares_wtd,A,2020-12-31,75414888,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0000950170-23-006499,2023-03-07
+cash,A,2020-12-31,52792000,CashAndCashEquivalentsAtCarryingValue,10-K,0000950170-22-004458,2022-03-24
+cash_restricted_total,A,2020-12-31,53933000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0000950170-24-022160,2024-02-28
+ar,A,2020-12-31,2730000,AccountsReceivableNetCurrent,10-K,0000950170-22-004458,2022-03-24
+contract_assets,A,2020-12-31,2045000,ContractWithCustomerAssetNetCurrent,10-K,0000950170-22-004458,2022-03-24
+inventory,A,2020-12-31,26135000,InventoryNet,10-K,0000950170-22-004458,2022-03-24
+prepaids,A,2020-12-31,9412000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0000950170-22-004458,2022-03-24
+cur_assets,A,2020-12-31,93114000,AssetsCurrent,10-K,0000950170-22-004458,2022-03-24
+ppe,A,2020-12-31,49832000,PropertyPlantAndEquipmentNet,10-K,0000950170-22-004458,2022-03-24
+goodwill,A,2020-12-31,3133000,Goodwill,10-K,0000950170-23-006499,2023-03-07
+intangibles,A,2020-12-31,11349000,IntangibleAssetsNetExcludingGoodwill,10-K,0000950170-22-004458,2022-03-24
+assets,A,2020-12-31,187869000,Assets,10-K,0000950170-22-004458,2022-03-24
+ap,A,2020-12-31,3368000,AccountsPayableCurrent,10-K,0000950170-22-004458,2022-03-24
+accrued,A,2020-12-31,6571000,AccruedLiabilitiesCurrent,10-K,0000950170-22-004458,2022-03-24
+contract_liab_cur,A,2020-12-31,26132000,ContractWithCustomerLiabilityCurrent,10-K,0000950170-22-004458,2022-03-24
+cur_liab,A,2020-12-31,48419000,LiabilitiesCurrent,10-K,0000950170-22-004458,2022-03-24
+debt_cur,A,2020-12-31,0,LongTermDebtCurrent,10-K,0000950170-22-004458,2022-03-24
+debt_nc,A,2020-12-31,0,LongTermDebtNoncurrent,10-K,0000950170-22-004458,2022-03-24
+liabilities,A,2020-12-31,79617000,Liabilities,10-K,0000950170-22-004458,2022-03-24
+equity_total,A,2020-12-31,-166708000,StockholdersEquity,10-K,0000950170-24-022160,2024-02-28
+equity_parent,A,2020-12-31,-166708000,StockholdersEquity,10-K,0000950170-24-022160,2024-02-28
+mezz,A,2020-12-31,280257330,TemporaryEquityCarryingAmountAttributableToParent,10-Q,0001193125-21-234954,2021-08-03
+liab_equity,A,2020-12-31,187869000,LiabilitiesAndStockholdersEquity,10-K,0000950170-22-004458,2022-03-24
+rpo,A,2020-12-31,82039000,RevenueRemainingPerformanceObligation,10-Q,0001193125-21-330184,2021-11-15
+revenue,A,2021-12-31,62237000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0000950170-24-022160,2024-02-28
+cogs,A,2021-12-31,64130000,CostOfRevenue,10-K,0000950170-24-022160,2024-02-28
+gross_profit,A,2021-12-31,-1893000,GrossProfit,10-K,0000950170-24-022160,2024-02-28
+rnd,A,2021-12-31,41765000,ResearchAndDevelopmentExpense,10-K,0000950170-24-022160,2024-02-28
+sga,A,2021-12-31,58395000,SellingGeneralAndAdministrativeExpense,10-K,0000950170-24-022160,2024-02-28
+opex,A,2021-12-31,100160000,OperatingExpenses,10-K,0000950170-24-022160,2024-02-28
+op_income,A,2021-12-31,-102053000,OperatingIncomeLoss,10-K,0000950170-24-022160,2024-02-28
+pretax,A,2021-12-31,-124840000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0000950170-24-022160,2024-02-28
+tax,A,2021-12-31,-7520000,IncomeTaxExpenseBenefit,10-K,0000950170-24-022160,2024-02-28
+net_income,A,2021-12-31,-117320000,ProfitLoss,10-K,0000950170-24-022160,2024-02-28
+ni_parent,A,2021-12-31,-117320000,NetIncomeLoss,DEF 14A,0001628280-26-023922,2026-04-06
+cfo,A,2021-12-31,-71791000,NetCashProvidedByUsedInOperatingActivities,10-K,0000950170-24-022160,2024-02-28
+cfi,A,2021-12-31,-92134000,NetCashProvidedByUsedInInvestingActivities,10-K,0000950170-24-022160,2024-02-28
+cff,A,2021-12-31,799939000,NetCashProvidedByUsedInFinancingActivities,10-K,0000950170-24-022160,2024-02-28
+fx,A,2021-12-31,2128000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0000950170-24-022160,2024-02-28
+dcash,A,2021-12-31,638142000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0000950170-24-022160,2024-02-28
+capex,A,2021-12-31,25699000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0000950170-24-022160,2024-02-28
+acq,A,2021-12-31,66435000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0000950170-24-022160,2024-02-28
+da,A,2021-12-31,10851000,DepreciationAndAmortization,10-K,0000950170-24-022160,2024-02-28
+sbc,A,2021-12-31,32557000,ShareBasedCompensation,10-K,0000950170-24-022160,2024-02-28
+shares_wtd,A,2021-12-31,209895135,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0000950170-24-022160,2024-02-28
+cash,A,2021-12-31,690959000,CashAndCashEquivalentsAtCarryingValue,10-K,0000950170-23-006499,2023-03-07
+cash_restricted_total,A,2021-12-31,692075000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001628280-25-008724,2025-02-27
+st_inv,A,2021-12-31,0,MarketableSecuritiesCurrent,10-K,0000950170-23-006499,2023-03-07
+lt_inv,A,2021-12-31,0,MarketableSecuritiesNoncurrent,10-K,0000950170-23-006499,2023-03-07
+ar,A,2021-12-31,13957000,AccountsReceivableNetCurrent,10-K,0000950170-23-006499,2023-03-07
+contract_assets,A,2021-12-31,2490000,ContractWithCustomerAssetNetCurrent,10-K,0000950170-23-006499,2023-03-07
+inventory,A,2021-12-31,47904000,InventoryNet,10-K,0000950170-23-006499,2023-03-07
+prepaids,A,2021-12-31,19454000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0000950170-23-006499,2023-03-07
+cur_assets,A,2021-12-31,774764000,AssetsCurrent,10-K,0000950170-23-006499,2023-03-07
+ppe,A,2021-12-31,65339000,PropertyPlantAndEquipmentNet,10-K,0000950170-23-006499,2023-03-07
+goodwill,A,2021-12-31,43308000,Goodwill,10-K,0000950170-24-022160,2024-02-28
+intangibles,A,2021-12-31,57487000,IntangibleAssetsNetExcludingGoodwill,10-K,0000950170-23-006499,2023-03-07
+assets,A,2021-12-31,980847000,Assets,10-K,0000950170-23-006499,2023-03-07
+ap,A,2021-12-31,3489000,AccountsPayableCurrent,10-K,0000950170-23-006499,2023-03-07
+accrued,A,2021-12-31,10977000,AccruedLiabilitiesCurrent,10-K,0000950170-23-006499,2023-03-07
+contract_liab_cur,A,2021-12-31,59749000,ContractWithCustomerLiabilityCurrent,10-K,0000950170-23-006499,2023-03-07
+cur_liab,A,2021-12-31,96307000,LiabilitiesCurrent,10-K,0000950170-23-006499,2023-03-07
+debt_cur,A,2021-12-31,2827000,LongTermDebtCurrent,10-K,0000950170-23-006499,2023-03-07
+debt_nc,A,2021-12-31,97297000,LongTermDebtNoncurrent,10-K,0000950170-23-006499,2023-03-07
+liabilities,A,2021-12-31,282399000,Liabilities,10-K,0000950170-23-006499,2023-03-07
+equity_total,A,2021-12-31,698448000,StockholdersEquity,10-K,0001628280-25-008724,2025-02-27
+equity_parent,A,2021-12-31,698448000,StockholdersEquity,10-K,0001628280-25-008724,2025-02-27
+liab_equity,A,2021-12-31,980847000,LiabilitiesAndStockholdersEquity,10-K,0000950170-23-006499,2023-03-07
+rpo,A,2021-12-31,241463000,RevenueRemainingPerformanceObligation,10-K,0000950170-22-004458,2022-03-24
+revenue,A,2022-12-31,210996000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0001628280-25-008724,2025-02-27
+cogs,A,2022-12-31,192006000,CostOfRevenue,10-K,0001628280-25-008724,2025-02-27
+gross_profit,A,2022-12-31,18990000,GrossProfit,10-K,0001628280-25-008724,2025-02-27
+rnd,A,2022-12-31,65168000,ResearchAndDevelopmentExpense,10-K,0001628280-25-008724,2025-02-27
+sga,A,2022-12-31,89026000,SellingGeneralAndAdministrativeExpense,10-K,0001628280-25-008724,2025-02-27
+opex,A,2022-12-31,154194000,OperatingExpenses,10-K,0001628280-25-008724,2025-02-27
+op_income,A,2022-12-31,-135204000,OperatingIncomeLoss,10-K,0001628280-25-008724,2025-02-27
+pretax,A,2022-12-31,-132946000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0001628280-25-008724,2025-02-27
+tax,A,2022-12-31,2998000,IncomeTaxExpenseBenefit,10-K,0001628280-25-008724,2025-02-27
+net_income,A,2022-12-31,-135944000,ProfitLoss,10-K,0001628280-25-008724,2025-02-27
+ni_parent,A,2022-12-31,-135944000,NetIncomeLoss,DEF 14A,0001628280-26-023922,2026-04-06
+cfo,A,2022-12-31,-106538000,NetCashProvidedByUsedInOperatingActivities,10-K,0001628280-25-008724,2025-02-27
+cfi,A,2022-12-31,-346079000,NetCashProvidedByUsedInInvestingActivities,10-K,0001628280-25-008724,2025-02-27
+cff,A,2022-12-31,2041000,NetCashProvidedByUsedInFinancingActivities,10-K,0001628280-25-008724,2025-02-27
+fx,A,2022-12-31,4372000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001628280-25-008724,2025-02-27
+dcash,A,2022-12-31,-446204000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0001628280-25-008724,2025-02-27
+capex,A,2022-12-31,42412000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0001628280-25-008724,2025-02-27
+acq,A,2022-12-31,65824000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0001628280-25-008724,2025-02-27
+da,A,2022-12-31,29947000,DepreciationAndAmortization,10-K,0001628280-25-008724,2025-02-27
+sbc,A,2022-12-31,55649000,ShareBasedCompensation,10-K,0001628280-25-008724,2025-02-27
+shares_wtd,A,2022-12-31,466214095,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0001628280-25-008724,2025-02-27
+cash,A,2022-12-31,242515000,CashAndCashEquivalentsAtCarryingValue,10-K,0000950170-24-022160,2024-02-28
+cash_restricted_total,A,2022-12-31,245871000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+st_inv,A,2022-12-31,229276000,MarketableSecuritiesCurrent,10-K,0000950170-24-022160,2024-02-28
+lt_inv,A,2022-12-31,9193000,MarketableSecuritiesNoncurrent,10-K,0000950170-24-022160,2024-02-28
+ar,A,2022-12-31,36572000,AccountsReceivableNetCurrent,10-K,0000950170-24-022160,2024-02-28
+contract_assets,A,2022-12-31,9451000,ContractWithCustomerAssetNetCurrent,10-K,0000950170-24-022160,2024-02-28
+inventory,A,2022-12-31,92279000,InventoryNet,10-K,0000950170-24-022160,2024-02-28
+prepaids,A,2022-12-31,52201000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0000950170-24-022160,2024-02-28
+cur_assets,A,2022-12-31,662294000,AssetsCurrent,10-K,0000950170-24-022160,2024-02-28
+ppe,A,2022-12-31,101514000,PropertyPlantAndEquipmentNet,10-K,0000950170-24-022160,2024-02-28
+goodwill,A,2022-12-31,71020000,Goodwill,10-K,0000950170-24-022160,2024-02-28
+intangibles,A,2022-12-31,79692000,IntangibleAssetsNetExcludingGoodwill,10-K,0000950170-24-022160,2024-02-28
+assets,A,2022-12-31,989123000,Assets,10-K,0000950170-24-022160,2024-02-28
+ap,A,2022-12-31,12084000,AccountsPayableCurrent,10-K,0000950170-24-022160,2024-02-28
+accrued,A,2022-12-31,8723000,AccruedLiabilitiesCurrent,10-K,0000950170-24-022160,2024-02-28
+contract_liab_cur,A,2022-12-31,108344000,ContractWithCustomerLiabilityCurrent,10-K,0000950170-24-022160,2024-02-28
+cur_liab,A,2022-12-31,162940000,LiabilitiesCurrent,10-K,0000950170-24-022160,2024-02-28
+debt_cur,A,2022-12-31,2906000,LongTermDebtCurrent,10-K,0000950170-24-022160,2024-02-28
+debt_nc,A,2022-12-31,100043000,LongTermDebtNoncurrent,10-K,0000950170-24-022160,2024-02-28
+liabilities,A,2022-12-31,315917000,Liabilities,10-K,0000950170-24-022160,2024-02-28
+equity_total,A,2022-12-31,673206000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+equity_parent,A,2022-12-31,673206000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+liab_equity,A,2022-12-31,989123000,LiabilitiesAndStockholdersEquity,10-K,0000950170-24-022160,2024-02-28
+rpo,A,2022-12-31,503600000,RevenueRemainingPerformanceObligation,10-K,0000950170-23-006499,2023-03-07
+revenue,A,2023-12-31,244592000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0001819994-26-000013,2026-02-26
+cogs,A,2023-12-31,193183000,CostOfRevenue,10-K,0001819994-26-000013,2026-02-26
+gross_profit,A,2023-12-31,51409000,GrossProfit,10-K,0001819994-26-000013,2026-02-26
+rnd,A,2023-12-31,119054000,ResearchAndDevelopmentExpense,10-K,0001819994-26-000013,2026-02-26
+sga,A,2023-12-31,110273000,SellingGeneralAndAdministrativeExpense,10-K,0001819994-26-000013,2026-02-26
+opex,A,2023-12-31,229327000,OperatingExpenses,10-K,0001819994-26-000013,2026-02-26
+op_income,A,2023-12-31,-177918000,OperatingIncomeLoss,10-K,0001819994-26-000013,2026-02-26
+interest_exp,A,2023-12-31,17525000,InterestExpenseNonoperating,10-K,0001819994-26-000013,2026-02-26
+pretax,A,2023-12-31,-178921000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0001819994-26-000013,2026-02-26
+tax,A,2023-12-31,3650000,IncomeTaxExpenseBenefit,10-K,0001819994-26-000013,2026-02-26
+net_income,A,2023-12-31,-182571000,ProfitLoss,10-K,0001819994-26-000013,2026-02-26
+ni_parent,A,2023-12-31,-182571000,NetIncomeLoss,DEF 14A,0001628280-26-023922,2026-04-06
+cfo,A,2023-12-31,-98867000,NetCashProvidedByUsedInOperatingActivities,10-K,0001819994-26-000013,2026-02-26
+cfi,A,2023-12-31,12018000,NetCashProvidedByUsedInInvestingActivities,10-K,0001819994-26-000013,2026-02-26
+cff,A,2023-12-31,7369000,NetCashProvidedByUsedInFinancingActivities,10-K,0001819994-26-000013,2026-02-26
+fx,A,2023-12-31,43000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+dcash,A,2023-12-31,-79437000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0001819994-26-000013,2026-02-26
+capex,A,2023-12-31,54707000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0001819994-26-000013,2026-02-26
+acq,A,2023-12-31,18966000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0001819994-26-000013,2026-02-26
+da,A,2023-12-31,29744000,DepreciationAndAmortization,10-K,0001819994-26-000013,2026-02-26
+sbc,A,2023-12-31,53461000,ShareBasedCompensation,10-K,0001819994-26-000013,2026-02-26
+equity_iss,A,2023-12-31,0,ProceedsFromIssuanceOfCommonStock,10-K,0001819994-26-000013,2026-02-26
+shares_wtd,A,2023-12-31,481768060,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0001819994-26-000013,2026-02-26
+cash,A,2023-12-31,162518000,CashAndCashEquivalentsAtCarryingValue,10-K,0001628280-25-008724,2025-02-27
+cash_restricted_total,A,2023-12-31,166434000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+st_inv,A,2023-12-31,82255000,MarketableSecuritiesCurrent,10-K,0001628280-25-008724,2025-02-27
+lt_inv,A,2023-12-31,79247000,MarketableSecuritiesNoncurrent,10-K,0001628280-25-008724,2025-02-27
+ar,A,2023-12-31,35176000,AccountsReceivableNetCurrent,10-K,0001628280-25-008724,2025-02-27
+contract_assets,A,2023-12-31,12951000,ContractWithCustomerAssetNetCurrent,10-K,0001628280-25-008724,2025-02-27
+inventory,A,2023-12-31,107857000,InventoryNet,10-K,0001628280-25-008724,2025-02-27
+prepaids,A,2023-12-31,66949000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0001628280-25-008724,2025-02-27
+cur_assets,A,2023-12-31,476722000,AssetsCurrent,10-K,0001628280-25-008724,2025-02-27
+ppe,A,2023-12-31,145409000,PropertyPlantAndEquipmentNet,10-K,0001628280-25-008724,2025-02-27
+goodwill,A,2023-12-31,71020000,Goodwill,10-K,0001628280-25-008724,2025-02-27
+intangibles,A,2023-12-31,68094000,IntangibleAssetsNetExcludingGoodwill,10-K,0001628280-25-008724,2025-02-27
+assets,A,2023-12-31,941211000,Assets,10-K,0001628280-25-008724,2025-02-27
+ap,A,2023-12-31,29303000,AccountsPayableCurrent,10-K,0001628280-25-008724,2025-02-27
+accrued,A,2023-12-31,5590000,AccruedLiabilitiesCurrent,10-K,0001628280-25-008724,2025-02-27
+contract_liab_cur,A,2023-12-31,139338000,ContractWithCustomerLiabilityCurrent,10-K,0001628280-25-008724,2025-02-27
+cur_liab,A,2023-12-31,223373000,LiabilitiesCurrent,10-K,0001628280-25-008724,2025-02-27
+debt_cur,A,2023-12-31,17764000,LongTermDebtCurrent,10-K,0001628280-25-008724,2025-02-27
+debt_nc,A,2023-12-31,87587000,LongTermDebtNoncurrent,10-K,0001628280-25-008724,2025-02-27
+liabilities,A,2023-12-31,386667000,Liabilities,10-K,0001628280-25-008724,2025-02-27
+equity_total,A,2023-12-31,554544000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+equity_parent,A,2023-12-31,554544000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+liab_equity,A,2023-12-31,941211000,LiabilitiesAndStockholdersEquity,10-K,0001628280-25-008724,2025-02-27
+rpo,A,2023-12-31,1046126000,RevenueRemainingPerformanceObligation,10-K,0000950170-24-022160,2024-02-28
+revenue,A,2024-12-31,436214000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0001819994-26-000013,2026-02-26
+cogs,A,2024-12-31,320065000,CostOfRevenue,10-K,0001819994-26-000013,2026-02-26
+gross_profit,A,2024-12-31,116149000,GrossProfit,10-K,0001819994-26-000013,2026-02-26
+rnd,A,2024-12-31,174394000,ResearchAndDevelopmentExpense,10-K,0001819994-26-000013,2026-02-26
+sga,A,2024-12-31,131556000,SellingGeneralAndAdministrativeExpense,10-K,0001819994-26-000013,2026-02-26
+opex,A,2024-12-31,305950000,OperatingExpenses,10-K,0001819994-26-000013,2026-02-26
+op_income,A,2024-12-31,-189801000,OperatingIncomeLoss,10-K,0001819994-26-000013,2026-02-26
+interest_exp,A,2024-12-31,26179000,InterestExpenseNonoperating,10-K,0001819994-26-000013,2026-02-26
+pretax,A,2024-12-31,-189411000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0001819994-26-000013,2026-02-26
+tax,A,2024-12-31,764000,IncomeTaxExpenseBenefit,10-K,0001819994-26-000013,2026-02-26
+net_income,A,2024-12-31,-190175000,ProfitLoss,10-K,0001819994-26-000013,2026-02-26
+ni_parent,A,2024-12-31,-190175000,NetIncomeLoss,DEF 14A,0001628280-26-023922,2026-04-06
+cfo,A,2024-12-31,-48890000,NetCashProvidedByUsedInOperatingActivities,10-K,0001819994-26-000013,2026-02-26
+cfi,A,2024-12-31,-98327000,NetCashProvidedByUsedInInvestingActivities,10-K,0001819994-26-000013,2026-02-26
+cff,A,2024-12-31,256682000,NetCashProvidedByUsedInFinancingActivities,10-K,0001819994-26-000013,2026-02-26
+fx,A,2024-12-31,-597000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+dcash,A,2024-12-31,108868000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0001819994-26-000013,2026-02-26
+capex,A,2024-12-31,67093000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0001819994-26-000013,2026-02-26
+acq,A,2024-12-31,0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0001819994-26-000013,2026-02-26
+da,A,2024-12-31,33655000,DepreciationAndAmortization,10-K,0001819994-26-000013,2026-02-26
+sbc,A,2024-12-31,56816000,ShareBasedCompensation,10-K,0001819994-26-000013,2026-02-26
+equity_iss,A,2024-12-31,0,ProceedsFromIssuanceOfCommonStock,10-K,0001819994-26-000013,2026-02-26
+shares_wtd,A,2024-12-31,495929861,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0001819994-26-000013,2026-02-26
+cash,A,2024-12-31,271042000,CashAndCashEquivalentsAtCarryingValue,10-K,0001819994-26-000013,2026-02-26
+cash_restricted_total,A,2024-12-31,275302000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,A,2024-12-31,147948000,MarketableSecuritiesCurrent,10-K,0001819994-26-000013,2026-02-26
+lt_inv,A,2024-12-31,60686000,MarketableSecuritiesNoncurrent,10-K,0001819994-26-000013,2026-02-26
+ar,A,2024-12-31,36440000,AccountsReceivableNetCurrent,10-K,0001819994-26-000013,2026-02-26
+contract_assets,A,2024-12-31,63108000,ContractWithCustomerAssetNetCurrent,10-K,0001819994-26-000013,2026-02-26
+inventory,A,2024-12-31,119074000,InventoryNet,10-K,0001819994-26-000013,2026-02-26
+prepaids,A,2024-12-31,55009000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0001819994-26-000013,2026-02-26
+cur_assets,A,2024-12-31,692621000,AssetsCurrent,10-K,0001819994-26-000013,2026-02-26
+ppe,A,2024-12-31,194838000,PropertyPlantAndEquipmentNet,10-K,0001819994-26-000013,2026-02-26
+goodwill,A,2024-12-31,71020000,Goodwill,10-K,0001819994-26-000013,2026-02-26
+intangibles,A,2024-12-31,58637000,IntangibleAssetsNetExcludingGoodwill,10-K,0001819994-26-000013,2026-02-26
+assets,A,2024-12-31,1184342000,Assets,10-K,0001819994-26-000013,2026-02-26
+ap,A,2024-12-31,53059000,AccountsPayableCurrent,10-K,0001819994-26-000013,2026-02-26
+accrued,A,2024-12-31,19460000,AccruedLiabilitiesCurrent,10-K,0001819994-26-000013,2026-02-26
+contract_liab_cur,A,2024-12-31,216160000,ContractWithCustomerLiabilityCurrent,10-K,0001819994-26-000013,2026-02-26
+cur_liab,A,2024-12-31,339525000,LiabilitiesCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_cur,A,2024-12-31,12045000,LongTermDebtCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_nc,A,2024-12-31,44049000,LongTermDebtNoncurrent,10-K,0001819994-26-000013,2026-02-26
+liabilities,A,2024-12-31,801889000,Liabilities,10-K,0001819994-26-000013,2026-02-26
+equity_total,A,2024-12-31,382453000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,A,2024-12-31,382453000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,A,2024-12-31,1184342000,LiabilitiesAndStockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+rpo,A,2024-12-31,1067037000,RevenueRemainingPerformanceObligation,10-K,0001628280-25-008724,2025-02-27
+revenue,A,2025-12-31,601799000,RevenueFromContractWithCustomerExcludingAssessedTax,10-K,0001819994-26-000013,2026-02-26
+cogs,A,2025-12-31,394618000,CostOfRevenue,10-K,0001819994-26-000013,2026-02-26
+gross_profit,A,2025-12-31,207181000,GrossProfit,10-K,0001819994-26-000013,2026-02-26
+rnd,A,2025-12-31,270716000,ResearchAndDevelopmentExpense,10-K,0001819994-26-000013,2026-02-26
+sga,A,2025-12-31,165303000,SellingGeneralAndAdministrativeExpense,10-K,0001819994-26-000013,2026-02-26
+opex,A,2025-12-31,436019000,OperatingExpenses,10-K,0001819994-26-000013,2026-02-26
+op_income,A,2025-12-31,-228838000,OperatingIncomeLoss,10-K,0001819994-26-000013,2026-02-26
+interest_exp,A,2025-12-31,26489000,InterestExpenseNonoperating,10-K,0001819994-26-000013,2026-02-26
+pretax,A,2025-12-31,-225897000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,0001819994-26-000013,2026-02-26
+tax,A,2025-12-31,-27688000,IncomeTaxExpenseBenefit,10-K,0001819994-26-000013,2026-02-26
+net_income,A,2025-12-31,-198209000,ProfitLoss,10-K,0001819994-26-000013,2026-02-26
+ni_parent,A,2025-12-31,-198209000,NetIncomeLoss,DEF 14A,0001628280-26-023922,2026-04-06
+cfo,A,2025-12-31,-165521000,NetCashProvidedByUsedInOperatingActivities,10-K,0001819994-26-000013,2026-02-26
+cfi,A,2025-12-31,-347397000,NetCashProvidedByUsedInInvestingActivities,10-K,0001819994-26-000013,2026-02-26
+cff,A,2025-12-31,1071271000,NetCashProvidedByUsedInFinancingActivities,10-K,0001819994-26-000013,2026-02-26
+fx,A,2025-12-31,-110000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+dcash,A,2025-12-31,558243000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-K,0001819994-26-000013,2026-02-26
+capex,A,2025-12-31,156285000,PaymentsToAcquirePropertyPlantAndEquipment,10-K,0001819994-26-000013,2026-02-26
+acq,A,2025-12-31,132441000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,0001819994-26-000013,2026-02-26
+da,A,2025-12-31,43935000,DepreciationAndAmortization,10-K,0001819994-26-000013,2026-02-26
+sbc,A,2025-12-31,71099000,ShareBasedCompensation,10-K,0001819994-26-000013,2026-02-26
+equity_iss,A,2025-12-31,1146057000,ProceedsFromIssuanceOfCommonStock,10-K,0001819994-26-000013,2026-02-26
+shares_wtd,A,2025-12-31,530664781,WeightedAverageNumberOfDilutedSharesOutstanding,10-K,0001819994-26-000013,2026-02-26
+cash,A,2025-12-31,828660000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-26-000074,2026-11-09
+cash_restricted_total,A,2025-12-31,833545000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,A,2025-12-31,187917000,MarketableSecuritiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+lt_inv,A,2025-12-31,82247000,MarketableSecuritiesNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+ar,A,2025-12-31,39001000,AccountsReceivableNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_assets,A,2025-12-31,61606000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+inventory,A,2025-12-31,158407000,InventoryNet,10-Q,0001819994-26-000074,2026-11-09
+prepaids,A,2025-12-31,89953000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_assets,A,2025-12-31,1365544000,AssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+ppe,A,2025-12-31,319473000,PropertyPlantAndEquipmentNet,10-Q,0001819994-26-000074,2026-11-09
+goodwill,A,2025-12-31,205750000,Goodwill,10-Q,0001819994-26-000074,2026-11-09
+intangibles,A,2025-12-31,224746000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-26-000074,2026-11-09
+assets,A,2025-12-31,2324478000,Assets,10-Q,0001819994-26-000074,2026-11-09
+ap,A,2025-12-31,72699000,AccountsPayableCurrent,10-Q,0001819994-26-000074,2026-11-09
+accrued,A,2025-12-31,19299000,AccruedLiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_liab_cur,A,2025-12-31,195438000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_liab,A,2025-12-31,334476000,LiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+debt_cur,A,2025-12-31,0,LongTermDebtCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_nc,A,2025-12-31,1716000,LongTermDebtNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+liabilities,A,2025-12-31,602624000,Liabilities,10-Q,0001819994-26-000074,2026-11-09
+equity_total,A,2025-12-31,1721854000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,A,2025-12-31,1721854000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,A,2025-12-31,2324478000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+rpo,A,2025-12-31,1847322000,RevenueRemainingPerformanceObligation,10-K,0001819994-26-000013,2026-02-26
+revenue,Q,2023-06-30,62045000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0000950170-24-094122,2024-08-08
+cogs,Q,2023-06-30,47452000,CostOfRevenue,10-Q,0000950170-24-094122,2024-08-08
+gross_profit,Q,2023-06-30,14593000,GrossProfit,10-Q,0000950170-24-094122,2024-08-08
+rnd,Q,2023-06-30,31035000,ResearchAndDevelopmentExpense,10-Q,0000950170-24-094122,2024-08-08
+sga,Q,2023-06-30,28717000,SellingGeneralAndAdministrativeExpense,10-Q,0000950170-24-094122,2024-08-08
+opex,Q,2023-06-30,59752000,OperatingExpenses,10-Q,0000950170-24-094122,2024-08-08
+op_income,Q,2023-06-30,-45159000,OperatingIncomeLoss,10-Q,0000950170-24-094122,2024-08-08
+pretax,Q,2023-06-30,-45128000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0000950170-24-094122,2024-08-08
+tax,Q,2023-06-30,761000,IncomeTaxExpenseBenefit,10-Q,0000950170-24-094122,2024-08-08
+net_income,Q,2023-06-30,-45889000,NetIncomeLoss,10-Q,0000950170-24-125529,2024-11-12
+ni_parent,Q,2023-06-30,-45889000,NetIncomeLoss,10-Q,0000950170-24-125529,2024-11-12
+cfo,Q,2023-06-30,-31449000,NetCashProvidedByUsedInOperatingActivities,10-Q,0000950170-24-094122,2024-08-08
+cfi,Q,2023-06-30,-17189000,NetCashProvidedByUsedInInvestingActivities,10-Q,0000950170-24-094122,2024-08-08
+cff,Q,2023-06-30,4003000,NetCashProvidedByUsedInFinancingActivities,10-Q,0000950170-24-094122,2024-08-08
+fx,Q,2023-06-30,-482000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0000950170-24-094122,2024-08-08
+dcash,Q,2023-06-30,-45117000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-Q,0000950170-24-094122,2024-08-08
+capex,Q,2023-06-30,23246000,PaymentsToAcquirePropertyPlantAndEquipment,10-Q,0000950170-24-094122,2024-08-08
+acq,Q,2023-06-30,16119000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-Q,0000950170-24-094122,2024-08-08
+da,Q,2023-06-30,13785000,DepreciationAndAmortization,10-Q,0000950170-24-094122,2024-08-08
+sbc,Q,2023-06-30,29300000,ShareBasedCompensation,10-Q,0000950170-24-094122,2024-08-08
+shares_wtd,Q,2023-06-30,479735858,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0000950170-24-094122,2024-08-08
+cash,Q,2023-06-30,197160000,CashAndCashEquivalentsAtCarryingValue,10-Q,0000950170-23-039896,2023-08-08
+cash_restricted_total,Q,2023-06-30,200754000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0000950170-24-094122,2024-08-08
+st_inv,Q,2023-06-30,144018000,MarketableSecuritiesCurrent,10-Q,0000950170-23-039896,2023-08-08
+lt_inv,Q,2023-06-30,73941000,MarketableSecuritiesNoncurrent,10-Q,0000950170-23-039896,2023-08-08
+ar,Q,2023-06-30,25175000,AccountsReceivableNetCurrent,10-Q,0000950170-23-039896,2023-08-08
+contract_assets,Q,2023-06-30,16714000,ContractWithCustomerAssetNetCurrent,10-Q,0000950170-23-039896,2023-08-08
+inventory,Q,2023-06-30,102234000,InventoryNet,10-Q,0000950170-23-039896,2023-08-08
+prepaids,Q,2023-06-30,63520000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0000950170-23-039896,2023-08-08
+cur_assets,Q,2023-06-30,560205000,AssetsCurrent,10-Q,0000950170-23-039896,2023-08-08
+ppe,Q,2023-06-30,120004000,PropertyPlantAndEquipmentNet,10-Q,0000950170-23-039896,2023-08-08
+goodwill,Q,2023-06-30,71020000,Goodwill,10-Q,0000950170-23-039896,2023-08-08
+intangibles,Q,2023-06-30,73309000,IntangibleAssetsNetExcludingGoodwill,10-Q,0000950170-23-039896,2023-08-08
+assets,Q,2023-06-30,981496000,Assets,10-Q,0000950170-23-039896,2023-08-08
+ap,Q,2023-06-30,25867000,AccountsPayableCurrent,10-Q,0000950170-23-039896,2023-08-08
+accrued,Q,2023-06-30,6492000,AccruedLiabilitiesCurrent,10-Q,0000950170-23-039896,2023-08-08
+contract_liab_cur,Q,2023-06-30,134574000,ContractWithCustomerLiabilityCurrent,10-Q,0000950170-23-039896,2023-08-08
+cur_liab,Q,2023-06-30,305941000,LiabilitiesCurrent,10-Q,0000950170-23-039896,2023-08-08
+debt_cur,Q,2023-06-30,104381000,LongTermDebtCurrent,10-Q,0000950170-23-039896,2023-08-08
+debt_nc,Q,2023-06-30,0,LongTermDebtNoncurrent,10-Q,0000950170-23-039896,2023-08-08
+liabilities,Q,2023-06-30,370448000,Liabilities,10-Q,0000950170-23-039896,2023-08-08
+equity_total,Q,2023-06-30,611048000,StockholdersEquity,10-Q,0000950170-24-125529,2024-11-12
+equity_parent,Q,2023-06-30,611048000,StockholdersEquity,10-Q,0000950170-24-125529,2024-11-12
+liab_equity,Q,2023-06-30,981496000,LiabilitiesAndStockholdersEquity,10-Q,0000950170-23-039896,2023-08-08
+rpo,Q,2023-06-30,534312000,RevenueRemainingPerformanceObligation,10-Q,0000950170-23-039896,2023-08-08
+revenue,Q,2023-09-30,67661000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0000950170-24-125529,2024-11-12
+cogs,Q,2023-09-30,52694000,CostOfRevenue,10-Q,0000950170-24-125529,2024-11-12
+gross_profit,Q,2023-09-30,14967000,GrossProfit,10-Q,0000950170-24-125529,2024-11-12
+rnd,Q,2023-09-30,26626000,ResearchAndDevelopmentExpense,10-Q,0000950170-24-125529,2024-11-12
+sga,Q,2023-09-30,27200000,SellingGeneralAndAdministrativeExpense,10-Q,0000950170-24-125529,2024-11-12
+opex,Q,2023-09-30,53826000,OperatingExpenses,10-Q,0000950170-24-125529,2024-11-12
+op_income,Q,2023-09-30,-38859000,OperatingIncomeLoss,10-Q,0000950170-24-125529,2024-11-12
+pretax,Q,2023-09-30,-39216000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0000950170-24-125529,2024-11-12
+tax,Q,2023-09-30,1352000,IncomeTaxExpenseBenefit,10-Q,0000950170-24-125529,2024-11-12
+net_income,Q,2023-09-30,-40568000,NetIncomeLoss,10-Q,0000950170-24-125529,2024-11-12
+ni_parent,Q,2023-09-30,-40568000,NetIncomeLoss,10-Q,0000950170-24-125529,2024-11-12
+cfo,Q,2023-09-30,-25201000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+cfi,Q,2023-09-30,-31964000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+cff,Q,2023-09-30,860000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+fx,Q,2023-09-30,43000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+dcash,Q,2023-09-30,-56262000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+capex,Q,2023-09-30,21047000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+acq,Q,2023-09-30,815000,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+da,Q,2023-09-30,7792000,DepreciationAndAmortization (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+sbc,Q,2023-09-30,14098000,ShareBasedCompensation (YTD difference),10-Q,0000950170-24-125529,2024-11-12
+shares_wtd,Q,2023-09-30,484034071,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0000950170-24-125529,2024-11-12
+cash,Q,2023-09-30,140904000,CashAndCashEquivalentsAtCarryingValue,10-Q,0000950170-23-061189,2023-11-08
+cash_restricted_total,Q,2023-09-30,144492000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0000950170-24-125529,2024-11-12
+st_inv,Q,2023-09-30,147513000,MarketableSecuritiesCurrent,10-Q,0000950170-23-061189,2023-11-08
+lt_inv,Q,2023-09-30,81951000,MarketableSecuritiesNoncurrent,10-Q,0000950170-23-061189,2023-11-08
+ar,Q,2023-09-30,22787000,AccountsReceivableNetCurrent,10-Q,0000950170-23-061189,2023-11-08
+contract_assets,Q,2023-09-30,13042000,ContractWithCustomerAssetNetCurrent,10-Q,0000950170-23-061189,2023-11-08
+inventory,Q,2023-09-30,102394000,InventoryNet,10-Q,0000950170-23-061189,2023-11-08
+prepaids,Q,2023-09-30,68341000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0000950170-23-061189,2023-11-08
+cur_assets,Q,2023-09-30,506240000,AssetsCurrent,10-Q,0000950170-23-061189,2023-11-08
+ppe,Q,2023-09-30,135988000,PropertyPlantAndEquipmentNet,10-Q,0000950170-23-061189,2023-11-08
+goodwill,Q,2023-09-30,71020000,Goodwill,10-Q,0000950170-23-061189,2023-11-08
+intangibles,Q,2023-09-30,70404000,IntangibleAssetsNetExcludingGoodwill,10-Q,0000950170-23-061189,2023-11-08
+assets,Q,2023-09-30,950493000,Assets,10-Q,0000950170-23-061189,2023-11-08
+ap,Q,2023-09-30,24980000,AccountsPayableCurrent,10-Q,0000950170-23-061189,2023-11-08
+accrued,Q,2023-09-30,5998000,AccruedLiabilitiesCurrent,10-Q,0000950170-23-061189,2023-11-08
+contract_liab_cur,Q,2023-09-30,133793000,ContractWithCustomerLiabilityCurrent,10-Q,0000950170-23-061189,2023-11-08
+cur_liab,Q,2023-09-30,303751000,LiabilitiesCurrent,10-Q,0000950170-23-061189,2023-11-08
+debt_cur,Q,2023-09-30,105116000,LongTermDebtCurrent,10-Q,0000950170-23-061189,2023-11-08
+debt_nc,Q,2023-09-30,0,LongTermDebtNoncurrent,10-Q,0000950170-23-061189,2023-11-08
+liabilities,Q,2023-09-30,364691000,Liabilities,10-Q,0000950170-23-061189,2023-11-08
+equity_total,Q,2023-09-30,585802000,StockholdersEquity,10-Q,0000950170-24-125529,2024-11-12
+equity_parent,Q,2023-09-30,585802000,StockholdersEquity,10-Q,0000950170-24-125529,2024-11-12
+liab_equity,Q,2023-09-30,950493000,LiabilitiesAndStockholdersEquity,10-Q,0000950170-23-061189,2023-11-08
+rpo,Q,2023-09-30,582442000,RevenueRemainingPerformanceObligation,10-Q,0000950170-23-061189,2023-11-08
+revenue,Q,2023-12-31,59991000,RevenueFromContractWithCustomerExcludingAssessedTax (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cogs,Q,2023-12-31,44499000,CostOfRevenue (YTD difference),10-K,0001819994-26-000013,2026-02-26
+gross_profit,Q,2023-12-31,15492000,GrossProfit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+rnd,Q,2023-12-31,37488000,ResearchAndDevelopmentExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sga,Q,2023-12-31,25887000,SellingGeneralAndAdministrativeExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+opex,Q,2023-12-31,63375000,OperatingExpenses (YTD difference),10-K,0001819994-26-000013,2026-02-26
+op_income,Q,2023-12-31,-47883000,OperatingIncomeLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+pretax,Q,2023-12-31,-49486000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (YTD difference),10-K,0001819994-26-000013,2026-02-26
+tax,Q,2023-12-31,1011000,IncomeTaxExpenseBenefit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+net_income,Q,2023-12-31,-50497000,ProfitLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+ni_parent,Q,2023-12-31,-50497000,NetIncomeLoss (YTD difference),DEF 14A,0001628280-26-023922,2026-04-06
+cfo,Q,2023-12-31,-42217000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cfi,Q,2023-12-31,61171000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cff,Q,2023-12-31,2506000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+fx,Q,2023-12-31,482000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-K,0001819994-26-000013,2026-02-26
+dcash,Q,2023-12-31,21942000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-K,0001819994-26-000013,2026-02-26
+capex,Q,2023-12-31,10414000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-K,0001819994-26-000013,2026-02-26
+acq,Q,2023-12-31,2032000,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-K,0001819994-26-000013,2026-02-26
+da,Q,2023-12-31,8167000,DepreciationAndAmortization (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sbc,Q,2023-12-31,10063000,ShareBasedCompensation (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cash,Q,2023-12-31,162518000,CashAndCashEquivalentsAtCarryingValue,10-K,0001628280-25-008724,2025-02-27
+cash_restricted_total,Q,2023-12-31,166434000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-K,0001819994-26-000013,2026-02-26
+st_inv,Q,2023-12-31,82255000,MarketableSecuritiesCurrent,10-K,0001628280-25-008724,2025-02-27
+lt_inv,Q,2023-12-31,79247000,MarketableSecuritiesNoncurrent,10-K,0001628280-25-008724,2025-02-27
+ar,Q,2023-12-31,35176000,AccountsReceivableNetCurrent,10-K,0001628280-25-008724,2025-02-27
+contract_assets,Q,2023-12-31,12951000,ContractWithCustomerAssetNetCurrent,10-K,0001628280-25-008724,2025-02-27
+inventory,Q,2023-12-31,107857000,InventoryNet,10-K,0001628280-25-008724,2025-02-27
+prepaids,Q,2023-12-31,66949000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0001628280-25-008724,2025-02-27
+cur_assets,Q,2023-12-31,476722000,AssetsCurrent,10-K,0001628280-25-008724,2025-02-27
+ppe,Q,2023-12-31,145409000,PropertyPlantAndEquipmentNet,10-K,0001628280-25-008724,2025-02-27
+goodwill,Q,2023-12-31,71020000,Goodwill,10-K,0001628280-25-008724,2025-02-27
+intangibles,Q,2023-12-31,68094000,IntangibleAssetsNetExcludingGoodwill,10-K,0001628280-25-008724,2025-02-27
+assets,Q,2023-12-31,941211000,Assets,10-K,0001628280-25-008724,2025-02-27
+ap,Q,2023-12-31,29303000,AccountsPayableCurrent,10-K,0001628280-25-008724,2025-02-27
+accrued,Q,2023-12-31,5590000,AccruedLiabilitiesCurrent,10-K,0001628280-25-008724,2025-02-27
+contract_liab_cur,Q,2023-12-31,139338000,ContractWithCustomerLiabilityCurrent,10-K,0001628280-25-008724,2025-02-27
+cur_liab,Q,2023-12-31,223373000,LiabilitiesCurrent,10-K,0001628280-25-008724,2025-02-27
+debt_cur,Q,2023-12-31,17764000,LongTermDebtCurrent,10-K,0001628280-25-008724,2025-02-27
+debt_nc,Q,2023-12-31,87587000,LongTermDebtNoncurrent,10-K,0001628280-25-008724,2025-02-27
+liabilities,Q,2023-12-31,386667000,Liabilities,10-K,0001628280-25-008724,2025-02-27
+equity_total,Q,2023-12-31,554544000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+equity_parent,Q,2023-12-31,554544000,StockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+liab_equity,Q,2023-12-31,941211000,LiabilitiesAndStockholdersEquity,10-K,0001628280-25-008724,2025-02-27
+rpo,Q,2023-12-31,1046126000,RevenueRemainingPerformanceObligation,10-K,0000950170-24-022160,2024-02-28
+revenue,Q,2024-03-31,92767000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001628280-25-023857,2025-05-08
+cogs,Q,2024-03-31,68593000,CostOfRevenue,10-Q,0001628280-25-023857,2025-05-08
+gross_profit,Q,2024-03-31,24174000,GrossProfit,10-Q,0001628280-25-023857,2025-05-08
+rnd,Q,2024-03-31,38504000,ResearchAndDevelopmentExpense,10-Q,0001628280-25-023857,2025-05-08
+sga,Q,2024-03-31,28749000,SellingGeneralAndAdministrativeExpense,10-Q,0001628280-25-023857,2025-05-08
+opex,Q,2024-03-31,67253000,OperatingExpenses,10-Q,0001628280-25-023857,2025-05-08
+op_income,Q,2024-03-31,-43079000,OperatingIncomeLoss,10-Q,0001628280-25-023857,2025-05-08
+pretax,Q,2024-03-31,-44255000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001628280-25-023857,2025-05-08
+tax,Q,2024-03-31,5000,IncomeTaxExpenseBenefit,10-Q,0001628280-25-023857,2025-05-08
+net_income,Q,2024-03-31,-44260000,ProfitLoss,10-Q,0001628280-25-023857,2025-05-08
+ni_parent,Q,2024-03-31,-44260000,NetIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+cfo,Q,2024-03-31,-2588000,NetCashProvidedByUsedInOperatingActivities,10-Q,0001628280-25-023857,2025-05-08
+cfi,Q,2024-03-31,-52256000,NetCashProvidedByUsedInInvestingActivities,10-Q,0001628280-25-023857,2025-05-08
+cff,Q,2024-03-31,258707000,NetCashProvidedByUsedInFinancingActivities,10-Q,0001628280-25-023857,2025-05-08
+fx,Q,2024-03-31,-519000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001628280-25-023857,2025-05-08
+dcash,Q,2024-03-31,203344000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-Q,0001628280-25-023857,2025-05-08
+capex,Q,2024-03-31,19177000,PaymentsToAcquirePropertyPlantAndEquipment,10-Q,0001628280-25-023857,2025-05-08
+da,Q,2024-03-31,8313000,DepreciationAndAmortization,10-Q,0001628280-25-023857,2025-05-08
+sbc,Q,2024-03-31,13093000,ShareBasedCompensation,10-Q,0001628280-25-023857,2025-05-08
+equity_iss,Q,2024-03-31,0,ProceedsFromIssuanceOfCommonStock,10-Q,0001628280-25-023857,2025-05-08
+shares_wtd,Q,2024-03-31,489994709,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001628280-25-023857,2025-05-08
+cash,Q,2024-03-31,365929000,CashAndCashEquivalentsAtCarryingValue,10-Q,0000950170-24-053646,2024-05-06
+cash_restricted_total,Q,2024-03-31,369778000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001628280-25-023857,2025-05-08
+st_inv,Q,2024-03-31,126593000,MarketableSecuritiesCurrent,10-Q,0000950170-24-053646,2024-05-06
+lt_inv,Q,2024-03-31,68566000,MarketableSecuritiesNoncurrent,10-Q,0000950170-24-053646,2024-05-06
+ar,Q,2024-03-31,31167000,AccountsReceivableNetCurrent,10-Q,0000950170-24-053646,2024-05-06
+contract_assets,Q,2024-03-31,14895000,ContractWithCustomerAssetNetCurrent,10-Q,0000950170-24-053646,2024-05-06
+inventory,Q,2024-03-31,99901000,InventoryNet,10-Q,0000950170-24-053646,2024-05-06
+prepaids,Q,2024-03-31,78606000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0000950170-24-053646,2024-05-06
+cur_assets,Q,2024-03-31,725623000,AssetsCurrent,10-Q,0000950170-24-053646,2024-05-06
+ppe,Q,2024-03-31,148087000,PropertyPlantAndEquipmentNet,10-Q,0000950170-24-053646,2024-05-06
+goodwill,Q,2024-03-31,71020000,Goodwill,10-Q,0000950170-24-053646,2024-05-06
+intangibles,Q,2024-03-31,66845000,IntangibleAssetsNetExcludingGoodwill,10-Q,0000950170-24-053646,2024-05-06
+assets,Q,2024-03-31,1181924000,Assets,10-Q,0000950170-24-053646,2024-05-06
+ap,Q,2024-03-31,25995000,AccountsPayableCurrent,10-Q,0000950170-24-053646,2024-05-06
+accrued,Q,2024-03-31,9091000,AccruedLiabilitiesCurrent,10-Q,0000950170-24-053646,2024-05-06
+contract_liab_cur,Q,2024-03-31,150535000,ContractWithCustomerLiabilityCurrent,10-Q,0000950170-24-053646,2024-05-06
+cur_liab,Q,2024-03-31,232462000,LiabilitiesCurrent,10-Q,0000950170-24-053646,2024-05-06
+debt_cur,Q,2024-03-31,10996000,LongTermDebtCurrent,10-Q,0000950170-24-053646,2024-05-06
+debt_nc,Q,2024-03-31,52717000,LongTermDebtNoncurrent,10-Q,0000950170-24-053646,2024-05-06
+liabilities,Q,2024-03-31,702978000,Liabilities,10-Q,0000950170-24-053646,2024-05-06
+equity_total,Q,2024-03-31,478946000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+equity_parent,Q,2024-03-31,478946000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+liab_equity,Q,2024-03-31,1181924000,LiabilitiesAndStockholdersEquity,10-Q,0000950170-24-053646,2024-05-06
+rpo,Q,2024-03-31,1015339000,RevenueRemainingPerformanceObligation,10-Q,0000950170-24-053646,2024-05-06
+revenue,Q,2024-06-30,106251000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001628280-25-038936,2025-08-07
+cogs,Q,2024-06-30,79089000,CostOfRevenue,10-Q,0001628280-25-038936,2025-08-07
+gross_profit,Q,2024-06-30,27162000,GrossProfit,10-Q,0001628280-25-038936,2025-08-07
+rnd,Q,2024-06-30,39912000,ResearchAndDevelopmentExpense,10-Q,0001628280-25-038936,2025-08-07
+sga,Q,2024-06-30,30524000,SellingGeneralAndAdministrativeExpense,10-Q,0001628280-25-038936,2025-08-07
+opex,Q,2024-06-30,70436000,OperatingExpenses,10-Q,0001628280-25-038936,2025-08-07
+op_income,Q,2024-06-30,-43274000,OperatingIncomeLoss,10-Q,0001628280-25-038936,2025-08-07
+pretax,Q,2024-06-30,-42491000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001628280-25-038936,2025-08-07
+tax,Q,2024-06-30,-860000,IncomeTaxExpenseBenefit,10-Q,0001628280-25-038936,2025-08-07
+net_income,Q,2024-06-30,-41631000,NetIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+ni_parent,Q,2024-06-30,-41631000,NetIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+cfo,Q,2024-06-30,-13000000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+cfi,Q,2024-06-30,-10841000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+cff,Q,2024-06-30,-1764000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+fx,Q,2024-06-30,378000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+dcash,Q,2024-06-30,-25227000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+capex,Q,2024-06-30,15344000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+da,Q,2024-06-30,8108000,DepreciationAndAmortization (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+sbc,Q,2024-06-30,13955000,ShareBasedCompensation (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+equity_iss,Q,2024-06-30,0,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001628280-25-038936,2025-08-07
+shares_wtd,Q,2024-06-30,494190708,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001628280-25-038936,2025-08-07
+cash,Q,2024-06-30,340911000,CashAndCashEquivalentsAtCarryingValue,10-Q,0000950170-24-094122,2024-08-08
+cash_restricted_total,Q,2024-06-30,344551000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001628280-25-038936,2025-08-07
+st_inv,Q,2024-06-30,155844000,MarketableSecuritiesCurrent,10-Q,0000950170-24-094122,2024-08-08
+lt_inv,Q,2024-06-30,46411000,MarketableSecuritiesNoncurrent,10-Q,0000950170-24-094122,2024-08-08
+ar,Q,2024-06-30,50476000,AccountsReceivableNetCurrent,10-Q,0000950170-24-094122,2024-08-08
+contract_assets,Q,2024-06-30,18744000,ContractWithCustomerAssetNetCurrent,10-Q,0000950170-24-094122,2024-08-08
+inventory,Q,2024-06-30,104539000,InventoryNet,10-Q,0000950170-24-094122,2024-08-08
+prepaids,Q,2024-06-30,81322000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0000950170-24-094122,2024-08-08
+cur_assets,Q,2024-06-30,751836000,AssetsCurrent,10-Q,0000950170-24-094122,2024-08-08
+ppe,Q,2024-06-30,155894000,PropertyPlantAndEquipmentNet,10-Q,0000950170-24-094122,2024-08-08
+goodwill,Q,2024-06-30,71020000,Goodwill,10-Q,0000950170-24-094122,2024-08-08
+intangibles,Q,2024-06-30,64243000,IntangibleAssetsNetExcludingGoodwill,10-Q,0000950170-24-094122,2024-08-08
+assets,Q,2024-06-30,1188598000,Assets,10-Q,0000950170-24-094122,2024-08-08
+ap,Q,2024-06-30,26468000,AccountsPayableCurrent,10-Q,0000950170-24-094122,2024-08-08
+accrued,Q,2024-06-30,11937000,AccruedLiabilitiesCurrent,10-Q,0000950170-24-094122,2024-08-08
+contract_liab_cur,Q,2024-06-30,184042000,ContractWithCustomerLiabilityCurrent,10-Q,0000950170-24-094122,2024-08-08
+cur_liab,Q,2024-06-30,266441000,LiabilitiesCurrent,10-Q,0000950170-24-094122,2024-08-08
+debt_cur,Q,2024-06-30,11345000,LongTermDebtCurrent,10-Q,0000950170-24-094122,2024-08-08
+debt_nc,Q,2024-06-30,50061000,LongTermDebtNoncurrent,10-Q,0000950170-24-094122,2024-08-08
+liabilities,Q,2024-06-30,733418000,Liabilities,10-Q,0000950170-24-094122,2024-08-08
+equity_total,Q,2024-06-30,455180000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+equity_parent,Q,2024-06-30,455180000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+liab_equity,Q,2024-06-30,1188598000,LiabilitiesAndStockholdersEquity,10-Q,0000950170-24-094122,2024-08-08
+rpo,Q,2024-06-30,1066627000,RevenueRemainingPerformanceObligation,10-Q,0000950170-24-094122,2024-08-08
+revenue,Q,2024-09-30,104808000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-25-000021,2025-11-10
+cogs,Q,2024-09-30,76812000,CostOfRevenue,10-Q,0001819994-25-000021,2025-11-10
+gross_profit,Q,2024-09-30,27996000,GrossProfit,10-Q,0001819994-25-000021,2025-11-10
+rnd,Q,2024-09-30,47723000,ResearchAndDevelopmentExpense,10-Q,0001819994-25-000021,2025-11-10
+sga,Q,2024-09-30,32172000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-25-000021,2025-11-10
+opex,Q,2024-09-30,79895000,OperatingExpenses,10-Q,0001819994-25-000021,2025-11-10
+op_income,Q,2024-09-30,-51899000,OperatingIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+pretax,Q,2024-09-30,-50995000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-25-000021,2025-11-10
+tax,Q,2024-09-30,944000,IncomeTaxExpenseBenefit,10-Q,0001819994-25-000021,2025-11-10
+net_income,Q,2024-09-30,-51939000,NetIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+ni_parent,Q,2024-09-30,-51939000,NetIncomeLoss,10-Q,0001819994-25-000021,2025-11-10
+cfo,Q,2024-09-30,-30915000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+cfi,Q,2024-09-30,-17304000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+cff,Q,2024-09-30,-444000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+fx,Q,2024-09-30,904000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+dcash,Q,2024-09-30,-47759000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+capex,Q,2024-09-30,11018000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+acq,Q,2024-09-30,0,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+da,Q,2024-09-30,8095000,DepreciationAndAmortization (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+sbc,Q,2024-09-30,12896000,ShareBasedCompensation (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+equity_iss,Q,2024-09-30,0,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001819994-25-000021,2025-11-10
+shares_wtd,Q,2024-09-30,497701715,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-25-000021,2025-11-10
+cash,Q,2024-09-30,292470000,CashAndCashEquivalentsAtCarryingValue,10-Q,0000950170-24-125529,2024-11-12
+cash_restricted_total,Q,2024-09-30,296792000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-25-000021,2025-11-10
+st_inv,Q,2024-09-30,149919000,MarketableSecuritiesCurrent,10-Q,0000950170-24-125529,2024-11-12
+lt_inv,Q,2024-09-30,61292000,MarketableSecuritiesNoncurrent,10-Q,0000950170-24-125529,2024-11-12
+ar,Q,2024-09-30,22148000,AccountsReceivableNetCurrent,10-Q,0000950170-24-125529,2024-11-12
+contract_assets,Q,2024-09-30,49461000,ContractWithCustomerAssetNetCurrent,10-Q,0000950170-24-125529,2024-11-12
+inventory,Q,2024-09-30,114435000,InventoryNet,10-Q,0000950170-24-125529,2024-11-12
+prepaids,Q,2024-09-30,67066000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0000950170-24-125529,2024-11-12
+cur_assets,Q,2024-09-30,695499000,AssetsCurrent,10-Q,0000950170-24-125529,2024-11-12
+ppe,Q,2024-09-30,170983000,PropertyPlantAndEquipmentNet,10-Q,0000950170-24-125529,2024-11-12
+goodwill,Q,2024-09-30,71020000,Goodwill,10-Q,0000950170-24-125529,2024-11-12
+intangibles,Q,2024-09-30,61582000,IntangibleAssetsNetExcludingGoodwill,10-Q,0000950170-24-125529,2024-11-12
+assets,Q,2024-09-30,1153029000,Assets,10-Q,0000950170-24-125529,2024-11-12
+ap,Q,2024-09-30,42434000,AccountsPayableCurrent,10-Q,0000950170-24-125529,2024-11-12
+accrued,Q,2024-09-30,8063000,AccruedLiabilitiesCurrent,10-Q,0000950170-24-125529,2024-11-12
+contract_liab_cur,Q,2024-09-30,167129000,ContractWithCustomerLiabilityCurrent,10-Q,0000950170-24-125529,2024-11-12
+cur_liab,Q,2024-09-30,269199000,LiabilitiesCurrent,10-Q,0000950170-24-125529,2024-11-12
+debt_cur,Q,2024-09-30,11758000,LongTermDebtCurrent,10-Q,0000950170-24-125529,2024-11-12
+debt_nc,Q,2024-09-30,46915000,LongTermDebtNoncurrent,10-Q,0000950170-24-125529,2024-11-12
+liabilities,Q,2024-09-30,733194000,Liabilities,10-Q,0000950170-24-125529,2024-11-12
+equity_total,Q,2024-09-30,419835000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+equity_parent,Q,2024-09-30,419835000,StockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+liab_equity,Q,2024-09-30,1153029000,LiabilitiesAndStockholdersEquity,10-Q,0000950170-24-125529,2024-11-12
+rpo,Q,2024-09-30,1047555000,RevenueRemainingPerformanceObligation,10-Q,0000950170-24-125529,2024-11-12
+revenue,Q,2024-12-31,132388000,RevenueFromContractWithCustomerExcludingAssessedTax (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cogs,Q,2024-12-31,95571000,CostOfRevenue (YTD difference),10-K,0001819994-26-000013,2026-02-26
+gross_profit,Q,2024-12-31,36817000,GrossProfit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+rnd,Q,2024-12-31,48255000,ResearchAndDevelopmentExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sga,Q,2024-12-31,40111000,SellingGeneralAndAdministrativeExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+opex,Q,2024-12-31,88366000,OperatingExpenses (YTD difference),10-K,0001819994-26-000013,2026-02-26
+op_income,Q,2024-12-31,-51549000,OperatingIncomeLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+pretax,Q,2024-12-31,-51670000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (YTD difference),10-K,0001819994-26-000013,2026-02-26
+tax,Q,2024-12-31,675000,IncomeTaxExpenseBenefit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+net_income,Q,2024-12-31,-52345000,ProfitLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+ni_parent,Q,2024-12-31,-52345000,NetIncomeLoss (YTD difference),DEF 14A,0001628280-26-023922,2026-04-06
+cfo,Q,2024-12-31,-2387000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cfi,Q,2024-12-31,-17926000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cff,Q,2024-12-31,183000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+fx,Q,2024-12-31,-1360000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-K,0001819994-26-000013,2026-02-26
+dcash,Q,2024-12-31,-21490000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-K,0001819994-26-000013,2026-02-26
+capex,Q,2024-12-31,21554000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-K,0001819994-26-000013,2026-02-26
+acq,Q,2024-12-31,0,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-K,0001819994-26-000013,2026-02-26
+da,Q,2024-12-31,9139000,DepreciationAndAmortization (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sbc,Q,2024-12-31,16872000,ShareBasedCompensation (YTD difference),10-K,0001819994-26-000013,2026-02-26
+equity_iss,Q,2024-12-31,0,ProceedsFromIssuanceOfCommonStock (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cash,Q,2024-12-31,271042000,CashAndCashEquivalentsAtCarryingValue,10-K,0001819994-26-000013,2026-02-26
+cash_restricted_total,Q,2024-12-31,275302000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,Q,2024-12-31,147948000,MarketableSecuritiesCurrent,10-K,0001819994-26-000013,2026-02-26
+lt_inv,Q,2024-12-31,60686000,MarketableSecuritiesNoncurrent,10-K,0001819994-26-000013,2026-02-26
+ar,Q,2024-12-31,36440000,AccountsReceivableNetCurrent,10-K,0001819994-26-000013,2026-02-26
+contract_assets,Q,2024-12-31,63108000,ContractWithCustomerAssetNetCurrent,10-K,0001819994-26-000013,2026-02-26
+inventory,Q,2024-12-31,119074000,InventoryNet,10-K,0001819994-26-000013,2026-02-26
+prepaids,Q,2024-12-31,55009000,PrepaidExpenseAndOtherAssetsCurrent,10-K,0001819994-26-000013,2026-02-26
+cur_assets,Q,2024-12-31,692621000,AssetsCurrent,10-K,0001819994-26-000013,2026-02-26
+ppe,Q,2024-12-31,194838000,PropertyPlantAndEquipmentNet,10-K,0001819994-26-000013,2026-02-26
+goodwill,Q,2024-12-31,71020000,Goodwill,10-K,0001819994-26-000013,2026-02-26
+intangibles,Q,2024-12-31,58637000,IntangibleAssetsNetExcludingGoodwill,10-K,0001819994-26-000013,2026-02-26
+assets,Q,2024-12-31,1184342000,Assets,10-K,0001819994-26-000013,2026-02-26
+ap,Q,2024-12-31,53059000,AccountsPayableCurrent,10-K,0001819994-26-000013,2026-02-26
+accrued,Q,2024-12-31,19460000,AccruedLiabilitiesCurrent,10-K,0001819994-26-000013,2026-02-26
+contract_liab_cur,Q,2024-12-31,216160000,ContractWithCustomerLiabilityCurrent,10-K,0001819994-26-000013,2026-02-26
+cur_liab,Q,2024-12-31,339525000,LiabilitiesCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_cur,Q,2024-12-31,12045000,LongTermDebtCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_nc,Q,2024-12-31,44049000,LongTermDebtNoncurrent,10-K,0001819994-26-000013,2026-02-26
+liabilities,Q,2024-12-31,801889000,Liabilities,10-K,0001819994-26-000013,2026-02-26
+equity_total,Q,2024-12-31,382453000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2024-12-31,382453000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2024-12-31,1184342000,LiabilitiesAndStockholdersEquity,10-K,0001819994-26-000013,2026-02-26
+rpo,Q,2024-12-31,1067037000,RevenueRemainingPerformanceObligation,10-K,0001628280-25-008724,2025-02-27
+revenue,Q,2025-03-31,122569000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000028,2026-05-07
+cogs,Q,2025-03-31,87322000,CostOfRevenue,10-Q,0001819994-26-000028,2026-05-07
+gross_profit,Q,2025-03-31,35247000,GrossProfit,10-Q,0001819994-26-000028,2026-05-07
+rnd,Q,2025-03-31,55109000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000028,2026-05-07
+sga,Q,2025-03-31,39326000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000028,2026-05-07
+opex,Q,2025-03-31,94435000,OperatingExpenses,10-Q,0001819994-26-000028,2026-05-07
+op_income,Q,2025-03-31,-59188000,OperatingIncomeLoss,10-Q,0001819994-26-000028,2026-05-07
+interest_exp,Q,2025-03-31,6795000,InterestExpenseNonoperating,10-Q,0001819994-26-000028,2026-05-07
+pretax,Q,2025-03-31,-61429000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000028,2026-05-07
+tax,Q,2025-03-31,-813000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000028,2026-05-07
+net_income,Q,2025-03-31,-60616000,ProfitLoss,10-Q,0001819994-26-000028,2026-05-07
+ni_parent,Q,2025-03-31,-60616000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2025-03-31,-54225000,NetCashProvidedByUsedInOperatingActivities,10-Q,0001819994-26-000028,2026-05-07
+cfi,Q,2025-03-31,-28601000,NetCashProvidedByUsedInInvestingActivities,10-Q,0001819994-26-000028,2026-05-07
+cff,Q,2025-03-31,115503000,NetCashProvidedByUsedInFinancingActivities,10-Q,0001819994-26-000028,2026-05-07
+fx,Q,2025-03-31,272000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000028,2026-05-07
+dcash,Q,2025-03-31,32949000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-Q,0001819994-26-000028,2026-05-07
+capex,Q,2025-03-31,28677000,PaymentsToAcquirePropertyPlantAndEquipment,10-Q,0001819994-26-000028,2026-05-07
+acq,Q,2025-03-31,0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-Q,0001819994-26-000028,2026-05-07
+da,Q,2025-03-31,8707000,DepreciationAndAmortization,10-Q,0001819994-26-000028,2026-05-07
+sbc,Q,2025-03-31,19234000,ShareBasedCompensation,10-Q,0001819994-26-000028,2026-05-07
+equity_iss,Q,2025-03-31,92806000,ProceedsFromIssuanceOfCommonStock,10-Q,0001819994-26-000028,2026-05-07
+shares_wtd,Q,2025-03-31,505614185,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000028,2026-05-07
+cash,Q,2025-03-31,303149000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001628280-25-023857,2025-05-08
+cash_restricted_total,Q,2025-03-31,308251000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000028,2026-05-07
+st_inv,Q,2025-03-31,125247000,MarketableSecuritiesCurrent,10-Q,0001628280-25-023857,2025-05-08
+lt_inv,Q,2025-03-31,83947000,MarketableSecuritiesNoncurrent,10-Q,0001628280-25-023857,2025-05-08
+ar,Q,2025-03-31,39413000,AccountsReceivableNetCurrent,10-Q,0001628280-25-023857,2025-05-08
+contract_assets,Q,2025-03-31,60943000,ContractWithCustomerAssetNetCurrent,10-Q,0001628280-25-023857,2025-05-08
+inventory,Q,2025-03-31,125588000,InventoryNet,10-Q,0001628280-25-023857,2025-05-08
+prepaids,Q,2025-03-31,70510000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001628280-25-023857,2025-05-08
+cur_assets,Q,2025-03-31,724850000,AssetsCurrent,10-Q,0001628280-25-023857,2025-05-08
+ppe,Q,2025-03-31,213990000,PropertyPlantAndEquipmentNet,10-Q,0001628280-25-023857,2025-05-08
+goodwill,Q,2025-03-31,71020000,Goodwill,10-Q,0001628280-25-023857,2025-05-08
+intangibles,Q,2025-03-31,56181000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001628280-25-023857,2025-05-08
+assets,Q,2025-03-31,1254973000,Assets,10-Q,0001628280-25-023857,2025-05-08
+ap,Q,2025-03-31,70203000,AccountsPayableCurrent,10-Q,0001628280-25-023857,2025-05-08
+accrued,Q,2025-03-31,12141000,AccruedLiabilitiesCurrent,10-Q,0001628280-25-023857,2025-05-08
+contract_liab_cur,Q,2025-03-31,206867000,ContractWithCustomerLiabilityCurrent,10-Q,0001628280-25-023857,2025-05-08
+cur_liab,Q,2025-03-31,348116000,LiabilitiesCurrent,10-Q,0001628280-25-023857,2025-05-08
+debt_cur,Q,2025-03-31,20490000,LongTermDebtCurrent,10-Q,0001628280-25-023857,2025-05-08
+debt_nc,Q,2025-03-31,57728000,LongTermDebtNoncurrent,10-Q,0001628280-25-023857,2025-05-08
+liabilities,Q,2025-03-31,823679000,Liabilities,10-Q,0001628280-25-023857,2025-05-08
+equity_total,Q,2025-03-31,431294000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2025-03-31,431294000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2025-03-31,1254973000,LiabilitiesAndStockholdersEquity,10-Q,0001628280-25-023857,2025-05-08
+rpo,Q,2025-03-31,1066946000,RevenueRemainingPerformanceObligation,10-Q,0001628280-25-023857,2025-05-08
+revenue,Q,2025-06-30,144498000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000062,2026-08-10
+cogs,Q,2025-06-30,98110000,CostOfRevenue,10-Q,0001819994-26-000062,2026-08-10
+gross_profit,Q,2025-06-30,46388000,GrossProfit,10-Q,0001819994-26-000062,2026-08-10
+rnd,Q,2025-06-30,66134000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000062,2026-08-10
+sga,Q,2025-06-30,39893000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000062,2026-08-10
+opex,Q,2025-06-30,106027000,OperatingExpenses,10-Q,0001819994-26-000062,2026-08-10
+op_income,Q,2025-06-30,-59639000,OperatingIncomeLoss,10-Q,0001819994-26-000062,2026-08-10
+interest_exp,Q,2025-06-30,7390000,InterestExpenseNonoperating,10-Q,0001819994-26-000062,2026-08-10
+pretax,Q,2025-06-30,-63476000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000062,2026-08-10
+tax,Q,2025-06-30,2938000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000062,2026-08-10
+net_income,Q,2025-06-30,-66414000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+ni_parent,Q,2025-06-30,-66414000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2025-06-30,-23242000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+cfi,Q,2025-06-30,-7421000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+cff,Q,2025-06-30,290545000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+fx,Q,2025-06-30,855000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+dcash,Q,2025-06-30,260737000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+capex,Q,2025-06-30,32042000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+acq,Q,2025-06-30,0,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+da,Q,2025-06-30,8758000,DepreciationAndAmortization (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+sbc,Q,2025-06-30,17933000,ShareBasedCompensation (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+equity_iss,Q,2025-06-30,303841000,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+shares_wtd,Q,2025-06-30,515086631,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000062,2026-08-10
+cash,Q,2025-06-30,564081000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001628280-25-038936,2025-08-07
+cash_restricted_total,Q,2025-06-30,568988000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000062,2026-08-10
+st_inv,Q,2025-06-30,124055000,MarketableSecuritiesCurrent,10-Q,0001628280-25-038936,2025-08-07
+lt_inv,Q,2025-06-30,61163000,MarketableSecuritiesNoncurrent,10-Q,0001628280-25-038936,2025-08-07
+ar,Q,2025-06-30,61783000,AccountsReceivableNetCurrent,10-Q,0001628280-25-038936,2025-08-07
+contract_assets,Q,2025-06-30,51922000,ContractWithCustomerAssetNetCurrent,10-Q,0001628280-25-038936,2025-08-07
+inventory,Q,2025-06-30,130232000,InventoryNet,10-Q,0001628280-25-038936,2025-08-07
+prepaids,Q,2025-06-30,74011000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001628280-25-038936,2025-08-07
+cur_assets,Q,2025-06-30,1006084000,AssetsCurrent,10-Q,0001628280-25-038936,2025-08-07
+ppe,Q,2025-06-30,249770000,PropertyPlantAndEquipmentNet,10-Q,0001628280-25-038936,2025-08-07
+goodwill,Q,2025-06-30,71020000,Goodwill,10-Q,0001628280-25-038936,2025-08-07
+intangibles,Q,2025-06-30,53922000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001628280-25-038936,2025-08-07
+assets,Q,2025-06-30,1553233000,Assets,10-Q,0001628280-25-038936,2025-08-07
+ap,Q,2025-06-30,71005000,AccountsPayableCurrent,10-Q,0001628280-25-038936,2025-08-07
+accrued,Q,2025-06-30,23200000,AccruedLiabilitiesCurrent,10-Q,0001628280-25-038936,2025-08-07
+contract_liab_cur,Q,2025-06-30,223432000,ContractWithCustomerLiabilityCurrent,10-Q,0001628280-25-038936,2025-08-07
+cur_liab,Q,2025-06-30,376453000,LiabilitiesCurrent,10-Q,0001628280-25-038936,2025-08-07
+debt_cur,Q,2025-06-30,16503000,LongTermDebtCurrent,10-Q,0001628280-25-038936,2025-08-07
+debt_nc,Q,2025-06-30,53720000,LongTermDebtNoncurrent,10-Q,0001628280-25-038936,2025-08-07
+liabilities,Q,2025-06-30,864748000,Liabilities,10-Q,0001628280-25-038936,2025-08-07
+equity_total,Q,2025-06-30,688485000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2025-06-30,688485000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2025-06-30,1553233000,LiabilitiesAndStockholdersEquity,10-Q,0001628280-25-038936,2025-08-07
+rpo,Q,2025-06-30,995410000,RevenueRemainingPerformanceObligation,10-Q,0001628280-25-038936,2025-08-07
+revenue,Q,2025-09-30,155080000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000074,2026-11-09
+cogs,Q,2025-09-30,97766000,CostOfRevenue,10-Q,0001819994-26-000074,2026-11-09
+gross_profit,Q,2025-09-30,57314000,GrossProfit,10-Q,0001819994-26-000074,2026-11-09
+rnd,Q,2025-09-30,70694000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000074,2026-11-09
+sga,Q,2025-09-30,45589000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000074,2026-11-09
+opex,Q,2025-09-30,116283000,OperatingExpenses,10-Q,0001819994-26-000074,2026-11-09
+op_income,Q,2025-09-30,-58969000,OperatingIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+interest_exp,Q,2025-09-30,7285000,InterestExpenseNonoperating,10-Q,0001819994-26-000074,2026-11-09
+pretax,Q,2025-09-30,-59348000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000074,2026-11-09
+tax,Q,2025-09-30,-41091000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000074,2026-11-09
+net_income,Q,2025-09-30,-18257000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+ni_parent,Q,2025-09-30,-18257000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2025-09-30,-23523000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+cfi,Q,2025-09-30,-207228000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+cff,Q,2025-09-30,475686000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+fx,Q,2025-09-30,-1213000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+dcash,Q,2025-09-30,243722000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+capex,Q,2025-09-30,45912000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+acq,Q,2025-09-30,132441000,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+da,Q,2025-09-30,11726000,DepreciationAndAmortization (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+sbc,Q,2025-09-30,15727000,ShareBasedCompensation (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+equity_iss,Q,2025-09-30,468806000,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+shares_wtd,Q,2025-09-30,528725980,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000074,2026-11-09
+cash,Q,2025-09-30,807875000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-25-000021,2025-11-10
+cash_restricted_total,Q,2025-09-30,812710000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,Q,2025-09-30,168865000,MarketableSecuritiesCurrent,10-Q,0001819994-25-000021,2025-11-10
+lt_inv,Q,2025-09-30,46202000,MarketableSecuritiesNoncurrent,10-Q,0001819994-25-000021,2025-11-10
+ar,Q,2025-09-30,59086000,AccountsReceivableNetCurrent,10-Q,0001819994-25-000021,2025-11-10
+contract_assets,Q,2025-09-30,52785000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-25-000021,2025-11-10
+inventory,Q,2025-09-30,144999000,InventoryNet,10-Q,0001819994-25-000021,2025-11-10
+prepaids,Q,2025-09-30,82813000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-25-000021,2025-11-10
+cur_assets,Q,2025-09-30,1316423000,AssetsCurrent,10-Q,0001819994-25-000021,2025-11-10
+ppe,Q,2025-09-30,278003000,PropertyPlantAndEquipmentNet,10-Q,0001819994-25-000021,2025-11-10
+goodwill,Q,2025-09-30,217709000,Goodwill,10-Q,0001819994-25-000021,2025-11-10
+intangibles,Q,2025-09-30,231984000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-25-000021,2025-11-10
+assets,Q,2025-09-30,2221395000,Assets,10-Q,0001819994-25-000021,2025-11-10
+ap,Q,2025-09-30,61229000,AccountsPayableCurrent,10-Q,0001819994-25-000021,2025-11-10
+accrued,Q,2025-09-30,17961000,AccruedLiabilitiesCurrent,10-Q,0001819994-25-000021,2025-11-10
+contract_liab_cur,Q,2025-09-30,208243000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-25-000021,2025-11-10
+cur_liab,Q,2025-09-30,414457000,LiabilitiesCurrent,10-Q,0001819994-25-000021,2025-11-10
+debt_cur,Q,2025-09-30,17090000,LongTermDebtCurrent,10-Q,0001819994-25-000021,2025-11-10
+debt_nc,Q,2025-09-30,51267000,LongTermDebtNoncurrent,10-Q,0001819994-25-000021,2025-11-10
+liabilities,Q,2025-09-30,940409000,Liabilities,10-Q,0001819994-25-000021,2025-11-10
+equity_total,Q,2025-09-30,1280986000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2025-09-30,1280986000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2025-09-30,2221395000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-25-000021,2025-11-10
+rpo,Q,2025-09-30,1095977000,RevenueRemainingPerformanceObligation,10-Q,0001819994-25-000021,2025-11-10
+revenue,Q,2025-12-31,179652000,RevenueFromContractWithCustomerExcludingAssessedTax (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cogs,Q,2025-12-31,111420000,CostOfRevenue (YTD difference),10-K,0001819994-26-000013,2026-02-26
+gross_profit,Q,2025-12-31,68232000,GrossProfit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+rnd,Q,2025-12-31,78779000,ResearchAndDevelopmentExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sga,Q,2025-12-31,40495000,SellingGeneralAndAdministrativeExpense (YTD difference),10-K,0001819994-26-000013,2026-02-26
+opex,Q,2025-12-31,119274000,OperatingExpenses (YTD difference),10-K,0001819994-26-000013,2026-02-26
+op_income,Q,2025-12-31,-51042000,OperatingIncomeLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+interest_exp,Q,2025-12-31,5019000,InterestExpenseNonoperating (YTD difference),10-K,0001819994-26-000013,2026-02-26
+pretax,Q,2025-12-31,-41644000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (YTD difference),10-K,0001819994-26-000013,2026-02-26
+tax,Q,2025-12-31,11278000,IncomeTaxExpenseBenefit (YTD difference),10-K,0001819994-26-000013,2026-02-26
+net_income,Q,2025-12-31,-52922000,ProfitLoss (YTD difference),10-K,0001819994-26-000013,2026-02-26
+ni_parent,Q,2025-12-31,-52922000,NetIncomeLoss (YTD difference),DEF 14A,0001628280-26-023922,2026-04-06
+cfo,Q,2025-12-31,-64531000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cfi,Q,2025-12-31,-104147000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cff,Q,2025-12-31,189537000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-K,0001819994-26-000013,2026-02-26
+fx,Q,2025-12-31,-24000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-K,0001819994-26-000013,2026-02-26
+dcash,Q,2025-12-31,20835000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-K,0001819994-26-000013,2026-02-26
+capex,Q,2025-12-31,49654000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-K,0001819994-26-000013,2026-02-26
+acq,Q,2025-12-31,0,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-K,0001819994-26-000013,2026-02-26
+da,Q,2025-12-31,14744000,DepreciationAndAmortization (YTD difference),10-K,0001819994-26-000013,2026-02-26
+sbc,Q,2025-12-31,18205000,ShareBasedCompensation (YTD difference),10-K,0001819994-26-000013,2026-02-26
+equity_iss,Q,2025-12-31,280604000,ProceedsFromIssuanceOfCommonStock (YTD difference),10-K,0001819994-26-000013,2026-02-26
+cash,Q,2025-12-31,828660000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-26-000074,2026-11-09
+cash_restricted_total,Q,2025-12-31,833545000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,Q,2025-12-31,187917000,MarketableSecuritiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+lt_inv,Q,2025-12-31,82247000,MarketableSecuritiesNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+ar,Q,2025-12-31,39001000,AccountsReceivableNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_assets,Q,2025-12-31,61606000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+inventory,Q,2025-12-31,158407000,InventoryNet,10-Q,0001819994-26-000074,2026-11-09
+prepaids,Q,2025-12-31,89953000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_assets,Q,2025-12-31,1365544000,AssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+ppe,Q,2025-12-31,319473000,PropertyPlantAndEquipmentNet,10-Q,0001819994-26-000074,2026-11-09
+goodwill,Q,2025-12-31,205750000,Goodwill,10-Q,0001819994-26-000074,2026-11-09
+intangibles,Q,2025-12-31,224746000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-26-000074,2026-11-09
+assets,Q,2025-12-31,2324478000,Assets,10-Q,0001819994-26-000074,2026-11-09
+ap,Q,2025-12-31,72699000,AccountsPayableCurrent,10-Q,0001819994-26-000074,2026-11-09
+accrued,Q,2025-12-31,19299000,AccruedLiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_liab_cur,Q,2025-12-31,195438000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_liab,Q,2025-12-31,334476000,LiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+debt_cur,Q,2025-12-31,0,LongTermDebtCurrent,10-K,0001819994-26-000013,2026-02-26
+debt_nc,Q,2025-12-31,1716000,LongTermDebtNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+liabilities,Q,2025-12-31,602624000,Liabilities,10-Q,0001819994-26-000074,2026-11-09
+equity_total,Q,2025-12-31,1721854000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2025-12-31,1721854000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2025-12-31,2324478000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+rpo,Q,2025-12-31,1847322000,RevenueRemainingPerformanceObligation,10-K,0001819994-26-000013,2026-02-26
+revenue,Q,2026-03-31,200348000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000028,2026-05-07
+cogs,Q,2026-03-31,123855000,CostOfRevenue,10-Q,0001819994-26-000028,2026-05-07
+gross_profit,Q,2026-03-31,76493000,GrossProfit,10-Q,0001819994-26-000028,2026-05-07
+rnd,Q,2026-03-31,80513000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000028,2026-05-07
+sga,Q,2026-03-31,51949000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000028,2026-05-07
+opex,Q,2026-03-31,132462000,OperatingExpenses,10-Q,0001819994-26-000028,2026-05-07
+op_income,Q,2026-03-31,-55969000,OperatingIncomeLoss,10-Q,0001819994-26-000028,2026-05-07
+interest_exp,Q,2026-03-31,1274000,InterestExpenseNonoperating,10-Q,0001819994-26-000028,2026-05-07
+pretax,Q,2026-03-31,-46814000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000028,2026-05-07
+tax,Q,2026-03-31,-1792000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000028,2026-05-07
+net_income,Q,2026-03-31,-45022000,ProfitLoss,10-Q,0001819994-26-000028,2026-05-07
+ni_parent,Q,2026-03-31,-45022000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2026-03-31,-50332000,NetCashProvidedByUsedInOperatingActivities,10-Q,0001819994-26-000028,2026-05-07
+cfi,Q,2026-03-31,-35720000,NetCashProvidedByUsedInInvestingActivities,10-Q,0001819994-26-000028,2026-05-07
+cff,Q,2026-03-31,463293000,NetCashProvidedByUsedInFinancingActivities,10-Q,0001819994-26-000028,2026-05-07
+fx,Q,2026-03-31,237000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000028,2026-05-07
+dcash,Q,2026-03-31,377478000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,10-Q,0001819994-26-000028,2026-05-07
+capex,Q,2026-03-31,27065000,PaymentsToAcquirePropertyPlantAndEquipment,10-Q,0001819994-26-000028,2026-05-07
+acq,Q,2026-03-31,8021000,PaymentsToAcquireBusinessesNetOfCashAcquired,10-Q,0001819994-26-000028,2026-05-07
+da,Q,2026-03-31,14990000,DepreciationAndAmortization,10-Q,0001819994-26-000028,2026-05-07
+sbc,Q,2026-03-31,28116000,ShareBasedCompensation,10-Q,0001819994-26-000028,2026-05-07
+equity_iss,Q,2026-03-31,450347000,ProceedsFromIssuanceOfCommonStock,10-Q,0001819994-26-000028,2026-05-07
+shares_wtd,Q,2026-03-31,605434642,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000028,2026-05-07
+cash,Q,2026-03-31,1205499000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-26-000028,2026-05-07
+cash_restricted_total,Q,2026-03-31,1211023000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000028,2026-05-07
+st_inv,Q,2026-03-31,177852000,MarketableSecuritiesCurrent,10-Q,0001819994-26-000028,2026-05-07
+lt_inv,Q,2026-03-31,93494000,MarketableSecuritiesNoncurrent,10-Q,0001819994-26-000028,2026-05-07
+ar,Q,2026-03-31,74955000,AccountsReceivableNetCurrent,10-Q,0001819994-26-000028,2026-05-07
+contract_assets,Q,2026-03-31,75036000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-26-000028,2026-05-07
+inventory,Q,2026-03-31,183146000,InventoryNet,10-Q,0001819994-26-000028,2026-05-07
+prepaids,Q,2026-03-31,83874000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-26-000028,2026-05-07
+cur_assets,Q,2026-03-31,1800362000,AssetsCurrent,10-Q,0001819994-26-000028,2026-05-07
+ppe,Q,2026-03-31,343988000,PropertyPlantAndEquipmentNet,10-Q,0001819994-26-000028,2026-05-07
+goodwill,Q,2026-03-31,208738000,Goodwill,10-Q,0001819994-26-000028,2026-05-07
+intangibles,Q,2026-03-31,220567000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-26-000028,2026-05-07
+assets,Q,2026-03-31,2819941000,Assets,10-Q,0001819994-26-000028,2026-05-07
+ap,Q,2026-03-31,63112000,AccountsPayableCurrent,10-Q,0001819994-26-000028,2026-05-07
+accrued,Q,2026-03-31,33546000,AccruedLiabilitiesCurrent,10-Q,0001819994-26-000028,2026-05-07
+contract_liab_cur,Q,2026-03-31,241412000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-26-000028,2026-05-07
+cur_liab,Q,2026-03-31,402345000,LiabilitiesCurrent,10-Q,0001819994-26-000028,2026-05-07
+debt_nc,Q,2026-03-31,1716000,LongTermDebtNoncurrent,10-Q,0001819994-26-000028,2026-05-07
+liabilities,Q,2026-03-31,555574000,Liabilities,10-Q,0001819994-26-000028,2026-05-07
+equity_total,Q,2026-03-31,2264367000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2026-03-31,2264367000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2026-03-31,2819941000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-26-000028,2026-05-07
+rpo,Q,2026-03-31,2219756000,RevenueRemainingPerformanceObligation,10-Q,0001819994-26-000028,2026-05-07
+revenue,Q,2026-06-30,234066000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000062,2026-08-10
+cogs,Q,2026-06-30,149490000,CostOfRevenue,10-Q,0001819994-26-000062,2026-08-10
+gross_profit,Q,2026-06-30,84576000,GrossProfit,10-Q,0001819994-26-000062,2026-08-10
+rnd,Q,2026-06-30,82429000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000062,2026-08-10
+sga,Q,2026-06-30,59661000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000062,2026-08-10
+opex,Q,2026-06-30,142090000,OperatingExpenses,10-Q,0001819994-26-000062,2026-08-10
+op_income,Q,2026-06-30,-57514000,OperatingIncomeLoss,10-Q,0001819994-26-000062,2026-08-10
+interest_exp,Q,2026-06-30,581000,InterestExpenseNonoperating,10-Q,0001819994-26-000062,2026-08-10
+pretax,Q,2026-06-30,-43931000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000062,2026-08-10
+tax,Q,2026-06-30,5327000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000062,2026-08-10
+net_income,Q,2026-06-30,-49258000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+ni_parent,Q,2026-06-30,-49258000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2026-06-30,-84075000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+cfi,Q,2026-06-30,-48888000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+cff,Q,2026-06-30,1060110000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+fx,Q,2026-06-30,-272000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+dcash,Q,2026-06-30,926875000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+capex,Q,2026-06-30,26047000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+acq,Q,2026-06-30,36250000,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+da,Q,2026-06-30,20943000,DepreciationAndAmortization (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+sbc,Q,2026-06-30,19561000,ShareBasedCompensation (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+equity_iss,Q,2026-06-30,1079292000,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001819994-26-000062,2026-08-10
+shares_wtd,Q,2026-06-30,629681803,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000062,2026-08-10
+cash,Q,2026-06-30,2129485000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-26-000062,2026-08-10
+cash_restricted_total,Q,2026-06-30,2137898000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000062,2026-08-10
+st_inv,Q,2026-06-30,172700000,MarketableSecuritiesCurrent,10-Q,0001819994-26-000062,2026-08-10
+lt_inv,Q,2026-06-30,85405000,MarketableSecuritiesNoncurrent,10-Q,0001819994-26-000062,2026-08-10
+ar,Q,2026-06-30,112889000,AccountsReceivableNetCurrent,10-Q,0001819994-26-000062,2026-08-10
+contract_assets,Q,2026-06-30,94245000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-26-000062,2026-08-10
+inventory,Q,2026-06-30,266931000,InventoryNet,10-Q,0001819994-26-000062,2026-08-10
+prepaids,Q,2026-06-30,119509000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-26-000062,2026-08-10
+cur_assets,Q,2026-06-30,2895759000,AssetsCurrent,10-Q,0001819994-26-000062,2026-08-10
+ppe,Q,2026-06-30,393946000,PropertyPlantAndEquipmentNet,10-Q,0001819994-26-000062,2026-08-10
+goodwill,Q,2026-06-30,299072000,Goodwill,10-Q,0001819994-26-000062,2026-08-10
+intangibles,Q,2026-06-30,320415000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-26-000062,2026-08-10
+assets,Q,2026-06-30,4187374000,Assets,10-Q,0001819994-26-000062,2026-08-10
+ap,Q,2026-06-30,74512000,AccountsPayableCurrent,10-Q,0001819994-26-000062,2026-08-10
+accrued,Q,2026-06-30,44206000,AccruedLiabilitiesCurrent,10-Q,0001819994-26-000062,2026-08-10
+contract_liab_cur,Q,2026-06-30,351193000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-26-000062,2026-08-10
+cur_liab,Q,2026-06-30,528196000,LiabilitiesCurrent,10-Q,0001819994-26-000062,2026-08-10
+debt_nc,Q,2026-06-30,1716000,LongTermDebtNoncurrent,10-Q,0001819994-26-000062,2026-08-10
+liabilities,Q,2026-06-30,695221000,Liabilities,10-Q,0001819994-26-000062,2026-08-10
+equity_total,Q,2026-06-30,3492153000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2026-06-30,3492153000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2026-06-30,4187374000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-26-000062,2026-08-10
+rpo,Q,2026-06-30,2355949000,RevenueRemainingPerformanceObligation,10-Q,0001819994-26-000062,2026-08-10
+revenue,Q,2026-09-30,267834000,RevenueFromContractWithCustomerExcludingAssessedTax,10-Q,0001819994-26-000074,2026-11-09
+cogs,Q,2026-09-30,177763000,CostOfRevenue,10-Q,0001819994-26-000074,2026-11-09
+gross_profit,Q,2026-09-30,90071000,GrossProfit,10-Q,0001819994-26-000074,2026-11-09
+rnd,Q,2026-09-30,98388000,ResearchAndDevelopmentExpense,10-Q,0001819994-26-000074,2026-11-09
+sga,Q,2026-09-30,70872000,SellingGeneralAndAdministrativeExpense,10-Q,0001819994-26-000074,2026-11-09
+opex,Q,2026-09-30,169260000,OperatingExpenses,10-Q,0001819994-26-000074,2026-11-09
+op_income,Q,2026-09-30,-79189000,OperatingIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+interest_exp,Q,2026-09-30,323000,InterestExpenseNonoperating,10-Q,0001819994-26-000074,2026-11-09
+pretax,Q,2026-09-30,-76174000,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-Q,0001819994-26-000074,2026-11-09
+tax,Q,2026-09-30,3503000,IncomeTaxExpenseBenefit,10-Q,0001819994-26-000074,2026-11-09
+net_income,Q,2026-09-30,-79677000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+ni_parent,Q,2026-09-30,-79677000,NetIncomeLoss,10-Q,0001819994-26-000074,2026-11-09
+cfo,Q,2026-09-30,7153000,NetCashProvidedByUsedInOperatingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+cfi,Q,2026-09-30,-29285000,NetCashProvidedByUsedInInvestingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+cff,Q,2026-09-30,2340483000,NetCashProvidedByUsedInFinancingActivities (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+fx,Q,2026-09-30,-170000,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+dcash,Q,2026-09-30,2318181000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+capex,Q,2026-09-30,31073000,PaymentsToAcquirePropertyPlantAndEquipment (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+acq,Q,2026-09-30,0,PaymentsToAcquireBusinessesNetOfCashAcquired (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+da,Q,2026-09-30,21718000,DepreciationAndAmortization (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+sbc,Q,2026-09-30,18324000,ShareBasedCompensation (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+equity_iss,Q,2026-09-30,2382220000,ProceedsFromIssuanceOfCommonStock (YTD difference),10-Q,0001819994-26-000074,2026-11-09
+shares_wtd,Q,2026-09-30,652263684,WeightedAverageNumberOfDilutedSharesOutstanding,10-Q,0001819994-26-000074,2026-11-09
+cash,Q,2026-09-30,4447665000,CashAndCashEquivalentsAtCarryingValue,10-Q,0001819994-26-000074,2026-11-09
+cash_restricted_total,Q,2026-09-30,4456079000,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,10-Q,0001819994-26-000074,2026-11-09
+st_inv,Q,2026-09-30,160290000,MarketableSecuritiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+lt_inv,Q,2026-09-30,95894000,MarketableSecuritiesNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+ar,Q,2026-09-30,118311000,AccountsReceivableNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_assets,Q,2026-09-30,124361000,ContractWithCustomerAssetNetCurrent,10-Q,0001819994-26-000074,2026-11-09
+inventory,Q,2026-09-30,280885000,InventoryNet,10-Q,0001819994-26-000074,2026-11-09
+prepaids,Q,2026-09-30,121413000,PrepaidExpenseAndOtherAssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_assets,Q,2026-09-30,5252925000,AssetsCurrent,10-Q,0001819994-26-000074,2026-11-09
+ppe,Q,2026-09-30,410083000,PropertyPlantAndEquipmentNet,10-Q,0001819994-26-000074,2026-11-09
+goodwill,Q,2026-09-30,301420000,Goodwill,10-Q,0001819994-26-000074,2026-11-09
+intangibles,Q,2026-09-30,307849000,IntangibleAssetsNetExcludingGoodwill,10-Q,0001819994-26-000074,2026-11-09
+assets,Q,2026-09-30,6568707000,Assets,10-Q,0001819994-26-000074,2026-11-09
+ap,Q,2026-09-30,85150000,AccountsPayableCurrent,10-Q,0001819994-26-000074,2026-11-09
+accrued,Q,2026-09-30,19285000,AccruedLiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+contract_liab_cur,Q,2026-09-30,423580000,ContractWithCustomerLiabilityCurrent,10-Q,0001819994-26-000074,2026-11-09
+cur_liab,Q,2026-09-30,614118000,LiabilitiesCurrent,10-Q,0001819994-26-000074,2026-11-09
+debt_nc,Q,2026-09-30,1716000,LongTermDebtNoncurrent,10-Q,0001819994-26-000074,2026-11-09
+liabilities,Q,2026-09-30,766137000,Liabilities,10-Q,0001819994-26-000074,2026-11-09
+equity_total,Q,2026-09-30,5802570000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+equity_parent,Q,2026-09-30,5802570000,StockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+liab_equity,Q,2026-09-30,6568707000,LiabilitiesAndStockholdersEquity,10-Q,0001819994-26-000074,2026-11-09
+rpo,Q,2026-09-30,3572965000,RevenueRemainingPerformanceObligation,10-Q,0001819994-26-000074,2026-11-09

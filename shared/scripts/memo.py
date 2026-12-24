@@ -1,0 +1,89 @@
+"""companies/T/memo.md -> writeup.docx. Every number that comes from the model is a token {{expr:fmt}}, filled from results.json.
+Helpers in expr: V('val','Base'), R('rev','Base','FY30'), K('wacc','Base'), HA('Total revenue','2025-12-31'), HQ(...), REV(i) reverse-DCF column i,
+price, buy, shares, mktcap, ev, ttm, T (technicals). Formats: px, m, p, p1, x, n, n1, d."""
+import re, json, sys, datetime as dt
+from docx import Document
+from docx.shared import Pt, Inches, RGBColor
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
+from universe import *
+CUR={'USD':'$','AUD':'A$'}
+def fm(v,f,cur):
+    s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
+    if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'
+    if f=='px2': return f'{sg}{s}{a:,.2f}'
+    if f=='m': return f'{sg}{s}{a/1000:,.1f}B' if a>=1000 else f'{sg}{s}{a:,.0f}M' if a>=10 else f'{sg}{s}{a:,.1f}M'
+    if f=='p': return f'{v:.0%}'.replace('-0%','0%')
+    if f=='pp': return f'{v:+.0%}'
+    if f=='p1': return f'{v:.1%}'
+    if f=='x': return f'{v:,.1f}x'
+    if f=='n': return f'{v:,.0f}'
+    if f=='n1': return f'{v:,.1f}'
+    if f=='n2': return f'{v:,.2f}'
+    if f=='d': return dt.date.fromisoformat(v).strftime('%-d %B %Y')
+    return str(v)
+def fill(t,text):
+    r=json.loads((ROOT/f'companies/{t}/data/processed/results.json').read_text()); T=json.loads((ROOT/f'companies/{t}/data/processed/technicals.json').read_text()); cur=U[t][3]
+    ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
+        price=r['price'],buy=r['V']['buy'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
+    def sub(z):
+        e,f=z[1].rsplit(':',1); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
+    return re.sub(r'\{\{(.+?)\}\}',sub,text)
+def shade(c,h):
+    p=c._tc.get_or_add_tcPr(); s=OxmlElement('w:shd'); s.set(qn('w:val'),'clear'); s.set(qn('w:color'),'auto'); s.set(qn('w:fill'),h); p.append(s)
+def runs(p,text,size=None,color=None):
+    for part in re.split(r'(\*\*.+?\*\*|_\(.+?\)_|\[[^\]]+\]\([^)]+\))',text):
+        if not part: continue
+        lk=re.match(r'\[([^\]]+)\]\(([^)]+)\)',part)
+        if lk:
+            rid=p.part.relate_to(lk[2],'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',is_external=True); h=OxmlElement('w:hyperlink'); h.set(qn('r:id'),rid); x=p.add_run(lk[1]); x.font.color.rgb=RGBColor(0x1F,0x5F,0xBF); x.font.size=Pt(size) if size else None; h.append(x._r); p._p.append(h); continue
+        b=part.startswith('**'); i=part.startswith('_('); x=p.add_run(part[2:-2] if b or i else part); x.bold=b or None; x.italic=i or None
+        if size: x.font.size=Pt(size)
+        if color: x.font.color.rgb=RGBColor.from_string(color)
+def build(t):
+    d=ROOT/f'companies/{t}'; md=fill(t,(d/'memo.md').read_text()); (d/'data/processed/memo_filled.md').write_text(md)
+    D=Document(); s=D.sections[0]; s.page_width=Inches(8.5); s.page_height=Inches(11)
+    for k in('left_margin','right_margin'): setattr(s,k,Inches(.95))
+    s.top_margin=Inches(.85); s.bottom_margin=Inches(.8)
+    st=D.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(11); st.element.rPr.rFonts.set(qn('w:eastAsia'),'Calibri'); st.paragraph_format.space_after=Pt(6); st.paragraph_format.line_spacing=1.08
+    for n,z,b,a in(('Title',21,0,2),('Heading 1',14.5,13,4),('Heading 2',11.5,8,3)):
+        h=D.styles[n]; h.font.name='Calibri'; h.font.size=Pt(z); h.font.bold=True; h.font.color.rgb=RGBColor(0x1F,0x38,0x64); h.paragraph_format.space_before=Pt(b); h.paragraph_format.space_after=Pt(a); h.paragraph_format.keep_with_next=True
+        rf=h.element.get_or_add_rPr().find(qn('w:rFonts')); 
+        if rf is not None:
+            for q in list(rf.attrib): del rf.attrib[q]
+            for q in('ascii','hAnsi','eastAsia','cs'): rf.set(qn('w:'+q),'Calibri')
+    L=md.split('\n'); i=0; cap=None
+    while i<len(L):
+        x=L[i].rstrip(); i+=1
+        if not x.strip() or x.startswith('<!--'): continue
+        if x.startswith('# '): D.add_paragraph(x[2:],style='Title')
+        elif x.startswith('## '): D.add_heading(x[3:],1)
+        elif x.startswith('### '): D.add_heading(x[4:],2)
+        elif x.startswith('!['):
+            m=re.match(r'!\[(.*?)\]\((.*?)\)(?:\{(.*?)\})?',x); p=D.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.keep_with_next=True; p.paragraph_format.space_after=Pt(2)
+            pic=p.add_run().add_picture(str(d/m[2]),width=Inches(float(m[3] or 6.3))); pic._inline.docPr.set('descr',m[1]); q=D.add_paragraph(); q.alignment=WD_ALIGN_PARAGRAPH.CENTER; runs(q,m[1],9,'666666')
+        elif x.startswith('|'):
+            R=[x]
+            while i<len(L) and L[i].startswith('|'): R.append(L[i].rstrip()); i+=1
+            R=[[c.strip() for c in y.strip('|').split('|')] for y in R if not re.match(r'^\|[\s:|-]+\|$',y)]; n=len(R[0]); tb=D.add_table(rows=len(R),cols=n); tb.style='Table Grid'; tb.alignment=1; tb.autofit=False
+            ln=[max(len(r[c]) for r in R) for c in range(n)]; w=[max(.7,min(y,60)) for y in ln]; w=[max(.62,6.55*y/sum(w)) for y in w]; k=6.55/sum(w); w=[y*k for y in w]
+            for a,r in enumerate(R):
+                tr=tb.rows[a]._tr.get_or_add_trPr(); cs=OxmlElement('w:cantSplit'); tr.append(cs)
+                if a==0: th=OxmlElement('w:tblHeader'); tr.append(th)
+                for b in range(n):
+                    c=tb.cell(a,b); c.width=Inches(w[b]); p=c.paragraphs[0]; p.paragraph_format.space_after=Pt(1); p.paragraph_format.space_before=Pt(1); p.paragraph_format.line_spacing=1.0; txt=r[b] if b<len(r) else ''
+                    runs(p,txt if a else f'**{txt}**' if txt else '',9.5,'FFFFFF' if a==0 else None); 
+                    if a==0: shade(c,'1F3864')
+                    if b and re.match(r'^[-+(]?[A$]{0,2}[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+            sp=D.add_paragraph(); sp.paragraph_format.space_after=Pt(4); sp.paragraph_format.line_spacing=.7
+        elif re.match(r'^[-*] ',x): p=D.add_paragraph(style='List Bullet'); p.paragraph_format.space_after=Pt(3); runs(p,x[2:])
+        elif re.match(r'^\d+\. ',x):
+            # literal numbers keep numbering correct across separate lists
+            p=D.add_paragraph(); p.paragraph_format.left_indent=Inches(.3); p.paragraph_format.first_line_indent=Inches(-.25); p.paragraph_format.space_after=Pt(3); runs(p,x)
+        elif x.startswith('> '): p=D.add_paragraph(); p.paragraph_format.left_indent=Inches(.15); pr=p._p.get_or_add_pPr(); sh=OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:fill'),'E8EEF7'); pr.append(sh); runs(p,x[2:])
+        else: runs(D.add_paragraph(),x)
+    f=s.footer.paragraphs[0]; runs(f,f'{U[t][0]} ({t}) investment memo. Prices as of the date shown. Research, not personal financial advice.',8,'666666')
+    D.core_properties.title=f'{U[t][0]} investment memo'; D.core_properties.author='GrowthStocks research'; D.save(d/'writeup.docx')
+if __name__=='__main__':
+    for t in sys.argv[1:]: build(t); print('built',t)
