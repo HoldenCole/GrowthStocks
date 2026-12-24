@@ -1,6 +1,6 @@
-# Firefly Aerospace (FLY): a proven Moon lander, an unproven rocket business, and a price that assumes both
+# Firefly Aerospace (FLY): a proven Moon lander, unproven rockets, and a price that assumes both
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. Almost all of the value rests on Eclipse, a rocket that has not flown and whose cost and price are not disclosed. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. About three quarters of my weighted value does not need Eclipse, the big rocket that has not flown. Today's price does: even my bull case is worth only about $14 without it. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -13,9 +13,9 @@
 
 **How exact is this?** Not very. A reasonable range for the weighted value is $5 to $11. The bull case is worth more than the price, so this stock can work. The {{V('irr5','W'):p}} a year in the last column is the return on the average price. The average of the three returns is {{V('irr5avg','W'):p}}.
 
-**Why avoid and not watch?** The price must fall {{1-ZV('start',2)/price:p}} to reach even the top of my start-buying range. No single event on the calendar closes that gap. Moving the odds to 40% bull and 10% bear gives only {{.1*V('val','Bear')+.5*V('val','Base')+.4*V('val','Bull'):px}}.
+**Why avoid and not watch?** The price must fall {{1-ZV('start',2)/price:p}} to reach even the top of my start-buying range. No single event on the calendar closes that gap. The kindest change I tested gives $9.17.
 
-The market values the company at about {{mktcap:m}}. I use {{shares:n}}M shares: 171.8M outstanding, plus options and unvested stock units. Data sites that use only the first number show less.
+The market values the company at about {{mktcap:m}}. I use {{shares:n}}M shares: 171.8M outstanding, plus options and unvested stock units. 
 
 {{BUYZONE}}
 
@@ -24,10 +24,10 @@ The market values the company at about {{mktcap:m}}. I use {{shares:n}}M shares:
 1. **Real growth is about 24%, not 259%.** Firefly bought SciTec, a missile-warning software company, in October 2025. With SciTec in both years, third-quarter revenue grew from $89.5M to ${{HQ('Total revenue','2026-09-30'):n1}}M.
 2. **The rockets earn almost nothing yet.** Launch made $4.7M of third-quarter revenue. The company planned four Alpha flights in 2026 and flew one. Alpha has flown seven times in five years.
 3. **Firm contracts are shrinking while the headline grows.** Firm contract value fell four quarters in a row, from $723M to {{HQ('Firm contract value (remaining performance obligations)','2026-09-30'):m}}. The headline backlog rose to $1.67B. It includes $400M of launch deals with no mission scheduled.
-4. **The AST SpaceMobile deal is large and not yet confirmed as paid.** AST agreed in November to pay $400M in cash and 10M to 14M of its own shares for a licence to build Firefly's engines, plus $500M for services and engines. AST has issued 10.0M shares. I found no filing that confirms the cash.
-5. **Cash goes out fast.** Free cash flow was {{HQ('Free cash flow (CFO less capex)','2026-09-30'):m}} in the third quarter, and management expects more burn through 2027. Without AST's cash, my base case would run short in 2028.
+4. **The AST SpaceMobile deal is large and not yet confirmed as paid.** AST agreed in November to pay $400M in cash and 10M to 14M of its own shares for a licence to build Firefly's engines, plus $500M for services and engines. AST has issued 10.0M shares and holds back the rest until a later average price is known. I count 12.0M, the middle. I found no filing that confirms the cash.
+5. **Cash goes out fast.** Free cash flow was {{HQ('Free cash flow (CFO less capex)','2026-09-30'):m}} in the third quarter, and management expects more burn through 2027. Without AST's cash, my base case has to sell shares in 2028, not 2030.
 
-![Value per share by scenario against today's price](charts/value.png){4.0}
+![Value per share by scenario against today's price](charts/value.png){3.3}
 
 ## Where I differ from the market, and why the market may be right
 
@@ -42,7 +42,7 @@ The market values the company at about {{mktcap:m}}. I use {{shares:n}}M shares:
 | EBITDA before stock pay, 2027 | -$39M | {{R('ebitda_adj','Base','FY27'):m}} | {{R('ebitda_adj','Bull','FY27'):m}} |
 | Operating profit 2030 | $209M | {{R('ebit','Base','FY30'):m}} | {{R('ebit','Bull','FY30'):m}} |
 
-About $60M of the 2027 EBITDA gap may be definition. The data provider shows -$209M for 2026, but the company had already reported -$195M after nine months. Five analysts forecast 2030. The provider's 2030 EBITDA of $752M does not fit its own operating profit of $209M, so I compare operating profit.
+About $60M of the 2027 EBITDA gap may be definition: the provider shows -$209M for 2026, but the company had already reported -$195M after nine months. Its 2030 EBITDA of $752M does not fit its own operating profit of $209M, so I compare operating profit. My 2029 operating loss ({{R('ebit','Base','FY29'):m}}) is smaller than consensus (-$100M). The dispute is about 2030 and later.
 
 **The gap has three causes.**
 
@@ -52,22 +52,22 @@ About $60M of the 2027 EBITDA gap may be definition. The data provider shows -$2
 
 **Why the market may be right.**
 
-- Launch supply is short. Rocket Lab raised Neutron's price from $50-55M to $70M while its date slipped, and it trades at {{31330/881.9:n}}x sales.
-- AST chose this engine for its own rocket and agreed to pay about $1.3B. That is outside support for the engine.
-- NASA gave Firefly $409M of new Moon and Mars work in the twelve months to July 2026.
-- The stock has already fallen {{abs(T['dd_high']):p}} from its high.
+- **If analysts are right on sales, the stock is not dear.** Consensus for 2030, grown 16%, is about $2.2B of sales in 2031. At my base multiple of 2.4x that is worth about $16 today; at my bull multiple of 4.2x, about $28. The price needs only 3.0x, less than I give the rockets. It is the best case against me.
+- Launch supply is short. Rocket Lab raised Neutron's price from $50-55M to $70M while its date slipped. Firefly's chief executive said in November that demand "affords higher pricing for medium lift as well".
+- He also sees "around $400 million to $500 million of upside" in a ground-radar contract. I count it only as part of SciTec's growth.
+- AST agreed to pay about $1.3B for this engine. NASA gave Firefly $409M of work in the year to July.
 
 **How sure of the bull case must you be?** Even with no bear case, the price needs {{(price-V('val','Base'))/(V('val','Bull')-V('val','Base')):p}} odds. I give {{V('prob','Bull'):p}}.
 
-![Revenue in my three cases against analyst consensus](charts/scenarios.png){3.4}
+![Revenue in my three cases against analyst consensus](charts/scenarios.png){2.8}
 
-**What the price needs.** On cash flows alone, at a 20% operating margin, revenue must grow about {{REV(3)['g']:p}} a year for ten years, to about {{REV(3)['rev']:m}}. At a defence-company margin of 10% to 12.5% it must grow {{REV(1)['g']:p}} to {{REV(0)['g']:p}}. About one in nine US companies of this size has grown that fast: 11.9% grew more than 25% a year after inflation for ten years, and 7.7% more than 30%. Growth is the easier half. Firefly must also turn a trailing operating margin near -97% into +20%. Counting all of the AST money would cut the growth needed by two to three points.
+**What the price needs.** On cash flows alone, at a 20% operating margin, revenue must grow about {{REV(3)['g']:p}} a year for ten years, to about {{REV(3)['rev']:m}}. At a defence-company margin of 10% to 12.5% it must grow {{REV(1)['g']:p}} to {{REV(0)['g']:p}}. About one in nine US companies of this size has grown that fast: 11.9% grew more than 25% a year after inflation for ten years, and 7.7% more than 30%. Firefly must also turn a trailing operating margin near -97% into +20%. Counting all of the AST money cuts the growth needed by two to three points.
 
 ## If the future arrives: the freight company of the inner solar system
 
-Suppose people live on the Moon by 2036 and Firefly flies the cargo. Eclipse launches every ten days on reused boosters. Other rocket makers buy its engines. I count {{FR('rev'):m}} of revenue in four parts:
+Suppose people live on the Moon by 2036 and Firefly flies the cargo. Eclipse launches every ten days on reused boosters. Other rocket makers buy its engines. I count {{FR('rev'):m}} of revenue:
 
-- **Moon, $3.0B.** That is 15% of a market of about $20B a year for lunar transport, power and communications. The market is my arithmetic on Deloitte's fast case, the same as in my Intuitive Machines model.
+- **Moon, $3.0B.** That is 15% of a lunar market of about $20B a year, my arithmetic on Deloitte's fast case. My Intuitive Machines model uses the same.
 - **Launch, $2.8B.** 36 Eclipse flights at $70M, the Neutron list price, plus 12 Alphas at $25M.
 - **Engines, $0.4B.** About 55 a year at the price AST pays.
 - **Satellites and defence software, $1.0B.** Close to my bull case.
@@ -83,9 +83,9 @@ Suppose people live on the Moon by 2036 and Firefly flies the cargo. Eclipse lau
 
 **This is the real bet.** Today's price needs roughly a {{FR('odds'):p}} chance of this. I give it {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% the value is {{FR('v10'):px}}. My three cases leave this outcome out.
 
-**Why only {{FR('me'):p}}?** This needs about 31% a year after inflation. Fewer than one company in thirteen of this size has grown that fast for ten years. An upright landing and an outside buyer for the engine argue for that rate or better. I take some off because this needs two things at once: a Moon base that governments pay for, and a rocket that has not flown. NASA plans about $3B a year for its Moon base. A $20B market needs about seven times that.
+**Why only {{FR('me'):p}}?** This needs about 31% a year after inflation. Fewer than one company in thirteen of this size has grown that fast for ten years. The upright landing and the outside engine buyer argue for that rate or better. I take some off because it needs both a Moon base that governments pay for and a rocket that has not flown. NASA plans about $3B a year for its Moon base; a $20B market needs about seven times that.
 
-**What would raise my odds by 2029.** A second and third upright landing. Eclipse in orbit by mid-2028. Four or more Alpha flights in one year. A second paying customer for the engine. A Moon-base budget that Congress has funded.
+**What would raise my odds by 2029.** A second and third upright landing, Eclipse in orbit by mid-2028, a second paying customer for the engine, and a Moon-base budget that Congress has funded.
 
 ## The business
 
@@ -97,21 +97,30 @@ Suppose people live on the Moon by 2036 and Firefly flies the cargo. Eclipse lau
 | Eclipse | inside Alpha's line | 16-ton rocket with Northrop Grumman | Not flown. "No earlier than 2027" |
 | Engine licence | none yet | AST builds its own rocket on Firefly's engine | Starts in 2027, ends about 2030 |
 
-**The split of 2026 revenue is my estimate.** The company does not report SciTec on its own. I set it so that what is left for the Moon follows the largest customer, which is probably NASA.
+**The Moon work is the best asset.** Blue Ghost 1 landed upright in March 2025 and did all its work. Both Intuitive Machines landers tipped over. The next one goes to the far side in 2027, then two or three missions in 2028. The margin is less impressive. Loss provisions rose from $8.0M to $12.4M this year.
 
-**The Moon work is the best asset.** Blue Ghost 1 landed upright in March 2025 and did all its work. Both Intuitive Machines landers tipped over. The next one goes to the far side in 2027, then two or three missions in 2028. NASA's new lunar contract allows $10B over ten years, shared by eight companies. The margin is less impressive. Loss provisions on spacecraft contracts rose from $8.0M to $12.4M this year.
+**NASA's ceiling limits the upside.** Its new lunar contract allows $1B a year on average for ten years, shared by eight firms, with nothing promised. New awards in my two base cases, Firefly and Intuitive Machines, use 48% of that in 2031 and 57% in 2036. I hold Firefly's bull at about half of the ceiling. Both bull cases together would take 92% in 2031 and 113% in 2036, so they cannot both come fully true.
 
-**Alpha keeps slipping.** Flight 8, the first of an improved version, has moved from late summer to the first quarter of 2027. The chief executive says pricing power is there. The backlog says less: $400M of unscheduled launch deals works out at about $13M to $17M each, if they cover 23 to 30 launches. That count is my guess.
+**Alpha keeps slipping.** Flight 8, the first of an improved version, has moved from late summer to the first quarter of 2027. The chief executive talks up prices, but $400M of unscheduled launch deals works out at about $13M to $17M each, if they cover 23 to 30 launches. That count is a guess.
 
-**Eclipse decides the value, and it is a blank.** The company does not disclose what it has spent, what is left, or the price. I assume about {{R('rd_e','Base','FY26')+R('rd_e','Base','FY27')+R('rd_e','Base','FY28')+R('rd_e','Base','FY29'):m}} more of development and {{R('cx_e','Base','FY26')+R('cx_e','Base','FY27')+R('cx_e','Base','FY28')+R('cx_e','Base','FY29'):m}} of building work through 2029. For scale, Rocket Lab had spent about $360M on Neutron by the end of 2025 and is still spending. I price a flight at {{R('ec_p','Base','FY29'):m}}, below the $64M average that Rocket Lab got for eight Neutron flights in the third quarter. Eight engines at the price AST pays would cost $56M alone. So Eclipse earns nothing until boosters fly again.
+**Eclipse is a blank.** The company does not disclose what it has spent, what is left, or the price. I assume about {{R('rd_e','Base','FY26')+R('rd_e','Base','FY27')+R('rd_e','Base','FY28')+R('rd_e','Base','FY29'):m}} more of development and {{R('cx_e','Base','FY26')+R('cx_e','Base','FY27')+R('cx_e','Base','FY28')+R('cx_e','Base','FY29'):m}} of building work through 2029. For scale, Rocket Lab had spent about $360M on Neutron by the end of 2025 and is still spending. I price a flight at {{R('ec_p','Base','FY29'):m}}, below the $64M average that Rocket Lab got for eight Neutron flights in the third quarter. Eight engines cost about $44M, if they cost 80% of what AST pays. So a flight earns almost nothing until boosters are reused.
 
-**The AST deal helps now and may hurt later.** If the cash comes, it pays for the engine, and it shows that an outside buyer trusts it. The engine is still not qualified. The deal also helps AST build a 20-ton rocket against a 16-ton Eclipse. Firefly says AST may launch only its own satellites.
+**My Eclipse is slower than my Neutron, on purpose.** Rocket Lab flew Electron 25 times in 2026; Firefly flew Alpha once. My Firefly bull is close to my Rocket Lab base.
 
-**Management and control.** AE Industrial, a private equity firm, holds 29.5% and has been selling, as have the founder and other early holders. No insider has bought shares in the market since the listing. A class action over statements about Alpha is waiting for a first ruling.
+| Paid flights a year | Odds | 2029 | 2031 | 2033 | 2036 |
+|---|---|---|---|---|---|
+| Eclipse: base / bull | 45% / 20% | 1 / 3 | 4 / 9 | 8 / 17 | 12 / 25 |
+| Neutron: base / bull | 45% / 20% | 3 / 9 | 8 / 24 | 14 / 39 | 23 / 54 |
+
+If Eclipse followed the Neutron bull a year late, my bull would be $34 and the weighted value $9.17.
+
+**The AST deal helps now and may hurt later.** The cash would pay for the engine, and the order shows that an outside buyer trusts it. But the engine is not qualified yet, and the deal helps AST build a 20-ton rocket against a 16-ton Eclipse. Firefly says AST may launch only its own satellites.
+
+**Management and control.** AE Industrial, a private equity firm, holds 29.5% and has been selling, as has the founder. No insider has bought in the market since the listing. A class action over Alpha is pending.
 
 ## Growth, margins and cash
 
-![Revenue by business in the base case](charts/revenue.png){3.8}
+![Revenue by business in the base case](charts/revenue.png){3.1}
 
 | Base case, US$ | FY25 actual | FY26 | FY27 | FY28 | FY31 | FY36 |
 |---|---|---|---|---|---|---|
@@ -122,26 +131,28 @@ Suppose people live on the Moon by 2036 and Firefly flies the cargo. Eclipse lau
 | EBITDA before stock pay | {{HA('EBITDA before stock comp','2025-12-31'):m}} | {{R('ebitda_adj','Base','FY26'):m}} | {{R('ebitda_adj','Base','FY27'):m}} | {{R('ebitda_adj','Base','FY28'):m}} | {{R('ebitda_adj','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY36'):m}} |
 | Free cash flow | {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} | {{R('fcf','Base','FY26'):m}} | {{R('fcf','Base','FY27'):m}} | {{R('fcf','Base','FY28'):m}} | {{R('fcf','Base','FY31'):m}} | {{R('fcf','Base','FY36'):m}} |
 
-**The good 2027 cash figure is AST.** It counts $400M of licence cash and about {{285.6-R('ast_hs','Base','FY27'):m}} from selling unlocked AST shares. Without both, free cash flow is {{R('fcf','Base','FY27')-400-285.6+R('ast_hs','Base','FY27'):m}}.
+**The good 2027 cash figure is AST.** It counts $400M of licence cash and about {{342.7-R('ast_hs','Base','FY27'):m}} from selling unlocked AST shares. Without both, free cash flow is {{R('fcf','Base','FY27')-400-342.7+R('ast_hs','Base','FY27'):m}}.
 
-**The next quarter fits guidance.** The company guided to $440M to $450M for 2026. That leaves $131M to $141M for the fourth quarter. I have {{R('rev','Base','Q4 FY26'):m}}.
+**The next quarter fits guidance.** Guidance leaves $131M to $141M for the fourth quarter; I have {{R('rev','Base','Q4 FY26'):m}}.
 
-**Gross margin falls when AST ends.** I charge Alpha flights to cost of sales from 2027 and Eclipse flights from 2029. Today that cost sits in research. So part of the fall is a move between lines.
+**Gross margin falls when AST ends.** Part of the fall is only a move between lines: I charge rocket flights to cost of sales, and today that cost sits in research.
 
 **What I count for AST**
 
 | Part | Contract | Bear | Base | Bull |
 |---|---|---|---|---|
-| Licence cash | $400M | half, in 2027 | all, in 2027 | all, by year-end |
-| 10.0M AST shares | $286M | sold as they unlock | same | same |
-| Services | $250M | about {{250*(R('as_l','Bear','FY27')+R('as_l','Bear','FY28')+R('as_l','Bear','FY29')):m}} | all | all |
+| Licence cash | $400M | all, in 2027 | all, in 2027 | all, by year-end |
+| 12.0M AST shares | $343M | sold as they unlock | same | same |
+| Services | $250M | all | all | all |
 | 36 engines | $250M | none | all | all, then repeat orders |
 
-The shares are priced at $28.56, the last close. They unlock between November 2026 and November 2029. After waiting, I value them at about 11% less than their market price. If AST's stock halves, the weighted value falls by about 30 cents. AST held $2.8B of unrestricted cash in September, so it can pay this bill. Its other commitments are close to what is left, which is why my bear case has it stopping halfway.
+**The share count is an estimate.** AST's filings say 10M to 14M shares, set by a later average price. The formula is not public. I use 12.0M, as in my AST model. At 14.0M the weighted value is $0.17 higher; at 10.0M it is $0.16 lower. I price them at $28.56, the last close. They unlock in steps to November 2029, so I value them about 11% below market. If AST's stock halves, the weighted value falls by about 50 cents.
+
+**I assume AST pays in every case.** It is one upfront fee, and AST held $2.8B of unrestricted cash in September. In my bear case it then stops its own rocket and takes no engines.
 
 **Dilution is part of the plan.** The base case sells {{R('raise_x','Base','FY30')+R('raise_x','Base','FY31')+R('raise_x','Base','FY32')+R('raise_x','Base','FY33'):m}} of new shares between 2030 and 2033. The share count reaches {{R('sh','Base','FY31'):n}}M in 2031. The $305M credit line does not help: it needs $381M of cash plus unused credit at all times, so about $76M of cash is locked.
 
-![Free cash flow and net cash by scenario](charts/cash.png){4.4}
+![Free cash flow and net cash by scenario](charts/cash.png){4.3}
 
 ## Valuation and scenarios
 
@@ -154,76 +165,82 @@ I weight a ten-year cash flow model equally with a year-five exit value in base 
 | Year-ten exit, discounted (not used in the value) | {{V('p10','Bear')/(1+K('wacc'))**10:px}} | {{V('p10','Base')/(1+K('wacc'))**10:px}} | {{V('p10','Bull')/(1+K('wacc'))**10:px}} |
 | Break-up | {{V('cust','Bear'):px}} | n/a | n/a |
 
-**The cash flow values in bear and base are close to nothing.** The bear figure is really below zero; {{V('dcf','Bear'):px}} is a floor. In the base case the company loses money until 2034, and stock pay takes the rest. The exit value is higher because buyers of space companies pay for sales, not profit. I use {{K('exit_s5'):x}} sales in 2031: 2.0x for SciTec, 1.5x for the Moon, 4x for the rockets. If those buyers go away, the base case is worth very little.
+**The cash flow values in bear and base are close to nothing.** In the base case the company loses money until 2035, and stock pay takes the rest. Two smaller points partly offset each other. I leave out about $1.8B of tax losses that remain after 2036, worth about $0.10 of weighted value. And the margin jumps from {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} in 2036 to 10% a year later, which is kind. The exit value is higher because buyers of space companies pay for sales, not profit. I use {{K('exit_s5'):x}} sales in 2031: 1.8x for SciTec, 1.1x for the Moon, 4x for the rockets. If those buyers go away, the base case is worth very little.
+
+**Why a higher multiple than Intuitive Machines?** My model there uses about 1.0x 2031 sales, with positive EBITDA by then. The Moon work gets about the same here. SciTec gets more because Firefly paid 2.7x for it in 2025. The rockets get 4x, what my Rocket Lab model gives that whole company. That is kind: the cash my model shows after 2031 supports only about 0.8x sales for the group. At 1.0x for SciTec and the Moon, the base is worth $3.50 and the weighted value is $7.24.
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
-| Bear ({{V('prob','Bear'):p}}) | Flight 8 fails and the far-side lander does not land upright. AST pays half its licence cash, then drops its own rocket. Eclipse flies in 2029, fails, and is stopped | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
+| Bear ({{V('prob','Bear'):p}}) | Flight 8 fails and the far-side lander does not land upright. AST pays, then stops its own rocket and takes no engines. Eclipse flies in 2029, fails, and is stopped | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
 | Base ({{V('prob','Base'):p}}) | AST pays. The far-side landing works. Eclipse flies in late 2028, two years after the first plan, and four times for customers in 2031 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
 | Bull ({{V('prob','Bull'):p}}) | The company keeps its dates. Eclipse flies around the end of 2027 and nine times in 2031. AST buys more engines | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** Bear at {{V('prob','Bear'):p}}: Alpha has failed or missed its orbit in two or three of seven flights and lost another rocket on the test stand. Eclipse has gone from 2026 to no firm date. The second landing still has to work. These are the odds I give Rocket Lab's bear case. Bull at {{V('prob','Bull'):p}}: it needs Alpha, Eclipse, the lander and AST to go right together.
+**Why these odds.** Bear at {{V('prob','Bear'):p}}, as for Rocket Lab: Alpha has failed or missed its orbit in two or three of seven flights, Eclipse has gone from 2026 to no firm date, and the second landing still has to work. Bull at {{V('prob','Bull'):p}}: it needs Alpha, Eclipse, the lander and AST to go right together.
 
-**What moves the value.** I ran each change separately on 24 December (tab Stress).
+**What moves the value.** Each change was run separately (tab Stress).
 
 | One change | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| As it stands | $0.96 | $3.78 | $27 | $7.36 |
-| AST's $400M never comes, in any case | $0.82 | $2.96 | $25 | $6.67 |
-| AST pays in full, even in the bear case | $1.44 | $3.78 | $27 | $7.52 |
-| Eclipse flies one year later (base and bull) | $0.96 | $2.88 | $24 | $6.40 |
-| Eclipse costs $200M more to develop | $0.80 | $3.09 | $26 | $6.83 |
-| Eclipse sells for $70M, the Neutron list price (base and bull) | $0.96 | $5.07 | $28 | $8.16 |
-| Alpha never flies more than twice a year (base) | $0.96 | $3.05 | $27 | $7.03 |
-| Moon work earns a 10% margin, not 22% to 24% (base) | $0.96 | $3.17 | $27 | $7.08 |
-| Eclipse stopped two years sooner (bear) | $1.57 | $3.78 | $27 | $7.57 |
-| Kinder base: Eclipse at $70M, half as many Alphas again, 15% less overhead and other research, 14% final margin | $0.96 | $7.36 | $27 | $8.96 |
-| Discount rate 10% | $1.00 | $4.67 | $32 | $8.76 |
-| Discount rate 13% | $0.91 | $3.18 | $23 | $6.37 |
+| As it stands | $1.87 | $3.98 | $25 | $7.45 |
+| AST's $400M never comes, in any case | $1.16 | $2.93 | $24 | $6.46 |
+| Eclipse flies one year later (base and bull) | $1.87 | $2.95 | $22 | $6.45 |
+| Eclipse costs $200M more to develop | $1.30 | $3.20 | $24 | $6.75 |
+| Eclipse sells for $70M, as Neutron lists (base, bull) | $1.87 | $5.26 | $26 | $8.25 |
+| Eclipse costs per flight what I give Neutron (base) | $1.87 | $4.67 | $25 | $7.76 |
+| No Eclipse, 20% less overhead and research (base) | $1.87 | $5.19 | $25 | $8.00 |
+| Alpha never flies more than twice a year (base) | $1.87 | $3.08 | $25 | $7.05 |
+| Moon work earns a 10% margin, not 22% to 24% (base) | $1.87 | $3.19 | $25 | $7.10 |
+| Kinder base: four changes together* | $1.87 | $7.52 | $25 | $9.05 |
+| Discount rate 10% | $1.97 | $4.84 | $30 | $8.77 |
+| Discount rate 13% | $1.78 | $3.39 | $22 | $6.51 |
 
-Nothing here brings the weighted value near the price. The AST cash looks small because my base cash flow value is already close to zero and cannot go below it. Its real job is to buy time: it delays the next share sale by about two years.
+*Eclipse at $70M, 50% more Alpha flights, 15% less overhead and other research, and a 14% final margin.
 
-**In my base case Eclipse barely pays for itself.** It uses up about $860M before it turns cash positive in 2033. Stopping it today would leave the base value about the same ($4.13). In the bull case it is worth about $24 a share, nearly all of the value. That is why the date, the price and the cost of Eclipse matter more than anything else here.
+Nothing here brings the weighted value near the price. The AST row hides a little: the base cash flow value cannot go below zero. Without that floor the loss would be about 11 cents more.
 
-**Sum of the parts.** SciTec, the Moon business, net cash and the AST deal add up to about $4 to $13 a share, with about $9 in the middle. The middle and high figures count AST's $400M; the low one does not. None gives value to Alpha or Eclipse, and all deduct eight years of head office cost. At today's price you therefore pay about $2B for the two rockets. The middle of that range matches the middle of my start-buying range. My base case is lower because it charges overhead, stock pay and other research in every year, not for eight years only.
+**What Eclipse is worth.** Taking it out of the model altogether changes the value like this:
 
-**Peers.** The company trades at {{C('EV / sales'):x}} trailing sales, against a peer median of {{C('EV / sales','peer'):x}}. Intuitive Machines trades at 3.4x, Redwire at 2.7x and York at 1.1x.
+| | Bear | Base | Bull | Weighted |
+|---|---|---|---|---|
+| With Eclipse | $1.87 | $3.98 | $25.05 | $7.45 |
+| Without Eclipse | $3.21 | $4.22 | $13.73 | $5.77 |
+| Eclipse adds | -$1.34 | -$0.24 | +$11.32 | +$1.68 |
+
+In my base case Eclipse loses a little value. It uses up about $860M before it turns cash positive in 2033. The company builds it anyway because the bull case pays for the attempt. If the base case came true, management could stop it and cut overhead, which would lift the base to $5.19.
+
+**Sum of the parts.** SciTec, the Moon business, net cash and the AST deal add up to about $1 to $10 a share, with about $6 in the middle. That is after eight years of overhead, stock pay and half of other research. At today's price you therefore pay about $2.6B for Alpha and Eclipse.
+
+**Peers.** Enterprise value to sales, with completed purchases counted for a full year on both sides: Firefly {{C('EV / sales'):x}}, Rocket Lab 23.8x, Intuitive Machines 2.7x, Redwire 2.7x, York 1.1x. The peer median is {{C('EV / sales','peer'):x}}.
 
 ## Catalysts and entry
 
 - **Any day:** a filing that says AST's $400M arrived, or did not.
 - **First quarter of 2027:** Alpha Flight 8, the first Block II rocket.
-- **About mid-March 2027:** fourth-quarter results. They should bring the 2027 guide, the launch target and the accounting for AST.
-- **2027:** far-side landing, engine qualification, and the first stage for Northrop.
-- **About 17 May and 17 November 2027:** more AST shares become free to sell.
+- **About mid-March 2027:** fourth-quarter results. The 2027 guide and the accounting for AST.
+- **2027:** far-side landing, engine qualification, the first stage for Northrop.
 
-**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average and close to its 50-day average of {{T['sma50']:px}}. The low this year was {{T['lo52']:px}}. My start-buying range is below that low.
+**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. My start-buying range is below this year's low of {{T['lo52']:px}}.
 
 ## Main risks to owning it
 
-- **Eclipse** costs more, comes later or fails. Each year of delay takes about $3 a share off the bull value.
-- **Alpha** fails again. The customers are then slow to return, and Eclipse uses the same teams.
-- **The second landing.** One success is not a record. Four of the six signed missions are landers.
-- **AST** delays the cash, or slows its own rocket.
-- **New shares.** Management has raised money at $45 and $48. My base case has it raising at about half of today's price.
-- **NASA budgets.** The government runs on a temporary funding law to 19 March 2027.
-- **Holders who sell.** AE Industrial still has about 51M shares and all lock-ups are over.
+- **Eclipse** costs more, comes later or fails. Each year of delay takes about $3 off the bull and $1 off the base.
+- **Alpha** fails again. Eclipse uses the same teams.
+- **The second landing** fails. Four of the six signed missions are landers.
+- **New shares.** Management raised at $45 and $48. My base case has it raising near $11.
+- **Holders who sell.** AE Industrial still has about 51M shares. **NASA budgets** are also unsettled.
 
-**It is three years on and the stock is down more than 90%. What happened?** Flight 8 failed in early 2027 and Alpha stood still for nine months. The far-side lander tipped over. AST paid half, then stopped its own rocket when costs rose. Revenue peaked at {{R('rev','Bear','FY27'):m}} in 2027 and fell to {{R('rev','Bear','FY29'):m}} in 2029. Free cash flow was {{R('fcf','Bear','FY28'):m}} in 2028. Eclipse flew once, in early 2029, and failed. The company stopped it, cut its head office by more than half, and sold {{R('raise_x','Bear','FY29'):m}} of stock at about $1.40 a share. The share count reached {{R('sh','Bear','FY29'):n}}M.
+**It is three years on and the stock is down about 85%. What happened?** Flight 8 failed in early 2027 and Alpha stood still for nine months. The far-side lander tipped over. AST paid, then stopped its own rocket and took no engines. Its fees hid the damage: they were {{R('rev_ast','Bear','FY29'):m}} of {{R('rev','Bear','FY29'):m}} of revenue in 2029, and about to end. Eclipse flew once, in early 2029, and failed. The company stopped it and cut its head office by more than half. SciTec was put up for sale.
 
-**What would change my mind (up).** AST's cash confirmed and Miranda qualified. Three or more Alpha flights in 2027. A second upright landing. A dated Eclipse launch with a disclosed price above $60M. Two of these would move weight from bear to base; Eclipse in orbit would move weight to bull.
+**What would change my mind (up).** AST's cash confirmed and Miranda qualified. Three or more Alpha flights in 2027. A second upright landing. A dated Eclipse launch with a disclosed price above $60M. Eclipse in orbit would move weight to the bull case.
 
 **What I would sell on, if I owned it.** A Flight 8 failure. No AST cash by the March results. Eclipse moved to 2029. A 2027 revenue guide below $700M with AST included. A share sale below $15.
 
 ## What I could not verify
 
-- **AST's cash.** Neither company has filed anything on it since 18 November. AST said "within days" on 9 November.
+- **AST's cash.** No filing since 18 November mentions it. AST said "within days" on 9 November.
 - **Eclipse.** Cost so far, cost to go, Northrop's share and launch price are not disclosed anywhere I looked.
-- **Alpha's cost per flight.** I start at $19M. It is a judgment from Rocket Lab's smaller rocket.
-- **SciTec's 2026 revenue** and all profit by business.
-- **How much of each Moon contract is already earned.** I estimated it from total revenue and the firm-contract schedule.
-- **AST share details.** The number released at each date and the final top-up shares are not public. I use equal thirds and no top-up.
-- **2023 and March 2025 balance sheets.** They are from a data service, not a filing, because the company was private. Their equity matches the SEC data.
-- **The headline backlog figures** and call quotes come from secondary sources.
+- **AST shares.** The formula, the final top-up and the number released at each date are not public.
+- **My estimates:** Alpha's cost per flight, SciTec's 2026 revenue, how much of each Moon contract is earned.
+- **Secondary sources:** headline backlog, call quotes, 2023 and March 2025 balance sheets.
 
-_(Sources are in the Sources, Inputs and Frontier tabs of model.xlsx, in data/research.md and in data/spot_check.md. This is research, not personal financial advice.)_
+_(Sources: model.xlsx, data/research.md and data/spot_check.md. Research, not personal financial advice.)_

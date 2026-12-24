@@ -16,7 +16,7 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 | 10 | Firm contracts and timing | 549.3; 205, 124, 220 | 549.3; 37.4%, 22.6%, 40.0% | yes | R12 |
 | 11 | Amortization: rest of 2026, then years 2 to 4 | 6.745; 23.3, 17.1, 16.3 | 6,745; 23,304, 17,109, 16,315 | yes | Company facts |
 | 12 | Revenue with SciTec, Q3 / nine months 2025 | 89.5 / 248.8 | 89,478 / 248,792 | yes | [R11](https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/R11.htm) |
-| 13 | AST: cash, shares, services, engines | 400; 10.0m counted; 250; 250 | 400.0; 10 to 14 million; 250.0; 250.0 | yes; I count the 10.0m issued | [AST 10-Q R27](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/R27.htm) |
+| 13 | AST: cash, shares, services, engines | 400; 12.0m counted; 250; 250 | 400.0; 10 to 14 million; 250.0; 250.0 | yes; 10.0m issued plus 2.0m, the middle of the 0 to 4.0m top-up | [AST 10-Q R27](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/R27.htm) |
 
 ## History corrections made in model.py
 
@@ -33,3 +33,12 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 Statements balance in all three years and all eight quarters.
 
 Checked again in a second pass on 24 December 2026: rows 1, 3, 4, 6, 7 and 10 against the same SEC file, all equal. Also stock pay for nine months (44.831) and fixed assets (197.397). The SEC filing lists of Firefly and AST show no filing after 18 November that mentions the $400M; the latest entries are a Form 4 (Firefly, 27 November) and an 8-K on directors or officers (AST, 18 December).
+
+## Third pass, after the skeptic review, 24 December 2026
+
+| What | Read at source | Result |
+|---|---|---|
+| AST share count | [424B5, 17 November](https://www.sec.gov/Archives/edgar/data/1780312/000149315226052716/form424b5.htm) and [10-Q R27](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/R27.htm) | 10,000,000 issued; total "estimated" at 10 to 14 million, set by a forward average price. No formula, cap or date given |
+| AST payment timing | [AST Q3 call, secondary](https://www.webull.com/news/15896365051724800) | Upfront cash and stock "within days", some shares held back to true up; services over three years, about evenly; engines a little upfront, then on delivery |
+| Two chief executive remarks | [Firefly Q3 call, secondary](https://www.fool.com/earnings/call-transcripts/2026/11/11/firefly-aerospace-fly-q3-2026-earnings-call-transcript/) | Both quotes confirmed: medium-lift pricing, and ground-radar upside of $400M to $500M |
+| Fourth-quarter amortization | Row 11 above | The model held 26.98, an annual rate, in a one-quarter column. Now 6.745. No effect on cash or value |
