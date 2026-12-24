@@ -577,12 +577,12 @@ class Model:
             elif k in ('dcf', 'pvexit', 'cust', 'val', 'p5', 'p10'): m.put(ws, r, 5, f'=SUMPRODUCT({P},B{r}:D{r})', f, bold=b)
             elif k == 'UP': m.put(ws, r, 5, f"=E{V['val']}/{m.G['price']}-1", f)
             elif k in ('irr5', 'irr10'):
-                n = k[3:]; m.put(ws, r, 5, f"=(E{V['p'+n]}/{m.G['price']})^(1/{m.val('Base','y'+n)})-1", f, bold=True)
+                n = k[3:]; m.put(ws, r, 5, f"=((E{V['p'+n]}+{m.val('Base','y'+n)}*({'+'.join(L(2+i)+str(V['prob'])+'*'+n_+'!$D$'+str(m.sr['div_ps']) for i,n_ in enumerate(CASES))}))/{m.G['price']})^(1/{m.val('Base','y'+n)})-1", f, bold=True)
         r += 1; m.put(ws, r, 1, 'Simple average of scenario 5-year IRRs, probability-weighted'); m.put(ws, r, 5, f"=SUMPRODUCT($B${V['prob']}:$D${V['prob']},B{V['irr5']}:D{V['irr5']})", 'p'); V['irr5avg'] = r
         r += 1; m.put(ws, r, 1, 'The weighted IRR above is the return on the probability-weighted future price. It is higher than the average of the IRRs because one big winner lifts the mean.', italic=True)
         r += 2; m.sec(ws, r, 'Buy price', 6)
         r += 1; m.put(ws, r, 1, 'Weighted value less margin of safety'); m.put(ws, r, 2, f"=E{V['val']}*(1-{m.G['mos']})", 'px'); V['b1'] = r
-        r += 1; m.put(ws, r, 1, 'Price at which the expected 5-year return meets the hurdle'); m.put(ws, r, 2, f"=E{V['p5']}/(1+{m.G['hurdle']})^{m.val('Base','y5')}", 'px'); V['b2'] = r
+        r += 1; m.put(ws, r, 1, 'Price at which the expected 5-year return meets the hurdle'); m.put(ws, r, 2, f"=(E{V['p5']}+{m.val('Base','y5')}*({'+'.join(L(2+i)+str(V['prob'])+'*'+n_+'!$D$'+str(m.sr['div_ps']) for i,n_ in enumerate(CASES))}))/(1+{m.G['hurdle']})^{m.val('Base','y5')}", 'px'); V['b2'] = r
         r += 1; m.put(ws, r, 1, 'BUY BELOW (lower of the two)', bold=True); m.put(ws, r, 2, f'=MIN(B{r-2},B{r-1})', 'px', bold=True); V['buy'] = r
         r += 1; m.put(ws, r, 1, 'Buy price vs current price'); m.put(ws, r, 2, f"=B{r-1}/{m.G['price']}-1", 'p'); V['buyup'] = r
         r += 1; m.put(ws, r, 1, 'Bear case loss from current price'); m.put(ws, r, 2, f"=B{V['UP']}", 'p')
