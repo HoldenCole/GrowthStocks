@@ -4,7 +4,7 @@ A company joins by having a finished folder. It leaves by breaking a rule. Nothi
 import json, re, html, math, csv, datetime as dt
 from universe import *; import technicals
 RULES=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); OUT=ROOT/'dashboard'; HIST=OUT/'history.csv'
-NEED={'data/processed/results.json':'model','scorecard.json':'scores','catalysts.md':'catalysts','data/processed/memo_filled.md':'memo','writeup.docx':'memo'}
+NEED={'about.json':'description','data/processed/results.json':'model','scorecard.json':'scores','catalysts.md':'catalysts','data/processed/memo_filled.md':'memo','writeup.docx':'memo'}
 MET=[('rev','Revenue','Total revenue'),('gp','Gross profit','Gross profit'),('ebitda','EBITDA after stock pay','EBITDA (after stock comp)'),('ni','Net income','Net income'),('fcf','Free cash flow','Free cash flow (CFO less capex)'),('cash','Cash and securities','Cash, restricted cash and marketable securities'),('sh','Diluted shares','Weighted diluted shares (m)')]
 # ---------- small markdown reader (our own files only; text is escaped)
 def inline(s):
@@ -89,7 +89,7 @@ def company(t,rate):
     sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(rate if J['usd'] else 1) if J else 0)
     g=lambda n:(sales(n,fy[5])/sales(n,fy[0]))**.2-1 if sales(n,fy[0])>0 else None
     fr=R.get('frontier'); x=lambda i:p0*(1+z['today'][i])**(5 if i==2 else 10) if isinstance(z['today'][i],(int,float)) else None
-    return dict(t=t,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
+    return dict(t=t,about=json.loads((c/'about.json').read_text()),name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=x(2),x10=x(3),zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap')},znote=R.get('zone_note'),
         val={a:{b:sig(V[a][b]) for b in V[a]} for a in ('prob','val','p5','irr5','irr10','dcf','pvexit') if a in V},rev=R['reverse'],comps=R['comps'],fr=dict(title=R.get('frontier_title'),**{a:sig(fr[a]) for a in fr}) if fr else None,
         growth={n:sig(g(n)) for n in ('Bear','Base','Bull')},checks=[R['checks_n'],R['checks_pass']],tech={a:T[a] for a in ('support','resistance','maxdd','vol60','vol252','atr_pct','adv20','beta_iwm')},technote=md(note.read_text()) if note.exists() else '',
@@ -107,6 +107,7 @@ def signal(d,p):
 def broken(d,theme,was_off):
     L=RULES['limits']; o=[]; cap=d['px']*d['shares']*d['fx']; lim=L['max_cap_usd_m'] if was_off else L['remove_cap_usd_m']
     if not theme: o.append('It fits none of the frontier themes')
+    if d['about']['country'] not in RULES['countries']['allowed']: o.append(f"Based in {d['about']['country']}, outside the countries you chose")
     if not d['fr']: o.append('No big idea: it is a mature company')
     if cap>lim: o.append(f'Too large at ${cap/1000:.0f}B, over the ${lim/1000:.0f}B limit')
     if d['growth']['Bull'] is not None and d['growth']['Bull']<L['min_bull_growth']: o.append(f"Too slow: {d['growth']['Bull']:.0%} a year even in my bull case, under the {L['min_bull_growth']:.0%} floor")
@@ -145,7 +146,7 @@ def main():
         elif not q and r['date']>rows[0]['date']: log.append((r['date'],r['ticker'],'Added'))
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
-    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=list(RULES['themes']),pipe=pipe,gone=gone,log=log[::-1][:30])
+    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']

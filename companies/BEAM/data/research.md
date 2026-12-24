@@ -502,6 +502,17 @@ Sources: [q3][q3] ; [Jefferies][jef] ; [UBS][ubs] ; [Grifols](https://finviz.com
 | Yearly augmentation cost | $99,565 per Medicare user | [CMS][partbq] |
 | BEAM-302 price | Above "one year of augmentation" per management; no figure | company talks |
 
+## Added after the review (24 December 2026)
+
+- **Grams per Medicare user.** The CMS annual file shows 27,437,730 units of 10 mg for 1,389 users of J0256 in 2024, or 198 g each. It was 188 g in 2020. At 60 mg/kg a week, a 75 kg patient (my assumption) needs 234 g a year, 18% more. Average spending per unit rose 4.9% a year from 2020 to 2024. [CMS annual data][partb]
+- **Canada.** The drug agency's 2022 review of Zemaira says "A reduction in price of at least 93% is required for Zemaira to be considered cost-effective". Its cost is about C$101,748 a patient a year at 60 mg/kg a week. I read the quote through a web reader, not the PDF itself. [CADTH][cadth]
+- **UBS talk.** An analyst said "if you take 1,000, so 10% penetration, on a potential $1 million drug". The chief executive answered that these "are conservative assumptions as well". [UBS][ubs]
+- **Current lease debt.** $15.645M at 30 September 2026, inside accrued and other current liabilities of $61.9M. [XBRL][leasec]
+- **Unvested units.** 3,825,844 units and restricted awards together, unbooked cost $81.6M over 2.7 years, 10-Q page R19. The split is not given.
+
+[cadth]: https://canjhealthtechnol.ca/index.php/cjht/article/download/st0702/666?inline=1
+[leasec]: https://data.sec.gov/api/xbrl/companyconcept/CIK0001745999/us-gaap/OperatingLeaseLiabilityCurrent.json
+
 [k]: https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf
 [x]: https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json
 [q3]: https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm

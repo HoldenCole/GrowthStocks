@@ -25,7 +25,6 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'QNT':  ('Quantinuum', 2110105, 's/QNT', 'USD', 'SPY'),
  'INFQ': ('Infleqtion', 2007825, 's/INFQ', 'USD', 'SPY'),
  'STDN': ('Standard Nuclear', 2086716, 's/STDN', 'USD', 'ITA'),
- 'PONY': ('Pony AI', 1969302, 's/PONY', 'USD', 'SPY'),
  'FRVO': ('Fervo Energy', 1853868, 's/FRVO', 'USD', 'SPY'),
  'NTLA': ('Intellia Therapeutics', 1652130, 's/NTLA', 'USD', 'XBI'),
  'SLX':  ('Silex Systems', None, 'a/ASX-SLX', 'AUD', 'ITA'),

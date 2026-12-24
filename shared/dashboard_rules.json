@@ -9,6 +9,10 @@
  "joint_ventures": {
   "SLX": {"row": "x_rev", "share": 0.51, "usd": true, "why": "Silex owns 51% of the company that would run the Paducah plant. That plant's sales are not in Silex's own revenue, so the growth test adds 51% of them, in the case where the plant is built."}
  },
+ "countries": {
+  "allowed": ["US", "Australia", "Japan", "South Korea", "UK", "Ireland", "Germany", "France", "Netherlands", "Belgium", "Luxembourg", "Switzerland", "Austria", "Italy", "Spain", "Portugal", "Greece", "Sweden", "Norway", "Denmark", "Finland", "Iceland", "Poland", "Czechia", "Slovakia", "Slovenia", "Hungary", "Romania", "Bulgaria", "Croatia", "Estonia", "Latvia", "Lithuania", "Cyprus", "Malta"],
+  "why": "The owner's rule of 24 December 2026: only companies based in the US, Australia, Europe, Japan or South Korea, and none from China. It goes by where the company is run from, in its about.json, not by where the shares trade."
+ },
  "weights": {"price": 0.40, "runway": 0.25, "business": 0.20, "balance": 0.15},
  "price_score": {"full": 0.6, "zero": 2.5},
  "watch_above": 1.25,
@@ -19,9 +23,10 @@
   "Quantum": ["QNT","INFQ"],
   "Nuclear and new energy": ["STDN","SLX","FRVO"],
   "Critical materials": ["MP"],
-  "Self-driving and robots": ["PONY"]
+  "Self-driving and robots": []
  },
  "manual": {
+  "PONY": {"off": "Dropped at your request: a Chinese company", "name": "Pony AI", "date": "2026-12-24"},
   "MDA": {"off": "Dropped at your request: an established company, not a frontier one", "name": "MDA Space", "date": "2026-12-24"},
   "AVAV": {"off": "Dropped at your request: an established company, not a frontier one", "name": "AeroVironment", "date": "2026-12-24"}
  }
