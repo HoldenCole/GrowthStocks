@@ -14,3 +14,5 @@ companies/ONWD/data/raw/*.zip
 companies/*/data/raw/*.pdf
 companies/*/data/raw/**/*.pdf
 companies/*/data/raw/**/*.zip
+# holder notices can carry private addresses: text stays local, links are in research.md and pdf_manifest.csv
+companies/PYC/data/raw/text/

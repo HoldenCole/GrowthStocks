@@ -1,0 +1,360 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price,1.525,AUD,2026-12-24,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary; from shared/data/raw/px_PYC.json; short session
+px_prev,Share price at close,1.555,AUD,2026-12-23,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary
+px_52w_high,52-week high (intraday),2.93,AUD,2026-09-21,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary; rally into ASX 300 entry and kidney data
+px_52w_low,52-week low (intraday),1.045,AUD,2026-04-07,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary
+px_drop_from_high,Fall from 52-week high to 24 Dec 2026 price,-48.0,%,2026-12-24,inference,https://stockanalysis.com/quote/asx/PYC/history/,1.525/2.93-1
+px_day_pc1,One-day price move on the first PC1 protein data,-7.84,%,2026-10-07,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary
+adv_60d,"Average daily value traded, 60 sessions",7.23,AUD m,2026-12-24,inference,https://stockanalysis.com/quote/asx/PYC/history/,close x volume; includes the 18 Dec index day; median 5.82
+vol_18dec,Shares traded on index-change day,32.99,m shares,2026-12-18,reported,https://stockanalysis.com/quote/asx/PYC/history/,secondary
+fx_audusd,US dollars per A$1,0.6519,USD,2026-12-24,reported,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,shared/data/raw/rba_fx.csv
+shares_basic,Ordinary shares on issue,984.750447,m,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,
+mcap,Market value at 23 Dec close,1531.3,AUD m,2026-12-23,inference,https://stockanalysis.com/quote/asx/PYC/history/,984.750447m x 1.555
+ev,Market value less cash and treasury investments,876.3,AUD m,2026-12-23,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,1531.3 less 655 at 30 Sep 2026; no debt
+cash_per_share,Cash and treasury investments per share,0.665,AUD,2026-09-30,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,655/984.75
+opt_168_27,"Options, strike 1.68, expire 30 Jun 2027",7706503,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,chief executive
+opt_168_28,"Options, strike 1.68, expire 30 Jun 2028",15076627,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,chief executive
+opt_180_cole,"Options, strike 1.80, expire 19 Nov 2028 (chair)",2000000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,
+opt_180_cons,"Options, strike 1.80, expire 19 Nov 2028 (director Constable)",1000000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,
+opt_252_30,"Options, strike 2.52, expire 11 Dec 2030 (chief executive)",1500000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,28.0% of votes against
+opt_252_29,"Options, strike 2.52, expire 5 Jan 2029",1800000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,staff
+opt_170_may,"Options, strike 1.70, expire May 2028",1266666,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,staff
+opt_170_jul,"Options, strike 1.70, expire Jul 2028",200000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,staff
+opt_300,"Options, strike 3.00, expire Nov 2028",800000,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,staff
+opt_202,"Options, strike 2.02, expire Aug 2030",465624,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,staff
+opt_total,All options outstanding,31815420,options,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,sum of the ten lines
+opt_avg_strike,Average strike of all options,1.818,AUD,2026-12-11,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,weighted by count
+rights_total,"Share rights outstanding, no strike",2916875,rights,2026-12-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,service 1595355; performance 117470; director 103814; restricted 289855; FY27 return-tested 810381
+shares_fd,Shares plus all options and rights,1019.482742,m,2026-12-11,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,"gross count, no buyback offset"
+debt,Borrowings,0,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,leases only
+iss20_price,1-for-10 rights issue and placement: price as set,0.17,AUD,2020-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02295972,company rounds to 8; target 55m; not underwritten; about 14m unsold
+iss20_price_adj,1-for-10 rights issue and placement: price on today's share basis,1.7,AUD,2020-11,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02295972,10 old shares became 1 in Nov 2024
+iss20_raised,1-for-10 rights issue and placement: money raised,41.1,AUD m,2020-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02295972,gross
+iss20_disc,1-for-10 rights issue and placement: discount,8.1,%,2020-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02295972,to last close 0.185
+iss23_price,Placement: price as set,0.055,AUD,2023-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02664984,545.5m old shares in two parts; largest holder took up to 32.95%
+iss23_price_adj,Placement: price on today's share basis,0.55,AUD,2023-05,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02664984,10 old shares became 1 in Nov 2024
+iss23_raised,Placement: money raised,30.0,AUD m,2023-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02664984,gross
+iss23_disc,Placement: discount,10.5,%,2023-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02664984,to 10-day average price
+iss24_price,1-for-4 rights issue: price as set,0.08,AUD,2024-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02785304,not underwritten; retail took 13.5m; shortfall placed
+iss24_price_adj,1-for-4 rights issue: price on today's share basis,0.8,AUD,2024-03,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02785304,10 old shares became 1 in Nov 2024
+iss24_raised,1-for-4 rights issue: money raised,74.6,AUD m,2024-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02785304,gross
+iss24_disc,1-for-4 rights issue: discount,5.9,%,2024-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02785304,to last close
+iss25_price,1-for-4 rights issue: price as set,1.25,AUD,2025-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914902,retail took 17% of its part; private holders underwrote for a 6% fee
+iss25_price_adj,1-for-4 rights issue: price on today's share basis,1.25,AUD,2025-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914902,10 old shares became 1 in Nov 2024
+iss25_raised,1-for-4 rights issue: money raised,145.8,AUD m,2025-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914902,gross
+iss25_disc,1-for-4 rights issue: discount,2.7,%,2025-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914902,to last close
+iss26_price,Placement and 3-for-5 rights issue: price as set,1.5,AUD,2026-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055620,raised about 600.2m not the 653m headline; costs 36.6m
+iss26_price_adj,Placement and 3-for-5 rights issue: price on today's share basis,1.5,AUD,2026-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055620,10 old shares became 1 in Nov 2024
+iss26_raised,Placement and 3-for-5 rights issue: money raised,600.2,AUD m,2026-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055620,gross
+iss26_disc,Placement and 3-for-5 rights issue: discount,6.3,%,2026-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055620,to last close 1.60; 9.4% to 5-day average
+iss26_cost,2026 raise: costs,36.61,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,6.1% of proceeds
+iss26_shares,2026 raise: new shares,400.0,m,2026-03,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068146,354.782201+3.447108+31.197631+10.573060
+iss26_retail,2026 raise: retail take-up,40,%,2026-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068146,
+iss26_uw,2026 raise: underwritten by seven private holders,200,AUD m,2026-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055620,6% fee
+iss26_us,"2026 raise: taken by new US investors, more than",333,AUD m,2026-02,reported,https://stockanalysis.com/quote/asx/PYC/transcripts/552810-q1-2026/,"chief executive, secondary transcript"
+hold_tribe_peak,"Tribe family group stake, peak",36.32,%,2024-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02786478,"temporary, before retail shares were issued"
+hold_tribe_mar26,"Tribe family group stake, last notice",18.99,%,2026-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03078761,186726741 shares
+hold_tribe_aug26,Tribe family entities in the top 20,17.44,%,2026-08-14,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,171486741 shares; 15240000 fewer than last notice; no change notice found
+hold_ra,RA Capital,9.44,%,2026-08-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,92818753 shares; first notice 8.99% at 1.50
+hold_top20,Top 20 holders,73.52,%,2026-08-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,includes nominee accounts
+hold_us,"US investors, about",25,%,2026,reported,https://stockanalysis.com/quote/asx/PYC/transcripts/794535-agm-2026/,secondary transcript
+fy2022_other_income_total,Other income (tax refund and interest),16067246,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p24
+fy2022_rd_expense,Research and development expense,-24030740,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p24
+fy2022_ga_expense,General and administrative expense,-6297879,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p24
+fy2022_loss_after_tax,Loss after tax,-14293968,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p24
+fy2022_loss_attrib_nci,Loss belonging to minority holders,-430809,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p24
+fy2023_other_income_total,Other income (tax refund and interest),15907972,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p46
+fy2023_rd_expense,Research and development expense,-35146007,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p46
+fy2023_ga_expense,General and administrative expense,-4091157,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p46
+fy2023_loss_after_tax,Loss after tax,-23356480,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p46
+fy2023_loss_attrib_nci,Loss belonging to minority holders,-567495,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p46
+fy2024_other_income_total,Other income (tax refund and interest),22855290,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p40
+fy2024_rd_expense,Research and development expense,-56408265,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p40
+fy2024_ga_expense,General and administrative expense,-4508275,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p40
+fy2024_loss_after_tax,Loss after tax,-38110459,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p40
+fy2024_loss_attrib_nci,Loss belonging to minority holders,-385048,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p40
+fy2025_other_income_total,Other income (tax refund and interest),26171233,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p46
+fy2025_rd_expense,Research and development expense,-70051892,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p46
+fy2025_ga_expense,General and administrative expense,-7070292,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p46
+fy2025_loss_after_tax,Loss after tax,-51013174,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p46
+fy2025_loss_attrib_nci,Loss belonging to minority holders,-708495,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p46
+fy2026_other_income_total,Other income (tax refund and interest),39677397,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p51
+fy2026_rd_expense,Research and development expense,-73982263,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p51
+fy2026_ga_expense,General and administrative expense,-9422371,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p51
+fy2026_loss_after_tax,Loss after tax,-43767697,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p51
+fy2026_loss_attrib_nci,Loss belonging to minority holders,-426132,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p51
+fy2022_cash,Cash,29110023,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_term_deposits,Term deposits,0,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_receivables,"Receivables, mostly tax refund",10070585,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_fvoci_current,"Notes and bonds, current",0,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_intangibles,Intangible assets,4450000,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_fvoci_noncurrent,"Notes and bonds, non-current",0,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_total_assets,Total assets,45351748,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_total_liabilities,Total liabilities,5149451,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2022_total_equity,Total equity,40202297,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p25
+fy2023_cash,Cash,15571534,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_term_deposits,Term deposits,0,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_receivables,"Receivables, mostly tax refund",16252028,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_fvoci_current,"Notes and bonds, current",0,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_intangibles,Intangible assets,4250000,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_fvoci_noncurrent,"Notes and bonds, non-current",0,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_total_assets,Total assets,37165898,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_total_liabilities,Total liabilities,8723299,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2023_total_equity,Total equity,28442599,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p47
+fy2024_cash,Cash,66874579,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_term_deposits,Term deposits,0,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_receivables,"Receivables, mostly tax refund",17995965,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_fvoci_current,"Notes and bonds, current",0,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_intangibles,Intangible assets,4050000,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_fvoci_noncurrent,"Notes and bonds, non-current",0,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_total_assets,Total assets,91238860,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_total_liabilities,Total liabilities,10184090,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2024_total_equity,Total equity,81054770,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p41
+fy2025_cash,Cash,153050216,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_term_deposits,Term deposits,0,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_receivables,"Receivables, mostly tax refund",24068149,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_fvoci_current,"Notes and bonds, current",0,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_intangibles,Intangible assets,3850000,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_fvoci_noncurrent,"Notes and bonds, non-current",0,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_total_assets,Total assets,183279248,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_total_liabilities,Total liabilities,13270827,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2025_total_equity,Total equity,170008421,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p47
+fy2026_cash,Cash,53560241,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_term_deposits,Term deposits,350075138,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_receivables,"Receivables, mostly tax refund",34126546,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_fvoci_current,"Notes and bonds, current",43925498,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_intangibles,Intangible assets,3650000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_fvoci_noncurrent,"Notes and bonds, non-current",221203579,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_total_assets,Total assets,708517189,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_total_liabilities,Total liabilities,15178652,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2026_total_equity,Total equity,693338537,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p52
+fy2022_rd_tax_incentive_received,Tax refund received in cash,5997821,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2022_interest_received,Interest received in cash,29309,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2022_net_operating_cash,Operating cash flow,-21782280,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2022_capex_ppe,Equipment purchases,-386912,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2022_share_issue_proceeds,Share issue proceeds,0,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2022_share_issue_costs,Share issue costs,0,AUD,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571529,audited; p27
+fy2023_rd_tax_incentive_received,Tax refund received in cash,9673617,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2023_interest_received,Interest received in cash,70948,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2023_net_operating_cash,Operating cash flow,-24421686,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2023_capex_ppe,Equipment purchases,-491116,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2023_share_issue_proceeds,Share issue proceeds,12650000,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2023_share_issue_costs,Share issue costs,-976248,AUD,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02729810,audited; p49
+fy2024_rd_tax_incentive_received,Tax refund received in cash,16458970,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2024_interest_received,Interest received in cash,386415,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2024_net_operating_cash,Operating cash flow,-38588501,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2024_capex_ppe,Equipment purchases,-307044,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2024_share_issue_proceeds,Share issue proceeds,92057302,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2024_share_issue_costs,Share issue costs,-1568749,AUD,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865553,audited; p43
+fy2025_rd_tax_incentive_received,Tax refund received in cash,17309135,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2025_interest_received,Interest received in cash,2773549,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2025_net_operating_cash,Operating cash flow,-51560080,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2025_capex_ppe,Equipment purchases,-975397,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2025_share_issue_proceeds,Share issue proceeds,145815911,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2025_share_issue_costs,Share issue costs,-6802435,AUD,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987690,audited; p49
+fy2026_rd_tax_incentive_received,Tax refund received in cash,23651835,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+fy2026_interest_received,Interest received in cash,7068283,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+fy2026_net_operating_cash,Operating cash flow,-44518893,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+fy2026_capex_ppe,Equipment purchases,-531391,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+fy2026_share_issue_proceeds,Share issue proceeds,600224995,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+fy2026_share_issue_costs,Share issue costs,-36606441,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,audited; p54
+q2fy2026_rd_payments,Quarter: rd payments,-13965000,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q2fy2026_staff_costs,Quarter: staff costs,-488000,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q2fy2026_admin_corporate,Quarter: admin corporate,-428000,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q2fy2026_interest_received,Quarter: interest received,1133000,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q2fy2026_grants_tax_incentives,Quarter: grants tax incentives,0,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q2fy2026_net_operating_cash,Quarter: net operating cash,-13760000,AUD,2025-12-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052240,unaudited quarterly cash report
+q3fy2026_rd_payments,Quarter: rd payments,-16666000,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q3fy2026_staff_costs,Quarter: staff costs,-415000,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q3fy2026_admin_corporate,Quarter: admin corporate,-665000,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q3fy2026_interest_received,Quarter: interest received,1493000,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q3fy2026_grants_tax_incentives,Quarter: grants tax incentives,0,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q3fy2026_net_operating_cash,Quarter: net operating cash,-16262000,AUD,2026-03-31,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086823,unaudited quarterly cash report
+q4fy2026_rd_payments,Quarter: rd payments,-21866000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q4fy2026_staff_costs,Quarter: staff costs,-454000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q4fy2026_admin_corporate,Quarter: admin corporate,-991000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q4fy2026_interest_received,Quarter: interest received,3076000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q4fy2026_grants_tax_incentives,Quarter: grants tax incentives,23130000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q4fy2026_net_operating_cash,Quarter: net operating cash,2886000,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119194,unaudited quarterly cash report
+q1fy2027_rd_payments,Quarter: rd payments,-21370000,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+q1fy2027_staff_costs,Quarter: staff costs,-550000,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+q1fy2027_admin_corporate,Quarter: admin corporate,-986000,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+q1fy2027_interest_received,Quarter: interest received,8054000,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+q1fy2027_grants_tax_incentives,Quarter: grants tax incentives,0,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+q1fy2027_net_operating_cash,Quarter: net operating cash,-14859000,AUD,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,unaudited quarterly cash report
+sbc_fy26,Share-based pay expense,3.208242,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,
+sbc_fy25,Share-based pay expense,0.973993,AUD m,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,
+rdti_income_fy26,Tax refund booked as income,25.994414,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,cash expected late 2026
+rdti_income_fy25,Tax refund booked as income,23.494347,AUD m,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,
+interest_income_fy26,Interest income,13.682983,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,
+rdti_rate,Refund rate on eligible Australian research spend,43.5,%,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,only if yearly aggregated revenue is below the cap
+rdti_cap,Revenue cap for the cash refund,20,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,company wording: annual aggregated revenue
+interest_run_rate,"Interest received in Sept quarter, times four",32.2,AUD m,2026-09-30,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,8.05 x 4; above the 20m cap if interest counts; timing of coupons may flatter it
+cash_30sep26,Cash and treasury investments,655,AUD m,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,"17 cash, 200 term deposits, 438 notes and government bonds"
+cash_30jun26,"Cash, term deposits, notes and bonds",668.76,AUD m,2026-06-30,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,53.56+350.08+265.13
+runway,Cash lasts into,2030,calendar year,2026-09-30,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158905,
+nci_vision,Minority share of the company that owns VP-001,2.9,%,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,Lions Eye Institute
+tax_losses_dta,Unrecognised tax asset,25.709731,AUD m,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,about 102.8m of gross losses at 25%
+uof_pkd,Planned use of 813m total funds: pkd,350,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+uof_pms,Planned use of 813m total funds: pms,160,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+uof_rp11,Planned use of 813m total funds: rp11,90,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+uof_adoa,Planned use of 813m total funds: adoa,70,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+uof_general,Planned use of 813m total funds: general,110,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+uof_costs,Planned use of 813m total funds: costs,33,AUD m,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,plan assumed a 653m raise; about 600m came in
+pkd_pc1,"Rise in urinary PC1 (kidney protein), day 14",46,%,2026-10-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149278,n=7; single dose; 95% range 11 to 92; p<0.05; no placebo
+pkd_pc1_lo,"PC1 rise, low end of 95% range",11,%,2026-10-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149278,
+pkd_pc1_hi,"PC1 rise, high end of 95% range",92,%,2026-10-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149278,
+pkd_pc1_d28,PC1 rise at day 28,11,%,2026-10-22,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156026,read from chart; n=7
+pkd_pc1_d42,PC1 rise at day 42,15,%,2026-10-22,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156026,read from chart; n=3
+pkd_tkv3,"Change in kidney volume at 3 months, single dose",0.75,%,2026-10-07,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149278,read from chart; n=18; about -1.6 to +3.1
+pkd_tkv_untreated,Untreated growth in kidney volume,6.2,%/yr,2026-10-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03149278,Mayo classes C to E; n=925
+pkd_n_healthy,Healthy volunteers dosed,32,people,2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043381,
+pkd_n_sad,Patients given a single dose,18,people,2026-10,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156026,"6 each at 0.4, 1.2, 2.4 mg/kg"
+pkd_n_mad,Patients enrolled in repeat-dose cohorts,24,people,2026-11-13,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165378,1.2 and 2.4 mg/kg
+pkd_reg_n,"Registry enrolment target, all parts",166,people,2026-07-27,reported,https://clinicaltrials.gov/study/NCT06714006,
+pkd_sae,Serious events linked to the drug,0,events,2026-10-22,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156026,one unrelated serious event
+pkd_noael,Highest safe dose in animals,12,mg/kg,2024-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02887547,"30 mg/kg not tolerated, 8 of 8"
+pkd_margin,Animal safe dose over top human repeat dose,5.0,x,2026-12,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02887547,"12/2.4 on mg/kg, not on exposure"
+pkd_halflife,"Kidney half-life, about",14,days,2024-11,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02888494,
+pkd_q1_date,Repeat-dose protein data,2027-Q1,date,2026-12,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/802735-bell-potter-healthcare-conference/,chief executive; company notices only say CY27
+pkd_q1_n,"Patients in that data, about",20,people,2026-12,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/802735-bell-potter-healthcare-conference/,"about 20 after dose 1, half after dose 2, a quarter after dose 3"
+pkd_tkv12_date,12-month kidney volume data,2027-Q4,date,2026-11,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/794535-agm-2026/,at least 24 patients
+pkd_ind_date,US trial application,2027-Q4,date,2026-12,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/802735-bell-potter-healthcare-conference/,no US application is open
+pkd_reg_start,First patient in registration trial,2028-H1,date,2026-11,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/794535-agm-2026/,design not agreed with FDA
+pkd_target_pc1,"Protein level the chief executive calls meaningful, low",50,% of normal,2026-12,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/802735-bell-potter-healthcare-conference/,to 70
+pkd_pts_usa,"PKD1 patients, company estimate, more than: USA",100000,people,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pkd_pts_europe,"PKD1 patients, company estimate, more than: Europe",150000,people,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pkd_pts_japan,"PKD1 patients, company estimate, more than: Japan",20000,people,2026-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pat_pyc003,PYC-003 US patent expiry,2044-06-13,date,2026-07-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112871,before any extension
+pat_pyc001,PYC-001 US patent expiry,2043-04-10,date,2026-07-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112871,
+pat_vp001,VP-001 US patent expiry,2043-05-17,date,2026-07-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112871,
+rp11_primary,Gap over sham needed at month 36,15,letters,2026-03-16,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072376,low-light vision; missing it would not rule out approval
+rp11_primary_month,Main measure read at month,36,month,2026-03-16,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072376,
+rp11_gain10,Treated eyes gaining 10 letters or more,18.75,%,2026-10-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147611,3 of 16; untreated fellow eye 1 of 16; natural history 2 of 96
+rp11_mean_gain,Average gain after about 2.5 years,7.5,letters,2026-10-02,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147611,read from fitted chart; open label
+rp11_n_trial,Planned registration trial size,90,people,2026-10-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03147611,"30 per arm: 30 ug, 75 ug, sham"
+rp11_start,Possible start of registration trial,2027,date,2026-11,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/794535-agm-2026/,"first promised for 2025, then mid-2025, then 2026"
+rp11_pts_us,"RP11 patients, company estimate, USA",3000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,1 in 100000; another study implies 4500
+rp11_pts_eu,"RP11 patients, company estimate, Europe",3000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+rp11_pts_jp,"RP11 patients, company estimate, Japan",1200,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+adoa_opa1,Rise in OPA1 protein in monkeys at 4 months,2.0,x,2026-07-21,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116570,n=4 v 3; p<0.05; 15 ug
+adoa_lcva,"Average gain in low-contrast vision, about 90 weeks",12,letters,2026-09-03,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135127,chart; selected patients; untreated about 2.5
+adoa_n,Patients dosed,23,people,2026-09-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135127,no drug-related events reported
+adoa_poc,Human proof of concept,2027-H2,date,2026-09,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135689,
+adoa_pts_us,"Patients, company estimate: USA",6000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+adoa_pts_eu,"Patients, company estimate: Europe",6000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+adoa_pts_jp,"Patients, company estimate: Japan",2000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+adoa_prev_indep,"Minimum prevalence, gene-confirmed, north of England",2.09,per 100000,2010,reported,https://pubmed.ncbi.nlm.nih.gov/20417570/,2.87 including unconfirmed
+pms_shank3,"Rise in SHANK3 in monkey brain, up to about",1.6,x,2025-10-13,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03008691,1 to 3 animals per dose
+pms_ind,US trial application,2027-H2,date,2026-11,guidance,https://stockanalysis.com/quote/asx/PYC/transcripts/794535-agm-2026/,slipped from Q1 2027
+pms_pts_us,"Patients, company estimate: USA",20000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pms_pts_eu,"Patients, company estimate: Europe",20000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pms_pts_jp,"Patients, company estimate: Japan",5000,people,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,
+pms_prev,"Prevalence, one in",7300,people,2026-06,reported,https://pubmed.ncbi.nlm.nih.gov/42366594/,95% range 5400 to 10000; co-authors from rival Neuren
+adpkd_us_dx,"Diagnosed ADPKD patients, USA",140000,people,2015,reported,https://pubmed.ncbi.nlm.nih.gov/31019924/,4.3 per 10000; Otsuka-linked authors
+adpkd_eu_lo,"Known ADPKD per 10000, EU, low",2.41,per 10000,2016,reported,https://pubmed.ncbi.nlm.nih.gov/27325254/,
+adpkd_eu_hi,"Known ADPKD per 10000, EU, high",3.89,per 10000,2016,reported,https://pubmed.ncbi.nlm.nih.gov/27325254/,
+adpkd_eu_n,"Diagnosed patients in 19 EU countries, about",128000,people,2016,inference,https://pubmed.ncbi.nlm.nih.gov/27325254/,407m x average of 2.41 and 3.89 per 10000; range 98000 to 158000
+adpkd_rapid,"Share at risk of fast progression, US claims",37.5,%,2017,reported,https://pubmed.ncbi.nlm.nih.gov/33970726/,
+adpkd_us_treatable,"US diagnosed, fast progressing, PKD1",42000,people,2017,inference,https://pubmed.ncbi.nlm.nih.gov/33970726/,140000 x 37.5% x 80%
+pkd1_share,"PKD1 share of ADPKD, low",80,%,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055621,80 to 85; Lancet 2026 review gives about 75 in some cohorts and PKD2 at about 15
+adpkd_jp_prev,"Japan prevalence, one in",4000,people,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10377076,search summary only
+tolv_fy2020,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",168.3,JPY bn,FY2020,reported,https://www.otsuka.com/en/ir/library/pdf/annual/2021_all_a4.pdf,Otsuka; December year
+tolv_fy2021,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",192.4,JPY bn,FY2021,reported,https://www.otsuka.com/en/ir/library/pdf/annual/2022_all_a4.pdf,Otsuka; December year
+tolv_fy2022,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",227.2,JPY bn,FY2022,reported,https://www.otsuka.com/en/ir/library/pdf/annual/2024_all_a4.pdf,Otsuka; December year
+tolv_fy2023,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",231.8,JPY bn,FY2023,reported,https://www.otsuka.com/en/ir/library/pdf/annual/2024_all_a4.pdf,Otsuka; December year
+tolv_fy2024,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",281.403,JPY bn,FY2024,reported,https://tdnet-pdf.kabutan.jp/20250214/140120250130558118.pdf,Otsuka; December year
+tolv_fy2025,"Tolvaptan sales, all uses (Samsca, Jinarc, Jynarque)",221.91,JPY bn,FY2025,reported,https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260213/20260213559778.pdf,Otsuka; December year
+tolv_h126,"Tolvaptan sales, all uses, first half",89.8,JPY bn,H1 2026,reported,https://note.com/kabu_neko_nya/n/n7ecf4da70608?hl=en,secondary blog; down 33.9%
+jyn_h126,"Kidney brand only, first half",73.2,JPY bn,H1 2026,reported,https://note.com/kabu_neko_nya/n/n7ecf4da70608?hl=en,secondary blog; down 38.5%
+jyn_us_2024,Jynarque US sales,1467,USD m,2024,reported,https://www.lupin.com/US/media/lupin-launches-tolvaptan-tablets-in-the-u-s-with-180-day-exclusivity,estimate quoted by Lupin
+tolv_generic,First US generic launched,2025-05-13,date,2025,reported,https://www.lupin.com/US/media/lupin-launches-tolvaptan-tablets-in-the-u-s-with-180-day-exclusivity,"Lupin, 180 days exclusive"
+tolv_price_brand,Jynarque list price per 28 days,21560,USD,2025,reported,https://www.goodrx.com/jynarque/how-much-does-jynarque-cost-without-insurance,search summary only; site refused; about 281000 a year
+tolv_price_gen,Generic list price per 28 days,11200,USD,2025,reported,https://www.goodrx.com/jynarque/how-much-does-jynarque-cost-without-insurance,search summary only; about 146000 a year
+tolv_stop_us,"Patients who stopped, two US centres",27,%,2018-2023,reported,https://pubmed.ncbi.nlm.nih.gov/40261715/,n=134; 28 months; 10.4% for thirst and urination
+tolv_stop_tempo,"Stopped in main trial, drug",23,%,TEMPO 3:4,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12708366/,search summary only; placebo 14%
+tolv_liver,Possible severe liver injury in US safety programme,0.9,%,2018-2021,reported,https://pubmed.ncbi.nlm.nih.gov/36824061/,60 of 6711; 4 confirmed serious
+tolv_tkv,Cut in kidney growth over 3 years,45,%,TEMPO 3:4,reported,https://eprints.whiterose.ac.uk/id/eprint/239208/1/Author%20accepted%20version.lancet%202026.pdf,kidney function decline cut 26%
+fara_n,"NOT PYC: farabursen patients, 300 mg cohort",26,people,2025-03,reported,https://drug-dev.com/regulus-therapeutics-announces-successful-completion-of-its-phase-1b-mad-clinical-trial-of-for-autosomal-dominant-polycystic-kidney-disease-treatment/,every 2 weeks for 3 months
+fara_tkv,NOT PYC: farabursen kidney growth over 4 months,0.05,%,2025-03,reported,https://drug-dev.com/regulus-therapeutics-announces-successful-completion-of-its-phase-1b-mad-clinical-trial-of-for-autosomal-dominant-polycystic-kidney-disease-treatment/,standard error -0.86 to +0.92
+fara_pbo,NOT PYC: placebo kidney growth over 4 months,2.58,%,2025-03,reported,https://drug-dev.com/regulus-therapeutics-announces-successful-completion-of-its-phase-1b-mad-clinical-trial-of-for-autosomal-dominant-polycystic-kidney-disease-treatment/,standard error 1.09 to 4.10; small trial placebo group
+fara_tkv_pool,NOT PYC: farabursen pooled kidney growth,-0.14,%,2025-03,reported,https://drug-dev.com/regulus-therapeutics-announces-successful-completion-of-its-phase-1b-mad-clinical-trial-of-for-autosomal-dominant-polycystic-kidney-disease-treatment/,n=35 v old-trial placebo n=550 at +1.87; p=0.0056
+fara_p3_n,NOT PYC: farabursen Phase 3 size,966,people,2026-12-16,reported,https://clinicaltrials.gov/study/NCT07981012,"started 8 Dec 2026; kidney volume week 52, function week 104"
+fara_p3_pcd,NOT PYC: farabursen Phase 3 main finish,2030-06-28,date,2026-12-16,reported,https://clinicaltrials.gov/study/NCT07981012,registry estimate
+rgls_px,"NOT PYC: Novartis price for Regulus per share, cash",7.0,USD,2025-04-30,reported,https://www.sec.gov/Archives/edgar/data/1505512/000119312525105845/d873263d8k.htm,plus 7.00 if US approval by 31 Dec 2034
+rgls_upfront,"NOT PYC: Novartis price for Regulus, upfront",0.8,USD bn,2025-04-30,reported,https://seekingalpha.com/pr/20084385-regulus-therapeutics-enters-into-agreement-to-be-acquired-by-novartis-ag,up to 1.7; premium 108%
+fara_rev_2030,NOT PYC: Regulus management forecast of farabursen net sales,51,USD m,2030,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2031,NOT PYC: Regulus management forecast of farabursen net sales,217,USD m,2031,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2032,NOT PYC: Regulus management forecast of farabursen net sales,410,USD m,2032,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2033,NOT PYC: Regulus management forecast of farabursen net sales,684,USD m,2033,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2034,NOT PYC: Regulus management forecast of farabursen net sales,895,USD m,2034,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2035,NOT PYC: Regulus management forecast of farabursen net sales,1105,USD m,2035,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2036,NOT PYC: Regulus management forecast of farabursen net sales,1313,USD m,2036,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2037,NOT PYC: Regulus management forecast of farabursen net sales,1363,USD m,2037,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2038,NOT PYC: Regulus management forecast of farabursen net sales,1384,USD m,2038,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2039,NOT PYC: Regulus management forecast of farabursen net sales,1406,USD m,2039,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2040,NOT PYC: Regulus management forecast of farabursen net sales,1427,USD m,2040,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2041,NOT PYC: Regulus management forecast of farabursen net sales,1450,USD m,2041,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+fara_rev_2042,NOT PYC: Regulus management forecast of farabursen net sales,1472,USD m,2042,guidance,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,"made for the board in April 2025; may include a chance-of-success cut, filing text read does not say"
+rgls_dcf_lo,"NOT PYC: adviser value of Regulus per share, low",2.45,USD,2025-04,reported,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,15.5% to 18.5% discount rate
+rgls_dcf_hi,"NOT PYC: adviser value of Regulus per share, high",5.9,USD,2025-04,reported,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,Novartis paid 7.00
+rgls_prem_med,"NOT PYC: median takeover premium, 25 deals of 0.5 to 2bn",78,%,2022-2025,reported,https://www.sec.gov/Archives/edgar/data/1505512/000110465925052756/tm2515290-1_sc14d9.htm,25th to 75th percentile 49 to 103
+vx407_n,NOT PYC: VX-407 Phase 2 size,26,people,2026-09-21,reported,https://clinicaltrials.gov/study/NCT07161037,one arm; main finish 22 Jul 2027
+abbv_n,NOT PYC: ABBV-CLS-628 Phase 2 target,240,people,2026,reported,https://clinicaltrials.gov/study/NCT06902558,started Jun 2025; main finish Aug 2029
+gsk_n,NOT PYC: GSK4771261 Phase 1 target,86,people,2026,reported,https://clinicaltrials.gov/study/NCT06734234,main finish Oct 2027
+tirz_n,NOT PYC: tirzepatide Phase 2 in ADPKD,126,people,2026,reported,https://clinicaltrials.gov/study/NCT06582875,main finish Jun 2029
+bio_p1_all,"All drugs, Phase 1 to approval",7.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=12728
+bio_p1_rare,"Non-cancer rare disease, Phase 1 to approval",17.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=1256
+bio_p2_rare,"Non-cancer rare disease, Phase 2 to approval",25.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p3_rare,"Non-cancer rare disease, Phase 3 to approval",56.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p1_eye,"Eye, Phase 1 to approval",11.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p2_eye,"Eye, Phase 2 to approval",16.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p1_neuro,"Brain and nerve, Phase 1 to approval",5.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p1_aso,"Antisense, Phase 1 to approval",5.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=162
+bio_p2_aso,"Antisense, Phase 2 to approval",8.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=93
+bio_p1_rnai,"RNA interference, Phase 1 to approval",13.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=87
+bio_rare_12,"Rare disease, Phase 1 to 2",67.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=380
+bio_rare_23,"Rare disease, Phase 2 to 3",44.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=464
+bio_rare_3n,"Rare disease, Phase 3 to filing",60.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=240
+bio_rare_na,"Rare disease, filing to approval",93.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=172
+gen_support,Success with human genetic proof v without,2.6,x,2024,reported,https://pubmed.ncbi.nlm.nih.gov/38632401/,
+spinraza_2017,NOT PYC: Spinraza sales,884,USD m,2017,reported,https://sec.gov/Archives/edgar/data/875045/000087504519000002/q42018pressrelease.htm,search extract of the filing
+spinraza_2018,NOT PYC: Spinraza sales,1724.2,USD m,2018,reported,https://www.sec.gov/Archives/edgar/data/875045/000087504520000002/q42019pressrelease.htm,
+spinraza_2019,NOT PYC: Spinraza sales,2097.0,USD m,2019,reported,https://www.sec.gov/Archives/edgar/data/875045/000087504520000002/q42019pressrelease.htm,
+spinraza_2020,NOT PYC: Spinraza sales,2052.1,USD m,2020,reported,https://www.sec.gov/Archives/edgar/data/875045/000087504522000003/exhibit991-q42021pressrele.htm,
+spinraza_2021,NOT PYC: Spinraza sales,1905.1,USD m,2021,reported,https://www.sec.gov/Archives/edgar/data/875045/000087504522000003/exhibit991-q42021pressrele.htm,
+spinraza_2022,NOT PYC: Spinraza sales,1793.5,USD m,2022,reported,https://investors.biogen.com/static-files/bf319499-564e-4bde-9dd6-6e1dd5314d6b,search extract of annual report
+spinraza_2023,NOT PYC: Spinraza sales,1741.2,USD m,2023,reported,https://investors.biogen.com/static-files/bf319499-564e-4bde-9dd6-6e1dd5314d6b,search extract of annual report
+spinraza_2024,NOT PYC: Spinraza sales,1573.2,USD m,2024,reported,https://investors.biogen.com/static-files/bf319499-564e-4bde-9dd6-6e1dd5314d6b,search extract of annual report
+exondys_2016,NOT PYC: Exondys 51 sales,5.421,USD m,2016,reported,https://www.sec.gov/Archives/edgar/data/873303/000156459019005170/srpt-10k_20181231.htm,company total; only product
+exondys_2017,NOT PYC: Exondys 51 sales,154.584,USD m,2017,reported,https://www.sec.gov/Archives/edgar/data/873303/000156459019005170/srpt-10k_20181231.htm,company total; only product
+exondys_2018,NOT PYC: Exondys 51 sales,301.034,USD m,2018,reported,https://www.sec.gov/Archives/edgar/data/873303/000156459019005170/srpt-10k_20181231.htm,company total; only product
+exondys_2020,NOT PYC: Exondys 51 sales,422.007,USD m,2020,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017022002517/srpt-20211231.htm,search extract of filing
+exondys_2021,NOT PYC: Exondys 51 sales,454.361,USD m,2021,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017022002517/srpt-20211231.htm,search extract of filing
+exondys_2022,NOT PYC: Exondys 51 sales,511.749,USD m,2022,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017023005062/srpt-20221231.htm,search extract of filing
+exondys_2023,NOT PYC: Exondys 51 sales,540.576,USD m,2023,reported,https://www.sec.gov/Archives/edgar/data/873303/000095017024047561/srpt_ars_2024.pdf,search extract of filing
+luxturna_2018,"NOT PYC: Luxturna US sales, first year",27.0,USD m,2018,reported,https://www.sec.gov/Archives/edgar/data/1609351/000160935119000042/spark-201810xk.htm,search extract; 75 vials; 850000 a patient
+luxturna_2022,NOT PYC: Luxturna sales booked by Roche,46,CHF m,2022,reported,https://roche.com/fb23e.pdf,year 5; written down by CHF 60m
+qalsody_2024,NOT PYC: Qalsody sales,32.4,USD m,2024,reported,https://investors.biogen.com/static-files/05644731-d13f-4279-8f89-304fa1e48827,search extract; page refused
+qalsody_2025,NOT PYC: Qalsody sales,86.9,USD m,2025,reported,https://investors.biogen.com/static-files/05644731-d13f-4279-8f89-304fa1e48827,search extract; page refused
+filspari_2024,NOT PYC: Filspari sales,132.2,USD m,2024,inference,https://ir.travere.com/press-releases/news-details/2026/Travere-Therapeutics-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx,322.0 at +144%
+filspari_2025,NOT PYC: Filspari sales,322.0,USD m,2025,reported,https://ir.travere.com/press-releases/news-details/2026/Travere-Therapeutics-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx,year 3
+filspari_9m26,"NOT PYC: Filspari sales, nine months",446.4,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1438533/000143853326000077/tvtx-20260930.htm,second use approved 13 Apr 2026
+price_net_median,"Median net launch price, new US drugs",257000,USD/yr,2025,reported,https://www.aha.org/node/712109,ICER; +35% from 2022
+price_company,Orphan price the company uses for market size,150000,USD/yr,2019,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,EvaluatePharma 2019 median
+deal_avid,NOT PYC: Avidity by Novartis,12.0,USD bn,2025-10,reported,https://www.sec.gov/Archives/edgar/data/1599901/000110465925102268/tm2529507d1_dfan14a.htm,72.00 a share; +46%; 1.9bn written off within a year
+deal_chin,"NOT PYC: Chinook by Novartis, upfront",3.2,USD bn,2023-06,reported,https://www.sec.gov/Archives/edgar/data/1435049/000119312523184575/d518592ddefm14a.htm,40.00 a share plus up to 4.00; +67% [inferred]; total from search summary
+deal_alpn,NOT PYC: Alpine by Vertex,4.9,USD bn,2024-04,reported,https://www.sec.gov/Archives/edgar/data/1626199/000119312524091936/d820872d8k.htm,65.00 a share; total from search summary
+deal_calli,NOT PYC: Calliditas by Asahi Kasei,11.164,SEK bn,2024-05,reported,"https://news.cision.com/asahi-kasei-corporation/r/asahi-kasei-announces-a-recommended-public-cash-offer-to-the-shareholders-and-ads-holders-of-callidi,c3989203",208 a share; +83%; selling a drug
+deal_spark,NOT PYC: Spark by Roche,4.3,USD bn,2019-02,reported,https://www.sec.gov/Archives/edgar/data/1609351/000095010319002292/dp102644_ex9901.htm,114.50 a share; +122%
+deal_hibio,"NOT PYC: HI-Bio by Biogen, upfront",1.15,USD bn,2024-07,reported,https://www.sec.gov/Archives/edgar/data/875045/000087504525000009/biib-20241231.htm,plus up to 0.65; search extract
+tp_mean,Average broker target,4.07,AUD,2026-10-23,consensus,https://stockanalysis.com/quote/asx/PYC/forecast/,"6 analysts; high 5.00, low 3.20"
+tp_n,Brokers with a target,6,analysts,2026-10-23,consensus,https://stockanalysis.com/quote/asx/PYC/forecast/,"5 strong buy, 1 buy"
+cons_ni_fy27,Net loss estimate,-84.76,AUD m,FY2027,consensus,https://stockanalysis.com/quote/asx/PYC/forecast/,"2 analysts, weak evidence"
+cons_op_fy27,Operating loss estimate,-118.65,AUD m,FY2027,consensus,https://stockanalysis.com/quote/asx/PYC/forecast/,2 analysts
+cons_eps_fy27,Loss per share estimate,-0.08,AUD,FY2027,consensus,https://stockanalysis.com/quote/asx/PYC/forecast/,2 analysts; -0.05 to -0.11
+ceo_pay,Chief executive total pay,2.86,AUD m,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03132719,fixed pay 0.9m from 1 May 2026
+ceo_shares,Chief executive shares held,410910,shares,2026-11-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161595,bought 115000 at 1.795
+ceo_options,Chief executive options,24283130,options,2026-12-11,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177865,7706503+15076627+1500000
+dir_buys,"Bought on market by three directors, Oct to Nov 2026",0.5089,AUD m,2026-11-05,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160433,201726+206424+100700; also 03161595 and 03162604
+staff,"Employees, about",85,people,2026-11,reported,https://stockanalysis.com/quote/asx/PYC/transcripts/802735-bell-potter-healthcare-conference/,secondary transcript; full-time equivalents

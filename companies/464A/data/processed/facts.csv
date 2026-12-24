@@ -1,0 +1,221 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,1334,JPY,2026-12-23,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+px_24dec,Share price close,1350,JPY,2026-12-24,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+px_52w_high,52-week high (intraday),4485,JPY,2026-05-29,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+px_52w_low,52-week low (intraday),934,JPY,2026-11-25,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+px_ath,All-time high (intraday),4975,JPY,2024-03-22,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+px_atl,All-time low (intraday),643,JPY,2023-12-07,reported,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+adv_20d,Average traded value 20 days,1784,JPY m per day,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,close x volume; median 1407
+adv_60d,Average traded value 60 days,1691,JPY m per day,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,median 1409
+adv_250d,Average traded value 250 days,3831,JPY m per day,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,median 2564
+vol_60d,Annualised volatility 60 days,68,%,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+lot,Trading unit,100,shares,2026-12-23,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+price_limit,Daily price limit for 1000 to 1500 yen,300,JPY,2026-12-24,reported,https://www.jpx.co.jp/equities/trading/domestic/06.html,
+margin_long,Shares bought on margin,3274100,shares,2026-12-18,reported,https://finance.yahoo.co.jp/quote/464A.T,secondary
+margin_short,Shares sold short on margin,109900,shares,2026-12-18,reported,https://finance.yahoo.co.jp/quote/464A.T,secondary
+sh_issued,Shares issued,55957800,shares,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,
+sh_rs,Restricted shares issued,9349,shares,2026-09-25,reported,https://www2.jpx.co.jp/disc/464A0/140120260917537658.pdf,at 1836 yen
+sh_treasury,Own shares,568,shares,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,
+sh_out,Shares outstanding,55966581,shares,2026-09-25,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,issued plus restricted less own shares
+sh_options,Options outstanding,439500,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,strikes 99 to 600 yen; last expiry 26 May 2033
+opt_1,Options series 1 strike 99 yen,31700,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2028-08-29
+opt_2,Options series 2 strike 111 yen,31700,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2029-08-30
+opt_3,Options series 3 strike 119 yen,38600,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2030-08-27
+opt_4,Options series 4 strike 121 yen,47200,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2031-05-31
+opt_5,Options series 5 strike 519 yen,104500,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2032-05-26
+opt_6,Options series 6 strike 600 yen,185800,shares,2026-07-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,expires 2033-05-26
+sh_diluted,"Diluted shares, treasury method at 1334 yen",56269142,shares,2026-12-23,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+mcap,Diluted market value,75063,JPY m,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+cash,Cash and time deposits,18983,JPY m,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,
+debt,Loans,6300,JPY m,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,1875 current; 4425 long term
+net_cash,Net cash,12683,JPY m,2026-08-31,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+ev,Enterprise value,62380,JPY m,2026-12-23,inference,https://stockanalysis.com/api/symbol/a/tyo-464a/history?range=5Y&period=Daily,
+net_assets,Net assets,32202,JPY m,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,
+auth,Authorised shares,100000000,shares,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+sh_growth_since_ipo,Rise in shares outstanding since January 2024,54,%,2026-09-25,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,from 36337800
+iss_ipo,Listing new shares,8918600,shares,2023-12-06,reported,https://www2.jpx.co.jp/disc/55950/140120231205599244.pdf,offer 390; net 358.80
+iss_oa,Overallotment,1337700,shares,2024-01-09,reported,https://www2.jpx.co.jp/disc/55950/140120231229510606.pdf,358.80 yen
+iss_wts,Moving-price warrant shares,9280000,shares,2025-04-25,reported,https://www2.jpx.co.jp/disc/55950/140120250415516376.pdf,reset at 92% of prior-day average; floor 702
+iss_wts_raised,Raised by warrants,8023,JPY m,2025-04-25,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,planned 10871
+iss_wts_avg,Average warrant price,865,JPY,2025-04-25,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+iss_pl,Placement shares,7300000,shares,2026-03-23,reported,https://www2.jpx.co.jp/disc/464A0/140120260319585741.pdf,2088 yen; JSAT 4.5m; Mitsuuroko 1.4m; Mitsui Sumitomo Insurance 1.4m
+iss_pl_raised,Raised by placement,15242,JPY m,2026-03-23,reported,https://www2.jpx.co.jp/disc/464A0/140120260304575960.pdf,
+iss_pl_px,Placement price,2088,JPY,2026-03-23,reported,https://www2.jpx.co.jp/disc/464A0/140120260304575960.pdf,
+own_jsat,JSAT holding,13.17,%,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+own_ceo,Chief executive holding,7.16,%,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+own_foreign,Foreign institutions holding,21.27,%,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,foreign votes must stay under one third
+own_indiv,Individuals holding,45.17,%,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+sales_FY2022,Sales,18.7,JPY m,FY2022,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+op_FY2022,Operating profit,-382,JPY m,FY2022,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+np_FY2022,Net profit,-387,JPY m,FY2022,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+sales_FY2023,Sales,372,JPY m,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+gp_FY2023,Gross profit,157,JPY m,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+op_FY2023,Operating profit,-315,JPY m,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+np_FY2023,Net profit,-1105,JPY m,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S3N1.pdf,
+sales_FY2024,Sales,1654,JPY m,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UAUL.pdf,
+gp_FY2024,Gross profit,950,JPY m,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UAUL.pdf,
+op_FY2024,Operating profit,341,JPY m,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UAUL.pdf,
+np_FY2024,Net profit,-427,JPY m,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UAUL.pdf,
+sales_FY2025,Sales,2681,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+gp_FY2025,Gross profit,918,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+op_FY2025,Operating profit,85,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+np_FY2025,Net profit,-1848,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+sales_FY2026,Sales,3803,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+gp_FY2026,Gross profit,330,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+op_FY2026,Operating profit,-833,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+np_FY2026,Net profit,1152,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+ord_FY2026,Ordinary profit,1166,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+grants_FY2026,Grants below operating profit,1728,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+joint_FY2026,Joint research income below operating profit,712,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713591999.pdf,
+ebitda_FY2026,Company EBITDA including grants,3106,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+ebitda_FY2025,Company EBITDA including grants,521,JPY m,FY2025,reported,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+da_FY2026,Depreciation,1678,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+da_FY2025,Depreciation,522,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+da_FY2024,Depreciation,208,JPY m,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UAUL.pdf,
+cfo_FY2026,Operating cash flow,-526,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+capex_FY2026,Purchase of fixed assets,9555,JPY m,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,9510 tangible plus 45 intangible
+capex_FY2025,Purchase of fixed assets,7774,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+grants_cash_FY2026,Grants received in investing cash flow,3085,JPY m,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+fcf_FY2026_co,Free cash flow by company measure,-20023,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,includes 13000 moved to time deposits
+fcf_FY2026_adj,Free cash flow without time deposits,-7023,JPY m,FY2026,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+img_FY2025,Image sales,1232,JPY m,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WLIK.pdf,
+img_FY2026,Image sales,2221,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+dev_FY2026,Development sales,1582,JPY m,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+sales_Q1FY27,Sales,1895,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+img_Q1FY27,Image sales,1764,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+dev_Q1FY27,Development sales,131,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+gp_Q1FY27,Gross profit,961,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550614.pdf,
+op_Q1FY27,Operating profit,594,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+np_Q1FY27,Net profit,480,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+ebitda_Q1FY27,Company EBITDA,1213,JPY m,Q1 FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+da_Q1FY27,Depreciation,633,JPY m,Q1 FY2027,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,EBITDA less ordinary profit less net interest
+sales_LTM,Sales last 12 months,5273,JPY m,2026-08-31,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+op_LTM,Operating profit last 12 months,171,JPY m,2026-08-31,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+nol,Tax value of past losses,1119,JPY m,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+tax_rate,Legal tax rate,30.5,%,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+loan_rate,Loan interest rate,6,%,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,approximate
+g27_sales,Sales guidance,10000,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_img,Image sales guidance,8000,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_dev,Development sales guidance,2000,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_grants,Grants guidance,1500,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_op,Operating profit guidance,2000,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_ord,Ordinary profit guidance,3200,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_np,Net profit guidance,2700,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_ebitda,Company EBITDA guidance,7000,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g27_eps,EPS guidance,48.29,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550601.pdf,
+g27_op_old,Operating profit guidance before October 2026,300,JPY m,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+g31_sales,Sales goal,30000,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+g31_gov,Government sales goal,17000,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+g31_nongov,Foreign and private sales goal,13000,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+g31_op,Operating profit goal,3000,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+g31_ebitda,Company EBITDA goal,20000,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+g31_grants,Grants assumed goal,0,JPY m,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260925540309.pdf,
+t_sales_FY2024,First sales target,1447,JPY m,FY2024,guidance,https://www2.jpx.co.jp/disc/55950/140120231205599244.pdf,
+t_op_FY2024,First operating profit target,-470,JPY m,FY2024,guidance,https://www2.jpx.co.jp/disc/55950/140120231205599244.pdf,
+t_np_FY2024,First net profit target,-713,JPY m,FY2024,guidance,https://www2.jpx.co.jp/disc/55950/140120231205599244.pdf,
+t_sales_FY2025,First sales target,3160,JPY m,FY2025,guidance,https://www2.jpx.co.jp/disc/55950/140120250618592765.pdf,
+t_op_FY2025,First operating profit target,10,JPY m,FY2025,guidance,https://www2.jpx.co.jp/disc/55950/140120250618592765.pdf,
+t_np_FY2025,First net profit target,-310,JPY m,FY2025,guidance,https://www2.jpx.co.jp/disc/55950/140120250618592765.pdf,
+t_sales_FY2026,First sales target,4000,JPY m,FY2026,guidance,https://www2.jpx.co.jp/disc/464A0/140120260701586130.pdf,
+t_op_FY2026,First operating profit target,-2200,JPY m,FY2026,guidance,https://www2.jpx.co.jp/disc/464A0/140120260701586130.pdf,
+t_np_FY2026,First net profit target,500,JPY m,FY2026,guidance,https://www2.jpx.co.jp/disc/464A0/140120260701586130.pdf,
+c_tp,Mean target price estimate,2573,JPY,12 months,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,5 analysts
+c_tp_med,Median target price estimate,2500,JPY,12 months,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,5 analysts
+c_tp_low,Lowest target price estimate,1850,JPY,12 months,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_tp_high,Highest target price estimate,3415,JPY,12 months,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_sales27,Sales estimate,10240,JPY m,FY2027,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,range 10000 to 10800
+c_op27,Operating profit estimate,1430,JPY m,FY2027,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_np27,Net profit estimate,2340,JPY m,FY2027,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_eps27,EPS estimate,41.8,JPY,FY2027,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,range 38.39 to 46.20
+c_fcf27,Free cash flow estimate,-11580,JPY m,FY2027,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_sales28,Sales estimate,16230,JPY m,FY2028,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,
+c_eps28,EPS estimate,177.28,JPY,FY2028,consensus,https://stockanalysis.com/quote/tyo/464A/forecast/,likely full of grants
+mod_total,Defence contract total with tax,283117.1376,JPY m,2026-02-19 to 2031-03-31,reported,https://www.mod.go.jp/j/budget/release/pfi/satellite_constellation/pdf/20260220_02.pdf,
+mod_qps,QPS expected sales from defence contract before tax and after fees,69731,JPY m,2026-04 to 2031-03,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_syn,Synspective contract before tax,96073.447,JPY m,2026-04 to 2031-03,reported,https://www2.jpx.co.jp/disc/290A0/140120261113579609.pdf,
+mod_pct_FY2027,Share of defence contract booked,11,%,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,approximate
+mod_rev_FY2027,Defence contract sales,7670,JPY m,FY2027,inference,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_pct_FY2028,Share of defence contract booked,17,%,FY2028,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,approximate
+mod_rev_FY2028,Defence contract sales,11854,JPY m,FY2028,inference,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_pct_FY2029,Share of defence contract booked,24,%,FY2029,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,approximate
+mod_rev_FY2029,Defence contract sales,16735,JPY m,FY2029,inference,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_pct_FY2030,Share of defence contract booked,25,%,FY2030,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,approximate
+mod_rev_FY2030,Defence contract sales,17433,JPY m,FY2030,inference,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_pct_FY2031,Share of defence contract booked,21,%,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,approximate
+mod_rev_FY2031,Defence contract sales,14644,JPY m,FY2031,inference,https://www2.jpx.co.jp/disc/464A0/140120260220566060.pdf,
+mod_rev_FY2026,Tri-Sat sales April and May 2026,1166,JPY m,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+mod_notice,Notice for ministry to cancel,180,days,contract,reported,https://www.mod.go.jp/j/budget/release/pfi/satellite_constellation/pdf/20260311b_01.pdf,
+backlog_total,Work left including grants,98760,JPY m,2026-10-14,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+backlog_grants,Grants within work left,23600,JPY m,2026-10-14,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+backlog_orders,Order backlog,75155,JPY m,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+rpo_1y,Contracted sales within one year,10033,JPY m,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+rpo_2y,Contracted sales in year two,14950,JPY m,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+rpo_later,Contracted sales after two years,49813,JPY m,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,
+fund_cap,Space Strategic Fund limit,21240,JPY m,to 2029-03,reported,https://www2.jpx.co.jp/disc/464A0/140120260114533233.pdf,
+fund_left,Space Strategic Fund left to book,19500,JPY m,2026-10-14,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sbir,Economy ministry research grant,4100,JPY m,to 2028-03,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+req_img,Ministry request for image data spending,30400,JPY m,gov FY2027,reported,https://www8.cao.go.jp/space/comittee/dai124/siryou1-11.pdf,plus unpriced item; new contracts 32700
+mod_budget_2026,Ministry budget for the constellation,26200,JPY m,gov FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+mod_budget_2027,Ministry budget for the constellation,40500,JPY m,gov FY2027,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+mod_budget_2028,Ministry budget for the constellation,66500,JPY m,gov FY2028,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+mod_budget_2029,Ministry budget for the constellation,74800,JPY m,gov FY2029,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+mod_budget_2030,Ministry budget for the constellation,75300,JPY m,gov FY2030,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sat_orbit,Satellites in orbit,13,count,2026-12-21,reported,https://www2.jpx.co.jp/disc/464A0/140120261221500103.pdf,two being commissioned; No. 5 supplies stored images only
+sat_dep,Satellites being depreciated,8,count,2026-08-31,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sat_FY2027,Satellites at year end target,16,count,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sat_FY2028,Satellites at year end target,24,count,FY2028,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sat_FY2031,Satellites at year end target,36,count,FY2031,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+launch_FY2027,Launches planned,7,count,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,4 done by 21 Dec 2026
+launch_FY2028,Launches planned,9,count,FY2028,guidance,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+launch_booked,Launches booked,14,count,2026-10-14,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,includes two flown in November
+launch_plan_FY2024,Launches first planned,4,count,FY2024,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+launch_act_FY2024,Launches done,3,count,FY2024,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+launch_plan_FY2025,Launches first planned,5,count,FY2025,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+launch_act_FY2025,Launches done,3,count,FY2025,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+launch_plan_FY2026,Launches first planned,6,count,FY2026,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+launch_act_FY2026,Launches done,4,count,FY2026,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+life,Assumed satellite life,5,years,2026-05-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,not yet shown in orbit
+life_no6,Working life of No. 6,17,months,2024-11,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+sat_cost_2023,All-in cost per satellite,1000,JPY m,2023-12,guidance,https://www2.jpx.co.jp/disc/55950/140120231205599247.pdf,
+sat_cost_2025,All-in cost per satellite,1500,JPY m,2025-01,guidance,https://finance.logmi.jp/articles/380941,
+sat_cost_now,All-in cost per satellite,2200,JPY m,2026-08,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,plan range 2000 to 2300
+capex_plan,Spending plan satellites 13 and 16 to 39,50334,JPY m,to 2029-08,inference,https://www2.jpx.co.jp/disc/464A0/140120260304575960.pdf,Nos. 13 to 27 from annual report
+capex_left,Spending still to pay,42918,JPY m,to 2029-08,inference,https://www2.jpx.co.jp/disc/464A0/140120260304575960.pdf,
+res,Resolution across track,0.46,m,2026-10,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+cap_day,Sharp images per satellite per day,160,images,2026-07,reported,https://www2.jpx.co.jp/disc/464A0/140120260713592094.pdf,
+img_price,List price per image,400000,JPY,2025-01,guidance,https://finance.logmi.jp/articles/380941,up to double; reseller keeps 25%
+img_day_lo,Images sold per satellite per day in company model,6,images,2025-01,guidance,https://finance.logmi.jp/articles/380941,
+img_day_hi,Images sold per satellite per day in company model,15,images,2025-01,guidance,https://finance.logmi.jp/articles/380941,
+opex_sat,Running cost per satellite in company model,350,JPY m per year,2025-01,guidance,https://finance.logmi.jp/articles/380941,
+rev_per_sat,Image sales per working satellite,882,JPY m per year,Q1 FY2027,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,1764 x 4 / 8
+use,Implied share of capacity sold,5,%,Q1 FY2027,inference,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,at 300000 yen net per image
+dep31,Depreciation on 36 satellites,15840,JPY m,FY2031,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYOW.pdf,36 x 2200 / 5
+fx,Exchange rate assumed,160,JPY per USD,FY2027,guidance,https://www2.jpx.co.jp/disc/464A0/140120260713591990.pdf,
+launch_ded,Dedicated launch cost,8.5,USD m,2026-10,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,range 8 to 9
+launch_ride,Shared launch cost,2,USD m,2026-10,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,
+ev_syn,Synspective enterprise value,130280,JPY m,2026-12-24,reported,https://stockanalysis.com/quote/tyo/290A/statistics/,secondary
+evs_syn,Synspective EV/sales last 12 months,34.5,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/290A/statistics/,secondary
+nx_syn,Synspective next-year sales estimate,15530,JPY m,next year,consensus,https://stockanalysis.com/quote/tyo/290A/forecast/,
+ev_pl,Planet enterprise value,4330,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/pl/statistics/,secondary
+evs_pl,Planet EV/sales last 12 months,10.71,x,2026-12-24,reported,https://stockanalysis.com/stocks/pl/statistics/,secondary
+nx_pl,Planet next-year sales estimate,571.0,USD m,next year,consensus,https://stockanalysis.com/stocks/pl/forecast/,
+ev_bksy,BlackSky enterprise value,754.35,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/bksy/statistics/,secondary
+evs_bksy,BlackSky EV/sales last 12 months,5.66,x,2026-12-24,reported,https://stockanalysis.com/stocks/bksy/statistics/,secondary
+nx_bksy,BlackSky next-year sales estimate,199.3,USD m,next year,consensus,https://stockanalysis.com/stocks/bksy/forecast/,
+ev_satl,Satellogic enterprise value,403.48,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/satl/statistics/,secondary
+evs_satl,Satellogic EV/sales last 12 months,9.11,x,2026-12-24,reported,https://stockanalysis.com/stocks/satl/statistics/,secondary
+nx_satl,Satellogic next-year sales estimate,69.2,USD m,next year,consensus,https://stockanalysis.com/stocks/satl/forecast/,
+ev_spir,Spire enterprise value,249.93,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/spir/statistics/,secondary
+evs_spir,Spire EV/sales last 12 months,3.69,x,2026-12-24,reported,https://stockanalysis.com/stocks/spir/statistics/,secondary
+nx_spir,Spire next-year sales estimate,99.9,USD m,next year,consensus,https://stockanalysis.com/stocks/spir/forecast/,
+ev_axs,Axelspace enterprise value,13840,JPY m,2026-12-24,reported,https://stockanalysis.com/quote/tyo/402A/statistics/,secondary
+evs_axs,Axelspace EV/sales last 12 months,4.39,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/402A/statistics/,secondary
+ev_jsat,JSAT enterprise value,556710,JPY m,2026-12-24,reported,https://stockanalysis.com/quote/tyo/9412/statistics/,secondary
+evs_jsat,JSAT EV/sales last 12 months,4.17,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/9412/statistics/,secondary
+t_maxar,Maxar takeover EV,6400,USD m,2023-05-03,reported,https://www.satellitetoday.com/business/2023/05/03/maxar-goes-private-after-advent-international-deal-goes-through/,about 4.0x 2022 sales
+t_capella,Capella price paid,424.8,USD m,2025-07-11,reported,https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/ionq-20251231.htm,
+t_spire,Spire shipping unit price,233.5,USD m,2025-04-25,reported,https://ir.spire.com/news-events/press-releases/detail/251/,plus 7.5 services
+t_cls,70% of CLS,567,EUR m,2026-07-08,reported,https://www.satellitetoday.com/earth-observation/2026/07/09/mda-space-vertically-integrates-in-eo-analytics-with-deal-to-acquire-majority-of-cls/,2025 sales 203
+umbra_50,Umbra list price 0.5 m 5x5 km,950,USD per image,2026-12,reported,https://umbra.space/pricing/,
+umbra_25,Umbra list price 0.25 m 5x5 km,3250,USD per image,2026-12,reported,https://umbra.space/pricing/,
+iceye_sats,ICEYE working satellites,52,count,2026-10-02,reported,https://www2.jpx.co.jp/disc/464A0/140120261014550627.pdf,QPS estimate

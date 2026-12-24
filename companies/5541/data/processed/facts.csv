@@ -1,0 +1,535 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,2227,JPY,2026-12-24,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary
+px_prev,Share price close,2183,JPY,2026-12-23,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary
+px_52w_high,52-week high (intraday),3865,JPY,2026-03-02,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary
+px_52w_low,52-week low (intraday),1957,JPY,2026-11-25,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary
+px_5y_high,Five-year high (intraday),4590,JPY,2022-03-25,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary; unadjusted for dividends
+px_5y_low,Five-year low (intraday),1143,JPY,2024-01-18,reported,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,secondary
+adv_20d,"Average daily traded value, 20 days",312,JPY M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,close x volume
+adv_60d,"Average daily traded value, 60 days",445,JPY M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,close x volume
+adv_250d,"Average daily traded value, 250 days",986,JPY M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,close x volume
+vol_250d,"Annualised volatility, 250 days",50,%,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,
+fx_usdjpy,US dollar in yen,161.95,JPY,2026-12-24,reported,"https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY,PHP",
+fx_phpjpy,Philippine peso in yen,2.5264,JPY,2026-12-24,reported,"https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY,PHP",
+price_limit,Daily price limit for prices from 2000 to under 3000 yen,500,JPY,2026-12-24,reported,https://www.jpx.co.jp/english/equities/trading/domestic/06.html,
+fdi_class,Foreign investment class (3 = core sector),3,class,2026-12-24,reported,https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/list.xlsx,
+sh_issued,Shares issued,19577071,shares,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1145_%E5%8D%8A%E6%9C%9F%E5%A0%B1%E5%91%8A%E6%9B%B8_%E7%AC%AC101%E6%9C%9F%E4%B8%AD.pdf,
+sh_treasury,Treasury shares,2181720,shares,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1145_%E5%8D%8A%E6%9C%9F%E5%A0%B1%E5%91%8A%E6%9B%B8_%E7%AC%AC101%E6%9C%9F%E4%B8%AD.pdf,
+sh_out,Shares outstanding,17395351,shares,2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1145_%E5%8D%8A%E6%9C%9F%E5%A0%B1%E5%91%8A%E6%9B%B8_%E7%AC%AC101%E6%9C%9F%E4%B8%AD.pdf,issued less treasury
+sh_auth,Authorised shares,50000000,shares,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+options,"Options, warrants, convertibles, preferred",0,shares,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,none disclosed
+mktcap,Market capitalisation,38739,JPY M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-5541/history?range=5Y&period=Daily,2227 x 17395351
+ev,Market value less net cash,20666,JPY M,2026-12-24,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,affiliates not deducted
+cash,Cash and deposits,15975,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+sec_cur,Short-term securities,2098,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+debt,Loans and bonds,0,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+inv_sec,"Investment securities, mostly affiliates",28368,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+assets,Total assets,67100,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+liab,Total liabilities,4689,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+equity,Equity attributable to owners,62184,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+net_assets,Total net assets,62410,JPY M,2026-09-30,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+netcash,Net cash including short-term securities,18073,JPY M,2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+netcash_ps,Net cash per share,1039,JPY,2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+bps_sep26,Book value per share,3575,JPY,2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+bps_mar26,Book value per share,3619.74,JPY,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+bps_mar25,Book value per share,3455.68,JPY,2025-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+pb,Price to book,0.62,x,2026-12-24,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+sales_2017,Net sales,38697,JPY M,FY3/2017,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2018,Net sales,41210,JPY M,FY3/2018,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2019,Net sales,49062,JPY M,FY3/2019,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2020,Net sales,44133,JPY M,FY3/2020,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2021,Net sales,32217,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2022,Net sales,57129,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2023,Net sales,34852,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2024,Net sales,15521,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2025,Net sales,13175,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+sales_2026,Net sales,9414,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2017,Operating profit,-3070,JPY M,FY3/2017,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2018,Operating profit,-3239,JPY M,FY3/2018,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2019,Operating profit,176,JPY M,FY3/2019,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2020,Operating profit,-1879,JPY M,FY3/2020,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2021,Operating profit,-493,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2022,Operating profit,4806,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2023,Operating profit,-12588,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2024,Operating profit,-9114,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2025,Operating profit,-7368,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+op_2026,Operating profit,-4971,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2017,Ordinary profit,-515,JPY M,FY3/2017,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2018,Ordinary profit,-203,JPY M,FY3/2018,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2019,Ordinary profit,3451,JPY M,FY3/2019,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2020,Ordinary profit,972,JPY M,FY3/2020,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2021,Ordinary profit,3344,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2022,Ordinary profit,12999,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2023,Ordinary profit,-4960,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2024,Ordinary profit,-2119,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2025,Ordinary profit,-1622,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+ord_2026,Ordinary profit,3323,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/261113_1150_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Attachment.pdf,
+net_2021,Net profit to owners,1162,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+net_2022,Net profit to owners,11368,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+net_2023,Net profit to owners,-5026,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+net_2024,Net profit to owners,-1074,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+net_2025,Net profit to owners,-1667,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+net_2026,Net profit to owners,2610,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv for page
+invwd_2021,Inventory write-down in cost of sales (minus = reversal gain),-2224,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/20210629010548-1.pdf,
+invwd_2022,Inventory write-down in cost of sales,56,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/20230629024521-1.pdf,
+invwd_2023,Inventory write-down in cost of sales,8905,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/20230629024521-1.pdf,
+invwd_2024,Inventory write-down in cost of sales,982,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/20240626015349-1.pdf,
+invwd_2025,Inventory write-down in cost of sales (minus = reversal gain),-2626,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+invwd_2026,Inventory write-down in cost of sales (minus = reversal gain),-2275,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+invwd_h1_27,"Net inventory write-down (Q1 reversal 393, Q2 charge 1701)",1308,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,English deck footnote wrongly calls this a reversal
+op_ex_inv_2021,Operating profit before inventory write-downs and reversals,-2717,JPY M,FY3/2021,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_2022,Operating profit before inventory write-downs and reversals,4862,JPY M,FY3/2022,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_2023,Operating profit before inventory write-downs and reversals,-3683,JPY M,FY3/2023,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_2024,Operating profit before inventory write-downs and reversals,-8132,JPY M,FY3/2024,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_2025,Operating profit before inventory write-downs and reversals,-9994,JPY M,FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_2026,Operating profit before inventory write-downs and reversals,-7246,JPY M,FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+op_ex_inv_h1_27,Operating profit before inventory write-downs,-2701,JPY M,H1 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,
+vol_sold_2022,"Ferronickel sold, nickel content",27060,t,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_sold_2023,"Ferronickel sold, nickel content",12393,t,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_sold_2024,"Ferronickel sold, nickel content",6025,t,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_sold_2025,"Ferronickel sold, nickel content",5430,t,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_sold_2026,"Ferronickel sold, nickel content",3962,t,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_made_2022,"Ferronickel made, nickel content",26249,t,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_made_2023,"Ferronickel made, nickel content",13380,t,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_made_2024,"Ferronickel made, nickel content",6035,t,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_made_2025,"Ferronickel made, nickel content",3888,t,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+vol_made_2026,"Ferronickel made, nickel content",3615,t,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+capex_2022,Capital spending,686,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+capex_2023,Capital spending,1201,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+capex_2024,Capital spending,331,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+capex_2025,Capital spending,386,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+capex_2026,Capital spending,435,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+dep_2022,Depreciation,256,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+dep_2023,Depreciation,289,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+dep_2024,Depreciation,350,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+dep_2025,Depreciation,355,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+dep_2026,Depreciation,352,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+rd_2022,Research spending,276,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+rd_2023,Research spending,360,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+rd_2024,Research spending,511,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+rd_2025,Research spending,449,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+rd_2026,Research spending,242,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+staff_2022,Group staff,460,people,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+staff_2023,Group staff,468,people,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+staff_2024,Group staff,459,people,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+staff_2025,Group staff,441,people,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+staff_2026,Group staff,425,people,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_total_2022,Profit share from affiliates,6483,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_total_2023,Profit share from affiliates,7066,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_total_2024,Profit share from affiliates,6053,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_total_2025,Profit share from affiliates,5413,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_total_2026,Profit share from affiliates,7875,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_rt_2022,Profit share: Rio Tuba,2233,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_rt_2023,Profit share: Rio Tuba,2426,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_rt_2024,Profit share: Rio Tuba,2065,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_rt_2025,Profit share: Rio Tuba,1530,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_rt_2026,Profit share: Rio Tuba,2321,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_tg_2022,Profit share: Taganito,3884,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_tg_2023,Profit share: Taganito,4051,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_tg_2024,Profit share: Taganito,3041,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_tg_2025,Profit share: Taganito,2376,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_tg_2026,Profit share: Taganito,4390,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_sowa_2022,Profit share: Pacific Sowa group,396,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_sowa_2023,Profit share: Pacific Sowa group,497,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_sowa_2024,Profit share: Pacific Sowa group,989,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_sowa_2025,Profit share: Pacific Sowa group,1491,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+eq_sowa_2026,Profit share: Pacific Sowa group,1217,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,
+div_recd_2020,Dividends received by the parent,2427,JPY M,FY3/2020,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2021,Dividends received by the parent,3794,JPY M,FY3/2021,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2022,Dividends received by the parent,6734,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2023,Dividends received by the parent,5214,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2024,Dividends received by the parent,4126,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2025,Dividends received by the parent,4116,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+div_recd_2026,Dividends received by the parent,8120,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260519_1101_2026%E5%B9%B43%E6%9C%88%E6%9C%9F_%E6%9C%9F%E6%9C%AB%E6%B1%BA%E7%AE%97%E8%AA%AC%E6%98%8E%E4%BC%9A%E8%B3%87%E6%96%99_FACTBOOK.pdf,FY3/2020-21 from earlier factbooks
+eq_h1_27,Profit share from affiliates,4672,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,
+eq_q1_27,Profit share from affiliates,1002,JPY M,Q1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,
+eq_q2_27,Profit share from affiliates,3670,JPY M,Q2 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,
+ocf_2022,Operating cash flow,7857,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv
+ocf_2023,Operating cash flow,-7516,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv
+ocf_2024,Operating cash flow,2793,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv
+ocf_2025,Operating cash flow,3011,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv
+ocf_2026,Operating cash flow,2420,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,see accounts.csv
+icf_2022,Investing cash flow,-2909,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+icf_2023,Investing cash flow,974,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+icf_2024,Investing cash flow,2000,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+icf_2025,Investing cash flow,-153,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+icf_2026,Investing cash flow,-1739,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+fcf_fin_2022,Financing cash flow,-785,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+fcf_fin_2023,Financing cash flow,-3006,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+fcf_fin_2024,Financing cash flow,-5,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+fcf_fin_2025,Financing cash flow,-7,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+fcf_fin_2026,Financing cash flow,-7298,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+cash_end_2022,Cash and equivalents at year end,26631,JPY M,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+cash_end_2023,Cash and equivalents at year end,17248,JPY M,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+cash_end_2024,Cash and equivalents at year end,22158,JPY M,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+cash_end_2025,Cash and equivalents at year end,24975,JPY M,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+cash_end_2026,Cash and equivalents at year end,18394,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+dps_2022,Dividend per share,175,JPY,FY3/2022,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+dps_2023,Dividend per share,0,JPY,FY3/2023,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+dps_2024,Dividend per share,0,JPY,FY3/2024,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+dps_2025,Dividend per share,135,JPY,FY3/2025,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+dps_2026,Dividend per share,135,JPY,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,
+ocf_ex_div_2026,Operating cash flow before interest and dividends received,-5777,JPY M,FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/260512_1098_Consolidated_Financial_Results_for_the_Fiscal_Year_Ended_March_31_2026.pdf,2420 less 8197
+q_sales_q1_2025,"Net sales, quarter",3446,JPY M,Q1 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q2_2025,"Net sales, quarter",4389,JPY M,Q2 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q3_2025,"Net sales, quarter",2874,JPY M,Q3 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q4_2025,"Net sales, quarter",2466,JPY M,Q4 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q1_2026,"Net sales, quarter",1864,JPY M,Q1 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q2_2026,"Net sales, quarter",2599,JPY M,Q2 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q3_2026,"Net sales, quarter",2288,JPY M,Q3 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q4_2026,"Net sales, quarter",2663,JPY M,Q4 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q1_2027,"Net sales, quarter",2470,JPY M,Q1 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_sales_q2_2027,"Net sales, quarter",2979,JPY M,Q2 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q1_2025,"Operating profit, quarter",-962,JPY M,Q1 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q2_2025,"Operating profit, quarter",-3506,JPY M,Q2 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q3_2025,"Operating profit, quarter",-1852,JPY M,Q3 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q4_2025,"Operating profit, quarter",-1048,JPY M,Q4 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q1_2026,"Operating profit, quarter",-3067,JPY M,Q1 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q2_2026,"Operating profit, quarter",-975,JPY M,Q2 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q3_2026,"Operating profit, quarter",-1165,JPY M,Q3 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q4_2026,"Operating profit, quarter",236,JPY M,Q4 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q1_2027,"Operating profit, quarter",-882,JPY M,Q1 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_op_q2_2027,"Operating profit, quarter",-3127,JPY M,Q2 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q1_2025,"Ordinary profit, quarter",344,JPY M,Q1 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q2_2025,"Ordinary profit, quarter",-2660,JPY M,Q2 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q3_2025,"Ordinary profit, quarter",245,JPY M,Q3 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q4_2025,"Ordinary profit, quarter",449,JPY M,Q4 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q1_2026,"Ordinary profit, quarter",-2222,JPY M,Q1 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q2_2026,"Ordinary profit, quarter",1136,JPY M,Q2 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q3_2026,"Ordinary profit, quarter",2130,JPY M,Q3 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q4_2026,"Ordinary profit, quarter",2279,JPY M,Q4 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q1_2027,"Ordinary profit, quarter",421,JPY M,Q1 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_ord_q2_2027,"Ordinary profit, quarter",536,JPY M,Q2 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q1_2025,"Net profit, quarter",301,JPY M,Q1 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q2_2025,"Net profit, quarter",-2178,JPY M,Q2 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q3_2025,"Net profit, quarter",116,JPY M,Q3 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q4_2025,"Net profit, quarter",94,JPY M,Q4 FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q1_2026,"Net profit, quarter",-2232,JPY M,Q1 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q2_2026,"Net profit, quarter",1137,JPY M,Q2 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q3_2026,"Net profit, quarter",1782,JPY M,Q3 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q4_2026,"Net profit, quarter",1923,JPY M,Q4 FY3/2026,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q1_2027,"Net profit, quarter",322,JPY M,Q1 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+q_net_q2_2027,"Net profit, quarter",323,JPY M,Q2 FY3/2027,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,by subtraction from accounts.csv
+h1_sales,Net sales,5449,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_op,Operating profit,-4009,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_ord,Ordinary profit,957,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_net,Net profit,645,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_ocf,Operating cash flow,-449,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_divrec,Interest and dividends received,2776,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+h1_divpaid,Dividends paid,1297,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+ttm_sales,"Net sales, 12 months",10400,JPY M,12m to 2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+ttm_op,"Operating profit, 12 months",-4938,JPY M,12m to 2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+ttm_ord,"Ordinary profit, 12 months",5366,JPY M,12m to 2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+ttm_net,"Net profit, 12 months",4350,JPY M,12m to 2026-09-30,inference,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_nickel_sales_2026,nickel segment sales,8660,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_nickel_op_2026,nickel segment profit,-4824,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_nickel_sales_h1_27,nickel segment sales,4948,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_nickel_op_h1_27,nickel segment profit,-3802,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_gas_sales_2026,gas segment sales,784,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_gas_op_2026,gas segment profit,12,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_gas_sales_h1_27,gas segment sales,402,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_gas_op_h1_27,gas segment profit,-38,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_other_sales_2026,other segment sales,42,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_other_op_2026,other segment profit,-168,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+seg_other_sales_h1_27,other segment sales,137,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+seg_other_op_h1_27,other segment profit,-174,JPY M,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+g27_may_sales,"Forecast sales, year to March 2027",10484,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-05-12
+g27_may_op,"Forecast op, year to March 2027",-6006,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-05-12
+g27_may_ord,"Forecast ord, year to March 2027",704,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-05-12
+g27_may_net,"Forecast net, year to March 2027",158,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-05-12
+g27_aug_sales,"Forecast sales, year to March 2027",10618,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-08-06
+g27_aug_op,"Forecast op, year to March 2027",-6185,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-08-06
+g27_aug_ord,"Forecast ord, year to March 2027",698,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-08-06
+g27_aug_net,"Forecast net, year to March 2027",134,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-08-06
+g27_oct_sales,"Forecast sales, year to March 2027",11188,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-10-29
+g27_oct_op,"Forecast op, year to March 2027",-6035,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-10-29
+g27_oct_ord,"Forecast ord, year to March 2027",1831,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-10-29
+g27_oct_net,"Forecast net, year to March 2027",1321,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261029_1138_Notice_Concerning_Recording_of_Cost_of_Sales_Recording_of_Non-operating_Income_and_Revisions_to_Financial_Results_Forecast.pdf,announced 2026-10-29
+g27_eps,Forecast earnings per share,75.94,JPY,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+g27_dps,Forecast dividend per share,130,JPY,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261110_1143_Consolidated_Financial_Results_for_the_Six_Months_Ended_September_30_2026.pdf,
+g27_vol_sold,Ferronickel sales volume,3800,t,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_vol_made,Ferronickel output,3406,t,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_lme,LME nickel assumed,17196,USD/t,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_lme_h2,"LME nickel assumed, second half",16601,USD/t,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_fx,Yen per dollar assumed,158.7,JPY,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_capex,Capital spending,303,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g27_dep,Depreciation,306,JPY M,FY3/2027,guidance,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+lme_2026,LME nickel applied,15234,USD/t,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+fx_2026,Yen per dollar applied,150.87,JPY,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+lme_h1_27,LME nickel applied,17835,USD/t,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+fx_h1_27,Yen per dollar applied,159.51,JPY,H1 FY3/2027,reported,https://www.pacific-metals.co.jp/file/news/261113_1149_Financial_Results_Briefing_Session_for_the_Six_Months_Ended_September_30_2026_Main.pdf,
+g_first_2021_sales,First forecast sales,33307,JPY M,FY3/2021,guidance,https://www.pacific-metals.co.jp/file/news/20200807025946-1.pdf,compare with actual rows
+g_first_2021_op,First forecast op,-758,JPY M,FY3/2021,guidance,https://www.pacific-metals.co.jp/file/news/20200807025946-1.pdf,compare with actual rows
+g_first_2021_ord,First forecast ord,1201,JPY M,FY3/2021,guidance,https://www.pacific-metals.co.jp/file/news/20200807025946-1.pdf,compare with actual rows
+g_first_2021_net,First forecast net,1034,JPY M,FY3/2021,guidance,https://www.pacific-metals.co.jp/file/news/20200807025946-1.pdf,compare with actual rows
+g_first_2022_sales,First forecast sales,42988,JPY M,FY3/2022,guidance,https://www.pacific-metals.co.jp/file/news/20210511030130-1.pdf,compare with actual rows
+g_first_2022_op,First forecast op,-1157,JPY M,FY3/2022,guidance,https://www.pacific-metals.co.jp/file/news/20210511030130-1.pdf,compare with actual rows
+g_first_2022_ord,First forecast ord,1215,JPY M,FY3/2022,guidance,https://www.pacific-metals.co.jp/file/news/20210511030130-1.pdf,compare with actual rows
+g_first_2022_net,First forecast net,968,JPY M,FY3/2022,guidance,https://www.pacific-metals.co.jp/file/news/20210511030130-1.pdf,compare with actual rows
+g_first_2023_sales,First forecast sales,50210,JPY M,FY3/2023,guidance,https://www.pacific-metals.co.jp/file/news/20220510030123-1.pdf,compare with actual rows
+g_first_2023_op,First forecast op,925,JPY M,FY3/2023,guidance,https://www.pacific-metals.co.jp/file/news/20220510030123-1.pdf,compare with actual rows
+g_first_2023_ord,First forecast ord,3844,JPY M,FY3/2023,guidance,https://www.pacific-metals.co.jp/file/news/20220510030123-1.pdf,compare with actual rows
+g_first_2023_net,First forecast net,3513,JPY M,FY3/2023,guidance,https://www.pacific-metals.co.jp/file/news/20220510030123-1.pdf,compare with actual rows
+g_first_2024_sales,First forecast sales,20899,JPY M,FY3/2024,guidance,https://www.pacific-metals.co.jp/file/news/20230509030048-1.pdf,compare with actual rows
+g_first_2024_op,First forecast op,-7299,JPY M,FY3/2024,guidance,https://www.pacific-metals.co.jp/file/news/20230509030048-1.pdf,compare with actual rows
+g_first_2024_ord,First forecast ord,-4569,JPY M,FY3/2024,guidance,https://www.pacific-metals.co.jp/file/news/20230509030048-1.pdf,compare with actual rows
+g_first_2024_net,First forecast net,-4778,JPY M,FY3/2024,guidance,https://www.pacific-metals.co.jp/file/news/20230509030048-1.pdf,compare with actual rows
+g_first_2025_sales,First forecast sales,13994,JPY M,FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20240510030104-1.pdf,compare with actual rows
+g_first_2025_op,First forecast op,-6838,JPY M,FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20240510030104-1.pdf,compare with actual rows
+g_first_2025_ord,First forecast ord,-2903,JPY M,FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20240510030104-1.pdf,compare with actual rows
+g_first_2025_net,First forecast net,-3252,JPY M,FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20240510030104-1.pdf,compare with actual rows
+g_first_2026_sales,First forecast sales,9058,JPY M,FY3/2026,guidance,https://www.pacific-metals.co.jp/file/news/20250509030030-1.pdf,compare with actual rows
+g_first_2026_op,First forecast op,-6419,JPY M,FY3/2026,guidance,https://www.pacific-metals.co.jp/file/news/20250509030030-1.pdf,compare with actual rows
+g_first_2026_ord,First forecast ord,-1161,JPY M,FY3/2026,guidance,https://www.pacific-metals.co.jp/file/news/20250509030030-1.pdf,compare with actual rows
+g_first_2026_net,First forecast net,-1468,JPY M,FY3/2026,guidance,https://www.pacific-metals.co.jp/file/news/20250509030030-1.pdf,compare with actual rows
+plan_sales_2026,Plan sales,9100,JPY M,FY3/2026,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2027,Plan sales,9600,JPY M,FY3/2027,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2028,Plan sales,21500,JPY M,FY3/2028,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2029,Plan sales,21800,JPY M,FY3/2029,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2030,Plan sales,26700,JPY M,FY3/2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2031,Plan sales,27100,JPY M,FY3/2031,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_sales_2032,Plan sales,27400,JPY M,FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2026,Plan operating profit,-6400,JPY M,FY3/2026,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2027,Plan operating profit,-1200,JPY M,FY3/2027,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2028,Plan operating profit,0,JPY M,FY3/2028,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2029,Plan operating profit,300,JPY M,FY3/2029,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2030,Plan operating profit,2800,JPY M,FY3/2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2031,Plan operating profit,3000,JPY M,FY3/2031,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_op_2032,Plan operating profit,3200,JPY M,FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2026,Plan ordinary profit,-1200,JPY M,FY3/2026,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2027,Plan ordinary profit,3500,JPY M,FY3/2027,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2028,Plan ordinary profit,4700,JPY M,FY3/2028,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2029,Plan ordinary profit,5000,JPY M,FY3/2029,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2030,Plan ordinary profit,7500,JPY M,FY3/2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2031,Plan ordinary profit,7700,JPY M,FY3/2031,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_ord_2032,Plan ordinary profit,9400,JPY M,FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2026,Plan metals sales,9100,JPY M,FY3/2026,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2027,Plan metals sales,9600,JPY M,FY3/2027,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2028,Plan metals sales,17700,JPY M,FY3/2028,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2029,Plan metals sales,17700,JPY M,FY3/2029,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2030,Plan metals sales,22200,JPY M,FY3/2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2031,Plan metals sales,22200,JPY M,FY3/2031,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_sales_2032,Plan metals sales,22200,JPY M,FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2026,Plan metals operating profit,-6400,JPY M,FY3/2026,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2027,Plan metals operating profit,-1200,JPY M,FY3/2027,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2028,Plan metals operating profit,-300,JPY M,FY3/2028,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2029,Plan metals operating profit,-100,JPY M,FY3/2029,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2030,Plan metals operating profit,2400,JPY M,FY3/2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2031,Plan metals operating profit,2500,JPY M,FY3/2031,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_metal_op_2032,Plan metals operating profit,2700,JPY M,FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,"PAMCOvision 2031, April 2025"
+plan_cap_ocf,Seven-year operating cash flow,42000,JPY M,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_cap_plant,Seven-year upkeep and nodule plant spending,16000,JPY M,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_cap_be,Seven-year beryllium spending,7000,JPY M,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_cap_div,Seven-year dividends,19000,JPY M,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_doe,Dividend on equity policy,4,%,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_roe_t,Return on equity goal,8,%,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+plan_pb_t,Price-to-book goal,1,x,FY3/2026-FY3/2032,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+p24_plan_sales,"PAMCO-2024 plan sales, 3 years",171969,JPY M,FY3/2023-FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,
+p24_act_sales,"Actual sales, 3 years",63549,JPY M,FY3/2023-FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,from accounts.csv
+p24_plan_op,"PAMCO-2024 plan operating profit, 3 years",2959,JPY M,FY3/2023-FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,
+p24_act_op,"Actual operating profit, 3 years",-29071,JPY M,FY3/2023-FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,from accounts.csv
+p24_plan_ord,"PAMCO-2024 plan ordinary profit, 3 years",11215,JPY M,FY3/2023-FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,
+p24_act_ord,"Actual ordinary profit, 3 years",-8703,JPY M,FY3/2023-FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,from accounts.csv
+p24_plan_net,"PAMCO-2024 plan net profit, 3 years",9986,JPY M,FY3/2023-FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,
+p24_act_net,"Actual net profit, 3 years",-7768,JPY M,FY3/2023-FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,from accounts.csv
+p24_plan_inv,"PAMCO-2024 plan investment, 3 years",18442,JPY M,FY3/2023-FY3/2025,guidance,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,
+p24_act_inv,"Actual investment, 3 years",1949,JPY M,FY3/2023-FY3/2025,inference,https://www.pacific-metals.co.jp/file/news/20220510030258-1.pdf,from accounts.csv
+stake_rt,Stake in Rio Tuba,36.0,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_tg,Stake in Taganito,33.5,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_sowa,Stake in Pacific Sowa,45.2,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_amita,Stake in Amita Holdings,32.2,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_kosan,Stake in Taiheiyo Kosan,74.0,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_gas,Stake in Pacific Gas Center,50.0,%,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+stake_coralbay,Stake in Coral Bay,0,%,2026-03-31,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,not listed in any PAMCO filing
+na_rt,"Rio Tuba net assets, 100%",13829,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+na_tg,"Taganito net assets, 100%",20584,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+na_sowa,"Pacific Sowa net assets, 100%",16415,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+np_rt,"Rio Tuba net profit, 100%",6498,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+np_tg,"Taganito net profit, 100%",13066,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+sl_rt,"Rio Tuba sales, 100%",20745,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+sl_tg,"Taganito sales, 100%",33660,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+eqm_book,Affiliates at equity-method book value,20738,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+amita_mv,Amita stake market value,2823,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+amita_bk,Amita stake book value,951,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nac_bk,"Nickel Asia shares, book",1625,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+miresso,"MiRESSO stake, book",1521,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+hach_book,Hachinohe site book value,6174,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+hach_land,Hachinohe land book value,3622,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+hach_mach,Hachinohe machinery book value,865,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+contract_prov,Provision for losses on contracts,1273,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+dta_loss,"Tax value of losses carried forward, fully reserved",13692,JPY M,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nac_sh,Nickel Asia shares held,146075188,shares,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nac_mv,Nickel Asia shares at market,1273,JPY M,2026-12-24,inference,https://stockanalysis.com/quote/pse/NIKL/statistics/,3.45 PHP x 2.5264
+tax_rate,Statutory tax rate,31.36,%,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_gross,"Tax losses, gross",43660,JPY M,2026-03-31,inference,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,13692 / 31.36%
+nol_exp_1,"Tax value of losses expiring, year 1",2644,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_exp_2,"Tax value of losses expiring, year 2",0,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_exp_3,"Tax value of losses expiring, year 3",602,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_exp_4,"Tax value of losses expiring, year 4",576,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_exp_5,"Tax value of losses expiring, year 5",1471,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nol_exp_later,"Tax value of losses expiring, year later",8397,JPY M,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+nac_rt_rev_2025,"Rio Tuba revenue, 100%",7770,PHP M,2025,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_rt_rev_2024,"Rio Tuba revenue, 100%",4888,PHP M,2024,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_rt_ni_2025,"Rio Tuba net income, 100%",2434,PHP M,2025,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_rt_ni_2024,"Rio Tuba net income, 100%",1605,PHP M,2024,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_rt_eq_2025,"Rio Tuba equity, 100%",5180,PHP M,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_rev_2025,"Taganito revenue, 100%",12607,PHP M,2025,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_rev_2024,"Taganito revenue, 100%",9334,PHP M,2024,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_ni_2025,"Taganito net income, 100%",4894,PHP M,2025,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_ni_2024,"Taganito net income, 100%",2557,PHP M,2024,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_eq_2025,"Taganito equity, 100%",7709,PHP M,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nac_tg_ni_9m26,"Taganito net income, 100%",5817,PHP M,9M 2026,inference,https://nickelasia.com/assets/documents/Nickel-Asia-Corporation-and-Subsidiaries_CFS0926-NIKL-17Q.pdf,parent share 3781 / 65%
+nac_rt_ni_9m26,"Rio Tuba net income, 100%",2329,PHP M,9M 2026,inference,https://nickelasia.com/assets/documents/Nickel-Asia-Corporation-and-Subsidiaries_CFS0926-NIKL-17Q.pdf,parent share 1398 / 60%
+pamco_ni_2025,PAMCO share of two mines profit,2516,PHP M,2025,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+pamco_ni_9m26,PAMCO share of two mines profit,2787,PHP M,9M 2026,inference,https://nickelasia.com/assets/documents/Nickel-Asia-Corporation-and-Subsidiaries_CFS0926-NIKL-17Q.pdf,
+pamco_div_2025,PAMCO share of mine dividends declared,2407.5,PHP M,2025,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_tg_sap,Taganito saprolite reserves,76.3,M wmt,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_tg_sapg,Taganito saprolite nickel grade,1.44,%,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_tg_lim,Taganito limonite reserves,47.2,M wmt,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_tg_limg,Taganito limonite nickel grade,1.02,%,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_rt_sap,Rio Tuba saprolite reserves,37.0,M wmt,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_rt_sapg,Rio Tuba saprolite nickel grade,1.48,%,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_rt_lim,Rio Tuba limonite reserves,26.0,M wmt,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+res_rt_limg,Rio Tuba limonite nickel grade,1.12,%,2025-12-31,reported,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+nikl_pe,Nickel Asia price/earnings,6.64,x,2026-12-24,reported,https://stockanalysis.com/quote/pse/NIKL/statistics/,secondary
+nikl_evebitda,Nickel Asia EV/EBITDA,2.58,x,2026-12-24,reported,https://stockanalysis.com/quote/pse/NIKL/statistics/,secondary
+nikl_pb,Nickel Asia price/book,1.11,x,2026-12-24,reported,https://stockanalysis.com/quote/pse/NIKL/statistics/,secondary
+nikl_px,Nickel Asia share price,3.45,PHP,2026-12-24,reported,https://stockanalysis.com/quote/pse/NIKL/statistics/,secondary
+stake_val_3x,Two mine stakes at 3x 2025 profit,19.1,JPY B,2026-12-24,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+stake_val_4x,Two mine stakes at 4x 2025 profit,25.4,JPY B,2026-12-24,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+stake_val_5x,Two mine stakes at 5x 2025 profit,31.8,JPY B,2026-12-24,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+stake_val_6.64x,Two mine stakes at 6.64x 2025 profit,42.2,JPY B,2026-12-24,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+stake_val_pb,Two mine stakes at Nickel Asia price/book 1.11x,12.5,JPY B,2026-12-24,inference,https://nickelasia.com/assets/documents/NAC-17-A-Annual-Report-2025.pdf,
+ore_px,Nickel Asia average ore price,29.78,USD/wmt,9M 2026,reported,https://tribune.net.ph/2026/11/13/nickel-asia-profit-rises-19-to-p616b-despite-impairment,secondary
+cust_ns,Share of sales: Nippon Steel,74.0,%,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+cust_jsw,Share of sales: Japan Steel Works M&E,11.1,%,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+cust_wl,Share of sales: Walsin Lihwa,3.7,%,FY3/2026,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
+hold_smds,Holding: Sumitomo Mitsui DS Asset Management,6.11,%,2026-01-30,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+hold_nk,Holding: Nihon Kisetsu and its president,6.05,%,2026-12-10,reported,https://maonline.jp/kabuhoyu/sh-s100znqs,secondary
+hold_eff,Holding: Effissimo Capital,2.12,%,2025-12-15,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+hold_city_peak,"Holding: City Index Eleventh and related, peak",10.16,%,2024-11-11,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+hold_city_end,Holding: City Index Eleventh and related,0,%,2025-06-16,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+hold_nsc_start,Holding: Nippon Steel group,10.47,%,before 2025-03-11,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+hold_nsc_end,Holding: Nippon Steel group,0,%,2025-04-25,reported,https://maonline.jp/db/companies/5541/kabuhoyu,secondary
+bb_sh,Shares bought back,2120200,shares,2025-06-16,reported,https://www.pacific-metals.co.jp/file/news/20250616103116-1.pdf,
+bb_px,Buy-back price,1718,JPY,2025-06-16,reported,https://www.pacific-metals.co.jp/file/news/20250616103116-1.pdf,
+bb_amt,Buy-back cost,3642.5,JPY M,2025-06-16,reported,https://www.pacific-metals.co.jp/file/news/20250616103116-1.pdf,
+rs_2025,Restricted shares granted,7795,shares,2025-07,reported,https://www.pacific-metals.co.jp/file/news/20250625033845-1.pdf,at 1619 yen
+rs_2026,Restricted shares granted,7795,shares,2026-07,reported,https://www.pacific-metals.co.jp/file/news/260624_1119_20260624_Notice_Concerning_Disposal_of_Treasury_Shares_as_Restricted_Stock_Compensation.pdf,at 2215 yen
+vote_2023,President approval at yearly meeting,86.59,%,2023-06,reported,https://www.pacific-metals.co.jp/file/news/20230627040112-1.pdf,
+vote_2024,President approval at yearly meeting,78.49,%,2024-06,reported,https://www.pacific-metals.co.jp/file/news/20240621040405-1.pdf,
+vote_2025,President approval at yearly meeting,77.95,%,2025-06,reported,https://www.pacific-metals.co.jp/file/news/20250625033436-1.pdf,
+vote_2026,President approval at yearly meeting,56.81,%,2026-06,reported,https://www.pacific-metals.co.jp/file/news/260624_1115_%E8%87%A8%E6%99%82%E5%A0%B1%E5%91%8A%E6%9B%B8_20260624.pdf,
+nod_vol,Nodules planned per year on one line,1.3,M wmt,2030,guidance,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,
+nod_fee_jp,Processing cost in Japan told by TMC CEO,170,USD/wmt,2026-12-21,guidance,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,"early years, small scale"
+nod_ship,Collect and ship to Japan,150,USD/wmt,2026-12-21,guidance,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,
+nod_fee_pfs,Toll fee implied for first alloy tonnes,130,USD/wmt,2027-2028,inference,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,26.1M/0.2M; 130.3M/1.0M
+nod_fee_indo,Indonesia toll fee,79.95,USD/wmt,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,incl 6.57 toll profit
+nod_fee_lom,"Average processing cost, life of mine",83,USD/wmt,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_fee_plan,Metals sales per tonne implied by PAMCO plan,17077,JPY/wmt,FY3/2030,inference,https://www2.jpx.co.jp/disc/55410/140120250424523242.pdf,22.2B / 1.3M; ceiling
+nod_margin,"Placeholder profit on cost, not agreed",15,%,2023-11,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,not binding
+nod_capback,Capital recovery period in fee,5,years,2023-11,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_ni,"Alloy nickel grade, low end",15,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,to 16
+nod_cu,Alloy copper grade,12.5,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_co,Alloy cobalt grade,1.5,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_pay_ni,Nickel payable in alloy,65,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_pay_cu,Copper payable in alloy,60,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_pay_co,Cobalt payable in alloy,45,%,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_test1,"Nodules tested, first sample",22,t,2023-03,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_test2,"Nodules tested, second sample",2000,wmt,2024-04 to 2025-04,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,about 500 t calcine reported
+nod_testfurn,Test furnace size,4000,kVA,2025,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_furn8,Planned furnace size (No. 8),80000,kVA,2025,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_furn7,Furnace No. 7,70000,kVA,2025,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_furn6,Furnace No. 6,60000,kVA,2025,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+nod_op_low,"Operating profit at 1.0M wmt, 170 USD, 10% on cost",2.5,JPY B,per year,inference,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,before tax
+nod_op_high,"Operating profit at 1.0M wmt, 170 USD, 15% on cost",3.6,JPY B,per year,inference,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,before tax
+nod_sales1,"Sales at 1.0M wmt, 170 USD",27.5,JPY B,per year,inference,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,
+nod_sales13,"Sales at 1.3M wmt, 170 USD",35.8,JPY B,per year,inference,https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/tm2632447d1_ex99-1.htm,
+tmc_cash,TMC cash,79.3,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1798562/000162828026073463/tmc-20260930.htm,
+tmc_liq,TMC cash plus credit lines,123,USD M,2026-09-30,reported,https://investors.metals.co/static-files/5e5c3178-b36b-4421-83aa-77638020a9b1,
+tmc_loss,"TMC net loss, Q3",28.4,USD M,Q3 2026,reported,https://investors.metals.co/static-files/5e5c3178-b36b-4421-83aa-77638020a9b1,
+tmc_burn,"TMC cash used in operations, Q3",19.4,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1798562/000162828026073463/tmc-20260930.htm,
+tmc_sh,TMC shares,441.3,M,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1798562/000162828026073463/tmc-20260930.htm,
+tmc_capex,"Upfront capital, shared with Allseas",300,USD M,2026-11-12,guidance,https://investors.metals.co/static-files/7ca2d1fe-d6a3-4f24-82e0-e62f693a17b0,
+tmc_y1,First-year tonnes,1.0,M wmt,year 1,guidance,https://investors.metals.co/static-files/7ca2d1fe-d6a3-4f24-82e0-e62f693a17b0,
+tmc_y3,Third-year tonnes,3.0,M wmt,year 3,guidance,https://investors.metals.co/static-files/7ca2d1fe-d6a3-4f24-82e0-e62f693a17b0,
+meti_req,Trade ministry request for seabed minerals,13.2,JPY B,FY3/2028,guidance,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai86/86shiryou_4-4.pdf,
+meti_prev,Trade ministry budget for seabed minerals,9.5,JPY B,FY3/2027,reported,https://www.cas.go.jp/jp/seisakukaigi/kaiyou/sanyo/dai86/86shiryou_4-4.pdf,
+isa_pause,Countries backing a pause or ban,46,countries,2026-07,reported,https://enb.iisd.org/sites/default/files/2026-08/enb25263e.pdf,
+wb_ni_2024,"Nickel, World Bank",16814,USD/t,2024,reported,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_cu_2024,"Copper, World Bank",9142,USD/t,2024,reported,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_ni_2025,"Nickel, World Bank",15162,USD/t,2025,reported,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_cu_2025,"Copper, World Bank",9947,USD/t,2025,reported,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_ni_2026,"Nickel, World Bank",17200,USD/t,2026,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_cu_2026,"Copper, World Bank",13200,USD/t,2026,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_ni_2027,"Nickel, World Bank",17250,USD/t,2027,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_cu_2027,"Copper, World Bank",13000,USD/t,2027,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_ni_2028,"Nickel, World Bank",17500,USD/t,2028,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+wb_cu_2028,"Copper, World Bank",12500,USD/t,2028,consensus,https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf,
+ni_q1_2026,Nickel average,17339,USD/t,Q1 2026,reported,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf,
+ni_q2_2026,Nickel average,18119,USD/t,Q2 2026,reported,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf,
+ni_q3_2026,Nickel average,16575,USD/t,Q3 2026,reported,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf,
+ni_oct_2026,Nickel average,15436,USD/t,Oct 2026,reported,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf,
+ni_nov_2026,Nickel average,15646,USD/t,Nov 2026,reported,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf,
+ni_spot,Nickel spot,14880,USD/t,2026-12-24,reported,https://tradingeconomics.com/commodity/nickel,secondary
+co_spot,Cobalt spot,49585,USD/t,2026-12-23,reported,https://tradingeconomics.com/commodity/cobalt,secondary
+mn_spot,Manganese ore 32% Tianjin,30.85,CNY/mtu,2026-12-24,reported,https://tradingeconomics.com/commodity/manganese,secondary
+insg_2026,Nickel surplus,19000,t,2026,consensus,https://www.kitco.com/news/off-the-wire/2026-10-13/global-nickel-market-set-surplus-year-and-next-insg-says,
+insg_2027,Nickel surplus,70000,t,2027,consensus,https://www.kitco.com/news/off-the-wire/2026-10-13/global-nickel-market-set-surplus-year-and-next-insg-says,
+pfs_ni,Nickel price used in TMC study,20295,USD/t,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+pfs_cu,Copper price used in TMC study,11440,USD/t,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+pfs_co,Cobalt price used in TMC study,56117,USD/t,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+pfs_mn,Manganese price used in TMC study,5.45,USD/dmtu,2025-07,reported,https://metals.co/wp-content/uploads/2025/08/0225054-TRS-PFS-for-NORI-Area-D_31-July-2025_FOR-FILING.pdf,
+comp_5563_opm,Shinnihon Denko operating margin,11.9,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5563/statistics/,secondary; trailing 12 months
+comp_5563_pb,Shinnihon Denko price/book,0.76,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5563/statistics/,secondary; trailing 12 months
+comp_5713_opm,Sumitomo Metal Mining operating margin,11.42,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5713/statistics/,secondary; trailing 12 months
+comp_5713_ebm,Sumitomo Metal Mining EBITDA margin,14.6,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5713/statistics/,secondary; trailing 12 months
+comp_5713_evx,Sumitomo Metal Mining EV/EBITDA,6.69,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5713/statistics/,secondary; trailing 12 months
+comp_5713_pb,Sumitomo Metal Mining price/book,0.77,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5713/statistics/,secondary; trailing 12 months
+comp_5714_opm,Dowa operating margin,7.09,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5714/statistics/,secondary; trailing 12 months
+comp_5714_ebm,Dowa EBITDA margin,10.48,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5714/statistics/,secondary; trailing 12 months
+comp_5714_evx,Dowa EV/EBITDA,4.46,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5714/statistics/,secondary; trailing 12 months
+comp_5714_pb,Dowa price/book,0.96,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5714/statistics/,secondary; trailing 12 months
+comp_5706_opm,Mitsui Kinzoku operating margin,18.02,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5706/statistics/,secondary; trailing 12 months
+comp_5706_ebm,Mitsui Kinzoku EBITDA margin,21.48,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5706/statistics/,secondary; trailing 12 months
+comp_5706_evx,Mitsui Kinzoku EV/EBITDA,4.18,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5706/statistics/,secondary; trailing 12 months
+comp_5706_pb,Mitsui Kinzoku price/book,1.62,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5706/statistics/,secondary; trailing 12 months
+comp_5480_opm,Nippon Yakin operating margin,9.23,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5480/statistics/,secondary; trailing 12 months
+comp_5480_ebm,Nippon Yakin EBITDA margin,13.35,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5480/statistics/,secondary; trailing 12 months
+comp_5480_evx,Nippon Yakin EV/EBITDA,6.9,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5480/statistics/,secondary; trailing 12 months
+comp_5480_pb,Nippon Yakin price/book,0.72,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5480/statistics/,secondary; trailing 12 months
+comp_5857_opm,ARE operating margin,6.95,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5857/statistics/,secondary; trailing 12 months
+comp_5857_ebm,ARE EBITDA margin,7.43,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5857/statistics/,secondary; trailing 12 months
+comp_5857_evx,ARE EV/EBITDA,10.51,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5857/statistics/,secondary; trailing 12 months
+comp_5857_pb,ARE price/book,1.6,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/5857/statistics/,secondary; trailing 12 months
+comp_010130_opm,Korea Zinc operating margin,8.16,%,2026-12-24,reported,https://stockanalysis.com/quote/krx/010130/statistics/,secondary; trailing 12 months
+comp_010130_ebm,Korea Zinc EBITDA margin,10.01,%,2026-12-24,reported,https://stockanalysis.com/quote/krx/010130/statistics/,secondary; trailing 12 months
+comp_010130_evx,Korea Zinc EV/EBITDA,11.44,x,2026-12-24,reported,https://stockanalysis.com/quote/krx/010130/statistics/,secondary; trailing 12 months
+comp_010130_pb,Korea Zinc price/book,1.88,x,2026-12-24,reported,https://stockanalysis.com/quote/krx/010130/statistics/,secondary; trailing 12 months
+comp_nda_opm,Aurubis operating margin,5.73,%,2026-12-24,reported,https://stockanalysis.com/quote/etr/NDA/statistics/,secondary; trailing 12 months
+comp_nda_ebm,Aurubis EBITDA margin,6.8,%,2026-12-24,reported,https://stockanalysis.com/quote/etr/NDA/statistics/,secondary; trailing 12 months
+comp_nda_evx,Aurubis EV/EBITDA,3.12,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/NDA/statistics/,secondary; trailing 12 months
+comp_nda_pb,Aurubis price/book,0.87,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/NDA/statistics/,secondary; trailing 12 months
+comp_bol_opm,Boliden operating margin,16.99,%,2026-12-24,reported,https://stockanalysis.com/quote/sto/BOL/statistics/,secondary; trailing 12 months
+comp_bol_ebm,Boliden EBITDA margin,25.64,%,2026-12-24,reported,https://stockanalysis.com/quote/sto/BOL/statistics/,secondary; trailing 12 months
+comp_bol_evx,Boliden EV/EBITDA,5.03,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/BOL/statistics/,secondary; trailing 12 months
+comp_bol_pb,Boliden price/book,1.49,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/BOL/statistics/,secondary; trailing 12 months
+comp_era_opm,Eramet operating margin,-2.86,%,2026-12-24,reported,https://stockanalysis.com/quote/epa/ERA/statistics/,secondary; trailing 12 months
+comp_era_ebm,Eramet EBITDA margin,6.35,%,2026-12-24,reported,https://stockanalysis.com/quote/epa/ERA/statistics/,secondary; trailing 12 months
+comp_era_evx,Eramet EV/EBITDA,18.52,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/ERA/statistics/,secondary; trailing 12 months
+comp_era_pb,Eramet price/book,2.52,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/ERA/statistics/,secondary; trailing 12 months
+comp_inco_opm,Vale Indonesia operating margin,15.05,%,2026-12-24,reported,https://stockanalysis.com/quote/idx/INCO/statistics/,secondary; trailing 12 months
+comp_inco_ebm,Vale Indonesia EBITDA margin,27.15,%,2026-12-24,reported,https://stockanalysis.com/quote/idx/INCO/statistics/,secondary; trailing 12 months
+comp_inco_evx,Vale Indonesia EV/EBITDA,6.26,x,2026-12-24,reported,https://stockanalysis.com/quote/idx/INCO/statistics/,secondary; trailing 12 months
+comp_inco_pb,Vale Indonesia price/book,0.73,x,2026-12-24,reported,https://stockanalysis.com/quote/idx/INCO/statistics/,secondary; trailing 12 months
+comp_nckl_opm,Trimegah operating margin,22.62,%,2026-12-24,reported,https://stockanalysis.com/quote/idx/NCKL/statistics/,secondary; trailing 12 months
+comp_nckl_ebm,Trimegah EBITDA margin,28.48,%,2026-12-24,reported,https://stockanalysis.com/quote/idx/NCKL/statistics/,secondary; trailing 12 months
+comp_nckl_evx,Trimegah EV/EBITDA,3.48,x,2026-12-24,reported,https://stockanalysis.com/quote/idx/NCKL/statistics/,secondary; trailing 12 months
+comp_nckl_pb,Trimegah price/book,0.88,x,2026-12-24,reported,https://stockanalysis.com/quote/idx/NCKL/statistics/,secondary; trailing 12 months
+comp_2195_opm,Amita operating margin,8.84,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/2195/statistics/,secondary; trailing 12 months
+comp_2195_ebm,Amita EBITDA margin,13.15,%,2026-12-24,reported,https://stockanalysis.com/quote/tyo/2195/statistics/,secondary; trailing 12 months
+comp_2195_evx,Amita EV/EBITDA,7.83,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/2195/statistics/,secondary; trailing 12 months
+comp_2195_pb,Amita price/book,1.71,x,2026-12-24,reported,https://stockanalysis.com/quote/tyo/2195/statistics/,secondary; trailing 12 months
+mine_problem,Mining projects with problems (80 reviewed),83,%,study,reported,https://www.mckinsey.com/industries/metals-and-mining/our-insights/the-capex-crystal-ball-beating-the-odds-in-mining-project-delivery,secondary; search summary only
+mine_overrun,"Capital cost overrun, more than",40,%,study,reported,https://www.mckinsey.com/industries/metals-and-mining/our-insights/the-capex-crystal-ball-beating-the-odds-in-mining-project-delivery,secondary; search summary only
+lot,Trading lot,100,shares,2026-03-31,reported,https://www.pacific-metals.co.jp/file/news/260619_1113_20260619_%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf,
