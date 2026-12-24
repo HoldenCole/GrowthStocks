@@ -18,6 +18,7 @@ Start with `summary.md`, then open any `companies/TICKER/writeup.docx`.
 
 `dashboard/index.html` is the front page of the project: ranking, signals, chart readings and a full page per stock. It opens from disk too, but needs the other files in the folder beside it.
 
+- **Live page:** the private Claude artifact "Frontier stocks" (slug `2904d5c8-f93c-4b96-a0a5-41ba140fb4dd`). A scheduled task refreshes it on weekdays at 17:41 New York time. The live page's `history.csv` is the master copy of the signal history: copy it to `dashboard/history.csv` before updating by hand.
 - **Update it:** `python3 shared/scripts/update.py` (prices, filings, ranks, signals), then `node shared/tests/dashboard.js`.
 - **Add a company:** put it in `shared/scripts/universe.py`, give it a theme in `shared/dashboard_rules.json`, and finish its folder. It joins at the next update. Without `review.md` it shows as a draft and never gives a buy signal.
 - **Remove a company:** it leaves by itself when it breaks a rule in `shared/dashboard_rules.json`. To drop one by hand, add it under `manual` with a reason. No files are deleted.
