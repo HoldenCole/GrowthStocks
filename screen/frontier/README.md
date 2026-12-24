@@ -41,9 +41,9 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 | [Primoco UAV](../ideas/PRIUA.md) (PRIUA, Prague) | Certified patrol drones | CZK 558 | 49% | 15% | Model done, review in progress |
 | ONWARD Medical (ONWD, Brussels) | Spinal implants after paralysis | €2.00 | 49% | 8% | Model in progress |
 | [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Maybe: trial report due mid-2028. Interesting near ¥200 |
-| [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | see page | 33% | 10% | Maybe: 12 patients, no control group, no sales before about 2032 |
+| [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | ₩20,350 | 33% | 10% | Maybe: 12 patients, no control group, no sales before about 2032 |
 | [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Held: priced near its cash, but not a frontier company |
-| [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | see page | 41%, counting its stakes | 12% | Maybe: no signed contract, no mining permit |
+| [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | ¥2,183 | 41%, counting its stakes | 12% | Maybe: no signed contract, no mining permit |
 | AC Immune (ACIU, Nasdaq) | Vaccine against Parkinson's | $1.73 | 20% | 5% | Watch: early stage |
 | ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
 | [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Maybe: after the dry-eye result, early 2027 |
