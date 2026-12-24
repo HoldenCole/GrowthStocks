@@ -1,0 +1,172 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,191.2,SEK,2026-12-23,reported,https://stockanalysis.com/quote/sto/XVIVO/history/,secondary
+px_52w_high,52-week high (intraday),314.8,SEK,2026-08-11,reported,https://stockanalysis.com/quote/sto/XVIVO/history/,day of the European heart approval; secondary
+px_52w_low,52-week low (intraday),171.8,SEK,2026-03-03,reported,https://stockanalysis.com/quote/sto/XVIVO/history/,secondary
+px_ath,Highest price since Dec 2021 (intraday),547,SEK,2024-07-19,reported,https://stockanalysis.com/quote/sto/XVIVO/history/,secondary
+adv_20d,"Average daily volume, 20 days",112705,shares,2026-12-23,inference,https://stockanalysis.com/quote/sto/XVIVO/history/,computed from px_XVIVO.json; about SEK 22.7M a day
+adv_252d_sek,"Average daily value traded, 252 days",23000000,SEK,2026-12-23,inference,https://stockanalysis.com/quote/sto/XVIVO/history/,median day SEK 16.1M
+usdsek,US dollar,10.51086,SEK per USD,2026-12-23,reported,https://api.riksbank.se/swea/v1/Observations/SEKUSDPMI/2026-12-23,Riksbank mid rate
+eursek,Euro,11.2235,SEK per EUR,2026-12-23,reported,https://api.riksbank.se/swea/v1/Observations/SEKEURPMI/2026-12-23,Riksbank mid rate
+usdsek_q425,"US dollar, average Q4 2025",9.422,SEK per USD,Q4 2025,inference,https://api.riksbank.se/swea/v1/Observations/SEKUSDPMI/2025-10-01/2025-12-31,average of daily rates
+usdsek_q426,"US dollar, average Q4 2026 to 23 Dec",10.123,SEK per USD,Q4 2026,inference,https://api.riksbank.se/swea/v1/Observations/SEKUSDPMI/2026-10-01/2026-12-23,"7.4% stronger than a year earlier, so Q4 has a currency tailwind"
+shares_out,Shares outstanding,31499470,shares,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,one class; unchanged since Sept 2023
+shares_diluted,"Average diluted shares, Q3 2026",31504109,shares,Q3 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p19
+rights_out,Performance share rights outstanding,241500,rights,2025-12-31,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,"p91; 60,000 vest 2026, 74,500 May 2027, 64,500 May 2028, 42,500 Aug 2028"
+ltip_2026_max,Maximum new rights in 2026 plan incl. hedge for social charges,157704,rights,2026-04-27,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p14
+mcap,Market value,6022700000,SEK,2026-12-23,inference,https://stockanalysis.com/quote/sto/XVIVO/history/,"31,499,470 x 191.20"
+cash,Cash,313240000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20
+debt_incl_leases,Interest-bearing liabilities incl. leases,120610000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,108.765M long + 11.845M short; p20
+net_cash,Net cash after leases,192630000,SEK,2026-09-30,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,cash less interest-bearing liabilities
+ev,Enterprise value,5830000000,SEK,2026-12-23,inference,https://stockanalysis.com/quote/sto/XVIVO/statistics/,market value less net cash
+rcf_total,Revolving credit facility,20000000,EUR,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p24; to January 2028; about EUR 12M unused
+rcf_margin,Margin over EURIBOR,1.25,%,2025-12-31,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p92; commitment fee 0.44%
+equity,Shareholders equity,2265671000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20
+goodwill,Goodwill,646777000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20
+cap_dev,Capitalised development on balance sheet,919888000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20; 41% of equity
+tangible_equity,Equity less all intangibles,660308000,SEK,2026-09-30,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"2,265.7 - 646.8 - 919.9 - 38.7"
+inventories,Inventories,227915000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20
+receivables,Current receivables,187075000,SEK,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p20
+ltm_sales,"Net sales, last 12 months",958653000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,732.509 + 226.144
+ltm_gross_margin,"Gross margin, last 12 months",71.2,%,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,(518.225 + 164.077) / 958.653
+ltm_ebitda,"EBITDA, last 12 months",204110000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,148.020 + 56.090
+ltm_ebit,"Operating income, last 12 months",121721000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,84.901 + 36.820
+ltm_net_income,"Net income, last 12 months",128848000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,includes a tax credit in Q3 and currency gains
+ltm_cfo,"Operating cash flow, last 12 months",268774000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,181.846 + 86.928
+ltm_cfi,"Investing cash flow, last 12 months",-237788000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,-171.323 - 66.465
+ltm_fcf,"Free cash flow after all investment, last 12 months",30986000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,before lease payments of about 11M; data sites that show ~175M leave out capitalised development
+ltm_capdev,"Development spending put on the balance sheet, last 12 months",174800000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,131.7 + 43.1
+ltm_ebit_if_expensed,Operating income if all development were expensed,-28900000,SEK,LTM Q3 2026,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,121.7 - 174.8 + 24.2 amortisation
+ev_sales,"EV / sales, last 12 months",6.08,x,2026-12-23,inference,https://stockanalysis.com/quote/sto/XVIVO/statistics/,
+ev_ebitda,"EV / EBITDA, last 12 months",28.6,x,2026-12-23,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"30.5x on the data site, which treats leases differently"
+pe_ltm,"Price / earnings, last 12 months",46.7,x,2026-12-23,inference,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,
+sales_2021,Net sales,258386000,SEK,FY2021,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+gm_2021,Gross margin,72.9,%,FY2021,inference,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+ebit_2021,Operating income,-18498000,SEK,FY2021,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+ni_2021,Net income,8152000,SEK,FY2021,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+sales_2022,Net sales,415292000,SEK,FY2022,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+gm_2022,Gross margin,71.5,%,FY2022,inference,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+ebit_2022,Operating income,6409000,SEK,FY2022,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+ni_2022,Net income,18427000,SEK,FY2022,reported,https://storage.mfn.se/427924f4-5ffb-4024-abb7-1553aad30ab1/xvivo-perfusion-ab-publ-annual-report-2022.pdf,
+sales_2023,Net sales,597542000,SEK,FY2023,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+gm_2023,Gross margin,74.5,%,FY2023,inference,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+ebit_2023,Operating income,4187000,SEK,FY2023,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+ni_2023,Net income,91820000,SEK,FY2023,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+sales_2024,Net sales,822415000,SEK,FY2024,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+gm_2024,Gross margin,75.0,%,FY2024,inference,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+ebit_2024,Operating income,88353000,SEK,FY2024,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,
+ni_2024,Net income,172182000,SEK,FY2024,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,includes 67.4M release of deal payments that will not fall due
+sales_2025,Net sales,812165000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,
+gm_2025,Gross margin,73.8,%,FY2025,inference,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,
+ebit_2025,Operating income,88377000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,
+ni_2025,Net income,25163000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,includes 66.6M currency loss
+ebitda_2024,EBITDA,176069000,SEK,FY2024,reported,https://storage.mfn.se/7af74011-de58-49b0-89f7-96f717724d2b/xvivo-year-end-report-2024.pdf,
+ebitda_2025,EBITDA,158585000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,p18
+sales_9m26,Net sales,732509000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"p8; +25%, organic +30%"
+ebitda_9m26,EBITDA,148020000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p8; 20% margin
+ebit_9m26,Operating income,84901000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p8
+ni_9m26,Net income,97199000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p19
+sales_lung_24,"Sales, lung",489886000,SEK,FY2024,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_lung_25,"Sales, lung",472550000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_lung_9m26,"Sales, lung",430128000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"EVLP disposables +56%, PERFADEX +6% in 9M"
+sales_heart_24,"Sales, heart",65349000,SEK,FY2024,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_heart_25,"Sales, heart",36766000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_heart_9m26,"Sales, heart",64675000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,9M 2026 includes 12M US trial access
+sales_liver_24,"Sales, liver",126813000,SEK,FY2024,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_liver_25,"Sales, liver",160041000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_liver_9m26,"Sales, liver",128441000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"+11% in local currency, against +29% a year earlier"
+sales_kidney_24,"Sales, kidney",52607000,SEK,FY2024,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_kidney_25,"Sales, kidney",65281000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_kidney_9m26,"Sales, kidney",64688000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,+47% in local currency
+sales_services_25,"Sales, services",77527000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+sales_services_9m26,"Sales, services",44577000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,-21% in local currency
+gm_thoracic_9m26,"Gross margin, thoracic",82,%,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p8; 85% a year earlier
+gm_abdominal_9m26,"Gross margin, abdominal",57,%,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p8; 64% a year earlier
+gm_services_9m26,"Gross margin, services",4,%,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p8; 36% a year earlier
+organic_24,Organic growth,39,%,FY2024,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+organic_25,Organic growth,3,%,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,8% without heart trial income
+organic_9m26,Organic growth,30,%,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,28% without heart trial income
+evlp_growth_9m26,EVLP disposables growth,56,%,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p13
+evlp_growth_ex_top,EVLP disposables growth without the largest customer,92,%,9M 2026,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,CEO remark on call
+q3_oneoffs,Q3 2026 sales pulled in or caught up,18500000,SEK,Q3 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p13; 8.5M lease accounting catch-up + 10M stock build; report rounds to about 19M
+opo_day_one,Revenue booked on day one per new OPO machine placement,4000000,SEK,2026,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,CFO
+opo_active,US OPOs running the new lung model,3,count,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p5
+opo_pipeline,More OPOs in the pipeline,5,count,2026-10-22,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,"""five further or more"""
+top_customer_25,Sales to largest customer,132000000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p74; Thoracic; 16% of sales; call says 132.6M
+top_customer_24,Sales to largest customer,131000000,SEK,FY2024,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,p79
+top_customer_23,Sales to largest customer,73000000,SEK,FY2023,reported,https://storage.mfn.se/fbb9457b-ac6c-4455-968f-6c25667393de/xvivo-perfusion-ab-publ-annual-report-2024.pdf,p79
+top_customer_gp,Gross profit on largest customer at the Thoracic margin,112200000,SEK,FY2025,inference,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,132M x 85%; compare LTM operating income of 121.7M
+sb1_risk,Share of group sales SB1 sees at risk from new EVLP rivals,5,%,2026-11-16,consensus,https://www.placera.se/telegram/xvivo-perfusion-sb1-inleder-bevakning-av-xvivo-perfusion-med-salj-och-riktkurs-180-kronor-20261116,range 4% to 6%; one broker
+lungfx_approval,US approval of LungFX (largest customer own device),2026-06-22,date,2026-06-22,reported,https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/united-therapeutics-corporation-announces-fda-approval-of-the-lungfx-device-for-centralized-ex-vivo-lung-perfusion.pdf,customer expects to offer it in 2027
+lungfx_survival,LungFX trial 12-month survival,84.0,%,2026,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240033B.pdf,79 of 94; missed the statistical goal
+torex_approval,US approval of Traferox TorEx,2026-07-15,date,2026-07-15,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250025B.pdf,"own perfusate, competes with STEEN"
+us_sales_25,Sales in the USA,427877000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,53% of sales
+us_sales_9m26,Sales in the USA,379278000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,52% of sales
+emea_sales_9m26,"Sales in Europe, Middle East and Africa",291107000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,
+fx_sensitivity,Effect on operating income if the krona strengthens 5%,-13000000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p94
+capex_9m26,Capex on plant and equipment,30600000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p11; 78.1M a year earlier
+capdev_9m26,Development spending capitalised,131700000,SEK,9M 2026,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p11
+capdev_25,Development spending capitalised,152800000,SEK,FY2025,reported,https://storage.mfn.se/03b7a7e3-3474-4520-b527-8435cba222e5/xvivo-year-end-report-2025.pdf,
+heart_amort,Yearly amortisation of the European heart asset,39000000,SEK per year,from Aug 2026,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,10 years
+employees,Employees,207,count,2026-09-30,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p16
+personnel_cost_25,Personnel cost,278700000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p77
+ceo_pay_25,CEO pay,6008000,SEK,FY2025,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p78; 7.38M in 2024
+pma_submitted,US heart application sent,2026-08,date,2026-08,reported,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,p7
+pma_receipt,FDA receipt announced,2026-09-28,date,2026-09-28,reported,https://mfn.se/a/xvivo-perfusion/xvivo-announces-fda-receipt-of-pma-application-for-the-xvivo-heart-assist-transport-system,"receipt, not a filing decision"
+pma_median_days,"Median FDA days from receipt to approval, 7 organ devices",512,days,2016-2026,inference,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P180014,"351, 373, 455, 512, 630, 693, 982; see raw/fda_pma_review_times.csv"
+us_heart_target,Company target for US heart launch,late 2027,date,2026-10-22,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,"report p7 says ""during 2027""; earlier ""early 2027"""
+us_heart_basecase,US heart approval at median review time,2028-01-25,date,2026-12-24,inference,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P180014,512 days from 31 Aug 2026; needs under ~485 days to make 2027
+ce_heart,European approval of heart system,2026-08-11,date,2026-08-11,reported,https://mfn.se/a/xvivo-perfusion/xvivo-receives-ce-certificates-for-its-groundbreaking-heart-preservation-technology-transforming-access-to-life-saving-transplants-across-europe,
+eu_heart_centres,Target centres in 4 reimbursed European markets,33,count,2026-10-22,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,plus 8 active; almost 40% of European heart centres
+cap_price,US trial cost recovery per heart,32000,USD per case,2024-10,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/115945-q3-2024,not a list price
+cap_patients,US continued access places approved,120,patients,2026-08-03,reported,https://mfn.se/a/xvivo-perfusion/xvivo-granted-additional-patient-enrollment-in-the-us-preserve-cap-study-for-xvivo-heart-assist-transport,60 + 60
+preserve_n,PRESERVE patients,141,patients,2026-04-22,reported,https://mfn.se/a/xvivo-perfusion/preliminary-one-year-follow-up-data-from-the-us-preserve-trial-for-xvivos-heart-technology-presented-at-ishlt-in-toronto,"one arm, no control group"
+preserve_1y,PRESERVE 1-year survival,91.4,%,2026-04-22,reported,https://mfn.se/a/xvivo-perfusion/preliminary-one-year-follow-up-data-from-the-us-preserve-trial-for-xvivos-heart-technology-presented-at-ishlt-in-toronto,
+preserve_pgd,PRESERVE severe graft failure,7.9,%,2026-04-22,reported,https://mfn.se/a/xvivo-perfusion/preliminary-one-year-follow-up-data-from-the-us-preserve-trial-for-xvivos-heart-technology-presented-at-ishlt-in-toronto,
+eu_trial_p,"European heart trial main result, p value",0.059,p,2024-08,reported,https://doi.org/10.1016/S0140-6736(24)01078-X,19% v 30% events; just missed significance
+eu_trial_1y,"European trial 1-year survival, XVIVO arm",92,%,2026-04,reported,https://doi.org/10.1093/eurheartj/ehag264,86% on ice
+sherpa_pgd,Severe graft failure with a cold box (SherpaPak registry),6.8,%,2026,reported,https://doi.org/10.1016/j.healun.2025.10.002,10.8% on ice; registry linked to the maker; not comparable patients
+us_kidney_24,US kidney transplants,28492,count,2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,registry
+us_liver_24,US liver transplants,11458,count,2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_heart_24,US heart transplants,4636,count,2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_lung_24,US lung transplants,3404,count,2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_total_25,US transplants,49064,count,2025,reported,https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/,
+us_donors_25,US deceased donors,16550,count,2025,reported,https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/,"-2.5%, first fall in over ten years"
+us_heart_ceiling,US heart market if every heart used XVIVO at the trial price,148400000,USD per year,2024 volumes,inference,https://srtr.hrsa.gov/adr/2024/Overview/,"4,636 x 32,000; about SEK 1.56bn"
+sb1_heart_2028,"Heart sales 2028, SB1",310000000,SEK,2028,consensus,https://www.placera.se/telegram/xvivo-perfusion-sb1-inleder-bevakning-av-xvivo-perfusion-med-salj-och-riktkurs-180-kronor-20261116,
+cons_heart_2028,"Heart sales 2028, consensus quoted by SB1",374000000,SEK,2028,consensus,https://www.placera.se/telegram/xvivo-perfusion-sb1-inleder-bevakning-av-xvivo-perfusion-med-salj-och-riktkurs-180-kronor-20261116,
+kidney_2027,Kidney growth 2027,30,%,2027,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,"""probably around 30%"", held back by a part shortage"
+perfadex_2027,Cold lung solution market growth 2027,5,%,2027,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/645265-q3-2026,
+tgt_ebitda_2027,2022 target: EBITDA margin by 2027,30,%,2027,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/34882-cmd-2022,20% in 9M 2026
+tgt_ebit_2027,2022 target: EBIT margin by 2027,20,%,2027,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/34882-cmd-2022,12% in 9M 2026
+tgt_abd_gm,2022 target: Abdominal gross margin by 2027,70,%,2027,guidance,https://stockanalysis.com/quote/sto/XVIVO/transcripts/34882-cmd-2022,57% in 9M 2026
+liver_510k,US liver filing (510(k)),H1 2027,date,2026-10-22,guidance,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,"launch ""early 2028""; p6-7"
+cons_rev_26,Consensus sales 2026,988270000,SEK,FY2026,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,"5 analysts; range 977M to 1.0bn; S&P data, secondary"
+cons_rev_27,Consensus sales 2027,1200000000,SEK,FY2027,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,+21.3%
+cons_eps_26,Consensus EPS 2026,3.78,SEK,FY2026,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,range 2.82 to 5.15
+cons_eps_27,Consensus EPS 2027,5.29,SEK,FY2027,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,
+cons_ebit_26,Consensus EBIT 2026,114000000,SEK,FY2026,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,
+cons_fcf_26,Consensus free cash flow 2026,-82500000,SEK,FY2026,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,9M actual after all investment: +10.5M
+cons_q4_implied,Q4 2026 sales implied by consensus,255800000,SEK,Q4 2026,inference,https://stockanalysis.com/quote/sto/XVIVO/forecast/,"+13% on Q4 2025, with the dollar 7% stronger"
+tp_avg,Average price target,304,SEK,2026-12-24,consensus,https://stockanalysis.com/quote/sto/XVIVO/forecast/,5 analysts; stale against the later list
+tp_avg_4m,Average of targets set in last 4 months,236.7,SEK,2026-12-24,consensus,https://www.borskollen.se/aktie/xvivo-perfusion-ab/riktkurs,"3 brokers: 180, 260, 270"
+tp_low,Lowest price target,180,SEK,2026-11-16,consensus,https://www.placera.se/telegram/xvivo-perfusion-sb1-inleder-bevakning-av-xvivo-perfusion-med-salj-och-riktkurs-180-kronor-20261116,"SB1, sell"
+short_total,"Shares sold short, total reported",9.72,% of shares,2026-12-23,reported,https://www.fi.se/en/our-registers/fis-marknadsregister/blankning/net-short-positions/Emittent?id=549300G2464FYLS14B41,near zero before April 2025
+short_top,"Largest short holder, JPMorgan AM UK",1.9,% of shares,2026-12-11,reported,https://www.fi.se/en/our-registers/fis-marknadsregister/blankning/net-short-positions/Emittent?id=549300G2464FYLS14B41,
+hold_bure,Bure Equity,14.27,% of shares,2025-12-31,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p14
+hold_ap4,Fourth AP Fund,9.05,% of shares,2025-12-31,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p14
+hold_ecc,Eccenovo,5.7,% of shares,2025-12-31,reported,https://storage.mfn.se/8af960a1-3e44-42ed-be2d-3fe433eaf8d6/xvivo-perfusion-ab-publ-annual-report-2025.pdf,p14
+iss_2023,Share issue Sept 2023: price,275,SEK,2023-09-13,reported,https://mfn.se/a/xvivo-perfusion/xvivo-has-carried-out-a-directed-share-issue-of-1-600-000-shares-at-a-subscription-price-of-sek-275-per-share-raising-gross-proceeds-of-sek-440-million,"1,600,000 shares, SEK 440M, at closing price"
+iss_2021,Share issue Oct 2021: price,335,SEK,2021-10-28,reported,https://mfn.se/a/xvivo-perfusion/xvivo-perfusion-has-carried-out-a-directed-share-issue-of-746-269-shares-at-a-subscription-price-of-sek-335-per-share,"746,269 shares, about SEK 250M"
+iss_2020,Share issue Sept 2020: price,236,SEK,2020-09-23,reported,https://mfn.se/a/xvivo-perfusion/xvivo-perfusion-has-carried-out-a-directed-share-issue-of-2-118-640-shares-at-a-subscription-price-of-sek-236-per-share,"2,118,640 shares, SEK 500M, at closing price"
+iss_2017,Share issue Apr 2017: price,76.5,SEK,2017-04,reported,https://www.realtid.se/bors-finans/bures-innehav-i-xvivo-perfusion-minskar/,"2,361,408 shares; secondary"
+tm_q3,TransMedics sales Q3 2026,203000000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001756262/000119312526449729/tmdx-ex99_1.htm,+41%
+tm_guid,TransMedics 2026 guidance midpoint,769000000,USD,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001756262/000119312526449729/tmdx-ex99_1.htm,764M to 774M
+tm_us_heart,"TransMedics US heart sales, Q3",33000000,USD,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026,about
+tm_us_lung,"TransMedics US lung sales, Q3",2000000,USD,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026,about
+tm_ev_sales,TransMedics EV / sales,5.27,x,2026-12-24,inference,https://stockanalysis.com/stocks/tmdx/statistics/,secondary
+para_price,"Paragonix price paid by Getinge, upfront",253000000,USD,2024-09,reported,https://www.getinge.com/dk/company/news/press-releases/2024/4885864-Getinge-to-acquire-Paragonix-Technologies-a-growth-leader,plus up to 224M; 43.1M of 2023 sales
+oxprice,OrganOx price paid by Terumo,1500000000,USD,2025-10,reported,https://www.ox.ac.uk/news/2025-10-31-terumo-completes-acquisition-university-oxford-spinout-organox-record-15bn,69.1M of 2024 sales (secondary)
+para_multiple,Paragonix upfront price / 2023 sales,5.9,x,2024,inference,https://mb.cision.com/Main/942/4327032/4007629.pdf,11.1x with the full extra payment
+ox_multiple,OrganOx price / 2024 sales,21.7,x,2025,inference,https://www.ox.ac.uk/news/2025-10-31-terumo-completes-acquisition-university-oxford-spinout-organox-record-15bn,
+opo_rule,US rule on organ agencies,2026-10-30,date,2026-10-30,reported,https://www.cms.gov/newsroom/fact-sheets/medicare-medicaid-programs-organ-procurement-organizations-conditions-coverage-revisions-conditions,weakest tier loses its contract; middle tier must compete
+next_report,Year-end report 2026,2027-01-28,date,2027-01-28,guidance,https://storage.mfn.se/da3d67d3-b4cf-49c1-b30a-7bfd45510b92/xvivo-interim-report-jul-sep-2026.pdf,

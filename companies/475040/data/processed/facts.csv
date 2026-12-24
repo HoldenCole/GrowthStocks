@@ -1,0 +1,328 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price (KOSDAQ),3090,KRW,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/475040/history/,secondary; raw file shared/data/raw/px_475040.json
+px_52w_high,"Highest traded price since listing, intraday",11080,KRW,2026-06-30,reported,https://stockanalysis.com/quote/kosdaq/475040/history/,"secondary; first trading day. The 12,000 shown by data sites is the listing price, not a trade"
+px_52w_low,"Lowest traded price since listing, intraday",1887,KRW,2026-11-23,reported,https://stockanalysis.com/quote/kosdaq/475040/history/,secondary
+px_close_day1,Closing price on first trading day,7200,KRW,2026-06-30,reported,https://stockanalysis.com/quote/kosdaq/475040/history/,secondary; 40% below the listing price
+px_rise_from_low,Rise from the November low to the last close,63.8,%,2026-11-23 to 2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,"3,090 / 1,887 - 1"
+turnover_60d,"Average daily value traded, 60 trading days",875192534,KRW,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,"close x volume, from the raw price file"
+turnover_60d_median,"Median daily value traded, 60 trading days",430437675,KRW,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,close x volume; the average is lifted by 16 December
+volume_60d,"Average daily shares traded, 60 trading days",332262,shares,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,
+shares_out,Common shares in issue,53850922,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+mktcap,"Market value, basic",166399349,KRW thousand,2026-12-24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"53,850,922 x 3,090"
+options_out,Staff share options outstanding,1453200,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"strikes 1,000 to 2,500 won"
+options_oct,Options granted to 69 staff on 8 October 2026,317527,shares,2026-10-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000684,"strike 3,320 won; exercise 9 Oct 2028 to 8 Oct 2031"
+options_oct_fv,Fair value of each October 2026 option,1469,KRW,2026-10-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000684,
+shares_diluted,Shares plus all options,55621649,shares,2026-10-08,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000684,"53,850,922 + 1,453,200 + 317,527; warrants left out because they expired 29 Nov 2026"
+mktcap_diluted,Market value with all options counted,171870895,KRW thousand,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,no credit for exercise money
+warrants_out,Shares under warrants attached to the 2023 bond,381100,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,expired with the bond on 29 Nov 2026
+cash,Cash and cash equivalents,60226297,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+deposits,Short-term deposits,10000000,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+loan,"Bank loan, 4.86%, due 3 September 2027",2100000,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,Industrial Bank of Korea
+bond,"Bond with warrants, book value",5178695,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,face 4.0bn won plus 1.324bn won premium; due 29 Nov 2026
+leases,Lease liabilities,22506318,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"1,319,173 at 31 Dec 2025"
+leases_dec25,Lease liabilities,1319173,KRW thousand,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+pension,Net pension liability,10462830,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+net_cash,Net cash before leases,62936390,KRW thousand,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"cash + deposits - loan - bond - derivative 11,214"
+net_cash_leases,Net cash after leases,40430072,KRW thousand,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ev,"Enterprise value, leases left out",103462959,KRW thousand,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,basic market value less net cash
+ev_sales,EV / last 12 months sales,3.53,x,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,103.46bn / 29.34bn
+ev_sales_leases,EV with leases / last 12 months sales,4.29,x,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/475040/history/,
+rev_2022,Sales,6621497,KRW thousand,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,
+rev_2023,Sales,7171272,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+rev_2024,Sales,11539392,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+rev_2025,Sales,18109230,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+rev_1q25,Sales,3483064,KRW thousand,Q1 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,
+rev_2q25,Sales,3092271,KRW thousand,Q2 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+rev_3q25,Sales,1153354,KRW thousand,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_4q25,Sales,10380541,KRW thousand,Q4 2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,FY less nine months
+rev_1q26,Sales,3567729,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,
+rev_2q26,Sales,6419629,KRW thousand,Q2 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+rev_3q26,Sales,8970714,KRW thousand,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_9m25,Sales,7728689,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_9m26,Sales,18958072,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_ttm,"Sales, last 12 months",29338612,KRW thousand,to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"18,109,230 - 7,728,689 + 18,958,072"
+rev_dev_24,Sales booked over time (development work),6048780,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+rev_pit_24,"Sales booked at a point in time (royalties, evaluation licences, other)",5490612,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,upper limit for royalties
+rev_dev_25,Sales booked over time (development work),8449255,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+rev_pit_25,"Sales booked at a point in time (royalties, evaluation licences, other)",9659975,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,upper limit for royalties
+rev_dev_1q26,Sales booked over time (development work),1286419,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,
+rev_pit_1q26,"Sales booked at a point in time (royalties, evaluation licences, other)",2281310,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,upper limit for royalties
+rev_dev_2q26,Sales booked over time (development work),5303768,KRW thousand,Q2 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+rev_pit_2q26,"Sales booked at a point in time (royalties, evaluation licences, other)",1115861,KRW thousand,Q2 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,upper limit for royalties
+rev_dev_3q26,Sales booked over time (development work),8204084,KRW thousand,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_pit_3q26,"Sales booked at a point in time (royalties, evaluation licences, other)",766630,KRW thousand,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,upper limit for royalties
+rev_dev_3q25,Sales booked over time (development work),-192833,KRW thousand,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_pit_3q25,"Sales booked at a point in time (royalties, evaluation licences, other)",1346187,KRW thousand,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,upper limit for royalties
+rev_dev_9m26,Sales booked over time (development work),14794271,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_pit_9m26,"Sales booked at a point in time (royalties, evaluation licences, other)",4163801,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,upper limit for royalties
+rev_dev_9m25,Sales booked over time (development work),3089229,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_pit_9m25,"Sales booked at a point in time (royalties, evaluation licences, other)",4639460,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,upper limit for royalties
+rev_pit_3q_growth,"Change in point-in-time sales, Q3",-43.1,%,Q3 2026 v Q3 2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_pit_9m_growth,"Change in point-in-time sales, nine months",-10.3,%,9M 2026 v 9M 2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+royalty_2025,Royalties per car sold (total),2438,KRW million,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+royalty_2026,Royalties per car sold (total),5010,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,prospectus base case
+royalty_2027,Royalties per car sold (total),26705,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,prospectus base case
+royalty_2028,Royalties per car sold (total),92320,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,prospectus base case
+royalty_2029,Royalties per car sold (total),130424,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,prospectus base case
+royalty_aptiv_2025,Royalties from Aptiv,0,KRW million,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+royalty_aptiv_2026,Royalties from Aptiv,3324,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+royalty_aptiv_2027,Royalties from Aptiv,22158,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+royalty_aptiv_2028,Royalties from Aptiv,80956,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+royalty_aptiv_2029,Royalties from Aptiv,113291,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+nre_2025,Development and other non-royalty sales,15671,KRW million,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+nre_2026,Development and other non-royalty sales,25852,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+nre_2027,Development and other non-royalty sales,23087,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+nre_2028,Development and other non-royalty sales,17258,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+nre_2029,Development and other non-royalty sales,17488,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_2026,"Company forecast: sales, base case",30862,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_opex_2026,Company forecast: operating costs,68045,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_op_2026,Company forecast: operating profit,-37183,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_ni_2026,Company forecast: net profit,-37661,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_2027,"Company forecast: sales, base case",49792,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_opex_2027,Company forecast: operating costs,65212,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_op_2027,Company forecast: operating profit,-15421,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_ni_2027,Company forecast: net profit,-15502,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_2028,"Company forecast: sales, base case",109577,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_opex_2028,Company forecast: operating costs,64495,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_op_2028,Company forecast: operating profit,45083,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_ni_2028,Company forecast: net profit,45031,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_2029,"Company forecast: sales, base case",147911,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_opex_2029,Company forecast: operating costs,65406,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_op_2029,Company forecast: operating profit,82505,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_ni_2029,Company forecast: net profit,82483,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_low_2026,"Company forecast: sales, cautious case",28784,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_high_2026,"Company forecast: sales, optimistic case",32934,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_low_2027,"Company forecast: sales, cautious case",45743,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_high_2027,"Company forecast: sales, optimistic case",53829,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_low_2028,"Company forecast: sales, cautious case",102778,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_high_2028,"Company forecast: sales, optimistic case",116338,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_low_2029,"Company forecast: sales, cautious case",138788,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_high_2029,"Company forecast: sales, optimistic case",156957,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_delay_2026,Company forecast: sales if car production is uncertain,30209,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_delay_2027,Company forecast: sales if car production is uncertain,43244,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_delay_2028,Company forecast: sales if car production is uncertain,78615,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_rev_delay_2029,Company forecast: sales if car production is uncertain,121343,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_mp_signed_2026,Forecast royalties from contracts already won,3123,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_mp_new_2026,Forecast royalties from contracts not yet won,1887,KRW million,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,after odds
+fc_mp_signed_2027,Forecast royalties from contracts already won,15071,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_mp_new_2027,Forecast royalties from contracts not yet won,11633,KRW million,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,after odds
+fc_mp_signed_2028,Forecast royalties from contracts already won,36897,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_mp_new_2028,Forecast royalties from contracts not yet won,55423,KRW million,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,after odds
+fc_mp_signed_2029,Forecast royalties from contracts already won,51160,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_mp_new_2029,Forecast royalties from contracts not yet won,79264,KRW million,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,after odds
+fc_progress,Nine-month sales as a share of the 2026 forecast,61.4,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"18,958 / 30,862"
+fc_progress_exe2e,"Same, leaving out the self-driving (E2E) contract",33.7,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"(18,958 - 8,564) / 30,862; the prospectus says that contract was not in the forecast"
+fc_q4_needed,Q4 2026 sales needed to hit the forecast,11904,KRW million,Q4 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+fc_loss_room,Q4 2026 operating loss allowed by the forecast,3800,KRW million,Q4 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"37,183 - 33,383; Q3 loss was 9,064"
+e2e_value,Self-driving (E2E / MultiVision) contract with Aptiv: value,23712000,KRW thousand,2026-07-21,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"US$16.0M at 1,482.0; every part is conditional"
+e2e_firm,Same contract: firm amount,0,KRW thousand,2026-07-21,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,
+e2e_ms1,E2E contract milestone 1,3.24,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"first targets and baseline, at most 1 driver takeover per 30 km"
+e2e_ms2,E2E contract milestone 2,1.76,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"1 vision-caused takeover per 30 km, plus customer committee approval"
+e2e_ms3,E2E contract milestone 3,1.0,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"measurable gain on milestone 2, plus approval"
+e2e_ms4,E2E contract milestone 4,4.24,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"progress on milestone 3, plus approval"
+e2e_ms5,E2E contract milestone 5,3.26,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,at most 1 vision-caused takeover per 80 km
+e2e_ms6,E2E contract milestone 6,2.5,USD million,to 2027-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260722900866,"holds 80 km on the final chip, plus approval"
+e2e_pct_h1,E2E project share complete,19.6,%,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,three weeks before the contract was signed
+e2e_unbilled_h1,E2E sales booked but not billed,4827693,KRW thousand,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+e2e_share_q2,E2E share of Q2 2026 sales,75.2,%,Q2 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,"4,827,693 / 6,419,629"
+e2e_pct_9m,E2E project share complete,37.4,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+e2e_unbilled_9m,E2E sales booked but not billed,4162853,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+e2e_billed_9m,"E2E amount billed, not yet paid",4401216,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"about US$3.24M, the size of milestone 1 (inference)"
+e2e_total_9m,E2E sales booked to date,8564069,KRW thousand,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,unbilled + billed
+e2e_share_9m,E2E share of nine-month sales,45.2,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rev_9m26_core,Nine-month sales without E2E and the India projects,8433091,KRW thousand,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"18,958,072 - 8,564,069 - 1,960,912"
+rev_9m26_core_growth,Growth of that figure on all of nine months 2025,9.1,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+india1_value,India front-camera order,1943929,KRW thousand,2026-07-28,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260728900719,"US$1,325,737.9; end date moved from 3 Nov 2026 to 1 Feb 2027"
+india2_value,India second order,3752541,KRW thousand,2026-08-20,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260820900351,"US$2,659,491; end date moved from 25 Nov 2026 to 16 Jun 2027"
+india_rev_9m,Sales to Aptiv's India affiliate (ASUX),1960912,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+india_unbilled,India projects: booked but not billed,1876327,KRW thousand,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,three projects added up; nothing billed
+cam_value,Next smart-camera software contract with Aptiv,3214080,KRW thousand,2026-10-12,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012900298,"US$2.4M, all conditional, five milestones of US$480,000, to 30 Apr 2028"
+backlog_3q26,Development work signed but not yet booked,22237211,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+backlog_2q26,Development work signed but not yet booked,25701828,KRW thousand,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+backlog_1q26,Development work signed but not yet booked,2363760,KRW thousand,2026-03-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,
+backlog_added,New development work added,33542148,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+orders_h1,"New development contracts claimed by the company, first half",39000,KRW million,H1 2026,reported,https://hellot.net/news/article.html?no=113611,secondary; the company said it counted only confirmed contracts; must include the conditional E2E deal (inference)
+unbilled_3q26,All sales booked but not billed,7277401,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"2,245,052 at 31 Dec 2025"
+unbilled_dec25,All sales booked but not billed,2245052,KRW thousand,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+receivables_3q26,Trade receivables,7337048,KRW thousand,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ltsa_cars,Cars targeted under the 2024 Aptiv supply deal,26,million cars,2026-2035,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"Aptiv estimate, not a minimum"
+ltsa_value,Royalties expected under the same deal,280000,KRW million,2026-2035,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+ltsa_per_car,Implied royalty per car,10769,KRW,2026-2035,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,280bn / 26M
+cust_aptiv_2023,Sales to Aptiv,2498022,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,without the India affiliate
+cust_lg_2023,Sales to LG Electronics,1498981,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+cust_aptiv_2024,Sales to Aptiv,7047616,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,without the India affiliate
+cust_lg_2024,Sales to LG Electronics,2358756,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cust_aptiv_2025,Sales to Aptiv,8119284,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,without the India affiliate
+cust_lg_2025,Sales to LG Electronics,2294180,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cust_aptiv_1q26,Sales to Aptiv,528680,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,without the India affiliate
+cust_lg_1q26,Sales to LG Electronics,361992,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001026,
+cust_aptiv_h126,Sales to Aptiv,5746623,KRW thousand,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,without the India affiliate
+cust_lg_h126,Sales to LG Electronics,878923,KRW thousand,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,
+cust_aptiv_9m26,Sales to Aptiv,11184016,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,without the India affiliate
+cust_lg_9m26,Sales to LG Electronics,1178474,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+cust_aptiv_9m25,Sales to Aptiv,2948164,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,without the India affiliate
+cust_lg_9m25,Sales to LG Electronics,1623789,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+cust_aptiv_share_9m,"Aptiv share of sales, India affiliate included",69.3,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"(11,184,016 + 1,960,912) / 18,958,072"
+cust_aptiv_share_25,Aptiv share of sales,44.8,%,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,all of it development work
+cust_xilinx_25,Sales to Xilinx,2405128,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cust_nextpert_25,Sales to Nextpert,1886950,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cust_applied_h1,Sales to Applied Intuition,1004276,KRW thousand,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000004,"below 10% of sales by Q3, so not listed"
+cust_astemo_1q,Sales to Astemo,776608,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,through the Japan unit
+lg_royalty_25,Royalties from LG in 2025,2106,KRW million,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"91.8% of 2,294; about 86% of all royalties"
+dom_9m26,Sales in Korea,1184277,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ovs_9m26,Sales outside Korea,17773795,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,no split by country
+cars_2024,Cars fitted in the year,1.67,million cars,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+cars_h124,Cars fitted in the half,834000,cars,H1 2024,reported,https://autotechinsight.spglobal.com/news/5278040,secondary; +73%
+cars_cum_h124,"Cars with the software, total to date",2.65,million cars,2024-06,reported,https://autotechinsight.spglobal.com/news/5278040,secondary
+cars_cum_2026,"Cars with the software, total to date",5,million cars,2026-06,reported,https://news.mtn.co.kr/news-detail/2026061215244055835,secondary; company says over 5 million
+carmakers,Carmakers using it,13,count,2026-06,reported,https://news.mtn.co.kr/news-detail/2026061215244055835,secondary; more than 50 models
+royalty_2024,Royalties per car sold (total),2280,KRW million,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"front camera 2,263 plus surround view 17"
+royalty_per_car_2024,Royalty per car in 2024,1365,KRW,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"2,280M / 1.67M cars"
+fc_per_car_jump,2028 forecast royalty per car against 2024,9.7,x,FY2028 v FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"13,251 / 1,365"
+cogs_2022,Cost of sales,5846128,KRW thousand,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,last year in which this line was printed
+cogs_2021,Cost of sales,4214007,KRW thousand,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,unaudited comparative
+gm_2022,Gross margin,11.7,%,FY2022,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,"775,369 / 6,621,497"
+gm_2021,Gross margin,25.5,%,FY2021,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,"1,441,368 / 5,655,375"
+rev_2021,Sales,5655375,KRW thousand,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,unaudited comparative
+op_2022,Operating profit,-55173371,KRW thousand,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,
+op_2021,Operating profit,-30123128,KRW thousand,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,unaudited comparative
+ni_2022,Net profit,-65572944,KRW thousand,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,
+cfo_2022,Operating cash flow,-40001094,KRW thousand,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581,
+fc_china_roy_2028,"Forecast royalties from China in 2028, 2026 and 2027 wins",4716,KRW million,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,project rows matched between two tables; region of 2025 wins is not given
+fc_india_roy_2028,"Forecast royalties from India in 2028, 2026 and 2027 wins",15553,KRW million,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,same method
+fc_share_2028,"2028 forecast cars as a share of the market, underwriter estimate",14,%,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,range 13 to 17%
+fc_cars_2026,Forecast cars after odds,1622000,cars,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_cars_signed_2026,Forecast cars under contracts already won,1538000,cars,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_2026,Forecast royalty per car,3089,KRW,FY2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,royalties / cars after odds
+fc_cars_2027,Forecast cars after odds,2862000,cars,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_cars_signed_2027,Forecast cars under contracts already won,2084000,cars,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_2027,Forecast royalty per car,9331,KRW,FY2027,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,royalties / cars after odds
+fc_cars_2028,Forecast cars after odds,6967000,cars,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_cars_signed_2028,Forecast cars under contracts already won,3741000,cars,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_2028,Forecast royalty per car,13251,KRW,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,royalties / cars after odds
+fc_cars_2029,Forecast cars after odds,9889000,cars,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_cars_signed_2029,Forecast cars under contracts already won,4644000,cars,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_2029,Forecast royalty per car,13189,KRW,FY2029,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,royalties / cars after odds
+fc_per_car_aptiv_2028,"Forecast royalty per car, Aptiv",15183,KRW,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_other_2028,"Forecast royalty per car, others",6950,KRW,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_per_car_other_2026,"Forecast royalty per car, others",1591,KRW,FY2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_cars_2026,"Target cars in China, before odds",21000,cars,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_signed_2026,Cars in China already under contract,21000,cars,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_india_cars_2026,"Target cars in India, before odds",128000,cars,FY2026,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_cars_2027,"Target cars in China, before odds",1434000,cars,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_signed_2027,Cars in China already under contract,63000,cars,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_india_cars_2027,"Target cars in India, before odds",815000,cars,FY2027,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_cars_2028,"Target cars in China, before odds",4497000,cars,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_signed_2028,Cars in China already under contract,63000,cars,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_india_cars_2028,"Target cars in India, before odds",1634000,cars,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_cars_2029,"Target cars in China, before odds",8550000,cars,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_china_signed_2029,Cars in China already under contract,63000,cars,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+fc_india_cars_2029,"Target cars in India, before odds",2217000,cars,FY2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+china_share_target_2028,"China share of target cars, before odds",30.4,%,FY2028,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"4,497 of 14,800"
+win_aptiv,Bids won with Aptiv,5,of 7,2024-2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+win_other,Bids won with everyone else,2,of 27,2024-2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+tier_sv_low,"SurroundVision price against FrontVision, low end",2,x,2026-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,range 2 to 3 times
+tier_mv_low,"MultiVision price against FrontVision, low end",3,x,2026-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,range 3 to 4 times
+mbly_price_pr_low,"Mobileye chip and software per car, StradVision estimate, low",50,USD,2026-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,range US$50 to 80
+opex_2023,Operating costs,72074956,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+op_2023,Operating profit,-64903684,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+opex_2024,Operating costs,75414572,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+op_2024,Operating profit,-63875180,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+opex_2025,Operating costs,76704259,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+op_2025,Operating profit,-58595030,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+opex_1q26,Operating costs,16738000,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+op_1q26,Operating profit,-13170000,KRW thousand,Q1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+opex_3q26,Operating costs,18034416,KRW thousand,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+op_3q26,Operating profit,-9063701,KRW thousand,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+opex_9m26,Operating costs,52340679,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+op_9m26,Operating profit,-33382607,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+opex_9m25,Operating costs,57637738,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+op_9m25,Operating profit,-49909050,KRW thousand,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ni_2023,Net profit,-54408187,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+ni_2024,Net profit,-65528737,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+ni_2025,Net profit,-62232192,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+ni_9m26,Net profit,-34696811,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+cfo_2023,Operating cash flow,-44123862,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cfo_2024,Operating cash flow,-50943821,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cfo_2025,Operating cash flow,-47144439,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+cfo_9m26,Operating cash flow,-25109165,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+cfo_3q26,Operating cash flow,-12762649,KRW thousand,Q3 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,nine months less first half
+burn_3q26,"Cash used in the quarter: operations, equipment, software and rent",-15496236,KRW thousand,Q3 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"-12,762,649 - 1,256,169 - 125,370 - 1,352,048"
+runway,"Quarters of cash left at the Q3 pace, after repaying the bond",4.2,quarters,from 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"(70,226 - 5,324) / 15,496"
+sbc_2023,Share-based pay,7200094,KRW thousand,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+sbc_2024,Share-based pay,6571613,KRW thousand,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+sbc_2025,Share-based pay,6169367,KRW thousand,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331003309,
+sbc_9m26,Share-based pay,1571180,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+rd_9m26,Research and development expense line,25367589,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+fees_9m26,Fees and commissions,8381931,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"5,716,623 a year earlier"
+wages_9m26,All staff wages (by nature),21154025,KRW thousand,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+staff,Staff,242,people,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+pay,"Average pay per person, nine months",73,KRW million,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ipo_price,Listing price,12000,KRW,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260623000422,
+ipo_shares,New shares sold,7089925,shares,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260623000422,"7,000,000 plus underwriter and other small lots"
+ipo_raised,"Money raised before costs on the 7,000,000 shares",84000,KRW million,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260623000422,
+ipo_net,Share issue money received,82517824,KRW thousand,2026-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ipo_unspent,Listing money not yet spent,59110,KRW million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"23,137 spent, all on operations"
+ipo_per,P/E used to value the listing,37.45,x,2026-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,"on 2028 forecast profit of 45,031M cut by 20% a year for three years"
+ipo_fair,Fair value per share before the discount,17563,KRW,2026-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+ipo_hold,Share of professional bids that promised to hold,2.8,%,2026-06,reported,https://www.newstopkorea.com/news/articleView.html?idxno=47194,secondary
+hold_aptiv_sh,Shares held: Aptiv Technologies AG,19181061,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,locked to 30 Jun 2029
+hold_aptiv_pct,Stake: Aptiv Technologies AG,35.62,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,locked to 30 Jun 2029
+hold_ceo_sh,"Shares held: Junhwan Kim, chief executive",5387206,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"5,269,800 locked to 30 Jun 2029"
+hold_ceo_pct,"Stake: Junhwan Kim, chief executive",10.0,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"5,269,800 locked to 30 Jun 2029"
+hold_lss_sh,"Shares held: LSS private equity, two funds",3023355,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,5.68% when filed on 8 Jul 2026; not locked
+hold_lss_pct,"Stake: LSS private equity, two funds",5.61,%,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,5.68% when filed on 8 Jul 2026; not locked
+hold_han_sh,Shares held: Han Min-a,1795500,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"1,615,950 locked to 30 Jun 2029"
+hold_han_pct,Stake: Han Min-a,3.33,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"1,615,950 locked to 30 Jun 2029"
+hold_mobis_sh,Shares held: Hyundai Mobis,1431600,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"sold 40,000"
+hold_mobis_pct,Stake: Hyundai Mobis,2.66,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"sold 40,000"
+hold_hyundai_sh,Shares held: Hyundai Motor,639900,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"cut from 1,026,900"
+hold_hyundai_pct,Stake: Hyundai Motor,1.19,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,"cut from 1,026,900"
+hold_lg_sh,Shares held: LG Electronics,623100,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+hold_lg_pct,Stake: LG Electronics,1.16,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012,
+ceo_buys,Shares the chief executive bought in the market,117406,shares,2026-07 to 2026-09,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000577,"11 purchases added up from four filings, 3,045 to 4,538 won"
+lock_dec26,Professional investors' listing shares freed about 30 December 2026,1271808,shares,2026-12-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,six-month hold
+lock_jun27,Staff shares freed about 30 June 2027,527480,shares,2027-06-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171,
+lss_cost,Price LSS needs to get its money back,8600,KRW,2026,reported,https://newstomato.com/ReadNews.aspx?no=1312220,secondary; 26.0bn won invested
+aptiv_carry,Value of StradVision in Aptiv's books,143,USD million,2026-09-30,reported,https://www.boardroomalpha.com/sec/aptv-10-q-2026-11-03-0001521332-26-000075,secondary copy of the 10-Q
+aptiv_mv,Market value of that stake,42,USD million,2026-09-30,reported,https://www.boardroomalpha.com/sec/aptv-10-q-2026-11-03-0001521332-26-000075,Aptiv says a write-down may come later
+aptiv_maxieye,"Aptiv stake in MAXIEYE, a Chinese rival",18,%,2025-12-31,reported,https://s21.q4cdn.com/440699111/files/doc_financials/2025/q4/APTV-12-31-2025-10-K.pdf,approximate; Aptiv is the largest holder
+aptiv_rev_q3,Aptiv Intelligent Systems sales,1402,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001521332/000152133226000071/aptvq32026ex991.htm,-3%
+mbly_rev_q3,Mobileye sales,492,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm,-2%
+mbly_units_q3,Mobileye systems shipped,9.5,million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm,9.2M a year earlier
+mbly_asp_q3,Mobileye price per system,49.1,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm,51.7 a year earlier
+mbly_gm_q3,Mobileye adjusted gross margin,64,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm,67% a year earlier
+hz_rev_h1,Horizon Robotics sales,2055.0,CNY million,H1 2026,reported,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf,+32.9%
+hz_chips_h1,Horizon chips shipped,2.218,million,H1 2026,reported,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf,+12.1%
+hz_per_chip,Horizon product sales per chip,417,CNY,H1 2026,inference,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf,925.6M / 2.218M
+hz_gm_h1,Horizon gross margin,66.0,%,H1 2026,reported,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf,
+hz_share_h1,Horizon share of driver-assist in Chinese-brand cars,50.02,%,H1 2026,reported,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf,
+cn_front_hz,China front-camera chips: Horizon share,47.7,%,FY2025,reported,https://carnewschina.com/2026/02/01/horizon-robotics-and-nvidia-are-key-players-in-chinas-advanced-driving-chip-market-share-rankings-in-2025/,"secondary, GGII"
+cn_front_mbly,China front-camera chips: Mobileye share,27.8,%,FY2025,reported,https://carnewschina.com/2026/02/01/horizon-robotics-and-nvidia-are-key-players-in-chinas-advanced-driving-chip-market-share-rankings-in-2025/,"secondary, GGII"
+cn_front_xlnx,China front-camera chips: Xilinx share,4.3,%,FY2025,reported,https://carnewschina.com/2026/02/01/horizon-robotics-and-nvidia-are-key-players-in-chinas-advanced-driving-chip-market-share-rankings-in-2025/,"secondary, GGII"
+comp_mbly_ev,Mobileye: enterprise value,2660,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/mbly/statistics/,secondary
+comp_mbly_evs,Mobileye: EV / sales,1.33,x,2026-12-24,reported,https://stockanalysis.com/stocks/mbly/statistics/,secondary
+comp_mbly_gr,"Mobileye: sales growth, last 12 months",3.4,%,2026-12-24,reported,https://stockanalysis.com/stocks/mbly/revenue/,secondary
+comp_mbly_evgp,Mobileye: EV / gross profit,2.7,x,2026-12-24,inference,https://stockanalysis.com/stocks/mbly/statistics/,my division
+comp_hz_ev,Horizon Robotics: enterprise value,49880,HKD million,2026-12-24,reported,https://stockanalysis.com/quote/hkg/9660/statistics/,secondary
+comp_hz_evs,Horizon Robotics: EV / sales,10.12,x,2026-12-24,reported,https://stockanalysis.com/quote/hkg/9660/statistics/,secondary
+comp_hz_gr,"Horizon Robotics: sales growth, last 12 months",42.5,%,2026-12-24,reported,https://stockanalysis.com/quote/hkg/9660/revenue/,secondary
+comp_hz_evgp,Horizon Robotics: EV / gross profit,15.6,x,2026-12-24,inference,https://stockanalysis.com/quote/hkg/9660/statistics/,my division
+comp_amba_ev,Ambarella: enterprise value,1200,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/amba/statistics/,secondary
+comp_amba_evs,Ambarella: EV / sales,2.83,x,2026-12-24,reported,https://stockanalysis.com/stocks/amba/statistics/,secondary
+comp_amba_gr,"Ambarella: sales growth, last 12 months",13.6,%,2026-12-24,reported,https://stockanalysis.com/stocks/amba/revenue/,secondary
+comp_amba_evgp,Ambarella: EV / gross profit,4.9,x,2026-12-24,inference,https://stockanalysis.com/stocks/amba/statistics/,my division
+comp_arbe_ev,Arbe: enterprise value,20.56,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/arbe/statistics/,secondary
+comp_arbe_evs,Arbe: EV / sales,8.88,x,2026-12-24,reported,https://stockanalysis.com/stocks/arbe/statistics/,secondary
+comp_arbe_gr,"Arbe: sales growth, last 12 months",256,%,2026-12-24,reported,https://stockanalysis.com/stocks/arbe/revenue/,secondary
+comp_invz_ev,Innoviz: enterprise value,11.4,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/invz/statistics/,secondary
+comp_invz_evs,Innoviz: EV / sales,0.23,x,2026-12-24,reported,https://stockanalysis.com/stocks/invz/statistics/,secondary
+comp_invz_gr,"Innoviz: sales growth, last 12 months",3.2,%,2026-12-24,reported,https://stockanalysis.com/stocks/invz/revenue/,secondary
+comp_hsai_ev,Hesai: enterprise value,1900,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/hsai/statistics/,secondary
+comp_hsai_evs,Hesai: EV / sales,3.56,x,2026-12-24,reported,https://stockanalysis.com/stocks/hsai/statistics/,secondary
+comp_hsai_gr,"Hesai: sales growth, last 12 months",31.4,%,2026-12-24,reported,https://stockanalysis.com/stocks/hsai/revenue/,secondary
+comp_hsai_evgp,Hesai: EV / gross profit,8.7,x,2026-12-24,inference,https://stockanalysis.com/stocks/hsai/statistics/,my division
+us_aeb_old,US automatic braking rule: date now in force,2029,year,2029-09-01,reported,https://public-inspection.federalregister.gov/2026-24140.pdf,date assumed in the prospectus
+us_aeb_new,US automatic braking rule: date proposed on 24 November 2026,2031,year,2031-09-01,reported,https://public-inspection.federalregister.gov/2026-24140.pdf,proposal; comments open for 60 days
+ncap_5star_2026,"Euro NCAP five-star bar, crash avoidance, 2026",70,%,2026,reported,https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Overall_Assessment_v10_1_7da9b490b2.pdf,
+ncap_5star_2027,"Euro NCAP five-star bar, crash avoidance, 2027",80,%,2027,reported,https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Overall_Assessment_v10_1_7da9b490b2.pdf,

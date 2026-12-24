@@ -1,0 +1,158 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,20100,KRW,2026-12-23,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary; shared/data/raw/px_304360.json
+px_52w_high,52-week intraday high,42600,KRW,2026-01-08,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary
+px_52w_low,52-week intraday low,13910,KRW,2026-07-29,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary
+px_all_high,Highest since listing (intraday),51600,KRW,2024-06-25,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary
+px_all_low,Lowest since listing (intraday),6950,KRW,2023-11-13,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary
+px_first_close,First-day close,18830,KRW,2023-05-04,reported,https://stockanalysis.com/quote/kosdaq/304360/history/,secondary
+value_traded_20d,"Average daily value traded, 20 sessions",335800000,KRW,2026-11-26 to 2026-12-23,inference,https://stockanalysis.com/quote/kosdaq/304360/history/,close x volume
+value_traded_60d,"Average daily value traded, 60 sessions",382600000,KRW,2026-09-29 to 2026-12-23,inference,https://stockanalysis.com/quote/kosdaq/304360/history/,close x volume
+value_traded_250d,"Average daily value traded, 250 sessions",1972300000,KRW,2025-12-16 to 2026-12-23,inference,https://stockanalysis.com/quote/kosdaq/304360/history/,close x volume
+shares_common,Common shares outstanding,12493128,shares,2026-12-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000427,"12,481,128 at 30 Sep plus last 12,000 warrants"
+shares_pref,Convertible preferred shares,629724,shares,2026-12-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000427,
+shares_pref_conv,Common shares if all preferred converts at reset price,899432,shares,2026-11-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900740,
+shares_cb7,Common shares from 7th convertible,785395,shares,2026-04-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260414002171,
+shares_cb5,Common shares from what is left of 5th convertible,40971,shares,2026-11-13,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901433,"945,000,000 / 23,065"
+shares_options,Share options outstanding,52000,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,"2,000 at KRW 8,750 and 50,000 at KRW 23,940"
+shares_diluted_max,"Fully diluted shares, everything converted",14270926,shares,2026-12-07,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000427,"sum of the five rows above without the 629,724; no treasury method"
+mcap_basic,"Market value, common only",251111872800,KRW,2026-12-23,inference,https://stockanalysis.com/quote/kosdaq/304360/history/,"20,100 x 12,493,128"
+mcap_diluted,"Market value, everything converted",286845612600,KRW,2026-12-23,inference,https://stockanalysis.com/quote/kosdaq/304360/history/,"20,100 x 14,270,926"
+rev_fy21,"Revenue, consolidated",8868222972,KRW,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+rev_fy22,"Revenue, consolidated",12112652100,KRW,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+rev_fy23,"Revenue, consolidated",13108378002,KRW,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rev_fy24,"Revenue, consolidated",13734027409,KRW,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rev_fy25,"Revenue, consolidated",16547626709,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rev_9m25,"Revenue, consolidated",12513953440,KRW,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+rev_9m26,"Revenue, consolidated",12949429393,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+gp_9m26,"Gross profit, consolidated",6716723367,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+op_fy23,"Operating loss, consolidated",-5988043386,KRW,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+op_fy24,"Operating loss, consolidated",-5445268665,KRW,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+op_fy25,"Operating loss, consolidated",-8343993607,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+op_9m26,"Operating loss, consolidated",-9526137594,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+np_own_9m26,"Net loss, owners, consolidated",-12446206202,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+cfo_fy25,"Operating cash flow, consolidated",-3980548646,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+cfo_9m26,"Operating cash flow, consolidated",-8298227175,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+capex_fy25,"Purchase of plant and equipment, consolidated",-4368836555,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+capex_9m26,"Purchase of plant and equipment, consolidated",-1563612426,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+rev_ttm,"Revenue, last 12 months",16983102662,KRW,12M to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,FY2025 + 9M26 - 9M25
+op_ttm,"Operating loss, last 12 months",-12204815301,KRW,12M to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,FY2025 + 9M26 - 9M25
+cfo_ttm,"Operating cash flow, last 12 months",-6372160506,KRW,12M to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,FY2025 + 9M26 - 9M25
+gm_9m26,Gross margin,51.9,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+gm_fy25,Gross margin,45.6,%,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+gm_fy24,Gross margin,48.8,%,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rev_parent_fy25,Revenue of the listed company alone,106998000,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rev_parent_9m26,Revenue of the listed company alone,26743850,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+op_parent_9m26,Operating loss of the listed company alone,-11789631463,KRW,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,"gross loss 127,628,398 plus SG&A 11,662,003,325"
+cfo_parent_9m26,"Operating cash flow, listed company alone",-10098717558,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+cfo_parent_fy25,"Operating cash flow, listed company alone",-7916611452,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+cash_cons,"Cash, consolidated",7253897076,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+stfa_cons,"Short-term financial assets, consolidated",38864326890,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,"32,000M deposits + 6,864M at fair value, of which 2,201M is a call option on own convertibles, not cash"
+liquid_cons,"Cash and deposits without the call option, consolidated",43916946215,KRW,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+liquid_parent,"Cash plus short-term financial assets, listed company alone",40600237424,KRW,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,"5,844,959,984 + 34,755,277,440; includes the call option"
+st_debt,Short-term financial liabilities,8496505343,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+lt_debt,Long-term borrowings incl. convertible,16525641271,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+bank_loans,Bank loans,6935000000,KRW,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,"Woori 6,060M + IBK 585M + KB 290M; all at the subsidiary"
+equity_owners,Equity of owners,28061841960,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+equity_nci,Equity of outside holders of the subsidiary,9273761864,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+deficit,Accumulated deficit,-95391512721,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+tax_losses,Unused tax losses,72491175913,KRW,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,"KRW 1,958M expire 2026; 2,512M 2027; 9,503M 2028"
+sub_stake,Share of AestePharm owned,42.43,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+sub_rev_9m26,AestePharm revenue,12939635543,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+sub_np_9m26,AestePharm net profit,1944762415,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+sub_rev_fy25,AestePharm revenue,16534656709,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+sub_np_fy25,AestePharm net profit,2003929069,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+sub_np_fy24,AestePharm net profit,1516219584,KRW,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250320000958,
+sales_filler_9m26,Hyaluronic filler QT FILL sales,11527298000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+sales_cosm_9m26,Cosmetics QT CELL sales,344957000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+sales_botox_9m26,Botulinum toxin and lifting threads sales,1057976000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+filler_capacity,Filler capacity,3119896,syringes a year,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+filler_util,Filler plant use,65.6,%,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+rd_9m26,Research and development spend,10606599000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+rd_fy25,Research and development spend,10019842000,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324000025,
+rd_fy24,Research and development spend,7179280000,KRW,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250320000958,
+grants_9m26,Government grants,162816000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+cb7_face,"7th convertible, face value",22200000000,KRW,2026-04-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260414002171,"0% coupon, 0% yield; holders can ask for cash from 2028-04-22"
+cb7_conv,"7th convertible, conversion price",28266,KRW,2026-04-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260414002171,no reset when the share price falls
+cb5_face,"5th convertible, face value left",945000000,KRW,2026-11-13,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901433,
+cb5_conv,"5th convertible, conversion price",23065,KRW,2026-08-13,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901433,"floor reached; can go back up to 32,950"
+pref_amount,Preferred issue,17799778584,KRW,2026-04-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260414002160,
+pref_conv,Preferred conversion price after reset,19790,KRW,2026-11-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900740,"floor; can go back up to 28,266"
+ceo_stake,Kang Saeil holding of votes,16.4,%,2026-12-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000427,
+group_stake,Kang and related holders,20.8,%,2026-12-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000427,
+ceo_pledge,Shares pledged by the CEO,324660,shares,2026-11-26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000340,for a KRW 1.7B loan at 7.5% to 2027-02-22
+tiger_stake,"Tiger Asset Management, incl. convertibles",6.85,%,2026-04-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260422000428,
+ipo_price,Listing price,18000,KRW,2023-04-28,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+teda9_n_low,"TED-A9 patients, 3.15M cells",6,patients,2023-05 to 2025-12,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_n_high,"TED-A9 patients, 6.30M cells",6,patients,2023-05 to 2025-12,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_p3off_low_0,"Movement score without other drugs (MDS-UPDRS Part III OFF), low dose, start",61.0,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_p3off_low_24,"Movement score without other drugs (MDS-UPDRS Part III OFF), low dose, 24 months",46.0,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,"one low-dose patient had died; averages fit 5 patients, so start and end groups differ [inference]"
+teda9_p3off_high_0,"Movement score without other drugs (MDS-UPDRS Part III OFF), high dose, start",57.67,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_p3off_high_24,"Movement score without other drugs (MDS-UPDRS Part III OFF), high dose, 24 months",39.17,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_totoff_low_0,"MDS-UPDRS total OFF, low dose, start",115.83,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_totoff_low_24,"MDS-UPDRS total OFF, low dose, 24 months",86.2,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,"one low-dose patient had died; averages fit 5 patients, so start and end groups differ [inference]"
+teda9_totoff_high_0,"MDS-UPDRS total OFF, high dose, start",121.0,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_totoff_high_24,"MDS-UPDRS total OFF, high dose, 24 months",86.0,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_hy_low_0,"Hoehn and Yahr stage OFF, low dose, start",3.67,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_hy_low_24,"Hoehn and Yahr stage OFF, low dose, 24 months",2.6,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,"one low-dose patient had died; averages fit 5 patients, so start and end groups differ [inference]"
+teda9_hy_high_0,"Hoehn and Yahr stage OFF, high dose, start",3.83,score,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_hy_high_24,"Hoehn and Yahr stage OFF, high dose, 24 months",2.17,score,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_on_low_0,"Hours a day ON without dyskinesia, low dose, start",6.59,hours,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_on_low_24,"Hours a day ON without dyskinesia, low dose, 24 months",10.35,hours,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,"one low-dose patient had died; averages fit 5 patients, so start and end groups differ [inference]"
+teda9_on_high_0,"Hours a day ON without dyskinesia, high dose, start",3.91,hours,baseline,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_on_high_24,"Hours a day ON without dyskinesia, high dose, 24 months",8.68,hours,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_p3off_low_12,"Change in Part III OFF, low dose",-12.7,points,12 months,reported,https://www.globenewswire.com/news-release/2025/07/21/3118506/0/en/S-BIOMEDICS-Cell-Therapy-for-Parkinson-s-Disease-Shows-Positive-Data-from-Its-Phase-1-2a-Clinical-Trial.html,
+teda9_p3off_high_12,"Change in Part III OFF, high dose",-15.5,points,12 months,reported,https://www.globenewswire.com/news-release/2025/07/21/3118506/0/en/S-BIOMEDICS-Cell-Therapy-for-Parkinson-s-Disease-Shows-Positive-Data-from-Its-Phase-1-2a-Clinical-Trial.html,
+teda9_p3off_chg_high_24,"Change in Part III OFF, high dose",-18.5,points,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_pet_high,"Dopamine transporter scan, posterior putamen, high dose",20.86,% change,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_pet_low,"Dopamine transporter scan, posterior putamen, low dose",-0.88,% change,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_deaths,Deaths (called not related),1,patients,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_sae,Patients with serious events (called not related),4,patients,24 months,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,
+teda9_approval_odds_co,Approval odds quoted by the company,10,%,2026-06-12,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260612901141,standard text in the filing
+p3_us_n,Planned US Phase 3 size,111,patients,2026,guidance,https://www.etoday.co.kr/news/view/2660264,secondary
+p3_us_ind,Planned US trial application,2027-Q1,date,2026-12-14,guidance,https://www.etoday.co.kr/news/view/2660264,"secondary; earlier targets were end-2025, H1 2026, Sept-Oct 2026"
+sham_effect,"Average gain after fake surgery, Part III OFF",4.3,points,9 trials,reported,https://pubmed.ncbi.nlm.nih.gov/35034910/,95% CI 3.1 to 5.6
+sham_steps,Gain after fake surgery in STEPS,10.1,points,12 months,reported,https://pubmed.ncbi.nlm.nih.gov/21565557/,"cell group 10.5, p=0.9"
+spheramine_open,Spheramine open-label gain,48,%,12 months,reported,https://pubmed.ncbi.nlm.nih.gov/16344341/,6 patients; controlled trial then failed
+bem_p3_high_18,"Bemdaneprocel high dose, Part III OFF",-23.0,points,18 months,reported,https://pubmed.ncbi.nlm.nih.gov/40240592/,
+bem_p3_high_36,"Bemdaneprocel high dose, Part III OFF",-17.9,points,36 months,reported,https://www.neurologylive.com/view/cell-therapy-bemdaneprocel-continues-show-positive-effects-parkinson-disease-36-months,secondary
+bem_p3_low_36,"Bemdaneprocel low dose, Part III OFF",-13.5,points,36 months,reported,https://www.neurologylive.com/view/cell-therapy-bemdaneprocel-continues-show-positive-effects-parkinson-disease-36-months,secondary
+bem_ph3_n,exPDite-2 size,102,patients,2026-11-02,reported,https://clinicaltrials.gov/study/NCT06944522,
+bem_ph3_pcd,exPDite-2 primary completion estimate,2028-10,date,2026-11-02,guidance,https://clinicaltrials.gov/study/NCT06944522,
+rag_p3,"Raguneprocel, Part III OFF",-9.5,points,24 months,reported,https://pubmed.ncbi.nlm.nih.gov/40240591/,
+stempd_low,"STEM-PD low dose, Part III OFF, median",-3.0,points,12 months,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13577911/,
+stempd_high,"STEM-PD high dose, Part III OFF, median",9.0,points,12 months,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13577911/,worse; 3 patients
+xs411_p3,"XS411, Part III OFF, average gain, more than",-30,points,6 months,reported,https://www.prnewswire.com/news-releases/new-progress--xellsmart-unveiled-phase-i-results-of-off-the-shelf-parkinsons-disease-cell-therapy-at-mds--completed-blinded-phase-ii-enrollment-302911915.html,company release; 9 patients
+aspen_low,"Sasineprocel low dose, Part III OFF",-15.5,points,12 months,reported,https://www.prnewswire.com/news-releases/aspen-neuroscience-announces-positive-12month-data-from-its-aspiro-clinical-trial-in-a-latebreaking-oral-presentation-at-the-adpd-2026-international-conference-on-alzheimers-and-parkinsons-diseases-302716505.html,
+aspen_high,"Sasineprocel high dose, Part III OFF",-13.5,points,12 months,reported,https://www.prnewswire.com/news-releases/aspen-neuroscience-announces-positive-12month-data-from-its-aspiro-clinical-trial-in-a-latebreaking-oral-presentation-at-the-adpd-2026-international-conference-on-alzheimers-and-parkinsons-diseases-302716505.html,
+price_jp,Japan price of Amchepry per patient,55306737,JPY,2026-05-20,reported,https://www.mhlw.go.jp/content/10808000/001699508.pdf,
+price_jp_cost,Product cost inside that price,42820163,JPY,2026-05-20,reported,https://www.mhlw.go.jp/content/10808000/001699508.pdf,KRW not converted
+jp_peak_pts,"Amchepry peak patients a year, forecast",133,patients,year 10,guidance,https://www.mhlw.go.jp/content/10808000/001699508.pdf,
+jp_peak_sales,"Amchepry peak sales a year, forecast",7400000000,JPY,year 10,guidance,https://www.mhlw.go.jp/content/10808000/001699508.pdf,
+ipo_price_us,US price assumed in the listing prospectus,135000,USD,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+ipo_peak_share,Peak share assumed in prospectus,0.2,% of all drug-treated patients,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+ipo_sales_2035,Partner sales assumed for 2035,784000000,USD,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+ipo_rnpv,Value put on TED-A9 in prospectus,67900000,USD,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,
+ipo_cogs,Production cost assumed,15,% of sales,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,no cost per dose disclosed
+ipo_sales_2025,Parent revenue forecast at listing for 2025,46695000000,KRW,2023-04-20,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230420000520,"actual 106,998,000"
+loa_neuro_p1,"Approval odds from Phase 1, neurology",5.9,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,
+loa_neuro_p2,"Approval odds from Phase 2, neurology",12.3,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,
+loa_neuro_p3,"Approval odds from Phase 3, neurology",46.0,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,
+loa_gene_p2,"Approval odds from Phase 2, gene therapy",19.3,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,
+loa_pd_compounds,"Parkinson compounds approved, 1999-2019",14.9,%,1999-2019,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC8150606/,per compound; original compounds 21.4%
+kr_pd_pts,Parkinson patients in Korea,120547,patients,2022,reported,https://www.jksgn.org/journal/view.php?doi=10.51638%2Fjksgn.2023.00052,
+us_dbs_pd,US brain-stimulator admissions for Parkinson,3700,patients a year,1996-2017 data,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC10593574/,"over 5,500 a year x 67.2%"
+kr_dbs,"New brain-stimulator patients in Korea, all diseases",150,patients a year,2015,reported,https://www.e-jmd.org/journal/view.php?doi=10.14802%2Fjmd.15043,
+elig_521,Parkinson patients who come to meet the 5-2-1 test,27.3,%,943 patients followed,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13161881/,
+elig_dbs,"Of those, possibly fit for brain stimulation",67.4,%,same,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13161881/,
+comp_aspen_price,Aspen Neuroscience share price,14.11,USD,2026-12-24,inference,https://stockanalysis.com/stocks/aspe/,from target 37.83 = +168.11%
+comp_aspen_shares,Aspen shares after listing,29485176,shares,2026-11-30,inference,https://www.sec.gov/Archives/edgar/data/2124080/000119312526431023/na-20261026.htm,"29,078,600 + 406,576"
+comp_aspen_mcap,Aspen market value,416000000,USD,2026-12-24,inference,https://stockanalysis.com/stocks/aspe/,
+comp_aspen_cash,Aspen cash plus net listing proceeds,180300000,USD,2026-09-30 pro forma,inference,https://www.biospace.com/press-releases/aspen-neuroscience-reports-third-quarter-2026-financial-results-and-provides-business-update,48.1M + 132.2M
+deal_bluerock_up,Bayer upfront for 59.2% of BlueRock,240000000,USD,2019-08,reported,https://www.bayer.com/media/en-us/bayer-acquires-bluerock-therapeutics-to-build-leading-position-in-cell-therapy/,plus up to 360M milestones
+deal_askbio_up,Bayer upfront for AskBio,2000000000,USD,2020-10-26,reported,https://www.bayer.com/media/en-us/bayer-acquires-asklepios-biopharmaceutical-to-broaden-innovation-base-in-cell-and-gene-therapy,plus up to 2B milestones
+roy_yonsei,Royalty owed to Yonsei,5,% of net sales,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,
+roy_jeil,Royalty owed to Jeil Pharmaceutical,2,% of net sales,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000505,plus 4% of sublicence income
+target_ds,DS Investment & Securities price target,65000,KRW,2026-06-16,consensus,https://www.mt.co.kr/stock/2026/06/16/2026061608353236156,secondary; single broker
+patent_us_diff,"US patent 11,655,450 on the cell-making method, expiry",2041-03-17,date,2026-12-24,reported,https://patents.google.com/patent/US11655450B2/en,Google Patents estimate
+fx_usdjpy,Yen per US dollar,161.95,JPY,2026-12-24,inference,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,173.21 / 1.0695
+fx_usdkrw,Won per US dollar,1334.76,KRW,2026-12-24,inference,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,1427.52 / 1.0695

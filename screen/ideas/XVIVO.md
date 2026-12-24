@@ -12,15 +12,15 @@ Makes machines and fluids that keep donor hearts, lungs, livers and kidneys aliv
 | Growth | +32% organic in Q3, +30% in nine months | 30 Sep 2026 | [Q3 call][call] |
 | Gross margin | 71% | 30 Sep 2026 | Gross profit [SEK 682M][st] |
 | Operating profit | SEK 128M | 30 Sep 2026 | [Statistics][st] |
-| Free cash flow | SEK 175M. Management calls total cash flow close to neutral | 30 Sep 2026 | [Statistics][st], [call][call] |
+| Free cash flow | About SEK 31M after all investment (corrected 24 December; the first look showed 175M from a data page) | 30 Sep 2026 | [Statistics][st], [call][call] |
 | EV/sales | 6.1x | 23 Dec 2026 | EV [SEK 5.83B][st] |
 | EV/gross profit | 8.5x | 23 Dec 2026 | My sum |
 | 52-week range | SEK 171.8 to 314.8. High of 547 in 2024 | 23 Dec 2026 | [Price history][px] |
 
 ## Why it could be much bigger
 
-- **The heart device works.** In a controlled European trial it cut severe early heart failure [by 76%][call], by the company's account. Europe has approved it.
-- **The US is next.** The FDA [accepted the filing in September][call]. Management hopes to launch in late 2027.
+- **The heart device looks useful, but proof is weaker than I first wrote.** The European trial just missed its main goal (p = 0.059). The [76% cut][call] in severe early heart failure is a secondary result (corrected 24 December). Europe has approved it.
+- **The US is next.** The FDA has received the filing. I could not confirm it was accepted. Management hopes to launch in late 2027, but past review times point to early 2028 (corrected 24 December).
 - **Real room.** The world did [10,286 heart transplants in 2024][world]. Three US trial patients brought in [about SEK 1M][call], so a third of all hearts would be worth about SEK 1.1B a year (my sum).
 - **Lung sales already grow fast:** thoracic was up [51%][call].
 
