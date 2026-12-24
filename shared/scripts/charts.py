@@ -6,7 +6,7 @@ def run(t):
     # 1 value vs price
     f,a=plt.subplots(figsize=(7,2.9)); cs=['Bear','Base','Bull']; vals=[V['val'][c] for c in cs]+[V['val']['W']]; lab=[f"{c} ({V['prob'][c]:.0%})" for c in cs]+['Weighted']
     b=a.barh(lab[::-1],vals[::-1],color=['#7f8fa6']+[CASE[c] for c in cs[::-1]],height=.55); a.axvline(r['price'],color=INK,lw=1.2,ls='--'); a.axvline(V['buy'],color=C[5],lw=1.2,ls=':'); mx=max(vals+[r['price']])
-    for y,v in zip(range(4),vals[::-1]): a.text(v+mx*.01,y,f'{s}{v:,.2f}' if v<20 else f'{s}{v:,.0f}',va='center')
+    for y,v in zip(range(4),vals[::-1]): a.text(v+mx*.01,y,f'{s}{v:,.2f}' if v<20 else f'{s}{v:,.0f}',va='center',zorder=5,bbox=dict(fc='white',ec='none',pad=.8))
     a.set_ylim(-.6,4.1); a.text(r['price'],3.72,f" price {s}{r['price']:,.2f}",fontsize=8.5); a.text(V['buy'],3.72,f"buy below {s}{V['buy']:,.2f} ",fontsize=8.5,ha='right' if V['buy']<r['price'] else 'left'); a.set_xlim(0,mx*1.15); a.grid(axis='y',visible=False); a.set_title('Value per share by scenario'); out('value.png')
     # 2 revenue by segment, base
     seg=[k for k in r['rows']['Base'] if k.startswith('rev_') and k not in('rev_d','rev_pf') and not k.endswith('_d')]; hs=[k for k in r['hist']['A'] if k.startswith('Revenue: ')]
@@ -38,6 +38,6 @@ def run(t):
     if R:
         f,a=plt.subplots(figsize=(7,2.6)); a.plot([f"{x['margin']:.0%}" for x in R],[x['g']*100 for x in R],'-o',color=C[0],ms=6)
         for i,x in enumerate(R): a.annotate(f"{x['g']:.0%} a year",(i,x['g']*100),xytext=(0,8),textcoords='offset points',ha='center',fontsize=8.5)
-        a.set_ylim(min(0,min(x['g'] for x in R)*100-5),max(x['g'] for x in R)*100*1.25+4); a.set_xlabel('Operating margin reached in year 10'); a.set_ylabel('% growth a year'); a.set_title('Revenue growth needed for 10 years to justify today\'s price'); out('reverse.png')
+        a.set_xlim(-.35,len(R)-.65); a.set_ylim(min(0,min(x['g'] for x in R)*100-5),max(x['g'] for x in R)*100*1.25+4); a.set_xlabel('Operating margin reached in year 10'); a.set_ylabel('% growth a year'); a.set_title('Revenue growth needed for 10 years to justify today\'s price'); out('reverse.png')
 if __name__=='__main__':
     for t in sys.argv[1:]: run(t)
