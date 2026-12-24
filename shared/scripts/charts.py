@@ -36,7 +36,7 @@ def run(t):
     # 5 reverse DCF
     R=[x for x in r['reverse'] if isinstance(x['g'],(int,float))]
     if R:
-        f,a=plt.subplots(figsize=(7,2.6)); a.plot([f"{x['margin']:.0%}" for x in R],[x['g']*100 for x in R],'-o',color=C[0],ms=6)
+        f,a=plt.subplots(figsize=(7,2.6)); a.plot([f"{x['margin']*100:g}%" for x in R],[x['g']*100 for x in R],'-o',color=C[0],ms=6)
         for i,x in enumerate(R): a.annotate(f"{x['g']:.0%} a year",(i,x['g']*100),xytext=(0,8),textcoords='offset points',ha='center',fontsize=8.5)
         a.set_xlim(-.35,len(R)-.65); a.set_ylim(min(0,min(x['g'] for x in R)*100-5),max(x['g'] for x in R)*100*1.25+4); a.set_xlabel('Operating margin reached in year 10'); a.set_ylabel('% growth a year'); a.set_title('Revenue growth needed for 10 years to justify today\'s price'); out('reverse.png')
 if __name__=='__main__':
