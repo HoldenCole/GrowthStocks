@@ -11,21 +11,40 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. Changing one assumption at a time moves the weighted value between about $10 and $15. With every choice made kindly to Caris it reaches about $18.
+**Why watch and not buy?** The price is {{price/ZV('start',2)-1:p}} above the top of my range. The weighted return is about {{V('irr5','W'):p}} a year, against 4.9% on a five-year Treasury bond. The plain average of the three returns is about {{V('irr5avg','W'):p}}. There is a {{V('prob','Bear'):p}} chance of losing about two thirds of the money over five years.
 
-**Why watch and not buy?** The price is {{price/ZV('start',2)-1:p}} above the top of my range. The weighted return is about {{V('irr5','W'):p}} a year, against 4.9% on a five-year Treasury bond, and the plain average of the three returns is about {{V('irr5avg','W'):p}}. There is a {{V('prob','Bear'):p}} chance of losing about 70% over five years. The next results can move the range either way. If cases grow five points a year faster than I assume, it becomes about $14 to $19, which includes today's price. If the new blood test rate fails, it becomes about $11 to $14.
+**How sure is that signal? Not very.** Small changes move it both ways. "Start" means the price falls inside the start-buying range. "Avoid" means it sits more than 25% above the top.
+
+| One change at a time | Weighted value | Start buying | Verdict |
+|---|---|---|---|
+| **As built** | {{V('val','W'):px2}} | {{ZV('start',0):px2}} to {{ZV('start',2):px2}} | **Watch** |
+| Cases grow 3.5 points a year faster to FY31 | $13.97 | $13.15 to $17.53 | **Start** |
+| Odds 20% bear, 50% base, 30% bull | $14.11 | $13.27 to $17.69 | **Start** |
+| All test prices 10% higher from 2027 | $13.92 | $13.11 to $17.48 | **Start** |
+| Odds of the big idea 6%, not 2% | $11.75 | $12.94 to $17.26 | **Start** |
+| Tissue price grows 2 points a year faster | $13.53 | $12.77 to $17.03 | Watch, by 15 cents |
+| Year-five sale value only, no cash flow model | $13.29 | $11.65 to $16.75 | Watch |
+| Odds 25% bear, 50% base, 25% bull | $12.93 | $12.25 to $16.34 | Watch |
+| Stock pay stays at 6.7% of sales, all cases | $11.57 | $11.07 to $14.77 | Watch |
+| Running costs 5% higher by FY30 | $11.21 | $10.76 to $14.35 | Watch |
+| No rise in the blood test price | $10.76 | $10.38 to $13.84 | Watch, by 10 cents |
+| Odds 35% bear, 50% base, 15% bull | $10.58 | $10.22 to $13.63 | **Avoid** |
+| Cases grow 2.5 points a year slower to FY31 | $10.30 | $9.98 to $13.30 | **Avoid** |
+| Tissue price falls 2 points a year | $10.06 | $9.77 to $13.03 | **Avoid** |
 
 The market values the company at about {{mktcap:m}}, or {{ev:m}} after its net cash. I count {{shares:n1}}M shares, with options and stock units by the accounting method. Counting every award in full gives 300.4M.
 
 {{BUYZONE}}
 
+**Why two different returns?** The first table gives {{V('irr5','W'):p}} a year from today, this one {{ZV('today',2):p}}. The first uses the share price I expect in 2031 and leaves out the big idea. This one assumes the price drifts to my fair value, which includes the cautious cash flow model and the big idea, while that value grows {{K('wacc'):p1}} a year. On the first measure the top of the range would be about $15.35. The signal would be the same.
+
 ## The case in five points
 
 1. **The science is strong.** Caris reads nearly all the genes, and which ones are active, in each tumour sample. Many rivals read a list of a few hundred. It holds 1.2 million tumour profiles, which are hard to copy.
-2. **Growth is good but not the best.** Cases rose 21% in the September quarter. Tempus grew 32%, Guardant 58% and Natera 61% in cancer tests. Caris guides to 23% for the December quarter.
+2. **Growth is good but not the best.** Cases rose 21% in the September quarter. Tempus grew 32%, Guardant 58% and Natera 61% in cancer tests. Caris guides to 23% for the December quarter, and growth has risen each quarter this year.
 3. **The price per test is rising far more slowly than the company says.** It reports a 19% rise in a year. Following the same tests over time, I get 0% to 7%. I use about 4%.
 4. **Profit is close to zero once you clean it.** Reported EBITDA was $232M over the last four quarters. About $141M of that was late payment for older tests, and $70M of stock pay was left out. What remains is about $21M.
-5. **Four things could hurt at once.** A Justice Department case with no reserve, an unconfirmed theft of patient data, a very high test price that can be cut, and 25M of the founder's shares pledged for personal loans.
+5. **Four things could hurt at once.** A Justice Department case with no reserve, an unconfirmed theft of patient data, a very high test price that insurers may push down after 2029, and 25M of the founder's shares pledged for personal loans.
 
 ![Value per share by scenario against today's price](charts/value.png){4.4}
 
@@ -45,32 +64,33 @@ Payments for older tests are real cash. Insurers pay late, and Caris books the e
 
 **Second, the price per test.** The 19% compares two estimates, $3,335 a year ago and $3,992 now. The first was too low. Tests done in 2025 were first booked at $3,678 each. Adding the $46M collected on older tests in 2026 lifts that to as much as $3,910. Tests done in the first nine months of 2026 are booked at $3,917. So the like-for-like rise is between 0% and 7%. Later payments on 2026 tests could still add to it.
 
-There is a stricter test and a kinder one. Since Caris raised its estimates in late 2025, the price has gone up 9.5% in three quarters. Part of that is more tests moving to MI Cancer Seek, for which Medicare pays $8,455. That move is about three quarters done. If I took the full 19% as real and made prices 10% higher from 2027, my base value would be about $16, still below the price.
+There is a stricter test and a kinder one. Since Caris raised its estimates in late 2025, the price has gone up 9.5% in three quarters. Part of that is more tests moving to MI Cancer Seek, for which Medicare pays $8,455. That move is about three quarters done. The December guide points to about $4,077 a case, another 2%, with no older payments. My forecast starts there. If I took the full 19% as real and made prices 10% higher from 2027, the signal would turn to start buying.
 
 ## Where I differ from the market, and why the market may be right
 
-**On sales, I hardly differ.** I have ${{R('rev','Base','FY27'):n}}M for FY27 against consensus of $1,254M, and ${{R('rev','Base','FY30'):n}}M for FY30 against $1,901M.
+**On sales, I am slightly higher.** I have ${{R('rev','Base','FY27'):n}}M for FY27 against consensus of $1,254M, and ${{R('rev','Base','FY30'):n}}M for FY30 against $1,901M. My FY27 figure includes $30M for older tests.
 
-**On profit, I am lower in the near years.** I have EBITDA after stock pay of {{R('ebitda','Base','FY27'):m}} for FY27 against about $140M, and {{R('ebitda','Base','FY28'):m}} for FY28 against $191M. By FY30 the gap closes: {{R('ebitda','Base','FY30'):m}} against $236M. I assume costs keep rising with the sales team, which grew from 270 to 325 people between March and September. Matching analyst costs would lift my weighted value by only about $0.60.
+**On profit, I am close for 2027 and lower after.** I have EBITDA after stock pay of {{R('ebitda','Base','FY27'):m}} for FY27 against about $140M, {{R('ebitda','Base','FY28'):m}} for FY28 against $191M, and {{R('ebitda','Base','FY30'):m}} for FY30 against $236M. I assume costs keep rising with the sales team, which grew from 270 to 325 people between March and September.
 
-**The real gap is what that profit is worth.** The average analyst target is $30 and the lowest is $18. Guardant and Natera fetch 15 to 19 times sales today, but they grow about 40% a year. By 2031 I have Caris growing 10% in the base case and 16% in the bull case, so I compare it with companies that grow like that now. All EBITDA figures here are after stock pay.
+**The real gap is what that profit is worth.** The average analyst target is $30 and the lowest is $18. Guardant and Natera fetch 15 to 19 times sales today, but they grow about 40% a year. By 2031 I have Caris growing 9% in the base case and 16% in the bull case, so I compare it with companies that grow like that now. All EBITDA figures here are after stock pay.
 
 | | Growth | EBITDA margin | EV / sales | EV / EBITDA |
 |---|---|---|---|---|
-| **My base case, 2031** | 10% | {{R('ebitda','Base','FY31')/R('rev','Base','FY31'):p}} | {{ZV('sBase',1):x}} | {{14*R('ebitda_adj','Base','FY31')/R('ebitda','Base','FY31'):x}} |
+| **My base case, 2031** | 9% | {{R('ebitda','Base','FY31')/R('rev','Base','FY31'):p}} | {{ZV('sBase',1):x}} | {{13*R('ebitda_adj','Base','FY31')/R('ebitda','Base','FY31'):x}} |
 | Quest and Labcorp | 6% to 9% | 16% to 20% | 2.6x to 3.0x | 15x to 16x |
 | NeoGenomics | 11% | 3% | 3.4x | n/m |
-| **My bull case, 2031** | 16% | {{R('ebitda','Bull','FY31')/R('rev','Bull','FY31'):p}} | {{ZV('sBull',1):x}} | {{21*R('ebitda_adj','Bull','FY31')/R('ebitda','Bull','FY31'):x}} |
+| **My bull case, 2031** | 16% | {{R('ebitda','Bull','FY31')/R('rev','Bull','FY31'):p}} | {{ZV('sBull',1):x}} | {{18*R('ebitda_adj','Bull','FY31')/R('ebitda','Bull','FY31'):x}} |
 | Veracyte | 18% | 19% | 4.3x | 22.9x |
 | Agilent | 9% | 30% | 7.1x | 24.0x |
 
-My base multiple is a little above the big labs on profit, because Caris would still be widening its margin. My bull multiple is above Veracyte's.
+My base multiple is a little above the big labs on profit, because Caris would still be widening its margin. My bull multiple matches Veracyte, the closest fit.
 
 **Why the market may be right.**
 
 - Caris sells at {{C('EV / sales'):x}} sales, against {{C('EV / sales','peer'):x}} for the middle peer. It made a net profit over the last four quarters. Tempus, Guardant and Natera did not.
 - Abbott paid roughly 7 times sales for Exact Sciences in March. The same multiple here would be about $27 a share. A buyer is unlikely while the founder holds 43.9%.
-- Blood tests grew 67% in the quarter by my count. If total cases grow five points a year faster than I assume to FY31, the base value is about $19.
+- Growth may keep speeding up. Asked whether 2027 cases should grow faster than the 20% of 2026, the finance chief said "It's a fair assumption", without guiding. I use 21%, then a steady slowdown. Growth of 3.5 points a year more to FY31 turns the signal to start buying.
+- Private insurers paid a median of $8,455 for the tissue test in the first half of 2025, by Medicare's own file. That is strong evidence that the high price is real today.
 
 **What the price assumes.** At a 17% operating margin, sales must grow {{REV(2)['g']:p}} a year for ten years to reach {{REV(2)['rev']:m}}. Leaving out payments for older tests, that is about 18%. My base case grows about 10% a year and my bull case about 16%. I checked how often this happens. Of 119 US companies this size that had just grown 25% or more a year, 17 grew 10% a year over the next ten years and 9 grew 16%. Many of the others were taken over or stopped filing.
 
@@ -87,7 +107,7 @@ Suppose a yearly blood draw becomes as normal as a cholesterol test. The US has 
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the part that fits your search best.** The price needs about a {{FR('odds'):p}} chance of it. I give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}, the middle of my start range. At 5% the value is {{FR('v5'):px}}. At 10% it is {{FR('v10'):px}}, about today's price.
+**This is the part that fits your search best.** The price needs about a {{FR('odds'):p}} chance of it. I give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}, the middle of my start range. At 5% the value is {{FR('v5'):px}}. At 10% it is {{FR('v10'):px}}, near today's price. At 6% today's price would fall inside my start range, so this small number matters.
 
 **Why so low?** None of the 119 fast growers grew this fast for another ten years. And Caris is behind in this race.
 
@@ -106,15 +126,15 @@ Caris tests tumours so that doctors can choose a treatment. Insurers and Medicar
 
 | Product | Q3 2026 | FY31, base | What to know |
 |---|---|---|---|
-| Tissue tests (MI Profile) | {{HQ('Revenue: Tissue tests','2026-09-30'):m}} | {{R('rev_tissue','Base','FY31'):m}} | About 48,900 cases, up 13%. Medicare pays $8,455 for the newest version, against $5,000 for the next best paid rivals |
-| Blood tests (Caris Assure) | {{HQ('Revenue: Blood tests for treatment choice','2026-09-30'):m}} | {{R('rev_blood','Base','FY31'):m}} | About 12,600 cases, up 67%. Guardant runs 117,000 cancer tests a quarter |
+| Tissue tests (MI Profile) | {{HQ('Revenue: Tissue tests','2026-09-30'):m}} | {{R('rev_tissue','Base','FY31'):m}} | About 50,000 cases, up about 16%. Medicare pays $8,455 for the newest version. The next best paid tissue test gets $4,500 |
+| Blood tests (Caris Assure) | {{HQ('Revenue: Blood tests for treatment choice','2026-09-30'):m}} | {{R('rev_blood','Base','FY31'):m}} | About 11,500 cases, up about 50%. Guardant runs 117,000 cancer tests a quarter |
 | Pharma services and data | {{HQ('Revenue: Pharma services and data','2026-09-30'):m}} | {{R('rev_pharma','Base','FY31'):m}} | Lumpy, from $5M to $35M a quarter. Long contracts still to deliver total only $11M |
 | Relapse and screening tests | none yet | {{R('rev_new','Base','FY31'):m}} | Relapse test planned for December. I found no launch notice |
 | Payments for older tests | {{HQ('Revenue: Payments for older tests','2026-09-30'):m}} | none | Fades out |
 
-The tissue and blood split is partly my estimate. Caris stopped giving it by price in the second quarter. From January it will report total cases only, so outsiders will see less just as the mix matters more.
+**The split is my estimate.** Caris stopped giving it in the third quarter. It said both tests sped up from the second quarter, when tissue grew 13% and blood 50%, and that the mix was in line with the past two quarters. That puts blood growth between 50% and 67%, most likely near the low end.
 
-**The January rate rise is not final.** Medicare's preliminary rate for the blood test is $5,250 from 1 January, up from $3,649. I could not find a final list. If every insurer followed, it would be worth about $54M a year at today's volume. If only Medicare paid it, about $20M. My base case reaches a bit over half of the full rise in 2028. Without any rise, my base value falls from {{V('val','Base'):px}} to about $8.70.
+**The January rate rise is likely but not final.** Medicare's preliminary rate for the blood test is $5,250 from 1 January, up from $3,649. I checked it in Medicare's own file. The final list was not posted on 24 December. The figure is the middle of what private insurers paid in early 2025, set by a formula, so I give failure only 10%. For the same reason it does not prove that private insurers will now pay 44% more. Medicare alone is worth about $18M a year at today's volume, every insurer about $49M. My base case takes 57% of the full rise by 2029: Medicare, plus contracts priced as a share of its rate.
 
 **Rivals.** Tempus and Foundation Medicine lead in tissue, Guardant in blood, Natera in relapse testing. Natera ran about 316,000 relapse tests in the quarter at about $1,290 each. Management says only about 35% of patients who could use treatment-choice tests get one, so there is room for several.
 
@@ -135,65 +155,65 @@ The tissue and blood split is partly my estimate. Caris stopped giving it by pri
 
 The FY25 figure for older tests counts money for tests done before that year. FY26 counts by quarter, which gives a larger number.
 
-- **Costs rise almost as fast as gross profit.** In the September quarter, gross profit without older tests was about $56M higher than a year before. Running costs were $48M higher. I keep about a quarter of new sales as EBITDA before stock pay to FY31.
-- **The final margin is a judgment.** I use {{K('tm'):p}} after stock pay. Exact Sciences, the largest cancer screening company, still made an operating loss on $3.2B of sales in 2025. Quest and Labcorp earn 16% to 20% before depreciation.
+- **Costs rise almost as fast as gross profit.** In the September quarter, gross profit without older tests was about $56M higher than a year before. Running costs were $48M higher. Over that year 18% of new sales, without older payments, became EBITDA before stock pay. I assume 25% to FY31. The blood rate rise costs nothing to earn, and lab costs per test should fall, but this is a hope with one good year behind it.
+- **The final margin is a judgment.** I use {{K('tm'):p1}} after stock pay. Exact Sciences, the largest cancer screening company, still made an operating loss on $3.2B of sales in 2025. Quest and Labcorp earn 16% to 20% before depreciation.
+- **Stock pay falls slowly.** It is 6.7% of sales now. I take it to 6.0% in FY31 and 5.5% in FY36. At Exact Sciences it was 9.9% at $2.1B of sales and 6.7% at $3.2B.
 - **Cash is sound.** Caris holds {{HQ('Cash, restricted cash and marketable securities','2026-09-30'):m}} against a $400M loan at 8.7%, due in April 2031, with interest only until then. It must keep $50M of cash. A change of control is a default.
 - **Last quarter burned {{abs(HQ('Free cash flow (CFO less capex)','2026-09-30')):m}}.** Supplies have more than doubled this year, to {{HQ('Inventory','2026-09-30'):m}}. Management plans no further build by year end.
-- **Tax losses help.** About $1.3B of federal losses shelter profit into FY34. Most can cover only 80% of income. The company's ownership check stops at December 2024, before the 2025 listing. Losing them all costs about $0.40 a share.
+- **Tax losses help.** About $1.3B of federal losses shelter profit into FY34. Most can cover only 80% of income. The company's ownership check stops at December 2024, before the 2025 listing. Losing them all costs about $0.50 a share.
 
 ![Free cash flow and net cash by scenario](charts/cash.png){4.2}
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model, followed by ten years of fading growth, equally with a sale at the end of 2031. Stock pay counts as a real cost. For the base case the first gives {{V('dcf','Base'):px}} and the second {{V('pvexit','Base'):px}}. As a cross-check, a simple sum of the parts at the sales multiples of similar companies gives about $9, $16 and $27 for low, middle and high multiples. The discount rate is {{K('wacc'):p1}}, about 5.5 points over the ten-year Treasury.
+I weight a ten-year cash flow model, followed by ten years of fading growth, equally with a sale at the end of 2031. Stock pay counts as a real cost. For the base case the first gives {{V('dcf','Base'):px}} and the second {{V('pvexit','Base'):px}}. As a cross-check, a simple sum of the parts at the sales multiples of similar companies gives about $9, $17 and $27 for low, middle and high multiples. The discount rate is {{K('wacc'):p1}}, about 5.5 points over the ten-year Treasury.
+
+**The cash flow half is the cautious half.** It values Caris at {{V('imp','Base'):x}} EBITDA before stock pay in 2036. My ten-year return figures use {{K('exit_eb10','Base'):x}} for the same company in the same year. That is about 16x after stock pay, close to what Quest fetches today. The gap comes from charging {{K('wacc'):p1}} for ever to a business that by then grows about 5%. I keep both. A buyer may pay the higher figure, but it assumes that today's multiples last ten years.
 
 | | What happens | Revenue FY31 | EBITDA before stock pay FY31 |
 |---|---|---|---|
-| Bear ({{V('prob','Bear'):p}}) | The data theft proves true and some hospitals leave. Insurers cut the tissue price by about a quarter by 2031. The new blood rate does not stick. Legal costs reach $109M. The founder's lenders sell | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
-| Base ({{V('prob','Base'):p}}) | Management delivers on time. The December guide is met, cases grow 18% in 2027 and Medicare pays $5,250 for blood. New tests stay small | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
-| Bull ({{V('prob','Bull'):p}}) | All insurers follow the blood rate, the relapse test wins customers, drug firms buy the data and screening sells {{R('dt_n','Bull','FY31'):n}},000 tests a year by 2031 | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
+| Bear ({{V('prob','Bear'):p}}) | The data theft proves true and some hospitals leave. Insurers push back, and the next Medicare reset in 2030 brings the tissue price down 28% by 2033. Private insurers do not follow the blood rate. Legal costs reach $109M. Falling shares force the founder's lenders to sell. Management cuts costs, stops screening work and makes only small profits | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
+| Base ({{V('prob','Base'):p}}) | Management delivers on time. The December guide is met on cases and price, cases grow 21% in 2027 and Medicare pays $5,250 for blood. New tests stay small | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
+| Bull ({{V('prob','Bull'):p}}) | Cases grow 25% in 2027. All insurers follow the blood rate, the relapse test wins customers, drug firms buy the data and screening sells {{R('dt_n','Bull','FY31'):n}},000 tests a year by 2031 | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** My rough chances by 2031 are 25% for a hard cut to the tissue rate, 25% for the blood rate failing, 20% for a confirmed theft that costs customers and 15% for a large settlement. At least one happens about 60% of the time, and two or more about 20%. I add 15 points for plain failure with no shock: slower growth while costs keep rising. That gives {{V('prob','Bear'):p}}. The bull case needs growth that 9 of 119 similar companies reached, so {{V('prob','Bull'):p}} is generous. If you think I am too gloomy, 25% bear and 25% bull gives {{.25*V('val','Bear')+.5*V('val','Base')+.25*V('val','Bull'):px}}.
+**Why these odds.** I ran each bad event, alone and together, through the base case. My chances by 2032 are judgments.
 
-**What moves the answer.** This table changes the base case only, unless it says otherwise.
+| Event | Chance | Base value if only this happens |
+|---|---|---|
+| Hard cut to the tissue price from 2030 | 20% | $5.61 |
+| Blood price does not rise at all | 10% | $8.48 |
+| Theft confirmed and customers leave | 20% | $8.56 |
+| Large settlement ($100M) | 15% | $10.91 |
+| No shock, but growth halves and costs fall only 12% | 15% | $6.15 |
 
-| Change | Base value | Weighted value | Start buying |
-|---|---|---|---|
-| As built | {{V('val','Base'):px}} | {{V('val','W'):px}} | {{ZN('start')}} |
-| Tissue price grows 2 points a year faster | $15.40 | $13.90 | $13 to $17 |
-| Tissue price falls 2 points a year instead | $8.40 | $10.80 | $10 to $14 |
-| No rise in the blood price | $8.70 | $10.90 | $11 to $14 |
-| Cases grow 5 points a year faster to FY31 | $18.70 | $15.40 | $14 to $19 |
-| Selling, admin and research costs 10% lower by FY30 | $14.10 | $13.30 | $13 to $17 |
-| My 2031 multiples 18x base and 25x bull | $13.20 | $13.50 | $13 to $17 |
-| Discount rate 9%, all cases | $13.70 | $14.20 | $13 to $17 |
-| Justice Department settlement of $300M | $11.10 | $12.00 | $11 to $15 |
+All combinations together are worth $11.87 a share. The three cases match that with a bear chance of 29%, which I round to {{V('prob','Bear'):p}}. The bull case needs growth that 9 of 119 similar companies reached, so {{V('prob','Bull'):p}} is generous.
 
 ## Catalysts and entry
 
 - **Any day:** the final Medicare rate list for 2027, and any company statement on the data theft claim.
-- **January 2027:** early volume figures. The test is 65,000 cases in the December quarter.
-- **Late February or early March:** December results and the 2027 guide. This is the first quarter meant to be free of payments for older tests, so the price per test will show plainly.
+- **January 2027:** early volume figures. The guide is 65,000 cases in the December quarter.
+- **Late February or early March:** December results and the 2027 guide. This is the first quarter meant to be free of payments for older tests, so the price per test will show plainly. The guide implies about $4,077. Above $4,130 is good news, below $4,000 is bad.
 - **About March:** the annual report, with the first formal opinion on accounting controls, and the first reading of the large screening trial.
 
 **Chart.** The stock is {{abs(T['dd_high']):p}} below its October high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It fell 22% on the day of the November guide and a further 24% in the week of the theft claim. The May low of $14.19 sits inside my start-buying range, so a return to it would be a chance to buy if the facts hold.
 
 ## Main risks to owning it
 
-- **One very high price.** $8,455 is almost 70% above the next best paid cancer test. Under a bill Congress has passed, Medicare could cut lab prices by up to 15% a year from 2028 to 2030. Caris expects no cut to its own tests before 2029.
-- **The Justice Department.** It asked in March 2025 for records on billing dates. Caris paid $2.9M in 2022 for claims before 2018. Genomic Health paid $32.5M over the same rule. The law allows triple damages. No range is disclosed, so the $15M in my base case and the $60M in my bear case are placeholders.
-- **The data theft claim.** A criminal group listed about 25 million records on 17 November, and two class actions followed. Caris has not confirmed a breach in any filing I found. 23andMe settled for about $47M over 6.9 million people.
+- **One very high price.** $8,455 is 88% above the next best paid tissue test. It looks safe for now: Medicare's preliminary 2027 file leaves it unchanged, because private insurers paid a median of exactly that. A cut would need the next price reset, about 2030, or a separate coverage decision. Private contracts can be reopened sooner.
+- **The Justice Department.** It asked in March 2025 for records on billing dates, in a False Claims Act investigation. The latest quarterly report says it is too early to assess. Caris paid $2.9M in 2022 for claims before 2018. Genomic Health paid $32.5M over the same rule. The law allows triple damages. No range is disclosed, so the $15M in my base case and the $60M in my bear case are placeholders.
+- **The data theft claim.** A criminal group listed about 25 million records on 17 November, and two class actions followed. Caris has not confirmed a breach in any filing I found. Its last quarterly report came out before the claim. 23andMe settled for about $47M over 6.9 million people.
 - **The founder's loans.** A forced sale would add 25M shares to a market that trades about 4M a day.
 
-**It is 2030 and the stock is down about 70%. What happened?** The theft was real, and hospital groups moved new patients to Tempus. Insurers stopped paying almost twice the going rate for tissue tests. Sales peaked at {{R('rev','Bear','FY28'):m}} in FY28 and fell to {{R('rev','Bear','FY30'):m}} in FY30. Gross margin dropped from {{R('gp','Bear','FY28')/R('rev','Bear','FY28'):p}} to {{R('gp','Bear','FY30')/R('rev','Bear','FY30'):p}}. Management cut costs hard, but gross profit fell faster.
+**It is late 2031 and the stock is down about two thirds. What happened?** The theft was real, and hospital groups sent new patients to Tempus. Then insurers and Medicare stopped paying almost twice the going rate for tissue tests. Sales peaked at ${{R('rev','Bear','FY29'):n}}M in FY29 and fell to ${{R('rev','Bear','FY31'):n}}M in FY31. Gross margin dropped from {{R('gp','Bear','FY29')/R('rev','Bear','FY29'):p}} to {{R('gp','Bear','FY31')/R('rev','Bear','FY31'):p}}. Management cut costs from 2028 and stayed just profitable. Nobody paid a growth price any more.
 
-**What would make me change my mind (up).** Cases growing 23% or more through 2027, with a price per case above $4,250 and no help from older tests. I assume 18% and about $4,140. EBITDA after stock pay, without older payments, above $35M by the June quarter. I expect about $18M. A final $5,250 rate that commercial insurers follow.
+**What would make me change my mind (up).** Cases growing 25% or more through 2027, with a price per case above $4,300 and no help from older tests. I assume 21% and about $4,185. EBITDA after stock pay, without older payments, above $35M by the June quarter. I expect about $23M. A final $5,250 rate that commercial insurers follow.
 
-**What I would sell on, if I owned it.** Case growth below 12% for two quarters. A price per case that falls while the company stops explaining the mix. A confirmed theft with hospitals leaving. Any sale of the pledged shares.
+**What I would sell on, if I owned it.** Case growth below 12% for two quarters in 2027. A price per case that falls while the company stops explaining the mix. A confirmed theft with hospitals leaving. Any sale of the pledged shares.
 
 ## What I could not verify
 
-- **The final 2027 rate for the blood test.** The Medicare file was not posted when I checked.
+- **The final 2027 rate for the blood test.** Medicare had not posted the final file on 24 December.
+- **The size of the founder's loan.** The proxy gives the 25M pledged shares but not the debt. The latest quarterly report does not mention the pledge.
 - **Any settlement figure or breach finding.** Both costs in my model are placeholders.
 - **Costs by product.** Caris gives one average cost per case. My split between tissue and blood, and the cost of the new tests, are guesses.
 - **Company comments from calls.** They come from third-party transcripts. So does the $90M of older payments in Q4 2025.

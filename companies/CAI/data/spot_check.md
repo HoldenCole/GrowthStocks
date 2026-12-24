@@ -1,4 +1,4 @@
-# CAI spot check: ten key inputs against the filings
+# CAI spot check: twelve key inputs against the filings
 
 Filings and the SEC's company facts file for CIK 2019410 were opened on 2026-12-24. US$ millions unless shown. "10-Q" is the report for 30 September 2026.
 
@@ -12,12 +12,14 @@ Filings and the SEC's company facts file for CIK 2019410 were opened on 2026-12-
 | 6 | Loan and finance leases in the books | 393.267 | $393,178,000 + $89,000 = $393,267,000. The amount owed is $400 million | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
 | 7 | Supplies in stock | 138.372 | $138,372,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
 | 8 | Common shares, 2 November 2026 | 286.784504 | 286,784,504 | Yes | [10-Q cover](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
-| 9 | Options and stock units | 16.257198 at $11.33; 8.072913 | 16,257,198 at $11.33; 8,072,913 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 9 | Options and stock units | Vested 13.042687 at $9.72; unvested 3.214511 at $17.86; stock units 8.072913 | 16,257,198 at $11.33, of which 13,042,687 at $9.72 can be exercised; 8,072,913. The unvested line is the difference | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
 | 10 | Federal tax losses, end of 2025 | 1,300 | $1.3 billion, mostly limited to 80% of income | Yes | [10-K tax note](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000016/R74.htm) |
+| 11 | Medicare blood test rate, 2027 (preliminary) | 5,250 from 3,649.48 | 0485U: $5,250.00 from $3,649.48; private median $5,250.00 | Yes | Medicare's preliminary 2027 file, dated 21 September 2026, from the PAMA pages on cms.gov |
+| 12 | Medicare tissue test rate, 2027 (preliminary) | 8,455, no change | 0211U: $8,455 in both years; private median $8,455.00 | Yes | Same file |
 
 **Weaker inputs, not checked against a filing.**
 
 - The $90 million of older payments in Q4 2025 is the company's rounded figure, from a call transcript.
-- The $5,250 blood test rate for 2027 is Medicare's preliminary figure, reported by a trade blog. I found no final list.
-- The tissue and blood split since the June quarter of 2026 uses my own estimate of the blood price.
+- The $5,250 blood test rate for 2027 is preliminary. Medicare had not posted the final list on 24 December 2026.
+- The tissue and blood split since the June quarter of 2026 is my estimate. The company gives total cases only. For Q3 I use 50.0 thousand tissue and 11.5 thousand blood.
 - The settlement ($15 million base, $60 million bear) and breach costs are placeholders.

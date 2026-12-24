@@ -1,0 +1,21 @@
+state,odds,value_per_share,terminal_margin
+no shock (base),0.2162,11.12,
+no shock (bull),0.2,26.52,
+tissue,0.104,5.61,0.055
+blood,0.0462,8.48,0.117
+theft,0.104,8.56,0.138
+settlement,0.0734,10.91,0.154
+tissue + blood,0.0116,3.42,0.04
+tissue + theft,0.026,3.9,0.041
+tissue + settlement,0.0184,5.4,0.055
+blood + theft,0.0116,6.18,0.1
+blood + settlement,0.0082,8.27,0.117
+theft + settlement,0.0184,8.35,0.138
+tissue + blood + theft,0.0029,2.19,0.04
+tissue + blood + settlement,0.002,3.21,0.04
+tissue + theft + settlement,0.0046,3.69,0.041
+blood + theft + settlement,0.002,5.97,0.1
+tissue + blood + theft + settlement,0.0005,1.97,0.04
+plain failure,0.15,6.15,0.084
+all states weighted,1,11.87,
+bear odds that match,0.2855,2.97,
