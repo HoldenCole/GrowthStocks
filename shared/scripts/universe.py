@@ -30,6 +30,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'SLX':  ('Silex Systems', None, 'a/ASX-SLX', 'AUD', 'ITA'),
  # fourth wave: second search of Japan, South Korea and Europe
  'PRIUA':('Primoco UAV', None, 'a/PRA-PRIUA', 'CZK', 'ITA'),
+ 'ONWD': ('ONWARD Medical', None, 'a/EBR-ONWD', 'EUR', 'XBI'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),

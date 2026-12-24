@@ -1,0 +1,297 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price (Euronext Brussels),2.0,EUR,2026-12-24,reported,https://stockanalysis.com/quote/ebr/ONWD/history/,secondary
+px_52w_high,"52-week high, intraday",4.79,EUR,2026-01-22,reported,https://stockanalysis.com/quote/ebr/ONWD/history/,secondary
+px_52w_low,"52-week low, intraday",1.22,EUR,2026-11-23,reported,https://stockanalysis.com/quote/ebr/ONWD/history/,secondary
+turnover_60d,"Average daily value traded, 60 days",461000,EUR,2026-12-24,inference,https://stockanalysis.com/quote/ebr/ONWD/history/,computed from the raw price file (close x volume)
+shares_out,Ordinary shares issued,69528780,shares,2026-04-20,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=192037,AFM register
+mktcap,Market value at EUR 2.00,139057560,EUR,2026-12-24,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=192037,shares x price
+ev_sales,EV / trailing sales (site figure),8.47,x,2026-12,reported,https://stockanalysis.com/quote/ebr/ONWD/statistics/,secondary; sales include grants
+ev_net,Enterprise value using 30 Sep 2026 cash and EUR 20M new debt,85657560,EUR,2026-12-24,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,139.06 - 73.4 + 20.0; ignores Q4 burn and pension liability
+employees,Employees,137,people,2026-12,reported,https://stockanalysis.com/quote/ebr/ONWD/statistics/,secondary
+units_q1-2025,ARC-EX units Q1-2025,10,units,Q1-2025,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/333134-q1-2025-tu/,
+units_q2-2025,ARC-EX units Q2-2025,20,units,Q2-2025,inference,https://stockanalysis.com/quote/ebr/ONWD/transcripts/356374-h1-2025/,30 in the half less 10
+units_h1-2025,ARC-EX units H1-2025,30,units,H1-2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539,159 is stated as +430%
+units_q3-2025,ARC-EX units Q3-2025,40,units,Q3-2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2511-01235,
+units_q4-2025,ARC-EX units Q4-2025,47,units,Q4-2025,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2603-02130,117 less 70
+units_fy2025,ARC-EX units FY2025,117,units,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2603-02130,
+units_q1-2026,ARC-EX units Q1-2026,70,units,Q1-2026,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/629041-q1-2026-tu/,supplied; about a third were VA units on paid evaluation
+units_q2-2026,ARC-EX units Q2-2026,89,units,Q2-2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539,159 less 70
+units_h1-2026,ARC-EX units H1-2026,159,units,H1-2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539,sold or supplied via paid evaluation
+units_q3-2026,ARC-EX units Q3-2026,88,units,Q3-2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,sold or supplied via paid evaluation; most for home
+clinics_us_2025-09-30,US clinics with ARC-EX,60,clinics,2025-09-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2511-01235,"US, more than"
+clinics_us_2025-12-31,US clinics with ARC-EX,80,clinics,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2603-02130,"US, more than; company says about 25% of specialised US clinics"
+clinics_us_2026-06-30,US clinics with ARC-EX,130,clinics,2026-06-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539,"US, more than"
+clinics_us_2026-09-30,US clinics with ARC-EX,150,clinics,2026-09-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,US clinics and VA sites
+clinics_ww,Clinics worldwide with ARC-EX,170,clinics,2026-09-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,more than
+px_clinic,"List price, clinic system",39000,USD,2026-03-31,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/418902-h2-2025/,call transcript
+px_home,"List price, home system",29000,USD,2026-03-31,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/418902-h2-2025/,call transcript
+rev_unit_fy25,Product revenue per unit,31966,EUR,FY2025,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,3740/117
+rev_unit_h126,Product revenue per unit,21503,EUR,H1 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,3419/159; includes units on rental
+rev_unit_q326,Product revenue per unit,22727,EUR,Q3 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,2.0M/88
+rev_prod_q126,Product revenue,1300000,EUR,Q1 2026,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/629041-q1-2026-tu/,rounded
+rev_prod_q226,Product revenue,2119000,EUR,Q2 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,3.419M less rounded 1.3M
+rev_prod_q326,Product revenue,2000000,EUR,Q3 2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,rounded; so flat or slightly down on Q2
+rev_tot_q326,Total revenue including grants,2500000,EUR,Q3 2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,rounded
+va_conv,VA paid evaluations that become purchases,90,%,H1 2026,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/638660-h1-2026/,more than; company statement
+va_eval_days,VA paid evaluation length,90,days,Q3 2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,was 60
+va_hubs,VA spinal hubs that had ordered,11,of 25,2026-03,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/418902-h2-2025/,two-thirds by Q3 2026; target was all by end-2026
+patients_per_clinic_unit,Patients served per clinic device,17.5,patients,2025,inference,https://stockanalysis.com/quote/ebr/ONWD/transcripts/356374-h1-2025/,midpoint of company 15 to 20
+self_pay_sold,Self-pay home units sold or ordered,18,units,2026-03-06,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/418902-h2-2025/,
+rev_fy2024,Product revenue,77000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+rev_fy2025,Product revenue,3740000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+rev_hy2025,Product revenue,1035000,EUR,HY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,unaudited
+rev_hy2026,Product revenue,3419000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+grants_fy2021,Grants and other income,1399000,EUR,FY2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2202-00978,audited
+grants_fy2022,Grants and other income,2148000,EUR,FY2022,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2211-00163,audited
+grants_fy2023,Grants and other income,532000,EUR,FY2023,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2304-04125,audited
+grants_fy2024,Grants and other income,1662000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+grants_fy2025,Grants and other income,1674000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+grants_hy2025,Grants and other income,150000,EUR,HY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,unaudited
+grants_hy2026,Grants and other income,773000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+cogs_fy2025,Cost of goods sold,-1039000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+cogs_hy2025,Cost of goods sold,-232000,EUR,HY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,unaudited
+cogs_hy2026,Cost of goods sold,-1268000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+rd_fy2025,Research and development,-12318000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+rd_hy2026,Research and development,-6009000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+clin_fy2025,Clinical and regulatory,-5730000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+clin_hy2026,Clinical and regulatory,-4847000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+mkt_fy2025,Marketing and market access,-8118000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+mkt_hy2026,Marketing and market access,-4608000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+qa_fy2025,Quality assurance,-2362000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+qa_hy2026,Quality assurance,-1058000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+ga_fy2025,General and administrative,-16763000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+ga_hy2026,General and administrative,-9737000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+opex_fy2024,Total operating expenses,-36579000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+opex_fy2025,Total operating expenses,-45291000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+opex_hy2026,Total operating expenses,-26259000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+ni_fy2020,Net loss,-20014000,EUR,FY2020,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2202-00978,audited
+ni_fy2021,Net loss,-34314000,EUR,FY2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2202-00978,audited
+ni_fy2022,Net loss,-32772000,EUR,FY2022,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2211-00163,audited
+ni_fy2023,Net loss,-36181000,EUR,FY2023,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2304-04125,audited
+ni_fy2024,Net loss,-35725000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+ni_fy2025,Net loss,-41787000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+ni_hy2025,Net loss,-21178000,EUR,HY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,unaudited
+ni_hy2026,Net loss,-24662000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+cfo_fy2021,Operating cash flow,-19874000,EUR,FY2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2202-00978,audited
+cfo_fy2022,Operating cash flow,-26685000,EUR,FY2022,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2211-00163,audited
+cfo_fy2023,Operating cash flow,-32270000,EUR,FY2023,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2304-04125,audited
+cfo_fy2024,Operating cash flow,-31763000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+cfo_fy2025,Operating cash flow,-39066000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+cfo_hy2025,Operating cash flow,-18814000,EUR,HY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,unaudited
+cfo_hy2026,Operating cash flow,-25737000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+capex_fy2024,Capital spending,-150000,EUR,FY2024,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2404-04952,audited
+capex_fy2025,Capital spending,-432000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+capex_hy2026,Capital spending,-383000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+sbc_fy2025,Share-based pay,2639000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+sbc_hy2026,Share-based pay,1686000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+da_fy2025,"Depreciation, amortisation, impairment",1447000,EUR,FY2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,audited
+da_hy2026,"Depreciation, amortisation, impairment",743000,EUR,HY2026,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,unaudited
+cash_h126,Cash and term deposits,81505000,EUR,2026-06-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,28.730M cash + 52.775M deposits
+cash_q326,Cash balance,73400000,EUR,2026-09-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,
+burn_q326,Cash used in Q3 after the refinancing,8100000,EUR,Q3 2026,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/783115-q3-2026-tu/,flattered by the refinancing
+burn_q326_under,Cash used in Q3 before the refinancing,12100000,EUR,Q3 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,8.1 + (20.0 drawn - about 16.0 repaid); payoff amount and fees not disclosed
+gm_fy25,Product gross margin,72.2,%,FY2025,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,1 - 1039/3740
+gm_hy25,Product gross margin,77.6,%,H1 2025,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2412-00337,
+gm_hy26,Product gross margin,62.9,%,H1 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,1 - 1268/3419
+gm_target,Sustained product gross margin,80,%,long term,guidance,https://stockanalysis.com/quote/ebr/ONWD/transcripts/418902-h2-2025/,"""80% or so"""
+runway,Cash runway end,2028-Q1,quarter,2026-04-16,guidance,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-01087,assumes no debt drawn
+tariff,Unbooked US tariff refunds,800000,EUR,2026-06-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,about; p.67
+nol_nl,"Tax losses, Netherlands",211000000,EUR,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+nol_us,"Tax losses, US",20000000,EUR,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+debt_drawn,New BlackRock/Kreos loan drawn,20000000,EUR,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,p.67
+debt_undrawn,Loan still available on milestones,30000000,EUR,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,conditions not described
+debt_pik_amt,Tranche with interest added to principal,10000000,EUR,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,
+debt_pik_rate,Rate on that tranche,10.0,%,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,fixed
+debt_cash_amt,Cash-pay tranche,10000000,EUR,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,
+debt_cash_rate,Rate on cash-pay tranche,9.75,%,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,fixed
+debt_mat,Maturity,2030-2031,year,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,
+debt_conv_px,Conversion price of Tranche A1,MISSING,EUR,2026-08-04,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,lender may convert principal plus accrued interest into ordinary shares; price not disclosed
+warr_n,Runway Growth warrants,165631,warrants,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+warr_k,Runway warrant strike,4.83,EUR,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,expire 2034-07-02
+warr_fv,"Runway warrants, fair value",370000,EUR,2026-06-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,
+old_loan,Runway loan carrying value (repaid 4 Aug 2026),13511000,EUR,2026-06-30,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,16.0M had been drawn
+opt_n,Options outstanding,3558637,options,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+opt_k,Average strike,5.2,EUR,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+opt_ex_n,Options exercisable,1588520,options,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+opt_ex_k,"Average strike, exercisable",6.0,EUR,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+opt_jan26,Options granted,1302500,options,2026-01-05,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,strike EUR 4.37
+opt_jul26,Options granted,883293,options,2026-07-01,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,strike EUR 2.55
+fd_shares,Shares + options + warrants,75438841,shares,2026-12,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03935,69528780+3558637+1302500+883293+165631; before lapses and before the loan conversion right
+authorised,Authorised ordinary shares,100000000,shares,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,plus 100M preferred
+raise_ipo_n,New shares sold,5900000,shares,2021-10-21,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,plus 382791 over-allotment; range 11.75 to 13.75
+raise_ipo_px,Issue price,12.75,EUR,2021-10-21,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,
+raise_mar24_n,New shares sold,4444444,shares,2024-03-21,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=156093,discount to EUR 6.00 close; -16.6% to 30-day average
+raise_mar24_px,Issue price,4.5,EUR,2024-03-21,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=156093,
+raise_mar24_disc,Price against last close,-25.0,%,2024-03-21,inference,https://stockanalysis.com/quote/ebr/ONWD/history/,discount to EUR 6.00 close; -16.6% to 30-day average
+raise_oct24_n,New shares sold,10000000,shares,2024-10-24,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=165123,to EUR 5.72 close; Ottobock 22.5M
+raise_oct24_px,Issue price,5.0,EUR,2024-10-24,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=165123,
+raise_oct24_disc,Price against last close,-12.6,%,2024-10-24,inference,https://stockanalysis.com/quote/ebr/ONWD/history/,to EUR 5.72 close; Ottobock 22.5M
+raise_oct25_n,New shares sold,11300000,shares,2025-10-24,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=182456,to EUR 5.14 close
+raise_oct25_px,Issue price,4.5,EUR,2025-10-24,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/geplaatst-kapitaal/details?id=182456,
+raise_oct25_disc,Price against last close,-12.5,%,2025-10-24,inference,https://stockanalysis.com/quote/ebr/ONWD/history/,to EUR 5.14 close
+raise_apr26_n,New shares sold,13520254,shares,2026-04-16,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-01087,to EUR 3.15 close; EQT 25M
+raise_apr26_px,Issue price,3.0,EUR,2026-04-16,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2604-01087,
+raise_apr26_disc,Price against last close,-4.8,%,2026-04-16,inference,https://stockanalysis.com/quote/ebr/ONWD/history/,to EUR 3.15 close; EQT 25M
+hold_eqt,LSP/EQT Life Sciences holding,17.38,%,2026-04-20,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=192106,12086734 shares
+hold_otto,Ottobock holding,9.67,%,2026-04-20,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=192377,6722222 shares; did not buy in April 2026
+hold_bnp,BNP Paribas AM incl. AXA IM holding,1978053,shares,2026-11-18,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=203384,was 3054278 on 2025-12-31
+cons_n,Analysts,5,brokers,2026-12,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_pt,Average target,7.86,EUR,2026-12,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_pt_hi,High target,10.1,EUR,2026-12,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_pt_lo,Low target,5.4,EUR,2026-12,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_rev26,Revenue incl. grants,9390000,EUR,FY2026,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_rev26_hi,"Revenue, high",11400000,EUR,FY2026,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_rev26_lo,"Revenue, low",7600000,EUR,FY2026,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_rev27,Revenue incl. grants,21830000,EUR,FY2027,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_eps26,EPS,-0.84,EUR,FY2026,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_eps27,EPS,-0.71,EUR,FY2027,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+cons_fcf26,Free cash flow,-57270000,EUR,FY2026,consensus,https://stockanalysis.com/quote/ebr/ONWD/forecast/,secondary; S&P Global via site
+rev_9m26,"Total revenue, nine months",6692000,EUR,9M 2026,inference,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,4.192M + 2.5M; consensus year needs about 2.7M in Q4
+cms_buy,CMS preliminary purchase price for a spine stimulator,517.05,USD,2026-11,reported,https://www.cms.gov/files/document/b2-2026-public-meeting-agenda-november-2-3-2026.pdf,"preliminary, asked for by ANEUVO; pp.10-15"
+cms_rent_total,CMS preliminary 13-month rental total,542.7,USD,2026-11,reported,https://www.cms.gov/files/document/b2-2026-public-meeting-agenda-november-2-3-2026.pdf,preliminary
+cms_elec,CMS electrodes per month (A4595),20.44,USD,2026-11,reported,https://www.cms.gov/files/document/b2-2026-public-meeting-agenda-november-2-3-2026.pdf,preliminary
+cms_final,CMS final decision,MISSING,,2026-12-24,reported,https://www.cms.gov/files/document/b2-2026-public-meeting-agenda-november-2-3-2026.pdf,searched; not found
+cms_ratio,CMS 13-month total as share of home list price,1.87,%,2026-11,inference,https://www.cms.gov/files/document/b2-2026-public-meeting-agenda-november-2-3-2026.pdf,542.70/29000
+up_n,Up-LIFT enrolled,65,people,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+up_done,Up-LIFT completed,60,people,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+up_resp,Responders on strength and function,72,%,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+up_rehab_resp,Responders to rehab alone (secondary),63,%,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+up_ex_resp,"Responders after ARC-EX, counted from enrolment",83,%,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+up_pinch,Pinch force gain,4.8,N,2024,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11108781/,"single arm, open label, no sham"
+fda_uems_rehab,"Upper extremity motor score, change in rehab-only phase",0.2,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_uems_dev,"Upper extremity motor score, change in device phase",2.2,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_gs_rehab,"GRASSP strength, change in rehab-only phase",3.6,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_gs_dev,"GRASSP strength, change in device phase",2.8,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_gp_rehab,"GRASSP prehension, change in rehab-only phase",1.3,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_gp_dev,"GRASSP prehension, change in device phase",1.6,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_pinch_rehab,"Pinch force, N, change in rehab-only phase",2.6,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_pinch_dev,"Pinch force, N, change in device phase",4.8,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_grasp_rehab,"Grasp force, N, change in rehab-only phase",10.5,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_grasp_dev,"Grasp force, N, change in device phase",13.7,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_cue_rehab,"CUE-T function, change in rehab-only phase",5.8,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+fda_cue_dev,"CUE-T function, change in device phase",5.3,points,2024-12,reported,https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240014.pdf,FDA review pp.8-14
+bp_n,Empower BP planned size,60,people,2026-12-22,reported,https://clinicaltrials.gov/study/NCT07147296,2:1 against sham; may rise to 112
+bp_enr,Empower BP enrolled,34,people,2026-12-03,reported,https://stockanalysis.com/news/pr/302395-onward-medical-expands-empower-bp-global-pivotal-study-into-europe/,18 sites
+bp_enr_2026-06,Empower BP enrolled,16,people,2026-06,reported,https://stockanalysis.com/quote/ebr/ONWD/transcripts/638660-h1-2026/,
+bp_enr_2026-09-09,Empower BP enrolled,22,people,2026-09-09,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539,
+bp_enr_2026-11-03,Empower BP enrolled,31,people,2026-11-03,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2611-00104,
+bp_pcd,Empower BP primary completion,2027-12,month,2026-12-22,reported,https://clinicaltrials.gov/study/NCT07147296,registry
+bp_interim,Interim check,2027-spring,season,2026-11-03,guidance,https://stockanalysis.com/quote/ebr/ONWD/transcripts/783115-q3-2026-tu/,33 people at 3 months; decides whether to stop at 60 or go to 112
+bp_launch,ARC-IM launch,early 2029,date,2026-11-03,guidance,https://stockanalysis.com/quote/ebr/ONWD/transcripts/783115-q3-2026-tu/,approval end 2028
+im_n,ARC-IM blood pressure evidence,14,people,2025-09,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12443590/,"open label, no sham"
+hemon,HemON-NL trial stopped at,9,people,2026-11-17,reported,https://clinicaltrials.gov/study/NCT05941819,slow recruitment and enough data
+riv_an,ANEUVO ExaStim US clearance,2026-03-27,date,2026-03-27,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252893.pdf,no clinical data; ARC-EX used as reference
+riv_sp,SpineX xStep US clearance,2026-04-20,date,2026-04-20,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253638.pdf,no clinical data; clinic only
+upc,European injunction bid against ANEUVO refused on appeal,2026-03-27,date,2026-03-27,reported,https://www.dhenne-avocats.fr/en/upc-litigation-watch/case-law/onward-medical-v-niche-biomedical-coa-2026-03-27/,secondary (law firm summary); costs EUR 56000
+upc_cost,First-instance costs owed to ANEUVO,112000,EUR,2026-08-06,reported,https://www.dhenne-avocats.fr/en/upc-litigation-watch/case-law/niche-biomedical-v-onward-medical-cfi-2026-08-06/,secondary
+sci_us,"Traumatic spinal injury, US, living",311560,people,2026-03,reported,https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf,range 261168 to 399079
+sci_us_new,New US cases a year,18482,people,2026-03,reported,https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf,
+sci_inc_tet,Share with incomplete tetraplegia,47.7,%,since 2015,reported,https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf,"share of new cases, not of everyone living"
+sci_us_ex,US people with incomplete tetraplegia,148614,people,2026,inference,https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf,"311560 x 47.7%; upper end, before usable hand function, interest and money"
+pop_ex,"ARC-EX group, US and Europe",216839,people,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,"company estimate; C2-C8, AIS B-D"
+pop_ex_new,ARC-EX new cases a year,16783,people,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,company estimate
+pop_im,ARC-IM blood pressure group,262381,people,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,"company estimate; AIS A-C at C1-C8, AIS A above T6"
+pop_im_new,ARC-IM blood pressure new cases a year,20308,people,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,company estimate
+mkt_ex,ARC-EX yearly market,153000000,EUR,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,company estimate; EUR; company estimate
+mkt_im,ARC-IM blood pressure yearly market,545000000,EUR,2021,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=100672,company estimate; EUR; company estimate
+va_reg,"VA registry, spinal injury and disorders",24261,people,2023-09-30,reported,https://pva.org/wp-content/uploads/2024/06/SCID-System-Challanges-1.pdf,secondary
+va_sci,"VA registry, spinal cord injury",17722,people,2023-09-30,reported,https://pva.org/wp-content/uploads/2024/06/SCID-System-Challanges-1.pdf,secondary
+roy_uc,UCLA royalty on net revenue,2-3,%,2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+roy_ct,Caltech royalty on net revenue,2-4,%,2025,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,
+roy_epfl,EPFL royalty on net sales (one licence),3,%,2024-03,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/goedgekeurde-prospectussen/details?id=101175,10-20% of sublicence income
+patents,Issued patents,290,patents,2025-12-31,reported,https://www.afm.nl/en/sector/registers/meldingenregisters/financiele-verslaggeving/details?id=A2510-03653,more than; first expiries 2031
+comp_inspire_2015,Inspire revenue,8000000,USD,FY2015,reported,https://www.sec.gov/Archives/edgar/data/0001609550/000104746918002616/a2235179zs-1.htm,rounded to 0.1M
+comp_inspire_2016,Inspire revenue,16400000,USD,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2017,Inspire revenue,28600000,USD,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2018,Inspire revenue,50600000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2019,Inspire revenue,82100000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2020,Inspire revenue,115400000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2021,Inspire revenue,233400000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2022,Inspire revenue,407900000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2023,Inspire revenue,624800000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2024,Inspire revenue,802800000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_inspire_2025,Inspire revenue,912000000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json,rounded to 0.1M
+comp_axonics_2018,Axonics revenue,700000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_axonics_2019,Axonics revenue,13800000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_axonics_2020,Axonics revenue,111500000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_axonics_2021,Axonics revenue,180300000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_axonics_2022,Axonics revenue,273700000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_axonics_2023,Axonics revenue,366400000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001603756.json,rounded to 0.1M
+comp_nevro_2012,Nevro revenue,18200000,USD,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2013,Nevro revenue,23500000,USD,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2014,Nevro revenue,32600000,USD,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2015,Nevro revenue,69600000,USD,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2016,Nevro revenue,228500000,USD,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2017,Nevro revenue,326700000,USD,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2018,Nevro revenue,387300000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2019,Nevro revenue,390300000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2020,Nevro revenue,362000000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2021,Nevro revenue,386900000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2022,Nevro revenue,406400000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2023,Nevro revenue,425200000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_nevro_2024,Nevro revenue,408500000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001444380.json,rounded to 0.1M
+comp_neuropace_2018,NeuroPace revenue,28500000,USD,FY2018,reported,https://www.sec.gov/Archives/edgar/data/1528287/000162828021005481/neuropaces-1.htm,rounded to 0.1M
+comp_neuropace_2019,NeuroPace revenue,37000000,USD,FY2019,reported,https://www.sec.gov/Archives/edgar/data/1528287/000162828021005481/neuropaces-1.htm,rounded to 0.1M
+comp_neuropace_2020,NeuroPace revenue,41100000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_neuropace_2021,NeuroPace revenue,45200000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_neuropace_2022,NeuroPace revenue,45500000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_neuropace_2023,NeuroPace revenue,65400000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_neuropace_2024,NeuroPace revenue,79900000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_neuropace_2025,NeuroPace revenue,100000000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001528287.json,rounded to 0.1M
+comp_ekso_2012,Ekso revenue,2700000,USD,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2013,Ekso revenue,3300000,USD,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2014,Ekso revenue,5300000,USD,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2015,Ekso revenue,8700000,USD,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2016,Ekso revenue,14200000,USD,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2017,Ekso revenue,7400000,USD,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2018,Ekso revenue,11300000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2019,Ekso revenue,13900000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2020,Ekso revenue,8900000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2021,Ekso revenue,11200000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2022,Ekso revenue,12900000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2023,Ekso revenue,18300000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2024,Ekso revenue,17900000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_ekso_2025,Ekso revenue,12800000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json,rounded to 0.1M
+comp_lifeward_2012,Lifeward revenue,1000000,USD,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2013,Lifeward revenue,1600000,USD,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2014,Lifeward revenue,4000000,USD,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2015,Lifeward revenue,3700000,USD,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2016,Lifeward revenue,5900000,USD,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2017,Lifeward revenue,7800000,USD,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2018,Lifeward revenue,6500000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2019,Lifeward revenue,4900000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2020,Lifeward revenue,4400000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2021,Lifeward revenue,6000000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2022,Lifeward revenue,5500000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M
+comp_lifeward_2023,Lifeward revenue,13900000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M; includes AlterG
+comp_lifeward_2024,Lifeward revenue,25700000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M; includes AlterG
+comp_lifeward_2025,Lifeward revenue,22000000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001607962.json,rounded to 0.1M; includes AlterG
+comp_brainsway_2014,BrainsWay revenue,3400000,USD,FY2014,reported,https://www.brainsway.com/wp-content/uploads/2017/12/Annual-report-2016.pdf,rounded to 0.1M
+comp_brainsway_2015,BrainsWay revenue,6800000,USD,FY2015,reported,https://www.brainsway.com/wp-content/uploads/2017/12/Annual-report-2016.pdf,rounded to 0.1M
+comp_brainsway_2016,BrainsWay revenue,11500000,USD,FY2016,reported,https://www.brainsway.com/wp-content/uploads/2017/12/Annual-report-2016.pdf,rounded to 0.1M
+comp_brainsway_2017,BrainsWay revenue,11100000,USD,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2018,BrainsWay revenue,16400000,USD,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2019,BrainsWay revenue,23100000,USD,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2020,BrainsWay revenue,22100000,USD,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2021,BrainsWay revenue,29700000,USD,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2022,BrainsWay revenue,27200000,USD,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2023,BrainsWay revenue,31800000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+comp_brainsway_2024,BrainsWay revenue,41000000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001505065.json,rounded to 0.1M
+mult_insp_ev,Inspire enterprise value,1270000000,USD,2026-12,reported,https://stockanalysis.com/stocks/insp/statistics/,secondary
+mult_insp_evs,Inspire EV/sales,1.46,x,2026-12,reported,https://stockanalysis.com/stocks/insp/statistics/,secondary
+mult_insp_gm,Inspire gross margin,86.19,%,2026-12,reported,https://stockanalysis.com/stocks/insp/statistics/,secondary
+mult_npce_ev,NeuroPace enterprise value,344000000,USD,2026-12,reported,https://stockanalysis.com/stocks/npce/statistics/,secondary
+mult_npce_evs,NeuroPace EV/sales,3.14,x,2026-12,reported,https://stockanalysis.com/stocks/npce/statistics/,secondary
+mult_npce_gm,NeuroPace gross margin,77.84,%,2026-12,reported,https://stockanalysis.com/stocks/npce/statistics/,secondary
+mult_bway_ev,BrainsWay enterprise value,353600000,USD,2026-12,reported,https://stockanalysis.com/stocks/bway/statistics/,secondary
+mult_bway_evs,BrainsWay EV/sales,5.39,x,2026-12,reported,https://stockanalysis.com/stocks/bway/statistics/,secondary
+mult_bway_gm,BrainsWay gross margin,76.07,%,2026-12,reported,https://stockanalysis.com/stocks/bway/statistics/,secondary
+mult_lfwd_ev,Lifeward enterprise value,10850000,USD,2026-12,reported,https://stockanalysis.com/stocks/lfwd/statistics/,secondary
+mult_lfwd_evs,Lifeward EV/sales,0.52,x,2026-12,reported,https://stockanalysis.com/stocks/lfwd/statistics/,secondary
+mult_lfwd_gm,Lifeward gross margin,31.47,%,2026-12,reported,https://stockanalysis.com/stocks/lfwd/statistics/,secondary
+mult_elmd_ev,Electromed enterprise value,189600000,USD,2026-12,reported,https://stockanalysis.com/stocks/elmd/statistics/,secondary
+mult_elmd_evs,Electromed EV/sales,2.46,x,2026-12,reported,https://stockanalysis.com/stocks/elmd/statistics/,secondary
+mult_elmd_gm,Electromed gross margin,78.98,%,2026-12,reported,https://stockanalysis.com/stocks/elmd/statistics/,secondary
+mult_nxl_ev,Nexalin enterprise value,1190000,USD,2026-12,reported,https://stockanalysis.com/stocks/nxl/statistics/,secondary
+mult_nxl_evs,Nexalin EV/sales,4.45,x,2026-12,reported,https://stockanalysis.com/stocks/nxl/statistics/,secondary
+mult_nxl_gm,Nexalin gross margin,82.43,%,2026-12,reported,https://stockanalysis.com/stocks/nxl/statistics/,secondary
