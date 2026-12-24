@@ -695,6 +695,9 @@ class Model:
         line('px', 'Share price in that year', f"=({b('rev')}*{b('mg')}*{b('mu')}+{b('nc')})/{b('sh')}", 'px', bold=True); line('ret', 'Return a year from today', f"=({b('px')}/{pr})^(1/{b('yr')})-1", 'p'); line('x', 'Times your money', f"={b('px')}/{pr}", 'x')
         line('gr', 'Revenue growth a year this needs', f"=({b('rev')}/ReverseDCF!{m.P2['r0']})^(1/{b('yr')})-1", 'p'); line('pv', 'Worth today at the base discount rate', f"={b('px')}/(1+Base!$D${m.sr['wacc']})^{b('yr')}", 'px', bold=True)
         line('w', 'My weighted value (bear, base, bull)', '='+W, 'px'); line('odds', 'Chance of this outcome the price needs', f"=IF({W}>={pr},0,IF({b('pv')}<={pr},1,({pr}-{W})/({b('pv')}-{W})))", 'p', 'The rest of the odds are spread over my three cases as weighted. 100% means that even this outcome does not justify the price', bold=True)
+        if 'my_odds' in f:
+            line('me', 'My odds of it', f['my_odds'], 'p', f['my_odds_why']); line('vme', 'Weighted value including those odds', f"={b('me')}*{b('pv')}+(1-{b('me')})*{W}", 'px', bold=True)
+            line('buyme', 'Buy below, including those odds', f"={b('vme')}*(1-{m.G['mos']})", 'px', 'Same margin of safety as the main buy price. The main buy price leaves this outcome out', bold=True)
         r += 1; m.head(ws, r+1, ['If you give it this chance', 'Value per share', 'Against today\'s price']); r += 1
         for q in (.05, .1, .2, .3): r += 1; m.put(ws, r, 1, q, 'p', BLUE); m.put(ws, r, 2, f"=A{r}*{b('pv')}+(1-A{r})*{W}", 'px'); m.put(ws, r, 3, f"=B{r}/{pr}-1", 'p'); F_[f'v{int(q*100)}'] = r
         for t in f.get('notes', []): r += 1; m.put(ws, r+1, 1, t)

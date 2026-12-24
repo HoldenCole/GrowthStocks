@@ -1,6 +1,6 @@
 # Rocket Lab (RKLB): a very good company at a price that needs perfection
 
-> **Verdict: AVOID at $57.40.** Buy below **$11.02**, with real interest starting near $14. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
+> **Verdict: AVOID at $57.40.** Buy below **$11.02**, or $14.16 if you count my 5% odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about 85% of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 | Worth today | $98 |
 | Chance the current price needs | 51% |
 
-**This is the real bet.** At today's price you need roughly a 51% chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from $14.70 to $18.88. Even at 10% it is $23. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near $11.02 would pay 24 times your money.
+**This is the real bet.** At today's price you need roughly a 51% chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from $14.70 to $18.88 and the buy price from $11.02 to $14.16. Even at 10% it is $23. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near $11.02 would pay 24 times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 

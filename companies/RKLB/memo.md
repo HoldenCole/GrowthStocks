@@ -1,6 +1,6 @@
 # Rocket Lab (RKLB): a very good company at a price that needs perfection
 
-> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, with real interest starting near $14. Confidence: medium to high that the stock is overpriced, low on the exact value, because about {{V('tvs','Base'):p}} of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Buy below **{{buy:px}}**, or {{FR('buyme'):px}} if you count my {{FR('me'):p}} odds of a second SpaceX. Confidence: medium to high that the stock is overpriced, low on the exact value, because about {{V('tvs','Base'):p}} of base DCF value sits beyond year 10 and Neutron has never flown. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from {{V('val','W'):px}} to {{FR('v5'):px}}. Even at 10% it is {{FR('v10'):px}}. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near {{buy:px}} would pay {{(FR('px')/buy):n}} times your money.
+**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}} and the buy price from {{buy:px}} to {{FR('buyme'):px}}. Even at 10% it is {{FR('v10'):px}}. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near {{buy:px}} would pay {{(FR('px')/buy):n}} times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
