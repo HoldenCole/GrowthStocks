@@ -2,7 +2,7 @@
 Finds every finished company folder, applies shared/dashboard_rules.json, ranks, and writes dashboard/data.js, prices.js and history.csv.
 A company joins by having a finished folder. It leaves by breaking a rule. Nothing is deleted: it moves to the 'Off the list' table with the reason."""
 import json, re, html, math, csv, datetime as dt
-from universe import *; import technicals
+from universe import *; import technicals; from market import usd
 RULES=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); OUT=ROOT/'dashboard'; HIST=OUT/'history.csv'
 NEED={'about.json':'description','data/processed/results.json':'model','scorecard.json':'scores','catalysts.md':'catalysts','data/processed/memo_filled.md':'memo','writeup.docx':'memo'}
 MET=[('rev','Revenue','Total revenue'),('gp','Gross profit','Gross profit'),('ebitda','EBITDA after stock pay','EBITDA (after stock comp)'),('ni','Net income','Net income'),('fcf','Free cash flow','Free cash flow (CFO less capex)'),('cash','Cash and securities','Cash, restricted cash and marketable securities'),('sh','Diluted shares','Weighted diluted shares (m)')]
@@ -64,8 +64,6 @@ def events(t):
             c=[x.strip() for x in l.strip().strip('|').split('|')]; d=when(c[0]); o.append(dict(when=re.sub(r'\*','',c[0]),what=re.sub(r'\*','',c[1]),good=c[2] if len(c)>2 else '',bad=c[3] if len(c)>3 else '',d=str(d) if d else None))
     return o,md(re.sub(r'^# .*$','',s,count=1,flags=re.M))
 # ---------- one company
-def fx():
-    return float((RAW/'rba_fx.csv').read_text(errors='replace').strip().splitlines()[-1].split(',')[1])
 def newer_report(t,last):
     p=RAW/f'sub_{t}.json'
     if not U[t][1] or not p.exists():
@@ -74,9 +72,9 @@ def newer_report(t,last):
     for f,d,e in zip(r['form'],r['filingDate'],r['reportDate']):
         if f in ('10-Q','10-K','20-F','40-F') and e>last and (dt.date.fromisoformat(e)-dt.date.fromisoformat(last)).days>20: return f'{f} for the period to {e} was filed on {d}'
 def sig(v): return float(f'{v:.6g}') if isinstance(v,(int,float)) else None
-def company(t,rate):
+def company(t):
     c=ROOT/f'companies/{t}'; P=c/'data/processed'; R=json.loads((P/'results.json').read_text()); T=technicals.run(t,write=False); S=json.loads((c/'scorecard.json').read_text())
-    k=rate if U[t][3]=='AUD' else 1; z=R['zone']; p0=R['price']; fy=R['fyl']; f0=int(re.search(r'\d+',fy[0])[0])
+    k=usd(U[t][3]); z=R['zone']; p0=R['price']; fy=R['fyl']; f0=int(re.search(r'\d+',fy[0])[0])
     ha=R['hist']['A']; hq=R['hist']['Q']; ad=sorted(ha['Total revenue']); lab={d:f'FY{f0-len(ad)+i}' for i,d in enumerate(ad)}
     fin={'years':[lab[d] for d in ad]+fy,'na':len(ad),'q':sorted(hq.get('Total revenue',{}))[-8:],'m':{}}
     for key,name,h in MET:
@@ -86,7 +84,7 @@ def company(t,rate):
     memo=(P/'memo_filled.md').read_text(); ev,cat=events(t); last=max(hq['Total revenue']); note=c/'technicals_note.md'; V=R['V']
     title=re.match(r'# (.*)',memo)[1]; J=RULES['joint_ventures'].get(t)
     # sales of a plant the company part-owns never reach its own revenue line, so the growth test adds its share
-    sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(rate if J['usd'] else 1) if J else 0)
+    sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(k if J['usd'] else 1) if J else 0)
     g=lambda n:(sales(n,fy[5])/sales(n,fy[0]))**.2-1 if sales(n,fy[0])>0 else None
     fr=R.get('frontier')
     return dict(t=t,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
@@ -115,7 +113,7 @@ def broken(d,theme,was_off):
     if not d['checks'][1]: o.append('Its model fails a check')
     return o
 def main():
-    OUT.mkdir(exist_ok=True); rate=fx(); today=str(dt.date.today()); th={t:k for k,v in RULES['themes'].items() for t in v}
+    OUT.mkdir(exist_ok=True); today=str(dt.date.today()); th={t:k for k,v in RULES['themes'].items() for t in v}
     old=list(csv.DictReader(HIST.open())) if HIST.exists() else []; prev={}; 
     for r in old:
         if r['date']<today: prev[r['ticker']]=r
@@ -126,7 +124,7 @@ def main():
         miss=sorted({v for k,v in NEED.items() if not (c/k).exists()})
         if miss:
             pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),state='Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
-        d=company(t,rate); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
+        d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
     on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
     for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None
     new=[dict(date=today,ticker=d['t'],status='off' if d['off'] else 'on',rank=d.get('rank',''),signal=d['signal'],score=d['score'],price=d['px']) for d in C]
@@ -147,7 +145,7 @@ def main():
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
     ids={d['t'] for d in on}; risk=[{**r,'H':[t for t in r['H'] if t in ids],'M':[t for t in r['M'] if t in ids]} for r in json.loads((ROOT/'shared/risk_map.json').read_text())]; risk=[r for r in risk if r['H'] or r['M']]
-    meta=dict(built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,log=log[::-1][:30])
+    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']

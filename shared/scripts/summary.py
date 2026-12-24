@@ -3,7 +3,7 @@ import json, datetime as dt
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter as L
-from universe import *
+from universe import *; from market import usd
 def load():
     o={}
     for t in U:
@@ -20,9 +20,9 @@ def links(T):
 def write_md(D,R,C):
     """summary.md: the plain-words front page. Ranks and signals come from the dashboard data, so the two never disagree."""
     s=(ROOT/'dashboard/data.js').read_text(); S=json.loads(s[s.index('window.STOCKS=')+14:].rstrip().rstrip(';')); on=[d for d in S if not d['off']]; off=[d for d in S if d['off']]
-    cur=lambda d:'A$' if d['cur']=='AUD' else '$'; m=lambda d,v:f"{cur(d)}{v:,.2f}"; rg=lambda d,z:f"{m(d,z[0])} to {m(d,z[1] if len(z)==2 else z[2])}"
+    cur=lambda d:MONEY[d['cur']][0]; m=lambda d,v:f"{cur(d)}{v:,.{0 if v>=1000 else 2}f}"; rg=lambda d,z:f"{m(d,z[0])} to {m(d,z[1] if len(z)==2 else z[2])}"
     ids=[d['t'] for d in on]; pr=sorted(((C.loc[a,b],a,b) for i,a in enumerate(ids) for b in ids[i+1:] if C.loc[a,b]==C.loc[a,b]),reverse=True); buys=[d['name'] for d in on if d['signal'] in('Start buying','Buy more')]
-    o=['# Growth stock summary','',f"US prices are the close of {max(d['pxDate'] for d in on if d['cur']=='USD')}, Australian prices the close of {max(d['pxDate'] for d in on if d['cur']=='AUD')}. "+('In a buying range: '+', '.join(buys)+'.' if buys else 'Nothing is in a buying range today.')+' The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.','',
+    o=['# Growth stock summary','',f"Prices are closes: "+'; '.join(f"{MONEY[c][1]} {max(d['pxDate'] for d in on if d['cur']==c)}" for c in MONEY if any(d['cur']==c for d in on))+". "+('In a buying range: '+', '.join(buys)+'.' if buys else 'Nothing is in a buying range today.')+' The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.','',
        '## Ranking','','| | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |','|---|---|---|---|---|---|---|---|']
     for i,d in enumerate(on): r=(d['x5']/d['px'])**(1/d['y5'])-1; o.append(f"| {i+1} | [{d['name']} ({d['t']})](companies/{d['t']}/writeup.docx) | {m(d,d['px'])} | {d['signal']} | {rg(d,d['zone']['start'])} | {rg(d,d['zone']['more'])} | {rg(d,d['strict']['start']) if d['strict'] else ''} | {r:.0%} |")
     o+=['','The return is what today\'s price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.','','## Four separate marks','','5 is best. These are my judgments. The reasons are in `summary.xlsx`.','','| Company | Business quality | Growth runway | Balance sheet safety | Valuation |','|---|---|---|---|---|']
@@ -33,10 +33,8 @@ def write_md(D,R,C):
     o+=['','**Pairs that moved together most** in weekly prices over the last year (1 = always together): '+', '.join(f"{a} and {b} {v:.2f}" for v,a,b in pr[:10])+f". The average pair is {sum(x[0] for x in pr)/len(pr):.2f}.",'','## Off the list','']+[f"- **{d['name']} ({d['t']}):** {'. '.join(d['off'])}." for d in off]
     (ROOT/'summary.md').write_text('\n'.join(o)+'\n'); print('summary.md written')
 def main():
-    D=load(); wb=Workbook(); fx=None
-    fx=float((RAW/'rba_fx.csv').read_text(errors='replace').strip().splitlines()[-1].split(',')[1])
-    b=RAW/'boc_fx.json'; cad=1/float(max(json.loads(b.read_text())['observations'],key=lambda x:x['d'])['FXUSDCAD']['v']) if b.exists() else None
-    FX={'USD':1,'AUD':fx,'CAD':cad}
+    D=load(); wb=Workbook()
+    FX={c:usd(c) for c in {U[t][3] for t in D}}
     H=PatternFill('solid',fgColor='1F3864'); 
     def sheet(n,heads,rows,fmts,widths,note=''):
         ws=wb.create_sheet(n); ws['A1']=n; ws['A1'].font=Font(name='Arial',size=14,bold=True); ws['A2']=note; ws['A2'].font=Font(name='Arial',size=10,italic=True)
@@ -53,7 +51,7 @@ def main():
         rows.append([U[t][0],t,s.get('size',''),r['verdict'],U[t][3],r['price'],Z['signal'][0],Z['start'][0],Z['start'][2],Z['more'][0],Z['more'][2],Z['gap'][0],Z['at_mid'][1],Z['fv'][1],V['val']['Bear'],V['val']['Base'],V['val']['Bull'],V['val']['W'],V['UP']['W'],V['prob']['Bear'],V['prob']['Base'],V['prob']['Bull'],V['irr5']['Bear'],V['irr5']['Base'],V['irr5']['Bull'],V['irr5']['W'],V['irr10']['W'],V['tvs']['Base'],s.get('confidence',''),r['mktcap']*f,r['ev']*f,r['ttm']*f,r['ev']/r['ttm'] if r['ttm'] else None,mid['g'] if not isinstance(mid['g'],str) else mid['g'],mid['margin'],(y('rev',5)/r['ttm'])**.2-1 if r['ttm'] else None,'Yes' if r['checks_pass'] else 'NO'])
         k=s.get('ranks',{}); rk.append([U[t][0],t]+sum([[k.get(q,{}).get('score'),k.get(q,{}).get('why','')] for q in('business','runway','balance','valuation')],[]))
         tl.append([U[t][0],t,T['date'],T['price'],T['trend'],T['price']/T['sma50']-1,T['price']/T['sma200']-1,T['dd_high'],T['rsi'],T['vol252'],T['rel']['IWM']['3m'],T['rel']['IWM']['12m'],(T['support'] or [None])[0],(T['resistance'] or [None])[0]])
-    sheet('Side by side',['Company','Ticker','Size label','Verdict','Currency','Price','Signal','Start buying from','Start buying up to','Buy more from','Buy more up to','Fall needed to reach the start range','EV / sales at the middle of the start range','Fair value with my odds','Bear value','Base value','Bull value','Weighted value','Weighted vs price','P(bear)','P(base)','P(bull)','5y IRR bear','5y IRR base','5y IRR bull','5y IRR weighted','10y IRR weighted','Base value from terminal period','Confidence','Diluted market value (US$m)','Enterprise value (US$m)','Trailing revenue (US$m)','EV / sales','Growth a year implied by price','...at operating margin','My base growth, 5y','Model checks pass'],rows,[None]*5+[d,None,d,d,d,d,p,x,d,d,d,d,d]+[p]*10+[None,m,m,m,x,p,p,p,None],[26,8,16,16,8]+[11]*23+[12,14,14,14,9,12,10,10,9],f'Per-share values in local currency. EOS converted at A$1 = US${fx} for US$ columns. Built {dt.date.today()} from each model.xlsx.')
+    sheet('Side by side',['Company','Ticker','Size label','Verdict','Currency','Price','Signal','Start buying from','Start buying up to','Buy more from','Buy more up to','Fall needed to reach the start range','EV / sales at the middle of the start range','Fair value with my odds','Bear value','Base value','Bull value','Weighted value','Weighted vs price','P(bear)','P(base)','P(bull)','5y IRR bear','5y IRR base','5y IRR bull','5y IRR weighted','10y IRR weighted','Base value from terminal period','Confidence','Diluted market value (US$m)','Enterprise value (US$m)','Trailing revenue (US$m)','EV / sales','Growth a year implied by price','...at operating margin','My base growth, 5y','Model checks pass'],rows,[None]*5+[d,None,d,d,d,d,p,x,d,d,d,d,d]+[p]*10+[None,m,m,m,x,p,p,p,None],[26,8,16,16,8]+[11]*23+[12,14,14,14,9,12,10,10,9],f'Per-share values in local currency. Rates for US$ columns: {', '.join(f'1 {c} = US${v:.4g}' for c,v in FX.items() if c!='USD')}. Built {dt.date.today()} from each model.xlsx.')
     fr=[]
     for t,o in D.items():
         F=o['r'].get('frontier')

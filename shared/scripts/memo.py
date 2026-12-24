@@ -9,7 +9,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 from universe import *
-CUR={'USD':'$','AUD':'A$','CAD':'C$'}
+CUR={k:v[0] for k,v in MONEY.items()}
 def fm(v,f,cur):
     s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
     if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'

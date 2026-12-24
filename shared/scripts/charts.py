@@ -2,7 +2,7 @@
 import json, sys, csv, numpy as np
 from universe import *; from style import *
 def run(t):
-    d=ROOT/f'companies/{t}'; r=json.loads((d/'data/processed/results.json').read_text()); ch=d/'charts'; ch.mkdir(exist_ok=True); cur=U[t][3]; s={'USD':'$','AUD':'A$','CAD':'C$'}[cur]; fy=r['fyl']; V=r['V']; out=lambda n:(plt.savefig(ch/n),plt.close())
+    d=ROOT/f'companies/{t}'; r=json.loads((d/'data/processed/results.json').read_text()); ch=d/'charts'; ch.mkdir(exist_ok=True); cur=U[t][3]; s=MONEY[cur][0]; fy=r['fyl']; V=r['V']; out=lambda n:(plt.savefig(ch/n),plt.close())
     # 1 value vs price
     f,a=plt.subplots(figsize=(7,2.9)); cs=['Bear','Base','Bull']; vals=[V['val'][c] for c in cs]+[V['val']['W']]; lab=[f"{c} ({V['prob'][c]:.0%})" for c in cs]+['Weighted']
     b=a.barh(lab[::-1],vals[::-1],color=['#7f8fa6']+[CASE[c] for c in cs[::-1]],height=.55); a.axvline(r['price'],color=INK,lw=1.2,ls='--'); z=r['zone']; a.axvspan(z['more'][0],z['more'][2],color='#0f9d7a',alpha=.28,lw=0); a.axvspan(z['start'][0],z['start'][2],color='#0f9d7a',alpha=.13,lw=0); mx=max(vals+[r['price']])

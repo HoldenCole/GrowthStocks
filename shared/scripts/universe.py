@@ -29,6 +29,9 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'NTLA': ('Intellia Therapeutics', 1652130, 's/NTLA', 'USD', 'XBI'),
  'SLX':  ('Silex Systems', None, 'a/ASX-SLX', 'AUD', 'ITA'),
 }
+# currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
+MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
+ 'NOK':('NOK ','Norwegian crowns'),'CHF':('CHF ','Swiss francs'),'PLN':('PLN ','Polish zlotys'),'JPY':('¥','yen'),'KRW':('₩','won')}
 EXTRA_CIK = {'IRDM': 1418819}
 INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME'}
 PEERS = {'FLY':'Firefly Aerospace','RDW':'Redwire','YSS':'York Space Systems','VSAT':'Viasat','GSAT':'Globalstar','ASTS':'AST SpaceMobile','BKSY':'BlackSky','SPIR':'Spire Global','KTOS':'Kratos','AVAV':'AeroVironment','KRMN':'Karman','VOYG':'Voyager Technologies','SPCX':'SpaceX','MRCY':'Mercury Systems','LHX':'L3Harris','LMT':'Lockheed Martin',

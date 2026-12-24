@@ -31,7 +31,7 @@ def main(a):
         jobs += [(f'px_{i}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily') for i,s in INDEX.items()]
     if 'daily' in kinds:  # small daily set for the dashboard: prices, list of filings, Australian dollar
         jobs += [(f'px_{t}.json', f'https://stockanalysis.com/api/symbol/{U[t][2]}/history?range=5Y&period=Daily') for t in tk]+[(f'px_{i}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily') for i,s in INDEX.items()]
-        jobs += [(f'sub_{t}.json', f'https://data.sec.gov/submissions/CIK{U[t][1]:010d}.json') for t in tk if U[t][1]]+[('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv')]
+        jobs += [(f'sub_{t}.json', f'https://data.sec.gov/submissions/CIK{U[t][1]:010d}.json') for t in tk if U[t][1]]+[('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv'), ('ecb_fx.xml', 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml')]
     if 'sec' in kinds:
         for t in tk + (list(EXTRA_CIK) if tk==list(U) else []):
             c = U[t][1] if t in U else EXTRA_CIK[t]
@@ -41,7 +41,7 @@ def main(a):
         y = dt.date.today().year
         jobs += [('ust_curve.csv', f'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&_format=csv'),
                  ('boc_fx.json', 'https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5'),
-                 ('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv')]
+                 ('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv'), ('ecb_fx.xml', 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml')]
     with ThreadPoolExecutor(6) as p: rows = list(p.map(save, jobs))
     new = not LOG.exists()
     with LOG.open('a') as f:

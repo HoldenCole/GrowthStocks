@@ -1,6 +1,6 @@
 # Growth stock summary
 
-US prices are the close of 2026-12-23, Australian prices the close of 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+Prices are closes: US dollars 2026-12-23; Australian dollars 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
 
 ## Ranking
 
