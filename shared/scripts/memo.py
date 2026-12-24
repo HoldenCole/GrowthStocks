@@ -68,6 +68,7 @@ def build(t):
             while i<len(L) and L[i].startswith('|'): R.append(L[i].rstrip()); i+=1
             R=[[c.strip() for c in y.strip('|').split('|')] for y in R if not re.match(r'^\|[\s:|-]+\|$',y)]; n=len(R[0]); tb=D.add_table(rows=len(R),cols=n); tb.style='Table Grid'; tb.alignment=1; tb.autofit=False
             ln=[max(len(r[c]) if c<len(r) else 0 for r in R) for c in range(n)]; lw=[max((len(q) for r in R for q in (r[c] if c<len(r) else '').replace('**','').split()),default=4)*.082+.16 for c in range(n)]; rest=max(0,6.55-sum(lw)); w=[min(y,220)**.75 for y in ln]; w=[a+rest*y/sum(w) for a,y in zip(lw,w)]; k=6.55/sum(w); w=[y*k for y in w]
+            for b in range(n): tb.columns[b].width=Inches(w[b])  # grid widths: Word and LibreOffice read these
             for a,r in enumerate(R):
                 tr=tb.rows[a]._tr.get_or_add_trPr(); cs=OxmlElement('w:cantSplit'); tr.append(cs)
                 if a==0: th=OxmlElement('w:tblHeader'); tr.append(th)

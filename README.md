@@ -1,0 +1,33 @@
+# Growth stock research
+
+Small and mid caps that could be much bigger in 5 to 10 years, and what they are worth today.
+Start with `summary.md`, then open any `companies/TICKER/writeup.docx`.
+
+| Where | What |
+|---|---|
+| `summary.xlsx`, `summary.md` | All companies side by side, ranks, shared risks |
+| `companies/TICKER/writeup.docx` | Memo with the verdict (5 to 8 pages) |
+| `companies/TICKER/model.xlsx` | Three linked statements, three scenarios, DCF, reverse DCF, peers, checks. Blue = input, black = formula, green = link to another tab |
+| `companies/TICKER/catalysts.md`, `technicals.md` | Dated events; chart levels for entry timing |
+| `companies/TICKER/review.md` | What a skeptical reader attacked and what I did about it |
+| `companies/TICKER/data/` | `raw` downloads, `processed` figures with source and date, `research.md` |
+| `screen/` | New ideas: criteria, full list, one-page summaries |
+| `shared/` | Market data, model engine, scripts, guides |
+
+## Change an assumption
+Open `model.xlsx`, edit a blue cell on **Inputs**, and pick the case shown in the statements with the selector. Values for all three cases update at once.
+To keep your change when data is refreshed, save the file, then run the refresh below: it copies your edited inputs into `inputs_override.json` first.
+
+## Refresh prices and check for new quarters
+```bash
+python shared/scripts/refresh.py
+```
+It pulls prices, filings data and rates, flags any company that has reported a new quarter, rebuilds every workbook, chart and memo number, and updates `summary.xlsx`.
+A new quarter still needs judgment: update the driver inputs, dated events and memo text. Numbers typed into memo text (contract sizes, dates, quotes from filings) do not update by themselves; numbers that come from the model do.
+
+Needs Python 3 with openpyxl, pandas, python-docx and matplotlib, plus LibreOffice for recalculation.
+
+## Limits
+- Figures come from SEC and ASX filings where possible. Items from call transcripts, news or data sites are labelled secondary in `research.md`.
+- `www.sec.gov` blocks scripted downloads, so filing text was read page by page and some long filings were cut off. Anything not found is marked MISSING.
+- This is research, not personal financial advice.

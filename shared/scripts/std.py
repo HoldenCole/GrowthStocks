@@ -3,6 +3,7 @@ Plugs are explicit: 'other' lines = reported total less the lines shown, so ever
 import json, datetime as dt
 from history import build, FLOW, STOCK
 from universe import *
+DEBT_TAGS=['LongTermDebt','LongTermDebtNoncurrent','LongTermDebtCurrent','DebtCurrent','ConvertibleNotesPayable','ConvertibleLongTermNotesPayable','ConvertibleDebtNoncurrent','ConvertibleNotesPayableCurrent','LongTermNotesPayable','NotesPayableCurrent','OtherLongTermDebt','DebtLongtermAndShorttermCombinedAmount','ConvertibleDebtCurrent','ShortTermBorrowings','LineOfCredit']
 def V(row,k):
     r=row.get(k); return None if not r else r['val']/1e6
 def standard(t, override=None, fix=None, seg=None, kpis=None):
@@ -40,4 +41,9 @@ def standard(t, override=None, fix=None, seg=None, kpis=None):
             for k,x in r.items():
                 if x and k in FLOW|STOCK: src.append((k,fr,e,x['val'],x['tag'],x['form'],x['accn'],x['filed']))
     for (fr,e,k),val in (fix or {}).items(): out[fr][e][k]=val
+    # any debt tag that the standard lines miss would hide inside 'other liabilities' and still balance: say so loudly
+    raw=json.loads((RAW/f'facts_{t}.json').read_text())['facts'].get('us-gaap',{})
+    for e in sorted(out['Q'])[-8:]:
+        big=max([(r['val']/1e6,tag) for tag in DEBT_TAGS for r in raw.get(tag,{}).get('units',{}).get('USD',[]) if r['end']==e and 'start' not in r] or [(0,'')])
+        if big[0]>max(1,1.15*out['Q'][e].get('debt',0)): print(f"WARNING {t} {e}: {big[1]} reports {big[0]:,.1f}m but model debt is {out['Q'][e].get('debt',0):,.1f}m. Check std override/fix.")
     return out,src

@@ -252,7 +252,7 @@ class Model:
         same('int_exp', 'Interest expense', '='+('+'.join('{int_%s}' % t[0] for t in tr) or '0'), aq='int_exp', ab='int_exp')
         same('int_inc', 'Interest income and other', '={cash<}*{cash_yield^}*{frac}', aq='int_inc', ab='int_inc')
         same('pbt', 'Pretax income', '={ebit}-{int_exp}+{int_inc}', aq='pbt', ab='pbt')
-        same('tax', 'Income tax', '={s.tax_rate}*(MAX(0,{pbt})-{nol_use})+{s.min_tax}*{frac}', aq='tax', ab='tax')
+        same('tax', 'Income tax', '={s.tax_rate}*(MAX(0,{pbt}+{amort}*(1-{s.am_ded}))-{nol_use})+{s.min_tax}*{frac}', aq='tax', ab='tax')
         same('ni', 'Net income', '={pbt}-{tax}', aq='ni', ab='ni', bold=True)
         add('eps', 'Earnings per share (projected diluted count)', c['cur'], 'n2', q='={ni}/{sh}', a='={ni}/{sh}', agg='={ni}/{sh}')
         same('ebitda', 'EBITDA after stock comp', '={ebit}+{dep}+{amort}', aq='ebitda', ab='ebitda')
@@ -290,9 +290,9 @@ class Model:
         add('ddebt', 'Net borrowing (repayment)', q=dq('draw')+'-('+dq('repay')[1:]+')', a=dsum('draw')+'-('+dsum('repay')[1:]+')', agg='fsum')
         add('conv', 'Debt converted to shares (non-cash)', q=dq('conv'), a=dsum('conv'), agg='fsum')
         sec('7. Tax losses')
-        for sfx, base, lab in (('', 'pbt', ''), ('_u', 'ebit', ' (unlevered, for DCF)')):
-            f = '=MIN({nol%s<},{s.nol_lim}*MAX(0,{%s}))' % (sfx, base); add('nol_use'+sfx, 'Losses used'+lab, q=f, a=f, agg='fsum')
-            f = '={nol%s<}+MAX(0,-{%s})-{nol_use%s}' % (sfx, base, sfx); add('nol'+sfx, 'Loss carryforward balance'+lab, q=f, a=f, agg='last', aq=('SCALAR', 'nol0'))
+        for sfx, base, lab in (('', '{pbt}+{amort}*(1-{s.am_ded})', ''), ('_u', '{ebit}+{amort}*(1-{s.am_ded})', ' (unlevered, for DCF)')):
+            f = '=MIN({nol%s<},{s.nol_lim}*MAX(0,%s))' % (sfx, base); add('nol_use'+sfx, 'Losses used'+lab, q=f, a=f, agg='fsum')
+            f = '={nol%s<}+MAX(0,-(%s))-{nol_use%s}' % (sfx, base, sfx); add('nol'+sfx, 'Loss carryforward balance'+lab, q=f, a=f, agg='last', aq=('SCALAR', 'nol0'))
         sec('8. Cash flow')
         same('cfo', 'Cash from operations', '={ni}+{da}+{sbc}-{dnwc}'+('+{noncash^}/{nq}' if any(s[0] == 'noncash' for s in c['series']) else ''), aq='cfo', ab='cfo', bold=True)
         R[-1].a = R[-1].a.replace('{noncash^}/{nq}', '{noncash}')
@@ -324,7 +324,7 @@ class Model:
         f = '={sh<}+({sbc}*{s.sbc_dil}+{raise_s}+{raise_x}-{bb})/{px}'
         add('sh', 'Projected diluted shares', 'm', '#,##0.0', q=f+cs('^')+adj('shares'), a=f+cs(''), agg='last', aq=('SH',), bold=True)
         sec('11. Unlevered free cash flow (stock comp treated as a cash cost)')
-        f = '={s.tax_rate}*(MAX(0,{ebit})-{nol_use_u})+{s.min_tax}*{frac}'; add('tax_u', 'Tax on operating income', q=f, a=f, agg='fsum')
+        f = '={s.tax_rate}*(MAX(0,{ebit}+{amort}*(1-{s.am_ded}))-{nol_use_u})+{s.min_tax}*{frac}'; add('tax_u', 'Tax on operating income', q=f, a=f, agg='fsum')
         f = '={ebit}-{tax_u}+{da}-{capex}-{dnwc}' ; add('ufcf', 'Unlevered free cash flow', q=f, a=f, agg='fsum', bold=True)
         add('t', 'Discount period (years, mid-period)', 'yrs', '0.00', q='T', a='T', agg=None); add('flag', 'Counted in DCF (1 = yes)', '#', 'i', q='=1', a='=1', agg='=0')
         add('df', 'Discount factor', 'x', '0.000', q='=1/(1+{s.wacc})^{t}', a='=1/(1+{s.wacc})^{t}', agg=None)
@@ -341,7 +341,7 @@ class Model:
         z('eq_raise', 'Planned equity raise', why='No planned raise; the model still raises equity automatically if cash falls below the minimum'); z('buyback', 'Buybacks'); z('dividend', 'Dividends')
         sc = {s[0] for s in c['scalars']}
         for k, lab, u, f, v, why in [('dep_rnd', 'Share of depreciation in R&D', '%', 'p', 0, 'Not disclosed or immaterial'), ('nol_lim', 'Share of taxable income that losses can offset', '%', 'p', .8, 'US federal limit on post-2017 losses'), ('min_tax', 'Minimum annual cash tax (state, foreign)', '$m', 'm', 0, 'Immaterial'),
-                                 ('sbc_dil', 'Shares issued per dollar of stock comp', 'x', 'n2', 1, 'Assumes awards are issued at the projected share price'), ('deal_frac', 'Share of closing quarter that acquired debt is outstanding', '%', 'p', 0, 'No deal in the forecast')]:
+                                 ('am_ded', 'Share of acquired-intangible amortization that is tax deductible', '%', 'p', 1, 'Deductible in asset deals and tax elections, not in ordinary share deals. Immaterial here'), ('sbc_dil', 'Shares issued per dollar of stock comp', 'x', 'n2', 1, 'Assumes awards are issued at the projected share price'), ('deal_frac', 'Share of closing quarter that acquired debt is outstanding', '%', 'p', 0, 'No deal in the forecast')]:
             if k not in sc: c['scalars'].append((k, lab, u, f, v, why, 'Tax code' if k == 'nol_lim' else 'Judgment'))
 
     # ---------- Scenario sheets
@@ -450,7 +450,7 @@ class Model:
         v('g0', 'Revenue growth in the final forecast year', f"={T}{pos['rev']}/{Tp}{pos['rev']}-1", 'p', note='Starting point of the fade, capped between terminal growth and 20%')
         v('d', 'Growth to fade away (log)', f"=LN(1+MIN(0.2,MAX({s('tg')},{A['g0']})))-LN(1+{s('tg')})", 'p')
         v('tnopat', 'Final-year revenue at terminal margin, after tax', f"={T}{pos['rev']}*{s('tm')}*(1-{s('tax_rate')})", note='Terminal operating margin, fully taxed')
-        v('fade0', 'Fade-period cash flows, valued at the final forecast year', '='+m.fade_sum(A['tnopat'], s('wacc'), s('tg'), s('ronic'), A['d'], fd, K), note='Years 11 to 20. Reinvestment = growth / return on new capital')
+        v('fade0', 'Fade-period cash flows, valued at the final forecast year', '='+m.fade_sum(A['tnopat'], s('wacc'), s('tg'), s('ronic'), A['d'], fd, K), note='Years 11 to 20, mid-year timing like the forecast years. Reinvestment = growth / return on new capital')
         v('tv', 'Terminal value after the fade, valued at the final forecast year', '='+m.fade_tv(A['tnopat'], s('wacc'), s('tg'), s('ronic'), A['d'], fd))
         v('pvtv', 'Present value of everything after the final forecast year', f"=({A['fade0']}+{A['tv']})/(1+{s('wacc')})^(({T}$5-{m.G['valdate']})/365)")
         v('ev', 'Enterprise value', f"={A['pvf']}+{A['pvtv']}", bold=True); v('tvs', 'Share of enterprise value from after the final forecast year', f"=IF({A['ev']}<=0,0,{A['pvtv']}/{A['ev']})", 'p')
@@ -496,10 +496,10 @@ class Model:
     @staticmethod
     def fade_sum(np_, w, g, ro, d, n, K):
         lv = f'EXP({K}*LN(1+{g})+{d}*({K}-{K}*({K}+1)/(2*({n}+1))))'; gk = f'(EXP(LN(1+{g})+{d}*(1-{K}/({n}+1)))-1)'
-        return f'SUMPRODUCT(({K}<={n})*{np_}*{lv}*(1-{gk}/{ro})/(1+{w})^{K})'
+        return f'SUMPRODUCT(({K}<={n})*{np_}*{lv}*(1-{gk}/{ro})/(1+{w})^({K}-0.5))'
     @staticmethod
     def fade_tv(np_, w, g, ro, d, n):
-        return f'{np_}*EXP({n}*LN(1+{g})+{d}*{n}/2)*(1+{g})*(1-{g}/{ro})/({w}-{g})/(1+{w})^{n}'
+        return f'{np_}*EXP({n}*LN(1+{g})+{d}*{n}/2)*(1+{g})*(1-{g}/{ro})/({w}-{g})/(1+{w})^({n}-0.5)'
     def ref(m, name, k, kd, i): return f'{name}!{L(m.col[kd,i])}{m.R[k]}'
     def val(m, name, k): return f'{name}!{m.A[name][k]}'
     def sel(m, f): return '=CHOOSE('+m.G['selector']+','+','.join(f(n) for n in CASES)+')'

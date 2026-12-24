@@ -32,7 +32,7 @@ STOCK={
  'intangibles':['IntangibleAssetsNetExcludingGoodwill','FiniteLivedIntangibleAssetsNet'],'assets':['Assets'],
  'ap':['AccountsPayableCurrent'],'accrued':['AccruedLiabilitiesCurrent'],
  'contract_liab_cur':['ContractWithCustomerLiabilityCurrent'],'contract_liab_nc':['ContractWithCustomerLiabilityNoncurrent'],'cur_liab':['LiabilitiesCurrent'],
- 'debt_cur':['LongTermDebtCurrent','DebtCurrent'],'debt_nc':['LongTermDebtNoncurrent','ConvertibleLongTermNotesPayable','ConvertibleDebtNoncurrent'],
+ 'debt_cur':['LongTermDebtCurrent','DebtCurrent','ConvertibleNotesPayableCurrent','NotesPayableCurrent'],'debt_nc':['LongTermDebtNoncurrent','ConvertibleLongTermNotesPayable','ConvertibleDebtNoncurrent','ConvertibleNotesPayable','LongTermNotesPayable','OtherLongTermDebt','LongTermDebt'],
  'liabilities':['Liabilities'],'equity_total':['StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest','StockholdersEquity'],'equity_parent':['StockholdersEquity'],
  'mezz':['TemporaryEquityCarryingAmountAttributableToParent','RedeemableNoncontrollingInterestEquityCarryingAmount'],'liab_equity':['LiabilitiesAndStockholdersEquity'],'rpo':['RevenueRemainingPerformanceObligation']}
 def load(t):
