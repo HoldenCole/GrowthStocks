@@ -34,10 +34,11 @@ I also read the list of filings on data.sec.gov and the FMP list. They agree. Th
 
 `independent_check.py` works out the whole rNPV again in plain Python from the inputs alone. It covers the patient pool, all three drugs, go-or-stop tests, company costs, tax losses, all working capital and the choice to close.
 
-- All three case values match the workbook to the cent on average inputs at 9%, 11% and 13%. The workbook checks this at each build.
+- All three case values match the workbook to the cent at 9%, 11% and 13%. The workbook checks this at each build.
+- It also works out the year-five share price: cash, loan, interest, tax, working capital and share count, quarter by quarter to 2028. All three cases match the workbook.
 - `sensitivity.py` rebuilds the workbook for eight changes in a temporary copy. All eight match the second calculation to the cent in every case.
-- **One part is not worked out in the workbook.** The script also weighs low, middle and high values of the lonvo-z price, the heart trial odds and the nex-z price one by one: 27 mixes in each case. That adds $0.44 to the weighted value. The workbook shows the figure as typed in from the script, on the rNPV tab, section A. The outcome odds, reruns and flip points are also typed in from the script. Checks fail if they go out of date.
-- It raised nine odds and prices step by step in each of three cases. Value per share fell in none of the 27 tests.
+- **One part is not worked out in the workbook: the strict test.** The script draws the lonvo-z price, the heart trial odds and the nex-z price apart: 27 mixes in each case. The workbook shows the results as typed in from the script, on the rNPV tab, section I. The outcome odds, reruns and flip points are also typed in from the script. Checks fail if they go out of date.
+- It raised nine odds and prices step by step in each of three cases, for the headline and the strict test. Value per share fell in none of the 54 tests.
 
 It checks the arithmetic, not the assumptions.
 

@@ -5,8 +5,8 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` sections 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
 | Feb 2027 (est.) | 4Q26 results | Cash use under $100M; no share sale in the quarter | Large at-the-market sales below $9 | `eq_raise`, share count |
-| 10 Mar 2027 | FDA decision on lonvo-z | Approval for type 1 and 2, age 16 and up, no boxed warning | Rejection, or a strict liver warning | `lz_p`. Approval alone lifts the top of my start range only from $4.69 to $5.04. A final rejection leaves almost nothing |
-| Mar to Apr 2027 (est.) | Lonvo-z price announced | List price of $2.5M or more | Below $1.7M | `lz_price`. This matters most. Once approved, a net price of about $2.17M makes the stock a Watch and about $2.45M a Start buying at $9.52. A net price of $1.4M cuts the weighted value from $3.45 to $1.29 |
+| 10 Mar 2027 | FDA decision on lonvo-z | Approval for type 1 and 2, age 16 and up, no boxed warning | Rejection, or a strict liver warning | `lz_p`. Approval alone lifts the top of my start range from $9.11 to $9.59 (strict test: $4.75 to $5.10). A final rejection takes the weighted value to about $0.47 |
+| Mar to Apr 2027 (est.) | Lonvo-z price announced | List price of $2.5M or more | Below $1.7M | `lz_price`. This matters most. Once approved, a net price below about $1.79M makes the stock an Avoid at $9.52, and about $2.10M or more a Start buying. The strict test needs $2.63M for that. A net price of $1.4M cuts the weighted value from $7.07 to $3.28 |
 | Around approval | Next $75M loan step; possible share sale | A raise above $13 | A raise below $8 | `draw_tl`, `eq_raise` |
 | 23 Apr 2027 | FDA decision on deucrictibant for attacks | Delay | Approval | `lz_od` |
 | 1H 2027 | Deucrictibant filing for prevention | Delay | Early filing | `lz_win` |
@@ -20,14 +20,14 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` sections 
 
 ## What would change the view
 
-The view is that the price is about twice what I would pay. I would change it if:
+The view is Watch. The price is 4% above the top of my start range. That rests on good things arriving together: in the strict test the top is $4.75, about half of the price. It gets better if:
 
-- FDA approves lonvo-z and the real net price is about $2.45M or more.
-- Uptake runs about two thirds above my forecast.
-- A buyer that already sells HAE drugs makes an offer. To such a buyer I estimate about $12 a share.
-- The price falls to $4.69 or less with the facts unchanged.
+- FDA approves lonvo-z and the real net price is about $2.10M or more. At about $2.63M the strict test agrees.
+- Uptake clearly beats my forecast. On the headline only 4% more patients are needed.
+- A buyer that already sells HAE drugs makes an offer. To such a buyer I estimate about $15 a share.
+- The price falls to $9.11 or less with the facts unchanged. Before the FDA decision I would keep that position very small.
 
-It gets worse if:
+It turns to Avoid if the price rises above $11.39, if the lonvo-z price comes in 11% below my figures, or if:
 
 1. FDA rejects lonvo-z or adds a boxed liver warning.
 2. A lonvo-z patient has a serious liver event. The company says the risk marker is specific to nex-z. One case would undo that.

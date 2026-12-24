@@ -1,5 +1,5 @@
 """Checks the reruns: rebuilds the whole NTLA workbook with one input changed and compares it with independent_check.py, case by case.
-Both use average prices and trial odds here. Works in a temporary copy and writes nothing. Usage: python3 companies/NTLA/sensitivity.py (about two minutes)."""
+Both use the headline cases here. Works in a temporary copy and writes nothing. Usage: python3 companies/NTLA/sensitivity.py (about two minutes)."""
 import json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(Path(__file__).parent))
