@@ -1,6 +1,6 @@
 # Growth stock summary
 
-Prices are closes: US dollars 2026-12-23; Australian dollars 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+Prices are closes: US dollars 2026-12-23; Australian dollars 2026-12-24; Czech crowns 2026-12-23. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
 
 ## Ranking
 
@@ -12,19 +12,20 @@ Prices are closes: US dollars 2026-12-23; Australian dollars 2026-12-24. Nothing
 | 4 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.23 | Watch | $16.28 to $21.70 | $12.27 to $16.28 | $10.34 to $13.79 | 5% |
 | 5 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
 | 6 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $124.91 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
-| 7 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.82 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
-| 8 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
-| 9 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.64 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -7% |
-| 10 | [MP Materials (MP)](companies/MP/writeup.docx) | $40.08 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
-| 11 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $20.46 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -2% |
-| 12 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.81 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -6% |
-| 13 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $39.97 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
-| 14 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
-| 15 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $62.59 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -18% |
-| 16 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $28.56 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
-| 17 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.11 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
-| 18 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $22.93 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
-| 19 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.11 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -6% |
+| 7 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
+| 8 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.82 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
+| 9 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
+| 10 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.64 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -7% |
+| 11 | [MP Materials (MP)](companies/MP/writeup.docx) | $40.08 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
+| 12 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $20.46 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -2% |
+| 13 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.81 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -6% |
+| 14 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $39.97 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
+| 15 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
+| 16 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $62.59 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -18% |
+| 17 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $28.56 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
+| 18 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.11 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
+| 19 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $22.93 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
+| 20 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.11 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -6% |
 
 The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
 
@@ -40,6 +41,7 @@ The return is what today's price earns if my average five-year price forecast is
 | Beam Therapeutics | 4 | 3 | 3 | 2 |
 | Electro Optic Systems | 3 | 4 | 2 | 1 |
 | Twist Bioscience | 3 | 4 | 5 | 1 |
+| Primoco UAV | 3 | 3 | 3 | 1 |
 | Planet Labs PBC | 3 | 4 | 4 | 1 |
 | Intellia Therapeutics | 2 | 3 | 2 | 2 |
 | Fervo Energy | 2 | 5 | 3 | 1 |
@@ -71,11 +73,12 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | Small reactors arrive late | **STDN**, **SLX** | Standard Nuclear sells fuel to reactors that are not running yet. Silex needs buyers for enriched uranium in the 2030s. |
 | Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
 | Laser and anti-drone weapons stay prototypes | **LASR**, **EOS**, LPTH | Governments keep testing and do not order in volume. LightPath makes the camera lenses for part of the same demand. |
+| Aid for Ukraine ends | **PRIUA**, PL | 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. |
 | China sets the price or closes the tap | **MP**, LASR, LPTH | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
-| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
+| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
 
-**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72, ASTS and LUNR 0.72. The average pair is 0.42.
+**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72, ASTS and LUNR 0.72. The average pair is 0.40.
 
 ## Off the list
 
