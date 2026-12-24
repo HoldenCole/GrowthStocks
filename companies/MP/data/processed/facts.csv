@@ -312,12 +312,12 @@ cust_C_FY25,Customer C share of product sales,31,percent,FY2025,reported,https:/
 g_vol_Q426,NdPr sales volume,1000,MT,Q4'26,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,approximately; 10-14 day outage early in quarter
 g_price_Q426,NdPr realized price,100,USD_per_kg,Q4'26,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,approximately
 g_ppa_Q426,PPA income per kg,8,USD_per_kg,Q4'26,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,approximately; no PPA on stockpile
-g_vol_FY27,"NdPr volume, lower bound",5000,MT,FY2027,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,"more than 5,000 t"
+g_vol_FY27,"NdPr volume, lower bound",5000,MT,FY2027,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,"call said more than 5,000 t; CFO said 5,000 to 6,000 at DA Davidson on 2026-11-09"
 g_capex26_low,"Capital expenditure, low",500,USD_million,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000007/mpmcq42025er.htm,
 g_capex26_high,"Capital expenditure, high",600,USD_million,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000007/mpmcq42025er.htm,
-g_cost_now_lo,"All-in NdPr production cost, low",65,USD_per_kg,Q3'26,guidance,https://in.investing.com/news/stock-market-news/mp-materials-at-da-davidson-scaling-rare-earths-magnets-and-costs-93CH-5691576,secondary report of management remarks at DA Davidson conference
-g_cost_now_hi,"All-in NdPr production cost, high",67,USD_per_kg,Q3'26,guidance,https://in.investing.com/news/stock-market-news/mp-materials-at-da-davidson-scaling-rare-earths-magnets-and-costs-93CH-5691576,secondary report of management remarks at DA Davidson conference
-g_cost_target,NdPr unit cost target,40,USD_per_kg,full run rate,guidance,https://www.fool.com/earnings/call-transcripts/2026/05/07/mp-materials-mp-q1-2026-earnings-transcript/,figure is from an analyst question; management gives no numeric target; weak evidence
+g_cost_now_lo,"All-in NdPr production cost, low",65,USD_per_kg,Q3'26,guidance,https://in.investing.com/news/stock-market-news/mp-materials-at-da-davidson-scaling-rare-earths-magnets-and-costs-93CH-5691576,"moderator's figure at DA Davidson; the CFO said ""low 60s""; corrected 2026-12-24"
+g_cost_now_hi,"All-in NdPr production cost, high",67,USD_per_kg,Q3'26,guidance,https://in.investing.com/news/stock-market-news/mp-materials-at-da-davidson-scaling-rare-earths-magnets-and-costs-93CH-5691576,"moderator's figure at DA Davidson; the CFO said ""low 60s""; corrected 2026-12-24"
+g_cost_target,NdPr unit cost target,40,USD_per_kg,full run rate,guidance,https://ng.investing.com/news/transcripts/mp-materials-at-jefferies-conference-strategic-expansion-and-partnerships-93CH-2092236,"secondary, speaker not named: ""from the 60s range to the 40s range"", in answer to a question about roughly 40; corrected 2026-12-24"
 ndpr_design,Mountain Pass NdPr design capacity,6075,MT_per_year,design,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm,
 hree_capacity,Dy/Tb circuit nameplate,200,MT_per_year,design,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/mp-materials-mp-q3-2026-earnings-call-transcript/,
 reserves,Proven and probable reserves,28.96,million_short_tons,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm,5.89% TREO; about 28-year life
@@ -386,7 +386,7 @@ tc45x_9M25,45X credit recognised,14036,USD_thousand,9M'25,reported,https://www.s
 tc45x_FY2025,45X credit recognised,20312,USD_thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R25.htm,
 tc45x_FY2024,45X credit recognised,16872,USD_thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R25.htm,
 tc45x_FY2023,45X credit recognised,183,USD_thousand,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R25.htm,
-tc48c,48C credit award,58.5,USD_million,award,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R25.htm,
+tc48c,48C credit award,58.5,USD_million,award,reported,https://s25.q4cdn.com/570172628/files/doc_financials/2025/q4/MP-Materials-2025-10K-FINAL.pdf,income tax note; 31.2 recorded by end 2025; corrected 2026-12-24
 nol_fed,Federal NOL,390.7,USD_million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R20.htm,indefinite life
 nol_state,State NOL,106.6,USD_million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/R20.htm,105.6M expires 2044-2045
 ocf_FY25,Operating cash flow,-155.8,USD_million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm,

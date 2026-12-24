@@ -10,8 +10,8 @@ Labels: **[R]** reported, **[G]** company guidance or statement, **[C]** analyst
 2. **Revenue plus PPA has stayed at about 107-113 USD/kg all year** (112.7, 111.3, 106.9). Higher NdPr prices mostly replace DoW money; until the price clears 110, they do not add profit. [I] from the releases
 3. **Floor terms:** 110 USD/kg from 1 Oct 2025 to 31 Dec 2035, on concentrate, oxide and metal. Benchmark is the China price (Asian Metal, EXW China). After 10X reaches full capacity, MP gives DoW 30% of the price above 110. [R] [ppa]
 4. **10X:** DoW buys 100% of output (about 7,000 t/yr) for 10 years at production cost and guarantees at least 140M USD EBITDA a year (2025 dollars, +2%/yr). Commissioning is 2028; cost is over 1.25bn USD. [R]/[G] [offtake] [ta] [k10]
-5. **Unit cost is still about 65-67 USD/kg** (Q3'26) [G, secondary] [conf]. The ~40 USD/kg target came from an analyst's question; management gives no number. At 5,000 t, each 10 USD/kg is 50M USD a year. [I]
-6. **Volume target slipped.** The exit-2026 goal was about 6,000 t annualised [secondary] [quartr]. Q3'26 made 1,018 t (4,072 t annualised) and 2027 guidance is "above 5,000 t". [R]/[G] [er326] [call326]
+5. **Unit cost is still about 65-67 USD/kg** (Q3'26) [G, secondary] [conf]. *Corrected 24 Dec 2026:* the ~40 USD/kg figure was in a question, but an MP speaker answered it at Jefferies on 4 Sep 2025: "the vast majority of the move from where we are in the 60s range to the 40s range is fixed cost absorption" [G, secondary: https://ng.investing.com/news/transcripts/mp-materials-at-jefferies-conference-strategic-expansion-and-partnerships-93CH-2092236]. On 9 Nov 2026 the CFO said "low 60s"; the 65-67 was the moderator's figure. At 5,000 t, each 10 USD/kg is 50M USD a year. [I]
+6. **Volume target slipped.** The exit-2026 goal was about 6,000 t annualised [secondary] [quartr]. Q3'26 made 1,018 t (4,072 t annualised) and 2027 guidance is 5,000 to 6,000 t (CFO at D.A. Davidson; the call said "over 5,000") [conf]. [R]/[G] [er326] [call326]
 7. **Magnet profit is a 2028 story.** First GM deliveries are Q4'26, Apple mid-2027, and Magnetics EBITDA stays modest in 2027. Q3'26 Magnetics EBITDA fell to 5.3M from 9.5M a year ago. [R]/[G] [er326] [call326]
 8. **Dilution:** 178.3M shares outstanding become about 244.6M if converted (+37%). The converts (21.74), DoW preferred (30.03) and DoW warrant (30.03) are all in the money at 40.08. [R]/[I] [r25] [r1]
 9. **Cash is 1.34bn USD but being spent fast:** down from 1.83bn at year-end; capex was 420M in nine months against 500-600M guided for 2026. 2027 capex is not disclosed. [R]/[G] [er326] [er425]
@@ -146,7 +146,7 @@ Signed 9 July, closed 11 July 2025. [R] [dod8k] [ta] [ppa] [offtake]
 | **Samarium loan** | 150M USD, unsecured, 5.38% fixed, due 1 Aug 2037. Carried at 88.0M USD [k11] [r24] |
 | **Bank commitment** | JPMorgan/Goldman, at least 1bn USD for 10X. **Expired undrawn 26 Aug 2025**; replaced by the equity raise and revolver [k10] |
 | MP must | Put up to 600M USD of its own cash in, build 10X, expand Independence to 3,000 t, build heavy separation, stop sales to Shenghe |
-| Company illustration [G] | EBITDA over 650M USD: Materials 410M at 110 USD/kg and 6,075 t (160M at 60, 790M at 200); 10X 400M total, of which MP 255M and DoW 145M [deck] |
+| Company illustration [G] | EBITDA over 650M USD: Materials 410M at 110 USD/kg and 6,075 t (160M at 60, 790M at 200); 10X 400M total, of which MP 255M and DoW 145M [deck]. *Corrected 24 Dec 2026:* the 650M counts only the MINIMUM 10X guarantee (about 140M) plus "relatively conservative" Independence, not the 255M (CFO, Q2 2025 call: https://www.fool.com/earnings/call-transcripts/2025/08/08/mp-materials-mp-q2-2025-earnings-call-transcript/; deck slide 7) |
 
 PPA asset: 221.1M USD booked at signing because MP received more value than it gave; 176.8M left. Amortisation is a **non-cash** charge: 43.5M (2026), 41.1M (2027), 38.2M (2028), 32.9M (2029), 21.5M (2030), 32.3M after. [R] [k11] [r10]
 
@@ -170,7 +170,7 @@ PPA asset: 221.1M USD booked at signing because MP received more value than it g
 |---|---|---|
 | Q4'26 NdPr volume | about 1,000 t, despite a 10-14 day outage | [G] [call326] |
 | Q4'26 price / PPA | about 100 USD/kg / about 8 USD/kg; no PPA on stockpile | [G] [call326] |
-| FY27 NdPr | above 5,000 t | [G] [call326] |
+| FY27 NdPr | 5,000 to 6,000 t | [G, secondary] [conf]; the call said over 5,000 [call326] |
 | Cost leverage | arrives near 500 t/month, mainly H2'27; chlor-alkali first train about Q1'27 | [G] [call326] |
 | 2026 capex | 500-600M USD (420.3M spent in nine months) | [G] [er425] [r27] |
 | 2027 capex | MISSING | - |
@@ -179,7 +179,7 @@ PPA asset: 221.1M USD booked at signing because MP received more value than it g
 |---|---|
 | Magnets at Independence by end 2025 | Met, Dec 2025 |
 | Q3'26 NdPr above 1,000 t, price high 90s | Met: 1,018 t, about 99 USD/kg |
-| About 6,000 t annualised run rate by end 2026 | **Missed**: peak above 450 t/month in Q3'26; 2027 guided above 5,000 t |
+| About 6,000 t annualised run rate by end 2026 | **Missed**: peak above 450 t/month in Q3'26; 2027 guided at 5,000 to 6,000 t |
 | Heavy separation mid-2026 | **Late**: Q4'26 |
 | First magnet revenue H2'26 | Late end of window: Q4'26 |
 
@@ -243,7 +243,8 @@ No operating acquisitions. All growth is organic. [R] [k10]
 - One-offs: 31.6M SEG+ sale and 6.4M inventory reserve (Q3'26); 45.3M USD arbitration award to a contractor, paid Q2'26 (36.5M capitalised, 8.8M interest expensed). [R] [er326] [r18]
 - **45X credits** (10% of eligible cost): 183 (2023), 16,872 (2024), 20,312 (2025), 27,851 (9M'26), 8,969 (Q3'26). They reduce COGS, SG&A and DD&A, so they sit **inside** adj. EBITDA. Q3'26 COGS plus SG&A benefit was 8,195, or 20% of adj. EBITDA. [R]/[I] [r22] [k25]
 - 45X steps down to 75% in 2031, 50% in 2032, 25% in 2033, zero from 2034 on. `secondary` [crs45x]
-- 48C award 58.5M USD. [R] [k25]
+- 48C award 58.5M USD; 31.2M recorded by end 2025. [R] 2025 10-K, income tax note (not on page R25)
+- 10X Texas grants: 12.88M and 53.46M USD, 66.3M in total. [R] https://gov.texas.gov/news/post/governor-abbott-announces-mp-materials-rare-earth-magnet-manufacturing-expansion-in-northlake
 - NOLs at Dec 2025: federal 390.7M USD (no expiry), state 106.6M USD (105.6M expires 2044-45). Section 382: MISSING. [R] [k20]
 - FY2025 operating cash flow (155.8M USD). [R] [k10]
 

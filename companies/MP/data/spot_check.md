@@ -27,5 +27,5 @@
 
 ## Source conflicts found
 
-- `facts.csv` cites filing page R25 of the 10-K for a $58.5M 48C tax credit. That page does not mention it. The credit is not used in the model.
+- `facts.csv` cited filing page R25 of the 10-K for a $58.5M 48C tax credit. That page does not mention it. The full 10-K does (income tax note): $58.5M awarded, $27.8M recorded in 2024 and $3.4M in 2025, and $17.2M of all tax credits unused at the end of 2025. The model counts 35.
 - StockAnalysis shows A$278.6M of EBITDA for Lynas. Press reports of its results give A$386.0M for the year to June 2026. The Comps tab uses the StockAnalysis figure, so the Lynas EBITDA multiple there may be too high.
