@@ -14,6 +14,8 @@ def load():
 def main():
     D=load(); wb=Workbook(); fx=None
     fx=float((RAW/'rba_fx.csv').read_text(errors='replace').strip().splitlines()[-1].split(',')[1])
+    b=RAW/'boc_fx.json'; cad=1/float(max(json.loads(b.read_text())['observations'],key=lambda x:x['d'])['FXUSDCAD']['v']) if b.exists() else None
+    FX={'USD':1,'AUD':fx,'CAD':cad}
     H=PatternFill('solid',fgColor='1F3864'); 
     def sheet(n,heads,rows,fmts,widths,note=''):
         ws=wb.create_sheet(n); ws['A1']=n; ws['A1'].font=Font(name='Arial',size=14,bold=True); ws['A2']=note; ws['A2'].font=Font(name='Arial',size=10,italic=True)
@@ -26,7 +28,7 @@ def main():
     wb.remove(wb.active); p='0%;-0%;0%'; x='0.0"x"'; m='#,##0'; d='#,##0.00'
     rows=[]; rk=[]; tl=[]
     for t,o in D.items():
-        r,T,s=o['r'],o['t'],o['s']; V=r['V']; f=fx if U[t][3]=='AUD' else 1; B=r['rows']['Base']; fy=r['fyl']; y=lambda k,i:B[k].get(fy[i]); mid=r['reverse'][len(r['reverse'])//2]
+        r,T,s=o['r'],o['t'],o['s']; V=r['V']; f=FX[U[t][3]]; B=r['rows']['Base']; fy=r['fyl']; y=lambda k,i:B[k].get(fy[i]); mid=r['reverse'][len(r['reverse'])//2]
         rows.append([U[t][0],t,s.get('size',''),r['verdict'],U[t][3],r['price'],V['buy'],V['buy']/r['price']-1,V['val']['Bear'],V['val']['Base'],V['val']['Bull'],V['val']['W'],V['UP']['W'],V['prob']['Bear'],V['prob']['Base'],V['prob']['Bull'],V['irr5']['Bear'],V['irr5']['Base'],V['irr5']['Bull'],V['irr5']['W'],V['irr10']['W'],V['tvs']['Base'],s.get('confidence',''),r['mktcap']*f,r['ev']*f,r['ttm']*f,r['ev']/r['ttm'] if r['ttm'] else None,mid['g'] if not isinstance(mid['g'],str) else mid['g'],mid['margin'],(y('rev',5)/r['ttm'])**.2-1 if r['ttm'] else None,'Yes' if r['checks_pass'] else 'NO'])
         k=s.get('ranks',{}); rk.append([U[t][0],t]+sum([[k.get(q,{}).get('score'),k.get(q,{}).get('why','')] for q in('business','runway','balance','valuation')],[]))
         tl.append([U[t][0],t,T['date'],T['price'],T['trend'],T['price']/T['sma50']-1,T['price']/T['sma200']-1,T['dd_high'],T['rsi'],T['vol252'],T['rel']['IWM']['3m'],T['rel']['IWM']['12m'],(T['support'] or [None])[0],(T['resistance'] or [None])[0]])

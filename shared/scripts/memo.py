@@ -8,7 +8,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 from universe import *
-CUR={'USD':'$','AUD':'A$'}
+CUR={'USD':'$','AUD':'A$','CAD':'C$'}
 def fm(v,f,cur):
     s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
     if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'
@@ -76,7 +76,7 @@ def build(t):
                     c=tb.cell(a,b); c.width=Inches(w[b]); p=c.paragraphs[0]; p.paragraph_format.space_after=Pt(1); p.paragraph_format.space_before=Pt(1); p.paragraph_format.line_spacing=1.0; txt=r[b] if b<len(r) else ''
                     runs(p,txt if a else f'**{txt}**' if txt else '',9.5,'FFFFFF' if a==0 else None); 
                     if a==0: shade(c,'1F3864')
-                    if b and re.match(r'^[-+(]?[A$]{0,2}[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+                    if b and re.match(r'^[-+(]?[AC$]{0,2}[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
             sp=D.add_paragraph(); sp.paragraph_format.space_after=Pt(4); sp.paragraph_format.line_spacing=.7
         elif re.match(r'^[-*] ',x): p=D.add_paragraph(style='List Bullet'); p.paragraph_format.space_after=Pt(3); runs(p,x[2:])
         elif re.match(r'^\d+\. ',x):

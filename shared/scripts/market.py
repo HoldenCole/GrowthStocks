@@ -19,7 +19,7 @@ def text(name):
     b = (RAW/name).read_text(errors='replace')
     return re.sub(r'\s+',' ',html.unescape(re.sub(r'<script.*?</script>|<style.*?</style>|<[^>]+>',' ',b,flags=re.S)))
 def num(s):
-    s=s.replace('$','').replace(',','').replace('AUD','').strip(); m=re.match(r'(-?[\d.]+)([BMTK%]?)',s)
+    s=s.replace('$','').replace(',','').replace('AUD','').replace('CAD','').strip(); m=re.match(r'(-?[\d.]+)([BMTK%]?)',s)
     return None if not m else float(m[1])*{'B':1e3,'M':1,'T':1e6,'K':1e-3,'%':.01,'':1}[m[2]]
 FIELDS={'mktcap':'Market Cap','ev':'Enterprise Value','ev_sales':'EV / Sales','ev_ebitda':'EV / EBITDA','rev':'Revenue','gp':'Gross Profit','ebitda':'EBITDA',
  'beta':r'Beta \(5Y\)','short_float':'Short % of Float','fwd_ps':'Forward PS','gm':'Gross Margin'}

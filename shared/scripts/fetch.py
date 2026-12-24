@@ -22,7 +22,7 @@ def main(a):
     jobs = []
     if 'prices' in kinds:
         for t in tk:
-            s = U[t][2]; page = 'stocks/'+t.lower() if s[0]=='s' else 'quote/asx/'+t
+            s = U[t][2]; page = 'stocks/'+t.lower() if s[0]=='s' else 'quote/'+U[t][2][2:].lower().split('-')[0]+'/'+t
             jobs += [(f'px_{t}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily'),
                      (f'stats_{t}.html', f'https://stockanalysis.com/{page}/statistics/'),
                      (f'consensus_{t}.html', f'https://stockanalysis.com/{page}/forecast/'), (f'overview_{t}.html', f'https://stockanalysis.com/{page}/')]
@@ -37,6 +37,7 @@ def main(a):
     if 'macro' in kinds:
         y = dt.date.today().year
         jobs += [('ust_curve.csv', f'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&_format=csv'),
+                 ('boc_fx.json', 'https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5'),
                  ('rba_fx.csv', 'https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv')]
     with ThreadPoolExecutor(6) as p: rows = list(p.map(save, jobs))
     new = not LOG.exists()
