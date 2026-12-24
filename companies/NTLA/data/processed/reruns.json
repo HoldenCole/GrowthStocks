@@ -4,17 +4,17 @@
   "Model as it stands",
   [
    0.01,
-   1.17946938795969,
-   41.9634567513828
+   2.2543036839686765,
+   12.136730524156558
   ]
  ],
  [
   "win_up",
   "Lonvo-z: 50% more patients from 2028, same sales team, all cases",
   [
-   0.01,
-   6.14033968791238,
-   51.8250167639855
+   0.11068702047908421,
+   6.4043279307182575,
+   18.883261454507856
   ]
  ],
  [
@@ -22,8 +22,8 @@
   "Lonvo-z: half the patients from 2028, all cases",
   [
    0.01,
-   0.01,
-   28.3088191482928
+   0.036110398625219794,
+   3.4579652913835406
   ]
  ],
  [
@@ -31,35 +31,44 @@
   "Lonvo-z: launch one year late, costs unchanged",
   [
    0.01,
-   0.01,
-   38.9780192102701
+   1.2924839961699195,
+   9.918496053166175
   ]
  ],
  [
-  "bhem",
-  "Lonvo-z: bear case sells at the Hemgenix pace (about four times my bear), other cases unchanged",
+  "hem",
+  "Lonvo-z: base stays at the Hemgenix pace after 2030 (about 140 patients a year)",
   [
-   1.18105318261644,
-   1.17946938795969,
-   41.9634567513828
+   0.01,
+   0.16712524674993776,
+   12.136730524156558
+  ]
+ ],
+ [
+  "slide",
+  "Lonvo-z: share of switchers falls 7% a year after 2031, all cases",
+  [
+   0.01,
+   1.1255426176349042,
+   9.816265086404918
   ]
  ],
  [
   "p_lo",
-  "Lonvo-z: net price 1.4m in every case",
+  "Lonvo-z: net price 1.4m, my low, for certain",
   [
    0.01,
-   0.01,
-   28.1664415014445
+   0.1080763492786058,
+   6.191844220252452
   ]
  ],
  [
   "p_hi",
-  "Lonvo-z: net price 2.8m in every case",
+  "Lonvo-z: net price 2.4m, my high, for certain",
   [
    0.01,
-   7.37721439518482,
-   47.4317498392025
+   6.237655689443391,
+   19.989829830795184
   ]
  ],
  [
@@ -67,8 +76,8 @@
   "Lonvo-z: approved for certain",
   [
    0.01,
-   1.70979106073455,
-   42.8219741466474
+   2.712873011708054,
+   12.608782685641355
   ]
  ],
  [
@@ -77,34 +86,25 @@
   [
    0.01,
    0.01,
-   14.83248857544
+   0.4625667044848217
   ]
  ],
  [
   "nx0",
-  "Nex-z: heart trial fails for certain",
+  "Nex-z: heart trial fails for certain, after its cost is spent",
   [
    0.01,
-   0.01,
-   21.7955570521281
+   0.8966898182324654,
+   7.298360930838177
   ]
  ],
  [
   "nx1",
   "Nex-z: heart trial wins and is approved for certain",
   [
-   0.01,
-   9.27826387333602,
-   72.0561805855987
-  ]
- ],
- [
-  "pn1",
-  "Nex-z: nerve trial wins and is approved for certain",
-  [
-   0.01,
-   1.30847497272886,
-   43.1340929417234
+   0.012745173394116674,
+   9.325272299407583,
+   27.779951147536824
   ]
  ],
  [
@@ -112,26 +112,53 @@
   "Nex-z: heart trial at the 55% industry success rate",
   [
    0.01,
-   2.97051632663845,
-   44.4959961149357
+   3.567779091565628,
+   16.438287114654184
   ]
  ],
  [
   "nx_px",
-  "Nex-z: net price 40% higher in every case (0.63m, 0.91m, 1.26m)",
+  "Nex-z: net price 0.9m, my high, for certain",
   [
    0.01,
-   2.99670547845633,
-   52.8412410680933
+   3.5825484342694645,
+   16.770738658502747
   ]
  ],
  [
-  "lic",
-  "Second patent licence costs 8% of sales in every case",
+  "pen35",
+  "Nex-z: bull treats 3.5% a year, as before the review",
   [
    0.01,
+   2.2543036839686765,
+   14.767546227337576
+  ]
+ ],
+ [
+  "lic0",
+  "No second patent licence is needed",
+  [
    0.01,
-   35.8483717707855
+   2.7718315082761995,
+   13.378793840595735
+  ]
+ ],
+ [
+  "lic6",
+  "Second patent licence at 6% of sales, for certain",
+  [
+   0.01,
+   1.7584047827182463,
+   10.892770729127252
+  ]
+ ],
+ [
+  "nol60",
+  "Tax losses offset only 60% of profit, as before the review",
+  [
+   0.01,
+   1.9763528116705416,
+   11.708061024899806
   ]
  ],
  [
@@ -139,8 +166,8 @@
   "Research not tied to a drug never below 110 a year in base",
   [
    0.01,
-   0.01,
-   41.9634567513828
+   1.4848730889395043,
+   12.136730524156558
   ]
  ],
  [
@@ -148,17 +175,8 @@
   "Research, overhead and stock comp 25% lower from 2028, all cases",
   [
    0.01,
-   3.37211509512259,
-   45.1575236794329
-  ]
- ],
- [
-  "nol",
-  "Tax losses can offset 80% of profit, the legal limit (I use 60%)",
-  [
-   0.01,
-   1.64403382015733,
-   42.2387650597
+   3.8106885176444605,
+   15.43903696161157
   ]
  ],
  [
@@ -166,8 +184,8 @@
   "Nothing for the early platform",
   [
    0.01,
-   0.668070888165604,
-   39.9943992818283
+   1.913579081004212,
+   10.108377947617317
   ]
  ]
 ]

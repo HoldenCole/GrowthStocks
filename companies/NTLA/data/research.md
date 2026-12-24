@@ -180,7 +180,7 @@ Average wholesale price is a published benchmark. It is not what payers pay, and
 | Months 3 to 6 | First payer policies, first patients, first revenue. [Deck][deck] |
 | Months 6 to 9 | Most commercial lives covered. [Deck][deck] |
 | Months 9 to 12 | Treatment network fully active. [Deck][deck] |
-| Friction | Most payers may require other drugs first, more so for on-demand-only patients. [Jefferies call][tj] |
+| Friction | For about three months patients are handled one by one, by medical exception. [Jefferies call][tj] An earlier version said most payers may require other drugs first. NOT CONFIRMED: three reads of the call did not find it |
 | Trial patients | None convert to paid. Sales start from zero. [Jefferies call][tj] |
 | Dosing day | About four hours, with steroid the day before and the day of. [Deck][deck] |
 
@@ -292,7 +292,7 @@ All-cause death was lower (hazard ratio 0.77, CI 0.60 to 0.99). Nex-z cuts TTR d
 - StockAnalysis shows $43.2m for 2026 and $87.2m for 2027. Average target $20.94, median $15, range $8 to $49, 19 analysts. [Forecast page][sa]
 - FMP shows a median target of $13. The median is the better guide because a few old high targets lift the average.
 - Bank of America cut its target to $14 from $16 on 2026-12-15. [Forecast page][sa]
-- Evercore put lonvo-z peak sales at up to $500m. [BioPharma Dive][bpd]
+- Evercore "previously projected that peak annual sales will top out at $500 million". This was before the Phase 3 result. It is a ceiling, not a middle view. [BioPharma Dive][bpd]
 
 ## D. Capital structure
 
@@ -484,6 +484,29 @@ No short-seller report or going-concern warning was found.
 | December 2027 | Heart trial registry completion. [Registry][ct1] | Not a promised date |
 | July 2027 to about May 2028 | Nerve trial main result. [Registry][ct2] ; inference | First nex-z filing |
 | Any time | Another severe liver event; a share sale; patent appeal | Large |
+
+### News and filings from 5 November to 24 December 2026
+
+Searched on 24 December 2026: the SEC filing list (data.sec.gov), the FMP filing list, FMP news and web search. The two filing lists agree.
+
+| Date | What | Matters? |
+|---|---|---|
+| 5 Nov | 8-K and 10-Q for the third quarter | Used in the model |
+| 6 Nov, 4 Dec | Stock awards to 3 and 6 new employees | No |
+| 10 Nov | State Street reports 7,809,060 shares (5.6%) | No |
+| 12 and 13 Nov | Allergy congress data and investor deck (8-K, 8-K/A) | 7,500 is a count of adults |
+| 17 Nov | Jefferies talk: review "going quite well", heart enrolment "ahead of our schedule", price not named | Yes |
+| 20 Nov | New shelf (S-3ASR): $368.5M can still be sold; none sold from 1 October to 18 November | Yes |
+| 7 Dec | Outside article on Seeking Alpha: $1.85B value, $1.6M gross price, $15 to $16 on approval | One private view |
+| 11 Dec | Form 4: chief accounting officer granted 12,054 stock units | No |
+| 16 Dec | Investor's Business Daily interview with the chief executive | Page blocked, not read |
+
+**Not found:** a prospectus or 8-K for a share sale, any FDA problem or delay, an offer for the company, a patent licence from the Broad Institute. Small at-the-market sales after 18 November would show only in the February filing. Web search returned nothing dated December.
+
+### Added after the skeptic review
+
+- New US heart cases: 5,000 to 8,000 a year since 2021. [IQVIA report](https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/the-burden-of-delayed-diagnosis-in-transthyretin-amyloid-cardiomyopathy) A December 2026 post gives more than 120,000 diagnosed by 2024 and about 137,000 for 2025. [IQVIA post](https://www.iqvia.com/blogs/2026/12/the-cost-of-the-long-road-to-attr-cm) That jump does not fit 5,000 to 8,000 new cases, so true new cases may be higher.
+- Vertex pays Editas for the Broad rights behind Casgevy: $50.0M upfront, up to $50.0M contingent, $10.0M to $40.0M a year to 2034, not exclusive. [Editas 8-K](https://www.sec.gov/Archives/edgar/data/1650664/000165066423000038/edit-20231212.htm)
 
 ## L. Unit economics
 

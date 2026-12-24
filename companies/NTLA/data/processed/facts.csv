@@ -291,3 +291,7 @@ id,description,value,unit,period_or_asof,type(reported|guidance|consensus|infere
 290,Unbooked cost of unvested stock units,50.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R20.htm,1.75 years on average; added in the modelling step
 291,Exit fee accrued on the term loan,3.563,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/R19.htm,principal 75.0 plus fee less 4.832 unamortised = 73.731 carried
 292,"Lilly purchase of Verve, cash paid (basic shares)",0.94,USD bn,2025-07,inference,https://www.sec.gov/Archives/edgar/data/1840574/000119312525163856/d948476dex99a5b.htm,NOT NTLA; $10.50 a share; taken from companies/CRSP/data/research.md; not re-opened here
+293,Vertex upfront payment to Editas for Cas9 rights (Casgevy),50.0,USD m,2023-12,reported,https://www.sec.gov/Archives/edgar/data/1650664/000165066423000038/edit-20231212.htm,NOT NTLA; plus up to 50.0 contingent
+294,"Vertex yearly fee to Editas, low",10.0,USD m,2024 to 2034,reported,https://www.sec.gov/Archives/edgar/data/1650664/000165066423000038/edit-20231212.htm,NOT NTLA; high end 40.0
+295,"US patients diagnosed with ATTR-CM by 2024, more than",120000,patients,2024,reported,https://www.iqvia.com/blogs/2026/12/the-cost-of-the-long-road-to-attr-cm,NOT NTLA; about 137000 projected for 2025
+296,State Street holding,7809060,shares,2026-11-10,reported,https://data.sec.gov/submissions/CIK0001652130.json,Schedule 13G; 5.6%

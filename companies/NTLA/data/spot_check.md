@@ -20,7 +20,7 @@ Fifteen key inputs, read back from the workbook inputs and compared with the fil
 | Vutrisiran heart trial: on tafamidis, off | 0.79, 0.67 | 0.79 (0.51 to 1.21), 0.67 (0.49 to 0.93) | listed on the NexzOdds tab |
 | Hemgenix patients, July 2026 | 100 | "more than 100" worldwide | https://newsroom.csl.com/2026-07-24-Our-Continued-Commitment-to-the-Hemophilia-B-Community-An-Update-on-HEMGENIX-R-etranacogene-dezaparvovec-drlb-Supply-and-Patient-Access |
 
-I also read the list of filings on data.sec.gov. There is no financing filing after the shelf of 20 November 2026. The latest filing seen is a Form 4 of 11 December.
+I also read the list of filings on data.sec.gov and the FMP list. They agree. There is no financing filing after the shelf of 20 November 2026. The latest filing seen is a Form 4 of 11 December.
 
 ## Corrections made to the dossier
 
@@ -28,13 +28,16 @@ I also read the list of filings on data.sec.gov. There is no financing filing af
 - "A lot of resistance" at the top of the price range comes from the Morgan Stanley talk.
 - The three stock unit types in the filing add to 6,290,156. The total is 6,298,156. The filing does not explain the other 8,000. I use the total.
 
+- "Most payers may require other drugs first" was cited to the Jefferies talk. I could not find it there. It is now marked as not confirmed.
+
 ## Independent recalculation
 
-`independent_check.py` works out the whole rNPV again in plain Python from the inputs alone. It covers the patient pool, all three drugs, go-or-stop tests, company costs, tax losses, working capital after 2036 and the choice to close. Working capital to 2036 comes from the workbook.
+`independent_check.py` works out the whole rNPV again in plain Python from the inputs alone. It covers the patient pool, all three drugs, go-or-stop tests, company costs, tax losses, all working capital and the choice to close.
 
-- All three case values match at 9%, 11% and 13%, and so do both buying ranges.
-- It found one error in the first draft: the pool of untreated patients shrank too slowly.
-- It raised nine odds and prices step by step in each of three cases. Value per share fell in none of the 27 tests. In the bear case, better lonvo-z approval odds make the loss before the zero floor a little deeper, because a failed launch costs money.
+- All three case values match the workbook to the cent on average inputs at 9%, 11% and 13%. The workbook checks this at each build.
+- `sensitivity.py` rebuilds the workbook for eight changes in a temporary copy. All eight match the second calculation to the cent in every case.
+- **One part is not worked out in the workbook.** The script also weighs low, middle and high values of the lonvo-z price, the heart trial odds and the nex-z price one by one: 27 mixes in each case. That adds $0.44 to the weighted value. The workbook shows the figure as typed in from the script, on the rNPV tab, section A. The outcome odds, reruns and flip points are also typed in from the script. Checks fail if they go out of date.
+- It raised nine odds and prices step by step in each of three cases. Value per share fell in none of the 27 tests.
 
 It checks the arithmetic, not the assumptions.
 
