@@ -34,6 +34,12 @@ Not checkable, because nobody publishes it: uranium per reactor (110 kg and 200 
 - "Interest and other" for 2024 and 2025 includes paper losses of $25.6M and $7.7M on early investor notes, and a $0.9M gain in 2025.
 - D&A for Q3 2026 is negative (-$0.15M). The company corrected earlier depreciation by about $0.5M that quarter.
 
+**Added after the review (24 December 2026).** All three match.
+
+- Antares option: one-tonne steps, notice by 31 December 2027, "fixed pricing through 2030 and a stated target price subject to a floor and ceiling thereafter". [10-Q][q3]
+- Antares deliveries "through 2035". 27 August 2026 8-K text and the Q3 call transcript.
+- BWXT fuel for Mark-1: quoted from Antares' chief executive by [World Nuclear News](https://www.world-nuclear-news.org/articles/antares-bwxt-in-triso-procurement-deal). Secondary source.
+
 [q3]: https://www.sec.gov/Archives/edgar/data/2086716/000162828026073090/nucl-20260930.htm
 [ipo]: https://www.sec.gov/Archives/edgar/data/0002086716/000121390026078747/ea0276071-13.htm
 [xe]: https://www.stocktitan.net/sec-filings/XE/8-k-x-energy-inc-reports-material-event-81728d42cae6.html

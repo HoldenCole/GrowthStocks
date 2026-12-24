@@ -298,14 +298,21 @@ Odds are my judgment, not data.
 | First core | about 110 kgU (I) | MISSING |
 | Refuel | Up to 5 years, 20-year life | 6 or more years |
 | Status | Critical 16 Dec 2026. Now approved to 2.1 MW. Full power not reached | Mark-0 critical 4 Jun 2026 at zero power, on **BWXT fuel**. Mark-1 to make power in 2027 |
-| Contract here | Binding, multiple MTU through 2031, with options | Binding 1 MTU by 31 Dec 2030 (the press release says supply can run to 2035). Options for 7 MTU, notice due by **31 Dec 2027** |
-| Other fuel makers | None found | BWXT, initial 1 MTU to 2030 |
+| Contract here | Binding, multiple MTU through 2031, with options | Binding 1 MTU by 31 Dec 2030 (the press release says supply can run to 2035). Options for 7 MTU in one-tonne steps, notice due by **31 Dec 2027**. Price fixed through 2030, then a target price with a floor and a ceiling (not disclosed) |
+| Other fuel makers | None found | BWXT, initial 1 MTU to 2030. BWXT fuelled Mark-0 and will fuel Mark-1 |
 | Buyers | 19 US government units on contract: 15 Army, 4 Air Force. One Navy. Equinix preorder for 20 | Army Fort Bragg from 2028, Air Force San Antonio, $161m Space Force award |
 | Money | Over $300m raised Dec 2025 at over $1.8bn. Army deal up to $750m, paid on milestones | Over $600m raised (company claim) |
 | Odds of at least one paid unit running by end 2029 | 60% | 50% |
 | Odds of the full government plan by 2031 | 20% | 20% |
 
 Sources: [POWER on Radiant][powrad], [POWER on Antares][powant], [HyperFrame][hf], [NEI][neirad], [10-Q][q3], [8-K 27 Aug][k0827], [WNN on Army awards][wnnjan].
+
+**Antares contract, added after the review.**
+
+- **Price.** The 10-Q says "fixed pricing through 2030 and a stated target price subject to a floor and ceiling thereafter". None of the figures is given. [10-Q][q3]
+- **Use.** The option is used "in one MTU increments by written notice no later than December 31, 2027", with deliveries from 2028. If all seven are used, the contract allows all eight tonnes to be delivered by the end of 2030. [10-Q][q3]
+- **Length.** The August filing says up to eight tonnes "through 2035". [8-K 27 Aug][k0827] Management repeated that on the November call. [Q3 call][q3call]
+- **Whose fuel comes first.** Antares' chief executive, on BWXT's fuel: "it's what will power our electricity-producing reactor, Mark-1, in 2027". BWXT also made the Mark-0 fuel. [WNN][wnnant] So Antares has yet to run a reactor on Standard Nuclear's fuel.
 
 **Size check (I).** 19 government units x 110 kg is about 2.1 MTU by 2030. The Equinix 20 would add 2.2. So Radiant's government orders roughly fit its firm order plus part of its options. Refuelling comes five years later. This is why volume depends on many more orders.
 

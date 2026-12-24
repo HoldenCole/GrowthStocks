@@ -9,12 +9,12 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` sections 
 | **28 February 2027** (target) | Energy Department approval of both new plants. It has slipped twice | Approval by the end of March | Slips past June 2027 | `av` |
 | March 2027 (est.) | First annual report, first Deloitte audit | A capex plan, contract prices or tonnes by customer | Material weaknesses stay open | `cx_x`, `pr`, `pa` |
 | Q2 2027 | Radiant's slot in the test building ends | Full design power (3.5 MW) reached | No full-power run | `r_u` |
-| 2027 | Antares Mark-1 makes electricity, on schedule | First paid Army unit confirmed for 2028 | Slips to 2028 | `a_u`, `a_sh` |
+| 2027 | Antares Mark-1 makes electricity, on schedule | First paid Army unit confirmed for 2028. Mark-1 runs on BWXT fuel, so this does not test fuel made here | Slips to 2028 | `a_u`, `a_sh` |
 | **1 August 2027** | The Framatome venture needs a binding order | An order for low-enriched fuel | Venture dissolves, up to $6.5M owed | `other_claims` |
 | Through 2027 | New fuel orders from anyone else | A third firm customer above $40M a tonne | None, or prices near $30M | `o_gw`, `p0`, `be` |
-| **31 December 2027** | Antares must give notice on 7 optional tonnes, worth $287M | Four or more tonnes taken | None taken. BWXT gets the next order | `a_sh`. Decides base against bull |
+| **31 December 2027** | Antares must give notice on 7 optional tonnes, worth $287M | Four or more tonnes taken | None taken. BWXT gets the next order | `an`, `a_sh`. Decides base against bull |
 | First half 2028 (target) | X-energy opens its TX-1 fuel plant, rated at 6.25 tonnes a year | It keeps all output for its own reactors | It sells spare fuel to others | `rv`, `p_mk` |
-| 2028 (date not disclosed) | BWXT finishes a near fourfold expansion at Lynchburg | Used mostly for its own reactor | Offers low prices to small-reactor makers | `rv`, `a_sh` |
+| No date given | BWXT finishes a near fourfold expansion at Lynchburg. BWXT gives no cost or date. My model assumes 2028 to 2029 | Used mostly for its own reactor | Offers low prices to small-reactor makers | `rv`, `a_sh` |
 | 30 September 2028 | First Army reactor due | Radiant or Antares delivers on time | Milestones slip, payments stop | `r_u`, `a_u` |
 
 ## What would break the thesis
