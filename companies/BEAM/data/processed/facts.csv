@@ -1,0 +1,479 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,"Share price, close",26.23,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+2,52-week high (intraday),38.26,USD,2026-07-07,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+3,52-week low (intraday),20.44,USD,2026-11-19,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+4,"Share price, close",27.72,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+5,"Share price, close",37.92,USD,2026-07-07,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+6,"Share price, close",20.65,USD,2026-11-17,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,Lowest close of the last year
+7,"Share price, close before risto-cel topline",27.02,USD,2026-11-09,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+8,"Share price, close on risto-cel topline day",25.15,USD,2026-11-10,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,
+9,"Average daily volume, 63 trading days",2.05,million shares,to 2026-12-23,inference,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,My average of daily volumes
+10,Beta,2.21,ratio,2026-12-24,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+11,"Market cap, basic",2743.6,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm,"104,598,695 shares x 26.23"
+12,Market cap including pre-funded warrants,2780.5,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm,"106,003,683 x 26.23"
+13,Market cap including pre-funded warrants and unvested RSUs,2880.8,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm,"109,829,527 x 26.23; 12.7m options at average $34.92 left out"
+14,Enterprise value,1837,USD m,2026-12-23 price; 2026-09-30 balance sheet,inference,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,"2,780.5 - 1,043.9 + 100.4; leases excluded"
+15,Common shares outstanding,101748962,shares,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+16,Common shares outstanding,103443235,shares,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+17,Common shares outstanding,103495644,shares,2026-10-27,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+18,Common shares outstanding including shares for Editas,104598695,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526508549/d193165ds3asr.htm,"Includes 1,078,036 to be issued to Editas"
+19,Pre-funded warrants outstanding,1404988,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,Strike $0.01; none exercised; held by Farallon
+20,Pre-funded warrant strike,0.01,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+21,Options outstanding,12732619,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+22,"Options, average strike",34.92,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+23,Options exercisable,8206874,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+24,"Options exercisable, average strike",39.19,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+25,Options granted,2685956,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+26,"Options granted, average strike",28.33,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+27,Options exercised,686283,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+28,"Options exercised, average strike",15.31,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+29,Options forfeited,583603,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+30,Options outstanding,9605542,options,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+31,Options outstanding,11316549,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+32,"Options, average strike",38.62,USD,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+33,"Options, average strike",35.68,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+34,Unvested RSUs,2543852,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+35,Unvested RSUs,3825844,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+36,Unrecognised option cost,85.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+37,Unrecognised RSU cost,81.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+38,Annual evergreen increase in equity plan,4,percent of shares,to 2029,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+39,"Weighted average shares, basic (includes pre-funded warrants)",77.15,shares m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+40,"Weighted average shares, basic (includes pre-funded warrants)",82.31,shares m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+41,"Weighted average shares, basic (includes pre-funded warrants)",98.91,shares m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+42,"Weighted average shares, basic (includes pre-funded warrants)",104.7,shares m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+43,ATM programme capacity,1100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+44,ATM shares sold to date,13769001,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+45,ATM average sale price,62.75,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+46,ATM gross proceeds to date,864.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+47,ATM remaining capacity,236,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,"1,100 - 864.0"
+48,ATM sales in the period,0,USD m,FY25 and 9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R18.htm,
+49,"March 2025 offering, shares",16151686,shares,2025-03,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+50,"March 2025 offering, price",28.48,USD,2025-03,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+51,"March 2025 offering, net proceeds",470.5,USD m,2025-03,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,"Includes 1,404,988 pre-funded warrants at $28.47"
+52,Shares issued to Editas for Cas9 patent option,1078036,shares,2026-12-16,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm,
+53,Value of Editas option exercise payment,30.0,USD m,2026-12-16,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm,Should be charged in 4Q26; not yet reported
+54,Implied issue price to Editas,27.83,USD,2026-12-16,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm,"30.0m / 1,078,036"
+55,Short interest,23.83,shares m,2026-12-24 (latest),reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+56,Short interest,26.49,shares m,prior month,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+57,"Short interest, share of float",27.07,percent,2026-12-24,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+58,"Short interest, share of outstanding",23.91,percent,2026-12-24,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary; vendor share count is stale
+59,Days to cover,9.61,days,2026-12-24,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+60,Float,88.03,shares m,2026-12-24,reported,https://stockanalysis.com/stocks/beam/statistics/,secondary
+61,FMR (Fidelity) holding,12750369,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000031506626000356/xslSCHEDULE_13G_X01/primary_doc.xml,
+62,FMR (Fidelity) holding,12.6,percent of class,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000031506626000356/xslSCHEDULE_13G_X01/primary_doc.xml,
+63,ARK Investment holding,11805372,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000110465926126822/xslSCHEDULE_13G_X02/primary_doc.xml,
+64,ARK Investment holding,11.43,percent of class,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000110465926126822/xslSCHEDULE_13G_X02/primary_doc.xml,
+65,Farallon holding,10282210,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000090883426000397/xslSCHEDULE_13G_X02/primary_doc.xml,
+66,Farallon holding,9.99,percent of class,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000090883426000397/xslSCHEDULE_13G_X02/primary_doc.xml,
+67,State Street holding,5228529,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000009375126000023/xslSCHEDULE_13G_X01/primary_doc.xml,
+68,State Street holding,5.2,percent of class,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000009375126000023/xslSCHEDULE_13G_X01/primary_doc.xml,
+69,Vanguard Capital Management holding,5122475,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000210011926000189/xslSCHEDULE_13G_X02/primary_doc.xml,
+70,Vanguard Capital Management holding,5.02,percent of class,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000210011926000189/xslSCHEDULE_13G_X02/primary_doc.xml,
+71,Revenue (licence and collaboration),377.709,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+72,Revenue (licence and collaboration),63.518,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+73,Revenue (licence and collaboration),139.743,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+74,Revenue (licence and collaboration),7.41,USD m,1Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+75,Revenue (licence and collaboration),11.772,USD m,2Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+76,Revenue (licence and collaboration),14.269,USD m,3Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+77,Revenue (licence and collaboration),7.47,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+78,Revenue (licence and collaboration),8.466,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+79,Revenue (licence and collaboration),9.698,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+80,Revenue (licence and collaboration),31.738,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+81,Revenue (licence and collaboration),0.49,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+82,Revenue (licence and collaboration),0.307,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+83,Revenue (licence and collaboration),32.535,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+84,Revenue (licence and collaboration),30.067,USD m,4Q24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-ex99_1.htm,FY less 9M; matches release
+85,Revenue (licence and collaboration),114.109,USD m,4Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-ex99_1.htm,FY less 9M; matches release
+86,R&D expense,437.381,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+87,R&D expense,367.561,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+88,R&D expense,409.618,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+89,R&D expense,98.816,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+90,R&D expense,101.758,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+91,R&D expense,109.769,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+92,R&D expense,99.275,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+93,R&D expense,104.524,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+94,R&D expense,95.096,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+95,R&D expense,110.11,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+96,R&D expense,309.73,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+97,G&A expense,116.813,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+98,G&A expense,111.525,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+99,G&A expense,113.818,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+100,G&A expense,27.94,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+101,G&A expense,26.859,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+102,G&A expense,26.74,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+103,G&A expense,32.279,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+104,G&A expense,34.429,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+105,G&A expense,31.947,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+106,G&A expense,31.519,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+107,G&A expense,97.895,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,4Q is FY less 9M
+108,Operating loss,-176.485,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+109,Operating loss,-415.568,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+110,Operating loss,-383.693,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+111,Operating loss,-366.248,USD m,9M25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+112,Operating loss,-375.09,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+113,Operating loss,-141.322,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+114,Net loss,-132.527,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+115,Net loss,-376.742,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+116,Net loss,-79.992,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+117,Net loss,-323.039,USD m,9M25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+118,Net loss,-94.318,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+119,Net loss,-122.678,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+120,Net loss,-134.405,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+121,Net loss,-351.401,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,2025 interim periods as adjusted for ASU 2025-07; first reported 9M25 was -324.289
+122,Operating cash flow,-149.195,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+123,Operating cash flow,-347.246,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+124,Operating cash flow,-345.102,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+125,Operating cash flow,-261.813,USD m,9M25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+126,Operating cash flow,-305.357,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+127,"Operating cash flow, last 12 months",-388.6,USD m,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,FY25 - 9M25 + 9M26
+128,"Free cash flow, last 12 months",-398.2,USD m,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+129,Capital expenditure,8.9,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+130,Capital expenditure,15.0,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+131,Capital expenditure,5.857,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+132,Depreciation and amortisation,20.012,USD m,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+133,Depreciation and amortisation,21.925,USD m,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+134,Depreciation and amortisation,22.294,USD m,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+135,Depreciation and amortisation,16.46,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+136,Cash and marketable securities,850.7,USD m,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+137,Cash and marketable securities,1043.9,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001745999.json,
+138,Cash and marketable securities,1.21,USD bn,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526210299/beam-ex99_1.htm,
+139,Cash and marketable securities,1.15,USD bn,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526331522/beam-ex99_1.htm,
+140,Cash and marketable securities,1.25,USD bn,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526065191/beam-ex99_1.htm,
+141,Cash and equivalents,213.267,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R2.htm,
+142,Marketable securities,830.606,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R2.htm,
+143,Total assets,1269.072,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R2.htm,
+144,Total liabilities,316.398,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R2.htm,
+145,Lease liabilities,143.508,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R2.htm,
+146,Undiscounted lease commitments,210.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+147,External R&D (segment note),31.497,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+148,External R&D (segment note),33.565,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+149,External R&D (segment note),93.14,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+150,External R&D (segment note),107.879,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+151,External R&D (segment note),142.695,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+152,External R&D (segment note),115.189,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+153,External R&D (segment note),155.063,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+154,R&D employee cost (segment note),32.242,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+155,R&D employee cost (segment note),27.636,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+156,R&D employee cost (segment note),97.064,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+157,R&D employee cost (segment note),84.502,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+158,R&D employee cost (segment note),117.366,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+159,R&D employee cost (segment note),98.796,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+160,R&D employee cost (segment note),109.878,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+161,External G&A (segment note),9.447,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+162,External G&A (segment note),6.589,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+163,External G&A (segment note),32.374,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+164,External G&A (segment note),18.265,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+165,External G&A (segment note),28.319,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+166,External G&A (segment note),25.115,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+167,External G&A (segment note),40.016,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+168,G&A employee cost (segment note),12.486,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+169,G&A employee cost (segment note),10.145,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+170,G&A employee cost (segment note),37.141,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+171,G&A employee cost (segment note),30.578,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+172,G&A employee cost (segment note),43.124,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+173,G&A employee cost (segment note),34.822,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+174,G&A employee cost (segment note),31.305,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+175,Facility and IT (segment note),16.358,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+176,Facility and IT (segment note),15.116,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+177,Facility and IT (segment note),46.237,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+178,Facility and IT (segment note),44.076,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+179,Facility and IT (segment note),59.093,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+180,Facility and IT (segment note),55.911,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+181,Facility and IT (segment note),53.804,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+182,Stock-based compensation (segment note),18.555,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+183,Stock-based compensation (segment note),22.747,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+184,Stock-based compensation (segment note),56.877,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+185,Stock-based compensation (segment note),73.796,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R23.htm,
+186,Stock-based compensation (segment note),94.244,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+187,Stock-based compensation (segment note),120.662,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+188,Stock-based compensation (segment note),98.647,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+189,In-process R&D charge,14.507,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+190,SBC in R&D,56.1,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+191,SBC in G&A,38.1,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+192,SBC in R&D,33.1,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+193,SBC in G&A,23.8,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R19.htm,
+194,Employees,511,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+195,Employees in R&D,399,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+196,Revenue from Pfizer,109.1,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+197,Revenue from Pfizer,8.4,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+198,Revenue from Pfizer,134.3,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+199,Revenue from Apellis,24.2,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+200,Revenue from Apellis,19.7,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+201,Revenue from Apellis,16.4,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+202,Revenue from Orbital,6.4,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+203,Revenue from Orbital,8.5,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+204,Revenue from Orbital,8.5,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+205,Revenue from Eli Lilly,0,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+206,Revenue from Eli Lilly,25.0,USD m,FY24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+207,Revenue from Eli Lilly,216.4,USD m,FY23,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+208,"Runway guidance, end",2029.5,calendar year,2026-11-03,guidance,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,"""Mid-2029""; assumes a further $200m from Sixth Street"
+209,Further facility draws assumed in runway,200,USD m,2026-11-03,guidance,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,
+210,Average quarterly spend implied by runway,113,USD m per quarter,4Q26 to mid-2029,inference,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,"(1,043.9 + 200) / 11 quarters; ignores minimum cash and new income"
+211,"Sixth Street facility, maximum size",500,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+212,"Sixth Street facility, drawn",100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+213,"Delayed Draw A, on FDA acceptance of risto-cel BLA by an undisclosed date",100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+214,"Delayed Draw B, on FDA approval of risto-cel by an undisclosed date",100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+215,"Third draw, on an undisclosed risto-cel revenue target",100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+216,"Last tranche, by mutual agreement",100,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+217,Margin over 3-month SOFR,6.5,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+218,SOFR floor,1.0,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+219,Effective interest rate,10.6,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+220,Fee on undrawn commitment,0.75,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+221,Exit fee,4.0,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+222,Carrying amount of debt,100.364,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+223,Interest expense,2.722,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+224,Interest expense,6.395,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+225,"Liquidity covenant, first level",40,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,Applies only if market cap is below $1.75bn
+226,Liquidity covenant after Draw A,80,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+227,Liquidity covenant after Draw B,125,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+228,Market cap trigger for liquidity covenant,1750,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+229,Convertible debt permitted,400,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,
+230,Debt maturity year,2033,calendar year,2026-02-24,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R22.htm,2033-02-24; no amortisation
+231,Total facility draw management plans,300,USD m,2026-09-08,guidance,https://stockanalysis.com/stocks/beam/transcripts/742221-wells-fargo-21st-annual-healthcare-conference/,CEO: covers commercial build-up
+232,Facility draw per year management plans,100,USD m per year,2026-09-08,guidance,https://stockanalysis.com/stocks/beam/transcripts/742221-wells-fargo-21st-annual-healthcare-conference/,
+233,Harvard success payments still possible,90.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+234,Broad success payments still possible,90.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+235,"Harvard milestones, maximum",75.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+236,"Broad milestones, maximum",75.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+237,"Editas milestones per product, maximum",68.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+238,"Editas milestones per product with optioned families, maximum",74.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+239,Royalty under July 2024 settlement on BEAM-102 and BEAM-302,1,percent of net sales,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+240,"Settlement development and regulatory milestones per programme, maximum",15.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+241,"Settlement sales milestones per programme, maximum",35.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+242,"Milestones to holders of company acquired July 2025, maximum",89.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+243,"Guide milestones payable in stock, maximum",320,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+244,"Settlement royalty, last year",2038,calendar year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+245,Harvard success payment liability,2.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R16.htm,
+246,Broad success payment liability,2.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R16.htm,
+247,"Pfizer licensed programme, milestones",350,USD m,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+248,Beam profit share if it opts in with Pfizer,35,percent,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+249,Lilly payments still possible on former Verve rights,300,USD m,2025-12-31,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,350 less 50 received
+250,Cash received for Orbital stake,255.1,USD m,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+251,"Orbital escrow still possible, maximum",26.3,USD m,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526009722/beam-ex99_1.htm,
+252,Value of Prime Medicine shares held,4.9,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/R13.htm,
+253,Federal NOL,181.5,USD m,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+254,Federal NOL,511.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+255,Federal tax credits,71.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,Expire from 2043
+256,Massachusetts tax credits,36.4,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+257,Valuation allowance,455.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+258,"Deferred tax asset, capitalised research",134.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,
+259,Risto-cel patients dosed,49,patients,2026-10-20,reported,https://finviz.com/news/419856/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-12-trial-of-risto-cel-in-patients-with-sickle-cell-disease,
+260,Risto-cel adults dosed,39,patients,2026-10-20,reported,https://finviz.com/news/419856/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-12-trial-of-risto-cel-in-patients-with-sickle-cell-disease,
+261,Risto-cel adolescents dosed,10,patients,2026-10-20,reported,https://finviz.com/news/419856/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-12-trial-of-risto-cel-in-patients-with-sickle-cell-disease,
+262,Risto-cel patients with 12-month endpoint follow-up,31,patients,2026-10-20,reported,https://finviz.com/news/419856/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-12-trial-of-risto-cel-in-patients-with-sickle-cell-disease,
+263,Risto-cel: Severe pain crises after engraftment,0,patients,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,49 patients
+264,Risto-cel: Longest follow-up,25.5,months,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,
+265,"Risto-cel: Median follow-up, adults",15.7,months,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,
+266,"Risto-cel: Median follow-up, adolescents",8.8,months,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,
+267,Risto-cel: Fetal haemoglobin at month 6,63.5,percent,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,
+268,Risto-cel: Time to neutrophil engraftment,17,days,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,median
+269,Risto-cel: Deaths,1,patients,ASH 2026,reported,https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon,Busulfan lung injury
+270,Risto-cel: Patients enrolled,54,patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+271,Risto-cel: Patients starting mobilisation,50,patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+272,Risto-cel: Patients with product made,39,patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+273,Risto-cel: Patients treated,31,patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+274,Risto-cel: Patients who withdrew or stopped,5,patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+275,Risto-cel: Patients needing one mobilisation cycle,65,percent,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+276,Risto-cel: Patients needing two cycles,16,percent,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+277,Risto-cel: Patients needing three or more cycles,19,percent,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+278,"Risto-cel: Mobilisation to infusion, median",4.5,months,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,range 3.1 to 10.5
+279,"Risto-cel: Mobilisation to product release, median",2.9,months,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,range 2.2 to 7.8
+280,Risto-cel: Grade 3 or worse adverse events,87,percent of patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,none related to risto-cel
+281,Risto-cel: Serious adverse events,39,percent of patients,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+282,Risto-cel: Editing at month 12,72.8,percent,2025-08-06,reported,https://www.medschool.umaryland.edu/media/som/offices-of-the-dean/student-affairs/documents/address-pdfs/Base-Editing-of-HBG1-and-HBG2-Promoters-for-Sickle-Cell-Disease.pdf,
+283,Sickle cell: US people with sickle cell disease,100000,patients,2026-12-02,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,
+284,Sickle cell: US market after removing 90% unwilling to have chemotherapy,10000,patients,2026-12-02,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,"Beam model, CEO"
+285,"Sickle cell: Category peak, low (CEO)",1000,USD m,2026-12-02,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,"""$1 billion, $2 billion peak market"""
+286,"Sickle cell: Category peak, high (CEO)",2000,USD m,2026-12-02,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,
+287,"Sickle cell: Category sales 2026, low (CEO)",750,USD m,FY26,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,Includes beta thalassaemia products
+288,"Sickle cell: Category sales 2026, high (CEO)",800,USD m,FY26,guidance,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,Includes beta thalassaemia products
+289,"Sickle cell: Launch centres, low",50,centres,2026-09-08,guidance,https://stockanalysis.com/stocks/beam/transcripts/742221-wells-fargo-21st-annual-healthcare-conference/,
+290,"Sickle cell: Launch centres, high",70,centres,2026-09-08,guidance,https://stockanalysis.com/stocks/beam/transcripts/742221-wells-fargo-21st-annual-healthcare-conference/,
+291,"Risto-cel approval, priority review",2027.7,calendar year,2026-11-18,guidance,https://stockanalysis.com/stocks/beam/transcripts/796969-jefferies-global-healthcare-conference/,CEO: about third quarter 2027
+292,"Risto-cel approval, standard review",2027.95,calendar year,2026-11-18,guidance,https://stockanalysis.com/stocks/beam/transcripts/796969-jefferies-global-healthcare-conference/,CEO: December 2027
+293,Patients a year needed for $1bn at $2.0m net,500,patients per year,n/a,inference,https://stockanalysis.com/stocks/beam/transcripts/796971-9th-annual-evercore-isi-healthconx-conference/,"1,000 / 2.0; net price is an assumption"
+294,Casgevy revenue,99.2,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT BEAM
+295,Casgevy revenue,218.5,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT BEAM
+296,Casgevy revenue,16.9,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT BEAM
+297,Casgevy revenue,61.5,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT BEAM
+298,Casgevy revenue,8.0,USD m,4Q24,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532025000029/ex-991_q42024.htm,NOT BEAM; from CRSP dossier
+299,Casgevy revenue,14.2,USD m,1Q25,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532025000171/ex-991_q12025.htm,NOT BEAM; from CRSP dossier
+300,Casgevy revenue,30.4,USD m,2Q25,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532025000213/ex-991_q22025.htm,NOT BEAM; from CRSP dossier
+301,Casgevy revenue,54.3,USD m,4Q25,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000034/ex-991_q42025.htm,NOT BEAM; from CRSP dossier
+302,Casgevy revenue,42.9,USD m,1Q26,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000171/ex-991_q12026.htm,NOT BEAM; from CRSP dossier
+303,Casgevy revenue,76.4,USD m,2Q26,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm,NOT BEAM; from CRSP dossier
+304,Casgevy patients initiated since launch,750,patients,2026-11,reported,https://stockanalysis.com/stocks/vrtx/transcripts/722769-q3-2026/,"NOT BEAM; ""over 750"""
+305,Casgevy infusions since launch,200,patients,2026-11,reported,https://stockanalysis.com/stocks/vrtx/transcripts/722769-q3-2026/,NOT BEAM; about; from CRSP dossier
+306,Casgevy infusions,64,patients,FY25,reported,https://www.biopharmadive.com/news/beam-sickle-cell-base-editing-risto-cel-results/874242/,NOT BEAM
+307,Casgevy infusions,128,patients,9M26,inference,https://stockanalysis.com/stocks/vrtx/transcripts/722769-q3-2026/,NOT BEAM; twice 2025
+308,Casgevy revenue per infusion,1.71,USD m,9M26,inference,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT BEAM; 218.5 / 128
+309,Casgevy list price,2.2,USD m,2026,reported,https://medicine.yale.edu/news-article/expanding-access-to-sickle-cell-gene-therapies-for-patients-with-medicaid,NOT BEAM
+310,Lyfgenia list price,3.1,USD m,2026,reported,https://medicine.yale.edu/news-article/expanding-access-to-sickle-cell-gene-therapies-for-patients-with-medicaid,NOT BEAM
+311,Genetix Lyfgenia plus Zynteglo net sales,327,USD m,9M26,reported,https://www.webull.com/news/15933956958635008,NOT BEAM; includes beta thalassaemia
+312,Genetix Lyfgenia plus Zynteglo US net sales expected,500,USD m,FY26,guidance,https://www.webull.com/news/15933956958635008,NOT BEAM; includes beta thalassaemia
+313,Genetix Lyfgenia plus Zynteglo infusions,125,patients,9M26,reported,https://www.webull.com/news/15933956958635008,NOT BEAM; includes beta thalassaemia
+314,Genetix Lyfgenia plus Zynteglo patient enrolments since 2022,700,patients,2026-11,reported,https://www.webull.com/news/15933956958635008,NOT BEAM; includes beta thalassaemia
+315,Genetix Lyfgenia plus Zynteglo enrolments expected,325,patients,FY26,guidance,https://www.webull.com/news/15933956958635008,NOT BEAM; includes beta thalassaemia
+316,Genetix revenue per infusion,2.62,USD m,9M26,inference,https://www.webull.com/news/15933956958635008,NOT BEAM; 327 / 125
+317,Genetix infusions,100,patients,FY25,reported,https://www.genetixbiotx.com/press-release-2026-03-02.html,NOT BEAM; more than
+318,Genetix treatment centres,70,centres,2026-03,reported,https://www.genetixbiotx.com/press-release-2026-03-02.html,NOT BEAM
+319,"Lyfgenia only, patients treated since approval",76,patients,2026-05-19,reported,https://thalassaemia.org.cy/?p=39054,"NOT BEAM; secondary, company correspondence"
+320,"Lyfgenia only, first cell collection since approval",139,patients,2026-05-19,reported,https://thalassaemia.org.cy/?p=39054,NOT BEAM; secondary
+321,"Lyfgenia only, patients treated since approval",67,patients,2026-03-23,reported,https://thalassaemia.org.cy/?p=39054,NOT BEAM; secondary
+322,Casgevy plus Genetix revenue,545.5,USD m,9M26,inference,https://www.webull.com/news/15933956958635008,NOT BEAM; 218.5 + 327; both diseases
+323,Medicaid sickle cell patients in states in CMS model,84,percent,2026,reported,https://www.cms.gov/priorities/innovation/data-and-reports/2026/cgt-first-eval-rpt-aag,NOT BEAM
+324,"BEAM-302 mean total AAT, 60 mg Part A",16.1,uM,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,"LC-MS assay, n=6"
+325,"BEAM-302 mean total AAT, 75 mg Part A",14.4,uM,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,"LC-MS, n=9"
+326,"BEAM-302 mean total AAT, 2 x 60 mg",16.5,uM,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,"LC-MS, n=3, day 84"
+327,"BEAM-302 Z-AAT reduction, 60 mg",84,percent,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,
+328,"BEAM-302 M-AAT share, 60 mg",94,percent,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,
+329,"BEAM-302 mean total AAT, 60 mg Part A",14.4,uM,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,Turbidimetry; not comparable with 16.1
+330,"BEAM-302 median total AAT, 60 mg Part A",15.2,uM,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,Turbidimetry
+331,"BEAM-302 baseline AAT, Part A",5.0,uM,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,
+332,"BEAM-302 mean total AAT, 60 mg Part B",13.5,uM,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,"Turbidimetry, n=5"
+333,"BEAM-302 median total AAT, 60 mg Part B",13.8,uM,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,Turbidimetry
+334,BEAM-302 patients dosed,38,patients,2026-08-17,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,
+335,BEAM-302 infusion reactions,41,percent of patients,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,mild to moderate
+336,"BEAM-302 Grade 3 liver enzyme rises, single dose",1,patients,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,of 29
+337,"BEAM-302 Grade 4 ALT rises, second dose cohort",1,patients,2026-02-10 cutoff,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,of 3; no bilirubin rise
+338,BEAM-302 longest follow-up,18,months,2026-06-24 cutoff,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,
+339,BEAM-302 protective threshold,11,uM,n/a,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,
+340,BEAM-302 pivotal cohort size,50,patients,2026-11-03,guidance,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,approx.
+341,BEAM-302 pivotal dosing complete,2027.5,calendar year,2026-11-03,guidance,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,1H27
+342,BEAM-302 endpoint window,12,months,2026-11-03,guidance,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,AAT biomarkers
+343,BEAM-302 pivotal data,2028.25,calendar year,2026-11,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,1H28
+344,BEAM-302 possible launch year,2029,calendar year,2026-11-17,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,"CEO said analyst view ""seems reasonable"""
+345,BEAM-302 trial planned size,192,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT06389877,All parts
+346,"BEAM-302 peak sales, H.C. Wainwright",4000,USD m,2026-03,consensus,https://www.biospace.com/drug-development/beams-base-editor-advances-to-pivotal-development-on-back-of-impressive-aatd-data,One analyst; secondary
+347,AATD: US people with PiZZ,100000,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161561/ars_2026.pdf,approx.
+348,"AATD: US diagnosed, low",10000,patients,2026-11-17,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,CEO
+349,"AATD: US diagnosed, high",15000,patients,2026-11-17,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,CEO
+350,"AATD: US on augmentation, low",8000,patients,2026-11-17,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,"CEO: ""8,000, 9,000 minimum"""
+351,"AATD: US on augmentation, high",9000,patients,2026-11-17,guidance,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,CEO
+352,"AATD lifetime cost, low",4,USD m,2026-05-20,guidance,https://stockanalysis.com/stocks/beam/transcripts/671076-rbc-capital-markets-global-healthcare-conference-2026/,Company figure
+353,"AATD lifetime cost, high",8,USD m,2026-05-20,guidance,https://stockanalysis.com/stocks/beam/transcripts/671076-rbc-capital-markets-global-healthcare-conference-2026/,Company figure
+354,"Sickle cell lifetime cost, low",5,USD m,2026-05-20,guidance,https://stockanalysis.com/stocks/beam/transcripts/671076-rbc-capital-markets-global-healthcare-conference-2026/,Company figure
+355,"Sickle cell lifetime cost, high",10,USD m,2026-05-20,guidance,https://stockanalysis.com/stocks/beam/transcripts/671076-rbc-capital-markets-global-healthcare-conference-2026/,Company figure
+356,"Medicare spend, Aralast, Prolastin and Zemaira (J0256)",131.27,USD m,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT BEAM; fee-for-service Part B only
+357,"Medicare spend, Aralast, Prolastin and Zemaira (J0256)",102.3,USD m,2020,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT BEAM; fee-for-service Part B only
+358,"Medicare spend per user, J0256",94506,USD,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+359,"Medicare spend per user, J0256",74122,USD,2020,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+360,"Medicare users, J0256",1389,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+361,"Medicare spend, Glassia (J0257)",22.51,USD m,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0257,NOT BEAM
+362,"Medicare users, Glassia",254,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0257,NOT BEAM
+363,"Medicare spend per user, Glassia",88604,USD,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0257,NOT BEAM
+364,"Medicare spend, J0256",135.21,USD m,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+365,"Medicare spend per user, J0256",99565,USD,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+366,"Medicare spend, J0256",65.33,USD m,1H26,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+367,"Medicare users, J0256",1358,patients,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+368,"Medicare users, J0256",1253,patients,1H26,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT BEAM
+369,Commercial insurer drug cost of augmentation,82002,USD per year,1993-2015,reported,https://journal.copdfoundation.org/Portals/0/JCOPDF/Files/Volume6-Issue1/JCOPDF-2017-0187-Sieluk.pdf,NOT BEAM; old data
+370,US augmentation market,846,USD m per year,2025,inference,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,"NOT BEAM; 8,500 users (CEO range midpoint) x $99,565 Medicare spend per user"
+371,"Wave WVE-006 AAT, 200 mg every 2 weeks",11.9,uM,2026-05,reported,https://finviz.com/news/355360/wave-life-sciences-announces-positive-update-on-restoraation-2-trial-wve-006-galnac-rna-editing-achieves-mz-like-phenotype-across-both-biweekly-and-monthly-dosing,NOT BEAM; secondary
+372,"Wave WVE-006 AAT, 400 mg monthly",13.6,uM,2026-05,reported,https://finviz.com/news/355360/wave-life-sciences-announces-positive-update-on-restoraation-2-trial-wve-006-galnac-rna-editing-achieves-mz-like-phenotype-across-both-biweekly-and-monthly-dosing,NOT BEAM; secondary
+373,Serapha SERP-01 trial planned size,56,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07989332,NOT BEAM
+374,YolTech YOLT-202 trial planned size,18,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07193615,NOT BEAM
+375,Prime PM647 trial planned size,54,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07887347,NOT BEAM
+376,CRISPR CTX460 trial planned size,68,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07850076,NOT BEAM
+377,Tessera TSRA-196 trial planned size,72,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07227207,NOT BEAM
+378,AIRNA AIR-001 trial planned size,54,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07431112,NOT BEAM
+379,Wave WVE-006 trial planned size,48,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT06405633,NOT BEAM
+380,Takeda/Arrowhead fazirsiran REDWOOD trial planned size,160,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT05677971,NOT BEAM
+381,BEAM-301 patients treated,6,patients,2026-08-17,reported,https://www.webull.com/news/15819892397060096,
+382,BEAM-301 patients with related serious events,4,patients,2026-08-17,reported,https://www.webull.com/news/15819892397060096,of 6
+383,BEAM-301 Grade 3 infusion reactions,3,patients,2026-08-17,reported,https://www.webull.com/news/15819892397060096,
+384,"BEAM-301 fasting time, 40 mg, baseline",2.5,hours,2026-08-17,reported,https://www.webull.com/news/15819892397060096,median
+385,"BEAM-301 fasting time, 40 mg, day 36",15.0,hours,2026-08-17,reported,https://www.webull.com/news/15819892397060096,median; test maximum
+386,"BEAM-301 fasting time, 20 mg, baseline",2.9,hours,2026-08-17,reported,https://www.webull.com/news/15819892397060096,median
+387,"BEAM-301 fasting time, 20 mg, day 36",4.3,hours,2026-08-17,reported,https://www.webull.com/news/15819892397060096,median
+388,BEAM-301 US patients with R83C,300,patients,2026-10-27,guidance,https://stockanalysis.com/stocks/beam/transcripts/769270-study-result/,approx.
+389,BEAM-301 trial planned size,36,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT06735755,
+390,BEAM-304 trial planned size,86,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07993401,
+391,Genglycos (GSDIa gene therapy) list price,2.7,USD m,2026-08-19,reported,https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/,NOT BEAM
+392,"Genglycos peak sales, William Blair",362,USD m,2026-08,consensus,https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/,NOT BEAM; one analyst
+393,Priority review voucher sale,180,USD m,"2026, first",reported,https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/,NOT BEAM
+394,Priority review voucher sale,195,USD m,"2026, second",reported,https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/,NOT BEAM
+395,Priority review voucher sale,200,USD m,"2026, third",reported,https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/,NOT BEAM
+396,Sephience (PKU) revenue,182,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm,NOT BEAM
+397,Sephience US revenue,145,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm,NOT BEAM
+398,Sephience active patients,2000,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001070081/000110465926120200/tmb-ex99d1.htm,NOT BEAM; more than
+399,"Success rate, Haematology: Phase 1 to 2",69.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+400,"Success rate, Haematology: Phase 2 to 3",48.1,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+401,"Success rate, Haematology: Phase 3 to filing",76.8,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+402,"Success rate, Haematology: filing to approval",93.1,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+403,"Success rate, Haematology: approval from Phase 1",23.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+404,"Success rate, Haematology: approval from Phase 2",34.4,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+405,"Success rate, Haematology: approval from Phase 3",71.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+406,"Success rate, Metabolic: Phase 1 to 2",61.8,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+407,"Success rate, Metabolic: Phase 2 to 3",45.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+408,"Success rate, Metabolic: Phase 3 to filing",63.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+409,"Success rate, Metabolic: filing to approval",87.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+410,"Success rate, Metabolic: approval from Phase 1",15.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+411,"Success rate, Metabolic: approval from Phase 2",25.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+412,"Success rate, Metabolic: approval from Phase 3",55.7,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+413,"Success rate, Respiratory: Phase 1 to 2",55.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+414,"Success rate, Respiratory: Phase 2 to 3",21.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+415,"Success rate, Respiratory: Phase 3 to filing",64.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+416,"Success rate, Respiratory: filing to approval",95.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+417,"Success rate, Respiratory: approval from Phase 1",7.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+418,"Success rate, Respiratory: approval from Phase 2",13.5,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+419,"Success rate, Respiratory: approval from Phase 3",61.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+420,"Success rate, Rare disease: Phase 1 to 2",67.4,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+421,"Success rate, Rare disease: Phase 2 to 3",44.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+422,"Success rate, Rare disease: Phase 3 to filing",60.4,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+423,"Success rate, Rare disease: filing to approval",93.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+424,"Success rate, Rare disease: approval from Phase 1",17.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+425,"Success rate, Rare disease: approval from Phase 2",25.2,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+426,"Success rate, Rare disease: approval from Phase 3",56.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+427,"Success rate, Gene therapy: Phase 1 to 2",51.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+428,"Success rate, Gene therapy: Phase 2 to 3",38.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+429,"Success rate, Gene therapy: Phase 3 to filing",50.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+430,"Success rate, Gene therapy: filing to approval",100,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+431,"Success rate, Gene therapy: approval from Phase 1",10.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+432,"Success rate, Gene therapy: approval from Phase 2",19.3,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+433,"Success rate, Gene therapy: approval from Phase 3",50.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM; small sample (27/57/10/2)
+434,"Success rate, All drugs: Phase 1 to 2",52.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+435,"Success rate, All drugs: Phase 2 to 3",28.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+436,"Success rate, All drugs: Phase 3 to filing",57.8,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+437,"Success rate, All drugs: filing to approval",90.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+438,"Success rate, All drugs: approval from Phase 1",7.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+439,"Success rate, All drugs: approval from Phase 2",15.1,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+440,"Success rate, All drugs: approval from Phase 3",52.4,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT BEAM
+441,"Success rate, orphan gene therapies, approval from Phase 1",27.6,percent,2023,reported,https://newdigs.tuftsmedicalcenter.org/wp-content/uploads/2023/10/NEWDIGS-Success-Rate-Comparison-2023F210v056.pdf,NOT BEAM
+442,Consensus revenue,38.572,USD m,FY2026,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+443,"Consensus revenue, low",38.489,USD m,FY2026,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+444,"Consensus revenue, high",38.724,USD m,FY2026,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+445,Consensus net loss,-458.549,USD m,FY2026,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+446,Consensus EPS,-4.636,USD,FY2026,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+447,Consensus revenue,24.538,USD m,FY2027,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+448,"Consensus revenue, low",3.971,USD m,FY2027,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+449,"Consensus revenue, high",83.622,USD m,FY2027,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+450,Consensus net loss,-566.885,USD m,FY2027,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+451,Consensus EPS,-5.238,USD,FY2027,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 11 EPS analysts
+452,Consensus revenue,59.3,USD m,FY2028,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 10 EPS analysts
+453,"Consensus revenue, low",3.46,USD m,FY2028,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 10 EPS analysts
+454,"Consensus revenue, high",119.04,USD m,FY2028,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 10 EPS analysts
+455,Consensus net loss,-592.376,USD m,FY2028,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 10 EPS analysts
+456,Consensus EPS,-5.14,USD,FY2028,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 10 revenue and 10 EPS analysts
+457,Consensus revenue,237.583,USD m,FY2029,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+458,"Consensus revenue, low",87.549,USD m,FY2029,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+459,"Consensus revenue, high",413.285,USD m,FY2029,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+460,Consensus net loss,-371.744,USD m,FY2029,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+461,Consensus EPS,-3.759,USD,FY2029,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+462,Consensus revenue,591.976,USD m,FY2030,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+463,"Consensus revenue, low",218.142,USD m,FY2030,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+464,"Consensus revenue, high",1029.766,USD m,FY2030,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+465,Consensus net loss,-179.184,USD m,FY2030,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+466,Consensus EPS,-1.812,USD,FY2030,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/financial-estimates),FMP; 5 revenue and 4 EPS analysts
+467,"Price target, average",49.62,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/beam/forecast/,15 analysts
+468,"Price target, median",45,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/beam/forecast/,15 analysts
+469,"Price target, low",26,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/beam/forecast/,
+470,"Price target, high",80,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/beam/forecast/,
+471,"Price target, consensus (FMP)",57,USD,2026-12-24,consensus,https://financialmodelingprep.com/ (FMP connector: analyst/price-target-consensus),2 targets in last quarter; weak
+472,CEO total pay,5.8185,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161512/beam-20260417.htm,
+473,CEO pay actually paid,8.4,USD m,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161512/beam-20260417.htm,
+474,Bonus paid against target,135,percent,FY25,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526161512/beam-20260417.htm,
+475,CEO shares held directly,1047205,shares,2026-10-16,reported,https://www.sec.gov/Archives/edgar/data/1745999/000119312526424421/xslF345X06/ownership.xml,
+476,CEO shares sold under plan and option exercises,200000,shares,2026-01 to 2026-10,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526424421/xslF345X06/ownership.xml,"Four blocks of 50,000; October block under 10b5-1 plan of 2026-06-16; excludes 30,078 on 2026-04-01"
+477,CEO proceeds from those sales,5.51,USD m,2026-01 to 2026-10,inference,https://www.sec.gov/Archives/edgar/data/1745999/000119312526424421/xslF345X06/ownership.xml,Lots in raw/fmp_insider_trades.json
+478,Insider open-market purchases,0,trades,2025-01 to 2026-12,reported,https://financialmodelingprep.com/ (FMP connector: insiderTrades/insider-trade-statistics),FMP; secondary
