@@ -1,0 +1,166 @@
+# Twist Bioscience (TWST): real growth, priced for more than Illumina's 2008-2018 run
+
+> **Verdict: AVOID at $124.91.** Buy below **$32**. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not yet earn a profit and 96% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
+
+| | Bear | Base | Bull | Weighted |
+|---|---|---|---|---|
+| Probability | 30% | 50% | 20% | |
+| Value per share today | $7.94 | $39 | $102 | $42 |
+| Against price | -94% | -69% | -19% | -66% |
+| Share price in 5 years | $19.16 | $78 | $197 | $84 |
+| Yearly return, 5 years | -33% | -9% | 10% | -8% |
+| Yearly return, 10 years | -17% | 1% | 11% | 1% |
+
+Twist makes DNA on silicon chips and sells it to drug makers, test makers and labs. The business is getting better. The share price has run far ahead of it: the stock is up 269% in a year in which sales rose 22%.
+
+## The case in five points
+
+1. **Growth is real and speeding up.** Sales grew 17%, 19%, 23% and 28% over the four quarters of FY26 (year to 30 September). Every quarter beat the top of guidance.
+2. **AI customers supply almost half of it.** They brought in $59.1M, or 13% of sales, but 45% of the added dollars. That figure comes from calls, not filings. Twist has promised to report it only through FY27.
+3. **"Breakeven" leaves out stock pay.** Adjusted EBITDA was +$2.2M last quarter. After $19.5M of stock compensation it was -$17.3M. For the year it was -$105.8M.
+4. **The closest rival is growing faster and earns far more.** GenScript's life science unit grew 28.8% in the first half of 2026. It earned 29% of sales before stock pay. Twist lost about 14%.
+5. **The price needs an exceptional run.** To earn 10.5% a year from here, sales must grow about 27% a year for ten years and end at a 25% operating margin. Illumina, from almost the same size, grew 19% a year from 2008 to 2018.
+
+![Value per share by scenario against today's price](charts/value.png){5.7}
+
+## Where I differ from the market, and why the market may be right
+
+**The market's view.** The average analyst target is about $129. Buyers see AI labs and drug makers designing millions of proteins, each of which has to be made and tested. Leerink called Twist the "single most important beneficiary" of Anthropic's biology push. Management says AI is "not a demand question. It's a capacity question."
+
+**My view.** I agree with the near term. My FY27 sales of $564M sit just above guidance of $550-560M, and my FY28 is 3% above consensus. My losses are a little deeper: $95M against $86M in FY27, and $71M against $59M in FY28. We part after that. For FY31 I have $1.1B of sales against $1.3B, and $66M of net profit against $152M. Those distant figures rest on three or four analysts. Even if they are right, today's price is 51 times the profit they expect five years from now.
+
+**Why the market may be right.**
+
+- Twist can sell more per design as it moves from DNA (about $50) to protein ($200) to test data ($300-500).
+- The cash is in the bank for enough plant to support over $1B of sales.
+- The company's own $1B estimate for AI-linked demand in 2030 may be far too low. It says later models put it "significantly larger".
+- Peers with AI exposure are also expensive. GenScript trades at 12.6 times sales and Natera at 15.3. At GenScript's multiple Twist would be worth about $88, still below the price.
+
+**What none of my cases contain.** A tail exists in which every AI design becomes a paid test and Twist becomes the default lab. If I gave a $300 value today a 5% chance, and shrank my other odds to fit, weighted value would rise by about $12.88. To make today's price fair, the tail would need a 10% chance of being worth about $868 a share.
+
+![Growth needed to justify today's price at different final margins](charts/reverse.png){4.4}
+
+## The business
+
+Twist reports sales by product and by type of customer. AI is spoken of only on calls. I combined the three to get five lines. The split of the last three is my inference: it puts all diagnostics sales in sequencing, and all AI sales in therapeutics.
+
+| Line | FY26 sales | Growth | How I model it |
+|---|---|---|---|
+| AI drug discovery | $59M | +175% | Large accounts and other accounts, each times spend |
+| Diagnostics (sequencing) | $164M | +13% | Ten largest accounts, then other adopted accounts |
+| Research and partner sequencing | $73M | +17% | Customers times spend |
+| Therapeutics outside AI | $103M | +16% | Genes shipped times revenue per gene |
+| Other DNA synthesis | $60M | +3% | Same |
+
+**Outside AI, sales grew 12.7%.** That is a good business. It is not one that trades at 18.5x sales.
+
+**AI: large, lumpy and thinly disclosed.** Management says it serves "dozens" of accounts with "some degree of concentration", and that it once depended on "only a handful of customers, very lumpy". Pilots cost $10-100K. Repeat discovery work runs $250K to $1M per target. Orders to build training data run into millions and do not have to repeat. That last group is where demand may have been pulled forward. No AI customer has a disclosed contract. I assume five accounts made up about half of FY26 AI sales. That is a guess, and the 10-K only tells us none reached 10% of company sales.
+
+**Without AI, my base case barely makes money.** In FY31, AI adds about $190M of the $210M of EBITDA before stock pay, if fixed costs stay put.
+
+**Genes and prices.** Genes shipped rose 43% to 1.34 million. Sales per gene fell from $180 to $165. Shorter antibody genes explain part of it. Lower prices probably explain the rest: Twist's advertised entry price of $0.07 a base is already half of GenScript's.
+
+**Orders give little warning.** Contracted work was $21.6M at year end, about 15 days of sales.
+
+**Diagnostics is concentrated too.** Ten customers made up 36% to 48% of sequencing sales in each of the last eight quarters, or about a fifth of the company.
+
+**Management and insiders.** Emily Leproust is both chief executive and chair. Insiders sold about $158M of stock in twelve months and I found no open-market purchase. Leproust sold $104M. That includes $56.3M on 17 September, three weeks before the peak, under a trading plan adopted on 15 June. The filings I checked cite pre-set plans or tax. Votes in favour of pay fell to about 76% from 98%.
+
+**Short sellers.** Scorpion Capital and Bear Cave have both published this year. I could not read either report in full. A 2022 class action was settled for $17.05M, of which insurers pay most.
+
+## Twist against GenScript
+
+| Share of sales, before stock pay | GenScript life science, first half 2026 | Twist FY26 |
+|---|---|---|
+| Growth | 28.8% | 22.0% |
+| Gross margin | 57.8% | 53.7% |
+| Selling and overhead | 20.0% | 53.3% |
+| Research and development | 8.2% | 14.0% |
+| Operating margin | 29.5% | -13.6% |
+
+The gross margin gap is real but small, and tariff rebates helped GenScript by an undisclosed amount. **The large gap is selling and overhead.** Twist spends more than half its sales there, and that spending grew 24% in FY26, faster than sales. The good reading is that Twist has room to improve. The bad reading is that small orders from 4,100 customers cost a lot to win. My base case takes the good reading most of the way.
+
+## Growth, margins and cash
+
+![Revenue by segment in the base case](charts/revenue.png){5.2}
+
+| Base case, US$ | FY26 actual | FY27 | FY28 | FY29 | FY31 | FY36 |
+|---|---|---|---|---|---|---|
+| Revenue | $459M | $564M | $680M | $805M | $1.1B | $1.7B |
+| Gross margin | 52% | 53% | 54% | 55% | 58% | 60% |
+| Operating margin | -30% | -21% | -13% | -7% | 5% | 18% |
+| EBITDA before stock pay | -$43M | $1.9M | $46M | $97M | $210M | $478M |
+| EBITDA after stock pay | -$113M | -$78M | -$42M | $2.1M | $107M | $374M |
+| Free cash flow | -$89M | -$67M | -$18M | $48M | $152M | $422M |
+
+FY26 figures include $7.2M of lawsuit cost, which the company leaves out of adjusted EBITDA.
+
+- **Each new dollar of sales earns less than claimed.** Management says 75% to 80% drops through to gross profit. In FY26 it was about 60%. New machines cost $15M a year in depreciation, so gross margin is guided to only 52.5-53%.
+- **Stock pay is a real cost.** It was $69.9M, or 15% of sales. Awards in FY26 were valued at about $33 a share. Granting the same number at today's price would cost nearly four times as much. I assume Twist grants fewer shares.
+- **Cash is not a worry.** Twist sold 3.59M shares at $96 in August, raising $345M ($328M after costs), and $97M more at market prices. Both are already in the $582M of cash and in the 68.2M shares. The well-timed sale is good for the company. New holders paid for it: the share count rose 11.5% in a year.
+- **Net debt is not the risk; time is.** After stock pay, my base case shows an operating loss through FY30.
+
+![Free cash flow and net cash by scenario](charts/cash.png){5.2}
+
+## Valuation and scenarios
+
+I weight a ten-year cash flow model, with ten more years of fading growth, equally with a year-five exit value. Stock pay counts as a cost. The discount rate is 10.5%, about 5.5 points over the 10-year Treasury.
+
+| | What happens | AI sales FY31 | Total sales FY31 | EBITDA before stock pay FY31 |
+|---|---|---|---|---|
+| Bear (30%) | Three of five large AI accounts finish their data sets and stop in FY28. A top-ten diagnostics account leaves. Rivals cut DNA prices as Twist's new plant opens | $83M | $564M | $39M |
+| Base (50%) | AI beats the $100M guide a little and grows more than threefold by FY31. The rest grows about 13%, slowing to 10%. Selling and overhead, before stock pay, falls to a third of sales | $337M | $1.1B | $210M |
+| Bull (20%) | Testing every design becomes standard. Cancer-recurrence tests take off. Twist earns the margins GenScript earns now | $686M | $1.6B | $458M |
+
+**Why these odds.** Bear at 30%: orders are short, nothing is contracted, and GenScript, Danaher and Ansa are all adding capacity. Base at 50%: 18% growth a year follows four years of 20% to 28%. Bull at 20%: sales would grow 21% a year for ten years, faster than Illumina managed. If you prefer 20% bear and 30% bull, weighted value is $52.
+
+![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.4}
+
+### The two methods disagree, and here is why
+
+| Value per share | Bear | Base | Bull |
+|---|---|---|---|
+| Cash flow model | $3.98 | $30 | $81 |
+| Year-five exit, discounted | $11.90 | $48 | $122 |
+
+The exit value borrows today's rich peer multiples: 25 times EBITDA before stock pay in the base case. I reach that by putting 31 times on the AI third and 22 times on the rest. After stock pay it is about 49 times. The cash flow model does not assume that buyers stay that generous. In the bear case it is worth less than the cash Twist holds now, because losses use up part of that cash.
+
+**What moves the answer.** One point on the discount rate moves the base cash flow value by about 15% to 20%. Four points of final margin move it by about 14%. Three points of extra growth every year add about 36%. No single change of that size gets the base case near $125.
+
+**Market share.** My base case needs 7% of the company's own $13B estimate for 2030, against 3.5% if today's sales are set against the same figure. It also needs 28% of the $1B AI portion, and the bull case needs 53%. Against outside estimates, base sales would be about 10% of the gene synthesis market and 10% of sequencing preparation in 2030. I saw those estimates in search summaries only. The base case is plausible. The bull case needs the AI market to be much larger than Twist itself has published.
+
+**Sum of the parts.** At peer sales multiples on FY27 revenue, the pieces come to about $32 to $75 a share, with $52 in the middle. My buy price sits at the low end because it carries a 25% margin of safety, and I do not trust multiples set in this year's AI rally. If you do trust them, the middle figure is the one to argue for. It is still far below today's price.
+
+## Catalysts and entry
+
+- **13 January 2027:** J.P. Morgan conference. Twist pre-announced sales around this date in 2026.
+- **About 1 February 2027:** first-quarter results. Guidance is $130-132M. I expect $134M.
+- **May and August 2027:** two flat quarters of AI sales would be the first sign of pull-forward.
+- **About November 2027:** FY28 guidance, and whether Twist keeps reporting AI sales.
+
+**Chart.** The stock is 43% below its October high, sits on its 50-day average, and is 22% above its 200-day average. It moves about 8% on an average day. Support near $103 and $85 is far above my buy price. The stock was last near $32 on 31 December 2025, when twelve-month sales were about 15% lower than now.
+
+## Main risks to owning it
+
+- **AI orders dry up or move.** Better models may need fewer tests. Large buyers can split orders with GenScript or robot labs.
+- **Price.** Sales per gene fell 8% in FY26. New plant across the industry could make that worse.
+- **A large diagnostics customer leaves.** It has not happened, but one account held back growth in early FY26.
+- **Cost control.** Selling and overhead, with stock pay, grew 22% in FY26, the same as sales. I assume 12% in FY27, about half the pace of sales. FY26 gives no sign of that.
+- **Dilution.** Another $100M of shares can be sold at any time, and 4.7M unvested awards are already in my count.
+
+**It is three years on and the stock is down 80%. What happened?** This is my bear case. Three AI labs finished building their training sets in 2028 and did not reorder. Sales fell from $540M to $492M just as the new machines arrived. Gross margin fell to 48%. Twist cut staff and stopped the second half of its building plan. It never ran out of money, with $453M still in the bank. But buyers who had paid 18 times sales for growth would now pay two or three.
+
+**What would make me change my mind (up).** AI sales above $140M in FY27, with signed volume contracts and disclosed concentration. Or four quarters in which 75% of new sales reaches gross profit while selling cost grows at half the pace of sales. Either would lift my odds of the bull case. A price below $32 with the facts unchanged would also do it.
+
+**What I would sell on, if I owned it.** AI sales flat for two quarters. Twist stops reporting AI. Gross margin under 51% for two quarters. Selling cost growing faster than sales in FY27. A second share sale within a year.
+
+## What I could not verify
+
+- **AI sales, accounts and concentration.** The totals come from a third-party call transcript. The number of accounts and the split between large and small are my estimates.
+- **Margins by product.** Twist reports one segment. My variable costs by line are guesses fitted to the total.
+- **Tax losses.** Federal losses are $1.14B. A past ownership change limits some of them, but the amount is not given. I use $1.05B, and give no value to any left after year ten.
+- **Shares sold after 11 November 2026,** and why the share count rose by 0.37M between year end and that date. I assume awards vested.
+- **The short reports,** and whether the court has given final approval to the class action settlement.
+- **A possible bias.** This memo was drafted with an AI model made by Anthropic, which used Twist as a test lab for its protein designs. I give that link no value beyond what is in guidance.
+
+_(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_
