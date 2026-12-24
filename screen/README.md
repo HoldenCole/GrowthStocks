@@ -1,5 +1,9 @@
 # Screen for new ideas
 
+**Start with [frontier/README.md](frontier/README.md).** The steps below describe the first screen. It required $25M of revenue and leaned towards established companies, so it was replaced by a frontier search with no revenue test: 2,799 companies in `universe.csv`, business descriptions tagged by theme in `frontier_tagged.csv`, then seven studies in `frontier/`. MDA and AeroVironment were dropped and sit in `parked/`.
+
+## The first screen (superseded)
+
 Run 24 December 2026 on StockAnalysis industry, statistics and overview pages (US-listed, including Canadian and other cross-listings). These pages update during the day, so market caps may be a few hours newer than the 23 December closes used in the company models.
 
 **Step 1, universe.** 1,732 companies in 22 industries tied to the themes (space, gene editing and genetic medicine, new defense technology) or next to them (life-science tools, diagnostics, sensors, chips, batteries, critical materials, nuclear fuel). File: `universe.csv`. Each industry page lists at most 500 names; the biotechnology list is therefore cut off at the small end.

@@ -28,6 +28,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'PONY': ('Pony AI', 1969302, 's/PONY', 'USD', 'SPY'),
  'FRVO': ('Fervo Energy', 1853868, 's/FRVO', 'USD', 'SPY'),
  'NTLA': ('Intellia Therapeutics', 1652130, 's/NTLA', 'USD', 'XBI'),
+ 'SLX':  ('Silex Systems', None, 'a/ASX-SLX', 'AUD', 'ITA'),
 }
 EXTRA_CIK = {'IRDM': 1418819}
 INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME'}

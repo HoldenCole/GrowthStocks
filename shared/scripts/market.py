@@ -8,7 +8,7 @@ def last(t, cutoff=None):
 def cutoff(t):
     """Last completed session: drop today's row if the file was fetched before the close (21:00 UTC US, 06:00 UTC ASX)."""
     import datetime as dt
-    m=dt.datetime.fromtimestamp((RAW/f'px_{t}.json').stat().st_mtime,dt.UTC); close=6 if t=='EOS' else 21
+    m=dt.datetime.fromtimestamp((RAW/f'px_{t}.json').stat().st_mtime,dt.UTC); close=6 if U.get(t,('','',''))[2].startswith('a/ASX') else 21
     log=[l.split(',') for l in (RAW/'fetch_log.csv').read_text().splitlines() if l.startswith(f'px_{t}.json')]
     if log: m=dt.datetime.fromisoformat(log[-1][2].replace('Z','+00:00'))
     return str(m.date() if m.hour>=close else m.date()-dt.timedelta(1))
