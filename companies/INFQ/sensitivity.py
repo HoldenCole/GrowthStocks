@@ -9,7 +9,7 @@ def cfg():
     sp = importlib.util.spec_from_file_location('m', ROOT/'companies/INFQ/model.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m.config()
 def run(name, *fs):
     c = cfg(); [f(c) for f in fs]; m = Model(c); p = D+'t.xlsx'; meta = m.build(p); recalc(p); b = load_workbook(p, data_only=True); w = b['Valuation']; V = meta['V']; z = b['BuyZone']; Z = meta['zone']
-    v = [round(w.cell(V['val'], k).value, 2) for k in (2, 3, 4, 5)]; s = [round(z[f'{c}{Z["start"]}'].value, 2) for c in 'BD']; OUT.append((name, *v, s[1])); print(OUT[-1], ',', sep='', flush=True)
+    v = [round(w.cell(V['val'], k).value, 2) for k in (2, 3, 4, 5)]; fv = round(z[f'C{Z["fv"]}'].value, 2); OUT.append((name, *v, fv, round(z[f'D{Z["start"]}'].value, 2))); print(OUT[-1], ',', '| base dcf, exit', round(w.cell(V['dcf'], 3).value, 2), round(w.cell(V['pvexit'], 3).value, 2), flush=True)
 def sc(k, v):
     def f(c):
         for i, x in enumerate(c['scalars']):
@@ -26,18 +26,24 @@ def se(k, fn, cases=N, y0=1):
 def q0(k, v):
     def f(c): c['qinputs'] = [(*x[:4], [v]+list(x[4][1:]), *x[5:]) if x[0] == k else x for x in c['qinputs']]
     return f
+def odds(p):  # chance of a sale in base and bear; the rest is split as in the model
+    return lambda c: [f(c) for f in (sc('sale_p', [p, p, 0]), sc('w_dcf', [0, (1-p)/2, .5]), sc('w_exit', [(1-p)/2, (1-p)/2, .5]), sc('w_cust', [p+(1-p)/2, p, 0]))]
+def put(k, v): return se(k, lambda a, j: v[j], ('Base',), 0)
+def idea(p):
+    def f(c): c['frontier']['my_odds'] = p
+    return f
 two = ('Base', 'Bull'); costs = lambda p: [se(k, lambda a, j: a*(1-p*min(1, j/3)), two) for k in ('rd_s', 'rd_c', 'sg')]
-run('As modelled')
-run('R&D and administration 20% lower by FY29 (base and bull)', *costs(.20))
-run('R&D and administration 20% higher by FY29 (base and bull)', *costs(-.20))
-run('Twice as many further computers sold (base and bull)', se('qc_n', lambda a, j: a*2, two))
-run('No further computers sold, research spending unchanged (base)', se('qc_n', lambda a, j: 0, ('Base',)))
-run('Twice as many clocks sold (base and bull)', se('tk_n', lambda a, j: a*2, two))
-run('NASA never ends: 14 a year for good (base)', se('nasa_c', lambda a, j: a if j < 2 else 14, ('Base',)))
-run('Direct cost 8 points of revenue lower in all three businesses (base and bull)', *[se(k, lambda a, j: a-.08*min(1, j/3), two) for k in ('v_se', 'v_go', 'v_co')])
-run('Year-5 multiples of sales 10x base, 15x bull', sc('exit_s5', [1.2, 10, 15]))
-run('Discount rate 10%', sc('wacc', .10)); run('Discount rate 14%', sc('wacc', .14))
-run('No Commerce share sale (base and bull)', se('eq_raise', lambda a, j: 0))
-run('Rydberg costs 60, not 30', q0('acq_cash', 30), q0('adj_goodwill', 60), q0('adj_equity', 30), q0('adj_shares', 3.29))
-run('Odds 25 / 45 / 30', sc('prob', [.25, .45, .30])); run('Odds 50 / 40 / 10, nearer the historical record', sc('prob', [.5, .4, .1]))
-run('Kind to Infleqtion: costs 20% lower, twice the computers, 10x and 15x sales, 10% rate, odds 25/45/30', *costs(.20), se('qc_n', lambda a, j: a*2, two), sc('exit_s5', [1.2, 10, 15]), sc('wacc', .10), sc('prob', [.25, .45, .30]))
+OLD = dict(qc_n=[0, 0, .4, .9, 1.4, 2.0, 2.7, 3.4, 4.1, 4.7, 5.2], rd_c=[6.7, 29, 30, 30, 31, 32, 33, 34.5, 36, 37.5, 39], sg=[14.3, 57, 56, 56, 57, 58, 60, 62, 64, 66, 68], sbc_pct=[.85, .62, .56, .46, .36, .27, .22, .18, .155, .14, .13])
+kind = [*costs(.20), se('qc_n', lambda a, j: a*2, two), sc('exit_s5', [1.2, 10, 15]), sc('wacc', .10), sc('prob', [.25, .45, .30]), odds(.5), sc('sale_v', [300, 600, 0])]
+RUNS = [('As modelled',), ('R&D and administration 20% lower by FY29 (base and bull)', *costs(.20)), ('R&D and administration 20% higher by FY29 (base and bull)', *costs(-.20)),
+    ('No cost review after 2028 (base)', *[put(k, OLD[k]) for k in ('qc_n', 'rd_c', 'sg')]), ('Stock pay 40% higher from 2028 (base)', se('sbc_pct', lambda a, j: a*1.4 if j > 1 else a, ('Base',))),
+    ('Twice as many further computers sold (base and bull)', se('qc_n', lambda a, j: a*2, two)), ('Twice as many clocks sold (base and bull)', se('tk_n', lambda a, j: a*2, two)), ('NASA never ends: 14 a year for good (base)', se('nasa_c', lambda a, j: a if j < 2 else 14, ('Base',))),
+    ('Direct cost 8 points of revenue lower in all three businesses (base and bull)', *[se(k, lambda a, j: a-.08*min(1, j/3), two) for k in ('v_se', 'v_go', 'v_co')]),
+    ('No sale of the company', odds(0)), ('Chance of a sale 50%, not 25%', odds(.5)), ('Sale price for the business 600 in base and 300 in bear', sc('sale_v', [300, 600, 0])),
+    ('Year-5 multiple in base 5.2x, as before the review', sc('exit_s5', [1.2, 5.2, 7.9])), ('Year-5 multiples of sales 10x base, 15x bull', sc('exit_s5', [1.2, 10, 15])), ('Final operating margin in base 8%, not 15%', sc('tm', [.03, .08, .21])),
+    ('Discount rate 10%', sc('wacc', .10)), ('Discount rate 14%', sc('wacc', .14)), ('No Commerce share sale (base and bull)', se('eq_raise', lambda a, j: 0)), ('Rydberg costs 60, not 30', q0('acq_cash', 30), q0('adj_goodwill', 60), q0('adj_equity', 30), q0('adj_shares', 3.29)),
+    ('Odds 25 / 45 / 30', sc('prob', [.25, .45, .30])), ('Odds 50 / 40 / 10, nearer the historical record', sc('prob', [.5, .4, .1])), ('Odds 40 / 40 / 20, as before the review', sc('prob', [.4, .4, .2])), ('Big idea at 4%, as before the review (moves fair value only)', idea(.04)),
+    ('Everything kind together: costs 20% lower, twice the computers, 10x and 15x sales, 10% rate, odds 25/45/30, sale at 50% and twice the price', *kind),
+    ('UNDO stock pay', put('sbc_pct', OLD['sbc_pct'])), ('UNDO Commerce in tranches', se('eq_raise', lambda a, j: 100 if j == 1 else 0, two))]
+if __name__ == '__main__':
+    for x in RUNS: run(*x)

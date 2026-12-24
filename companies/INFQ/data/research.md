@@ -434,3 +434,25 @@ Sources are in sections B, D, E and I. The March date is my inference from this 
 | Order cost | Q3 non-GAAP SG&A of $14.0M is 1.5 times revenue | | [I] |
 
 **What the model needs to believe [I].** At $95M of yearly non-GAAP R&D and SG&A, and a 50% gross margin, break-even needs about $190M of revenue. That is four times 2026 guidance. Consensus gets there only in 2030, on one analyst.
+
+## M. Added after the skeptic review (24 December 2026)
+
+**What buyers paid for quantum companies.** USD millions. I opened both filings again. [R]
+
+| Target | Buyer, closed | Total price | Cash | Shares | Cash in target | Sales then |
+|---|---|---|---|---|---|---|
+| Oxford Ionics | IonQ, 16 Sep 2025 | 1,589.7 | 10.0 | 25,372,150 | 8.7 | "Not material" |
+| Quantum Circuits | D-Wave, 20 Jan 2026 | 538.5 | 256.0 | 10,430,444 | 3.2 | 1.3 to 30 Sep 2026, with a 25.4 net loss |
+| Lightsynq | IonQ, 30 May 2025 | 306.2 (56.6 in share awards) | 0.1 | 6,185,119 | 16.9 | "Not material" |
+| Vector Atomic | IonQ, 2 Oct 2025 | 181.5 | none listed | 2,607,452 | 13.6 | 8.7 in the first quarter |
+
+Sources: https://www.sec.gov/Archives/edgar/data/1824920/000119312526071562/R13.htm ; https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000186/qbts-20260930.htm
+
+- **At today's share prices** (IonQ $31.24, D-Wave $9.18 on 24 December) the packages are worth about 794, 349, 176 and 68 after the cash in the target. [I]
+- **How often are companies bought?** "Five percent of U.S. public firms acquired in a typical year", or about 23% over five years. https://ecgi.global/node/117 (paper abstract); the five-year figure is my sum. [I]
+- **No bid found.** A search on 24 December 2026 found no report of an offer for Infleqtion.
+- **Vector Atomic multiple.** $181.5M is 5.2 times one quarter's sales times four. Against its average federal awards since 2019 (about $12M a year) it is about 15 times. [I]
+
+**Commerce money comes in parts.** The release says "a portion of the award being funded up front and the remainder funded on a milestone-based award structure". It does not give the split. All shares are issued on the award date. https://ir.infleqtion.com/news-events/press-releases/detail/188/infleqtion-signs-letter-of-intent-with-the-u-s-department-of-commerce-for-100-million-to-accelerate-u-s-leadership-in-quantum-computing [R]
+
+**Signed work I cannot name.** Signed work is $51.2M. NASA (17.5, my estimate), Illinois (10), ENCODE (5.3), HARQ (2.0), Navy and NIST (1.4) come to $36.2M at most. About $15M has no named contract. [I]

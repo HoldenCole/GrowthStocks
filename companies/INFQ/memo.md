@@ -9,15 +9,19 @@
 | Against price | {{V('UP','Bear'):pp}} | {{V('UP','Base'):pp}} | {{V('UP','Bull'):pp}} | {{V('UP','W'):pp}} |
 | Share price in 5 years | {{V('p5','Bear'):px2}} | {{V('p5','Base'):px2}} | {{V('p5','Bull'):px2}} | {{V('p5','W'):px2}} |
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
-| Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
+| Yearly return, 10 years | n/a, closed by 2030 | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $1 to $3. A second look, adding up the parts at prices buyers have paid, gives about $2.35, $4.50 and $7.00 for low, middle and high. That view is higher because it ignores the cash still to be spent. Every setting I tried that is kind to the company, all at once, gives $5.40. None of these reaches today's price.
+The base and bear values include a {{K('sale_p'):p}} chance that a larger company buys Infleqtion. The five-year and ten-year prices leave that out.
 
-**Why is my value below the cash?** The company holds about $532M net, or roughly $2.10 a share. In my base case it spends most of that before the business pays for itself. Cash is worth its face value only if someone stops the spending or the spending earns a return.
+**How exact is this?** Not very. A reasonable range for the weighted value is $1 to $3. Adding up the parts at prices buyers have paid gives about $2.35, $4.50 and $7.10 for low, middle and high. That view is higher because it ignores the cash still to be spent. Every setting that is kind to the company, all at once, gives $5.50. None of these reaches today's price.
+
+**Why is my value below the cash?** The company holds about $532M net, or roughly $2.10 a share. Holders cannot make it pay that out. In my base case cash falls to {{R('cash','Base','FY28')/R('sh','Base','FY28'):px2}} a share by the end of 2028 and {{R('cash','Base','FY31')/R('sh','Base','FY31'):px2}} by 2031, before the business pays for itself.
 
 The market values the company at about {{mktcap:m}} once every share is counted. Many sites show about 226M shares. The full count is {{shares:n1}}M, with options, share awards and shares for the Rydberg purchase. The 10.4M warrants at $11.50 count only above that price.
 
 {{BUYZONE}}
+
+**What the range means.** It sits around or below net cash per share. At those prices you pay for the cash and get the business for almost nothing. The cash shrinks every quarter, so reset the range after each report.
 
 ## The case in five points
 
@@ -27,7 +31,7 @@ The market values the company at about {{mktcap:m}} once every share is counted.
 4. **The main clock contract has ended.** The Army paid $10.9M for rack-mounted clocks, up to 28 September 2026. I found no follow-on. The Army's matching contract with a rival runs to March 2027.
 5. **New orders are better than old ones.** Signed work rose from $22.5M to $51.2M in one quarter. The UK then added about $30M. That covers most of 2027. It does not cover 2028.
 
-![Value per share by scenario against today's price](charts/value.png)
+![Value per share by scenario against today's price](charts/value.png){4.8}
 
 ## Two businesses, two very different bets
 
@@ -41,11 +45,11 @@ I model the sensor business and the computer business apart. The company reports
 | Computers, revenue | {{R('rev_comp','Base','FY27'):m}} | {{R('rev_comp','Base','FY28'):m}} | {{R('rev_comp','Base','FY31'):m}} | {{R('rev_comp','Base','FY36'):m}} |
 | Computers, profit after half of shared cost | {{R('rev_comp','Base','FY27')-R('c_comp','Base','FY27')-R('rd_c','Base','FY27')-.5*(R('sg','Base','FY27')+R('fx','Base','FY27')+R('sbc','Base','FY27')):m}} | {{R('rev_comp','Base','FY28')-R('c_comp','Base','FY28')-R('rd_c','Base','FY28')-.5*(R('sg','Base','FY28')+R('fx','Base','FY28')+R('sbc','Base','FY28')):m}} | {{R('rev_comp','Base','FY31')-R('c_comp','Base','FY31')-R('rd_c','Base','FY31')-.5*(R('sg','Base','FY31')+R('fx','Base','FY31')+R('sbc','Base','FY31')):m}} | {{R('rev_comp','Base','FY36')-R('c_comp','Base','FY36')-R('rd_c','Base','FY36')-.5*(R('sg','Base','FY36')+R('fx','Base','FY36')+R('sbc','Base','FY36')):m}} |
 
-**The sensor business has customers now.** The National Institute of Standards and Technology bought its optical clocks for official US time. NASA put $40M into one gravity sensor. It is small, and in my base case it reaches break-even only around 2036 once it carries half of the shared cost.
+**The sensor business has customers now.** The National Institute of Standards and Technology bought its optical clocks for official US time. NASA put $40M into one gravity sensor. It is small, and in my base case it reaches break-even only around 2035 once it carries half of the shared cost.
 
 **The computer business is a long shot.** It has sold three machines in its life, all to public bodies. At today's price, after the cash and a fair price for sensors, you pay about $1.6 billion for it. That is roughly 80 times my 2027 computer revenue.
 
-**What IonQ paid is an anchor, not proof.** IonQ paid $181.5M for Vector Atomic, a similar clock maker. That was about 5 times sales, taking its first-quarter sales inside IonQ ($8.7M) times four. IonQ paid in its own shares, near $70 each. At today's IonQ price the same shares are worth about $81M, or 2.3 times sales. The other way, Frequency Electronics, a profitable maker of precise clocks, trades at {{13.3:x}} sales. Even at that multiple, the clock business is worth less than $1 a share.
+**What IonQ paid is an anchor, not proof.** IonQ paid $181.5M for Vector Atomic, a similar clock maker. That was about 5 times sales, if you take its first quarter inside IonQ ($8.7M) times four. Against its average federal contracts since 2019, about $12M a year, it was nearer 15 times. Frequency Electronics, a profitable maker of precise clocks, trades at 13.2 times. Even at 15 times, Infleqtion's clock business is worth less than $1 a share.
 
 ## Where I differ from the market, and why the market may be right
 
@@ -53,21 +57,21 @@ I model the sensor business and the computer business apart. The company reports
 
 **My view on revenue.** I agree on 2027: {{R('rev','Base','FY27'):m}} against $56.5M. I am lower after NASA ends: {{R('rev','Base','FY28'):m}} against $73.7M in 2028, and {{R('rev','Base','FY30'):m}} against $273.3M in 2030. The 2030 figure comes from one analyst and needs sales to rise 170% in a single year. My bull case has {{R('rev','Bull','FY30'):m}}.
 
-**My view on losses.** I expect a loss of about {{abs(R('ni','Base','FY27')/R('sh','Base','FY27')):px2}} a share in 2027 against about $0.29. Stock pay alone was {{HQ('Stock-based compensation','2026-09-30'):m}} last quarter, more than revenue. Consensus appears to leave out part of it.
+**My view on losses.** I expect a loss of about {{abs(R('ni','Base','FY27')/R('sh','Base','FY27')):px2}} a share in 2027 against about $0.29. Stock pay alone was {{HQ('Stock-based compensation','2026-09-30'):m}} last quarter, more than revenue. Consensus appears to leave out part of it. My count is a little harsh the other way: awards already made are in both the share count and future cost, worth about $0.10 a share.
 
 **Why the market may be right.**
 
-- **Similar companies cost as much or more.** The peer median is {{C('EV / sales','peer'):x}} trailing sales and Infleqtion is at {{C('EV / sales'):x}}. IonQ trades at about 17 times next year's sales. If the sector stays this dear, my multiples are too low. At 10 times sales in the base case and 15 times in the bull case, the weighted value is still only $2.10.
-- **A larger company could buy it.** IonQ has bought several businesses in this field. A bid above today's price would beat every value in my three cases. I do not count on it, because the buyer's own shares have halved.
+- **Similar companies cost as much or more.** The peer median is {{C('EV / sales','peer'):x}} trailing sales and Infleqtion is at {{C('EV / sales'):x}}. IonQ trades at about 17 times next year's sales. If the sector stays this dear, my multiples are too low. At 10 times sales in the base case and 15 times in the bull case, the weighted value is still only $2.16.
+- **A larger company could buy it.** Buyers have paid a lot for quantum companies with almost no sales: $1,590M for Oxford Ionics, $539M for Quantum Circuits and $306M for Lightsynq. Most of that was paid in shares, and the shares paid for the two largest have since lost about half their value or more. I found no report of a bid here. One above today's price is possible and would beat every value in my three cases. The valuation section shows how I count a sale.
 - **The order run rate has changed.** If the last two quarters of awards repeat every year, my 2028 is too low.
 
-**What the price assumes.** Suppose the operating margin reaches 25% in ten years, like a strong instrument company. Revenue must then grow {{REV(2)['g']:p}} a year for ten years, to {{REV(2)['rev']:m}}. At a 35% margin it must still grow {{REV(4)['g']:p}} a year. Of US companies this small, 5% grew faster than 35% a year after inflation for ten years, and 2% faster than 45%. That record leaves out the companies that failed. My base case grows about 23% a year and my bull case about 38%.
+**What the price assumes.** Suppose the operating margin reaches 25% in ten years, like a strong instrument company. Revenue must then grow {{REV(2)['g']:p}} a year for ten years, to {{REV(2)['rev']:m}}. At a 35% margin it must still grow {{REV(4)['g']:p}} a year. Of US companies this small, 5% grew faster than 35% a year after inflation for ten years, and 2% faster than 45%. That record leaves out the companies that failed. My base case grows about 22% a year and my bull case about 38%.
 
-![Growth needed to justify today's price at different final margins](charts/reverse.png){4.8}
+![Growth needed to justify today's price at different final margins](charts/reverse.png){3.8}
 
 ## If the future arrives: atoms that keep time, steer ships and compute
 
-Suppose GPS becomes unreliable, and ships, aircraft and data centres carry optical clocks and quantum sensors. Suppose neutral atoms also become one of the few kinds of quantum computer that work. Infleqtion takes 5% of the computing market that McKinsey expects in 2035, and 10% of the sensing market.
+Suppose GPS becomes unreliable, and ships, aircraft and data centres carry optical clocks and quantum sensors. Suppose neutral atoms also become one of the few kinds of quantum computer that work. Infleqtion takes 5% of the computing market that McKinsey expects in 2035. It also takes 10% of the sensing market, at the top figure of $10B that the company itself quotes.
 
 | If it happens | |
 |---|---|
@@ -79,7 +83,7 @@ Suppose GPS becomes unreliable, and ships, aircraft and data centres carry optic
 | Worth today | {{FR('pv'):px2}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the bet you are looking for, but the price already charges for it.** Today's price needs about a {{FR('odds'):p}} chance of this outcome. I give it {{FR('me'):p}}. My reasoning has two steps. There is about one chance in four that quantum computing is a market of this size by 2036, because no machine yet does useful work better than a normal computer. Then there is about one chance in six that this company takes 5% of it, with a dozen funded rivals. My odds lift the weighted value from {{V('val','W'):px2}} to {{FR('vme'):px2}}. At 10% odds it would be {{FR('v10'):px2}}, and at 20% it would be {{FR('v20'):px2}}.
+**This is the bet you are looking for, but the price already charges for it.** Today's price needs about a {{FR('odds'):p}} chance of this outcome. I give it {{FR('me'):p}}. My reasoning has two steps. There is about one chance in four that quantum computing is a market of this size by 2036, because no machine yet does useful work better than a normal computer. Then there is about one chance in twelve that this company takes such a share of both, with a dozen funded rivals. History agrees: 2% of companies this small grew faster than 45% a year for ten years after inflation, and this needs {{FR('gr'):p}}. My odds lift fair value from {{V('val','W'):px2}} to {{FR('vme'):px2}}. At 4% it would be {{.04*FR('pv')+.96*V('val','W'):px2}}, and at 10% {{FR('v10'):px2}}.
 
 **The technical lead is thin.** A logical qubit is a group of atoms that protects one piece of information from errors. The company's headline result is 30 of them, linked together. In the published paper, 39 of 88,218 runs passed the checks. The method finds errors but does not correct them. DARPA runs a programme that tests such claims. It lists Atom Computing, for up to $300M, and QuEra. It does not list Infleqtion, though absence is not proof of rejection.
 
@@ -107,12 +111,13 @@ Suppose GPS becomes unreliable, and ships, aircraft and data centres carry optic
 
 ## Growth, margins and cash
 
-![Revenue by business in the base case](charts/revenue.png){5.6}
-
+- **Gross margin will look poor again in March.** I expect about {{(R('gp','Base','FY26')-3.581)/(R('rev','Base','FY26')-32.594):p}} for the fourth quarter, or {{(R('gp','Base','FY26')-3.581+.18*(R('sbc','Base','FY26')-31.296))/(R('rev','Base','FY26')-32.594):p}} before stock pay.
 - **2028 is the test.** NASA falls away and base revenue grows only {{R('rev','Base','FY28')/R('rev','Base','FY27')-1:p}}. In the bear case it falls {{1-R('rev','Bear','FY28')/R('rev','Bear','FY27'):p}}.
 - **Direct cost has to fall a lot.** Management wants a 50% to 60% gross margin on sensors and gives no date. I have direct margins of {{1-R('v_se','Base','FY31'):p}} for clocks and sensors and {{1-R('v_co','Base','FY31'):p}} for computers in 2031, before shared production cost.
-- **Spending is about twice what the business can carry.** R&D and administration before stock pay run at about $95M a year. Even at a 50% gross margin, that needs about $190M of revenue. I hold the base case nearly flat to 2031. The company has not shown that discipline: this cost rose 41% from the first to the third quarter.
-- **The cash lasts in every case.** The low point is {{min(R('cash','Base','FY33'),R('cash','Base','FY34'),R('cash','Base','FY35'),R('cash','Base','FY36')):m}} in the base case. That includes $100M from the Commerce Department, which is not signed. Without it, the company would need to raise money around 2032.
+- **Spending is about twice what the business can carry.** R&D and administration before stock pay run at about $95M a year. Even at a 50% gross margin, that needs about $190M of revenue. In the base case the board reviews this after the 2028 qubit goal. It cuts computing research by about 30% and administration by about 15%. The company has not shown that discipline yet: this cost rose 41% from the first to the third quarter.
+- **The cash lasts in every case.** The low point is {{min(R('cash','Base','FY33'),R('cash','Base','FY34'),R('cash','Base','FY35'),R('cash','Base','FY36')):m}} in the base case. That includes $100M from the Commerce Department, which is not signed. Without it, the company would need to raise money around 2033.
+
+![Revenue by business in the base case](charts/revenue.png){4.8}
 
 | Base case, calendar years | 2025 actual | 2026 | 2027 | 2028 | 2031 | 2036 |
 |---|---|---|---|---|---|---|
@@ -122,47 +127,58 @@ Suppose GPS becomes unreliable, and ships, aircraft and data centres carry optic
 | EBITDA before stock pay | {{HA('EBITDA before stock comp','2025-12-31'):m}} | {{R('ebitda_adj','Base','FY26'):m}} | {{R('ebitda_adj','Base','FY27'):m}} | {{R('ebitda_adj','Base','FY28'):m}} | {{R('ebitda_adj','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY36'):m}} |
 | Free cash flow | {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} | {{R('fcf','Base','FY26'):m}} | {{R('fcf','Base','FY27'):m}} | {{R('fcf','Base','FY28'):m}} | {{R('fcf','Base','FY31'):m}} | {{R('fcf','Base','FY36'):m}} |
 
-**The $100M from Washington is a share sale, not a grant.** The Commerce Department would buy at 85% of the lower of two closing prices. That is about 12.9M new shares at $9.11, or 18.6M at the 24 November price of $6.34. The letter was announced in May and is still unsigned. I count it in the base and bull share price paths and leave it out of the cash flow values. Without it, the weighted value falls by about $0.03.
+**The $100M from Washington is a share sale, not a grant.** The Commerce Department would buy at 85% of the lower of two closing prices. That is about 12.9M new shares at $9.11, or 18.6M at the 24 November price of $6.34. The letter was announced in May and is still unsigned. Only part of the money comes up front. The rest depends on milestones, although all the shares are issued on day one. I assume $40M in 2027 and $20M a year to 2030. It counts in the share price paths and the sale value, not in the cash flow values. Without it, the weighted value falls by about $0.03.
 
 **Earn-outs are small.** Insiders have none left. The sponsor's 1.5M shares vested in April. The sellers of SiNoptiq could get 0.5M shares, which the company calls not probable. I leave those out.
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model equally with a year-five sale value in the base and bull cases. The bear case uses the year-five value and a break-up at the end of 2030. Stock pay counts as a real cost. The discount rate is {{K('wacc'):p1}}, about 7 points over the 10-year Treasury.
+I start with the chance of a sale. In the base case it is {{K('sale_p'):p}}. The rest is split equally between a ten-year cash flow model and a year-five value. In the bear case the rest is split between the year-five value and a break-up at the end of 2030. Sale and break-up are different outcomes, so neither is counted twice. Stock pay counts as a real cost. The discount rate is {{K('wacc'):p1}}, about 7 points over the 10-year Treasury.
+
+| Value per share today | Bear | Base | Bull |
+|---|---|---|---|
+| Sale of the whole company at the end of 2028 | {{(K('sale_v','Bear')-K('sale_c','Bear')+R('cash','Bear','FY28')+K('other_claims','Bear'))/R('sh','Bear','FY28')/(1+K('wacc','Bear'))**(739/365):px2}} | {{V('cust','Base'):px2}} | not used |
+| Break-up at the end of 2030 | {{(K('bu_s','Bear')*R('rev_sens','Bear','FY30')+K('bu_g','Bear')*R('rev_gov','Bear','FY30')+R('cash','Bear','FY30')-K('bu_c','Bear')+K('other_claims','Bear'))/R('sh','Bear','FY30')/(1+K('wacc','Bear'))**(1469/365):px2}} | not used | not used |
+| Ten-year cash flow | not used | {{V('dcf','Base'):px2}} | {{V('dcf','Bull'):px2}} |
+| Year-five sales multiple | {{V('pvexit','Bear'):px2}} | {{V('pvexit','Base'):px2}} | {{V('pvexit','Bull'):px2}} |
+| **Weighted** | {{V('val','Bear'):px2}} | {{V('val','Base'):px2}} | {{V('val','Bull'):px2}} |
+
+**Why the base methods disagree.** The year-five value is {{V('pvexit','Base')/V('dcf','Base'):n1}} times the cash flow value. A buyer in 2031 pays {{K('exit_s5'):x}} sales for growth that has not yet earned anything. The cash flow model charges for ten years of losses and sees little profit after them. I think the truth lies between them. A 2031 buyer at my multiple would earn only about {{(V('p10','Base')/V('p5','Base'))**.2-1:p}} a year to 2036, so if anything the multiple is kind.
+
+**What a sale is worth.** A buyer pays for the business plus the cash that is left on the day, not today's cash. I use $300M for the business in the base case and $150M in the bear case. The four deals above, with Vector Atomic, have a middle price of about $410M at signing and $260M at today's share prices, after the cash in each target. I take off $60M for closing costs and losses until closing. About 5% of listed US companies are bought in a typical year, or 23% over five years.
 
 | | What happens | Revenue 2031 | EBITDA before stock pay 2031 |
 |---|---|---|---|
-| Bear ({{V('prob','Bear'):p}}) | NASA ends with little to follow. The Army fields the rival clock. Rivals win the public computer orders. Spending is cut by more than half from 2029, computing closes, and the rest is sold with the cash that is left | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
-| Base ({{V('prob','Base'):p}}) | Clocks and radio sensors grow into a small instrument business. Two computers a year go to national laboratories. The company covers its cash running costs from about 2034 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
+| Bear ({{V('prob','Bear'):p}}) | NASA ends with little to follow. The Army fields the rival clock. Rivals win the public computer orders. Spending is cut by more than half from 2029. Computing closes in 2030 and the rest is sold, unless a buyer comes first | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
+| Base ({{V('prob','Base'):p}}) | Clocks and radio sensors grow into a small instrument business. Three computers every two years go to national laboratories. Computing research is cut after 2028. The company covers its cash running costs from about 2034 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
 | Bull ({{V('prob','Bull'):p}}) | A defence programme fields the clock. 100 logical qubits arrive a year late. Larger machines sell | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** Bear at {{V('prob','Bear'):p}}: the end of NASA has a date, the main clock contract is already gone, and gross profit has just turned negative. Bull at {{V('prob','Bull'):p}} is generous. Only 5% of companies this size have grown that fast. I give four times that rate because of the cash and the new orders. With odds of 25/45/30 the value is {{.25*V('val','Bear')+.45*V('val','Base')+.30*V('val','Bull'):px2}}. With 50/40/10, nearer to history, it is {{.5*V('val','Bear')+.4*V('val','Base')+.1*V('val','Bull'):px2}}.
+**Why these odds.** Bear at {{V('prob','Bear'):p}}: the end of NASA has a date, the main clock contract is already gone, and gross profit has just turned negative. Bull at {{V('prob','Bull'):p}} is generous. Only 5% of companies this size have grown that fast. I give more than three times that rate because of the cash and the new orders. With the big idea, that makes 20% for bull or better. At odds of 25/45/30 the value is {{.25*V('val','Bear')+.45*V('val','Base')+.30*V('val','Bull'):px2}}. At 50/40/10, nearer to history, it is {{.5*V('val','Bear')+.4*V('val','Base')+.1*V('val','Bull'):px2}}.
 
 **What moves the answer.** All figures are weighted value per share, against {{V('val','W'):px2}} as modelled.
 
 | One change | Weighted value |
 |---|---|
-| Twice as many further computers sold | $2.17 |
-| Year-five multiples of 10 times sales (base) and 15 times (bull) | $2.13 |
-| Discount rate of 10% | $1.82 |
-| Twice as many clocks sold | $1.75 |
-| R&D and administration 20% lower by 2029 | $1.67 |
-| R&D and administration 20% higher by 2029 | $1.29 |
-| Kind settings together: 20% lower costs, twice the computers, 10 and 15 times sales, 10% rate, odds of 25/45/30 | $5.39 |
+| Year-five multiples of 10 times sales (base) and 15 times (bull) | $2.16 |
+| Twice as many further computers sold | $2.11 |
+| Discount rate of 10% | $1.85 |
+| Chance of a sale of 50%, or none | $1.71 or $1.35 |
+| R&D and administration 20% lower, or 20% higher, by 2029 | $1.71 or $1.35 |
+| Everything kind together: 20% lower costs, twice the computers, 10 and 15 times sales, 10% rate, odds of 25/45/30, a 50% chance of a sale at twice the price | $5.48 |
 
-**Two judgments help the company.** The base margin steps from {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} in 2036 to {{K('tm'):p}} the year after. And year-five sales multiples assume buyers still pay up for loss-making quantum companies in 2031.
+**One judgment helps the company.** The base margin steps from {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} in 2036 to {{K('tm'):p}} the year after. At 8% the base cash flow value is only $0.06.
 
-![Free cash flow and net cash by scenario](charts/cash.png){5.2}
+![Free cash flow and net cash by scenario](charts/cash.png){3.9}
 
 ## Catalysts and entry
 
 - **31 December 2026:** a patent licence from Wisconsin can lose its exclusivity if no quantum computing product is on sale. The company has not said whether it meets the test.
 - **Any day:** winners of Project Farseer, a defence purchase of portable clocks worth up to $200M in total. This matters most for sensors.
-- **About March 2027:** fourth-quarter results and first 2027 guidance. I expect about ${{R('rev','Base','FY26')-32.6:n1}}M of revenue in the quarter. Watch gross margin.
+- **About March 2027:** fourth-quarter results and first 2027 guidance. I expect about ${{R('rev','Base','FY26')-32.6:n1}}M of revenue in the quarter.
 - **First half of 2027:** the price paid for Rydberg Technologies becomes known.
 - **30 December 2027:** the NASA contract ends.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its April high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It rose about a third in the last month. My start-buying range is below any price it has ever traded at. This is not a stock to wait for week by week. Look again when the facts change.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its April high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It rose about a third in the last month. My start-buying range is below any price it has ever traded at. Look again when the facts change, not when the chart does.
 
 ## Main risks
 
@@ -172,15 +188,15 @@ I weight a ten-year cash flow model equally with a year-five sale value in the b
 
 **What would change my mind.** One order of 100 or more clocks at $150,000 or more each. Two computer orders of $20M or more in a year from new buyers. Gross margin before stock pay above 40% for two quarters with NASA a smaller part of sales.
 
-**If you own it, sell triggers are:** gross margin near zero again in the March report, no NASA follow-on by September 2027, or spending above $115M a year without new orders to match.
+**If you own it, sell triggers are:** gross margin before stock pay below 5% in the March report (worse than I expect), no NASA follow-on by September 2027, or spending above $115M a year without new orders to match.
 
 ## What I could not verify
 
 - **Revenue by business.** The split into clocks, government research and computers is mine. So are clock volumes.
+- **About $15M of signed work.** I can match at most $36M of the $51.2M to named contracts. Little of it is due after 2027.
 - **The Rydberg price.** I assume $30M, half in shares. At $60M the weighted value falls by about $0.05.
-- **Older quarters.** Figures for 2023 and the last quarter of 2024 come from a data site, not a filing. The company's data file mixes its numbers with those of the shell company it merged with, so I built the history by hand.
-- **Contract end dates in the UK.** Neither award states one. The Illinois price comes from a call, not a filing.
+- **Older quarters.** Figures for 2023 and the last quarter of 2024 come from a data site, not a filing. I built the history by hand, because the company's data file mixes in the shell company it merged with.
+- **Contract details.** Neither UK award states an end date. The Illinois price comes from a call. The cost of a clock or a computer is not disclosed.
 - **Tax losses.** No study has been done on whether past losses can still be used. I cut them by a third.
-- **The cost of a clock or a computer.** Not disclosed anywhere I looked.
 
-_(Model: model.xlsx. Inputs and sources: Inputs and Sources tabs. The split by business is on the Split tab, contracts on Contracts, and the tests above on WhatIf. This is research, not personal advice.)_
+_(Model: model.xlsx. Inputs and sources: Inputs and Sources tabs. The split by business is on the Split tab, deals on Sale, contracts on Contracts, and the tests above on WhatIf. This is research, not personal advice.)_
