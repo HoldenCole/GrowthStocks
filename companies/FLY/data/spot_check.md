@@ -31,3 +31,5 @@ Inputs that matter, read again after the model was built. US$ millions unless st
 | SciTec revenue, Q1 to Q3 2026 | Not disclosed. My estimate: 52, 58, 66 | See Quality tab |
 
 Statements balance in all three years and all eight quarters.
+
+Checked again in a second pass on 24 December 2026: rows 1, 3, 4, 6, 7 and 10 against the same SEC file, all equal. Also stock pay for nine months (44.831) and fixed assets (197.397). The SEC filing lists of Firefly and AST show no filing after 18 November that mentions the $400M; the latest entries are a Form 4 (Firefly, 27 November) and an 8-K on directors or officers (AST, 18 December).

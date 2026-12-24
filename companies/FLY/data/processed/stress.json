@@ -1,0 +1,138 @@
+[
+[
+"As it stands",
+0.96,
+3.78,
+26.6,
+7.36,
+"No change"
+],
+[
+"AST cash never comes, in any case",
+0.82,
+2.96,
+25.26,
+6.67,
+"ast_ok = 0. Services and engines still go ahead"
+],
+[
+"AST pays in full even in the bear case",
+1.44,
+3.78,
+26.6,
+7.52,
+"ast_ok = 100%"
+],
+[
+"AST shares halve before Firefly can sell",
+0.83,
+3.37,
+26.18,
+7.04,
+"Half the 23 December close"
+],
+[
+"Eclipse flies one year later (base and bull)",
+0.96,
+2.88,
+23.84,
+6.4,
+"Flights, fixed cost and development shift by a year"
+],
+[
+"Eclipse costs 200 more to develop (all cases)",
+0.8,
+3.09,
+25.82,
+6.83,
+"100 more in FY27 and in FY28"
+],
+[
+"Eclipse sells for 70, the Neutron list price (base and bull)",
+0.96,
+5.07,
+27.71,
+8.16,
+"ec_p"
+],
+[
+"Alpha never flies more than twice a year (base)",
+0.96,
+3.05,
+26.6,
+7.03,
+"al_n"
+],
+[
+"Discount rate 10%",
+1.0,
+4.67,
+31.52,
+8.76,
+"wacc"
+],
+[
+"Discount rate 13%",
+0.91,
+3.18,
+23.11,
+6.37,
+"wacc"
+],
+[
+"Eclipse stopped now, nothing more spent or earned (base)",
+0.96,
+4.13,
+26.6,
+7.51,
+"Flights, fixed cost, development, capex and Northrop work set to zero from 2027; year-5 multiple 2.1x. Overhead not cut"
+],
+[
+"Overhead and other R&D 15% lower from 2027 (base)",
+0.96,
+4.68,
+26.6,
+7.76,
+"See name"
+],
+[
+"Terminal margin 14% instead of 10% (base)",
+0.96,
+4.49,
+26.6,
+7.67,
+"See name"
+],
+[
+"The four together: Eclipse at 70, Alpha 50% more flights, 15% less overhead, 14% margin (base)",
+0.96,
+7.36,
+26.6,
+8.96,
+"See name"
+],
+[
+"Bear case: Eclipse stopped at the end of 2027, not in 2029",
+1.57,
+3.78,
+26.6,
+7.57,
+"rd_e, cx_e and ec_s end in early 2028"
+],
+[
+"Moon work earns only 10% before depreciation, as at Intuitive Machines (base)",
+0.96,
+3.17,
+26.6,
+7.08,
+"mn_c = 90%"
+],
+[
+"Sales multiples in 2031 one quarter lower (all cases)",
+0.88,
+2.97,
+23.13,
+6.27,
+"exit_s5"
+]
+]
