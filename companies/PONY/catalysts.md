@@ -11,7 +11,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | May 2027 (est.) | Q1 2027 results | Cash burn below $65M | Above $90M | `rd`, `capex_core_d` |
 | Any time | New national or city rules in China | More cities, bigger quotas | A second permit freeze | `cn_end`. A second freeze takes bear odds to 60% or more |
 | Any time | First firm overseas order | Payer, dates and licence fee disclosed | "In negotiation" for another year | `os_end`, `os_fee`: the largest single driver of the base value |
-| By mid-2027 | 2027 car model under RMB230,000 | Met | Missed | `car_rmb`, `cs_rmb` |
+| By mid-2027 | Parts cost of a car under RMB230,000 | Met | Missed | `car_rmb`, `cs_rmb` |
 | 2027 | Sinotrans purchases against the $93M ceiling | Above $70M | Below $45M | `tr_o` |
 | 2027 | "Hundreds" of trucks for ports | Trucks run without a driver on closed routes | Still a driver on board | `tr_n`, `tr_c` |
 | No date | US action on Chinese listings or driving software | None | Delisting step; shares move to Hong Kong only | Price, not cash flow |
