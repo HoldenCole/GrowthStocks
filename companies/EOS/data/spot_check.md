@@ -8,7 +8,7 @@ Each figure was read again in the text of the ASX filing (or the central bank fi
 | 2 | Materials, 1H26 | 71.693 | (71,693) | Yes | Same, note 3 |
 | 3 | Free cash, 30 June 2026 | 256.025 | 256,025 | Yes | Same, balance sheet |
 | 4 | Contract liabilities / borrowings, 30 June 2026 | 163.772 / 69.405 | 163,772 / 69,405 | Yes | Same, balance sheet |
-| 5 | Earn-out liability / net assets, 30 June 2026 | 164.082 / 391.565 | 164,082 / 391,565 | Yes. 160.0 is moved to equity and 4.1 of tax undertakings stays a claim | Same, note 5 and balance sheet |
+| 5 | Earn-out liability / net assets, 30 June 2026 | 164.082 / 391.565 | 164,082 / 391,565 | Yes. 135.0 is moved to equity in December and 25.0 in the first half of 2027, and 4.1 of tax undertakings stays a claim | Same, note 5 and balance sheet |
 | 6 | Shares on issue | 244.991568M (sum of four entries) | 244,991,568 | Yes | Quotation notice, 24 December, ASX 03182834 |
 | 7 | Options at 1.13 / share rights | 2.754626M / 1.427751M | 2,754,626 / 1,427,751 | Yes | Same, section 4.2 |
 | 8 | ATS shares and price | 8.836648M at 7.01 | 8,836,648; A$7.01 | Yes | ASX 03180490 and 03180196 |
