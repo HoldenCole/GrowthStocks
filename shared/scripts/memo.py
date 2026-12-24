@@ -31,11 +31,11 @@ def rng_text(z,cur):
 def strict_text(t,r,cur):
     p=ROOT/f'companies/{t}/strict.json'
     if not p.exists(): return ''
-    s=json.loads(p.read_text()); q=lambda k:f"{fm(s[k][0],'px2',cur)} to {fm(s[k][1],'px2',cur)}"
-    return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from {fm(r['V']['val']['W'],'px2',cur)} to {fm(s['weighted'],'px2',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
+    s=json.loads(p.read_text()); q=lambda k:f"{fm(s[k][0],'px',cur)} to {fm(s[k][1],'px',cur)}"
+    return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from {fm(r['V']['val']['W'],'px',cur)} to {fm(s['weighted'],'px',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
 def zone_text(t,r,cur):
     z=r['zone']; q=lambda v:fm(v,'r',cur); rg=lambda k:rng_text(z[k],cur); P=lambda k,i,f:fm(z[k][i],f,cur); rnpv='f' not in z; odds='Both ranges count my odds of the big idea. ' if r.get('frontier',{}).get('me') else ''
-    o=['## When to buy: two prices, each a range','',f"The signal today is **{z['signal'][0].lower()}**. {odds}Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.",'']
+    o=['## When to buy: two prices, each a range','',f"The signal today is **{z['signal'][0].lower()}**{', a little too dear' if z['signal'][0]=='Watch' else ''}. {odds}Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.",'']
     row=lambda a,b,c,d:f'| {a} | {b} |'+('' if rnpv else f' {c} |')+f' {d} |'
     o+=[row('','Price','EV / sales you pay','Return a year if I am right'),'|---|---|---|'+('' if rnpv else '---|'),row('Today',P('today',0,'px2'),P('today',1,'x'),P('today',2,'p')),
        row('Start buying',rg('start'),P('at_mid',1,'x')+' in the middle',f"{P('at_hi',2,'p')} at the top, {P('at_mid',2,'p')} in the middle"),row('Buy more',rg('more'),P('at_more',1,'x')+' in the middle',P('at_more',2,'p')+' in the middle'),'']

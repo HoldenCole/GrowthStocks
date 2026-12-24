@@ -36,7 +36,7 @@ The market values the company at about $5.0B, or $4.7B after its net cash. I cou
 
 ## When to buy: two prices, each a range
 
-The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+The signal today is **watch**, a little too dear. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|

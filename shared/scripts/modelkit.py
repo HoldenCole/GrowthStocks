@@ -729,7 +729,7 @@ class Model:
         v, mos = Z['fv'], g['mos']
         line('start', 'START BUYING', [f'=MIN(B{v},D{r+1}*(1-{mos}))', f'=MIN(C{v},D{r+1})', f"=MIN(D{v},C{Z['px5']}/(1+{g['zr']})^C{Z['yrs']})"], 'px', 'A small first position, only if the facts in the memo still hold. Top: value at high multiples, or the price that still returns the minimum each year on my own five-year share price forecast if that is lower', bold=True)
         line('more', 'BUY MORE', [f'=B{v}*(1-{mos})', f'=C{v}*(1-{mos})', f"=B{Z['start']}"], 'px', 'Add. Below this range, check first whether something broke', bold=True); st, mo = Z['start'], Z['more']
-        pr = g['price']; line('signal', 'Signal at the current price', [f'=IF({pr}>D{st},"Too dear",IF({pr}>B{st},"Start buying","Buy more"))'], None, '', True); line('gap', 'Fall needed to reach the top of the start range', [f'=MIN(0,D{st}/{pr}-1)'], 'p')
+        pr = g['price']; line('signal', 'Signal at the current price', [f'=IF({pr}>1.25*D{st},"Too dear",IF({pr}>D{st},"Watch",IF({pr}>B{st},"Start buying","Buy more")))'], None, 'Watch = within 25% above the start range', True); line('gap', 'Fall needed to reach the top of the start range', [f'=MIN(0,D{st}/{pr}-1)'], 'p')
         r += 2; m.sec(ws, r, 'What you pay and what you can expect', 5); r += 1; m.head(ws, r, ['At a price of', 'Price', 'EV / trailing sales', 'Return a year, my multiples', 'Return a year, high multiples'])
         K, Pn, Nn, sh = m.named['cv_k'], m.named['cv_p'], m.named['cv_n'], m.named['sh_fd']
         for k, lab, q in (('today', 'Today', f'={pr}'), ('at_hi', 'Top of the start range', f'=D{st}'), ('at_mid', 'Middle of the start range', f'=C{st}'), ('at_more', 'Middle of the buy-more range', f'=C{mo}')):
