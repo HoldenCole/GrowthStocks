@@ -30,3 +30,8 @@ XBRL rows were read from `shared/data/raw/facts_LASR.json`. Other rows were read
 ## Not checked against a primary source
 
 Pentagon budget lines (aggregator and press), JLWS award terms (press), call comments (third-party transcripts) and consensus (FMP).
+
+## Added in the revision round
+
+- **Diluted shares, 62.0M at the 23 December price.** 58.234M on the filing cover, plus options and 5.18M unvested awards. The awards are reduced by the treasury stock method for the $61.4M of cost still to be charged (10-Q). The split of performance units by grant comes from the proxy and was not confirmed line by line.
+- **E-HEL, 26 systems over five years.** Secondary source only (Defence Blog, citing Laser Wars), read as a search extract because the page refuses robots. Other reports say "dozens".

@@ -26,16 +26,33 @@ def both(*fs):
     def f(c):
         for g in fs: g(c)
     return f
-run('as is',lambda c:None)
-run('JLWS exercise 100% all cases',sc('jl_ex',lambda v:[1,1,1]))
-run('JLWS exercise 0%',sc('jl_ex',lambda v:[0,0,0]))
-run('Production probability 100% base',sc('por_pr',lambda v:[0,1,1]))
-run('Production probability 0',sc('por_pr',lambda v:[0,0,0]))
-run('Hardware margin +10 pts',se('vc_hw',lambda a:a-.10))
-run('Product variable cost -5 pts',both(se('vc_dp',lambda a:a-.05),se('vc_cm',lambda a:a-.05)))
+def series(k,n,fn):
+    # fn(list for case n) -> new list
+    def f(c):
+        for i,x in enumerate(c['series']):
+            if x[0]==k:
+                y=list(x); v=x[4] if isinstance(x[4],dict) else {q:x[4] for q in('Bear','Base','Bull')}; y[4]={**v,n:fn(list(v[n]))}; c['series'][i]=tuple(y)
+    return f
+# Extra base revenue that lifts FY28, FY29, FY30 to consensus (443.0, 499.0, 583.7), then grows with my base case. Booked as new production orders
+from json import loads
+B=loads((ROOT/'companies/LASR/data/processed/results.json').read_text())['rows']['Base']['rev']; Y=[f'FY{y}' for y in range(26,37)]
+gap=[0,0]+[c-B[y] for c,y in((443.0,'FY28'),(499.0,'FY29'),(583.7,'FY30'))]; gap+=[gap[4]*B[y]/B['FY30'] for y in Y[5:]]
+cons=series('aw_m','Base',lambda v:[a+g/.20 for a,g in zip(v,gap)])
+early=series('por_u','Base',lambda v:v[2:]+[16,18])
+run('As built',lambda c:None)
+run('Win rate on new orders doubled',series('aw_p','Base',lambda v:[2*a for a in v]))
+run('Win rate on new orders zero',series('aw_p','Base',lambda v:[0]*11))
 run('Sensing growth +10 pts a year',se('ms_g',lambda a:a+.10))
-run('Win prob x2',se('aw_p',lambda a:min(1,a*2)))
-run('win prob 0',se('aw_p',lambda a:0))
-run('Other hardware growth +5pts',se('od_g',lambda a:a+.05))
-run('WACC 9%',sc('wacc',lambda v:[.09]*3))
-run('Exit 25x base/30x bull',sc('exit_eb5',lambda v:[9,25,30]))
+run('Product variable cost -5 pts',both(se('vc_dp',lambda a:a-.05),se('vc_cm',lambda a:a-.05)))
+run('Production after prototypes certain (base)',sc('por_pr',lambda v:[0,1,1]))
+run('Production two years earlier (base)',early)
+run('All JLWS options exercised (base)',sc('jl_ex',lambda v:[v[0],1,1]))
+run('All JLWS options and certain production (base)',both(sc('jl_ex',lambda v:[v[0],1,1]),sc('por_pr',lambda v:[0,1,1])))
+run('Base revenue at consensus to FY30',cons)
+run('Exit 12x base, 16x bull',sc('exit_eb5',lambda v:[v[0],12,16]))
+run('Exit 20x base, 28x bull',sc('exit_eb5',lambda v:[v[0],20,28]))
+run('Discount rate 10%',sc('wacc',lambda v:[.10]*3))
+run('Consensus revenue, exit 20x and 28x, 10% rate',both(cons,sc('exit_eb5',lambda v:[v[0],20,28]),sc('wacc',lambda v:[.10]*3)))
+run('Stock comp never below 8% of revenue',se('sbc_pct',lambda a:max(a,.08)))
+run('Bull odds 20%, base 45%',sc('prob',lambda v:[.35,.45,.20]))
+run('Bull odds 30%, bear 25%, base 45%',sc('prob',lambda v:[.25,.45,.30]))

@@ -1,56 +1,72 @@
-# nLIGHT (LASR): good laser technology, priced for production orders nobody has placed
+# nLIGHT (LASR): a real frontier laser company, priced for orders it does not have yet
 
-> **Verdict: AVOID at $42.95.** Buy below **$13.53**. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 68% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
+> **Verdict: AVOID at $42.95.** Buy below **$14.80**, or $18.06 if you count my 7% odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 65% of base cash flow value sits beyond year 10. Prices as of 23 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| Probability | 35% | 45% | 20% | |
-| Value per share today | $4.69 | $18.07 | $41 | $18.04 |
-| Against price | -89% | -58% | -4% | -58% |
-| Share price in 5 years | $9.19 | $36 | $83 | $36 |
-| Yearly return, 5 years | -26% | -3% | 14% | -3% |
-| Yearly return, 10 years | -13% | 2% | 12% | 2% |
+| Probability | 35% | 50% | 15% | |
+| Value per share today | $6.56 | $19.59 | $51 | $19.73 |
+| Against price | -85% | -54% | +19% | -54% |
+| Share price in 5 years | $9.17 | $40 | $104 | $39 |
+| Yearly return, 5 years | -26% | -2% | 19% | -2% |
+| Yearly return, 10 years | -13% | 2% | 14% | 2% |
 
-The company is worth about $2.7B with every share award counted, and $2.4B after its cash. That is 7.6x trailing sales. The median of listed defence and laser peers is 3.5x.
+The company is worth about $2.7B with share awards counted, and $2.4B after its cash. The weighted return is the return on the weighted price. The average of the three returns is worse, -7% a year over five years.
 
 ## The case in five points
 
-1. **The $627M laser weapon award is a ceiling.** Only $44M is funded. The published budget could pay nLIGHT at most about $345M through 2031, on generous assumptions.
-2. **Even the full ceiling would add little value.** Most of it is development work that earns about 8%. If every option were exercised, my base value would rise by about $0.50 a share (sensitivity table below). The money is in later production, and management expects no program of record within a year.
-3. **The first Army production contract went elsewhere.** AeroVironment won $465M in September 2026 and buys its lasers from Attalon, a rival that now sells nLIGHT's kind of beam combining too.
+1. **The price already pays for success.** Value the cash, the development work and the commercial lasers at normal multiples. What is left is about 13 times next year's sales for the defence products. Karman, the most expensive listed peer, trades at 9 times.
+2. **The $627M laser weapon award is a ceiling.** Only $44M is funded. The published budget could pay nLIGHT roughly $380M to $530M through 2031, depending on its share. It is all research money. No purchases are in the plan yet.
+3. **Laser weapons are finally being bought, from a rival.** AeroVironment has won $465M from the US Army and $405M from a Middle East buyer since September. It buys the lasers from Attalon, by the reports I found. nLIGHT has named no production order.
 4. **The business has improved.** Product gross margin went from 1% to 47% in under two years. Defence revenue grew 60% in 2025. The company has $314M of cash and securities and no debt.
-5. **Profit is mostly stock pay.** Adjusted EBITDA was $35.6M in nine months of 2026. Stock compensation was $31.8M of that.
+5. **Profit is mostly stock pay.** Adjusted EBITDA was $35.6M in nine months of 2026. Stock compensation was $31.8M.
 
 ![Value per share by scenario against today's price](charts/value.png){4.8}
 
 ## Where I differ from the market, and why the market may be right
 
-**The market's view.** All nine analysts rate the stock a buy, with an average target of $57. They see one of two companies chosen for the Pentagon's joint high-power laser, a growing missile sensor business, and a cash pile to fund it.
-
-**My view.** I agree on 2027 sales: $373M against consensus of $376M. After that I am lower, and the gap in profit is wider than the gap in sales.
+All nine analysts rate the stock a buy, with an average target of $57. I agree with them on 2027 and fall behind after that.
 
 | | Consensus | My base case | Gap |
 |---|---|---|---|
-| Revenue FY28 | $443M | $400M | -10% |
-| Revenue FY30 | $584M | $469M | -20% |
-| EPS before stock comp FY27 | $0.86 | $0.78 | -9% |
-| EPS before stock comp FY28 | $1.13 | $0.89 | -21% |
+| Revenue FY27 | $376M | $381M | +1% |
+| Revenue FY28 | $443M | $413M | -7% |
+| Revenue FY30 | $584M | $503M | -14% |
+| EPS before stock comp FY27 | $0.86 | $0.87 | +1% |
+| EPS before stock comp FY28 | $1.13 | $1.03 | -9% |
 
-**One data warning.** The FMP consensus for 2026 EBITDA is $62M. Company guidance adds up to $48-54M with a week left in the year. I do not use that series. The consensus for 2026 earnings per share ($0.73) does fit guidance, and so does my model ($0.71, before restructuring).
+**Giving analysts their numbers does not rescue the price.** With consensus revenue through 2030, my base value rises to about $25. Add richer exit multiples and a 10% discount rate and it reaches about $30.
+
+I do not use the FMP consensus for 2026 EBITDA ($62M). Company guidance adds up to $48-54M with a week left in the year.
 
 **Why the market may be right.**
 
-- Revenue beat the top of guidance in six of the last seven quarters.
-- Management says demand exceeds supply. About $15M of orders wait for Chinese optics.
-- The Army is ending its own 300 kW laser and moving to the joint programme. That could concentrate spending on two vendors.
-- Missile restocking could last longer than I assume. Ten extra points of yearly sensing growth would add about $4 to my base value.
-- Third-quarter product margin was well above what my cost model gives. If five points of that last, base value rises by about $2.
+- **The Pentagon wants speed.** nLIGHT's chief executive says officials have discussed fielding the joint laser (JLWS) in 2028. Only two vendors were chosen, and nLIGHT holds 74% of the ceiling. If orders come in 2028, the stock could jump long before cash flow shows it. It closed near $85 in May on less.
+- **The Army is ending its own 300 kW laser** and moving to the joint programme.
+- **Demand looks healthy.** Revenue beat the top of guidance in six of the last seven quarters. The finance chief calls backlog strong and expects growth to continue into early 2027. About $15M of orders wait for Chinese optics.
 
-These help, but none closes the gap alone. The bull case, where nearly all of them happen together, is worth $41. If you see a 5% chance of an outcome worth $150 today that none of my cases includes, it adds about $6.60 a share.
+So this is a stock to avoid owning, not one to bet against.
 
-![Growth needed to justify today's price at different final margins](charts/reverse.png){5.6}
+## If the future arrives: laser weapons become standard kit
 
-To earn 11% a year from here, revenue must grow about 22% a year for ten years and end at an 18% operating margin. That is $2.3B of revenue, about half of the entire laser weapon market that one forecaster expects in 2035. nLIGHT grew about 3.5% a year from 2021 to today.
+Suppose every ship, air base and brigade carries a laser against drones and cruise missiles, as they carry radar today. Armies then buy about $20B of laser weapons a year by 2036, near the high end of the forecasts I found. nLIGHT supplies 40% of the lasers inside them. That makes $3.3B of revenue at a 22% margin, about ten times today.
+
+| If it happens | |
+|---|---|
+| Share price in 2036 | $233 |
+| Times your money | 5.4x |
+| Return a year | 18% |
+| Growth needed | 26% a year for ten years |
+| Worth today | $82 |
+| Chance the current price needs | 37% |
+
+**I would give it about 7%.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from $19.73 to $24. At 20% it is $32. Bought near $14.80, the same dream would pay 16 times your money.
+
+**What would raise my odds by 2028:** a production order for nLIGHT's HADES laser, purchase money for JLWS in a budget request, or a foreign navy or army choosing nLIGHT by name.
+
+![Growth needed to justify today's price at different final margins](charts/reverse.png){5.0}
+
+**Without the dream,** today's price needs revenue to grow about 22% a year for ten years and an 18% operating margin. That means about $2.3B of revenue, some $2.1B of it from laser weapons. The lowest forecast puts that whole market near $5B in 2036. The widest ones imply about $23B. Such growth is not unheard of. About 18% of small US companies grew sales faster than 20% a year after inflation for ten years, but only about 5% of those a size larger. Doing it at this margin is rarer. nLIGHT's defence revenue has grown about 38% a year since 2023.
 
 ## The business
 
@@ -60,33 +76,33 @@ To earn 11% a year from here, revenue must grow about 22% a year for ten years a
 | Defence development | $97M | Pentagon-funded work, mostly cost plus a fixed fee | About 8% |
 | Commercial | $97M | Microfabrication and other industrial lasers. Cutting and welding has been closed | 47% in Q3, all products |
 
-**Read the 47% with care.** It is the third-quarter gross margin on all products, defence and commercial together. The company does not split them. The finance chief said some third-quarter benefits will not repeat, and fourth-quarter guidance is 40-46%.
+**Read the 47% with care.** It is one quarter's gross margin on all products together. The company does not split defence from commercial. The finance chief said some of it will not repeat. Guidance for the fourth quarter is 40-46%, and "north of 40%" is the level the company calls comfortable. I use 42% for 2027.
 
-**The mix is turning.** Defence product revenue fell from $34.1M to $26.7M in the third quarter as amplifier shipments for the HELSI-2 megawatt laser ended. Development revenue at 8% margin is taking its place. That is why I have gross margin at 30% in 2027, below 32% this year, while sales grow 15%.
+**The mix is turning toward development.** Defence product revenue fell from $34.1M to $26.7M in the third quarter as amplifiers for the HELSI-2 megawatt laser ended. Guidance implies a record of about $39M in the fourth. But JLWS starts as development work at about 8% margin, so I have total gross margin falling from 32% this year to 31% in 2027 while sales grow 18%.
 
-**Backlog did not grow in 2025.** Funded backlog was $162M at the end of 2025 against $167M a year before. The company has not updated it in 2026.
+**Backlog is the missing number.** Funded backlog was $162M at the end of 2025 against $167M a year before. There is no update since. Customer advances rose from $5.6M to $14.7M this year, which is a good sign.
 
-**The budget is not rising.** Four core laser lines total $391M in the 2027 request, down 14% from $456M enacted for 2026. Two rise (the Navy line and prototype development). The two larger cuts are in the lines that fund scaling and research. A separate $452M request for Golden Dome lasers is not enacted, and the stopgap to 19 March 2027 leaves it out.
+**The core budget is not rising.** Four laser lines total $391M in the 2027 request, down 14% from $456M enacted for 2026. Two rise and two fall. A separate $452M request for Golden Dome lasers is not enacted.
 
 **Advantages.** nLIGHT makes its own laser diodes, fiber and amplifiers in the US and has built the highest-power combined lasers for the Pentagon. It is a system lead on JLWS, not only a supplier.
 
-**Competition.** Lockheed holds the other JLWS contract. Attalon launched a coherent 70 kW-class laser in August. IPG won a study contract through Lockheed at the December counter-drone trials, where nLIGHT was absent. Those lasers were 3-20 kW, smaller than the 70 kW and up that nLIGHT leads with. EOS of Australia has a named 100 kW export order. nLIGHT has named none.
+**Competition.** Lockheed holds the other JLWS contract. Attalon launched a combined 70 kW-class laser in August, close to nLIGHT's own technique. IPG works with Lockheed on smaller lasers. Germany gave its naval laser to Rheinmetall and MBDA, so part of Europe is closed.
 
-**Management.** Scott Keeney has run the company since 2000 and chairs the board. Insiders sold about $78M of stock in twelve months. Keeney sold about $65M of it. I found no open-market purchases. Some sales covered tax or used options that expire in June 2027, which softens the signal. The plan behind most of the autumn sales was adopted two weeks after the $87 peak.
+**Management.** Scott Keeney has run the company since 2000 and chairs the board. Insiders sold about $78M of stock in twelve months, Keeney about $65M of it. I found no open-market purchases. Some sales covered tax or used options that expire in June 2027.
 
 ## Growth, margins and cash
 
-![Revenue by segment in the base case](charts/revenue.png){5.6}
+![Revenue by segment in the base case](charts/revenue.png){5.0}
 
 I build defence revenue programme by programme: value times probability times timing. The Programmes tab shows every line.
 
 | Base case, US$ millions | FY27 | FY28 | FY30 | FY31 | FY36 |
 |---|---|---|---|---|---|
 | Missile laser sensing | 47 | 57 | 75 | 83 | 108 |
-| Lasers for other integrators, allies, classified sensing | 89 | 102 | 125 | 135 | 176 |
-| New production orders (25% win rate) | 15 | 25 | 50 | 62 | 120 |
+| Lasers for other integrators, allies, classified sensing | 100 | 112 | 137 | 148 | 192 |
+| New production orders (20% share won) | 12 | 28 | 60 | 66 | 106 |
 | JLWS, funded and options (50% exercised) | 58 | 59 | 55 | 47 | 0 |
-| Production after the prototypes (35% chance) | 0 | 0 | 0 | 25 | 98 |
+| Production after the prototypes (35% chance) | 0 | 0 | 12 | 25 | 98 |
 | Other development (budget lines, Golden Dome) | 62 | 69 | 69 | 68 | 89 |
 | Commercial | 101 | 88 | 93 | 96 | 109 |
 
@@ -94,53 +110,52 @@ FY27 also has $1M of final HELSI-2 amplifiers. Commercial falls in FY28 because 
 
 | Base case, US$ | FY25 actual | FY26 | FY27 | FY28 | FY31 | FY36 |
 |---|---|---|---|---|---|---|
-| Revenue | $261M | $323M | $373M | $400M | $517M | $701M |
-| Gross margin | 30% | 32% | 30% | 31% | 37% | 40% |
-| Operating margin | -10% | -4% | 0% | 3% | 12% | 17% |
-| EBITDA before stock comp | $21M | $41M | $53M | $60M | $112M | $172M |
-| EBITDA after stock comp | -$12M | -$1.0M | $13M | $24M | $76M | $136M |
-| Free cash flow | $12M | $16M | $36M | $50M | $100M | $145M |
+| Revenue | $261M | $323M | $381M | $413M | $533M | $704M |
+| Gross margin | 30% | 32% | 31% | 32% | 37% | 40% |
+| Operating margin | -10% | -4% | 2% | 4% | 13% | 16% |
+| EBITDA before stock comp | $21M | $41M | $57M | $69M | $122M | $174M |
+| EBITDA after stock comp | -$12M | -$1.0M | $19M | $32M | $83M | $129M |
+| Free cash flow | $12M | $16M | $38M | $56M | $112M | $150M |
 
 FY25 and FY26 EBITDA here is after restructuring ($2.3M and $8.8M). The company's adjusted figure adds it back.
 
-- **Dilution.** I count 63.4M shares, not the 58.2M on the cover of the filing. The difference is stock awards. Two performance grants pay double if the stock stays far ahead of the Russell 2000, as it is now.
+- **Dilution.** I count 62.0M shares, not the 58.2M on the cover of the filing. The difference is stock awards, net of the $61M of cost still to be charged on them.
 - **Cash.** The February share sale raised $191M at $44.00, close to today's price. No case needs another raise.
 - **Last quarter's cash flow was weak.** Operations used $13M as inventory and unbilled work rose.
 
 ## Valuation and scenarios
 
-I weight a cash flow model equally with a year-five exit value. The two disagree, and you should see both.
-
 | Per share | Bear | Base | Bull |
 |---|---|---|---|
-| Cash flow model | $3.94 | $14.65 | $34 |
-| Year-five exit value, in today's money | $5.44 | $21 | $49 |
+| Cash flow model | $4.29 (not used) | $15.73 | $40 |
+| Year-five exit value, in today's money | $5.43 | $23 | $62 |
+| Sale of the company at end 2028, in today's money | $7.70 | | |
 
-The exit value is higher because it uses multiples investors pay today (16 times EBITDA before stock comp in the base case). The cash flow model charges for stock comp and asks 11% a year. In the bear case the operating business is worth less than nothing after stock pay, so value is roughly the cash.
+Base and bull use the first two rows equally. **They disagree, so read the base as a range of $15.73 to $23.** The exit value uses 16 times EBITDA before stock comp, close to what peers fetch today, for a business that then grows about 6% a year. The cash flow model charges for stock comp, asks 11% a year, and values the same business at only 7 times EBITDA in 2036. The first is generous, the second strict. In the bear case ten years of small losses would be worth less than the cash. A board would sell first, so I use a sale at one times revenue plus cash.
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
-| Bear (35%) | JLWS builds prototypes and stops. Rivals win the lower-power orders. Missile restocking peaks and microfabrication turns down | $228M | $21M |
-| Base (45%) | JLWS options are exercised about as far as the published budget allows. Sensing keeps growing. Some production follows, weighted by its odds | $517M | $112M |
-| Bull (20%) | A joint program of record in 2030, Golden Dome money, nearly half of new production orders, sensing revenue tripling by 2031 | $896M | $217M |
+| Bear (35%) | JLWS builds prototypes and stops. Rivals win the lower-power orders. Missile restocking peaks | $228M | $21M |
+| Base (50%) | Half the JLWS options are used. A 35% chance of follow-on production from 2030, two years after the target. Sensing keeps growing | $533M | $122M |
+| Bull (15%) | The Pentagon is on time. Systems are fielded in 2028, all options are used, follow-on buying starts in 2029, and nLIGHT wins 45% of other open orders | $1.2B | $276M |
 
-**Why these odds.** Bear at 35%: two US Army laser weapons in nLIGHT's power range, DE M-SHORAD and IFPC-HEL, both stopped at prototype. The one US laser weapon that did reach production is a 30 kW system from a rival. Bull at 20%: it needs a program of record, new appropriations and a sensing ramp together. I found no US laser weapon of 50 kW or more that has reached production.
+**Why these odds.** Of three recent US Army laser weapons, two stopped at prototype (DE M-SHORAD and IFPC-HEL) and one reached production, a 30 kW system from AeroVironment. That is one in three. About half of those would run on time, which gives about 17%. The bull also needs Golden Dome money, so I use 15%. At 20% for the bull the weighted value is about $21.
 
-![Free cash flow and net cash by scenario](charts/cash.png){5.6}
+![Free cash flow and net cash by scenario](charts/cash.png){5.2}
 
-**What moves the base value.** These are the inputs to argue about. The figures were measured on the 24 December build by rerunning the model (sensitivity.py). They do not refresh with the rest of this memo.
+**What moves the base value.** Measured on the 24 December build by rerunning the model (sensitivity.py). This table does not refresh with the rest of the memo.
 
 | Change | Base value moves by about |
 |---|---|
-| Win rate on new production orders doubled to 50% | +$4.60 |
-| Win rate zero | -$4.70 |
+| Consensus revenue through 2030 | +$5.70 |
+| Share won of new production orders doubled to 40%, or cut to zero | +$4.70 or -$4.80 |
 | Missile sensing grows 10 points a year faster | +$3.70 |
-| Product cost 5 points of sales lower in every year | +$2.30 |
-| Production after prototypes certain, not 35% | +$2.20 |
-| All $583M of unfunded JLWS options exercised | +$0.50 |
-| Discount rate 9%, not 11% | +$3.20 |
+| All JLWS options used and production certain | +$2.70 |
+| Product cost 5 points of sales lower every year | +$2.40 |
+| Year-five multiple of 20, or of 12 | +$2.20 or -$2.20 |
+| Follow-on production two years earlier | +$0.70 |
 
-**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $17 to $33 a share, with $23 in the middle (SumOfParts tab). So my buy price is below the low end. That is the 25% margin of safety plus my doubt that prototype work deserves a production multiple. At $17 to $23 the stock would be fairly priced against peers, not cheap.
+**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $18 to $34 a share, with $24 in the middle. My buy price is below the low end because it keeps a 25% margin of safety. Between the two the stock would be fairly priced, not cheap.
 
 ## Catalysts and entry
 
@@ -149,7 +164,7 @@ The exit value is higher because it uses multiples investors pay today (16 times
 - **19 March 2027:** the stopgap budget ends. Watch the Golden Dome laser line.
 - **First half of 2027:** the delayed $15M ships, or slips a third time.
 
-**Chart.** The stock is 51% below its May high and 22% below its 200-day average. It has bounced from $28.70 in November. I found no news behind the 42% rise from late November to 21 December. My buy price is far below any support on the chart.
+**Chart.** The stock is 51% below its May high and 22% below its 200-day average. It has bounced from $28.70 in November. I found no news behind the December rise. My buy price is far below any support on the chart.
 
 ## Main risks to owning it
 
@@ -159,9 +174,9 @@ The exit value is higher because it uses multiples investors pay today (16 times
 - **Mix.** Each ten points of sales moving from products to development costs almost four points of gross margin.
 - **Dilution and selling.** Stock pay is 13% of revenue, and insiders sell.
 
-**It is three years on and the stock is down 80%. What happened?** JLWS delivered its prototypes, and the services chose a cheaper mix of missiles and small lasers. JLWS revenue stopped at $127M in total. Missile orders went flat after restocking. Microfabrication had a normal downturn. Revenue fell to $246M in 2029 and EBITDA before stock pay to $12M. The stock traded near its cash plus one times sales. The market paid about that in April 2025, when the stock closed at $6.44.
+**It is three years on and the stock is down 80%. What happened?** JLWS delivered its prototypes, and the services bought small lasers from others. JLWS revenue stopped at $127M in total. Missile orders went flat after restocking. Microfabrication had a normal downturn. Revenue fell to $246M in 2029 and EBITDA before stock pay to $12M. The stock traded near its cash plus one times sales. It traded at about that multiple in April 2025, at $6.44.
 
-**What would make me change my mind (up).** A funded production contract above $100M with product-level margin. Or JLWS funding above $150M with production quantities named. Or funded backlog above $250M. With any one of these I would raise the bull odds and rerun the numbers.
+**What would make me change my mind (up).** A funded production contract above $100M with product-level margin. Or JLWS funding above $150M with production quantities named. Or funded backlog above $250M. Any one of these would move the bull to about 30% and the weighted value to about $26.
 
 **What I would sell on, if I owned it.** Year-end funded backlog below $150M. Product gross margin under 40% for two quarters. A 2028 budget request without Army money for JLWS. A third slip on optics.
 
@@ -171,7 +186,8 @@ The exit value is higher because it uses multiples investors pay today (16 times
 - **Defence margin.** Only a combined product margin is published. My split of fixed and variable cost is fitted to past quarters.
 - **Backlog since December 2025, JLWS timing and the cost of the Longmont expansion.** Not disclosed.
 - **Budget figures** come from an aggregator and trade press, because the Pentagon sites refused access. Call comments come from third-party transcripts.
-- **Market size estimates** vary by a factor of four. I use them only as a sanity check.
+- **Market size.** Forecasts for laser weapons in 2035 run from about $5B to about $18B. The frontier case needs the top of that range.
+- **The size of the Army's 30 kW order.** One outlet reports 26 systems over five years. Others say "dozens".
 - **Why the stock moved** in late March, early June, November and December.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_
