@@ -1,6 +1,6 @@
 # New ideas: shortlist of ten
 
-First looks, not verdicts. None has a full model yet. Prices are 23 December 2026 closes; sources are in each page. **Waiting for you to pick which get full models.**
+First looks, not verdicts. None has a full model yet. Prices are 23 December 2026 closes; sources are in each page. **Update, 24 December:** this first list leaned towards companies that already have revenue. You asked for frontier companies instead, so MDA and AeroVironment were parked, Caris and Beam are being modelled, and the wider search is in `frontier/`.
 
 | # | Company | Theme | First impression | Why look | Biggest unknown |
 |---|---|---|---|---|---|
@@ -14,8 +14,6 @@ First looks, not verdicts. None has a full model yet. Prices are 23 December 202
 | 8 | [BillionToOne (BLLN)](ideas/BLLN.md) | Genetic testing | Maybe | Third-quarter sales up 47%, profitable | Short seller's Medicaid fraud claim; founders hold about 63% of votes |
 | 9 | [Karman (KRMN)](ideas/KRMN.md) | Missile and rocket parts | Maybe | 30% EBITDA margin | 9x sales, heavy debt, growth without deals |
 | 10 | [Amprius (AMPX)](ideas/AMPX.md) | Drone batteries | Maybe | Sales doubling | 25% gross margin; Ukraine-linked demand is 29% of sales |
-
-**My pick if you want four:** MDA, AVAV, CAI and BEAM. MDA and Caris add the least overlap with what you already have. AVAV competes directly with nLIGHT, and Beam with CRISPR Therapeutics, so each would sharpen a model you already own.
 
 **Looked at and dropped:** [HawkEye 360](ideas/passed/HAWK.md) (10x sales, core US work shrinking), [Alamar Biosciences](ideas/passed/ALMR.md) (21x sales, losses, patent suit), [Elmet](ideas/passed/ELMT.md) (about 70% of recent growth was metal prices; $450M of preferred stock ranks ahead of you), [AEVEX](ideas/passed/AVEX.md) (Ukraine work ending).
 

@@ -16,8 +16,6 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'TWST': ('Twist Bioscience', 1581280, 's/TWST', 'USD', 'XBI'),
  'MP':   ('MP Materials', 1801368, 's/MP', 'USD', 'XME'),
  # second wave, picked by the owner from screen/shortlist.md
- 'MDA':  ('MDA Space', 1857047, 'a/TSX-MDA', 'CAD', 'ITA'),  # TSX line in C$; IFRS filer, no XBRL statements
- 'AVAV': ('AeroVironment', 1368622, 's/AVAV', 'USD', 'ITA'),
  'CAI':  ('Caris Life Sciences', 2019410, 's/CAI', 'USD', 'XBI'),
  'BEAM': ('Beam Therapeutics', 1745999, 's/BEAM', 'USD', 'XBI'),
 }
