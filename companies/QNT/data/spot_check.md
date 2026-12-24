@@ -20,4 +20,6 @@ Inputs read again after the model was built. US$ millions unless stated. "Compan
 
 **$89.6M is bookings, not backlog.** Bookings are orders signed in nine months. Firm backlog, the work signed and not yet delivered, is $149.4M. The model uses the backlog.
 
-**Not checked again:** the yearly schedule of future amortization. The page I opened did not show it. The figures in the model come from the dossier. The amounts are small.
+**Checked on the second pass (24 December), from the SEC XBRL file:** revenue, R&D, cash, operating cash flow, capex, plant and equipment and nine-month stock pay (484.699) all match again, this time against the December filing (accession 0001628280-26-077513). Firm backlog is tagged at $149,400,000 for 30 September 2026. Future amortization at the end of 2025 was 16.7, 15.7, 15.7, 15.1, 5.7 and then 43.0, which matches the model.
+
+**Peer multiples** were read again on the saved StockAnalysis pages: IonQ 13.61B enterprise value, 35.85x trailing sales, 17.44x forward price to sales (about 16.3x on enterprise value).

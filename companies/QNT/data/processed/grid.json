@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-24",
+ "tables": [
+  {
+   "title": "Base case costs, 10% share. Cash flow value per share (no exit multiple)",
+   "corner": "First full year customers pay",
+   "cols": [
+    "Market grows toward $35B",
+    "Market grows toward $70B",
+    "Market grows toward $115B",
+    "Market grows toward $170B"
+   ],
+   "rows": [
+    "2030",
+    "2032",
+    "2034",
+    "2036"
+   ],
+   "v": [
+    [
+     0.01,
+     6.97,
+     15.15,
+     24.56
+    ],
+    [
+     0.01,
+     2.29,
+     9.44,
+     16.85
+    ],
+    [
+     0.01,
+     0.01,
+     5.02,
+     11.23
+    ],
+    [
+     0.01,
+     0.01,
+     1.63,
+     6.85
+    ]
+   ]
+  },
+  {
+   "title": "Bull case costs, orders and margins, machines pay from 2030. Cash flow value per share",
+   "corner": "Quantinuum share of the error-corrected market",
+   "cols": [
+    "Market grows toward $35B",
+    "Market grows toward $70B",
+    "Market grows toward $115B",
+    "Market grows toward $170B"
+   ],
+   "rows": [
+    "5%",
+    "10%",
+    "14%",
+    "20%",
+    "30%"
+   ],
+   "v": [
+    [
+     0.01,
+     0.01,
+     0.01,
+     2.64
+    ],
+    [
+     0.01,
+     0.01,
+     12.76,
+     30.95
+    ],
+    [
+     0.01,
+     7.06,
+     27.99,
+     52.63
+    ],
+    [
+     0.01,
+     21.06,
+     50.41,
+     79.29
+    ],
+    [
+     9.41,
+     44.08,
+     80.58,
+     122.95
+    ]
+   ]
+  },
+  {
+   "title": "Bull case costs, orders and margins, 14% share. Cash flow value per share",
+   "corner": "First full year customers pay",
+   "cols": [
+    "Market grows toward $35B",
+    "Market grows toward $70B",
+    "Market grows toward $115B",
+    "Market grows toward $170B"
+   ],
+   "rows": [
+    "2030",
+    "2032",
+    "2034",
+    "2036"
+   ],
+   "v": [
+    [
+     0.01,
+     7.06,
+     27.99,
+     52.63
+    ],
+    [
+     0.01,
+     0.01,
+     15.89,
+     35.85
+    ],
+    [
+     0.01,
+     0.01,
+     7.36,
+     23.72
+    ],
+    [
+     0.01,
+     0.01,
+     1.1,
+     14.85
+    ]
+   ]
+  }
+ ],
+ "one": [
+  [
+   "Base case as published",
+   5.6,
+   2.29,
+   8.91
+  ],
+  [
+   "Machines pay two years sooner (2030)",
+   12.15,
+   6.97,
+   17.33
+  ],
+  [
+   "Machines pay two years later (2034)",
+   4.46,
+   0.01,
+   8.91
+  ],
+  [
+   "Market half as big",
+   4.46,
+   0.01,
+   8.91
+  ],
+  [
+   "Market 65% bigger",
+   9.17,
+   9.44,
+   8.91
+  ],
+  [
+   "Share 5% instead of 10%",
+   4.46,
+   0.01,
+   8.91
+  ],
+  [
+   "Share 20% instead of 10%",
+   10.89,
+   12.88,
+   8.91
+  ],
+  [
+   "Kept from each extra dollar after 2036: 5 points less",
+   4.57,
+   0.22,
+   8.91
+  ],
+  [
+   "Kept from each extra dollar after 2036: 5 points more",
+   6.0,
+   3.1,
+   8.91
+  ],
+  [
+   "Mature operating margin 30% instead of 22% (no effect: the margin stops near 21%)",
+   5.6,
+   2.29,
+   8.91
+  ],
+  [
+   "Fixed R&D 20% lower",
+   6.91,
+   4.33,
+   9.5
+  ],
+  [
+   "Fixed R&D 20% higher",
+   4.23,
+   0.1,
+   8.36
+  ],
+  [
+   "Twice as many Helios and Sol orders",
+   9.8,
+   4.62,
+   14.97
+  ],
+  [
+   "Discount rate 11%",
+   6.84,
+   4.37,
+   9.32
+  ],
+  [
+   "Discount rate 13%",
+   4.69,
+   0.86,
+   8.52
+  ],
+  [
+   "Year-5 multiple 9x sales",
+   3.53,
+   2.29,
+   4.78
+  ],
+  [
+   "Year-5 multiple 27x sales",
+   7.66,
+   2.29,
+   13.04
+  ]
+ ],
+ "centre": 2.28561502629223,
+ "wacc": {
+  "0.1": [
+   2.19,
+   8.6,
+   54.79
+  ],
+  "0.11": [
+   2.13,
+   6.84,
+   47.57
+  ],
+  "0.13": [
+   2.0,
+   4.69,
+   37.71
+  ]
+ }
+}
