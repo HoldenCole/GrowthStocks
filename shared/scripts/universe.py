@@ -25,6 +25,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'QNT':  ('Quantinuum', 2110105, 's/QNT', 'USD', 'SPY'),
  'INFQ': ('Infleqtion', 2007825, 's/INFQ', 'USD', 'SPY'),
  'STDN': ('Standard Nuclear', 2086716, 's/STDN', 'USD', 'ITA'),
+ 'PONY': ('Pony AI', 1969302, 's/PONY', 'USD', 'SPY'),
 }
 EXTRA_CIK = {'IRDM': 1418819}
 INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME'}
