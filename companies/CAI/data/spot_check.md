@@ -1,0 +1,23 @@
+# CAI spot check: ten key inputs against the filings
+
+Filings and the SEC's company facts file for CIK 2019410 were opened on 2026-12-24. US$ millions unless shown. "10-Q" is the report for 30 September 2026.
+
+| # | Input | In the model | In the source | Match | Source |
+|---|---|---|---|---|---|
+| 1 | Revenue, Q3 2026 | 275.358 | $275,358,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 2 | Operating income, Q3 2026 | 19.316 | $19,316,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 3 | Stock compensation, Q3 2026 | 18.498 | $18,498,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 4 | Payments for older tests, Q3 2026 | 17.2 | $17.2 million | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 5 | Cash, restricted cash and securities | 769.210 | $667,151,000 + $102,059,000 = $769,210,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 6 | Loan and finance leases in the books | 393.267 | $393,178,000 + $89,000 = $393,267,000. The amount owed is $400 million | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 7 | Supplies in stock | 138.372 | $138,372,000 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 8 | Common shares, 2 November 2026 | 286.784504 | 286,784,504 | Yes | [10-Q cover](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 9 | Options and stock units | 16.257198 at $11.33; 8.072913 | 16,257,198 at $11.33; 8,072,913 | Yes | [10-Q](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt) |
+| 10 | Federal tax losses, end of 2025 | 1,300 | $1.3 billion, mostly limited to 80% of income | Yes | [10-K tax note](https://www.sec.gov/Archives/edgar/data/2019410/000201941026000016/R74.htm) |
+
+**Weaker inputs, not checked against a filing.**
+
+- The $90 million of older payments in Q4 2025 is the company's rounded figure, from a call transcript.
+- The $5,250 blood test rate for 2027 is Medicare's preliminary figure, reported by a trade blog. I found no final list.
+- The tissue and blood split since the June quarter of 2026 uses my own estimate of the blood price.
+- The settlement ($15 million base, $60 million bear) and breach costs are placeholders.

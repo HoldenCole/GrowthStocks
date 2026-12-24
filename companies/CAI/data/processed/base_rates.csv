@@ -1,0 +1,7 @@
+# How often do companies this size keep growing? Source: SEC XBRL frames (data.sec.gov/api/xbrl/frames/us-gaap/<tag>/USD/CY<year>.json), pulled 2026-12-24
+# Tags: RevenueFromContractWithCustomerExcludingAssessedTax, Revenues, SalesRevenueNet, RevenueFromContractWithCustomerIncludingAssessedTax; highest value per filer and year. Missing at the end = acquired, delisted or changed tags.
+# all: sales 700-1,500m in 2010, 2012, 2014, 2015, followed ten years. fast: same size in 2012 and 2014 and 25%+ a year over the two years before, followed ten years.
+# Overlapping periods and some mergers are included, so growth by takeover counts as growth. Rough guide only.
+sample,companies,still_filing,ge_10pct,ge_12pct,ge_15pct,ge_16pct,ge_18pct,ge_20pct,ge_25pct,ge_27pct
+fast,119,57,17,15,9,9,6,4,1,0
+all,1967,1051,239,176,101,,60,42,17,
