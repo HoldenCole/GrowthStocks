@@ -1,0 +1,84 @@
+# Growth stock summary
+
+US prices are the close of 2026-12-23, Australian prices the close of 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+
+## Ranking
+
+| | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |
+|---|---|---|---|---|---|---|---|
+| 1 | [Caris Life Sciences (CAI)](companies/CAI/writeup.docx) | $17.18 | Watch | $11.45 to $15.36 | $8.59 to $11.45 | $9.49 to $12.65 | 6% |
+| 2 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.95 | Too dear | $21.11 to $28.15 | $16.54 to $21.11 |  | 1% |
+| 3 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.00 | Watch | $4.54 to $6.05 | $3.46 to $4.54 | $4.06 to $5.41 | 8% |
+| 4 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.23 | Watch | $16.28 to $21.70 | $12.27 to $16.28 | $10.34 to $13.79 | 5% |
+| 5 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
+| 6 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $124.91 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
+| 7 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.82 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
+| 8 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
+| 9 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.64 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -7% |
+| 10 | [MP Materials (MP)](companies/MP/writeup.docx) | $40.08 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
+| 11 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $20.46 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -2% |
+| 12 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.81 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -6% |
+| 13 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $39.97 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
+| 14 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
+| 15 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $62.59 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -18% |
+| 16 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $28.56 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
+| 17 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.11 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
+| 18 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $22.93 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
+| 19 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.11 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -6% |
+
+The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
+
+## Four separate marks
+
+5 is best. These are my judgments. The reasons are in `summary.xlsx`.
+
+| Company | Business quality | Growth runway | Balance sheet safety | Valuation |
+|---|---|---|---|---|
+| Caris Life Sciences | 4 | 4 | 4 | 2 |
+| nLIGHT | 3 | 4 | 5 | 1 |
+| LightPath Technologies | 2 | 4 | 4 | 2 |
+| Beam Therapeutics | 4 | 3 | 3 | 2 |
+| Electro Optic Systems | 3 | 4 | 2 | 1 |
+| Twist Bioscience | 3 | 4 | 5 | 1 |
+| Planet Labs PBC | 3 | 4 | 4 | 1 |
+| Intellia Therapeutics | 2 | 3 | 2 | 2 |
+| Fervo Energy | 2 | 5 | 3 | 1 |
+| MP Materials | 3 | 4 | 3 | 1 |
+| Firefly Aerospace | 2 | 4 | 3 | 1 |
+| Standard Nuclear | 2 | 4 | 4 | 1 |
+| CRISPR Therapeutics AG | 2 | 3 | 4 | 1 |
+| Silex Systems | 2 | 4 | 2 | 1 |
+| Quantinuum | 2 | 4 | 4 | 1 |
+| AST SpaceMobile | 2 | 5 | 2 | 1 |
+| Infleqtion | 1 | 4 | 5 | 1 |
+| Voyager Technologies | 2 | 4 | 2 | 1 |
+| Intuitive Machines | 2 | 3 | 2 | 1 |
+
+## Shared risks
+
+Stocks on the same line can fall for the same reason. Bold means the case depends on it.
+
+| If this happens | These are hit | Why |
+|---|---|---|
+| Washington cuts, delays or shuts down | **LUNR**, **FLY**, **VOYG**, **LASR**, **MP**, **INFQ**, **SLX**, **STDN**, PL, FRVO, QNT, LPTH | A long shutdown or a smaller NASA, Pentagon or Energy Department budget hits orders and federal loans at the same time. The government runs on a temporary funding law to 19 March 2027. |
+| Space stocks fall as a group | **LUNR**, **FLY**, **VOYG**, **ASTS**, **PL** | One failed launch or landing, or one bad share sale, marks the whole group down. Their weekly moves were 0.7 to 0.8 linked over the last year. Owning three of them is close to owning one. |
+| NASA's Moon cargo budget is one pot | **LUNR**, **FLY**, VOYG | All three bid for the same $10B contract, shared by eight firms. My three bull cases together need 123% of it, so they cannot all come true. My base cases need 66%. |
+| AST pays Firefly | **ASTS**, **FLY** | AST agreed to pay Firefly $400M in cash, 10M to 14M of its own shares, and $500M for engines and services. If AST runs short of money, both are hurt. |
+| Gene editing safety and the FDA | **NTLA**, **BEAM**, **CRSP** | All three edit genes in the liver. One serious liver event or one tougher FDA rule hits all three on the same day. Weekly moves were about 0.7 linked. |
+| Insurers and Medicare push back on price | **CAI**, **NTLA**, BEAM, CRSP | Caris depends on one very high test price. Intellia's signal turns on a net price near $2M per patient. |
+| New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. A weak market makes the same cash cost more shares. |
+| Investors stop paying for the future | **INFQ**, **LUNR**, **ASTS**, **LPTH**, **FLY**, **LASR**, **VOYG**, **FRVO**, **QNT**, TWST, PL, NTLA, MP, BEAM, CRSP, CAI, STDN | Measured, not judged. Bold: the stock moved more than 2.5 times as much as US small caps. Plain: more than 1.5 times. In a sell-off these fall together, whatever the story. The Australian pair cannot be measured this way. |
+| Small reactors arrive late | **STDN**, **SLX** | Standard Nuclear sells fuel to reactors that are not running yet. Silex needs buyers for enriched uranium in the 2030s. |
+| Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
+| Laser and anti-drone weapons stay prototypes | **LASR**, **EOS**, LPTH | Governments keep testing and do not order in volume. LightPath makes the camera lenses for part of the same demand. |
+| China sets the price or closes the tap | **MP**, LASR, LPTH | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. |
+| AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
+| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
+
+**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72, ASTS and LUNR 0.72. The average pair is 0.42.
+
+## Off the list
+
+- **Rocket Lab Corp (RKLB):** Too large at $42B, over the $25B limit.
+- **Illumina (ILMN):** It fits none of the frontier themes. No big idea: it is a mature company. Too large at $36B, over the $25B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
+- **BWX Technologies (BWXT):** It fits none of the frontier themes. No big idea: it is a mature company. Too slow: 13% a year even in my bull case, under the 15% floor.
