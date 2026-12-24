@@ -328,3 +328,29 @@ id,description,value,unit,period_or_asof,type(reported|guidance|consensus|infere
 327,Insider open-market purchases,0,trades,2026-03-16 to 2026-11-19,reported,"https://financialmodelingprep.com/ (raw/fmp_insider_trades.json, Form 4 links inside)",secondary
 328,"Insider sales, total shares",127273,shares,2026-03-16 to 2026-11-19,reported,"https://financialmodelingprep.com/ (raw/fmp_insider_trades.json, Form 4 links inside)",secondary; mostly after vest or option exercise
 329,"Insider sales, total value",6.51,USD m,2026-03-16 to 2026-11-19,inference,"https://financialmodelingprep.com/ (raw/fmp_insider_trades.json, Form 4 links inside)",sum of shares x price
+330,External R&D expense,76.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,10-K MD&A p.106; digits recovered from the PDF text layer
+331,Employee-related R&D expense,63.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,
+332,Facility expense in R&D,92.4,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,includes depreciation of 10.6
+333,Stock compensation in R&D,34.4,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,
+334,Sublicense and licence fees in R&D,16.4,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,includes 13.0 one-off licensor accrual
+335,R&D excluding stock comp and depreciation (segment note),239.9,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,F-31
+336,G&A excluding stock comp and depreciation (segment note),26.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,F-31
+337,Depreciation in R&D,10.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,
+338,Depreciation in G&A,8.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,
+339,Swiss mixed-company statutory tax rate,11.9,percent,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,F-28; XBRL tag agrees
+340,Income taxes paid,2.985,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,F-30
+341,Swiss tax loss carry-forward life,7,years,10-K,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526165183/2025_ars_for_2026_proxy.pdf,risk factors
+342,"CTX310 addressable high-risk sHTG patients, US",900000,patients,2026-08,reported,https://s3.us-east-1.amazonaws.com/crisprtx-assets.investeddigital.com/CRISPR-Therapeutics-Q3-2026-Corporate-Deck_2026-08-10-131618_zkkq.pdf,company estimate
+343,"CTX310 addressable refractory HeFH and non-FH, US, low end",150000,patients,2026-08,reported,https://s3.us-east-1.amazonaws.com/crisprtx-assets.investeddigital.com/CRISPR-Therapeutics-Q3-2026-Corporate-Deck_2026-08-10-131618_zkkq.pdf,company estimate; 150-220k
+344,"DOAC-ineligible atrial fibrillation, US",2000000,patients,2026-08,reported,https://s3.us-east-1.amazonaws.com/crisprtx-assets.investeddigital.com/CRISPR-Therapeutics-Q3-2026-Corporate-Deck_2026-08-10-131618_zkkq.pdf,company estimate
+345,"Secondary stroke prevention, US",800000,patients,2026-08,reported,https://s3.us-east-1.amazonaws.com/crisprtx-assets.investeddigital.com/CRISPR-Therapeutics-Q3-2026-Corporate-Deck_2026-08-10-131618_zkkq.pdf,company estimate
+346,"Zugo-cel projected cost of goods per patient, ceiling",10000,USD,2026-08,guidance,https://s3.us-east-1.amazonaws.com/crisprtx-assets.investeddigital.com/CRISPR-Therapeutics-Q3-2026-Corporate-Deck_2026-08-10-131618_zkkq.pdf,company projection
+347,Collaboration revenue,12.323,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/crsp-ex99_1.htm,
+348,Grant revenue,0.346,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/crsp-ex99_1.htm,
+349,NOT CRSP: Tryngolza US net sales,9,USD m,3Q26,reported,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT CRSP (competitor)
+350,"NOT CRSP: Tryngolza 2026 sales guidance, cut",50,USD m,FY2026,guidance,https://www.biospace.com/press-releases/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs,NOT CRSP (competitor); earlier 100-110 per press summary
+351,NOT CRSP: Breyanzi sales,526,USD m,3Q26,reported,https://www.zacks.com/stock/news/3018802/bmy-q3-earnings-tops-estimates-higher-charges-weigh-on-outlook,NOT CRSP (competitor); secondary
+352,"NOT CRSP: average Phase 3 cost per patient, US",53180,USD,2018 dollars,reported,https://aspe.hhs.gov/sites/default/files/documents/ba3c3c99877862bac0b1d04460ad01b1/drug-development.pdf,NOT CRSP (industry benchmark); from search summary
+353,"NOT CRSP: usual discount rate for in-process R&D, low",10,percent,n/a,reported,https://alacrita.com/wp-content/uploads/2018/09/Pharmaceutical-Asset-Valuation-When-to-Use-NPV-vs-rNPV.pdf,NOT CRSP (benchmark); range 10-13; from search summary
+354,NOT CRSP: large Factor XI Phase 3 trials found that met their goal,1,trials of 4,2026-12-24,inference,https://www.biopharmadive.com/news/bayer-asundexian-factor-XIa-stroke-prevention-trial/806268/,NOT CRSP; asundexian stroke won; asundexian atrial fibrillation stopped; milvexian heart attack stopped; milvexian stroke failed. From search summaries
+355,"NOT CRSP: abelacimab knee surgery trial, doses superior to enoxaparin",2,doses of 3,2021,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2021/08/24/19/48/ANT-005-TKA,NOT CRSP; from search summary

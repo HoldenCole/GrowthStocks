@@ -32,4 +32,5 @@ def extract(t, meta):
     out=dict(ticker=t,price=gv(meta['G']['price']),date=str(gv(meta['G']['valdate']))[:10],shares=gv(meta['named']['sh_fd']),mktcap=gv(meta['named']['mktcap']),ev=g('ReverseDCF',meta['P2']['ev']),ttm=g('ReverseDCF',meta['P2']['r0']),verdict=wb['Summary']['B4'].value,
         checks_pass=all(c[1] is True for c in chk),checks_n=len(chk),checks_failed=[c[0] for c in chk if c[1] is not True],V=v,rows=rows,hist=hist,reverse=mg,fyl=meta['fyl'],
         comps={wb['Comps'].cell(4,c).value:{'peer':wb['Comps'].cell(meta['compr']-1,c).value,'self':wb['Comps'].cell(meta['compr'],c).value} for c in range(7,11)})
+    if meta.get('fr'): out['frontier']={k:g('Frontier',f'B{r}') for k,r in meta['fr'].items()}
     p=ROOT/f'companies/{t}/data/processed'; (p/'results.json').write_text(json.dumps(out,indent=1,default=str)); (p/'meta.json').write_text(json.dumps(meta)); return out

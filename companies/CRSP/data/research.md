@@ -320,3 +320,16 @@ Market caps: FMP, 2026-12-24 (secondary). Cabaletta's cap is below its cash, so 
 | Infusions a year to break even at that cost | about 475 (inference: 810 / 1.71), against 64 in 2025 |
 
 Cost of goods per patient, patient drop-out rate and net price by country are MISSING.
+
+## Addendum by the modeler, 2026-12-24
+
+Found after the dossier was written. Rows 330 onward in facts.csv.
+
+- **R&D split, FY2025 (was MISSING).** The 10-K PDF text layer decodes with a fixed character shift. External $76.6m, employees $63.8m, facilities $92.4m (including $10.6m depreciation), stock compensation $34.4m, licence fees $16.4m (including the $13.0m licensor accrual), other $1.2m. The company does not split external cost by programme.
+- **Overhead.** Without stock compensation and depreciation, FY2025 R&D was $239.9m and G&A $26.6m (segment note, F-31).
+- **Tax.** Swiss mixed-company rate 11.9%. Swiss losses last seven years.
+- **Markets the company claims (August 2026 deck).** sHTG high risk 0.9m US; DOAC-ineligible atrial fibrillation about 2m US; secondary stroke prevention about 0.8m US.
+- **Tryngolza has started slowly.** US net sales were $9m in 3Q26 and Ionis cut 2026 guidance to about $50m, citing a slower sHTG ramp.
+- **CTX611.** A second search on 2026-12-24 found no Phase 2 result.
+- Aggregator pages claim consensus peak Casgevy sales of $10.2bn. No named source, copied across unrelated sites. Not used.
+- **Factor XI record.** Of four large Phase 3 trials found, one met its goal (asundexian, stroke). Asundexian in atrial fibrillation and milvexian after heart attack were stopped, and milvexian in stroke failed. In knee surgery, abelacimab, milvexian and an antisense drug matched or beat enoxaparin in Phase 2. From search summaries. https://www.biopharmadive.com/news/bayer-asundexian-factor-XIa-stroke-prevention-trial/806268/ ; https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2021/08/24/19/48/ANT-005-TKA

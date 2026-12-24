@@ -26,7 +26,7 @@ def fm(v,f,cur):
 def fill(t,text):
     r=json.loads((ROOT/f'companies/{t}/data/processed/results.json').read_text()); T=json.loads((ROOT/f'companies/{t}/data/processed/technicals.json').read_text()); cur=U[t][3]
     ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
-        price=r['price'],buy=r['V']['buy'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
+        FR=lambda k:r['frontier'][k],price=r['price'],buy=r['V']['buy'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
     def sub(z):
         e,f=z[1].rsplit(':',1); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
     return re.sub(r'\{\{(.+?)\}\}',sub,text)

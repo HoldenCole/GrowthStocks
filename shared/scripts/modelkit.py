@@ -59,7 +59,7 @@ class Model:
         m.nn = {0: m.stub, 1: m.ppy, 2: m.ppy}
         m.sheets = {}; m.I = {}; m.G = {}; m.S = {}; m.QI = {}; m.H = {}; m.R = {}; m.named = {}; m.checks = []
         for n in ['Summary', 'Inputs', 'Shares', 'Hist_A', 'Hist_Q', 'Bear', 'Base', 'Bull', 'IS', 'BS', 'CF', 'Valuation', 'Sensitivity', 'ReverseDCF',
-                  'Comps', *cfg.get('extra_tabs', {}), 'Metrics', 'Guidance', 'Checks', 'Sources']:
+                  *(['Frontier'] if cfg.get('frontier') else []), 'Comps', *cfg.get('extra_tabs', {}), 'Metrics', 'Guidance', 'Checks', 'Sources']:
             ws = m.wb.create_sheet(n); m.sheets[n] = ws; ws.sheet_view.showGridLines = False
 
     # ---------- cell helpers
@@ -631,7 +631,7 @@ class Model:
         ws.column_dimensions['A'].width = 48; ws.freeze_panes = 'B5'
         m.sens = {'r': r}
         # Reverse DCF
-        ws = m.title('ReverseDCF', 'Reverse DCF: what must happen for today\'s price to be fair?', 'Independent of my forecast. Revenue grows at one constant rate for 10 years, then growth fades to the terminal rate over the next 10. Operating margin moves in a straight line from today to the target, and growth needs capital. The table solves for the growth rate that gives today\'s enterprise value.')
+        ws = m.title('ReverseDCF', 'Reverse DCF: what must happen for today\'s price to be fair?', 'Independent of my forecast. Revenue grows at one constant rate for 10 years, then growth (capped at 20% from year 11) fades to the terminal rate over the next 10. Operating margin moves in a straight line from today to the target, and growth needs capital. The table solves for the growth rate that gives today\'s enterprise value.')
         g = c['reverse']; P = {}; r = 3
         fwd = m.G
         items = [('ev', 'Enterprise value at current price', f"={N(m,'mktcap')}-({m.val('Base','cash0')}+{m.val('Base','dealc')}+{m.val('Base','debt0')}+{m.val('Base','oth')})+SUMPRODUCT(({m.G['price']}<={m.named['cv_k']})*{m.named['cv_p']})", 'm0', 'Diluted market value less net cash (after deals)'),
@@ -680,6 +680,25 @@ class Model:
             r += 1; m.put(ws, r, 1, lab); m.put(ws, r, 3, f"=IFERROR(({L(j)}{md}*{C}{m.compr}+{m.named['mktcap']}-C{m.compr})/{m.named['sh_fd']},\"n/m\")", 'px')
         m.put(ws, r+1, 1, 'Cross-check only. Peer multiples say what others pay, not what the business is worth.', italic=True)
         for j, w in enumerate((40, 9, 16, 14, 16, 14, 11, 14, 12, 14, 60)): ws.column_dimensions[L(1+j)].width = w
+
+    def frontier(m):
+        """What the shares are worth if the big idea fully works. Outside the weighted value on purpose: it shows the odds the price implies."""
+        c = m.c; f = c['frontier']; V = m.V; ws = m.title('Frontier', 'If the future arrives: ' + f['title'], f['story']); m.fr = F_ = {}; r = 3
+        m.head(ws, r, ['Item', 'Value', 'Why / source']); W = f"Valuation!E{V['val']}"; pr = m.G['price']
+        def line(k, lab, v, fmt, why='', bold=False):
+            nonlocal r; r += 1; F_[k] = r; m.put(ws, r, 1, lab, bold=bold); m.put(ws, r, 2, v, fmt, BLUE if not (isinstance(v, str) and v.startswith('=')) else None, bold=bold); m.put(ws, r, 3, why, wrap=True)
+        line('yr', 'Years until it happens', f.get('years', 10), 'n2', f.get('years_why', 'Ten years from the price date'))
+        line('rev', 'Revenue in that year', f['rev'], 'm0', f['rev_why']); line('mg', 'Operating margin after stock comp', f['margin'], 'p', f['margin_why'])
+        line('mu', 'Enterprise value / operating profit', f['mult'], 'x', f['mult_why']); line('nc', 'Net cash in that year', f.get('net_cash', 0), 'm0', f.get('net_cash_why', 'Set to zero: cash raised is spent on growth'))
+        line('sh', 'Diluted shares in that year (m)', f['shares'], 'm', f['shares_why'])
+        b = lambda k: f'B{F_[k]}'
+        line('px', 'Share price in that year', f"=({b('rev')}*{b('mg')}*{b('mu')}+{b('nc')})/{b('sh')}", 'px', bold=True); line('ret', 'Return a year from today', f"=({b('px')}/{pr})^(1/{b('yr')})-1", 'p'); line('x', 'Times your money', f"={b('px')}/{pr}", 'x')
+        line('gr', 'Revenue growth a year this needs', f"=({b('rev')}/ReverseDCF!{m.P2['r0']})^(1/{b('yr')})-1", 'p'); line('pv', 'Worth today at the base discount rate', f"={b('px')}/(1+Base!$D${m.sr['wacc']})^{b('yr')}", 'px', bold=True)
+        line('w', 'My weighted value (bear, base, bull)', '='+W, 'px'); line('odds', 'Chance of this outcome the price needs', f"=IF({W}>={pr},0,IF({b('pv')}<={pr},1,({pr}-{W})/({b('pv')}-{W})))", 'p', 'The rest of the odds are spread over my three cases as weighted. 100% means that even this outcome does not justify the price', bold=True)
+        r += 1; m.head(ws, r+1, ['If you give it this chance', 'Value per share', 'Against today\'s price']); r += 1
+        for q in (.05, .1, .2, .3): r += 1; m.put(ws, r, 1, q, 'p', BLUE); m.put(ws, r, 2, f"=A{r}*{b('pv')}+(1-A{r})*{W}", 'px'); m.put(ws, r, 3, f"=B{r}/{pr}-1", 'p'); F_[f'v{int(q*100)}'] = r
+        for t in f.get('notes', []): r += 1; m.put(ws, r+1, 1, t)
+        ws.column_dimensions['A'].width = 48; ws.column_dimensions['B'].width = 16; ws.column_dimensions['C'].width = 110
 
     def guidance(m):
         c = m.c; ws = m.title('Guidance', 'My forecast vs company guidance vs analyst consensus', 'Model column is the base case.'); m.head(ws, 4, ['Metric', 'Period', 'Guidance low', 'Guidance high', 'Consensus', 'Model (base)', 'Model vs guidance midpoint', 'Model vs consensus', 'Why different', 'Source'])
@@ -735,8 +754,10 @@ class Model:
         m.standard_series(); m.inputs(); m.history(); m.shares(); m.rows = m.core_rows()
         for i, n in enumerate(CASES): m.scenario(i, n)
         for n, f in m.c.get('extra_tabs', {}).items(): f(m, m.sheets[n])
-        m.statements(); m.valuation(); m.guidance(); m.finish(); m.wb.save(path)
-        meta = {'V': m.V, 'V2': m.V2, 'P2': m.P2, 'R': m.R, 'A': m.A, 'col': {f'{a}{b}': L(c) for (a, b), c in m.col.items()}, 'fyl': m.fyl, 'fq': [m.ql(d) for d in m.fq], 'aq': [m.ql(d) for d in m.aq], 'sr': m.sr, 'G': m.G, 'named': m.named, 'compr': m.compr}
+        m.statements(); m.valuation()
+        if m.c.get('frontier'): m.frontier()
+        m.guidance(); m.finish(); m.wb.save(path)
+        meta = {'V': m.V, 'V2': m.V2, 'P2': m.P2, 'R': m.R, 'A': m.A, 'col': {f'{a}{b}': L(c) for (a, b), c in m.col.items()}, 'fyl': m.fyl, 'fq': [m.ql(d) for d in m.fq], 'aq': [m.ql(d) for d in m.aq], 'sr': m.sr, 'G': m.G, 'named': m.named, 'compr': m.compr, 'fr': getattr(m, 'fr', None)}
         return meta
 
 

@@ -37,9 +37,22 @@ The market values the company at about $42.3B once every share is counted, not t
 - Management has built Electron from nothing to a flight every eight working days. Few teams have done that.
 - My model gives little value to ideas not yet announced, such as phone services on Iridium spectrum. Rocket Lab has a habit of adding businesses.
 
-- My three cases leave out the outcome buyers hope for: a second SpaceX. If you give a 5% chance to a company worth $150 a share in today's money (about $110B), the weighted value rises to about $21. That is a fair point against me, and still far below the price.
+My three cases leave out the outcome most buyers are hoping for, so here it is on its own.
 
-Even so, the bull case, where nearly everything works, is worth $40 today. For the current price to be fair, you would need a one-in-ten chance of an outcome worth about $442 a share in today's money. That is a company of roughly $325.6B. It is possible. I would not pay for it in advance.
+## If the future arrives: a second SpaceX
+
+Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket Lab runs its own satellite network on Iridium's spectrum. By 2036 it is as large as SpaceX is today: $32.0B of revenue at a 25% margin.
+
+| If it happens | |
+|---|---|
+| Share price in 2036 | $267 |
+| Times your money | 4.7x |
+| Return a year | 17% |
+| Growth needed | 33% a year for ten years |
+| Worth today | $98 |
+| Chance the current price needs | 51% |
+
+**This is the real bet.** At today's price you need roughly a 51% chance of a second SpaceX, not a small one. I would give it about 5%, which lifts the weighted value from $14.70 to $18.88. Even at 10% it is $23. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near $11.02 would pay 24 times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
@@ -87,7 +100,7 @@ FY26 includes about $160M of one-off deal costs (my estimate) and only 15 days o
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model (with ten more years of fading growth) equally with a year-five exit value. The exit multiple in the base case is 15.0x EBITDA: 8x for Iridium, in line with other satellite operators, and 22x for the rest. In the bear case the cash flow model says the shares are worth nothing. I use a break-up value instead, since buyers would want Iridium and the satellite business. Stock compensation counts as a real cost. The discount rate is 10.5%, about 5.5 points over the 10-year Treasury.
+I weight a ten-year cash flow model (with ten more years of fading growth) equally with a year-five exit value. The exit multiple in the base case is 15.0x EBITDA: 8x for Iridium, in line with other satellite operators, and 22x for the rest. In the bear case the cash flow model says the shares are worth nothing. I use a break-up value instead, since buyers would want Iridium and the satellite business. The multiples apply before stock compensation; on the basis used for peers the base case is about 18x, which is generous. The cash flow model counts stock compensation as a real cost. The discount rate is 10.5%, about 5.5 points over the 10-year Treasury.
 
 | | What happens | Neutron flights 2031 | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|---|

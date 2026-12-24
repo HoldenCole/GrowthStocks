@@ -83,3 +83,20 @@ Confidence (low / medium / high) describes how much of the value rests on hard e
 - State the gap with consensus on profit, not only on revenue. Pre-mortem numbers must come from the bear sheet.
 - Compare the buy price with a simple sum of the parts and explain any conflict.
 - If buyers are paying for a tail outcome that no case includes, say what a 5% chance of it would add.
+
+## The owner's aim, and the Frontier section (added 24 December)
+The owner wants high-growth frontier companies that could help build a "sci-fi" future over 5 to 10 years or more, not long-established contractors. Judge each name on that, without loosening the honesty rules: a great future and a good price are separate questions.
+- Every model except the comparison points (ILMN, BWXT) gets a `frontier` entry in the config. The engine builds a `Frontier` tab. Keys: `title`, `story`, `rev`, `rev_why`, `margin`, `margin_why`, `mult` (EV / operating profit), `mult_why`, `shares`, `shares_why`, optional `years` (default 10), `net_cash`, `notes`. See RKLB.
+- It describes the big idea fully working, bigger than the bull case. Anchor revenue to something real and sourced (a market size times a share, a drug class, a company that already did it), and count the shares it takes to get there.
+- It stays outside the weighted value. It shows the odds the price needs. Memo tokens: `FR('px')`, `FR('x')`, `FR('ret')`, `FR('gr')`, `FR('pv')`, `FR('odds')`, `FR('v5')`, `FR('v10')`, `FR('v20')`.
+- Memo: a section "If the future arrives: ..." before "The business", with the small table RKLB uses, your own odds with a reason, and what evidence in the next two to three years would raise them.
+
+## More lessons (LPTH, TWST and PL reviews)
+- Peer EV/EBITDA from StockAnalysis is AFTER stock comp. The engine's exit multiple is applied to EBITDA BEFORE stock comp. Convert: set the multiple so that it equals the peer-based one after stock comp, or say plainly how generous it is.
+- The reverse DCF caps growth at 20% from year 11 on. Say "about", and name more than one base rate for the growth needed.
+- Do not count unvested awards in the share count and their unrecognised cost again in stock comp without saying so.
+- State the average of the scenario returns as well as the return on the weighted price.
+- Rows in the charts: any driver whose key starts with `rev_` is plotted as a segment. Look at the revenue chart.
+- `std.py` can count cash twice when a company tags only cash including restricted cash (ILMN), counts current restricted cash twice, and omits software capex (PL). Check cash against the filing.
+- An in-the-money convert must not be counted both as debt and as shares in the year-5 price.
+- At least one case should assume management delivers on time, or the memo must say none does.
