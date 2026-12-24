@@ -148,7 +148,7 @@ Source: [FDA review, pp.8-14](https://www.accessdata.fda.gov/cdrh_docs/reviews/D
 Sources: [registry](https://clinicaltrials.gov/study/NCT07147296), [3 Dec 2026 release](https://stockanalysis.com/news/pr/302395-onward-medical-expands-empower-bp-global-pivotal-study-into-europe/), [H1 2026 release](https://www.afm.nl/en/sector/registers/meldingenregisters/openbaarmaking-voorwetenschap/details?id=C2609-00539), [Q3 2026 call](https://stockanalysis.com/quote/ebr/ONWD/transcripts/783115-q3-2026-tu/)
 - Evidence so far is 14 people in open-label studies, eight with ONWARD's own parts. Blood pressure rose only while the device was on. No serious device-related events were reported. [Nature Medicine 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12443590/)
 - ONWARD's own HemON-NL study of the implant stopped early in November 2026, at 9 people. The stated reason was "slow recruitment rate and the collection of sufficient data to support the initiation of the pivotal clinical trial". [registry](https://clinicaltrials.gov/study/NCT05941819)
-- On its H1 2025 call the company described a 4-point symptom target, and follow-up ending in mid-2027 if the trial stopped at 60. The registry now shows a 6-point drop and December 2027. [H1 2025 call](https://stockanalysis.com/quote/ebr/ONWD/transcripts/356374-h1-2025/), [registry](https://clinicaltrials.gov/study/NCT07147296)
+- On its H1 2025 call the company described a 4-point symptom target, and follow-up ending in mid-2027 if the trial stopped at 60. The registry shows a 6-point drop, on a score with another name, and December 2027. See the last section. [H1 2025 call](https://stockanalysis.com/quote/ebr/ONWD/transcripts/356374-h1-2025/), [registry](https://clinicaltrials.gov/study/NCT07147296)
 
 ## C. Guidance, consensus and record
 
@@ -401,3 +401,25 @@ From `screen/frontier/uk_west_south.md`:
 | Units +120% | Right year on year. Flat on the quarter before |
 | Loan names no warrants, conversion price missing | Confirmed |
 | Inspire as the model for sales | That is the best case. The closest markets by patient, Ekso and Lifeward, stayed under $26M |
+
+## Added after the skeptic review, 24 December 2026
+
+**Deals for implant makers.** The full table, with what was checked, is on the Deals tab of model.xlsx.
+
+| Company | Finding | Source |
+|---|---|---|
+| Endotronix | Edwards counted $798.8M in all, net of cash. FDA approval came two months earlier. Edwards had paid $60M for an option | [Edwards 10-K 2024](https://www.sec.gov/Archives/edgar/data/1099800/000109980025000005/ew-20241231.htm) |
+| CardioMEMS | St. Jude paid $344M to holders for the last 81%, plus $18M for old arrangements | [10-Q June 2014](https://www.sec.gov/Archives/edgar/data/203077/000020307714000010/stj-201462810qq2.htm) |
+| Spinal Modulation | St. Jude paid $173M for the last 81% and booked $155M for later payments | [10-K 2015](https://www.sec.gov/Archives/edgar/data/203077/000020307716000013/stj20150102201610-k.htm) |
+| ImThera | LivaNova paid $78.3M for 86% and booked $112.7M for later payments. US approval came on 18 March 2026 | [10-K 2018](https://www.sec.gov/Archives/edgar/data/1639691/000163969119000035/livn-20181231x10xk.htm), [FDA](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250013) |
+| Nalu | $600M for 100%, on more than $60M of 2025 sales | [Boston Scientific release](https://news.bostonscientific.com/2025-10-17-Boston-Scientific-Announces-Agreement-to-Acquire-Nalu-Medical,-Inc) |
+| Bioness | $48.9M in cash and $43.0M booked for later | [Bioventus 10-Q](https://www.sec.gov/Archives/edgar/data/1665988/000162828021016502/bvs-20210703.htm) |
+| Relievant | About $850M up front, from the press. The release would not open, so this is not confirmed | not opened |
+| Respicardia | Bought by ZOLL in April 2021, price not disclosed. I did not check its approval date (October 2017) at source | [release](https://www.businesswire.com/news/home/20210412005202/en/ZOLL-Medical-Corporation-Acquires-Respicardia-Inc) |
+
+**Medicare and the implant.** The 2026 outpatient payment for placing a spinal pulse generator (code 63685, APC 5465) is $31,526.06, of which $25,551.87 is for the device. [CMS addenda](https://www.cms.gov/files/zip/2026-nfrm-opps-addenda.zip). CVRx had an extra payment of up to $35,000 for its device from January 2021 to the end of 2023, then moved to a $45,000 class. [CVRx 10-K 2023](https://www.sec.gov/Archives/edgar/data/1235912/000155837024000932/cvrx-20231231x10k.htm). ONWARD has had FDA Breakthrough status for blood pressure since June 2021. [Release](https://www.dutchnews.nl/businesswire/onward-receives-fda-breakthrough-device-designation-for-arc-im-for-blood-pressure-and-trunk-control-in-spinal-cord-injury).
+
+**Trial goals.** The registry (NCT07147296) lists three main measures. Two test whether it works: the share of people with a drop of 6 points or more in the hypotension part of the "BPI-SCI" questionnaire at three months, and the share with a rise of 10 mmHg or more in seated systolic pressure, device on against off. The third is the rate of serious device effects to month 6, with no pass mark. The H1 2025 call names a score called "ADS-SCI" and 4 points, in a transcript that may have misheard it. The registry's page of past versions refused my request. So I do not say that the bar rose.
+
+**A second base rate.** 17 of 54 key studies (31.5%) behind De Novo devices cleared from 2011 to 2019 missed at least one main effectiveness goal. [Johnston and others](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218229).
+
