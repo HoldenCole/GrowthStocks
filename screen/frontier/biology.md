@@ -9,7 +9,7 @@ In-body gene editing, AI-designed drugs, cell reprogramming, organ replacement a
 | NTLA | [$9.52][pxntla], $1.40bn | [385][stntla] | [358][stntla] | 1.7 | [+21%][stntla] | [53][stntla] | One dose cut swelling attacks [87% vs placebo][haelo], Phase 3. Company release, randomized trial. A patient in a second trial [died][hold] in 2025 | FDA decision [10 Mar 2027][nq3] | Regeneron ([25%][n10k] of heart drug), OrbiMed loan |
 | BEAM | [$26.23][pxbeam], $2.84bn | [943](../ideas/BEAM.md) | [398][stbeam] | 2.6 | [+11%][stbeam] | [147][stbeam] | Two drugs with human proof. See [BEAM page](../ideas/BEAM.md) | US sickle cell filing, see page | See page |
 | CRSP | [$39.97][pxcrsp], $3.88bn b | [1,500][stcrsp] | [377][stcrsp] | 6.0 | [+10%][stcrsp] | [25][stcrsp] | Only approved CRISPR drug, sold by Vertex: [$99m in 3Q26][vrtx]. See [memo](../../companies/CRSP/memo.md) | See memo | Vertex |
-| DTIL | [$8.00][pxdtil], $0.38bn | [197 c][stdtil] | [52][stdtil] | 4.3 | [+142%][stdtil] | [45][stdtil] | Hepatitis B virus DNA cut [about 10 and 35 times][dhbv] in two liver biopsies, Nov 2026. Company, open label | Phase 2 starts 1Q27, [data 2H27][dhbv] | TG Therapeutics |
+| DTIL | [$8.00][pxdtil], $0.38bn | [197 c][stdtil] | [52][stdtil] | 4.3 | [+142%][stdtil] | [45][stdtil] | RNA made from hepatitis B virus DNA down [about 10 and 35 times][dhbv] in two liver biopsies (DNA itself not counted), Nov 2026. Company, open label | Phase 2 starts 1Q27, [data 2H27][dhbv] | TG Therapeutics |
 | PRME | [$4.12][pxprme], $0.93bn | [99 c][stprme] | [159][stprme] | 1.3 | [+29%][stprme] | [7][stprme] | Blood cells fixed outside the body. [First in-body patient][pq3] dosed Oct 2026, no results | Wilson and lung data [2027][pq3] | Bristol Myers |
 | SCTX | [$12.42][pxsctx], $0.24bn b | [169][stsctx] | [38][stsctx] | 4.6 | [IPO year][stsctx] | [15][stsctx] | Epigenetic silencing. [Monkeys only][sq3]: cholesterol down over 50% for two years | First human data [1H27][sq3] | Sanofi, Lilly |
 | KRRO | [$11.53][pxkrro], $0.16bn b | [83][stkrro] | [64][stkrro] | 2.0 | [+51%][stkrro] | [1][stkrro] | RNA editing. [Healthy volunteers][kq3] only | Interim data [2H27][kq3] | Shareholders |
@@ -39,7 +39,7 @@ b = basic shares only. c = adds money raised after September ([DTIL][d8k], [PRME
 1. **NTLA.** The first in-body edit to win a [placebo-controlled Phase 3][haelo].
 2. **BEAM.** Two late-stage drugs. Already being modelled.
 3. **CRSP.** The only approved product, but our memo says avoid at this price.
-4. **DTIL.** The first [biopsy evidence][ajmc] of a viral reservoir being cut in people. Tiny numbers.
+4. **DTIL.** The first [biopsy evidence][ajmc] of a viral reservoir going quiet in people. Tiny numbers.
 5. **WVE, then PRME, KRRO, SCTX and EDIT.** The last four have no patient results yet for their lead in-body drugs.
 
 **AI-designed drugs.** IAM and RXRX have the most patient data, but both trials are open label. GENB has the largest trials and no answer until about [December 2028][gct]. AI finds candidates faster. We found no proof yet that it raises the success rate.

@@ -1,0 +1,194 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Nasdaq Copenhagen close",231.5,DKK,2026-12-23,reported,https://stockanalysis.com/quote/cph/ZEAL/history/,secondary; shared/data/raw/px_ZEAL.json
+px_52w_high,"52-week high, intraday",497.3,DKK,2025-12-29,reported,https://stockanalysis.com/quote/cph/ZEAL/history/,secondary
+px_52w_low,"52-week low, intraday",209.3,DKK,2026-11-23,reported,https://stockanalysis.com/quote/cph/ZEAL/history/,secondary
+px_ath,"Highest price in five-year file, intraday",972,DKK,2024-07-10,reported,https://stockanalysis.com/quote/cph/ZEAL/history/,secondary
+turnover_20d,"Average daily value traded, 20 days",88.0,DKKm,2026-12-23,inference,https://stockanalysis.com/quote/cph/ZEAL/history/,"close x volume, Copenhagen only"
+turnover_60d,"Average daily value traded, 60 days",94.9,DKKm,2026-12-23,inference,https://stockanalysis.com/quote/cph/ZEAL/history/,close x volume
+volume_20d,"Average daily shares traded, 20 days",375889,shares,2026-12-23,reported,https://stockanalysis.com/quote/cph/ZEAL/statistics/,secondary; matches the price file
+shares_issued,"Shares issued, one vote each",71611949,shares,2026-12-18,reported,https://www.inderes.dk/en/releases/total-number-of-shares-and-voting-rights-in-zealand-pharma-as-of-december-18-2026,
+treasury_sep26,Treasury shares,4772905,shares,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+treasury_oct_buy,Shares bought 1 to 5 October,258500,shares,2026-10-05,reported,https://www.inderes.dk/en/releases/zealand-pharma-completion-of-share-buy-back-program-and-related-transactions-week-40-and-41-2026,
+treasury_notice,Treasury shares in the closing buy-back notice,5279342,shares,2026-10-05,reported,https://www.inderes.dk/en/releases/zealand-pharma-completion-of-share-buy-back-program-and-related-transactions-week-40-and-41-2026,"247,937 more than the report figure plus October purchases; see accounts_checks.csv"
+shares_net,"Shares outstanding, net of treasury",66580544,shares,2026-12-18,inference,https://via.ritzau.dk/files/90446/15284007/607847/en,"71,611,949 less 4,772,905 less 258,500; 66,332,607 on the notice figure"
+dilution_9m26,Potential shares counted in diluted EPS,618070,shares,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+market_cap,Market value on net shares,15413,DKKm,2026-12-23,inference,https://stockanalysis.com/quote/cph/ZEAL/history/,"66,580,544 x 231.50"
+cash,Cash and equivalents,3293,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+securities,Marketable securities,10216,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,"8,817 Danish bonds and 1,399 corporate bonds"
+cash_position,Cash position,13509,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+borrowings,Borrowings (EIB loan),316,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+eib_warrant_liability,EIB warrant liability,40,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+leases,Lease liabilities,168,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,134 long + 34 short
+net_cash,"Cash position less borrowings, EIB warrants and leases",12985,DKKm,2026-09-30,inference,https://via.ritzau.dk/files/90446/15284007/607847/en,
+q4_net_receipt_usd,Net cash due from Roche in Q4 2026,400,USDm,Q4 2026,guidance,https://stockanalysis.com/quote/cph/ZEAL/transcripts/673414-q3-2026,575 milestone less 175 owed for CT-388
+q4_net_receipt_dkk,Net cash due from Roche in Q4 2026,2600,DKKm,Q4 2026,guidance,https://stockanalysis.com/quote/cph/ZEAL/transcripts/673414-q3-2026,"approximate, company conversion"
+owed_roche_booked,"Owed to Roche for CT-388, in other payables",1125,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+ct388_fee_total,Total Zealand pays Roche for CT-388 rights,350,USDm,2026-2027,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,taken off milestones
+ct388_fee_left_after_q4,CT-388 fee left after Q4 2026,175,USDm,2027,inference,https://via.ritzau.dk/files/90446/15284007/607847/en,350 less 125 less 50
+anniversary_2027,Second anniversary payment from Roche,125,USDm,2027-05,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,depends only on time
+equity,Shareholders equity,17236,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+total_assets,Total assets,19438,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+revenue_fy2021,Revenue,108.546,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+rd_fy2021,R&D expense,-581.511,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+sm_fy2021,Sales and marketing expense,-62.6,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ga_fy2021,General and administrative expense,-235.609,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ebit_fy2021,Operating result,-784.317,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+net_fy2021,Net result,-1018.149,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ocf_fy2021,Cash flow from operations,-1211.971,DKKm,FY2021,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+revenue_fy2022,Revenue,103.986,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+rd_fy2022,R&D expense,-614.044,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+sm_fy2022,Sales and marketing expense,-32.298,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+ga_fy2022,General and administrative expense,-237.21,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+ebit_fy2022,Operating result,-837.153,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+net_fy2022,Net result,-1202.135,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+ocf_fy2022,Cash flow from operations,-942.311,DKKm,FY2022,reported,https://ml-eu.globenewswire.com/Resource/Download/5f40dc3b-94bc-4a13-a5ca-d9bc808db23f,full statements in accounts.csv
+revenue_fy2023,Revenue,342.788,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+rd_fy2023,R&D expense,-684.902,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+sm_fy2023,Sales and marketing expense,-30.627,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+ga_fy2023,General and administrative expense,-185.302,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+ebit_fy2023,Operating result,-572.238,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+net_fy2023,Net result,-703.739,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+ocf_fy2023,Cash flow from operations,-425.668,DKKm,FY2023,reported,https://ml-eu.globenewswire.com/Resource/Download/9cbe9bd9-78c2-43fe-bcec-4753d897ca54,full statements in accounts.csv
+revenue_fy2024,Revenue,62.691,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+rd_fy2024,R&D expense,-919.866,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+sm_fy2024,Sales and marketing expense,-88.115,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ga_fy2024,General and administrative expense,-315.907,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ebit_fy2024,Operating result,-1272.207,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+net_fy2024,Net result,-1078.828,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ocf_fy2024,Cash flow from operations,-930.816,DKKm,FY2024,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+revenue_fy2025,Revenue,9214.86,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+rd_fy2025,R&D expense,-1604.57,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+sm_fy2025,Sales and marketing expense,-139.122,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ga_fy2025,General and administrative expense,-356.829,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ebit_fy2025,Operating result,6959.436,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+net_fy2025,Net result,6455.008,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+ocf_fy2025,Cash flow from operations,6531.933,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,full statements in accounts.csv
+revenue_9m26,Revenue,4529,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+rev_roche_9m26,Revenue from Roche,4526,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+rd_9m26,R&D expense,-1557,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+sm_9m26,Sales and marketing expense,-78,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+ga_9m26,General and administrative expense,-258,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+opex_9m26,Operating expense before other items,-1893,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+ooi_9m26,Other operating income (rusfertide sale),631,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+ebit_9m26,Operating result,3267,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+net_9m26,Net result,3469,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+tax_9m26,Tax expense,-141,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+ocf_9m26,Cash flow from operations,-439,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+buyback_9m26,Purchases of own shares,-1195,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+interest_9m26,Interest income,217,DKKm,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+opex_q326,Operating expense before other items,-689,DKKm,Q3 2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+revenue_q326,Revenue,4,DKKm,Q3 2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+milestone_ph3a,Phase 3 start milestone from Roche,575,USDm,2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,"DKK 3,671m, booked in Q2 2026"
+eps_dil_9m26,Diluted EPS,49.31,DKK,9M2026,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+g_opex_2026_lo,"2026 operating expense guidance, low",2700,DKKm,FY2026,guidance,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,"was 2,700 to 3,300 until 12 November"
+g_opex_2026_hi,"2026 operating expense guidance, high",3000,DKKm,FY2026,guidance,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,
+g_rev_2026,2026 collaboration revenue guidance,4500,DKKm,FY2026,guidance,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,
+opex_q426_lo,"Implied Q4 2026 operating expense, low",807,DKKm,Q4 2026,inference,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,"2,700 less 1,893"
+opex_q426_hi,"Implied Q4 2026 operating expense, high",1107,DKKm,Q4 2026,inference,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,
+unrec_tax_asset,Tax asset not on the balance sheet,125,DKKm,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,514 at YE2025; full-year estimate
+tax_rate_dk,Danish company tax rate,22,%,2026,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+tax_paid_2025,Tax paid in cash,567.369,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+sbc_2025,Share-based pay,115.9,DKKm,FY2025,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+headcount,Full-time employees,605,people,2026-09-30,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,
+commit_dev,Contracted development spending,1050.6,DKKm,2025-12-31,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,602.1 falls in 2026
+eib_drawn,EIB loan Tranche A,50,EURm,"drawn 2024-03-11, due March 2030",reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+eib_undrawn,EIB Tranches B and C,40,EURm,undrawn,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,needs milestones
+warrants,Employee warrants outstanding,790250,warrants,2025-12-31,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,average strike 239.1; range 90.7 to 598
+psu,Performance share units,216068,units,2025-12-31,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+rsu,Restricted share units,351979,units,2025-12-31,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+buyback26_n,Shares bought in 2026 programme,4408500,shares,2026-05-07 to 2026-10-05,reported,https://www.inderes.dk/en/releases/zealand-pharma-completion-of-share-buy-back-program-and-related-transactions-week-40-and-41-2026,
+buyback26_avg,Average price paid,294.88,DKK,2026,reported,https://www.inderes.dk/en/releases/zealand-pharma-completion-of-share-buy-back-program-and-related-transactions-week-40-and-41-2026,
+buyback26_dkk,Spent on 2026 programme,1300,DKKm,2026,reported,https://www.inderes.dk/en/releases/zealand-pharma-completion-of-share-buy-back-program-and-related-transactions-week-40-and-41-2026,
+vanherk,Van Herk Investments stake,10.0,%,2025-03-24,reported,https://www.inderes.dk/en/releases/zealand-pharma-major-shareholder-announcement-van-herk-investments-bv,"7,106,191 shares; still listed in February 2026"
+capital,Capital Group voting rights,4.79,%,2026-06-26,reported,https://www.inderes.dk/en/releases/zealand-pharma-major-shareholder-announcement-the-capital-group-companies-inc-1,6.20% before; now below 5%
+short,Disclosed net short positions,3.67,%,2026-12-24,reported,https://www.inderes.dk/en/short-selling,secondary
+roche_upfront,Upfront received,1400,USDm,2025-06,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+roche_anniv,Anniversary payments,250,USDm,2026 and 2027,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,125 received in Q2 2026
+roche_dev,"Development milestones, maximum",1225,USDm,deal,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+roche_ph3b,"Phase 3b start milestone, not yet earned",575,USDm,open,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+roche_ph3b_year,"Phase 3b milestone year, as expected in December 2025",2027,year,2025-12-11,guidance,https://stockanalysis.com/quote/cph/ZEAL/transcripts/356296-cmd-2025,before the March 2026 result; not repeated in the 2026 calls read
+roche_sales,"Sales milestones, maximum",2400,USDm,deal,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+profit_share,"Share of profit and loss, US and Europe",50,%,deal,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,includes the CT-388 combination
+roy_row_hi,Top royalty rate outside US and Europe,19,%,deal,guidance,https://stockanalysis.com/quote/cph/ZEAL/transcripts/326722-collaboration,CFO words on the call: double-digit to 19%
+z1_w28_1mg,"ZUPREME-1 weight loss, week 28, 1 mg",7.9,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_1mg,"ZUPREME-1 weight loss, week 42, 1 mg",8.7,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_w28_2p5mg,"ZUPREME-1 weight loss, week 28, 2.5 mg",7.9,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_2p5mg,"ZUPREME-1 weight loss, week 42, 2.5 mg",9.2,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_w28_5mg,"ZUPREME-1 weight loss, week 28, 5 mg",9.8,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_5mg,"ZUPREME-1 weight loss, week 42, 5 mg",10.7,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_w28_7mg,"ZUPREME-1 weight loss, week 28, 7 mg",9.3,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_7mg,"ZUPREME-1 weight loss, week 42, 7 mg",10.5,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_w28_9mg,"ZUPREME-1 weight loss, week 28, 9 mg",9.4,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_9mg,"ZUPREME-1 weight loss, week 42, 9 mg",10.2,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_w28_pbo,"ZUPREME-1 weight loss, week 28, placebo",1.7,%,week 28,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; treatment-regimen measure
+z1_w42_pbo,"ZUPREME-1 weight loss, week 42, placebo",1.7,%,week 42,reported,https://www.healio.com/news/endocrinology/20260930/novel-amylin-drug-confers-10-weight-loss-with-adverse-events-comparable-to-placebo,secondary; efficacy measure
+z1_nausea,"ZUPREME-1 nausea, drug",19.6,%,42 weeks,reported,https://www.healio.com/news/endocrinology/20260714/petrelintide-a-novel-amylin-analog-induces-10-weight-loss-very-well-tolerated,secondary; placebo 6.2
+z1_vomit,"ZUPREME-1 vomiting, drug",3.0,%,42 weeks,reported,https://www.healio.com/news/endocrinology/20260714/petrelintide-a-novel-amylin-analog-induces-10-weight-loss-very-well-tolerated,secondary; placebo 6.2
+z1_dc_gi,"ZUPREME-1 stopped for stomach effects, drug",1.5,%,42 weeks,reported,https://www.healio.com/news/endocrinology/20260714/petrelintide-a-novel-amylin-analog-induces-10-weight-loss-very-well-tolerated,secondary; placebo 0
+z1_dc_ae,"ZUPREME-1 stopped for any side effect, drug",4.5,%,42 weeks,reported,https://www.healio.com/news/endocrinology/20260714/petrelintide-a-novel-amylin-analog-induces-10-weight-loss-very-well-tolerated,secondary; placebo 4.9
+z2_loss_hi,"ZUPREME-2 weight loss, best dose",9.2,%,week 28,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-positive-phase-2-zupreme-2-topline-results-for-amylin-analog-petrelintide-in-people-with-overweight-or-obesity-and-type-2-diabetes,placebo 2.0; people with type 2 diabetes
+z2_loss_lo,"ZUPREME-2 weight loss, lowest result",7.4,%,week 28,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-positive-phase-2-zupreme-2-topline-results-for-amylin-analog-petrelintide-in-people-with-overweight-or-obesity-and-type-2-diabetes,
+z3_n,ZUPREME-3 planned size,3900,people,2026-09-30 start,guidance,https://clinicaltrials.gov/study/NCT07843498,
+z3_pcd,ZUPREME-3 primary completion,2028-12-21,date,registry estimate,guidance,https://clinicaltrials.gov/study/NCT07843498,week 64 measure
+z4_n,ZUPREME-4 planned size,600,people,2026-10-09 start,guidance,https://clinicaltrials.gov/study/NCT07843485,
+z4_pcd,ZUPREME-4 primary completion,2028-10-20,date,registry estimate,guidance,https://clinicaltrials.gov/study/NCT07843485,
+z5_n,ZUPREME-5 planned size,2500,people,2026-09-30 start,guidance,https://clinicaltrials.gov/study/NCT07843472,
+z5_pcd,ZUPREME-5 primary completion,2030-07-28,date,registry estimate,guidance,https://clinicaltrials.gov/study/NCT07843472,
+zyn_n,ZYNERGY planned size,486,people,2026-11-24 start,guidance,https://clinicaltrials.gov/study/NCT07589686,
+zyn_pcd,ZYNERGY primary completion,2028-03-06,date,registry estimate,guidance,https://clinicaltrials.gov/study/NCT07589686,week 40
+s1_loss,"Survodutide SYNCHRONIZE-1 weight loss, best dose",16.6,%,week 76,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-boehringer-ingelheims-novel-glucagonglp-1-dual-agonist-survodutide-achieved-significant-weight-loss-of-166percent-delivering-meaningful-metabolic-improvement-in-people-with-obesity-or-overweight-in-phase-3-trial,placebo 3.2
+s1_dc_gi,SYNCHRONIZE-1 stopped for stomach effects,19,%,week 76,reported,https://pharmaphorum.com/news/ada-safety-data-offset-efficacy-survodutide,secondary; placebo 2.9
+s1_loss_tr,"SYNCHRONIZE-1 weight loss counting everyone, best dose",13,%,week 76,reported,https://www.acc.org/latest-in-cardiology/journal-scans/2026/06/15/17/15/synchronize-1,secondary; treatment-regimen; placebo 5
+z1_w42_tr,"ZUPREME-1 weight loss counting everyone, best dose",10.2,%,week 42,reported,https://www.medicaldaily.com/petrelintide-lancet-phase-2-results-amylin-weight-loss-479345,secondary; placebo 1.4
+research_5y,Planned research spending over five years,5000,DKKm,2026-2030,guidance,https://stockanalysis.com/quote/cph/ZEAL/transcripts/356296-cmd-2025,"under 1,000 in the last five years; research activities, not trials, as I read it"
+s2_loss,"SYNCHRONIZE-2 weight loss, best dose",13.1,%,week 76,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-boehringer-ingelheims-survodutide-achieves-up-to-131percent-weight-loss-in-new-phase-iii-trial-alongside-significant-improvements-in-glycemic-control-in-people-with-obesity-and-type-2-diabetes,placebo 3.1
+s2_dc_gi,SYNCHRONIZE-2 stopped for stomach effects,18,%,week 76,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-boehringer-ingelheims-survodutide-achieves-up-to-131percent-weight-loss-in-new-phase-iii-trial-alongside-significant-improvements-in-glycemic-control-in-people-with-obesity-and-type-2-diabetes,placebo 1.2
+cvot_hr,SYNCHRONIZE-CVOT 5-point heart risk ratio,0.89,ratio,2026-11-09,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-boehringer-ingelheims-survodutide-is-the-first-glucagonglp-1-dual-agonist-to-demonstrate-a-favorable-cardiovascular-safety-profile-in-global-phase-3-synchronize-cvot-trial-with-significant-cardiometabolic-benefits,"95% range 0.67 to 1.18: safety shown, benefit not"
+cvot_loss,SYNCHRONIZE-CVOT weight loss,13.7,%,week 72,reported,https://www.inderes.dk/en/releases/zealand-pharma-announces-boehringer-ingelheims-survodutide-is-the-first-glucagonglp-1-dual-agonist-to-demonstrate-a-favorable-cardiovascular-safety-profile-in-global-phase-3-synchronize-cvot-trial-with-significant-cardiometabolic-benefits,placebo 2.0
+surv_ms,Survodutide milestones still possible,315,EURm,2026,reported,https://ml-eu.globenewswire.com/Resource/Download/cbda8a09-f51d-49b0-af6e-babb194db850,
+surv_filing,Boehringer obesity filings,2027,year,2026-11-12,guidance,https://www.inderes.dk/en/releases/zealand-pharma-announces-financial-results-for-the-first-nine-months-of-2026,annual report had said as early as 2026
+liverage_n,LIVERAGE planned size,1800,people,interim 2027,guidance,https://clinicaltrials.gov/study/NCT06632444,
+glepa_eu,Zeydovio EU approval,2026-11-12,date,2026-11-12,reported,https://www.ema.europa.eu/en/medicines/human/EPAR/zeydovio,
+ease5_pcd,EASE-5 primary completion (US filing trial),2028-10-23,date,registry estimate,guidance,https://clinicaltrials.gov/study/NCT07197944,90 people
+gattex_fy25,Gattex and Revestive sales,145.7,JPYbn,year to 2026-03,reported,https://assets-dam.takeda.com/image/upload/v1780626052/Global/Investor/Financial-Results/FY2025/Q4_0605/qr2025_q4_qfr_en_20260605.pdf,NOT ZEAL; US 106.9; down 0.4%
+chi_pdufa,Dasiglucagon US decision,2027-06-30,date,end of Q2 2027,guidance,https://www.inderes.dk/en/releases/zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism,
+cagri_loss,"Cagrilintide alone, weight loss",11.8,%,week 68,reported,https://www.pharmacytimes.com/view/cagrilintide-demonstrates-promising-results-as-monotherapy-for-obesity-management,NOT ZEAL; placebo 2.3; secondary
+glem_loss,Glemway (CagriSema) weight loss,22.7,%,week 68,reported,https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management/,NOT ZEAL; placebo 2.3; secondary
+glem_price,"Glemway cash price, all doses after the first fill",299,USD/month,2027-01,reported,https://www.ajmc.com/view/fda-approves-glemway-first-glp-1-amylin-combination-for-obesity,NOT ZEAL; starter fill 149; secondary
+elora_loss,"Eloralintide 9 mg weight loss, Phase 2",20.1,%,week 48,reported,https://www.drugtopics.com/view/eloralintide-reduces-weight-by-9-5-to-20-1-for-patients-with-obesity,NOT ZEAL; placebo 0.4; secondary
+elora_pcd,Eloralintide ENLIGHTEN-1 primary completion,2028-03,date,registry,reported,https://clinicaltrials.gov/study/NCT07321886,"NOT ZEAL; 2,250 people; about nine months before ZUPREME-3"
+tirz_loss,"Tirzepatide 15 mg weight loss, head to head",25.5,%,week 84,reported,https://www.healio.com/news/endocrinology/20260223/zepbound-bests-cagrisema-for-weight-loss-among-adults-with-obesity,NOT ZEAL; CagriSema 23.0; secondary
+reta_loss,Retatrutide 12 mg weight loss,28.3,%,week 80,reported,https://www.pharmacytimes.com/view/lilly-prepares-for-retatrutide-fda-filing-following-additional-phase-3-data-in-diabetes-cvd,NOT ZEAL; secondary
+zep_q3,Zepbound sales,5.4,USDbn,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT ZEAL; up 49%
+lly_price,"Lilly realised price change, world",-15,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,"NOT ZEAL; US -7, elsewhere -29"
+novo_obesity,Novo obesity sales,70210,DKKm,9M2026,reported,https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm,NOT ZEAL; read through a page reader
+mkt_2025,World obesity and diabetes GLP-1 type sales,79,USDbn,2025,reported,https://www.morganstanley.com/insights/articles/glp1-weight-loss-market-may-double-190-billion-2035,NOT ZEAL; includes diabetes
+mkt_ms_2035,Morgan Stanley market forecast,190,USDbn,2035,consensus,https://www.morganstanley.com/insights/articles/glp1-weight-loss-market-may-double-190-billion-2035,NOT ZEAL; one bank; range 170 to 240; includes diabetes
+mkt_gs_2030,Goldman Sachs obesity drug forecast,95,USDbn,2030,consensus,https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected,NOT ZEAL; one bank; cut from 130; 2025
+price_erosion_gs,Goldman yearly price erosion assumption,7,%/year,2025 to 2035,consensus,https://www.goldmansachs.com/insights/articles/the-anti-obesity-drug-market-may-prove-smaller-than-expected,NOT ZEAL; was about 2
+peak_kbc,"Petrelintide peak sales, KBC",7,USDbn,2026-03-06,consensus,https://www.swissinfo.ch/eng/zealand-plunge-pulls-roche-lower-after-obesity-shot-disappoints/91049650,one broker; cut from 22
+peak_zkb,"Petrelintide peak sales, ZKB",1,CHFbn,2026-03-06,consensus,https://www.cash.ch/news/roche-bons-nach-enttauschenden-petrelintide-daten-unter-druck-915726,one broker
+pos_jef,Jefferies odds for survodutide,40,%,2026-06,consensus,https://blockonomi.com/zealand-pharma-zeal-stock-tumbles-5-following-jefferies-downgrade-to-hold/,cut from 60; secondary
+pt_avg,Average price target,364.83,DKK,2026-12-24,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,"16 analysts, S&P data"
+pt_median,Median price target,340,DKK,2026-12-24,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,16 analysts
+pt_lo,Lowest price target,250,DKK,2026-12-24,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,
+pt_hi,Highest price target,550,DKK,2026-12-24,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,
+c_rev_26,Consensus revenue,4550,DKKm,FY2026,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,13 analysts
+c_ebit_26,Consensus operating income,2130,DKKm,FY2026,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,
+c_net_26,Consensus net income,2340,DKKm,FY2026,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,
+c_eps_26,Consensus EPS,31.44,DKK,FY2026,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,13 analysts
+c_rev_27,Consensus revenue,4170,DKKm,FY2027,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,count hidden behind paywall; only fits if a Phase 3b milestone is assumed
+c_eps_27,Consensus EPS,8.33,DKK,FY2027,consensus,https://stockanalysis.com/quote/cph/ZEAL/forecast/,count hidden
+pos_endo,"Phase 3 to approval, endocrine drugs",57.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ZEAL; 66.2% x 86.3%
+pos_metab,"Phase 3 to approval, metabolic drugs",55.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ZEAL; 63.6% x 87.5%
+patent_1,"US11382956B2 amylin analogues, listed expiry",2037-10-31,date,2026-12-24,reported,https://patents.google.com/patent/US11382956B2/en,that it covers petrelintide is my inference
+patent_2,"US12083164B2 amylin analogues, listed expiry",2037-12-29,date,2026-12-24,reported,https://patents.google.com/patent/US11382956B2/en,same
+deal_metsera,"Pfizer buys Metsera, cash a share",65.6,USD,2025-11,reported,https://paulweiss.com/insights/client-news/metsera-completes-sale-to-pfizer-in-deal-worth-up-to-10-billion,NOT ZEAL; plus up to 20.65; about 10bn in all
+deal_rhythm,"AstraZeneca to buy Rhythm, equity value",10.1,USDbn,2026-12-15,reported,https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm,NOT ZEAL; 128 a share plus up to 14; 48% premium; not closed
+deal_carmot,"Roche buys Carmot, upfront",2.7,USDbn,2023-12-04,reported,https://www.roche.com/media/releases/med-cor-2023-12-04,NOT ZEAL; plus up to 0.4
+deal_89bio,"Roche buys 89bio, equity value at closing",2.4,USDbn,2025-09-18,reported,https://www.roche.com/media/releases/med-cor-2025-09-18,NOT ZEAL; up to 3.5
+deal_akero,"Novo buys Akero, cash",4.7,USDbn,2025-12-09,reported,https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467,NOT ZEAL; 54 a share plus 6
+deal_gubra,"AbbVie licenses Gubra amylin drug, upfront",350,USDm,2025-03,reported,https://medcitynews.com/2025/03/abbvie-obesity-weight-loss-amylin-calcitonin-dacra-gubra-abbv/,"NOT ZEAL; up to 1,875 more plus royalties; secondary"
+dc_cost,People stopping obesity shots within a year because of money,47.6,%,2022-2023 starters,reported,https://consultqd.clevelandclinic.org/cost-side-effects-top-reasons-for-quitting-glp-1s-for-obesity,NOT ZEAL; 288 records
+dc_side,"Same study, because of side effects",14.6,%,2022-2023 starters,reported,https://consultqd.clevelandclinic.org/cost-side-effects-top-reasons-for-quitting-glp-1s-for-obesity,NOT ZEAL; 288 records
+rusf,Rusfertide rights sold to Royalty Pharma,100,USDm,2026-08-12,reported,https://via.ritzau.dk/files/90446/15284007/607847/en,"50 received, 50 at first anniversary"

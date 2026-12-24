@@ -1,0 +1,358 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07548632",
+   "orgStudyIdInfo": {
+    "id": "LC-3301"
+   },
+   "organization": {
+    "fullName": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Clinical Study Evaluating Licaminlimab for Dry Eye Disease",
+   "officialTitle": "A Phase 2b/3, Double-masked, Randomized, Vehicle-controlled, Multicenter Study Evaluating Licaminlimab in Dry Eye Disease Patients With a Specific TNFR1 Genotype",
+   "acronym": "PREDICT-1"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-12",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2026-04-16",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2026-10-27",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2026-11-11",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2026-04-16",
+   "studyFirstSubmitQcDate": "2026-04-16",
+   "studyFirstPostDateStruct": {
+    "date": "2026-04-23",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-12-10",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-11",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Oculis",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The primary objective of this study is to evaluate the efficacy and safety of the topical ophthalmic administration of licaminlimab as compared to vehicle in participants with Dry Eye Disease and a specific genotype."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Dry Eye Disease (DED)"
+   ],
+   "keywords": [
+    "licaminlimab",
+    "OCS-02",
+    "PREDICT-1",
+    "genotype based development",
+    "Eye drops"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2",
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "maskingDescription": "Sponsor",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 176,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "licaminlimab",
+     "type": "EXPERIMENTAL",
+     "description": "60 mg/mL licaminlimab ophthalmic solution",
+     "interventionNames": [
+      "Other: Artificial Tear Run-in",
+      "Drug: licaminlimab"
+     ]
+    },
+    {
+     "label": "Vehicle",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Vehicle of licaminlimab ophthalmic solution",
+     "interventionNames": [
+      "Other: Artificial Tear Run-in",
+      "Other: Vehicle of licaminlimab"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "OTHER",
+     "name": "Artificial Tear Run-in",
+     "description": "Artificial tear eye drop run-in three times daily (TID) for approximately 14 days.",
+     "armGroupLabels": [
+      "Vehicle",
+      "licaminlimab"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "licaminlimab",
+     "description": "Licaminlimab eye drops three times daily (TID) for 29 days.",
+     "armGroupLabels": [
+      "licaminlimab"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Vehicle of licaminlimab",
+     "description": "Inert ophthalmic solution vehicle of licaminlimab, three times daily (TID) for 29 days.",
+     "armGroupLabels": [
+      "Vehicle"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change from baseline in global ocular discomfort severity score at Day 29 in participants with DED and specific TNFR1 genotype",
+     "timeFrame": "From Day 1 to Day 29"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change from baseline in global ocular discomfort severity score at Day 29 in all participants with DED (independent of genotype).",
+     "timeFrame": "Day 1 to Day 29"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Physician diagnosis of Dry Eye Disease in the past 6 months\n* Use of over-the-counter tears\n* Must agree to genotype testing\n\nKey Exclusion Criteria:\n\n\\- Have a history or presence of any disorder or condition that may, in the opinion of the Investigator, likely interfere with the interpretation of the study results or participant safety.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "East West Eye Institute",
+     "city": "Aliso Viejo",
+     "state": "California",
+     "zip": "92656",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.56504,
+      "lon": -117.72712
+     }
+    },
+    {
+     "facility": "Orange County Ophthalmology",
+     "city": "Garden Grove",
+     "state": "California",
+     "zip": "92843",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.77391,
+      "lon": -117.94145
+     }
+    },
+    {
+     "facility": "Global Research Management",
+     "city": "Glendale",
+     "state": "California",
+     "zip": "91204",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14251,
+      "lon": -118.25508
+     }
+    },
+    {
+     "facility": "LoBue Laser and Eye Medical Center",
+     "city": "Murrieta",
+     "state": "California",
+     "zip": "92562",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.55391,
+      "lon": -117.21392
+     }
+    },
+    {
+     "facility": "Eye Research Foundation",
+     "city": "Newport Beach",
+     "state": "California",
+     "zip": "92664",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.61891,
+      "lon": -117.92895
+     }
+    },
+    {
+     "facility": "North Bay Eye Associates, Inc.",
+     "city": "Petaluma",
+     "state": "California",
+     "zip": "94954",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.23242,
+      "lon": -122.63665
+     }
+    },
+    {
+     "facility": "Vision Institute",
+     "city": "Colorado Springs",
+     "state": "Colorado",
+     "zip": "80907",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.83388,
+      "lon": -104.82136
+     }
+    },
+    {
+     "facility": "Segal Drug Trials, Inc.",
+     "city": "Delray Beach",
+     "state": "Florida",
+     "zip": "33484",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.46146,
+      "lon": -80.07282
+     }
+    },
+    {
+     "facility": "Oculus Research, Inc.",
+     "city": "Garner",
+     "state": "North Carolina",
+     "zip": "27529",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.71126,
+      "lon": -78.61417
+     }
+    },
+    {
+     "facility": "CORE, Inc",
+     "city": "Shelby",
+     "state": "North Carolina",
+     "zip": "28150",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.29235,
+      "lon": -81.53565
+     }
+    },
+    {
+     "facility": "Scott & Christie and Associates",
+     "city": "Cranberry Township",
+     "state": "Pennsylvania",
+     "zip": "16066",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.68496,
+      "lon": -80.10714
+     }
+    },
+    {
+     "facility": "Erie Retina Research",
+     "city": "Erie",
+     "state": "Pennsylvania",
+     "zip": "16507",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.12922,
+      "lon": -80.08506
+     }
+    },
+    {
+     "facility": "Total Eye Care, PA",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38119",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "Piedmont Eye Center, Inc.",
+     "city": "Lynchburg",
+     "state": "Virginia",
+     "zip": "24502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.41375,
+      "lon": -79.14225
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "UNDECIDED"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D015352",
+     "term": "Dry Eye Syndromes"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D007766",
+     "term": "Lacrimal Apparatus Diseases"
+    },
+    {
+     "id": "D005128",
+     "term": "Eye Diseases"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

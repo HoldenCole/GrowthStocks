@@ -1,0 +1,359 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07623668",
+   "orgStudyIdInfo": {
+    "id": "PR-5301"
+   },
+   "organization": {
+    "fullName": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Privosegtor Investigation in Optic Neuropathies Efficacy Evaluation Research",
+   "officialTitle": "A Randomized, Double-masked, Placebo-controlled Study Assessing the Efficacy and Safety of Privosegtor (OCS-05) in Patients With Optic Neuritis (ON)",
+   "acronym": "PIONEER-1"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-08",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2026-05-28",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2027-12",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2028-12",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2026-05-28",
+   "studyFirstSubmitQcDate": "2026-05-28",
+   "studyFirstPostDateStruct": {
+    "date": "2026-06-03",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-08-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-08-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Oculis",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The goal of this clinical trial is to evaluate the safety and efficacy of privosegtor, a neuroprotective candidate, in patients diagnosed with optic neuritis (ON).\n\nResearchers will compare privosegtor and the standard of care (methylprednisolone) to a placebo and standard of care (methylprednisolone)."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Optic Neuritis"
+   ],
+   "keywords": [
+    "Optic Neuritis",
+    "ON",
+    "AON",
+    "Optic Neuropathy",
+    "Multiple Sclerosis",
+    "MS",
+    "Vision Loss",
+    "LCVA",
+    "Low Contrast Visual Acuity",
+    "Low Contrast Sensitivity",
+    "Privosegtor",
+    "OCS-05"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 210,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Privosegtor",
+     "type": "EXPERIMENTAL",
+     "interventionNames": [
+      "Drug: Privosegtor",
+      "Drug: Methylprednisolone"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "interventionNames": [
+      "Drug: Methylprednisolone",
+      "Other: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Privosegtor",
+     "description": "Privosegtor (OCS-05) 3 mg/kg/day IV for 5 treatment days",
+     "armGroupLabels": [
+      "Privosegtor"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Methylprednisolone",
+     "description": "Methylprednisolone 1 g/day IV for 5 treatment days",
+     "armGroupLabels": [
+      "Placebo",
+      "Privosegtor"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo",
+     "description": "0.9% sodium chloride (NaCl) solution IV for 5 treatment days",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Proportion of participants achieving at least 15-letter gain from baseline in low contrast visual acuity (LCVA).",
+     "timeFrame": "3 months"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Proportion of participants achieving at least 30-letter gain from baseline in low contrast visual acuity (LCVA).",
+     "timeFrame": "3 months"
+    },
+    {
+     "measure": "Mean change from baseline in low contrast visual acuity (LCVA).",
+     "timeFrame": "3 months"
+    },
+    {
+     "measure": "Mean change from baseline in the ganglion cell - inner plexiform layer (GCIPL) thickness.",
+     "timeFrame": "3 months"
+    },
+    {
+     "measure": "Serum neurofilament light chain (sNfL) mean change from baseline.",
+     "timeFrame": "Through month 3"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Adult men and women (aged 18 to 50 years) with the first episode of ON in the study eye, associated with unilateral visual loss.\n* Onset of visual loss symptoms in the previous 12 days before first administration of study treatment.\n\nKey Exclusion Criteria:\n\n\\- Have a history or presence of any disorder or condition that may, in the opinion of the Investigator, likely interfere with the interpretation of the study results or participant safety",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "50 Years",
+   "stdAges": [
+    "ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Kahana Oculoplastic and Orbital Surgery",
+     "status": "RECRUITING",
+     "city": "Livonia",
+     "state": "Michigan",
+     "zip": "48152",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.36837,
+      "lon": -83.35271
+     }
+    },
+    {
+     "facility": "Medical University of South Carolina, Storm Eye Institute",
+     "status": "RECRUITING",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "UT Southwestern Medical Center (Ophthalmology CRU)",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Neuro-Eye Clinical Trials",
+     "status": "RECRUITING",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77074",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "UNDECIDED"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D009902",
+     "term": "Optic Neuritis"
+    },
+    {
+     "id": "D009901",
+     "term": "Optic Nerve Diseases"
+    },
+    {
+     "id": "D009103",
+     "term": "Multiple Sclerosis"
+    },
+    {
+     "id": "D014786",
+     "term": "Vision Disorders"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D003389",
+     "term": "Cranial Nerve Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D005128",
+     "term": "Eye Diseases"
+    },
+    {
+     "id": "D020278",
+     "term": "Demyelinating Autoimmune Diseases, CNS"
+    },
+    {
+     "id": "D020274",
+     "term": "Autoimmune Diseases of the Nervous System"
+    },
+    {
+     "id": "D003711",
+     "term": "Demyelinating Diseases"
+    },
+    {
+     "id": "D001327",
+     "term": "Autoimmune Diseases"
+    },
+    {
+     "id": "D007154",
+     "term": "Immune System Diseases"
+    },
+    {
+     "id": "D012678",
+     "term": "Sensation Disorders"
+    },
+    {
+     "id": "D009461",
+     "term": "Neurologic Manifestations"
+    },
+    {
+     "id": "D012816",
+     "term": "Signs and Symptoms"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D008775",
+     "term": "Methylprednisolone"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D011239",
+     "term": "Prednisolone"
+    },
+    {
+     "id": "D011246",
+     "term": "Pregnadienetriols"
+    },
+    {
+     "id": "D011245",
+     "term": "Pregnadienes"
+    },
+    {
+     "id": "D011278",
+     "term": "Pregnanes"
+    },
+    {
+     "id": "D013256",
+     "term": "Steroids"
+    },
+    {
+     "id": "D000072473",
+     "term": "Fused-Ring Compounds"
+    },
+    {
+     "id": "D011083",
+     "term": "Polycyclic Compounds"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

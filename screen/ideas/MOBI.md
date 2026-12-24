@@ -34,7 +34,7 @@ TTM means the last 12 months.
 
 Diluted value $665m x 1.10^10 = $1.72bn. If shares grow 3% a year, x 1.34 = $2.32bn. Assume 20% net margin and 20 times profit, so value is 4 times sales. $2.32bn / 4 = **$580m of sales in 2036**, or 26% growth a year for ten years.
 
-At roughly $46,000 per implant (2025 sales divided by about 700 implants), that is about 12,600 implants a year. It is only 1.3% of the claimed 1m patients, but 18 times the 2025 number.
+(Corrected 24 December: the price is about $36,700 per unit sold. Dividing 2025 sales by implants done gave $46,000, but hospitals bought more units than they used.) At $36,700 that is about 15,800 units a year. It is only 1.6% of the claimed 1m patients, but 18 times the roughly 870 units sold in 2025.
 
 A warning on the multiple: Inspire Medical, a similar implant company, has [$881m of sales and a $1.57bn value][insp]. That is 1.8 times sales, not 4.
 

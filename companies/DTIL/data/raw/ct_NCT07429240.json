@@ -1,0 +1,267 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07429240",
+   "orgStudyIdInfo": {
+    "id": "PBGENE-DMD-01"
+   },
+   "organization": {
+    "fullName": "Precision BioSciences, Inc.",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "PBGENE-DMD Phase 1/2a Safety and Preliminary Efficacy Study in Duchenne Muscular Dystrophy (FUNCTION-DMD)",
+   "officialTitle": "A Phase 1/2a, Multi-center, Open-label Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of PBGENE-DMD in Participants With Duchenne Muscular Dystrophy (FUNCTION-DMD)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-12",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2026-04-24",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2029-11",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2029-12",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2026-02-17",
+   "studyFirstSubmitQcDate": "2026-02-17",
+   "studyFirstPostDateStruct": {
+    "date": "2026-02-24",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-12-15",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-16",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Precision BioSciences, Inc.",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this Phase 1/2a trial is to evaluate the safety, tolerability, and preliminary efficacy of PBGENE-DMD in patients with DMD harboring mutations amenable to excision of exons 45-55. Given the limitations of existing therapeutic strategies, PBGENE-DMD represents a novel, innovative approach with the potential for a one-time, durable correction of the underlying genetic defect in the largest molecular subset of patients with DMD.",
+   "detailedDescription": "This is a Phase 1/2a, open-label, multicenter trial designed to evaluate the safety, tolerability, and primary efficacy of a single IV dose of PBGENE-DMD in male participants with DMD presenting with mutations that may be amenable to treatment with PBGENE-DMD. A structured, multimodal, short-term immunomodulatory regimen will be administered around the time of dosing to mitigate the risk of potential immune-mediated responses.\n\nThe trial consists of two parts: Part 1 is to confirm a safe and well-tolerated single dose of PBGENE-DMD that may be further evaluated in Part 2 (expansion).\n\nA total of up to 18 participants may be enrolled in this trial. Total duration of trial participation for each participant: approximately 130 weeks."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Duchenne Muscular Dystrophy With Mutations Amenable to PBGENE-DMD"
+   ],
+   "keywords": [
+    "Duchenne muscular dystrophy",
+    "DMD",
+    "X-linked Muscle wasting disease",
+    "Muscular dystrophy",
+    "Progressive muscle weakness",
+    "Gene editing",
+    "AAV serotype 9",
+    "AAV-9",
+    "Exon 45-55 excision"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "NA",
+    "interventionModel": "SINGLE_GROUP",
+    "interventionModelDescription": "A single dose of PBGENE-DMD administered Intravenously (IV) following screening and pretreatment. Total duration of trial intervention for each participant: approximately 130 weeks",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "NONE",
+     "maskingDescription": "Open label"
+    }
+   },
+   "enrollmentInfo": {
+    "count": 18,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Experimental- Part 1 (Initial Safety) & Part 2 (Expansion) cohort",
+     "type": "EXPERIMENTAL",
+     "description": "The trial is planned to enroll participants into 2 parts as follows:\n\n* Part 1 (Initial Safety) A total of up to 6 participants may be enrolled.\n* Part 2 (Expansion) Up to 12 participants",
+     "interventionNames": [
+      "Biological: PBGENE-DMD (IV)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "BIOLOGICAL",
+     "name": "PBGENE-DMD (IV)",
+     "description": "Participants will receive a single dose of PBGENE-DMD",
+     "armGroupLabels": [
+      "Experimental- Part 1 (Initial Safety) & Part 2 (Expansion) cohort"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Incidence, severity, and causality of treatment-emergent adverse events and serious adverse events",
+     "description": "Adverse events and serious adverse events that occur or worsen after initiation of the investigational treatment",
+     "timeFrame": "From Dosing through Week 104"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Dystrophin expression in skeletal muscle",
+     "description": "Measurement of Biologic activity of PBGENE-DMD through dystrophin expression in skeletal muscle",
+     "timeFrame": "Week 12, Week 52"
+    }
+   ],
+   "otherOutcomes": [
+    {
+     "measure": "Developmental Motor Function 1",
+     "description": "Change from baseline in the digital mobility outcome (DMO) of Stride Velocity 95th Centile (SV95C)",
+     "timeFrame": "Week 52, Week 104"
+    },
+    {
+     "measure": "Developmental Motor Function 2",
+     "description": "Change from baseline in Bayley Scales of Infant and Toddler Development, Fourth Edition (Bayley-4) Motor Gross Motor and Fine Motor scores (\\<3 years of age)",
+     "timeFrame": "Week 52, Week 104"
+    },
+    {
+     "measure": "Developmental Motor Function 3",
+     "description": "Change from baseline (defined as the first assessment after the participant has reached 3 years of age) in North Star Ambulatory Assessment (NSAA) total score (\u2265 3 years of age)",
+     "timeFrame": "Week 52, Week 104"
+    },
+    {
+     "measure": "Developmental Motor Function 4",
+     "description": "Change from baseline in participants \u2265 3 years of age in timed performance in 4-stair climb, time to rise (TTR), 10-meter walk/run (10MWR), 100-meter walk/run (only age \\>/= 4 years of age)",
+     "timeFrame": "Week 52, Week 104"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n1. Males, 2 to 7 years of age, inclusive, at the time of informed consent/assent\n2. Molecular confirmed DMD diagnosis (DMD mutation fully contained between exons 45 to 55 \\[inclusive\\])\n3. Clinical phenotype consistent with DMD in the opinion of the Investigator\n4. Ability to complete age-appropriate motor testing assessments requirements.\n\n   Participants aged 2 to \\< 4 years at the time of screening must:\n   1. Be able to walk at least 10 meters independently (without assistive devices).\n   2. Be able to rise from the floor without physical assistance (use of a Gowers' maneuver is acceptable).\n\n      Participants aged 4 to 7 years at the time of screening must:\n   3. Be able to walk at least 100 meters independently (without assistive devices).\n   4. Have an NSAA total score between 16 and 29, inclusive.\n5. Participant has received age-appropriate routine childhood immunizations per the local country's national immunization schedule.\n6. The participant's parent(s)/LAR(s) are willing and able to provide written informed consent prior to the initiation of any trial-specific procedures; where applicable, the participant must provide written or verbal assent in accordance with local regulations.\n7. The participant and their parent(s)/LAR(s) are willing to participate in a LTFU study after the completion of this trial.\n\nExclusion Criteria:\n\n1. Prior treatment with any gene therapy, gene editing therapy, or cell-based therapy at any time.\n2. Receipt of any investigational medication or experimental therapy within 6 months prior to Day 1.\n3. Prior or ongoing use of any product designed to increase dystrophin expression, investigational, or otherwise, including exon-skipping therapies, within 6 months of the scheduled Day 1 dose or inability or unwillingness to refrain from initiating or resuming these therapies for at least 5 years following gene therapy administration.\n4. Prior ongoing use of any product designed to increase dystrophin expression, investigational, or otherwise, including exon-skipping therapies, within 6 months of the scheduled Day 1 dose.\n5. Concurrent enrollment in another clinical trial, unless it is observational (non-interventional).\n6. A positive test for antibodies to AAV9\n7. A participant has any condition that would contraindicate treatment with immunosuppression.\n8. Participants with pathogenic mutations in exons 1-44 and/or exons 56-79.\n9. Evidence of cardiomyopathy or clinically significant left ventricular dysfunction, defined as LVEF \\<50% on screening echocardiogram.",
+   "healthyVolunteers": false,
+   "sex": "MALE",
+   "genderBased": true,
+   "minimumAge": "2 Years",
+   "maximumAge": "7 Years",
+   "stdAges": [
+    "CHILD"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Arkansas Children's Hospital",
+     "status": "RECRUITING",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "Stanford Neuroscience Health Center",
+     "status": "RECRUITING",
+     "city": "Palo Alto",
+     "state": "California",
+     "zip": "94304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.44188,
+      "lon": -122.14302
+     }
+    },
+    {
+     "facility": "Washington University School of Medicine",
+     "status": "RECRUITING",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D020388",
+     "term": "Muscular Dystrophy, Duchenne"
+    },
+    {
+     "id": "D009136",
+     "term": "Muscular Dystrophies"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D020966",
+     "term": "Muscular Disorders, Atrophic"
+    },
+    {
+     "id": "D009135",
+     "term": "Muscular Diseases"
+    },
+    {
+     "id": "D009140",
+     "term": "Musculoskeletal Diseases"
+    },
+    {
+     "id": "D009468",
+     "term": "Neuromuscular Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D040181",
+     "term": "Genetic Diseases, X-Linked"
+    },
+    {
+     "id": "D030342",
+     "term": "Genetic Diseases, Inborn"
+    },
+    {
+     "id": "D009358",
+     "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

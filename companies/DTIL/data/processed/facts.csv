@@ -1,0 +1,439 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price,8,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,close
+2,"Share price, day after the as-of date",7.52,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,close
+3,52-week high,11.29,USD,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,intraday
+4,52-week low,3.53,USD,2026-02-05,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,intraday
+5,"Average daily volume, 20 days",428928,shares,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,my average of the daily series
+6,"Average daily value traded, 20 days",3.45,USD m,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,volume x close
+7,Close before HBV data,8.12,USD,2026-11-04,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,up 16.5% that day
+8,Close on HBV data day,9.87,USD,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,up 21.55%
+9,"Close, low after the data",6.91,USD,2026-11-19,reported,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,
+10,Short interest,2.34,m shares,2026-12-24,reported,https://stockanalysis.com/stocks/dtil/statistics/,secondary
+11,Short interest as share of shares outstanding,6.12,%,2026-12-24,reported,https://stockanalysis.com/stocks/dtil/statistics/,secondary
+12,Common shares outstanding,27.935719,m shares,2026-10-29,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,10-Q cover
+13,Common shares sold in November offering,10.235077,m shares,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,
+14,Common shares after offering,38.170796,m shares,2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,27.935719 + 10.235077
+15,Pre-funded warrants,5.893964,m,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,strike 0.000005; no expiry; 4.99%/9.99% holding cap
+16,Offering price,7.75,USD,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,
+17,Offering gross proceeds,125,USD m,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,
+18,Offering net proceeds (approx),116.5,USD m,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,
+19,Net tangible book value per share after offering,4.39,USD,2026-09-30 as adjusted,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,
+20,Warrants at 7.25,6.1075,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,expire 2030-11-10; liability
+21,Strike of 2025 warrants,7.25,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+22,Warrants at 20.00,2.5,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,expire 2029-03-01; liability
+23,Strike of 2024 warrants,20,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+24,Warrant liability,23.969,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+25,Stock options outstanding,0.146113,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+26,Options average strike,151.4,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+27,Restricted share units outstanding,3.028292,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+28,Restricted share units average grant value,6.93,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+29,Restricted share units granted,2.142967,m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+30,Average grant value of 2026 units,7.08,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+31,"Shares available, 2019 plan",2.317512,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+32,"Shares available, inducement plan",0.863426,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+33,"Shares available, staff purchase plan",0.315625,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+34,Shares added to 2019 plan,3.8,m,2026-05-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026038220/dtil-20260521.htm,
+35,Votes for the plan increase,11.17,m,2026-05-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026038220/dtil-20260521.htm,
+36,Votes against the plan increase,8.15,m,2026-05-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026038220/dtil-20260521.htm,
+37,Yearly automatic plan increase,4,% of shares,to 2029,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+38,"Market value, common only",305.4,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,38.170796 x 8.00
+39,"Market value, common plus pre-funded",352.5,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,44.06476 x 8.00
+40,"Diluted shares, treasury method",47.665,m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,38.171 + 5.894 + 3.028 + 0.573 net from 7.25 warrants
+41,"Market value, diluted",381.3,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,
+42,"Every instrument, gross",55.847,m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,38.171+5.894+8.6075+3.028+0.146
+43,Cash if 7.25 warrants are exercised,44.3,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,6.1075 x 7.25
+44,Cash if 20.00 warrants are exercised,50,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,2.5 x 20
+45,"Enterprise value, diluted",184.5,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,381.3 + 22.4 + 5.3 - 224.5
+46,"Enterprise value, diluted, restricted cash excluded",210.8,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily,381.3 + 22.4 + 5.3 - 198.2
+47,Cash and equivalents,81.698,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+48,Restricted cash,26.336,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,22.5 loan security + 3.8 severance escrow
+49,Cash plus restricted cash,108.034,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+50,"Cash after offering, restricted included",224.5,USD m,2026-09-30 as adjusted,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,108.034 + 116.5
+51,Unrestricted cash after offering,198.2,USD m,2026-09-30 as adjusted,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,81.698 + 116.5
+52,Term loan principal,22.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026043526/dtil-20260610.htm,Banc of California
+53,Term loan carrying value,22.424,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+54,Term loan rate,5.5,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,higher of prime less 1.5% or 4.5%
+55,Term loan effective rate,5.69,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+56,Cash that must stay at the lender,22.5,USD m,2026-06-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026043526/dtil-20260610.htm,
+57,Loan exit fee,0.225,USD m,2026-06-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026043526/dtil-20260610.htm,loan due 2029-12-31
+58,Lease liability,5.295,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+59,Liability to Servier,10,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R10.htm,
+60,Guarantee of Imugene lease,2.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,to 2027-08-31
+61,Total liabilities,68.601,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+62,Equity,51.775,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+63,Accumulated deficit,586.9,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+64,At-the-market plan size,60,USD m,2025-12-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828025059077/precisionbiosiences-sx3.htm,Jefferies
+65,At-the-market capacity left (approx),49,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,60.0 less 3Q26 sales
+66,Shelf size,250,USD m,2025-12-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828025059077/precisionbiosiences-sx3.htm,
+67,"Runway, years to end point",2029.75,calendar year,2026-11-09,guidance,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071867/dtil-20261109.htm,into the fourth quarter of 2029; counts at-the-market sales
+68,"Runway, earlier guidance",2028.99,calendar year,2026-01-12,guidance,https://www.sec.gov/Archives/edgar/data/1357874/000162828026001955/dtil-20260112.htm,through 2028
+69,"Runway, August 2025 guidance",2027.75,calendar year,2025-08-06,guidance,https://www.sec.gov/Archives/edgar/data/1357874/000162828025038094/dtil-20250806xex991.htm,second half of 2027
+70,"Affordable spend per quarter, low",15.2,USD m a quarter,4Q26 to 4Q29,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071867/dtil-20261109.htm,198.2 / 13
+71,"Affordable spend per quarter, high",16.5,USD m a quarter,4Q26 to 3Q29,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071867/dtil-20261109.htm,198.2 / 12
+72,IPO shares,7.9,"m, before split",2019-03-27,reported,https://www.sec.gov/Archives/edgar/data/1357874/000119312519090666/d717633d424b4.htm,
+73,IPO price,16,"USD, before split",2019-03-27,reported,https://www.sec.gov/Archives/edgar/data/1357874/000119312519090666/d717633d424b4.htm,480 after 1-for-30 split
+74,IPO gross proceeds,126.4,USD m,2019-03-27,reported,https://www.sec.gov/Archives/edgar/data/1357874/000119312519090666/d717633d424b4.htm,
+75,June 2022 offering shares,35.971224,"m, before split",2022-06-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000156459022023955/dtil-ex991_159.htm,
+76,June 2022 offering price,1.39,"USD, before split",2022-06-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000156459022023955/dtil-ex991_159.htm,41.70 after split
+77,June 2022 offering gross,50,USD m,2022-06-21,reported,https://www.sec.gov/Archives/edgar/data/1357874/000156459022023955/dtil-ex991_159.htm,
+78,Novartis share purchase,25,USD m,2022-06,reported,https://www.sec.gov/Archives/edgar/data/1357874/000156459022025887/dtil-8k_20220712.htm,
+79,Novartis upfront fee,50,USD m,2022-07-12,reported,https://www.sec.gov/Archives/edgar/data/1357874/000156459022025887/dtil-8k_20220712.htm,
+80,Reverse split ratio,30,old shares per new,2024-02-13,reported,https://www.sec.gov/Archives/edgar/data/1357874/000095017024014194/dtil-20240213.htm,
+81,March 2024 offering shares,2.5,m,2024-03-01,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,with 2.5m warrants
+82,March 2024 offering price,16,USD,2024-03-01,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+83,March 2024 net proceeds (approx),37,USD m,2024-03-01,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+84,At-the-market shares,3.010297,m,2024-03 to 2025-03,reported,https://www.sec.gov/Archives/edgar/data/1357874/000095017025045420/2025.03.27_atm_pro_sup.htm,
+85,At-the-market gross,20.5,USD m,2024-03 to 2025-03,reported,https://www.sec.gov/Archives/edgar/data/1357874/000095017025045420/2025.03.27_atm_pro_sup.htm,
+86,November 2025 offering shares,10.815,m,2025-11-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,"plus 1.4m pre-funded, since exercised"
+87,November 2025 offering price,6.14,USD,2025-11-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+88,November 2025 gross,75,USD m,2025-11-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+89,November 2025 net (approx),70,USD m,2025-11-10,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+90,At-the-market shares,1.408833,m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+91,At-the-market net,10.856,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+92,"Common shares outstanding, year end",3.698674,"m, after split",2022-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+93,"Common shares outstanding, year end",4.164038,"m, after split",2023-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+94,"Common shares outstanding, year end",8.202715,"m, after split",2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+95,"Common shares outstanding, year end",24.088425,"m, after split",2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+96,Growth in common shares since end 2022,10.3,times,2022-12-31 to 2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm,38.171 / 3.699
+97,Revenue,115.529,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+98,R&D expense,115.238,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+99,G&A expense,39.667,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+100,Operating income (loss),-39.376,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+101,Net income (loss),-30.602,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+102,Operating cash flow,-10.853,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+103,Revenue,25.098,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+104,R&D expense,46.122,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+105,G&A expense,41.284,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+106,Operating income (loss),-62.308,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+107,Net income (loss),-111.637,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+108,Operating cash flow,-45.753,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+109,Revenue,48.727,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+110,R&D expense,53.375,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+111,G&A expense,39.088,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+112,Operating income (loss),-43.736,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+113,Net income (loss),-61.319,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+114,Operating cash flow,-84.114,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+115,Revenue,68.696,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+116,R&D expense,59.559,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+117,G&A expense,35.299,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+118,Operating income (loss),-26.162,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+119,Net income (loss),7.167,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+120,Operating cash flow,-58.445,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+121,Revenue,34.264,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+122,R&D expense,54.172,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+123,G&A expense,32.24,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+124,Operating income (loss),-52.148,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+125,Net income (loss),-45.724,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+126,Operating cash flow,-65.843,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+127,Revenue,10.838,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+128,R&D expense,38.249,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+129,G&A expense,21.253,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+130,Operating income (loss),-48.664,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+131,Net income (loss),-58.679,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+132,Operating cash flow,-40.511,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+133,Revenue,0.638,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+134,R&D expense,15.907,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+135,G&A expense,9.577,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+136,Operating income (loss),-24.846,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+137,Net income (loss),-17.745,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+138,Operating cash flow,-18.683,USD m,4Q24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+139,Revenue,0.029,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+140,R&D expense,13.588,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+141,G&A expense,8.553,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+142,Operating income (loss),-22.112,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+143,Net income (loss),-20.565,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+144,Operating cash flow,-19.052,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+145,Revenue,0.018,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+146,R&D expense,12.768,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+147,G&A expense,9.127,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+148,Operating income (loss),-21.877,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+149,Net income (loss),-23.52,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+150,Operating cash flow,-20.271,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+151,Revenue,0.013,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+152,R&D expense,13.352,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+153,G&A expense,7.328,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+154,Operating income (loss),-20.667,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+155,Net income (loss),-21.772,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+156,Operating cash flow,-15.27,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+157,Revenue,34.204,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+158,R&D expense,14.464,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+159,G&A expense,7.232,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+160,Operating income (loss),12.508,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+161,Net income (loss),20.133,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+162,Operating cash flow,-11.25,USD m,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+163,Revenue,10.838,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+164,R&D expense,13.11,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+165,G&A expense,6.803,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+166,Operating income (loss),-9.075,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+167,Net income (loss),-18.441,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+168,Operating cash flow,-11.937,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+169,Revenue,0,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+170,R&D expense,12.394,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+171,G&A expense,6.767,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+172,Operating income (loss),-19.161,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+173,Net income (loss),-32.652,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+174,Operating cash flow,-13.442,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+175,Revenue,0,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+176,R&D expense,12.745,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+177,G&A expense,7.683,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+178,Operating income (loss),-20.428,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+179,Net income (loss),-7.586,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+180,Operating cash flow,-15.132,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,total less earlier periods
+181,Warrant value gain,12.724,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,9M total less 1H
+182,Novartis revenue,26.3,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+183,Novartis revenue,6.4,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+184,Prevail (Lilly) revenue,52.7,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+185,Imugene revenue,8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+186,TG Therapeutics revenue,6.8,USD m,1Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,
+187,Farm-science partner revenue,4,USD m,1Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,
+188,"R&D spend, PBGENE-HBV",16.111,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+189,"R&D spend, PBGENE-HBV",7.152,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+190,"R&D spend, PBGENE-HBV",6.879,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+191,"R&D spend, PBGENE-HBV",3.013,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+192,"R&D spend, PBGENE-DMD",1.23,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+193,"R&D spend, PBGENE-DMD",15.298,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+194,"R&D spend, PBGENE-DMD",11.794,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+195,"R&D spend, PBGENE-DMD",3.537,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+196,"R&D spend, PBGENE-3243",9.808,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+197,"R&D spend, PBGENE-3243",3.103,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+198,R&D staff cost,19.939,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+199,R&D staff cost,14.182,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+200,R&D staff cost,4.943,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+201,Share-based pay,12.604,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+202,Share-based pay,10.186,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+203,Share-based pay,6.351,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+204,Share-based pay,2.958,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+205,Share-based pay in R&D,1.642,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+206,Share-based pay in G&A,4.709,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,
+207,Share-based pay in R&D,1.874,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+208,Share-based pay in G&A,8.312,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+209,Unrecognised share-based pay,15.8,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R13.htm,over 2.1 years
+210,Depreciation and amortisation,1.468,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+211,Depreciation and amortisation,0.774,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001357874.json,
+212,Federal tax losses,340.2,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/R22.htm,no expiry; no section 382 study
+213,State tax losses,317.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/R22.htm,
+214,Research credits,22.5,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/R22.htm,
+215,Orphan drug credits,13.5,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/R22.htm,
+216,Employees,68,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+217,Operating lease payments,2.078,USD m,2027,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+218,Operating lease payments,2.14,USD m,2028,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+219,Operating lease payments,1.269,USD m,2029,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm,
+220,Chief executive total pay,2.189,USD m,2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000114036126013757/ny20064330x2_def14a.htm,
+221,Chief executive total pay,4.311,USD m,2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000114036126013757/ny20064330x2_def14a.htm,
+222,Consulting paid to a director,173800,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/1357874/000114036126013757/ny20064330x2_def14a.htm,
+223,Director open-market purchases,4744,shares,2026-09,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026063766/0001628280-26-063766-index.htm,"Germano 2609, Brown 1135, Frankel 1000; three Form 4s"
+224,Chief executive sales,55358,shares,2026-01 to 2026-02,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026009804/0001628280-26-009804-index.htm,34799 at 4.17 and 20559 at 3.84
+225,Lynx1 holding,2.758215,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000090266426004574/xslSCHEDULE_13G_X02/primary_doc.xml,9.9% before the November sale
+226,HBV Phase 1 planned size,45,patients,2026-12,reported,https://clinicaltrials.gov/api/v2/studies/NCT06680232,
+227,HBV patients dosed,25,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+228,HBV doses given,59,doses,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+229,Patients at 0.2 mg/kg,3,patients,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,split of 0.2 and 0.8 is my reading
+230,Doses given at 0.2 mg/kg,9,doses,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,split of 0.2 and 0.8 is my reading
+231,Patients at 0.4 mg/kg,13,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+232,Doses given at 0.4 mg/kg,30,doses,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+233,Patients at 0.65 mg/kg,6,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+234,Doses given at 0.65 mg/kg,13,doses,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+235,Patients at 0.8 mg/kg,3,patients,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,split of 0.2 and 0.8 is my reading
+236,Doses given at 0.8 mg/kg,7,doses,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,split of 0.2 and 0.8 is my reading
+237,Mean HBsAg at start,4203,IU/mL,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,range 178 to 34489
+238,Mean pgRNA at start,257,copies/mL,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,up to 5750
+239,Mean years on pills,11.8,years,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+240,pgRNA undetectable,11,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,"of 12 judged, who had detectable pgRNA at start"
+241,pgRNA judged,12,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,three more not yet judged
+242,pgRNA undetectable at 0.4 mg/kg,6,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 6 judged
+243,Average time pgRNA stayed undetectable (approx),5,months,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/pbgene-hbvaasld2026_finala.htm,
+244,Patients past six months undetectable,6,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+245,HBsAg fell,24,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 24 judged; mean by dose not given
+246,Best HBsAg fall (near),94,%,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,at 0.4 mg/kg
+247,Patients reported with HBsAg loss,0,patients,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,none reported; absence is my reading
+248,Patients reported off pills,0,patients,2026-11-25,inference,https://www.marketbeat.com/instant-alerts/event-precision-biosciences-targets-hepatitis-b-cure-in-phase-ii-eyes-duchenne-data-in-2027-2026-11-25/,none reported; absence is my reading
+249,"Biopsy, fall in cccDNA transcripts, Patient 5",10,fold,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,"RNA transcripts, not DNA copies"
+250,"Biopsy, fall in cccDNA transcripts, Patient 6",35,fold,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,"RNA transcripts, not DNA copies"
+251,Transcripts left in first biopsy,0.16,%,2026-05,reported,https://ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna,secondary
+252,Share of left transcripts carrying edits,23,%,2026-05,reported,https://ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna,secondary
+253,Grade 3 low blood pressure at 0.4 mg/kg,3,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 13; slide text hard to parse
+254,Grade 3 low blood pressure at 0.65 mg/kg,4,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 6; slide text hard to parse
+255,Grade 3 or 4 ALT or AST at 0.4 mg/kg,2,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 13; slide text hard to parse
+256,Grade 3 or 4 ALT or AST at 0.65 mg/kg,4,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,of 6; slide text hard to parse
+257,SAEs at 0.8 mg/kg,2,events,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,"one patient: heart ischaemia, brain bleed day 30"
+258,Infusion SAE in a 0.4 mg/kg patient,1,events,2025-08-06,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828025038094/dtil-20250806xex991.htm,dose not completed
+259,Peak ALT in late liver event,306,U/L,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,0.4 mg/kg after third dose
+260,Patients on new infusion plan at 0.4 mg/kg,8,patients,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,"15 doses, no SAEs"
+261,"Upper 95% limit on SAE rate, 0 of 8",31.2,%,2026-09-28,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,1 - 0.05^(1/8)
+262,"Best HBsAg falls at 0.2 mg/kg, highest",69,%,2025-08-06,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828025038094/dtil-20250806xex991.htm,others 56 and 47; two of three returned to baseline
+263,Chance of cure after stopping pills with undetectable pgRNA (approx),30,%,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,company slide citing studies; about 3% if detectable
+264,HBV Phase 2 dose,0.4,mg/kg,2026-11,guidance,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,every 8 weeks
+265,HBV Phase 2 first dose,2027,calendar year,2026-11,guidance,https://www.biospace.com/press-releases/precision-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-update,1Q27
+266,HBV Phase 2 first data,2027.5,calendar year,2026-11,guidance,https://www.biospace.com/press-releases/precision-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-update,2H27
+267,DMD trial planned size,18,patients,2026-12,reported,https://clinicaltrials.gov/api/v2/studies/NCT07429240,
+268,DMD dose,100000000000000,vg/kg,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+269,DMD patients with safety report,1,patients,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex993dmddsmbsafetyreview11.htm,"eight weeks, no SAE"
+270,US DMD patients (approx),15000,patients,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+271,"Share with fitting mutation, up to",60,%,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,
+272,"US DMD pool by mutation, up to",9000,patients,2026-11,inference,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,15000 x 60%
+273,Priority review voucher sale price,210,USD m,2026-10-07,reported,https://www.pharmexec.com/view/ultragenyx-sell-rare-pediatric-disease-priority-review-voucher-210-million,NOT DTIL; secondary
+274,"TG milestones left, up to",288.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,3.0m of it in shares
+275,TG milestone received,7.5,USD m,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,
+276,TG upfront received,10,USD m,2024,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+277,"Imugene milestones, up to",206,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,includes 8.0 received October 2025
+278,"Imugene extra programme payments, up to",145,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026017019/dtil-20251231.htm,
+279,iECURE stake carrying value,0.744,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,
+280,Imugene shares held,0.148,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/R12.htm,
+281,"Revenue consensus, average",11.263,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+282,"Revenue consensus, low",11.159,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+283,"Revenue consensus, high",11.366,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+284,"EPS consensus, average",-2.82,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,secondary; 4 EPS analysts
+285,"Revenue consensus, average",7.283,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+286,"Revenue consensus, low",7.085,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+287,"Revenue consensus, high",8.172,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 4 revenue analysts"
+288,"EPS consensus, average",-2.18,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,secondary; 4 EPS analysts
+289,"Revenue consensus, average",14.06,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+290,"Revenue consensus, low",13.677,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+291,"Revenue consensus, high",15.775,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 5 revenue analysts"
+292,"EPS consensus, average",-1.85,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,secondary; 5 EPS analysts
+293,"Revenue consensus, average",19.028,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+294,"Revenue consensus, low",18.51,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+295,"Revenue consensus, high",21.349,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+296,"EPS consensus, average",-1.98,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,secondary; 1 EPS analysts
+297,"Revenue consensus, average",114.39,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+298,"Revenue consensus, low",111.274,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+299,"Revenue consensus, high",128.341,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,"secondary; FMP connector, raw JSON in data/raw; 2 revenue analysts"
+300,"EPS consensus, average",-0.75,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=DTIL&period=annual,secondary; 1 EPS analysts
+301,"Revenue consensus, StockAnalysis",8.74,USD m,FY2027,consensus,https://stockanalysis.com/stocks/dtil/forecast/,secondary
+302,Average price target,29.4,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/dtil/forecast/,secondary; 6 analysts
+303,Median price target,20,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/dtil/forecast/,secondary
+304,Highest price target,60,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/dtil/forecast/,secondary
+305,Lowest price target,18,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/dtil/forecast/,secondary
+306,FMP price target consensus,19.5,USD,2026-12-24,consensus,https://financialmodelingprep.com/stable/price-target-consensus?symbol=DTIL,secondary
+307,"Chance of approval from Phase 1, infectious disease",13.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+308,"Chance of approval from Phase 2, infectious disease",22.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+309,"Chance of approval from Phase 3, infectious disease",59.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+310,"Chance of approval from filing, infectious disease",92.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+311,"Chance of approval from Phase 1, neurology",5.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+312,"Chance of approval from Phase 2, neurology",12.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+313,"Chance of approval from Phase 3, neurology",46,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+314,"Chance of approval from filing, neurology",86.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+315,"Chance of approval from Phase 1, gene therapy",10,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+316,"Chance of approval from Phase 2, gene therapy",19.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+317,"Chance of approval from Phase 3, gene therapy",50,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+318,"Chance of approval from filing, gene therapy",100,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT DTIL
+319,"HBV infected, China",79747,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+320,"HBV diagnosed, China",19131,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+321,"HBV treated, China",5076,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+322,"HBV infected, US",1646,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+323,"HBV diagnosed, US",323,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+324,"HBV treated, US",144,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+325,"HBV infected, Japan",949,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+326,"HBV diagnosed, Japan",584,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+327,"HBV treated, Japan",188,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+328,"HBV infected, South Korea",1379,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+329,"HBV diagnosed, South Korea",1135,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+330,"HBV treated, South Korea",262,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+331,"HBV infected, Taiwan",1893,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+332,"HBV diagnosed, Taiwan",1281,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+333,"HBV treated, Taiwan",99,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+334,"HBV infected, Germany",219,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+335,"HBV diagnosed, Germany",82.1,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+336,"HBV treated, Germany",26.1,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+337,"HBV infected, France",143,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+338,"HBV diagnosed, France",103,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+339,"HBV treated, France",22.5,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+340,"HBV infected, Italy",303,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+341,"HBV diagnosed, Italy",93.3,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+342,"HBV treated, Italy",42.6,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+343,"HBV infected, Spain",212,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+344,"HBV diagnosed, Spain",38.9,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+345,"HBV treated, Spain",12,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+346,"HBV infected, UK",422,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+347,"HBV diagnosed, UK",78.7,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+348,"HBV treated, UK",35.1,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+349,"HBV infected, World",257518,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+350,"HBV diagnosed, World",36041,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+351,"HBV treated, World",6823,thousand people,2022,reported,https://cdafound.org/wp-content/uploads/2023/12/Razavi-Shearer-Global-Burden-of-HBV-230807.pdf,market data
+352,"HBV treated, US, GSK figure",120,thousand people,2026-10,reported,https://gloom.sh/stocks/gsk/transcripts/q3-2026,market data; transcript
+353,"HBV on pills, US, company deck",250,thousand people,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,market data
+354,"HBV treated, Japan, GSK figure",120,thousand people,2026-10,reported,https://gloom.sh/stocks/gsk/transcripts/q3-2026,market data; transcript
+355,"HBV on pills, Japan, company deck",260,thousand people,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,market data
+356,"HBV treated, China, GSK figure",6000,thousand people,2026-10,reported,https://gloom.sh/stocks/gsk/transcripts/q3-2026,market data; transcript
+357,"HBV on pills, China, company deck",4000,thousand people,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,market data
+358,"HBV on pills, Europe, company deck",180,thousand people,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1357874/000162828026070542/ex994aasldinvestordeck_v.htm,market data
+359,"Hibsago functional cure, B-Well 1",20,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; 127 of 650; placebo 0 of 328
+360,"Hibsago functional cure, B-Well 2",19,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; 106 of 570; placebo 0 of 286
+361,"Hibsago functional cure, HBsAg 1000 or less, B-Well 1",25,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; 105 of 426
+362,"Hibsago functional cure, HBsAg 1000 or less, B-Well 2",28,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; 95 of 342
+363,Hibsago HBV DNA control off drugs,23,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; both trials
+364,Hibsago cures still held,91,%,week 96,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; 211 of 233
+365,Hibsago ALT 20x or more above normal,2,%,weeks 1-36,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL; boxed warning
+366,"Hibsago cure rate, genotype C",15,%,week 72,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,"NOT DTIL; A 28, B 21, D 20"
+367,Hibsago top HBsAg allowed,3000,IU/mL,2026-10-20,reported,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393,NOT DTIL
+368,"Hibsago price per syringe, Japan",183015,JPY,2026-10,reported,https://www.mhlw.go.jp/content/10808000/001756860.pdf,NOT DTIL; 150 mg
+369,"Hibsago course price, Japan",9.517,JPY m,2026-10,inference,https://www.mhlw.go.jp/content/10808000/001756860.pdf,NOT DTIL; 52 syringes x 183015
+370,"Hibsago peak patients, Japan",5600,patients,year 4,guidance,https://www.mhlw.go.jp/content/10808000/001756860.pdf,NOT DTIL; company forecast to ministry
+371,"Hibsago peak sales, Japan",39.8,JPY bn,year 4,guidance,https://www.mhlw.go.jp/content/10808000/001756860.pdf,NOT DTIL; company forecast to ministry
+372,"Hibsago course price, US (just over)",100000,GBP,2026-10,reported,https://gloom.sh/stocks/gsk/transcripts/q3-2026,NOT DTIL; spoken on call; transcript
+373,"Hibsago course price, Japan (about)",50000,GBP,2026-10,reported,https://gloom.sh/stocks/gsk/transcripts/q3-2026,NOT DTIL; spoken on call; transcript
+374,"Hibsago peak sales, GSK (more than)",2,GBP bn,peak,guidance,https://www.pharmaceutical-technology.com/news/fda-approves-gsks-hibsago-as-first-functional-cure-for-hepatitis-b/,NOT DTIL; secondary
+375,"Hibsago sales, GlobalData",926,USD m,2034,consensus,https://www.pharmexec.com/view/fda-approves-hibsago-bepirovirsen-chronic-hepatitis-b,NOT DTIL; secondary
+376,"HBV market, GlobalData",3200,USD m,2034,consensus,https://www.pharmexec.com/view/fda-approves-hibsago-bepirovirsen-chronic-hepatitis-b,NOT DTIL; secondary
+377,"Value of a 30% cure, US, under",46642,USD per course,2026,reported,https://www.evicenter.com/drugs/hibsago--chronic-hepatitis-b-virus-infection-in-adults-without-cirrhosis/economics/cost-effectiveness,NOT DTIL; secondary; Wong 2026
+378,"Value of a 30% cure, China, under",13008,USD per course,2026,reported,https://www.evicenter.com/drugs/hibsago--chronic-hepatitis-b-virus-infection-in-adults-without-cirrhosis/economics/cost-effectiveness,NOT DTIL; secondary; Wong 2026
+379,"Cost-saving price of a cure, US, no cirrhosis",6694,USD,2022,reported,https://www.evicenter.com/drugs/hibsago--chronic-hepatitis-b-virus-infection-in-adults-without-cirrhosis/economics/cost-effectiveness,NOT DTIL; secondary; Toy 2022
+380,"Cost-saving price of a cure, US, cirrhosis",11944,USD,2022,reported,https://www.evicenter.com/drugs/hibsago--chronic-hepatitis-b-virus-infection-in-adults-without-cirrhosis/economics/cost-effectiveness,NOT DTIL; secondary; Toy 2022
+381,"Hepcludex cost, Canada",159641,CAD a year,2024,reported,https://canjhealthtechnol.ca/index.php/cjht/article/view/SR0881/2997,NOT DTIL; currency assumed; about 80% cut wanted
+382,"AHB-137 functional cure, untreated patients",32,%,24 weeks off,reported,https://www.ajmc.com/view/ahb-137-demonstrates-high-cure-rates-sustained-viral-suppression-in-chronic-hepatitis-b,NOT DTIL; 8 of 25; secondary
+383,AHB-137 Phase 3 size,577,patients,2026,reported,https://clinicaltrials.gov/api/v2/studies/NCT07246889,NOT DTIL; main completion 2026-12-18
+384,Vir triple functional cure,16,%,24 weeks off,reported,https://www.contagionlive.com/view/vir-biotechnology-announces-results-of-its-potential-hepatitis-b-cure-combination-therapy,NOT DTIL; 5 of 32; secondary
+385,Vir double functional cure,8,%,24 weeks off,reported,https://www.contagionlive.com/view/vir-biotechnology-announces-results-of-its-potential-hepatitis-b-cure-combination-therapy,NOT DTIL; 4 of 51; secondary
+386,Brii ENRICH HBsAg loss,32.4,%,24 weeks after dosing,reported,https://www.aasld.org/sites/default/files/2026-11/2026-late-breaking-abstracts.pdf,NOT DTIL; 148 patients
+387,Xalnesiran plus interferon HBsAg loss,23,%,24 weeks after dosing,reported,https://www.healio.com/news/gastroenterology/20250121/chronic-hbv-treatment-with-xalnesiran-plus-immunomodulator-confers-highest-hbsag-loss,NOT DTIL; 30 patients; secondary
+388,Tune-401 patients,26,patients,2026-05,reported,https://tunetx.com/wp-content/uploads/2026/05/TUNE-401-EASL2026_4Web-vr2.pdf,NOT DTIL
+389,Tune-401 cleared pgRNA and HBcrAg at 0.65 mg/kg,3,patients,2026-05,reported,https://ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna,NOT DTIL; of 10; secondary
+390,Tune-401 mean HBsAg fall at 0.65 mg/kg,54,%,week 20,reported,https://ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna,NOT DTIL; secondary
+391,Tune-401 grade 3 liver enzyme rises,3,patients,2026-05,reported,https://tunetx.com/wp-content/uploads/2026/05/TUNE-401-EASL2026_4Web-vr2.pdf,NOT DTIL; of 26
+392,CRMA-1001 patients,9,patients,2026-11-18,reported,https://clinicaltrials.gov/api/v2/studies/NCT07200193,NOT DTIL; dosing halted
+393,GSK siRNA then bepirovirsen trial size,283,patients,2026-11,reported,https://clinicaltrials.gov/api/v2/studies/NCT06537414,NOT DTIL; main completion 2027-05-31
+394,Intellia deaths after severe liver event,1,patients,2025-10,reported,https://www.biospace.com/fda/intellias-crispr-gene-therapy-free-to-move-forward-after-fda-fully-lifts-hold,NOT DTIL; secondary; hold lifted in full 2026-03-02
+395,VERVE-102 patients with no treatment-related SAE,35,patients,2026-02-27,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT DTIL; up to 1.0 mg/kg
+396,BEAM-302 grade 4 ALT after second dose,1,patients,2026-02-10,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT DTIL; of 3
+397,BEAM-302 grade 3 ALT and AST after one dose,1,patients,2026-06-24,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT DTIL; of 29; 60 mg
+398,HuidaGene DMD editor deaths,1,patients,2026-11,reported,https://crisprmedicinenews.com/news/single-aav-crispr-edits-duchenne-muscle-but-exposes-fatal-toxicity/,NOT DTIL; of 4; about 81 hours after infusion; secondary
+399,HuidaGene top dose,100000000000000,vg/kg,2026-11,reported,https://crisprmedicinenews.com/news/single-aav-crispr-edits-duchenne-muscle-but-exposes-fatal-toxicity/,NOT DTIL; secondary
+400,"HuidaGene dystrophin, high end",3.8,% of normal,day 91,reported,https://crisprmedicinenews.com/news/single-aav-crispr-edits-duchenne-muscle-but-exposes-fatal-toxicity/,NOT DTIL; low end 2.3; secondary
+401,"z-rostudirsen dystrophin, unadjusted",2.87,% of normal,6 months,reported,https://www.neurologylive.com/view/fda-accepts-bla-z-rostudirsen-dmd-sets-january-pdufa-date,NOT DTIL; 5.46 adjusted; secondary
+402,Lilly-Verve cash price,10.5,USD a share,2025-07-23,reported,https://www.sec.gov/Archives/edgar/data/1840574/000119312525163856/d948476dex99a5b.htm,NOT DTIL; plus up to 3.00 later
+403,"Mirum-Bluejay deal value, up to",820,USD m,2026-01,reported,https://finance.yahoo.com/news/mirum-acquires-bluejay-therapeutics-expand-113304483.html,NOT DTIL; secondary
+404,"GSK-J&J siRNA licence, up to (approx)",1000,USD m,2023-10-31,reported,https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-obtain-exclusive-license-for-jnj-3989/,NOT DTIL; upfront and milestones
+405,Baraclude sales,12,USD m,FY2005,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312508035566/d10k.htm,NOT DTIL
+406,Baraclude sales,83,USD m,FY2006,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312508035566/d10k.htm,NOT DTIL
+407,Baraclude sales,275,USD m,FY2007,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312508035566/d10k.htm,NOT DTIL
+408,Baraclude sales,541,USD m,FY2008,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312511040120/d10k.htm,NOT DTIL
+409,Baraclude sales,734,USD m,FY2009,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312511040120/d10k.htm,NOT DTIL
+410,Baraclude sales,931,USD m,FY2010,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312511040120/d10k.htm,NOT DTIL
+411,Baraclude sales,1196,USD m,FY2011,reported,https://www.sec.gov/Archives/edgar/data/14272/000119312512066416/d302058d10k.htm,NOT DTIL
+412,Baraclude sales,1388,USD m,FY2012,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427214000054/bmy-20131231x10xk.htm,NOT DTIL
+413,Baraclude sales,1527,USD m,FY2013,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427214000054/bmy-20131231x10xk.htm,NOT DTIL
+414,Baraclude sales,1441,USD m,FY2014,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427217000047/bmy-20161231x10xk.htm,NOT DTIL
+415,Baraclude sales,1312,USD m,FY2015,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427217000047/bmy-20161231x10xk.htm,NOT DTIL
+416,Baraclude sales,1192,USD m,FY2016,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427217000047/bmy-20161231x10xk.htm,NOT DTIL
+417,Vemlidy sales,122,USD m,FY2017,reported,https://www.gilead.com/news/news-details/2019/gilead-sciences-announces-fourth-quarter-and-full-year-2018-financial-results,NOT DTIL
+418,Vemlidy sales,321,USD m,FY2018,reported,https://www.gilead.com/news/news-details/2019/gilead-sciences-announces-fourth-quarter-and-full-year-2018-financial-results,NOT DTIL
+419,Vemlidy sales,488,USD m,FY2019,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm,NOT DTIL
+420,Vemlidy sales,657,USD m,FY2020,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm,NOT DTIL
+421,Vemlidy sales,814,USD m,FY2021,reported,https://www.gilead.com/news/news-details/2023/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,NOT DTIL
+422,Vemlidy sales,842,USD m,FY2022,reported,https://www.gilead.com/news/news-details/2023/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,NOT DTIL
+423,Vemlidy sales,862,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209525000006/gild-20241231.htm,NOT DTIL
+424,Vemlidy sales,959,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm,NOT DTIL
+425,Vemlidy sales,1070,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm,NOT DTIL
+426,Gilead hepatitis C sales,12410,USD m,FY2014,inference,https://www.sec.gov/Archives/edgar/data/882095/000088209517000006/a2016form10-k.htm,NOT DTIL; Harvoni 2127 + Sovaldi 10283
+427,Gilead hepatitis C sales,19100,USD m,FY2015,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209517000006/a2016form10-k.htm,NOT DTIL; rounded
+428,Gilead hepatitis C sales,14800,USD m,FY2016,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209517000006/a2016form10-k.htm,NOT DTIL; rounded
+429,Gilead hepatitis C sales,9100,USD m,FY2017,reported,https://www.gilead.com/news/news-details/2019/gilead-sciences-announces-fourth-quarter-and-full-year-2018-financial-results,NOT DTIL; rounded
+430,Gilead hepatitis C sales,3686,USD m,FY2018,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm,NOT DTIL
+431,Gilead hepatitis C sales,2936,USD m,FY2019,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm,NOT DTIL
+432,Gilead hepatitis C sales,2064,USD m,FY2020,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm,NOT DTIL
+433,Gilead hepatitis C sales,1881,USD m,FY2021,reported,https://www.gilead.com/news/news-details/2023/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,NOT DTIL
+434,Gilead hepatitis C sales,1810,USD m,FY2022,reported,https://www.gilead.com/news/news-details/2023/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,NOT DTIL
+435,Gilead hepatitis C sales,1767,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/882095/000088209524000007/gild-20231231.htm,NOT DTIL
+436,Elevidys sales,820.8,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/873303/000119312526071566/srpt-ex99_1.htm,NOT DTIL; derived in the release from the FY2025 change
+437,Elevidys sales,898.7,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/873303/000119312526071566/srpt-ex99_1.htm,NOT DTIL
+438,Elevidys sales,83.5,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm,NOT DTIL

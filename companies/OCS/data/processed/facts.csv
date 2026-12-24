@@ -1,0 +1,446 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Nasdaq close",8.42,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high,34.475,USD,2026-05-11,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
+px_52w_low,52-week low,6.78,USD,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
+px_adv_60d,"Average value traded a day, 60 days",3720000,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,own sum from daily data
+px_20260528,"Share price, close",29.65,USD,2026-05-28,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20260529,"Share price, close",22.705,USD,2026-05-29,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20260601,"Share price, close",14.51,USD,2026-06-01,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20260602,"Share price, close",12.29,USD,2026-06-02,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20261204,"Share price, close",9.04,USD,2026-12-04,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20261207,"Share price, close",8.98,USD,2026-12-07,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+px_20261208,"Share price, close",8.5,USD,2026-12-08,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary; around DIAMOND result or December raise
+sh_out_30sep,Shares outstanding,61919609,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,excludes treasury shares
+sh_issued,Shares issued,68123712,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_treasury,Treasury shares,6204103,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_tcgx,Shares sold to TCGX,5405405,shares,2026-12-07,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,at 9.25 USD
+sh_out_now,Shares outstanding after TCGX sale,67325014,shares,2026-12-07,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526495957/xslSCHEDULE_13G_X02/primary_doc.xml,base used in 13G; equals sum of the two rows
+sh_options,Options and share appreciation rights outstanding,5891937,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_opt_exercisable,Options exercisable,3469201,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_opt_strike,"Average exercise price, options incl. earnout options",10.29,CHF,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_earnout_options,Earnout options,198673,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,strike CHF 0.01
+sh_rsu,Restricted share units,1435901,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_warr_public,Public warrants,1706968,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_warr_private,Private warrants,151699,number,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_warr_strike,Public and private warrant strike,11.5,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_blk_warr,"BlackRock warrant, maximum shares",494259,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_blk_w1,BlackRock warrant tranche 1,361011,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,strike 12.17 USD
+sh_blk_w1_k,BlackRock warrant tranche 1 strike,12.17,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_blk_w2,BlackRock warrant tranche 2,133248,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,strike 18.64 USD
+sh_blk_w2_k,BlackRock warrant tranche 2 strike,18.64,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_blk_usable,BlackRock warrant usable before any draw,59310,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+sh_accure_max,"Shares due for Accure purchase, maximum",2050000,shares,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526341298/ocs-ex99_1.htm,issued at closing and after
+sh_all_in,All-in share count,79254451,shares,2026-12-07,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,"sum of outstanding, options, earnout options, RSUs, warrants, BlackRock warrant, Accure"
+sh_payoff_only,"Count with only RSUs, earnout options and Accure shares added",71009588,shares,2026-12-07,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,leaves out all options; some are in the money
+sh_earnout_shares,"Earnout shares, all vested by Feb 2026",3793995,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,"targets 15, 20, 25 USD"
+mcap_basic,Market value on outstanding shares,566.9,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,"67,325,014 x 8.42"
+mcap_all_in,"Market value on all-in count, no strike proceeds",667.3,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,"79,254,451 x 8.42"
+ev_basic,"Market value less cash, before Q4 2026 spending",264.9,USD m,2026-12-23,inference,https://mfn.se/one/a/oculis-holding/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts-6700a8b7,566.9 less 252.0 less 50.0; raise is gross
+issue1_shares,Shares issued,3654234,shares,2023-06-13,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,closed 5 and 13 June
+issue1_price,Issue price,11.5,USD,2023-06-13,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,closed 5 and 13 June
+issue1_gross,Gross proceeds,42.0,USD m,2023-06-13,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,closed 5 and 13 June
+issue2_shares,Shares issued,5000000,shares,2024-04-22,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,registered direct; Iceland listing
+issue2_price,Issue price,11.75,USD,2024-04-22,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,registered direct; Iceland listing
+issue2_gross,Gross proceeds,58.8,USD m,2024-04-22,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,registered direct; Iceland listing
+issue3_shares,Shares issued,5000000,shares,2025-02-28,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten; February 2025
+issue3_price,Issue price,20.0,USD,2025-02-28,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten; February 2025
+issue3_gross,Gross proceeds,100,USD m,2025-02-28,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten; February 2025
+issue4_shares,Shares issued,1929467,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,2025 warrant exercises; proceeds are inference
+issue4_price,Issue price,11.5,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,2025 warrant exercises; proceeds are inference
+issue4_gross,Gross proceeds,22.2,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,2025 warrant exercises; proceeds are inference
+issue5_shares,Shares issued,5432098,shares,2025-11-03,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten
+issue5_price,Issue price,20.25,USD,2025-11-03,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten
+issue5_gross,Gross proceeds,110,USD m,2025-11-03,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,underwritten
+issue6_shares,Shares issued,2250000,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,drip sales H1 2026; price is an average (inference)
+issue6_price,Issue price,27.24,USD,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,drip sales H1 2026; price is an average (inference)
+issue6_gross,Gross proceeds,61.3,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,drip sales H1 2026; price is an average (inference)
+issue7_shares,Shares issued,5405405,shares,2026-12-07,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,TCGX
+issue7_price,Issue price,9.25,USD,2026-12-07,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,TCGX
+issue7_gross,Gross proceeds,50,USD m,2026-12-07,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,TCGX
+merger_pipe,Merger: private placement proceeds,67.054,CHF m,2023-03-02,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,
+merger_cla,Merger: convertible loan proceeds,18.368,CHF m,2023-03-02,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,
+merger_trust,Merger: cash shell trust proceeds,12.014,CHF m,2023-03-02,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,
+merger_price,Merger private placement price,10.0,USD,2023-03-02,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,
+atm_cap,Drip sale programme limit,125,USD m,2026-11-03,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,amendment 1
+atm_left,Drip sale programme left,75,USD m,2026-12-07,inference,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,if the TCGX sale counts against it
+hold_lsp,"Shares held, LSP 7 (EQT)",6950294,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526191908/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_lsp_pct,"Holding, LSP 7 (EQT)",11.8,%,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526191908/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_tcgx,"Shares held, TCGX (TCG Crossover)",6075762,shares,2026-12-07,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526495957/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_tcgx_pct,"Holding, TCGX (TCG Crossover)",9.0,%,2026-12-07,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526495957/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_nanfung,"Shares held, Nan Fung / Pivotal",2909995,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+hold_nanfung_pct,"Holding, Nan Fung / Pivotal",5.0,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+hold_bvcf,"Shares held, BVCF",2436902,shares,2026-02-13,reported,https://www.sec.gov/Archives/edgar/data/1953530/000110465926035543/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_bvcf_pct,"Holding, BVCF",4.14,%,2026-02-13,reported,https://www.sec.gov/Archives/edgar/data/1953530/000110465926035543/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_mgmt,"Shares held, Directors and executives",3873226,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+hold_mgmt_pct,"Holding, Directors and executives",6.7,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+hold_sherif,"Shares held, Riad Sherif, CEO",1699553,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+hold_sherif_pct,"Holding, Riad Sherif, CEO",2.9,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_tranche,"Loan part size, three parts",25,CHF m,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,drawn in euro equivalent
+loan_extra,Optional extra loan,25,CHF m,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_drawn,Loan drawn,0,CHF m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+loan_r1,"Interest, part 1",9.7,%,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,cash plus added to debt
+loan_r2,"Interest, part 2",9.6,%,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_r3,"Interest, part 3",9.5,%,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_end_fee,End-of-loan fee,4.5,%,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_unused_fee,Fee on undrawn parts 1 and 2,0.75,% a year,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+loan_lapse_fee,"One-time fee if part 1 lapses unused, conditions apply",2.6,CHF m,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_ltv,Maximum debt to market value to draw,15,%,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_window12,"Last draw date, parts 1 and 2",20261115,yyyymmdd,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,no extension found
+loan_window3,"Last draw date, part 3",20261231,yyyymmdd,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+loan_maturity,Loan maturity,20291231,yyyymmdd,2025-07-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,2029-06-30 if interest-only period is shortened
+cash_usd,Cash and short-term investments,252.0,USD m,2026-09-30,reported,https://mfn.se/one/a/oculis-holding/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts-6700a8b7,
+cash_chf,Cash and short-term investments,210.291,CHF m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+cash_in_usd,Part held in dollars,56.3,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+cash_in_chf,Part held in francs,142.1,CHF m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,
+leases,Lease liabilities,2.8,CHF m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,not borrowing
+nol,Tax losses carried forward,106.9,CHF m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,seven-year limit
+nol_used,Tax losses used in transfer within the group,160.6,CHF m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+staff,Employees,60,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+runway_nov,"Cash lasts until, low end",2029.5,year,2026-11-03,guidance,https://mfn.se/one/a/oculis-holding/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts-6700a8b7,second half of 2029
+runway_dec,Cash lasts until,2030,year,2026-12-07,guidance,https://mfn.se/one/a/oculis-holding/oculis-announces-sale-of-50-million-of-shares-to-tcgx-through-its-at-the-market-atm-facility-15c1e080,into 2030
+rd_privosegtor_9m_2025,"Research spending, privosegtor",6825,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_privosegtor_9m_2026,"Research spending, privosegtor",19088,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_privosegtor_q3_2026,"Research spending, privosegtor",6491,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_licaminlimab_9m_2025,"Research spending, licaminlimab",5910,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_licaminlimab_9m_2026,"Research spending, licaminlimab",9359,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_licaminlimab_q3_2026,"Research spending, licaminlimab",4533,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_ocs01_9m_2025,"Research spending, ocs01",28732,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_ocs01_9m_2026,"Research spending, ocs01",14121,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_ocs01_q3_2026,"Research spending, ocs01",3609,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_other_9m_2025,"Research spending, other",2330,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_other_9m_2026,"Research spending, other",1815,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_other_q3_2026,"Research spending, other",421,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_2.htm,
+rd_fy2021,Research and development expenses,-9568.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+rd_fy2022,Research and development expenses,-22224.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+rd_fy2023,Research and development expenses,-29247.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+rd_fy2024,Research and development expenses,-52083.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+rd_fy2025,Research and development expenses,-57085.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+rd_9m_2025,Research and development expenses,-43797.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_9m_2026,Research and development expenses,-44383.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q1_2024,Research and development expenses,-10856.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q2_2024,Research and development expenses,-16465.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q3_2024,Research and development expenses,-12999.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q4_2024,Research and development expenses,-11763.0,CHF 000,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,year less nine months; signs as printed; full lines in accounts.csv
+rd_q1_2025,Research and development expenses,-14771.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q2_2025,Research and development expenses,-14909.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q3_2025,Research and development expenses,-14117.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q4_2025,Research and development expenses,-13288.0,CHF 000,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,year less nine months; signs as printed; full lines in accounts.csv
+rd_q1_2026,Research and development expenses,-14046.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q2_2026,Research and development expenses,-15283.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+rd_q3_2026,Research and development expenses,-15054.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_fy2021,General and administrative expenses,-4624.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+ga_fy2022,General and administrative expenses,-11064.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+ga_fy2023,General and administrative expenses,-17487.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+ga_fy2024,General and administrative expenses,-21807.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+ga_fy2025,General and administrative expenses,-25786.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+ga_9m_2025,General and administrative expenses,-18030.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_9m_2026,General and administrative expenses,-25077.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q1_2024,General and administrative expenses,-4694.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q2_2024,General and administrative expenses,-6265.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q3_2024,General and administrative expenses,-5348.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q4_2024,General and administrative expenses,-5500.0,CHF 000,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,year less nine months; signs as printed; full lines in accounts.csv
+ga_q1_2025,General and administrative expenses,-5488.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q2_2025,General and administrative expenses,-6120.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q3_2025,General and administrative expenses,-6422.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q4_2025,General and administrative expenses,-7756.0,CHF 000,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,year less nine months; signs as printed; full lines in accounts.csv
+ga_q1_2026,General and administrative expenses,-7891.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q2_2026,General and administrative expenses,-8595.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ga_q3_2026,General and administrative expenses,-8591.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_fy2021,Operating loss,-13232.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+oploss_fy2022,Operating loss,-32376.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+oploss_fy2023,Operating loss,-80714.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+oploss_fy2024,Operating loss,-73204.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+oploss_fy2025,Operating loss,-81672.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+oploss_9m_2025,Operating loss,-61039.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_9m_2026,Operating loss,-68934.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q1_2024,Operating loss,-15328.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q2_2024,Operating loss,-22485.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q3_2024,Operating loss,-18131.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q4_2024,Operating loss,-17260.0,CHF 000,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,year less nine months; signs as printed; full lines in accounts.csv
+oploss_q1_2025,Operating loss,-19974.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q2_2025,Operating loss,-20768.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q3_2025,Operating loss,-20296.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q4_2025,Operating loss,-20633.0,CHF 000,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,year less nine months; signs as printed; full lines in accounts.csv
+oploss_q1_2026,Operating loss,-21728.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q2_2026,Operating loss,-23568.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+oploss_q3_2026,Operating loss,-23638.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_fy2021,Loss for the period,-18552.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+netloss_fy2022,Loss for the period,-38698.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+netloss_fy2023,Loss for the period,-88802.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+netloss_fy2024,Loss for the period,-85777.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+netloss_fy2025,Loss for the period,-98957.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+netloss_9m_2025,Loss for the period,-75443.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_9m_2026,Loss for the period,-57058.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q1_2024,Loss for the period,-16093.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q2_2024,Loss for the period,-20839.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q3_2024,Loss for the period,-20190.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q4_2024,Loss for the period,-28655.0,CHF 000,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,year less nine months; signs as printed; full lines in accounts.csv
+netloss_q1_2025,Loss for the period,-33213.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q2_2025,Loss for the period,-25375.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q3_2025,Loss for the period,-16855.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q4_2025,Loss for the period,-23514.0,CHF 000,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,year less nine months; signs as printed; full lines in accounts.csv
+netloss_q1_2026,Loss for the period,-28852.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q2_2026,Loss for the period,-9970.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+netloss_q3_2026,Loss for the period,-18236.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ocf_fy2025,Net cash outflow for operating activities,-66304.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+ocf_9m_2025,Net cash outflow for operating activities,-49623.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+ocf_9m_2026,Net cash outflow for operating activities,-54531.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+sbc_fy2021,Share-based compensation expense,328.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+sbc_fy2022,Share-based compensation expense,804.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+sbc_fy2023,Share-based compensation expense,3608.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+sbc_fy2024,Share-based compensation expense,9782.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+sbc_fy2025,Share-based compensation expense,16044.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+sbc_9m_2025,Share-based compensation expense,11732.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+sbc_9m_2026,Share-based compensation expense,18361.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_fy2022,Total equity,-97991.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+equity_fy2023,Total equity,93728.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+equity_fy2024,Total equity,73383.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+equity_fy2025,Total equity,196070.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+equity_q1_2024,Total equity,79033.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q2_2024,Total equity,112826.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q3_2024,Total equity,95228.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q1_2025,Total equity,162626.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q2_2025,Total equity,143096.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q3_2025,Total equity,130594.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q1_2026,Total equity,196648.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q2_2026,Total equity,219337.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+equity_q3_2026,Total equity,208752.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_fy2021,Fair value adjustment on warrant liabilities,0.0,CHF 000,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+warr_fv_fy2022,Fair value adjustment on warrant liabilities,0.0,CHF 000,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+warr_fv_fy2023,Fair value adjustment on warrant liabilities,-3431.0,CHF 000,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024033144/ocs-20231231.htm,signs as printed; full lines in accounts.csv
+warr_fv_fy2024,Fair value adjustment on warrant liabilities,-15531.0,CHF 000,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025037224/ocs-20241231.htm,signs as printed; full lines in accounts.csv
+warr_fv_fy2025,Fair value adjustment on warrant liabilities,-12294.0,CHF 000,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,signs as printed; full lines in accounts.csv
+warr_fv_9m_2025,Fair value adjustment on warrant liabilities,-9056.0,CHF 000,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_9m_2026,Fair value adjustment on warrant liabilities,7273.0,CHF 000,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q1_2024,Fair value adjustment on warrant liabilities,-3069.0,CHF 000,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024055756/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q2_2024,Fair value adjustment on warrant liabilities,1370.0,CHF 000,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024100990/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q3_2024,Fair value adjustment on warrant liabilities,-445.0,CHF 000,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017024123266/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q1_2025,Fair value adjustment on warrant liabilities,-11911.0,CHF 000,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000095017025066993/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q2_2025,Fair value adjustment on warrant liabilities,-234.0,CHF 000,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525185344/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q3_2025,Fair value adjustment on warrant liabilities,3089.0,CHF 000,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312525274212/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q1_2026,Fair value adjustment on warrant liabilities,-7983.0,CHF 000,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526216741/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q2_2026,Fair value adjustment on warrant liabilities,12100.0,CHF 000,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526338054/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+warr_fv_q3_2026,Fair value adjustment on warrant liabilities,3156.0,CHF 000,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,signs as printed; full lines in accounts.csv
+acu_n,ACUITY patients enrolled,36,people,2024-09,reported,https://clinicaltrials.gov/study/NCT04762017,
+acu_n_drug,"Analysed, 3 mg/kg",15,people,2024-09,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_n_low,"Analysed, 2 mg/kg",4,people,2024-09,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_n_pbo,"Analysed, placebo",14,people,2024-09,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_m3_drug,"Pale-chart letters gained, month 3, drug",48.1,letters,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_m3_pbo,"Pale-chart letters gained, month 3, placebo",30.0,letters,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_m3_diff,"Difference, month 3",18.15,letters,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,nominal p=0.004
+acu_m3_p,"p-value, month 3",0.004,p,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,nominal
+acu_m6_drug,"Pale-chart letters gained, month 6, drug",51.6,letters,month 6,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_m6_pbo,"Pale-chart letters gained, month 6, placebo",36.9,letters,month 6,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_m6_diff,"Difference, month 6",14.76,letters,month 6,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,p=0.012
+acu_resp_drug,"Gained 15 letters or more, drug",93.3,%,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,14 of 15
+acu_resp_pbo,"Gained 15 letters or more, placebo",61.5,%,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,8 of 13
+acu_resp_p,p-value on 15-letter gain,0.0691,p,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,"post hoc Fisher test; recomputed, same"
+acu_resp30_drug,"Gained 30 letters or more, drug",80,%,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_resp30_pbo,"Gained 30 letters or more, placebo",38.5,%,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,p=0.0510
+acu_gc_drug,"Nerve cell layer lost, drug",12.0,microns,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,one-sided p=0.049
+acu_gc_pbo,"Nerve cell layer lost, placebo",21.2,microns,month 3,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_base_drug,"Starting normal-chart sight, drug",54.1,letters,baseline,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,imbalance favours drug
+acu_base_pbo,"Starting normal-chart sight, placebo",42.6,letters,baseline,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+acu_ha_drug,"Headache, drug, of 15",4,people,2024-09,reported,https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-003147-29/results,
+acu_ha_pbo,"Headache, placebo, of 14",1,people,2024-09,reported,https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-003147-29/results,
+p1_n,PIONEER-1 planned size,210,people,2026,reported,https://clinicaltrials.gov/study/NCT07623668,two drug to one placebo
+p1_pcd,PIONEER-1 main measure complete,202712,yyyymm,2026,guidance,https://clinicaltrials.gov/study/NCT07623668,estimate
+p1_sites,PIONEER-1 planned sites,60,sites,2026-12-08,guidance,https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/,about half open
+p2_n,PIONEER-2 planned size,210,people,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+pw_93,Chance PIONEER-1 wins if 93.3% respond,100,%,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,"140 v 70, placebo 61.5%, two-sided 5%, rounded"
+pw_85,Chance PIONEER-1 wins if 85% respond,96.5,%,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,same basis
+pw_80,Chance PIONEER-1 wins if 80% respond,81.5,%,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,same basis
+pw_75,Chance PIONEER-1 wins if 75% respond,52.5,%,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,same basis
+pw_70,Chance PIONEER-1 wins if 70% respond,23.7,%,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,same basis
+d1_n,DIAMOND-1 enrolled,404,people,2026-05-29,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-topline-results-from-diamond-phase-3-trials-with-ocs-01-in-diabetic-macular-edema-3e6ec159,
+d1_va_drug,"DIAMOND-1 letters gained, OCS-01",1.2,letters,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d1_va_veh,"DIAMOND-1 letters gained, dummy drop",5.1,letters,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d1_cst_drug,"DIAMOND-1 retina thickness change, OCS-01",-51.8,microns,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d1_cst_veh,"DIAMOND-1 retina thickness change, dummy drop",-31.7,microns,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d2_n,DIAMOND-2 enrolled,401,people,2026-05-29,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-topline-results-from-diamond-phase-3-trials-with-ocs-01-in-diabetic-macular-edema-3e6ec159,
+d2_va_drug,"DIAMOND-2 letters gained, OCS-01",4.6,letters,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d2_va_veh,"DIAMOND-2 letters gained, dummy drop",5.2,letters,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d2_cst_drug,"DIAMOND-2 retina thickness change, OCS-01",-64.3,microns,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+d2_cst_veh,"DIAMOND-2 retina thickness change, dummy drop",-18.8,microns,week 52,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526248946/ocs-ex99_2.htm,
+dme_early_drug,"Earlier trial letters gained, OCS-01",2.62,letters,week 12,reported,https://clinicaltrials.gov/study/NCT05343156,99 people
+dme_early_veh,"Earlier trial letters gained, dummy drop",1.04,letters,week 12,reported,https://clinicaltrials.gov/study/NCT05343156,45 people
+opt1_drug,"OPTIMIZE-1 inflammation cleared, OCS-01",57.2,%,2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+opt1_veh,"OPTIMIZE-1 inflammation cleared, dummy drop",24.0,%,2023,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+lic_p2a_drug,"Phase 2a discomfort change, drug",-7.9,points,day 29,reported,https://pubmed.ncbi.nlm.nih.gov/35821785/,p=0.04
+lic_p2a_veh,"Phase 2a discomfort change, dummy drop",-3.6,points,day 29,reported,https://pubmed.ncbi.nlm.nih.gov/35821785/,
+lic_cc_drug,"Phase 2a discomfort change, CC gene type, drug",-29.5,points,day 29,reported,https://pubmed.ncbi.nlm.nih.gov/38416549/,PAPER RETRACTED 2024-10-01; 4 patients
+lic_cc_n,"CC gene type patients on drug, Phase 2a",4,people,Phase 2a,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,8 on dummy drop
+lic_rel_all,"RELIEF corneal staining, everyone, difference",-0.12,grade,2024,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-positive-topline-results-of-phase-2b-relief-trial-with-licaminlimab-designed-to-transform-the-treatment-paradigm-of-dry-eye-disease-with-a-precision-medicine-strategy-a4ffa45b,90% range -0.378 to 0.134
+lic_rel_cc,"RELIEF corneal staining, CC gene type, difference",-0.59,grade,2024,reported,https://mfn.se/one/a/oculis-holding/oculis-announces-positive-topline-results-of-phase-2b-relief-trial-with-licaminlimab-designed-to-transform-the-treatment-paradigm-of-dry-eye-disease-with-a-precision-medicine-strategy-a4ffa45b,90% range -1.165 to -0.017; 12 v 10 people
+lic_rel_cc_lo,"RELIEF CC, low end at 95%",-1.29,grade,2024,inference,https://mfn.se/one/a/oculis-holding/oculis-announces-positive-topline-results-of-phase-2b-relief-trial-with-licaminlimab-designed-to-transform-the-treatment-paradigm-of-dry-eye-disease-with-a-precision-medicine-strategy-a4ffa45b,converted from 90%
+lic_rel_cc_hi,"RELIEF CC, high end at 95%",0.11,grade,2024,inference,https://mfn.se/one/a/oculis-holding/oculis-announces-positive-topline-results-of-phase-2b-relief-trial-with-licaminlimab-designed-to-transform-the-treatment-paradigm-of-dry-eye-disease-with-a-precision-medicine-strategy-a4ffa45b,includes no effect
+pre1_n,PREDICT-1 enrolled,176,people,2026-11,reported,https://clinicaltrials.gov/study/NCT07548632,two-thirds gene carriers
+pre1_target,Management hope for gap in gene carriers,8.6,points,2026-12,guidance,https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/,double the earlier 4.3
+pre_total,Whole dry eye programme size,650,people,2026-11,guidance,https://stockanalysis.com/stocks/ocs/transcripts/788421-3rd-annual-guggenheim-healthcare-innovation-conference/,four trials
+pre_cost,"Cost of each dry eye trial, less than",10,USD m,2026-11,guidance,https://stockanalysis.com/stocks/ocs/transcripts/788421-3rd-annual-guggenheim-healthcare-innovation-conference/,
+cc_eur,"Share with CC gene type, European",19.9,%,1000 Genomes phase 3,reported,https://rest.ensembl.org/variation/human/rs1800693?pops=1;population_genotypes=1;content-type=application/json,rs1800693
+cc_afr,"Share with CC gene type, African",12.7,%,1000 Genomes phase 3,reported,https://rest.ensembl.org/variation/human/rs1800693?pops=1;population_genotypes=1;content-type=application/json,rs1800693
+cc_amr,"Share with CC gene type, American, mixed",10.4,%,1000 Genomes phase 3,reported,https://rest.ensembl.org/variation/human/rs1800693?pops=1;population_genotypes=1;content-type=application/json,rs1800693
+cc_sas,"Share with CC gene type, South Asian",9.6,%,1000 Genomes phase 3,reported,https://rest.ensembl.org/variation/human/rs1800693?pops=1;population_genotypes=1;content-type=application/json,rs1800693
+cc_eas,"Share with CC gene type, East Asian",1.8,%,1000 Genomes phase 3,reported,https://rest.ensembl.org/variation/human/rs1800693?pops=1;population_genotypes=1;content-type=application/json,rs1800693
+odds_eye_phase_1_passes,"Phase 1 passes, eye",71.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_eye_phase_2_passes,"Phase 2 passes, eye",35.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_eye_phase_3_passes,"Phase 3 passes, eye",51.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_eye_filing_approved,"Filing approved, eye",91.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_eye_phase_2_to_approval,"Phase 2 to approval, eye",16.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_eye_phase_3_to_approval,"Phase 3 to approval, eye",46.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_phase_1_passes,"Phase 1 passes, nerve",47.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_phase_2_passes,"Phase 2 passes, nerve",26.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_phase_3_passes,"Phase 3 passes, nerve",53.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_filing_approved,"Filing approved, nerve",86.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_phase_2_to_approval,"Phase 2 to approval, nerve",12.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_nerve_phase_3_to_approval,"Phase 3 to approval, nerve",46.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_phase_1_passes,"Phase 1 passes, rare",67.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_phase_2_passes,"Phase 2 passes, rare",44.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_phase_3_passes,"Phase 3 passes, rare",60.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_filing_approved,"Filing approved, rare",93.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_phase_2_to_approval,"Phase 2 to approval, rare",25.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_rare_phase_3_to_approval,"Phase 3 to approval, rare",56.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_phase_1_passes,"Phase 1 passes, all",52.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_phase_2_passes,"Phase 2 passes, all",28.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_phase_3_passes,"Phase 3 passes, all",57.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_filing_approved,"Filing approved, all",90.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_phase_2_to_approval,"Phase 2 to approval, all",15.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_all_phase_3_to_approval,"Phase 3 to approval, all",52.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_marker_phase_2_passes,"Phase 2 passes, patients picked by marker",46.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,do not apply to licaminlimab: marker paper retracted
+odds_marker_phase_3_passes,"Phase 3 passes, patients picked by marker",68.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,do not apply to licaminlimab: marker paper retracted
+odds_marker_filing_approved,"Filing approved, patients picked by marker",96.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,do not apply to licaminlimab: marker paper retracted
+odds_marker_phase_3_to_approval,"Phase 3 to approval, patients picked by marker",65.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,do not apply to licaminlimab: marker paper retracted
+on_us,"Optic neuritis rate, Olmsted County US",3.9,"per 100,000",study,reported,https://pubmed.ncbi.nlm.nih.gov/32707199/,
+on_uk,"Optic neuritis rate, UK",3.7,"per 100,000",study,reported,https://pubmed.ncbi.nlm.nih.gov/33017023/,
+on_dk,"Optic neuritis rate, Denmark",3.28,"per 100,000",study,reported,https://pubmed.ncbi.nlm.nih.gov/28980518/,
+on_mil,"Optic neuritis rate, US military",8.1,"per 100,000",study,reported,https://pubmed.ncbi.nlm.nih.gov/34417807/,source Oculis cites
+on_claim,"US optic neuritis cases, company claim",30000,cases a year,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,"company claim: over 30,000"
+on_mis,Sent in with optic neuritis but had something else,59.8,%,study,reported,https://pubmed.ncbi.nlm.nih.gov/29222573/,122 people
+on_ivsteroid,"Given a steroid drip within 30 days, US insurer data",18.2,%,2000-2016,reported,https://pubmed.ncbi.nlm.nih.gov/31140885/,
+on_visit_lo,"Visits leading to a steroid drip within 7 days, low",2.93,%,2016-2024,reported,https://pubmed.ncbi.nlm.nih.gov/42779082/,"visits, not patients"
+on_visit_hi,"Visits leading to a steroid drip within 7 days, high",4.62,%,2016-2024,reported,https://pubmed.ncbi.nlm.nih.gov/42779082/,"visits, not patients"
+naion_rate,"NAION rate, over 50, Olmsted County",10.2,"per 100,000",1997,reported,https://pubmed.ncbi.nlm.nih.gov/9186104/,22 cases
+naion_us_paper,"US NAION cases, paper estimate",5700,cases a year,1997,reported,https://pubmed.ncbi.nlm.nih.gov/9186104/,
+naion_claim,"US NAION cases, company claim",30000,cases a year,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,"company claim: over 30,000"
+naion_dompe,"US NAION cases, rival estimate",6000,cases a year,2025-10,reported,https://dompe.com/media/news/press-release/dompe-s-program-in-naion-selected-for-landmark-fda-commissioner-s-national-priority-voucher-program/,
+naion_us_now,"US NAION cases, old rate on 2024 population over 50",12579,cases a year,2024,inference,https://pubmed.ncbi.nlm.nih.gov/9186104/,"123.3m people over 50, World Bank"
+naion_medicare,"NAION rate, Medicare over 67",82,"per 100,000",study,reported,https://pubmed.ncbi.nlm.nih.gov/21439645/,
+ms_relapse,"US treated MS relapses, company count",170000,a year,2026-11,reported,https://mfn.se/one/a/oculis-holding/oculis-reports-q3-2026-financial-results-and-builds-momentum-toward-multiple-upcoming-pipeline-catalysts-6700a8b7,company claim
+ms_us,"People with MS, US",744781,people,study,reported,https://pubmed.ncbi.nlm.nih.gov/37184850/,
+ded_us,US adults with a dry eye diagnosis,16.4,m people,2013,reported,https://pubmed.ncbi.nlm.nih.gov/28705660/,
+ded_cc_lo,"US moderate to severe dry eye with gene type, low",1.3,m people,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,company claim
+ded_cc_hi,"US moderate to severe dry eye with gene type, high",1.9,m people,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,company claim
+price_assumed,"Company example price, optic neuritis",100000,USD a patient,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+on_market_claim,"US optic neuritis market, company",3.5,USD bn,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+on_market_mine,"US optic neuritis market at 13,260 cases, 18.2% treated, 100,000 USD",241.3,USD m,2024,inference,https://pubmed.ncbi.nlm.nih.gov/32707199/,
+pop_us,"Population, US",340.0,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_us_lo,"Optic neuritis cases a year, US, at 3.28 per 100,000",11152,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_us_mid,"Optic neuritis cases a year, US, at 3.9 per 100,000",13260,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_us_hi,"Optic neuritis cases a year, US, at 8.1 per 100,000",27540,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_japan,"Population, Japan",124.0,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_japan_lo,"Optic neuritis cases a year, Japan, at 3.28 per 100,000",4066,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_japan_mid,"Optic neuritis cases a year, Japan, at 3.9 per 100,000",4835,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_japan_hi,"Optic neuritis cases a year, Japan, at 8.1 per 100,000",10042,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_germany,"Population, Germany",83.5,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_germany_lo,"Optic neuritis cases a year, Germany, at 3.28 per 100,000",2739,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_germany_mid,"Optic neuritis cases a year, Germany, at 3.9 per 100,000",3257,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_germany_hi,"Optic neuritis cases a year, Germany, at 8.1 per 100,000",6765,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_uk,"Population, UK",69.3,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_uk_lo,"Optic neuritis cases a year, UK, at 3.28 per 100,000",2272,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_uk_mid,"Optic neuritis cases a year, UK, at 3.9 per 100,000",2702,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_uk_hi,"Optic neuritis cases a year, UK, at 8.1 per 100,000",5612,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_france,"Population, France",68.8,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_france_lo,"Optic neuritis cases a year, France, at 3.28 per 100,000",2256,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_france_mid,"Optic neuritis cases a year, France, at 3.9 per 100,000",2682,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_france_hi,"Optic neuritis cases a year, France, at 8.1 per 100,000",5571,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_italy,"Population, Italy",59.0,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_italy_lo,"Optic neuritis cases a year, Italy, at 3.28 per 100,000",1934,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_italy_mid,"Optic neuritis cases a year, Italy, at 3.9 per 100,000",2299,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_italy_hi,"Optic neuritis cases a year, Italy, at 8.1 per 100,000",4776,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_spain,"Population, Spain",48.9,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_spain_lo,"Optic neuritis cases a year, Spain, at 3.28 per 100,000",1603,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_spain_mid,"Optic neuritis cases a year, Spain, at 3.9 per 100,000",1906,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_spain_hi,"Optic neuritis cases a year, Spain, at 8.1 per 100,000",3959,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+pop_switzerland,"Population, Switzerland",9.0,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
+on_cases_switzerland_lo,"Optic neuritis cases a year, Switzerland, at 3.28 per 100,000",295,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_switzerland_mid,"Optic neuritis cases a year, Switzerland, at 3.9 per 100,000",351,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+on_cases_switzerland_hi,"Optic neuritis cases a year, Switzerland, at 8.1 per 100,000",730,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
+comp_tep20,Tepezza sales,820.0,USD m,2020,reported,https://www.sec.gov/Archives/edgar/data/1492426/000119312523055123/d379166dex991.htm,
+comp_tep21,Tepezza sales,1661.3,USD m,2021,reported,https://www.sec.gov/Archives/edgar/data/1492426/000119312523055123/d379166dex991.htm,
+comp_tep22,Tepezza sales,1965.7,USD m,2022,reported,https://www.sec.gov/Archives/edgar/data/1492426/000119312523055123/d379166dex991.htm,
+comp_tep24,Tepezza sales,1851,USD m,2024,reported,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,
+comp_tep25,Tepezza sales,1903,USD m,2025,reported,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,
+comp_upl21,Uplizna sales,60.8,USD m,2021,reported,https://www.sec.gov/Archives/edgar/data/1492426/000119312523055123/d379166dex991.htm,
+comp_upl22,Uplizna sales,154.6,USD m,2022,reported,https://www.sec.gov/Archives/edgar/data/1492426/000119312523055123/d379166dex991.htm,
+comp_upl24,Uplizna sales,379,USD m,2024,reported,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,
+comp_upl25,Uplizna sales,655,USD m,2025,reported,https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results,
+comp_syf23,Syfovre sales,275.2,USD m,2023,reported,https://seekingalpha.com/pr/20410421,
+comp_syf24,Syfovre sales,611.8,USD m,2024,reported,https://seekingalpha.com/pr/20410421,
+comp_syf25,Syfovre sales,586.9,USD m,2025,reported,https://seekingalpha.com/pr/20410421,
+comp_ize24,Izervay sales,58.3,JPY bn,FY to Mar 2025,reported,https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/4q2025_script_en.pdf,
+comp_ize25,Izervay sales,77.6,JPY bn,FY to Mar 2026,reported,https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/4q2025_script_en.pdf,
+comp_mie25,Miebo sales,316,USD m,2025,reported,https://www.fool.com/earnings/call-transcripts/2026/04/21/bausch-lomb-blco-q4-2025-earnings-transcript/,
+comp_xii22,Xiidra sales,487,USD m,2022,reported,https://finance.yahoo.com/news/bausch-lomb-buy-dry-eye-111238198.html,secondary
+comp_xii25,Xiidra sales,331,USD m,2025,reported,https://www.fool.com/earnings/call-transcripts/2026/04/21/bausch-lomb-blco-q4-2025-earnings-transcript/,
+comp_xde24,Xdemvy sales,180.1,USD m,2024,reported,https://www.barchart.com/story/news/372205/tarsus-reports-fourth-quarter-and-full-year-2025-financial-results-and-recent-business-achievements,"search summary, secondary"
+comp_xde25,Xdemvy sales,451.4,USD m,2025,reported,https://www.barchart.com/story/news/372205/tarsus-reports-fourth-quarter-and-full-year-2025-financial-results-and-recent-business-achievements,"search summary, secondary"
+comp_vev25,Vevye sales,88.7,USD m,2025,reported,https://www.barchart.com/story/news/1857855/harrow-announces-first-quarter-2026-financial-results,"search summary, secondary"
+comp_tyr23,Tyrvaya sales,41.7,USD m,2023,reported,https://www.sec.gov/Archives/edgar/data/1792044/000179204424000008/vtrs-20231231.htm,quoted in a search summary of the filing
+comp_eys21,Eysuvis sales,6.3,USD m,2021,reported,https://alcon.com/media-release/alcon-acquire-eysuvis-adding-its-ophthalmic-eye-drop-portfolio,
+comp_eyl25,Eylea and Eylea HD US sales,4400,USD m,2025,reported,https://www.barchart.com/story/news/37318256/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,"search summary, secondary; down 27%"
+comp_act26q3,Acthar Gel sales,226.5,USD m,Q3 2026,reported,https://www.biospace.com/press-releases/keenova-reports-third-quarter-2026-financial-results,
+comp_act25q3,Acthar Gel sales,181.4,USD m,Q3 2025,reported,https://www.biospace.com/press-releases/keenova-reports-third-quarter-2026-financial-results,
+comp_act26_9m,Acthar Gel sales,600.7,USD m,9M 2026,reported,https://www.biospace.com/press-releases/keenova-reports-third-quarter-2026-financial-results,
+comp_tyr_wd,Tyrvaya write-down by Viatris,177.8,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000057/vtrs-20260930.htm,
+price_tep_vial,Tepezza list price a vial,14900,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
+price_tep_course,Tepezza list price a course,343000,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
+price_tep_net,Tepezza net price a patient a year,200000,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
+price_acthar,"Acthar Gel list price, 5 mL vial",45600,USD,2026,reported,https://www.medfinder.com/blog/how-to-save-money-on-acthar-coupons-discounts-patient-assistance,secondary
+price_oxervate_ca,"Oxervate course, Canada",118230,CAD,2022,reported,https://cadth.ca/sites/default/files/DRR/2022/SR0704-Oxervate%20combined.pdf,eight weeks
+price_miebo,Miebo list price a month,771,USD,2023,reported,https://www.managedhealthcareexecutive.com/view/bausch-lomb-launches-miebo-for-dry-eye-disease,secondary
+price_xiidra,Xiidra coupon price a month,726,USD,2026,reported,https://www.goodrx.com/xiidra/how-much-is-xiidra-without-insurance,"secondary, search summary"
+price_tryptyr,Tryptyr coupon price a month,862,USD,2026,reported,https://www.goodrx.com/xiidra/how-much-is-xiidra-without-insurance,"secondary, search summary"
+price_vevye,Vevye coupon price a month,299,USD,2026,reported,https://www.goodrx.com/xiidra/how-much-is-xiidra-without-insurance,"secondary, search summary"
+deal_hzn,Horizon bought by Amgen,27800,USD m,2023-10-06,reported,https://amgen.com/newsroom/press-releases/2023/10/amgen-completes-acquisition-of-horizon-therapeutics-plc,116.50 a share
+deal_iver,Iveric bought by Astellas,5900,USD m,2023-04,reported,https://www.sec.gov/Archives/edgar/data/1410939/000110465923053477/tm2314189d1_ex99-1.htm,"40 a share, 64% premium"
+deal_apls,Apellis bought by Biogen,5600,USD m,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/875045/000119312526134889/d14986dex992.htm,41 a share plus up to 4
+deal_ollin,"Ollin bought by J&J, upfront",2200,USD m,2026-11-16,reported,https://www.ophthalmologytimes.com/view/johnson-johnson-to-acquire-ollin-biosciences-in-deal-worth-up-to-3-3-billion,secondary
+deal_eyebio,"EyeBio bought by Merck, upfront",1300,USD m,2024,reported,https://www.merck.com/news/merck-to-acquire-eyebio,"up to 3,000"
+deal_aerie,Aerie bought by Alcon,770,USD m,2022-08,reported,https://www.sec.gov/Archives/edgar/data/1337553/000119312522226705/d279271dex991.htm,"15.25 a share, 37% premium"
+deal_alk,"Alkeus bought by Tarsus, upfront",450,USD m,2026-08,reported,https://www.biospace.com/press-releases/tarsus-pharmaceuticals-to-acquire-alkeus-pharmaceuticals-and-advance-eye-care-leadership-position,search summary
+deal_oyst,"Oyster Point bought by Viatris, with debt",415,USD m,2022-11,reported,https://www.sec.gov/Archives/edgar/data/1792044/000119312522278606/d496725dex991.htm,11 a share plus up to 2
+deal_perf,"Perfuse bought by Bayer, upfront",300,USD m,2026-05-06,reported,https://finance.yahoo.com/sectors/healthcare/articles/bayer-buy-perfuse-2-45b-120200187.html,"secondary; up to 2,450"
+deal_tyr,"Tyrvaya sold to Harrow, upfront",30,USD m,2026,reported,https://clspectrum.com/news/2026/harrow-acquires-global-rights-to-tyrvaya/,up to 70 more
+deal_xii19,"Xiidra bought by Novartis, upfront",3400,USD m,2019,reported,https://finance.yahoo.com/news/bausch-lomb-buy-dry-eye-111238198.html,secondary
+deal_xii23,"Xiidra and others bought by Bausch + Lomb, upfront",1750,USD m,2023,reported,https://finance.yahoo.com/news/bausch-lomb-buy-dry-eye-111238198.html,secondary; up to 750 more
+deal_eys,"Eysuvis and Inveltys bought by Alcon, upfront",60,USD m,2022,reported,https://alcon.com/media-release/alcon-acquire-eysuvis-adding-its-ophthalmic-eye-drop-portfolio,
+acc_cash,"Accure purchase, cash",3.8,USD m,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526341298/ocs-ex99_1.htm,
+acc_ms_ended,"Accure milestones ended by the purchase, up to",87.9,CHF m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+nvs_ms,"Novartis milestones still payable, up to",76.9,CHF m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/ocs-ex99_1.htm,97.0m USD
+nvs_paid,"Paid to Novartis for licence, cash",4.7,CHF m,2018,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,"plus 401,709 shares"
+pat_priv_mol,Privosegtor molecule patent ends,2031,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,before extensions
+pat_priv_dose,"Privosegtor dosing and combination patents end, mostly pending",2040,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+pat_lic_mol,"Licaminlimab molecule patents end, latest",2031,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+pat_lic_gene,Licaminlimab gene test patent ends,2037,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526091446/ocs-20251231.htm,
+cons_rev_2026,Consensus sales,0.74,"m, currency not stated",2026,consensus,https://financialmodelingprep.com/,"FMP connector, analyst/financial-estimates, 2026-12-24; 7 analysts"
+cons_eps_2026,Consensus earnings per share,-1.41,currency not stated,2026,consensus,https://financialmodelingprep.com/,FMP connector; 6 analysts
+cons_rev_2027,Consensus sales,3.001,"m, currency not stated",2027,consensus,https://financialmodelingprep.com/,"FMP connector, analyst/financial-estimates, 2026-12-24; 7 analysts"
+cons_eps_2027,Consensus earnings per share,-1.516,currency not stated,2027,consensus,https://financialmodelingprep.com/,FMP connector; 6 analysts
+cons_rev_2028,Consensus sales,6.398,"m, currency not stated",2028,consensus,https://financialmodelingprep.com/,"FMP connector, analyst/financial-estimates, 2026-12-24; 6 analysts"
+cons_eps_2028,Consensus earnings per share,-1.633,currency not stated,2028,consensus,https://financialmodelingprep.com/,FMP connector; 6 analysts
+cons_rev_2029,Consensus sales,68.81,"m, currency not stated",2029,consensus,https://financialmodelingprep.com/,"FMP connector, analyst/financial-estimates, 2026-12-24; 4 analysts"
+cons_eps_2029,Consensus earnings per share,-2.079,currency not stated,2029,consensus,https://financialmodelingprep.com/,"FMP connector; 3 analysts; weak, under 4"
+cons_rev_2030,Consensus sales,270.72,"m, currency not stated",2030,consensus,https://financialmodelingprep.com/,"FMP connector, analyst/financial-estimates, 2026-12-24; 3 analysts"
+cons_eps_2030,Consensus earnings per share,-0.15,currency not stated,2030,consensus,https://financialmodelingprep.com/,"FMP connector; 2 analysts; weak, under 4"
+pt_low,"Price target, low",17.05,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ocs/forecast/,10 analysts; secondary
+pt_avg,"Price target, average",35.34,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ocs/forecast/,10 analysts; secondary
+pt_med,"Price target, middle",38.21,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ocs/forecast/,10 analysts; secondary
+pt_high,"Price target, high",40.34,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ocs/forecast/,10 analysts; secondary
+cons_eps_2026_b,"Consensus earnings per share, second source",-1.43,CHF,2026,consensus,https://stockanalysis.com/stocks/ocs/forecast/,8 analysts
+cons_eps_2027_b,"Consensus earnings per share, second source",-1.45,CHF,2027,consensus,https://stockanalysis.com/stocks/ocs/forecast/,
+ins_sherif_sell,"Shares sold by Riad Sherif, preset plan for tax",25000,shares,2026-03-13,reported,https://mfn.se/one/a/oculis-holding/oculis-publishes-notifications-of-transactions-by-persons-discharging-managerial-responsibilities-38add544,average price 27.12 USD
+ins_ack_buy,Shares bought by Christina Ackermann,3708,shares,2026-03-13,reported,https://mfn.se/one/a/oculis-holding/oculis-publishes-notifications-of-transactions-by-persons-discharging-managerial-responsibilities-37051b0f,average price 27.05 USD
+ins_sherif_buy,Shares bought by Riad Sherif,4668,shares,2026-06-09,reported,https://ml-eu.globenewswire.com/Resource/Download/64a2593e-af9f-4fe7-8de6-97df74939e7e,average price 10.97 USD
+ins_cheung_buy,Shares bought by Sylvia Cheung,5200,shares,2026-06-10,reported,https://ml-eu.globenewswire.com/Resource/Download/09e4b41b-2aed-4338-b98f-ad52014a5d6f,average price 11.45 USD
+ins_carnot_buy,Shares bought by Lionel Carnot,6875,shares,2026-09-14,reported,https://ml-eu.globenewswire.com/Resource/Download/90c3a7b4-3f5e-47f5-9bc2-40f1767347f8,average price 10.6301 USD

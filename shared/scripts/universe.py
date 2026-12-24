@@ -40,6 +40,11 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  '304360':('S.Biomedics', None, 'a/KOSDAQ-304360', 'KRW', 'XBI'),
  'OCS':  ('Oculis Holding', 1953530, 's/OCS', 'USD', 'XBI'),
  'IMTX': ('Immatics', 1809196, 's/IMTX', 'USD', 'XBI'),
+ 'XVIVO':('XVIVO Perfusion', None, 'a/STO-XVIVO', 'SEK', 'XBI'),
+ '5541': ('Pacific Metals', None, 'a/TYO-5541', 'JPY', 'XME'),
+ 'AMBQ': ('Ambiq Micro', 1500412, 's/AMBQ', 'USD', 'SPY'),
+ 'PYC':  ('PYC Therapeutics', None, 'a/ASX-PYC', 'AUD', 'XBI'),
+ '464A': ('QPS Holdings', None, 'a/TYO-464A', 'JPY', 'ITA'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),

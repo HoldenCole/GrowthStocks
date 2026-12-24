@@ -19,7 +19,7 @@ TTM means the last 12 months.
 
 ## Why it could be much bigger
 
-- **It hits the virus's hiding place.** Two liver biopsies at the chosen dose showed viral DNA down [about 10 and 35 times][dhbv]. All six patients with a measurable viral marker at that dose cleared it.
+- **It hits the virus's hiding place.** Two liver biopsies at the chosen dose showed [about 10 and 35 times][dhbv] fewer RNA copies made from the viral DNA. The DNA itself was not counted (corrected 24 December). All six patients with a measurable viral marker at that dose cleared it.
 - **A large disease with a weak cure rate.** More than [240m people][pe] have hepatitis B. GSK's new drug Hibsago gives a functional cure to [19%][hibs] and carries a boxed warning.
 - **Cash.** After selling stock at $7.75, the company says money lasts [into 4Q 2029][d8k]. That covers the Phase 2 data due in [2H27][dhbv].
 
@@ -51,7 +51,7 @@ GlobalData expects Hibsago to sell [$926m in 2034][pe], in a [$3.2bn][pe] market
 
 ## First impression
 
-`Maybe`: real evidence of cutting viral DNA in people at a small price, but two biopsies cannot carry a model, so wait for the 2H27 data unless there is spare time.
+`Maybe`: early evidence that it silences the virus in people at a small price, but two biopsies cannot carry a model, so wait for the 2H27 data unless there is spare time.
 
 [pxdtil]: https://stockanalysis.com/api/symbol/s/dtil/history?range=1Y&period=Daily
 [d424]: https://www.sec.gov/Archives/edgar/data/1357874/000162828026071249/precisionbio-424b511052026.htm

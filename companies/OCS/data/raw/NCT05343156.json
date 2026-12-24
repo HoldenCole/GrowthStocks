@@ -1,0 +1,1383 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05343156",
+   "orgStudyIdInfo": {
+    "id": "DX211"
+   },
+   "organization": {
+    "fullName": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Efficacy and Safety of Dexamethasone Nanoparticles Eye Drops in Diabetic Macular Edema",
+   "officialTitle": "Efficacy and Safety of Dexamethasone Nanoparticles Eye Drops in Diabetic Macular Edema"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2022-06",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2017-09-18",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2019-03-28",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2019-03-28",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-04-18",
+   "studyFirstSubmitQcDate": "2022-04-18",
+   "studyFirstPostDateStruct": {
+    "date": "2022-04-25",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2022-05-05",
+   "resultsFirstSubmitQcDate": "2022-05-05",
+   "resultsFirstPostDateStruct": {
+    "date": "2022-06-02",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2022-06-07",
+   "lastUpdatePostDateStruct": {
+    "date": "2022-06-28",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Oculis",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "Anti-inflammatory or anti-angiogenic drugs play an ever- increasing role in the treatment of diabetic macular edema (DME). The drug delivery systems, such as injections of corticosteroid and or vascular endothelial growth factor (VEGF) antibodies into the vitreous cavity or slow release drug capsules surgically implanted in the eyes run the risk of surgical complications including infections, hemorrhages and cataracts and place a huge demand on eye care resources significantly increase the risk of cardiovascular events and death.\n\nA non-invasive drug delivery platform with steroid eye drops, reaching the back of the eye to treat DME and other retinal diseases would circumvent most of these problems.\n\nA novel drug delivery platform is required for ocular therapy. Oculis ehf. has developed a drug delivery platform, which is based on cyclodextrin nanoparticles that dissolve in the tear fluid to form water-soluble drug/cyclodextrin complex nanoparticles. Animal and initial clinical testing has shown the potential for this technology to increase the drug concentration in the eye tissues including the retina and therefore treat retinal diseases like DME."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Diabetic Macular Edema"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 144,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "DexNP Eye Drop",
+     "type": "EXPERIMENTAL",
+     "description": "The study eye received 1 DexNP eye drop 3 times a day (every 8 hours) for 12 weeks.",
+     "interventionNames": [
+      "Drug: Dexamethasone nanoparticles eye drops"
+     ]
+    },
+    {
+     "label": "Vehicle Eye Drop",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "The study eye received 1 vehicle eye drop 3 times a day (every 8 hours) for 12 weeks.",
+     "interventionNames": [
+      "Drug: Dexamethasone nanoparticles eye drops"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Dexamethasone nanoparticles eye drops",
+     "description": "DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks",
+     "armGroupLabels": [
+      "DexNP Eye Drop",
+      "Vehicle Eye Drop"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Mean Change in Early Treatment of Diabetic Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA)",
+     "description": "The primary efficacy endpoint was summarized by treatment group using descriptive statistics, including 70%, 90% and 95% confidence intervals (CIs). Change from baseline to Week 12 is also summarised by treatment group.\n\nThe primary analysis of the primary endpoint employed a linear model with change from baseline ETDRS BCVA letters as the response, baseline ETDRS BCVA letters as a covariate, and treatment as a main effect factor, using the ITT population and with multiple imputation pattern mixture model techniques used to impute missing data.",
+     "timeFrame": "Baseline & Week 12"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Key Inclusion Criteria:\n\n1. Had DME of less than 3 years duration since diagnosis with presence of intraretinal and/or subretinal fluid in the study eye, with CMT of ≥ 310 µm by SD-OCT at baseline (Visit 2) (as measured by the Investigator).\n2. Had definite retinal thickening in the study eye due to DME involving the central macula based on the Investigator's clinical evaluation and by SD-OCT;\n\n   ...\n\nKey Exclusion Criteria:\n\n1. Had macular edema considered to be due to a cause other than DME;\n2. Had a decrease in BCVA due to causes other than DME (e.g., foveal atrophy, pigment abnormalities, dense subfoveal hard exudates, previous vitreoretinal surgery, central serous retinopathy, non-retinal condition, substantial cataract, macular ischemia) that is likely to be decreasing BCVA by 3 lines or more (i.e., cataract would be reducing acuity to 20/40 or worse if eye was otherwise normal).\n\n   ...",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Michael Larsen, MD",
+     "affiliation": "Glostrup University Hospital, Copenhagen",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Glostrup Hospital",
+     "city": "Glostrup Municipality",
+     "zip": "2600",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.6666,
+      "lon": 12.40377
+     }
+    }
+   ]
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "DexNP Eye Drop",
+     "description": "The study eye received 1 DexNP eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+    },
+    {
+     "id": "FG001",
+     "title": "Vehicle Eye Drop",
+     "description": "The study eye received 1 vehicle eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "99"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "45"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "91"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "42"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "8"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "DexNP Eye Drop",
+     "description": "The study eye received 1 DexNP eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+    },
+    {
+     "id": "BG001",
+     "title": "Vehicle Eye Drop",
+     "description": "The study eye received 1 vehicle eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "99"
+      },
+      {
+       "groupId": "BG001",
+       "value": "45"
+      },
+      {
+       "groupId": "BG002",
+       "value": "144"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "63.6",
+           "spread": "9.5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "66.1",
+           "spread": "9.92"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64.4",
+           "spread": "9.67"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "35"
+          },
+          {
+           "groupId": "BG001",
+           "value": "17"
+          },
+          {
+           "groupId": "BG002",
+           "value": "52"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "64"
+          },
+          {
+           "groupId": "BG001",
+           "value": "28"
+          },
+          {
+           "groupId": "BG002",
+           "value": "92"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "98"
+          },
+          {
+           "groupId": "BG001",
+           "value": "45"
+          },
+          {
+           "groupId": "BG002",
+           "value": "143"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Mean Change in Early Treatment of Diabetic Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA)",
+     "description": "The primary efficacy endpoint was summarized by treatment group using descriptive statistics, including 70%, 90% and 95% confidence intervals (CIs). Change from baseline to Week 12 is also summarised by treatment group.\n\nThe primary analysis of the primary endpoint employed a linear model with change from baseline ETDRS BCVA letters as the response, baseline ETDRS BCVA letters as a covariate, and treatment as a main effect factor, using the ITT population and with multiple imputation pattern mixture model techniques used to impute missing data.",
+     "populationDescription": "Change from baseline to week 12 in Study Eye ETDRS BCVA Letters using Multiple Imputation (Intent-to-Treat Population)",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "70% Confidence Interval",
+     "unitOfMeasure": "ETDRS BCVA Letters",
+     "timeFrame": "Baseline & Week 12",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DexNP Eye Drop",
+       "description": "The study eye received 1 DexNP eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+      },
+      {
+       "id": "OG001",
+       "title": "Vehicle Eye Drop",
+       "description": "The study eye received 1 vehicle eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "99"
+        },
+        {
+         "groupId": "OG001",
+         "value": "45"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.62",
+           "lowerLimit": "1.831",
+           "upperLimit": "3.403"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.04",
+           "lowerLimit": "-0.115",
+           "upperLimit": "2.189"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "0",
+   "timeFrame": "Subjects were monitored for safety on all study visits. Assessment of AEs, including definition of seriousness, severity and causality was performed at each visit : day 1 (visit 2), week 2 (visit 3), week 4 (visit 4), week 8 (visit 5) , week 12 (visit 6) and week 16 (visit 7)",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "DexNP Eye Drop",
+     "description": "The study eye received 1 DexNP eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 99,
+     "seriousNumAffected": 11,
+     "seriousNumAtRisk": 99,
+     "otherNumAffected": 32,
+     "otherNumAtRisk": 99
+    },
+    {
+     "id": "EG001",
+     "title": "Vehicle Eye Drop",
+     "description": "The study eye received 1 vehicle eye drop 3 times a day (every 8 hours) for 12 weeks.\n\nDexamethasone nanoparticles eye drops: DexNP 15 mg/mL eye drops 3 times a day (every 8 hours) for 12 weeks",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 45,
+     "seriousNumAffected": 1,
+     "seriousNumAtRisk": 45,
+     "otherNumAffected": 9,
+     "otherNumAtRisk": 45
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Atrial fibrillation",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Type 2 diabetes mellitus",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Death",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Sudden cardiac death",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Retinal detachment",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "diabetic ulcer",
+     "organSystem": "Endocrine disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Respiratory distress",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Peripheral arterial occlusive disease",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Intraocular pressure increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 23,
+       "numAffected": 21,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Blood glucose fluctuation",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Eye irritation",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Ocular hypertension",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Cataract subcapscular",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "conjunctival hemorrhage",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Diabetic retinal edema",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "erythema of eyelid",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "eyelid ptosis",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "glaucoma",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "noninfective conjunctivitis",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "Ocular hyperemia",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "photophobia",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "posterior capsule opacification",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "conjunctival hyperemia",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "conjunctivitis",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "corneal edema",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "eye infection bacterial",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "eye pruritus",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "foreign body sensation in eyes",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "keratopathy",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "retinal pigment epitheliopathy",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "dysgeusia",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "dyspnea",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "insomnia",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "conjunctivitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    },
+    {
+     "term": "eye infection bacterial",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA Version 21.0",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 99
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 45
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "Investigator agrees not to publish/present the results until such time as the aggregate study results are published. After such time, Investigator may publish the results in accordance with the following: Investigator shall submit to Sponsor any such proposed publication/presentation resulting from or relating to the Study at least 60 days prior to the submission for publication. Sponsor may require the delay of publication/presentation for an additional period of time not to exceed 120 days."
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot_SAP",
+     "hasProtocol": true,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Study Protocol and Statistical Analysis Plan",
+     "date": "2017-04-13",
+     "uploadDate": "2022-05-05T10:24",
+     "filename": "Prot_SAP_000.pdf",
+     "size": 19581709
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  }
+ },
+ "hasResults": true
+}

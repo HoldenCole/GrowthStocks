@@ -1,0 +1,894 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT06172257",
+   "orgStudyIdInfo": {
+    "id": "DX221"
+   },
+   "organization": {
+    "fullName": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Pivotal Safety and Efficacy Study of OCS-01 Eye Drops in Participants With Diabetic Macular Edema (DIAMOND 2)",
+   "officialTitle": "A Phase 3 Double-masked, Randomized, Multicenter Study of the Efficacy and Safety of OCS 01 Eye Drops in Subjects With Diabetic Macular Edema"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2024-03-15",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2026-04-02",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2026-04-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2023-12-07",
+   "studyFirstSubmitQcDate": "2023-12-07",
+   "studyFirstPostDateStruct": {
+    "date": "2023-12-15",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-04-30",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-05-01",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Oculis",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The primary objective of this study is to evaluate the efficacy and safety of the topical ophthalmic administration of OCS 01 as compared to Vehicle in participants with Diabetic Macular Edema (DME).",
+   "detailedDescription": "A Phase 3 Pivotal Double-masked, Randomized, Vehicle-controlled, Multicenter Study of the Efficacy and Safety of OCS 01 Eye Drops in participants with Diabetic Macular Edema"
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Diabetic Macular Edema"
+   ],
+   "keywords": [
+    "Topical ophthalmic suspension",
+    "Eye drop"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 401,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "OCS-01",
+     "type": "EXPERIMENTAL",
+     "description": "dexamethasone ophthalmic suspension,1.5% \\[15 mg/mL\\]",
+     "interventionNames": [
+      "Drug: Dexamethasone ophthalmic suspension (OCS-01)"
+     ]
+    },
+    {
+     "label": "Vehicle ophthalmic suspension",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Vehicle of OCS-01",
+     "interventionNames": [
+      "Drug: Vehicle"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Dexamethasone ophthalmic suspension (OCS-01)",
+     "description": "Participants will be dosed with one eye drop of OCS-01 6 times per day for 6 weeks (induction phase) followed by 3 times per day for 46 weeks (maintenance phase).",
+     "armGroupLabels": [
+      "OCS-01"
+     ],
+     "otherNames": [
+      "Dexamethasone"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Vehicle",
+     "description": "Participants will be dosed with one eye drop of vehicle 6 times per day for 6 weeks (induction phase) followed by 3 times per day for 46 weeks (maintenance phase).",
+     "armGroupLabels": [
+      "Vehicle ophthalmic suspension"
+     ],
+     "otherNames": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Mean Change from Baseline in BCVA (Best Corrected Visual Acuity)",
+     "description": "Assessed using ETDRS (Early Treatment Diabetes Retinopathy Study) letters score: higher numbers on the ETDRS chart representing better visual acuity.",
+     "timeFrame": "Week 52"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Percentage of Participants With a 3-line or Greater Gain in BCVA",
+     "description": "BCVA will be assessed using ETDRS letters score: higher numbers on the ETDRS chart representing better visual acuity.",
+     "timeFrame": "Baseline, Week 52"
+    },
+    {
+     "measure": "Mean Change in BCVA",
+     "description": "BCVA will be assessed using ETDRS letters score: higher numbers on the ETDRS chart representing better visual acuity.",
+     "timeFrame": "Baseline, Week 12 and Week 24"
+    },
+    {
+     "measure": "Mean Change in Central Subfield Thickness (CST)",
+     "description": "CST will be measured by spectral domain optical coherence tomography (SD-OCT)",
+     "timeFrame": "Baseline, Week 52"
+    }
+   ],
+   "otherOutcomes": [
+    {
+     "measure": "Number of Participants with Treatment Emergent Adverse events (TEAEs)",
+     "description": "An adverse event (AE) is defined as any untoward medical occurrence in a clinical investigation participant. TEAEs are those AEs that occur after administration of the study product and are therefore temporally associated with the use of the study product.",
+     "timeFrame": "Up to Week 52"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria (selection):\n\n1. Have a signed informed consent form before any study-specific procedures are performed.\n2. Have DME with presence of intraretinal and/or subretinal fluid in the study eye, with CST of ≥310 µm by SD-OCT at screening (Visit 1) (as assessed by an independent reading center).\n3. Have a documented diagnosis of Type 1 or Type 2 diabetes mellitus prior to screening (Visit 1).\n\nExclusion Criteria (selection):\n\n1. Have macular edema considered to be because of a cause other than DME.\n2. Have a decrease in BCVA because of causes other than DME.\n3. Have a known history of significant macular ischemia which would prevent gain in visual acuity in the study eye.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Diana Do, MD",
+     "affiliation": "Stanford Byers Eye Institute",
+     "role": "PRINCIPAL_INVESTIGATOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Associated Retina Consultants",
+     "city": "Gilbert",
+     "state": "Arizona",
+     "zip": "85297",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.35283,
+      "lon": -111.78903
+     }
+    },
+    {
+     "facility": "Associated Retina Consultants",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85020",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Retinal Consultants of Arizona - Phoenix North",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85053",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "California Retina Consultants",
+     "city": "Bakersfield",
+     "state": "California",
+     "zip": "93309",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.37329,
+      "lon": -119.01871
+     }
+    },
+    {
+     "facility": "Retina Associates of Southern California",
+     "city": "Huntington Beach",
+     "state": "California",
+     "zip": "92647",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.6603,
+      "lon": -117.99923
+     }
+    },
+    {
+     "facility": "Stanford Byers Eye Institute",
+     "city": "Palo Alto",
+     "state": "California",
+     "zip": "94303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.44188,
+      "lon": -122.14302
+     }
+    },
+    {
+     "facility": "Retinal Consultants Medical Group, Inc",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "95825",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "Retinal Consultants Medical Group",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "95841",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "California Retina Consultants",
+     "city": "Santa Barbara",
+     "state": "California",
+     "zip": "93103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.42083,
+      "lon": -119.69819
+     }
+    },
+    {
+     "facility": "Macula Retina Vitreous Center",
+     "city": "Torrance",
+     "state": "California",
+     "zip": "90503",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.83585,
+      "lon": -118.34063
+     }
+    },
+    {
+     "facility": "Retina Specialists of Colorado",
+     "city": "Denver",
+     "state": "Colorado",
+     "zip": "80210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.73915,
+      "lon": -104.9847
+     }
+    },
+    {
+     "facility": "Eye Care Center of Northern Colorado",
+     "city": "Longmont",
+     "state": "Colorado",
+     "zip": "80503",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.16721,
+      "lon": -105.10193
+     }
+    },
+    {
+     "facility": "Sibia Eye Institute",
+     "city": "Boynton Beach",
+     "state": "Florida",
+     "zip": "11195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.52535,
+      "lon": -80.06643
+     }
+    },
+    {
+     "facility": "Blue Ocean Clinical Research",
+     "city": "Clearwater",
+     "state": "Florida",
+     "zip": "33761",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.96585,
+      "lon": -82.8001
+     }
+    },
+    {
+     "facility": "Advanced Research",
+     "city": "Coral Springs",
+     "state": "Florida",
+     "zip": "33067",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.27119,
+      "lon": -80.2706
+     }
+    },
+    {
+     "facility": "Retina Group of Florida",
+     "city": "Fort Lauderdale",
+     "state": "Florida",
+     "zip": "33308",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.12231,
+      "lon": -80.14338
+     }
+    },
+    {
+     "facility": "East Coast Institute for Research",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32256",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Retina Consultants of Southwest Florida",
+     "city": "Naples",
+     "state": "Florida",
+     "zip": "33912",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.14234,
+      "lon": -81.79596
+     }
+    },
+    {
+     "facility": "Marietta Eye Clinic",
+     "city": "Marietta",
+     "state": "Georgia",
+     "zip": "30060",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.9526,
+      "lon": -84.54993
+     }
+    },
+    {
+     "facility": "Georgia Retina",
+     "city": "Peachtree City",
+     "state": "Georgia",
+     "zip": "30269",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.39678,
+      "lon": -84.59576
+     }
+    },
+    {
+     "facility": "Illinois Retina Associates",
+     "city": "Oak Park",
+     "state": "Illinois",
+     "zip": "60304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.88503,
+      "lon": -87.7845
+     }
+    },
+    {
+     "facility": "Cumberland Valley Retina Consultants",
+     "city": "Hagerstown",
+     "state": "Maryland",
+     "zip": "21740",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64176,
+      "lon": -77.71999
+     }
+    },
+    {
+     "facility": "Mid Atlantic Retina Specialists",
+     "city": "Hagerstown",
+     "state": "Maryland",
+     "zip": "21740",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64176,
+      "lon": -77.71999
+     }
+    },
+    {
+     "facility": "Ophthalmic Consultants of Boston",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Mississippi Retina Associates",
+     "city": "Jackson",
+     "state": "Mississippi",
+     "zip": "90033",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.29876,
+      "lon": -90.18481
+     }
+    },
+    {
+     "facility": "Sierra Eye Associates",
+     "city": "Reno",
+     "state": "Nevada",
+     "zip": "89502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.52963,
+      "lon": -119.8138
+     }
+    },
+    {
+     "facility": "VitreoRetinal Consultants of NY",
+     "city": "Hauppauge",
+     "state": "New York",
+     "zip": "11788",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.82565,
+      "lon": -73.20261
+     }
+    },
+    {
+     "facility": "Island Retina",
+     "city": "Shirley",
+     "state": "New York",
+     "zip": "11967",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.80149,
+      "lon": -72.8676
+     }
+    },
+    {
+     "facility": "Vitreoretinal Consultants of NY",
+     "city": "Westbury",
+     "state": "New York",
+     "zip": "11590",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.75566,
+      "lon": -73.58763
+     }
+    },
+    {
+     "facility": "Erie Retina Research",
+     "city": "Erie",
+     "state": "Pennsylvania",
+     "zip": "16507",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.12922,
+      "lon": -80.08506
+     }
+    },
+    {
+     "facility": "Vision Research Solutions in Philadelphia",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19141",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Palmetto Retina Center",
+     "city": "West Columbia",
+     "state": "South Carolina",
+     "zip": "29169",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.99349,
+      "lon": -81.07398
+     }
+    },
+    {
+     "facility": "Charles Retina Institute",
+     "city": "Germantown",
+     "state": "Tennessee",
+     "zip": "38138",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08676,
+      "lon": -89.81009
+     }
+    },
+    {
+     "facility": "Tennessee Retina",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Retina Consultants of Texas",
+     "city": "Bellaire",
+     "state": "Texas",
+     "zip": "77401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.70579,
+      "lon": -95.45883
+     }
+    },
+    {
+     "facility": "Star Retina",
+     "city": "Burleson",
+     "state": "Texas",
+     "zip": "76028",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.54208,
+      "lon": -97.32085
+     }
+    },
+    {
+     "facility": "Houston Eye Associates, North Loop",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77025",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Austin Retina Associates",
+     "city": "Round Rock",
+     "state": "Texas",
+     "zip": "78681",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.50826,
+      "lon": -97.6789
+     }
+    },
+    {
+     "facility": "San Antonio Eye Center - Downtown Clinic",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78215",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Medical Center Ophthalmology Associates",
+     "city": "San Antonio",
+     "state": "Texas",
+     "zip": "78240",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.42412,
+      "lon": -98.49363
+     }
+    },
+    {
+     "facility": "Tyler Retina Consultants",
+     "city": "Tyler",
+     "state": "Texas",
+     "zip": "75703",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.35126,
+      "lon": -95.30106
+     }
+    },
+    {
+     "facility": "Piedmont Eye Center",
+     "city": "Lynchburg",
+     "state": "Virginia",
+     "zip": "24502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.41375,
+      "lon": -79.14225
+     }
+    },
+    {
+     "facility": "Fundacion Zambrano",
+     "city": "Buenos Aires",
+     "state": "Buenos Aires",
+     "zip": "1023",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Oftalmos - Instituto Oftalmológico de Alta Complejidad",
+     "city": "Buenos Aires",
+     "state": "Buenos Aires",
+     "zip": "C1120 AAN",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Centro De Ojos Loria Srl",
+     "city": "CABA",
+     "state": "Buenos Aires",
+     "zip": "1663",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Centro Privado de Ojos",
+     "city": "CABA",
+     "state": "Buenos Aires",
+     "zip": "1663",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Organizacion Medica De Investigacion",
+     "city": "CABA",
+     "state": "Buenos Aires",
+     "zip": "C1015",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Buenos Aires Macula (BAM) Clinical Research",
+     "city": "CABA",
+     "state": "Buenos Aires",
+     "zip": "C1061AAE",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Charles Centro Oftalmológico",
+     "city": "Ciudad Autónoma de Buenos Aires",
+     "state": "Buenos Aires",
+     "zip": "C1008",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Centro Privado de Ojos Romagosa",
+     "city": "Córdoba",
+     "state": "Córdoba Province",
+     "zip": "5000",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -31.40648,
+      "lon": -64.18853
+     }
+    },
+    {
+     "facility": "Instituto de Microcirugía Ocular Córdoba (IMOC)",
+     "city": "Córdoba",
+     "state": "Córdoba Province",
+     "zip": "X5016KEH",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -31.40648,
+      "lon": -64.18853
+     }
+    },
+    {
+     "facility": "Oftar Mendoza - Centro Privado de Oftalmología en Mendoza Capital",
+     "city": "Mendoza",
+     "state": "Mendoza Province",
+     "zip": "M5500",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.88946,
+      "lon": -68.84582
+     }
+    },
+    {
+     "facility": "Centro de la Vision Dr. Kolton",
+     "city": "Salta",
+     "state": "Salta Province",
+     "zip": "A4400",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -24.80645,
+      "lon": -65.41999
+     }
+    },
+    {
+     "facility": "Grupo Laser Vision",
+     "city": "Rosario",
+     "state": "Santa Fe Province",
+     "zip": "S2000 PRB",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.94682,
+      "lon": -60.63932
+     }
+    },
+    {
+     "facility": "Oftalmologìa Global",
+     "city": "Rosario",
+     "state": "Santa Fe Province",
+     "zip": "S2000",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.94682,
+      "lon": -60.63932
+     }
+    },
+    {
+     "facility": "Rising Retina Clinic",
+     "city": "Ahmedabad",
+     "state": "Gujarat",
+     "zip": "380015",
+     "country": "India",
+     "geoPoint": {
+      "lat": 23.02579,
+      "lon": 72.58727
+     }
+    },
+    {
+     "facility": "Narayana Nethralaya",
+     "city": "Bangalore",
+     "state": "Karnataka",
+     "zip": "560010",
+     "country": "India",
+     "geoPoint": {
+      "lat": 12.97194,
+      "lon": 77.59369
+     }
+    },
+    {
+     "facility": "Agrawal Hospital",
+     "city": "Jaipur",
+     "state": "Rajasthan",
+     "zip": "302004",
+     "country": "India",
+     "geoPoint": {
+      "lat": 26.91962,
+      "lon": 75.78781
+     }
+    },
+    {
+     "facility": "Lotus Eye Hospital and Institute",
+     "city": "Coimbatore",
+     "state": "Tamil Nadu",
+     "zip": "641014",
+     "country": "India",
+     "geoPoint": {
+      "lat": 11.00555,
+      "lon": 76.96612
+     }
+    },
+    {
+     "facility": "St. Theresa's Hospital",
+     "city": "Hyderabad",
+     "state": "Telangana",
+     "zip": "500038",
+     "country": "India",
+     "geoPoint": {
+      "lat": 17.38405,
+      "lon": 78.45636
+     }
+    },
+    {
+     "facility": "GSVM Medical College",
+     "city": "Kanpur",
+     "state": "Uttar Pradesh",
+     "zip": "208005",
+     "country": "India",
+     "geoPoint": {
+      "lat": 26.46523,
+      "lon": 80.34975
+     }
+    },
+    {
+     "facility": "Emanuelli Research & Development Center",
+     "city": "Arecibo",
+     "zip": "00612",
+     "country": "Puerto Rico",
+     "geoPoint": {
+      "lat": 18.47245,
+      "lon": -66.71573
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D003907",
+     "term": "Dexamethasone"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D011246",
+     "term": "Pregnadienetriols"
+    },
+    {
+     "id": "D011245",
+     "term": "Pregnadienes"
+    },
+    {
+     "id": "D011278",
+     "term": "Pregnanes"
+    },
+    {
+     "id": "D013256",
+     "term": "Steroids"
+    },
+    {
+     "id": "D000072473",
+     "term": "Fused-Ring Compounds"
+    },
+    {
+     "id": "D011083",
+     "term": "Polycyclic Compounds"
+    },
+    {
+     "id": "D013259",
+     "term": "Steroids, Fluorinated"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

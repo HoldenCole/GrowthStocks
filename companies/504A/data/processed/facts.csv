@@ -1,0 +1,144 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Tokyo Growth",420,JPY,2026-12-24,reported,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,secondary; shared/data/raw/px_504A.json
+px_prev,"Share price, previous close",404,JPY,2026-12-23,reported,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,secondary
+px_high,"High since listing, intraday",1248,JPY,2026-02-24,reported,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,secondary; first trade
+px_low,"Low since listing, intraday",377,JPY,2026-06-26,reported,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,secondary
+adv_20d,"Average daily value traded, 20 days",49300000,JPY,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,close x volume
+adv_60d,"Average daily value traded, 60 days",42200000,JPY,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,close x volume; median 34.4M
+adv_120d,"Average daily value traded, 120 days",53900000,JPY,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,close x volume
+shares_out,Common shares outstanding,45152144,shares,2026-09-30,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,same as 30 Jun 2026
+shares_auth,Authorised shares,133300000,shares,2026-06-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YUVV.pdf,
+opt_1,Options series 1: shares,856960,shares,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,strike JPY 720; 14 Dec 2024 to 13 Dec 2032
+opt_2,Options series 2: shares,867500,shares,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,strike JPY 720; same window
+opt_3,Options series 3: shares,168300,shares,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,strike JPY 720; same window
+opt_4,Options series 4: shares,597800,shares,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,strike JPY 850; 25 Jul 2027 to 24 Jul 2035
+opt_total,All options: shares,2490560,shares,2025-12-31,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,sum; every strike is above the share price
+shares_fd,Shares plus all options,47642704,shares,2026-09-30,inference,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,"45,152,144 + 2,490,560; treasury method gives zero extra shares at JPY 420"
+mcap,"Market value, basic",18963900480,JPY,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,"420 x 45,152,144"
+cash,Cash and deposits,10014405000,JPY,2026-09-30,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,unaudited
+borrow,"Borrowings, current and long-term",1659962000,JPY,2026-09-30,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,"96,084 + 1,563,878 thousand; mostly the present value of expected royalties to the EIB"
+leases,Lease liabilities,492230000,JPY,2026-09-30,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,"17,474 + 474,756 thousand"
+netcash,Net cash after borrowings and leases,7862213000,JPY,2026-09-30,inference,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+ev,"Enterprise value, basic",11101687480,JPY,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/tyo-504a/history?range=1Y&period=Daily,market value less net cash
+equity,Net assets,8788409000,JPY,2026-09-30,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+rev_fy25,Operating revenue FY2025,0,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,printed as nil; nil in every year since the parent was formed
+rev_9m26,Operating revenue 9M 2026,16576000,JPY,9M 2026,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,"contract making for a research body, not product sales"
+rd_fy23,R&D FY2023,1350437000,JPY,FY2023,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,
+rd_fy24,R&D FY2024,1385478000,JPY,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+rd_fy25,R&D FY2025,1687279000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+rd_9m26,R&D 9M 2026,1565261000,JPY,9M 2026,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+sga_fy25,Other SG&A FY2025,544406000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+sga_9m26,Other SG&A 9M 2026,627700000,JPY,9M 2026,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+op_fy23,Operating loss FY2023,-1861902000,JPY,FY2023,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,
+op_fy24,Operating loss FY2024,-1872608000,JPY,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+op_fy25,Operating loss FY2025,-2231686000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+op_9m26,Operating loss 9M 2026,-2181850000,JPY,9M 2026,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+ni_fy25,Net loss FY2025,-2855124000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+ni_9m26,Net loss 9M 2026,-2396294000,JPY,9M 2026,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+grant_fy25,Grant income FY2025,270819000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,non-operating; Austrian research support
+cfo_fy23,Operating cash flow FY2023,-1407038000,JPY,FY2023,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,
+cfo_fy24,Operating cash flow FY2024,-1297900000,JPY,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+cfo_fy25,Operating cash flow FY2025,-1995296000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+cfo_h126,Operating cash flow H1 2026,-2085263000,JPY,H1 2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YUVV.pdf,"includes JPY 490M interest, mostly the rolled-up EIB interest"
+cashdrop_q3,Cash fall in Q3 2026,-893123000,JPY,Q3 2026,inference,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,"10,907,528 to 10,014,405 thousand"
+g26_rev_old,"2026 revenue guidance, February",1000000000,JPY,FY2026,guidance,https://www2.jpx.co.jp/disc/504A0/140120261215596948.pdf,was a Japan partner upfront fee
+g26_rev_new,"2026 revenue guidance, December",16000000,JPY,FY2026,guidance,https://www2.jpx.co.jp/disc/504A0/140120261215596948.pdf,issued 17 Dec 2026
+g26_op_new,2026 operating loss guidance,-3000000000,JPY,FY2026,guidance,https://www2.jpx.co.jp/disc/504A0/140120261215596948.pdf,"was -3,337M"
+g26_ni_new,2026 net loss guidance,-3100000000,JPY,FY2026,guidance,https://www2.jpx.co.jp/disc/504A0/140120261215596948.pdf,"was -3,463M"
+use_icef15,IPO money set aside for ICEF15,6932000000,JPY,FY2026-FY2027,guidance,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,p.97
+use_other,"IPO money set aside for staff, launch preparation, equipment",2107364000,JPY,FY2026-FY2027,guidance,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,p.97
+eib_repaid,EIB loan and interest repaid,3212009000,JPY,2026-03-31,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,about EUR 17M
+eib_cap,EIB royalty cap,37500000,EUR,over 12 years from first sales,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,"p.80; covers ICEF15, ICEF16 and ICES13; rate not published"
+eib_exp,Company estimate of EIB royalty beyond five years,30649000,EUR,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,p.80; expected-value sum weighted by launch odds
+nol_tax,"Tax value of losses carried forward, fully reserved",5108782000,JPY,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+staff,Employees,48,people,2025-12-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+ipo_price,IPO price,1350,JPY,2026-02-24,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+ipo_net,IPO price net to company,1248.75,JPY,2026-02-24,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+ipo_new,New shares sold in IPO,8400000,shares,2026-02-23,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,
+ipo_shoe,Over-allotment shares issued,1010100,shares,2026-03-25,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,"of a possible 1,368,700"
+rw_shares,Ratchet warrant converted: shares,2352942,shares,2026-02-24,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUN8.pdf,"JPY 2.0B at JPY 850, held by Prudential Assurance"
+t_n_plan,Fidelia planned patients,290,patients,2026-12-09,reported,https://clinicaltrials.gov/study/NCT04976153,1:1 against placebo
+t_n_rand,Fidelia randomised,294,patients,2026-11-04,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,biopsy taken
+t_n_impl,Fidelia injected,260,patients,2026-11-04,reported,https://www2.jpx.co.jp/disc/504A0/140120261111573329.pdf,
+t_us_max,"US patients planned, at most",10,patients,2026-12-23,guidance,https://www2.jpx.co.jp/disc/504A0/140120261223501692.pdf,replace European and Japanese dropouts
+t_enrol_end,"Full enrolment, new target",202701,yyyymm,2026-12-23,guidance,https://www2.jpx.co.jp/disc/504A0/140120261223501692.pdf,was end of 2026
+t_pc,"Fidelia primary completion, registry",20271231,yyyymmdd,2026-12-09,guidance,https://clinicaltrials.gov/study/NCT04976153,estimated
+t_day,Main measure taken at trial day,457,days from screening,protocol,reported,https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-001376-42/AT,baseline is before injection at day 92
+t_last_visit,Earliest final visit for a patient screened on 23 Dec 2026,20280323,yyyymmdd,2026-12-23,inference,https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-001376-42/AT,23 Dec 2026 + 456 days; later than the registry and company date
+t_csr,Study report target,2028.5,year,2026-11-12,guidance,https://www2.jpx.co.jp/disc/504A0/140120261112576159.pdf,middle of 2028
+p2_n,Phase 2b analysed,237,patients,2013-2016,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,
+p2_pbo_6,"Phase 2b change in weekly episodes, placebo, 6 months",-3.2,episodes/week,6 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,
+p2_hi_6,"Phase 2b change, high dose, 6 months",-4.8,episodes/week,6 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,one-sided p=0.0175 against 0.025
+p2_lo_6,"Phase 2b change, low dose, 6 months",-4.3,episodes/week,6 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,"p=0.1116, missed"
+p2_d,"Phase 2b effect size, high dose, 6 months",0.26,Cohen d,6 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,small; trial was sized for 0.5
+p2_pbo_12,"Phase 2b change, placebo, 12 months",-2.5,episodes/week,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,Phase 3 time point
+p2_hi_12,"Phase 2b change, high dose, 12 months",-5.1,episodes/week,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,"trend only, not significant"
+p2_r_pbo,"Phase 2b half-fewer responders, placebo, 12 months",40.3,percent,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,
+p2_r_hi,"Phase 2b half-fewer responders, high dose, 12 months",54.1,percent,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,not significant
+p2_sub_pbo,"Subgroup change, placebo, 12 months",-2.6,episodes/week,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,"after-the-fact group: 10 years or less, more than 2 a week"
+p2_sub_hi,"Subgroup change, high dose, 12 months",-7.6,episodes/week,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,d=0.48
+p2_subr_pbo,"Subgroup responders, placebo",30.4,percent,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,
+p2_subr_hi,"Subgroup responders, high dose",72.2,percent,12 months,reported,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,
+pow_small,Chance Fidelia wins if effect equals Phase 2b full group (d=0.26),57,percent,260-290 patients,inference,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,"normal approximation, two-sided 5%, 55-60%; my sum"
+pow_sub,Chance Fidelia wins if effect equals subgroup (d=0.48),97,percent,260-290 patients,inference,https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf,same method
+pos_gi_p3,Gastroenterology Phase 3 to filing,57.1,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=35
+pos_gi_app,Gastroenterology filing to approval,90.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+pos_gi,Gastroenterology Phase 3 to approval,51.9,percent,2011-2020,inference,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"product of the two; all drug types, not cells"
+pos_uro,Urology Phase 3 to approval,58.6,percent,2011-2020,inference,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=13
+pos_bio,Biologics Phase 3 to approval,53.6,percent,2011-2020,inference,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+pos_dcgt,"Gene therapy, non-blood-cancer, Phase 3 to filing",68.4,percent,1988-2023,reported,https://doi.org/10.1038/d41573-025-00036-8,excludes unmodified cells such as ICEF15
+pt_jp,"Company target patients, Japan",120000,patients,2022-09 survey,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,"paid online survey, p.19-20 of the document"
+pt_eu,"Company target patients, Europe",430000,patients,2025,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,"Japan x 3.6 population multiple, no survey"
+pt_us,"Company target patients, US",320000,patients,2025,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,"Japan x 2.7 population multiple, no survey"
+uptake,Uptake in company market sum,10,percent,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,an assumed figure for illustration
+mkt_jp_lo,"Company market potential Japan, low",70000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,not a sales forecast
+mkt_jp_hi,"Company market potential Japan, high",120000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+mkt_eu_lo,"Company market potential Europe, low",240000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+mkt_eu_hi,"Company market potential Europe, high",420000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+mkt_us_lo,"Company market potential US, low",180000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+mkt_us_hi,"Company market potential US, high",310000000000,JPY/year,2026-02-16,guidance,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+alo_jp,Alofisel price in Japan used as anchor,5620004,JPY,2026-02-16,reported,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,product since halted in Japan and withdrawn in the EU
+alo_eu,Alofisel average European price used as anchor,54000,EUR,2026-02-16,reported,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,
+akuugo,Akuugo brain-injury cell therapy price,72716528,JPY/dose,2026-05-20,reported,https://www.mhlw.go.jp/content/10808000/001699508.pdf,"cost-based price; peak 39 patients, JPY 2.8B"
+amchepry,Amchepry Parkinson cell therapy price,55306737,JPY/set,2026-05-20,reported,https://www.mhlw.go.jp/content/10808000/001699508.pdf,"cost-based price; peak 133 patients, JPY 7.4B"
+sns_jp_fy24,"Japan sacral stimulator implants FY2024, bladder and bowel",117,implants,FY2024,reported,https://www.mhlw.go.jp/content/12400000/001744598.zip,inpatient claims; 121 with publicly funded claims
+sns_jp_fy23,Japan sacral stimulator implants FY2023,86,implants,FY2023,reported,https://www.mhlw.go.jp/content/12400000/001493186.xlsx,
+sph_jp_fy24,Japan sphincter repairs FY2024,157,operations,FY2024,reported,https://www.mhlw.go.jp/content/12400000/001744598.zip,163 with publicly funded claims
+sns_jp_dev,"Japan sacral stimulator price, standard",1010000,JPY,2026-06-01,reported,https://www.mhlw.go.jp/content/12400000/001665200.pdf,"long-life or rechargeable: 1,060,000"
+sns_jp_lead,Japan sacral lead price,297000,JPY,2026-06-01,reported,https://www.mhlw.go.jp/content/12400000/001665200.pdf,
+sns_jp_tot,"Japan sacral stimulation: standard device, one lead, two procedures",1710000,JPY,2026,inference,https://knowlety.jp/ika/k190-6/,"1,010,000 + 297,000 + 242,000 + 161,000; 1,760,000 with the long-life device; hospital stay excluded"
+sns_us,"US sacral implants a year, bladder and bowel",55000,implants,2023,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,Axonics estimate
+sns_us_mkt,US sacral stimulation market,850000000,USD,2023,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,Axonics estimate
+sns_us_pay_lo,"Medicare payment, test plus implant, low",22000,USD,2024,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,
+sns_us_pay_hi,"Medicare payment, test plus implant, high",28000,USD,2024,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,
+us_treat,US women on Medicare with bowel leakage who got any treatment,9.6,percent,2010-2018,reported,https://scholars.duke.edu/publication/1681051,"33,010 women; SNS 2.4%"
+make_ok,Batches made successfully,98.21,percent,2026-02-16,reported,https://www2.jpx.co.jp/disc/504A0/140120260216562805.pdf,"company figure, trial batches"
+make_wk,Time to make a dose,5,weeks,2026,reported,https://www.jpx.co.jp/listing/stocks/new/t13vrt000000gy7b-att/02Innovacell-1s.pdf,4 to 5 weeks
+ax19,Axonics sales 2019,13800000,USD,2019,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375622000011/R5.htm,
+ax20,Axonics sales 2020,111500000,USD,2020,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375622000011/R5.htm,
+ax21,Axonics sales 2021,180300000,USD,2021,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375622000011/R5.htm,includes 22.7M Bulkamid
+ax22,Axonics sales 2022,273700000,USD,2022,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,
+ax23,Axonics sales 2023,366400000,USD,2023,reported,https://www.sec.gov/Archives/edgar/data/1603756/000160375624000036/axnx-20231231.htm,sacral stimulation 291.8M
+ax_deal,"Boston Scientific purchase of Axonics, equity value",3700000000,USD,2024-11-15,reported,"https://news.bostonscientific.com/2024-11-15-Boston-Scientific-Closes-Acquisition-of-Axonics,-Inc",USD 71 a share
+sol_fc,Solesta peak sales forecast by its buyer,500000000,USD,2011-11,reported,https://www.sec.gov/Archives/edgar/data/0001009356/000119312511311377/d256138dex991.htm,more than this
+sol_px,"Price paid for Oceana (Solesta, Deflux)",300000000,USD,2011-12,reported,https://www.sec.gov/Archives/edgar/data/0001009356/000119312511311377/d256138dex991.htm,plus later payments
+sol12,Solesta sales 2012,2900000,USD,2012,reported,https://www.sec.gov/Archives/edgar/data/1009356/000119312514073018/d684396dex991.htm,
+sol13,Solesta sales 2013,6000000,USD,2013,reported,https://www.sec.gov/Archives/edgar/data/1009356/000119312514073018/d684396dex991.htm,
+sol_imp,"Solesta write-down, about",160000000,USD,Q4 2014,reported,https://www.sec.gov/Archives/edgar/data/1009356/000119312515073271/d883446dex991.htm,
+alo22,Alofisel sales FY to March 2023,2700000000,JPY,FY2022 (to 2023-03),reported,https://assets-dam.takeda.com/image/upload/v1715219664/Global/Investor/Financial-Results/FY2023/Q4/qr2023_q4_qfr_en.pdf,
+alo23,Alofisel sales FY to March 2024,3500000000,JPY,FY2023 (to 2024-03),reported,https://assets-dam.takeda.com/image/upload/v1715219664/Global/Investor/Financial-Results/FY2023/Q4/qr2023_q4_qfr_en.pdf,"Japan 0.4B, Europe and Canada 2.9B"
+alo_imp,Alofisel write-down,74000000000,JPY,FY2023 (to 2024-03),reported,https://assets-dam.takeda.com/image/upload/v1715219664/Global/Investor/Financial-Results/FY2023/Q4/qr2023_q4_qfr_en.pdf,
+tigenix,Takeda offer for TiGenix (Alofisel),520000000,EUR,2018-01,reported,https://www.takeda.com/newsroom/newsreleases/2018/takeda-announces-intention-to-acquire-tigenix/,about
+tem24,Temcell sales FY to March 2024,3236000000,JPY,FY2023 (to 2024-03),reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3Q5.pdf,
+tem25,Temcell sales FY to March 2025,2904000000,JPY,FY2024 (to 2025-03),reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3Q5.pdf,company expects a further fall
+ubs_tp,UBS 12-month target price,1200,JPY,2026-12-08,consensus,https://www2.jpx.co.jp/disc/504A0/140120261211595241.pdf,one analyst; full report not public
+w_shares_h126,"Weighted average shares, H1 2026",41465330,shares,H1 2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YUVV.pdf,
+maci17,"MACI sales 2017 (Vericel, own-cell knee cartilage)",43900000,USD,2017,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828019001906/exhibit991q42018earningsre.htm,includes the older product Carticel
+maci18,"MACI sales 2018 (Vericel, own-cell knee cartilage)",67700000,USD,2018,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828019001906/exhibit991q42018earningsre.htm,
+maci19,"MACI sales 2019 (Vericel, own-cell knee cartilage)",91600000,USD,2019,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828021002956/ex991earningsreleaseq42020.htm,
+maci20,"MACI sales 2020 (Vericel, own-cell knee cartilage)",94400000,USD,2020,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828021002956/ex991earningsreleaseq42020.htm,
+maci21,"MACI sales 2021 (Vericel, own-cell knee cartilage)",111600000,USD,2021,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828023004701/ex991earningsreleaseq42022.htm,
+maci22,"MACI sales 2022 (Vericel, own-cell knee cartilage)",132000000,USD,2022,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828023004701/ex991earningsreleaseq42022.htm,
+maci23,"MACI sales 2023 (Vericel, own-cell knee cartilage)",164800000,USD,2023,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828024007807/ex991earningsreleaseq42023.htm,"read through a search result, page not opened"
+maci24,"MACI sales 2024 (Vericel, own-cell knee cartilage)",197300000,USD,2024,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828026012003/ex991earningsreleaseq42025.htm,
+maci25,"MACI sales 2025 (Vericel, own-cell knee cartilage)",239500000,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/887359/000162828026012003/ex991earningsreleaseq42025.htm,

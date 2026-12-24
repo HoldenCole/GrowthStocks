@@ -1,0 +1,338 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Nasdaq close",6.37,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/imtx/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high,11.94,USD,2026-12-23,reported,https://stockanalysis.com/stocks/imtx/,secondary
+px_52w_low,52-week low,5.715,USD,2026-12-23,reported,https://stockanalysis.com/stocks/imtx/,secondary
+turnover_60d,"Average daily value traded, 60 days",7655507,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/imtx/history?range=1Y&period=Daily,close x volume from the raw price file
+turnover_20d,"Average daily value traded, 20 days",6826248,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/imtx/history?range=1Y&period=Daily,close x volume
+short_int,Short interest,3610000,shares,2026-12,reported,https://stockanalysis.com/stocks/imtx/,secondary; 2.37% of shares
+employees,Employees,721,people,2026-12,reported,https://stockanalysis.com/stocks/imtx/,secondary
+shares_out,Ordinary shares outstanding,152266773,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000110465926128332/xslSCHEDULE_13G_X02/primary_doc.xml,share count quoted by a holder from the 10 Nov 2026 6-K
+shares_2025,Ordinary shares outstanding,134071432,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000149321526000108/xslSCHEDULE_13G_X02/primary_doc.xml,quoted from the 20-F
+shares_jun26,Ordinary shares outstanding,136689977,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm,
+prefunded,Pre-funded warrants,4315304,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm,strike USD 0.001; holder cap 9.99% or 19.99%
+opt_service,Service options outstanding,15195989,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,average strike USD 9.39
+opt_service_ex,Service options exercisable,8622347,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,average strike USD 9.70; 7.30 years left
+opt_perf,Performance options outstanding,3577334,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,"average strike USD 10.04; vest at USD 1.5B, 2B, 3B market value"
+rsu,Restricted share units,1369700,units,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,
+opt_match,Matching options,1290542,options,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526354715/R13.htm,strike USD 10.00; 4.0 years left
+opt_conv,Converted options,446235,options,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526354715/R13.htm,strike USD 3.02; 1.51 years left
+shares_fd,"Shares plus all warrants, options and units",178461577,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,152266773 + 4315304 + 15195989 + 3577334 + 1369700 + 1290542 + 446235; the last two are June figures
+s8_2026,Shares registered for the 2026 equity plan,6448836,shares,2026-06-25,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326009506/dp248934_exfilingfees.htm,
+mktcap,Market value incl. pre-funded warrants,997427231,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/imtx/history?range=1Y&period=Daily,6.37 x 156582077
+ev,Enterprise value on 30 Sep 2026 cash,461127231,USD,2026-12-23,inference,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,market value less USD 536.3M; ignores Q4 burn and leases
+iss_2020_sh,"PIPE at merger, shares",10415000,shares,2020,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312520165716/d942206d424b3.htm,plus 17968750 shares to ARYA holders
+iss_2020_px,"PIPE at merger, price",10.0,USD,2020,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312520165716/d942206d424b3.htm,
+iss_oct22_sh,"Underwritten offering, shares",10905000,shares,oct22,reported,https://www.sec.gov/Archives/edgar/data/1809196/000110465922107379/tm2227865-2_424b5.htm,
+iss_oct22_px,"Underwritten offering, price",10.09,USD,oct22,reported,https://www.sec.gov/Archives/edgar/data/1809196/000110465922107379/tm2227865-2_424b5.htm,
+iss_jul23_sh,"Sale to BMS, shares",2419818,shares,jul23,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010323013557/dp199786_424b3.htm,
+iss_jul23_px,"Sale to BMS, price",14.4639,USD,jul23,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010323013557/dp199786_424b3.htm,
+iss_jan24_sh,"Underwritten offering, shares",18313750,shares,jan24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R27.htm,
+iss_jan24_px,"Underwritten offering, price",11.0,USD,jan24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R27.htm,
+iss_oct24_sh,"Underwritten offering incl. Nov 2024 over-allotment, shares",18435884,shares,oct24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R27.htm,16250000 + 2185884
+iss_oct24_px,"Underwritten offering incl. Nov 2024 over-allotment, price",9.25,USD,oct24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R27.htm,
+iss_dec25_sh,"Underwritten offering, shares",12500000,shares,dec25,reported,https://finviz.com/news/246510/immatics-announces-125-million-underwritten-offering,
+iss_dec25_px,"Underwritten offering, price",10.0,USD,dec25,reported,https://finviz.com/news/246510/immatics-announces-125-million-underwritten-offering,
+iss_mar26_sh,"ATM sale, shares",2500000,shares,mar26,reported,https://finviz.com/news/353266/immatics-announces-first-quarter-2026-financial-results-and-business-update,
+iss_mar26_px,"ATM sale, price",10.02,USD,mar26,reported,https://finviz.com/news/353266/immatics-announces-first-quarter-2026-financial-results-and-business-update,
+iss_aug26_sh,"Underwritten offering incl. option, shares",15535100,shares,aug26,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm,12945916 + 2589184; plus 4315304 pre-funded warrants at USD 8.689
+iss_aug26_px,"Underwritten offering incl. option, price",8.69,USD,aug26,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm,
+atm_size,ATM programme with Leerink,150000000,USD,2025-03,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010325003869/dp226657_f3.htm,about USD 25M used in 2026
+wts_public,SPAC warrants strike,11.5,USD,2020-07,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312520165716/d942206d424b3.htm,expired unexercised 1 July 2025
+lockup,Lock-up after August 2026 offering,60,days,2026-08-25,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526365394/d149127d424b2.htm,has ended
+hold_trowe,Holding: T. Rowe Price,25149155,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000189761226000752/xslSCHEDULE_13G_X02/primary_doc.xml,17.1% as filed
+hold_dievini,Holding: dievini,14900000,shares,2026-12,reported,https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-imtx/immatics/ownership,9.79%; secondary
+hold_vestal,Holding: Vestal Point incl. 4315304 pre-funded warrants,15515304,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000090266426004576/xslSCHEDULE_13G_X02/primary_doc.xml,9.9% as filed
+hold_rtw,Holding: RTW,12869340,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000149321526000108/xslSCHEDULE_13G_X02/primary_doc.xml,9.6% as filed
+hold_perceptive,Holding: Perceptive,11418016,shares,2026-08-26,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526371236/xslSCHEDULE_13D_X02/primary_doc.xml,7.6% as filed; incl. options of a director
+hold_montanova,Holding: Montanova,8750816,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000091957426007762/xslSCHEDULE_13G_X02/primary_doc.xml,5.8% as filed
+hold_td,Holding: Toronto-Dominion Bank,7436342,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000094726326000045/xslSCHEDULE_13G_X02/primary_doc.xml,5.5% as filed
+hold_baker,Holding: Baker Bros,4256682,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1809196/000110465926128332/xslSCHEDULE_13G_X02/primary_doc.xml,2.8%; was 9508565 on 30 June 2026
+ins_perc,Perceptive purchase in offering,863060,shares,2026-08-26,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526371236/xslSCHEDULE_13D_X02/primary_doc.xml,at USD 8.69
+ins_kramer,Rainer Kramer sale,22868,shares,2026-11-19,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=IMTX,at USD 6.06; same number exercised at USD 1.06
+ins_reinhardt,Carsten Reinhardt sale,18753,shares,2026-12-09,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=IMTX,at USD 6.34; same number exercised at USD 1.06
+rev_fy2021,Revenue FY2021,34763000,EUR,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+rev_fy2022,Revenue FY2022,172831000,EUR,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+rev_fy2023,Revenue FY2023,53997000,EUR,FY2023,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rev_fy2024,Revenue FY2024,155835000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rev_fy2025,Revenue FY2025,48266000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rev_9m2025,Revenue 9M 2025,28505000,EUR,9M 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rev_9m2026,Revenue 9M 2026,23679000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rev_q32025,Revenue Q3 2025,5187000,EUR,Q3 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rev_q12026,Revenue Q1 2026,7612000,EUR,Q1 2026,reported,https://finviz.com/news/353266/immatics-announces-first-quarter-2026-financial-results-and-business-update,see accounts.csv
+rev_q22026,Revenue Q2 2026,9144000,EUR,Q2 2026,reported,https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update,see accounts.csv
+rev_q32026,Revenue Q3 2026,6923000,EUR,Q3 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_fy2021,Research and development expense FY2021,87574000,EUR,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+rd_fy2022,Research and development expense FY2022,106779000,EUR,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+rd_fy2023,Research and development expense FY2023,118663000,EUR,FY2023,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rd_fy2024,Research and development expense FY2024,148079000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rd_fy2025,Research and development expense FY2025,183832000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+rd_9m2025,Research and development expense 9M 2025,134190000,EUR,9M 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_9m2026,Research and development expense 9M 2026,191867000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_q32025,Research and development expense Q3 2025,47176000,EUR,Q3 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_q12026,Research and development expense Q1 2026,59186000,EUR,Q1 2026,reported,https://finviz.com/news/353266/immatics-announces-first-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_q22026,Research and development expense Q2 2026,62411000,EUR,Q2 2026,reported,https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update,see accounts.csv
+rd_q32026,Research and development expense Q3 2026,70270000,EUR,Q3 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ga_fy2024,General and administrative expense FY2024,46449000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+ga_fy2025,General and administrative expense FY2025,51184000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+ga_9m2025,General and administrative expense 9M 2025,37520000,EUR,9M 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ga_9m2026,General and administrative expense 9M 2026,44260000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ga_q32026,General and administrative expense Q3 2026,15810000,EUR,Q3 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ni_fy2021,Net result FY2021,-93335000,EUR,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+ni_fy2022,Net result FY2022,37514000,EUR,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+ni_fy2023,Net result FY2023,-94649000,EUR,FY2023,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+ni_fy2024,Net result FY2024,15218000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+ni_fy2025,Net result FY2025,-196447000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+ni_9m2025,Net result 9M 2025,-160749000,EUR,9M 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ni_9m2026,Net result 9M 2026,-196328000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ni_q32025,Net result Q3 2025,-50545000,EUR,Q3 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+ni_q32026,Net result Q3 2026,-76022000,EUR,Q3 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+cfo_fy2021,Cash flow from operations FY2021,-84746000,EUR,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+cfo_fy2022,Cash flow from operations FY2022,100131000,EUR,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,see accounts.csv
+cfo_fy2024,Cash flow from operations FY2024,-158030000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+cfo_fy2025,Cash flow from operations FY2025,-176626000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+cfo_9m2025,Cash flow from operations 9M 2025,-117961000,EUR,9M 2025,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+cfo_9m2026,Cash flow from operations 9M 2026,-163204000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+sbc_fy2024,Share-based pay FY2024,17642000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+sbc_fy2025,Share-based pay FY2025,15015000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+sbc_9m2026,Share-based pay 9M 2026,16946000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+capex_fy2024,Payments for plant and equipment FY2024,16272000,EUR,FY2024,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+capex_fy2025,Payments for plant and equipment FY2025,6558000,EUR,FY2025,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,see accounts.csv
+capex_9m2026,Payments for plant and equipment 9M 2026,2307000,EUR,9M 2026,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,see accounts.csv
+cash_q326,Cash and other financial assets,472269000,EUR,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,276614 + 195655 thousand; company gives USD 536.3M
+cash_usd,Cash and other financial assets,536300000,USD,2026-09-30,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,
+cash_dec25,Cash and other financial assets,469337000,EUR,2025-12-31,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,
+cash_dec24,Cash and other financial assets,604452000,EUR,2024-12-31,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,
+burn_q3,"Operating cash use, Q3 2026",60700000,EUR,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,nine months less first half
+runway_q,Quarters of cash at Q3 pace,7.8,quarters,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,472.3 / 60.7
+runway,Cash runway,into Q4 2028,date,2026-11-10,guidance,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,
+defrev,Deferred revenue,22035000,EUR,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,11113 + 10922 thousand
+defrev25,Deferred revenue,34357000,EUR,2025-12-31,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,
+payables,Accounts payable,40275000,EUR,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,18832 thousand at 31 Dec 2025
+leases,Lease liabilities,13950000,EUR,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,2498 + 11452 thousand
+warrant_liab,Liability for pre-funded warrants,33363000,EUR,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,not a cash debt
+nol_de,"Tax losses carried forward, Germany",204700000,EUR,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,
+nol_us,"Tax losses carried forward, US federal",288800000,EUR,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,Section 382 limit possible
+commit,Contractual obligations,27000000,EUR,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,
+kmp_pay,Key management pay,13587000,EUR,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,7474 thousand share-based
+fx_sep26,USD per EUR used by company,1.1355,USD/EUR,2026-09-30,reported,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,
+fx_dec25,USD per EUR used by company,1.175,USD/EUR,2025-12-31,reported,https://finviz.com/news/330509/immatics-announces-full-year-2025-financial-results-and-business-update,
+rev_moderna_25,Revenue from Moderna,37247000,EUR,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+rev_bms_25,Revenue from BMS,11019000,EUR,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+rev_moderna_24,Revenue from Moderna,62785000,EUR,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+rev_bms_24,Revenue from BMS,78099000,EUR,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+rev_genmab_24,Revenue from Genmab,14951000,EUR,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+rev_moderna_9m26,Revenue from Moderna,20836000,EUR,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,
+rev_bms_9m26,Revenue from BMS,2843000,EUR,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,
+con_rev_2026,"Revenue consensus 2026, average",34697490,unlabelled currency,2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,5 analysts; low 17233109; high 57775206
+con_eps_2026,"EPS consensus 2026, average",-2.04408,unlabelled currency,2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts
+con_rev_2027,"Revenue consensus 2027, average",23862180,unlabelled currency,2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts; low 11851565; high 39733201
+con_eps_2027,"EPS consensus 2027, average",-2.02668,unlabelled currency,2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts
+con_rev_2028,"Revenue consensus 2028, average",114080600,unlabelled currency,2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,8 analysts; low 14630875; high 245306391
+con_eps_2028,"EPS consensus 2028, average",-1.57538,unlabelled currency,2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts
+con_rev_2029,"Revenue consensus 2029, average",229895630,unlabelled currency,2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts; low 114181646; high 382801968
+con_eps_2029,"EPS consensus 2029, average",-1.13023,unlabelled currency,2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,3 analysts
+con_rev_2030,"Revenue consensus 2030, average",429299832,unlabelled currency,2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,6 analysts; low 213219197; high 714832294
+con_eps_2030,"EPS consensus 2030, average",-0.4385,unlabelled currency,2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=IMTX&period=annual,2 analysts
+con_sa_rev26,StockAnalysis consensus: Revenue 2026,29710000,EUR,2026-12-24,consensus,https://stockanalysis.com/stocks/imtx/forecast/,8 analysts
+con_sa_rev27,StockAnalysis consensus: Revenue 2027,19450000,EUR,2026-12-24,consensus,https://stockanalysis.com/stocks/imtx/forecast/,8 analysts
+con_sa_eps26,StockAnalysis consensus: EPS 2026,-1.81,EUR,2026-12-24,consensus,https://stockanalysis.com/stocks/imtx/forecast/,8 analysts
+con_sa_eps27,StockAnalysis consensus: EPS 2027,-1.73,EUR,2026-12-24,consensus,https://stockanalysis.com/stocks/imtx/forecast/,8 analysts
+con_sa_pt,StockAnalysis consensus: Average price target,15.74,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/imtx/forecast/,9 analysts; low 12; high 21
+az_corr_all,"Anzu-cel confirmed response, all Phase 1b",56,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,18/32; eye and skin pooled
+az_corr_skin,"Anzu-cel confirmed response, skin melanoma",50,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,7/14
+az_corr_eye,"Anzu-cel confirmed response, eye melanoma",67,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,10/15
+az_dor,"Anzu-cel median response length, all",14.6,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,4.2 to 38.2+
+az_dor_skin,"Anzu-cel median response length, skin",17.9,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_dor_eye,"Anzu-cel median response length, eye",11.0,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_pfs,"Anzu-cel median PFS, all",6.1,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_pfs_skin,"Anzu-cel median PFS, skin",6.0,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,n=14
+az_pfs_eye,"Anzu-cel median PFS, eye",8.5,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,n=16
+az_os,"Anzu-cel median OS, all",16.2,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_os_skin,"Anzu-cel median OS, skin",13.9,months,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_pfs6,PFS rate at 6 months,55,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_pfs12,PFS rate at 12 months,37,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_os12,OS rate at 12 months,70,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_os24,OS rate at 24 months,46,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,
+az_deep,Patients with deep response,42,%,2025-09-24,reported,https://finviz.com/news/358412/immatics-presents-clinical-activity-and-response-dynamics-of-anzu-cel-prame-cell-therapy-at-2026-asco-annual-meeting,14/33; median PFS 15.9 months
+az_pfs_1a,"Median PFS at low doses, Phase 1a melanoma",2.6,months,2025-04-07,reported,https://finviz.com/news/70819/immatics-ima203-prame-cell-therapy-data-presented-at-2025-asco-annual-meeting-continues-to-show-strong-anti-tumor-activity-and-durability-in-patients-with-metastatic-melanoma,n=11
+az_crs3,"Severe CRS, Phase 1b",18,%,2025-09-24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,n=33
+az_icans3,"Severe ICANS, Phase 1b",6,%,2025-09-24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,n=33
+az_hlh,"HLH, Phase 1b",6,%,2025-09-24,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,severe 3%
+az_crs3_74,"Severe CRS, wider group",11,%,2025-04-07,reported,https://finviz.com/news/70819/immatics-ima203-prame-cell-therapy-data-presented-at-2025-asco-annual-meeting-continues-to-show-strong-anti-tumor-activity-and-durability-in-patients-with-metastatic-melanoma,n=74
+sup_n,SUPRAME planned size,450,patients,2026-10-30,reported,https://clinicaltrials.gov/study/NCT06743126,was 360
+sup_n_old,"SUPRAME planned size, first plan",360,patients,2025-06,reported,https://finviz.com/news/70819/immatics-ima203-prame-cell-therapy-data-presented-at-2025-asco-annual-meeting-continues-to-show-strong-anti-tumor-activity-and-durability-in-patients-with-metastatic-melanoma,
+sup_sites,SUPRAME recruiting sites,71,sites,2026-10-30,reported,https://clinicaltrials.gov/study/NCT06743126,US 43; Germany 11; UK 7; Canada 4; France 3; Netherlands 3
+sup_start,SUPRAME start,2025-01-14,date,2026-10-30,reported,https://clinicaltrials.gov/study/NCT06743126,
+sup_pcd,SUPRAME registry primary completion,2028-01,date,2026-10-30,reported,https://clinicaltrials.gov/study/NCT06743126,later than company guidance
+sup_end,SUPRAME registry study completion,2032-08,date,2026-10-30,reported,https://clinicaltrials.gov/study/NCT06743126,
+sup_power,SUPRAME power on PFS,90,%,2026-08-18,reported,https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update,event count and hazard ratio not disclosed
+cd8_corr,"IMA203CD8 confirmed response, all",41,%,2026-08-07,reported,https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting,36/87
+cd8_gyn,"IMA203CD8 confirmed response, gynaecological",55,%,2026-08-07,reported,https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting,11/20; response length 8.4 months; PFS 5.8 months
+cd8_gyn_old,"IMA203CD8 confirmed response, gynaecological",50,%,2026-03-30,reported,https://finviz.com/news/358244/immatics-presents-clinical-activity-of-ima203cd8-prame-cell-therapy-in-hard-to-treat-gynecologic-cancers-at-2026-asco-annual-meeting,9/18
+i402_corr,IMA402 confirmed response,25,%,2026-06-01,reported,https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting,10/40
+i402_corr_old,IMA402 confirmed response,30,%,2025-11,reported,https://finviz.com/news/227001/immatics-achieves-clinical-proof-of-concept-of-its-next-generation-tcr-bispecific-tcer-pipeline-with-data-on-ima402-prame-and-ima401-magea48-and-announces-next-development-steps,6/20
+i402_mel,"IMA402 confirmed response, high-PRAME melanoma",32,%,2026-06-01,reported,https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting,7/22; length 12.5 months
+i401_hn,"IMA401 confirmed response, head and neck",29,%,2026-03-02,reported,https://finviz.com/news/358259/immatics-presents-data-on-ima401-magea48-bispecific-at-2026-asco-annual-meeting-with-simultaneous-publication-in-nature-medicine-supporting-development-of-ima401ima402-combination-in-lung-cancer,4/14
+i401_mel,"IMA401 confirmed response, melanoma",33,%,2026-03-02,reported,https://finviz.com/news/358259/immatics-presents-data-on-ima401-magea48-bispecific-at-2026-asco-annual-meeting-with-simultaneous-publication-in-nature-medicine-supporting-development-of-ima401ima402-combination-in-lung-cancer,2/6
+mf_days,Cell-making plus testing time,14,days,2026-08,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526354715/imtx-ex99_3.htm,7 to 8 days plus 7 days
+mf_succ,"Batches reaching target dose, Phase 1",95,%,2026-08,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526354715/imtx-ex99_3.htm,
+mf_area,Houston plant area,100000,sq ft,2026-08,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526354715/imtx-ex99_3.htm,8 suites
+g_topline,SUPRAME topline,1H 2027,date,2026-11-10,guidance,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,was 2026
+g_bla,US filing,2027,date,2026-11-10,guidance,https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update,"was Q1 2027, then 1H 2027"
+g_launch_old,"US launch, earlier guidance",2H 2027,date,2026-05-12,guidance,https://finviz.com/news/353266/immatics-announces-first-quarter-2026-financial-results-and-business-update,dropped in August 2026
+g_ctrl,Expected control-arm median PFS,2-3,months,2025-06,guidance,https://finviz.com/news/70819/immatics-ima203-prame-cell-therapy-data-presented-at-2025-asco-annual-meeting-continues-to-show-strong-anti-tumor-activity-and-durability-in-patients-with-metastatic-melanoma,
+pt_2028,"Eligible patients a year, US and EU5",10000,patients,2028,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,company forecast made in 2026
+pt_2025,"Eligible patients a year, US and EU5",9000,patients,2025,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000095010326000377/dp239791_ex9901.htm,"company, from Clarivate"
+pt_us_skin,"Eligible skin melanoma, US",3700,patients,2025,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,
+pt_eu_skin,"Eligible skin melanoma, EU5",3600,patients,2025,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000095010326000377/dp239791_ex9901.htm,
+pt_us_eye,"Eligible eye melanoma, US",600,patients,2025,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/imtx-20251231.htm,
+pt_eu_eye,"Eligible eye melanoma, EU5",700,patients,2025,guidance,https://www.sec.gov/Archives/edgar/data/1809196/000095010326000377/dp239791_ex9901.htm,
+hla_us,"HLA-A*02:01 share, US",41,%,2013,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,Gragert 2013
+hla_eu,"HLA-A*02:01 share, EU",48,%,2013,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,
+prame_skin,"PRAME share, skin melanoma",95,%,2026,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,
+prame_eye,"PRAME share, eye melanoma",90,%,2026,reported,https://www.sec.gov/Archives/edgar/data/1809196/000095010326016136/dp255472_ex9904.htm,
+mel_new_us,"Melanoma new cases, US",99144,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/840-united-states-of-america-fact-sheet.pdf,
+mel_dth_us,"Melanoma deaths, US",8638,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/840-united-states-of-america-fact-sheet.pdf,
+mel_new_de,"Melanoma new cases, Germany",26442,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/276-germany-fact-sheet.pdf,
+mel_dth_de,"Melanoma deaths, Germany",3392,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/276-germany-fact-sheet.pdf,
+mel_new_uk,"Melanoma new cases, UK",21745,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/826-united-kingdom-fact-sheet.pdf,
+mel_dth_uk,"Melanoma deaths, UK",2590,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/826-united-kingdom-fact-sheet.pdf,
+mel_new_it,"Melanoma new cases, Italy",12996,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/380-italy-fact-sheet.pdf,
+mel_dth_it,"Melanoma deaths, Italy",2321,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/380-italy-fact-sheet.pdf,
+mel_new_es,"Melanoma new cases, Spain",6201,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/724-spain-fact-sheet.pdf,
+mel_dth_es,"Melanoma deaths, Spain",1118,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/724-spain-fact-sheet.pdf,
+mel_new_nl,"Melanoma new cases, Netherlands",7819,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/528-the-netherlands-fact-sheet.pdf,
+mel_dth_nl,"Melanoma deaths, Netherlands",929,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/528-the-netherlands-fact-sheet.pdf,
+mel_new_ca,"Melanoma new cases, Canada",12342,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/124-canada-fact-sheet.pdf,
+mel_dth_ca,"Melanoma deaths, Canada",1303,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/124-canada-fact-sheet.pdf,
+mel_new_au,"Melanoma new cases, Australia",19066,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/36-australia-fact-sheet.pdf,
+mel_dth_au,"Melanoma deaths, Australia",1591,people,2022,reported,https://gco.iarc.who.int/media/globocan/factsheets/populations/36-australia-fact-sheet.pdf,
+pt_check_us,US deaths x 41% x 95%,3364,patients,2022,inference,https://gco.iarc.who.int/media/globocan/factsheets/populations/840-united-states-of-america-fact-sheet.pdf,ceiling check
+pt_check_eu,"Germany, UK, Italy, Spain deaths x 48% x 95%",4296,patients,2022,inference,https://gco.iarc.who.int/media/globocan/factsheets/populations/276-germany-fact-sheet.pdf,France missing
+ohsu,"Referred patients who received Amtagvi, one centre",56.1,%,2025-09,reported,https://www.targetedonc.com/view/nearly-half-of-til-referrals-in-melanoma-not-treated-in-single-center-study,41 referred
+ohsu_oos,"Cell products out of specification, one centre",28.5,%,2025-09,reported,https://www.targetedonc.com/view/nearly-half-of-til-referrals-in-melanoma-not-treated-in-single-center-study,
+amt_q22024,Amtagvi US sales Q2 2024,12800000,USD,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465924087259/tm2421110d1_ex99-1.htm,later quarters rounded by company
+amt_q32024,Amtagvi US sales Q3 2024,42100000,USD,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465924115300/tm2427769d1_ex99-1.htm,later quarters rounded by company
+amt_q42024,Amtagvi US sales Q4 2024,48700000,USD,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465925018212/tm257755d1_ex99-1.htm,later quarters rounded by company
+amt_q12025,Amtagvi US sales Q1 2025,43600000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465925075175/tm2522769d1_ex99-1.htm,later quarters rounded by company
+amt_q22025,Amtagvi US sales Q2 2025,54100000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465925075175/tm2522769d1_ex99-1.htm,later quarters rounded by company
+amt_q32025,Amtagvi US sales Q3 2025,58000000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465925107426/tm2530236d1_ex99-1.htm,later quarters rounded by company
+amt_q42025,Amtagvi US sales Q4 2025,65000000,USD,Q4 2025,reported,https://biospace.com/press-releases/iovance-biotherapeutics-highlights-strong-fourth-quarter-and-full-year-2025-results-business-achievements-and-corporate-updates,later quarters rounded by company
+amt_q12026,Amtagvi US sales Q1 2026,60000000,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926056782/tm2613648d1_ex99-1.htm,later quarters rounded by company
+amt_q22026,Amtagvi US sales Q2 2026,91000000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926091619/tm2622322d1_ex99-1.htm,later quarters rounded by company
+amt_q32026,Amtagvi US sales Q3 2026,102000000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,later quarters rounded by company
+amt_guide,"Iovance total product revenue 2026, low",410000000,USD,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,high 420000000; includes Proleukin
+amt_px,Amtagvi US list price at launch,515000,USD,2024-02,reported,https://www.fiercepharma.com/pharma/fda-approves-iovances-amtagvi-first-cell-therapy-solid-tumor,
+amt_px_up,Amtagvi price rise,9,%,2026-02-01,reported,https://www.fool.com/earnings/call-transcripts/2026/02/24/iovance-iova-q4-2025-earnings-call-transcript,
+iov_gm_q326,Iovance gross margin,60,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,excludes depreciation
+iov_waste,Iovance cost of drop-outs and failed batches,19000000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1425205/000110465925075175/tm2522769d1_ex99-1.htm,
+iov_atc,"Amtagvi centres, more than",100,centres,2026-11,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,
+iov_pts,"Commercial Amtagvi patients since launch, more than",1000,patients,2026-11,reported,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,
+iov_ppq,Amtagvi patients a quarter,190,patients,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm,USD 102M over USD 0.53M to 0.56M gives 180 to 200
+kim_q12024,Kimmtrak net sales Q1 2024,70300000,USD,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1671927/000167192724000011/imcr-20240930.htm,
+kim_q32024,Kimmtrak net sales Q3 2024,80200000,USD,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1671927/000167192724000011/imcr-20240930.htm,
+kim_q42024,Kimmtrak net sales Q4 2024,84100000,USD,Q4 2024,reported,https://markets.financialcontent.com/pennwell.industriallaser/article/gnwcq-2025-2-26-immunocore-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-a-business-update,
+kim_q12025,Kimmtrak net sales Q1 2025,93900000,USD,Q1 2025,reported,https://finviz.com/news/351152/immunocore-reports-first-quarter-financial-results-and-provides-a-business-update,
+kim_q32025,Kimmtrak net sales Q3 2025,103700000,USD,Q3 2025,reported,https://biospace.com/press-releases/immunocore-reports-third-quarter-2026-financial-results-and-provides-a-business-update,
+kim_q42025,Kimmtrak net sales Q4 2025,104500000,USD,Q4 2025,reported,https://finviz.com/news/321484/immunocore-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-a-business-update,
+kim_q12026,Kimmtrak net sales Q1 2026,106700000,USD,Q1 2026,reported,https://finviz.com/news/351152/immunocore-reports-first-quarter-financial-results-and-provides-a-business-update,
+kim_q22026,Kimmtrak net sales Q2 2026,115900000,USD,Q2 2026,reported,https://finviz.com/news/378396/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update,
+kim_q32026,Kimmtrak net sales Q3 2026,102200000,USD,Q3 2026,reported,https://biospace.com/press-releases/immunocore-reports-third-quarter-2026-financial-results-and-provides-a-business-update,
+kim_fy2023,Kimmtrak net sales FY2023,238700000,USD,FY2023,reported,https://www.immunocore.com/investors/financials-filings/sec-filings/content/0001140361-24-010098/ef20022689_ex99-1.htm,
+kim_fy2024,Kimmtrak net sales FY2024,310000000,USD,FY2024,reported,https://markets.financialcontent.com/pennwell.industriallaser/article/gnwcq-2025-2-26-immunocore-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-a-business-update,
+kim_fy2025,Kimmtrak net sales FY2025,400000000,USD,FY2025,reported,https://finviz.com/news/321484/immunocore-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-a-business-update,
+kim_q22024,Kimmtrak net sales Q2 2024,75400000,USD,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1671927/000167192724000011/imcr-20240930.htm,nine months less Q1 and Q3
+kim_q22025,Kimmtrak net sales Q2 2025,97900000,USD,Q2 2025,inference,https://biospace.com/press-releases/immunocore-reports-third-quarter-2026-financial-results-and-provides-a-business-update,nine months less Q1 and Q3
+kim_px,Kimmtrak US list price per vial,20990,USD,n/d,reported,https://www.immunocore.com/download_file/force/321/0,date of notice not checked
+tec_q42024,Tecelra net sales Q4 2024,1200000,USD,Q4 2024,reported,https://www.barchart.com/story/news/31494060/adaptimmune-provides-q4-and-full-year-2024-business-update,
+tec_q12025,Tecelra net sales Q1 2025,4000000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1621227/000155837025007493/adap-20250513xex99d1.htm,
+tec_q22025,Tecelra net sales Q2 2025,11100000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1621227/000155837025011304/adap-20250813xex99d1.htm,
+tec_px,Tecelra US list price,727000,USD,2024-08,reported,https://www.fiercepharma.com/pharma/adaptimmune-scores-fda-nod-first-engineered-cell-therapy-solid-tumor,
+tec_ntap,Tecelra maximum Medicare top-up FY 2027,472550,USD,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,
+drg018,Average cost of real cases in MS-DRG 018,410125,USD,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,
+yesc_2019,Yescarta sales 2019,456000000,USD,FY2019,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2021/2/gilead-sciences-announces-fourth-quarter-and-full-year-2020-financial-results,
+yesc_2020,Yescarta sales 2020,563000000,USD,FY2020,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2021/2/gilead-sciences-announces-fourth-quarter-and-full-year-2020-financial-results,
+yesc_2021,Yescarta sales 2021,695000000,USD,FY2021,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2023/2/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,
+yesc_2022,Yescarta sales 2022,1160000000,USD,FY2022,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2023/2/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,
+yesc_2023,Yescarta sales 2023,1498000000,USD,FY2023,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2024/2/gilead-sciences-announces-fourth-quarter-and-full-year-2023-financial-results,
+yesc_2024,Yescarta sales 2024,1570000000,USD,FY2024,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2026/2/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results,
+yesc_2025,Yescarta sales 2025,1495000000,USD,FY2025,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2026/2/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results,
+kym_2019,Kymriah sales 2019,278000000,USD,FY2019,reported,https://www.novartis.com/sites/novartis_com/files/2021-01-interim-financial-report-en.pdf,
+kym_2020,Kymriah sales 2020,474000000,USD,FY2020,reported,https://www.novartis.com/sites/novartis_com/files/2021-01-interim-financial-report-en.pdf,
+kym_2021,Kymriah sales 2021,587000000,USD,FY2021,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+kym_2022,Kymriah sales 2022,536000000,USD,FY2022,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+kym_2023,Kymriah sales 2023,508000000,USD,FY2023,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+kym_2024,Kymriah sales 2024,443000000,USD,FY2024,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+tect_2020,Tecartus sales 2020,44000000,USD,FY2020,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2021/2/gilead-sciences-announces-fourth-quarter-and-full-year-2020-financial-results,
+tect_2021,Tecartus sales 2021,176000000,USD,FY2021,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2023/2/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,
+tect_2022,Tecartus sales 2022,299000000,USD,FY2022,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2023/2/gilead-sciences-announces-fourth-quarter-and-full-year-2022-financial-results,
+tect_2023,Tecartus sales 2023,370000000,USD,FY2023,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2024/2/gilead-sciences-announces-fourth-quarter-and-full-year-2023-financial-results,
+tect_2024,Tecartus sales 2024,403000000,USD,FY2024,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2026/2/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results,
+tect_2025,Tecartus sales 2025,344000000,USD,FY2025,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2026/2/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results,
+brey_2021,Breyanzi sales 2021,87000000,USD,FY2021,reported,https://www.biospace.com/bristol-myers-squibb-reports-fourth-quarter-and-full-year-financial-results-for-2022,
+brey_2022,Breyanzi sales 2022,182000000,USD,FY2022,reported,https://www.biospace.com/bristol-myers-squibb-reports-fourth-quarter-and-full-year-financial-results-for-2022,
+brey_2023,Breyanzi sales 2023,364000000,USD,FY2023,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+brey_2024,Breyanzi sales 2024,747000000,USD,FY2024,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+brey_2025,Breyanzi sales 2025,1358000000,USD,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,
+abec_2021,Abecma sales 2021,164000000,USD,FY2021,reported,https://www.biospace.com/bristol-myers-squibb-reports-fourth-quarter-and-full-year-financial-results-for-2022,
+abec_2022,Abecma sales 2022,388000000,USD,FY2022,reported,https://www.biospace.com/bristol-myers-squibb-reports-fourth-quarter-and-full-year-financial-results-for-2022,
+abec_2023,Abecma sales 2023,472000000,USD,FY2023,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+abec_2024,Abecma sales 2024,406000000,USD,FY2024,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+abec_2025,Abecma sales 2025,427000000,USD,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,
+carv_2023,Carvykti sales 2023,500000000,USD,FY2023,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+carv_2024,Carvykti sales 2024,963000000,USD,FY2024,reported,https://www.guidechem.com/guideview/phar/2024-global-car-t-sales-performance.html,secondary
+carv_2025,Carvykti sales 2025,1900000000,USD,FY2025,reported,https://finviz.com/news/334725/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-recent-highlights,
+prov_2010,Provenge sales 2010,48100000.0,USD,FY2010,reported,https://www.sec.gov/Archives/edgar/data/0001107332/000095012311020579/v58398exv99w1.htm,
+prov_2011,Provenge sales 2011,213500000.0,USD,FY2011,reported,https://www.sec.gov/Archives/edgar/data/0001107332/000119312513072736/d488420dex991.htm,
+prov_2012,Provenge sales 2012,325300000.0,USD,FY2012,reported,https://www.sec.gov/Archives/edgar/data/0001107332/000119312513072736/d488420dex991.htm,
+prov_2013,Provenge sales 2013,283700000.0,USD,FY2013,reported,https://www.sec.gov/Archives/edgar/data/0001107332/000119312515028757/d862702dex992.htm,
+prov_2014,Provenge sales 2014,303800000.0,USD,FY2014,reported,https://www.sec.gov/Archives/edgar/data/0001107332/000119312515028757/d862702dex992.htm,
+auc_q12026,Aucatzyl net sales Q1 2026,26200000,USD,Q1 2026,reported,https://finviz.com/news/354276/autolus-therapeutics-reports-first-quarter-2026-financial-results-and-business-updates,
+auc_q22026,Aucatzyl net sales Q2 2026,45700000,USD,Q2 2026,reported,https://finviz.com/news/380406/autolus-therapeutics-reports-second-quarter-2026-financial-results-and-business-updates,
+auc_q32026,Aucatzyl net sales Q3 2026,41200000,USD,Q3 2026,reported,https://finviz.com/news/419852/autolus-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates,
+auc_gm,Autolus gross margin,57,%,Q3 2026,reported,https://finviz.com/news/419852/autolus-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates,
+zen_px,Zenddmya (anito-cel) US list price,618000,USD,2026-12-22,reported,https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti,"approved 22 Dec 2026; secondary; price from search summary, page itself refused"
+rp1_ok,Tudriqev FDA accelerated approval,2026-08-06,date,2026-08-06,reported,https://www.sec.gov/Archives/edgar/data/0001737953/000110465926096483/tm2623208d1_ex99-1.htm,with nivolumab after PD-1
+rp1_px,Tudriqev US list price,450000,USD,2026-08,reported,https://www.statnews.com/2026/08/06/replimune-melanoma-drug-rp1-fda-approves-phase-3-confirmatory/,
+rp1_orr,"Tudriqev response, company count",33.6,%,2026-08,reported,https://www.fda.gov/media/194230/download,n=140
+rp1_orr_fda,"Tudriqev response, FDA count",24.2,%,2026-08,reported,https://www.fda.gov/media/194230/download,n=91; length 14.1 months
+rp1_vote,Panel vote in favour,10,votes,2026-07-30,reported,https://www.fda.gov/media/194230/download,against: 3
+tebe_os,TEBE-AM survival result,Q2 2027,date,2026-11,guidance,https://biospace.com/press-releases/immunocore-reports-third-quarter-2026-financial-results-and-provides-a-business-update,540 patients
+v940_hr,"Intismeran hazard ratio, recurrence",0.58,ratio,2026-10,reported,https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma,1137 patients
+bre_orr,"Brenetafusp alone, response",12,%,2026-06,reported,https://www.rttnews.com/3656880/immunocore-releases-positive-phase-1-2-data-for-brenetafusp-in-treating-advanced-cutaneous-melanoma.aspx,n=66
+obx_orr,Amsoki-cel confirmed response,66.7,%,2026-11,reported,https://www.pharmacytimes.com/view/engineered-til-therapy-shows-early-activity-in-checkpoint-inhibitor-resistant-melanoma,10/15
+lif_orr,Lifileucel response,31.4,%,2024-11-20,reported,https://ascopubs.org/doi/10.1200/JCO-25-00765,median OS 13.9 months
+til_hr,"TIL against ipilimumab, PFS hazard ratio",0.5,ratio,2022,reported,https://pubmed.ncbi.nlm.nih.gov/36477031/,7.2 against 3.1 months; n=168
+odds_p3_onc,"Cancer drugs, Phase 3 to filing",47.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=495
+odds_bla_onc,"Cancer drugs, filing to approval",92.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=324
+odds_loa_onc,"Cancer drugs, Phase 3 to approval",43.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_loa_bio,"Drugs with selection marker, Phase 3 to approval",65.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+odds_p3_cart,"CAR-T, Phase 3 to filing",66.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=3
+p3_belinda,"BELINDA hazard ratio, failed",1.07,ratio,n/a,reported,https://pubmed.ncbi.nlm.nih.gov/34904798/,
+p3_zuma7,ZUMA-7 hazard ratio,0.4,ratio,n/a,reported,https://ascopost.com/articles/2022/05-may/axicabtagene-ciloleucel-quadruples-event-free-survival-in-large-b-cell-lymphoma/,
+p3_karmma3,KarMMa-3 hazard ratio,0.49,ratio,n/a,reported,https://ascopost.com/articles/2023/02-february/karmma-3-idecabtagene-vicleucel-vs-standard-regimens-in-patients-with-relapsed-or-refractory-multiple-myeloma/,
+p3_cart4,CARTITUDE-4 hazard ratio,0.26,ratio,n/a,reported,https://discovery.ucl.ac.uk/10187260/1/nejmoa2303379.pdf,
+p3_teb,"Tebentafusp OS hazard ratio, 3 years",0.68,ratio,n/a,reported,https://ascopost.com/articles/2023/11-november/three-year-overall-survival-with-tebentafusp-in-previously-untreated-advanced-uveal-melanoma/,
+ma_kite,Gilead buys Kite,11900000000,USD,2017-08,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2017/8/gilead-sciences-to-acquire-kite-pharma-for-119-billion,USD 180 a share; 29% premium
+ma_juno,Celgene buys Juno,9000000000,USD,2018-01,reported,https://fortune.com/2018/01/22/celgene-juno-deal/,USD 87 a share
+ma_poseida,Roche buys Poseida,1000000000,USD,2024-11,reported,https://www.roche.com/investors/updates/inv-update-2024-11-26b,USD 9 a share plus up to USD 3; 215% premium
+ma_2seventy,BMS buys 2seventy,286000000,USD,2025-03,reported,https://www.fiercepharma.com/pharma/bristol-myers-buys-cell-therapy-partner-2seventy-286m-taking-full-control-abecma,USD 5 a share; USD 102M net of cash
+ma_eso,"AstraZeneca buys EsoBiotec, upfront",425000000,USD,2025-03,reported,https://www.oncologypipeline.com/apexonco/node/1635,plus up to USD 575M
+ma_capstan,"AbbVie buys Capstan, up to",2100000000,USD,2025,reported,https://finance.yahoo.com/news/abbvie-buys-2-1bn-capstan-113838192.html,
+ma_tecelra,"US WorldMeds buys Tecelra and three others, upfront",55000000,USD,2025-07,reported,https://www.biopharmadive.com/news/adaptimmune-sale-tecelra-us-worldmeds-cell-therapy/754231/,plus up to USD 30M
+ma_orbital,BMS buys Orbital,1500000000,USD,2025-10,reported,https://www.fiercebiotech.com/biotech/bms-inks-15b-vivo-car-t-buyout-pull-orbital-its-sphere-influence,
+ma_arcellx,Gilead buys Arcellx,7800000000,USD,2026-02,reported,https://www.pharmexec.com/view/gilead-sciences-billion-definitive-agreement-acquire-arcellx,USD 115 a share plus up to USD 5
+ma_kelonia,"Lilly buys Kelonia, upfront",3250000000,USD,2026-04,reported,https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-kelonia-therapeutics-advance-vivo-car-t-cell,up to USD 7.0B
+ma_cargo,"Concentra buys Cargo, price per share",4.379,USD,2025-07,reported,https://www.sec.gov/Archives/edgar/data/1966494/000119312525156413/d74755dex991.htm,plus later rights
+wo_kite18,Gilead write-down on Kite,820000000,USD,2018,reported,https://www.biopharmadive.com/news/gilead-yescarta-cell-therapy-writedown-deal-pressure/571762/,
+wo_kite19,Gilead write-down on Kite,800000000,USD,Q4 2019,reported,https://www.biopharmadive.com/news/gilead-yescarta-cell-therapy-writedown-deal-pressure/571762/,
+wo_glpg,Galapagos cell therapy loss,228100000,EUR,2025,reported,https://www.fiercebiotech.com/biotech/galapagos-took-eu228m-hit-cell-therapy-wind-down-still-has-cash-dealmaking,
+wo_tak,Takeda cell therapy write-off,394000000,USD,2025,reported,https://www.biopharmadive.com/news/takeda-exit-cell-therapy-research/761629/,
+mod_up,Moderna upfront,120000000,USD,2023-09,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+mod_ms,"Moderna milestones, could exceed",1700000000,USD,2023-09,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,
+mod_paid,Moderna milestone,5000000,USD,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312526092529/R14.htm,paid January 2026
+bms_end,Last BMS agreement ended,2026-08,date,2026-08,reported,https://www.sec.gov/Archives/edgar/data/0001809196/000119312526454401/imtx-ex99_1.htm,note 4; not in the press release
+bms_401,BMS upfront for IMA401,150000000,USD,2021-12,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,ended 2024
+pat_core,"Core anzu-cel patent expiry, Australia",2038-03-23,date,2026-12-24,reported,https://patents.google.com/patent/AU2018240501B2/en,Google Patents estimate
+pat_range,Anzu-cel patent families expire,2038-2042,years,2024-02-01,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,before extensions
+pat_402,IMA402 patent families expire,2038-2042,years,2024-02-01,reported,https://www.sec.gov/Archives/edgar/data/1809196/000119312524073296/d804832d20f.htm,

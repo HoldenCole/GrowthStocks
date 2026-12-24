@@ -1,0 +1,350 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04762017",
+   "orgStudyIdInfo": {
+    "id": "OCS-05_P2_01"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2020-003147-29",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "OCS-05 in Patients With Optic Neuritis",
+   "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety and Tolerability of OCS-05 in Patients With Acute Optic Neuritis",
+   "acronym": "ACUITY"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2025-09",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-02-10",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-09-16",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2024-09-16",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2021-02-17",
+   "studyFirstSubmitQcDate": "2021-02-17",
+   "studyFirstPostDateStruct": {
+    "date": "2021-02-21",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2025-09-16",
+   "lastUpdatePostDateStruct": {
+    "date": "2025-09-22",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Oculis",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Neurotrials",
+     "class": "UNKNOWN"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": false,
+   "isFdaRegulatedDevice": false,
+   "isUsExport": false
+  },
+  "descriptionModule": {
+   "briefSummary": "To evaluate the safety and tolerability of OCS-05 compared to placebo in patients with optic neuritis receiving the standard of care",
+   "detailedDescription": "ACUITY is a phase 2, multicentric, two-arm, randomized, double-blind, placebo-controlled study to evaluate the safety and tolerability of OCS-05 compared to placebo in patients with acute optic neuritis (AON) receiving the standard of care. Patients received OCS-05 2mg/kg/day, 3mg/kg/day or placebo for five days in addition corticosteroid standard of care (SoC)."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Optic Neuritis"
+   ],
+   "keywords": [
+    "Acute Optic Neuritis (AON)",
+    "Optic Neuritis"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "TRIPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 36,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "OCS-05 +SoC (corticosteroid IV)",
+     "type": "EXPERIMENTAL",
+     "description": "Once daily IV infusions of OCS-05 + SoC (corticosteroid) (n=18) for 5 consecutive days",
+     "interventionNames": [
+      "Drug: OCS-05 +SoC (corticosteroid) IV administration"
+     ]
+    },
+    {
+     "label": "Placebo +SoC (corticosteroid IV)",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Once daily IV infusions of Placebo + SoC (corticosteroid) (n=18) for 5 consecutive days",
+     "interventionNames": [
+      "Other: Placebo + SoC (corticosteroid) IV administration"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "OCS-05 +SoC (corticosteroid) IV administration",
+     "description": "OCS-05 + SoC (corticosteroid) IV administration for 5 consecutive days",
+     "armGroupLabels": [
+      "OCS-05 +SoC (corticosteroid IV)"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo + SoC (corticosteroid) IV administration",
+     "description": "Placebo + SoC (corticosteroid) IV administration for 5 consecutive days",
+     "armGroupLabels": [
+      "Placebo +SoC (corticosteroid IV)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Percentage of patients with shift from normal (baseline) to abnormal in ECG parameters.",
+     "description": "To determine the shift from normal to abnormal ECG parameters.",
+     "timeFrame": "From Day 1 (V3-t1 after investigational drug administration) to Day 15 (V4)"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Describe the Ganglion Cell and Inner Plexiform Layer (GCIPL) thickness, absolute and relative change from baseline (of the affected eye) to each time point (t5, M1, M3, M6)",
+     "description": "To determine the change in retinal layers thickness from baseline in the affected eye",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "Describe the Retinal Nerve Fiber Layer (RNFL) thickness, absolute and relative change from baseline (of the affected eye) to each time point (t5, M1, M3, M6).",
+     "description": "To determine the change in retinal layers thickness from baseline in the affected eye.",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To describe the visual function on the 2.5% ETDRS Low Contrast Letter Acuity (LCVA) chart change from baseline (of the affected eye) to each time point (D15, M1, M3, M6)",
+     "description": "To determine change in clinical vision parameters in the affected eye as compared to baseline.",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To describe the visual function on the 2.5% ETDRS High Contrast Letter Acuity (HCVA) chart change from baseline (of the affected eye) to each time point (D15, M1, M3, M6)",
+     "description": "Change in clinical vision parameters in the affected eye as compared to baseline",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To describe the visual function on the Humphrey visual fields evaluations change from baseline (of the affected eye) to each time point (M1, M3, M6)",
+     "description": "Change in clinical vision parameters in the affected eye as compared to baseline",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To summarize the Visual Evoked Potential latency and amplitude and the change from baseline of the affected eye to each time point (M3 and M6) by treatment group and OCS-05 pooled group",
+     "description": "Change in electrophysiological parameters in the affected eye as compared to baseline",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To summarize the EDSS (Expanded Disability Status Scale) scores and the change from baseline to each time point (M1, M3 and M6) by treatment group and OCS-05 pooled group",
+     "description": "Change in neurological parameters in the affected eye as compared to baseline",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To describe the rate of treatment switch at 6 months for subjects receiving Disease Modifying Therapy (DMT) for multiple sclerosis",
+     "description": "Change in rate of treatment switch for subjects receiving Disease Modifying Therapy (DMT) for multiple sclerosis",
+     "timeFrame": "6 months"
+    },
+    {
+     "measure": "To summarize the incidence of safety parameters including clinically notable laboratory abnormalities",
+     "description": "Change in safety laboratory parameters as compared to baseline",
+     "timeFrame": "Up to 6 months"
+    },
+    {
+     "measure": "To describe the Cmax of OCS-05 for patients having the full PK scheme and for patients having the single PK point at 1.5h post infusion on Day 1",
+     "description": "Characterize the PK profile of OCS-05 3mg/kg",
+     "timeFrame": "Day 1"
+    },
+    {
+     "measure": "To describe the Tmax of OCS-05 for patients having the full PK scheme and for patients having the single PK point at 1.5h post infusion on Day 1",
+     "description": "Characterize the PK profile of OCS-05 3mg/kg",
+     "timeFrame": "Day 1"
+    },
+    {
+     "measure": "To describe the AUC0-t of OCS-05 for patients having the full PK scheme and for patients having the single PK point at 1.5h post infusion on Day 1",
+     "description": "Characterize the PK profile of OCS-05 3mg/kg",
+     "timeFrame": "Day 1"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Diagnosed with a unilateral optic neuritis\n* Onset of visual loss symptoms in the last 12 days before randomization\n\nMain Exclusion Criteria:\n\n* Optic neuropathy of non-demyelinating origin\n* Known Neuromyelitis optica with autoantibodies against aquaporin-4 (AQP4-Abs)\n* Patients with widespread and symmetric white matter alterations in the screening MRI suggestive of other demyelinating disorders (e.g. metabolic disorders, mitochondrial disorders)\n* Active, chronic disease (or stable but treated with immune therapy) of the immune system other than Multiple Sclerosis (MS) or Myelin Oligodendrocyte Glycoprotein Antibody associated Disorder (MOGAD)(e.g. Sjögren's disease, systemic lupus erythematosus) or with a known immunodeficiency syndrome (AIDS, hereditary immune deficiency, drug induced immune deficiency)\n* An alternative cause of visual loss (e.g. compressive or infiltrative lesion of the optic nerve, infections, genetic forms of visual loss.\n* Diagnosed with macular edema, severe myopia (\\>6 δ) or other disease of the retina at inclusion\n* Known diabetic retinopathy\n* Known glaucoma\n* Female patients of child-bearing potential who are unwilling to use an effective contraception while enrolled on study and for the duration of the study.\n* Male patients not willing to use contraception (abstinence, condom etc..) while enrolled in the study and receiving the experimental drug, and for at least 2 days after the last experimental drug administration.\n* Breastfeeding or pregnant women",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "60 Years",
+   "stdAges": [
+    "ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Sharon Klier, MD, MPH",
+     "affiliation": "Oculis",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Hospices Civils de Lyon",
+     "city": "Lyon",
+     "zip": "69677",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.74906,
+      "lon": 4.84789
+     }
+    },
+    {
+     "facility": "CHU - Nice",
+     "city": "Nice",
+     "zip": "06000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "CIC Neurosciences - La Pitié Salpêtrière",
+     "city": "Paris",
+     "zip": "75013",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "Foundation Rothschild",
+     "city": "Paris",
+     "zip": "75019",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "36991169",
+     "type": "DERIVED",
+     "citation": "Villoslada P, Masso M, Paris S, Hutchings S, Koch A. A Phase 1 randomized study on the safety and pharmacokinetics of OCS-05, a neuroprotective disease modifying treatment for Acute Optic Neuritis and Multiple Sclerosis. Sci Rep. 2023 Mar 29;13(1):5099. doi: 10.1038/s41598-023-32278-0."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D009902",
+     "term": "Optic Neuritis"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D009901",
+     "term": "Optic Nerve Diseases"
+    },
+    {
+     "id": "D003389",
+     "term": "Cranial Nerve Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D005128",
+     "term": "Eye Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D000305",
+     "term": "Adrenal Cortex Hormones"
+    },
+    {
+     "id": "D009934",
+     "term": "Organization and Administration"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D006728",
+     "term": "Hormones"
+    },
+    {
+     "id": "D006730",
+     "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+    },
+    {
+     "id": "D006298",
+     "term": "Health Services Administration"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

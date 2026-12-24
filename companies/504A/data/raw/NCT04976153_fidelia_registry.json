@@ -1,0 +1,556 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04976153",
+   "orgStudyIdInfo": {
+    "id": "IC-01-02-5-009"
+   },
+   "organization": {
+    "fullName": "Innovacell GmbH",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Skeletal Muscle-derived Cell Implantation for Treatment of Fecal Incontinence",
+   "officialTitle": "Skeletal Muscle-derived Cell Implantation for the Treatment of Fecal Incontinence: a Phase III, Randomized, Controlled, Double Blind, Two Armed Clinical Study",
+   "acronym": "Fidelia"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-12",
+   "overallStatus": "RECRUITING",
+   "startDateStruct": {
+    "date": "2022-05-11",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2027-12-31",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2028-03-31",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2021-07-05",
+   "studyFirstSubmitQcDate": "2021-07-14",
+   "studyFirstPostDateStruct": {
+    "date": "2021-07-26",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-12-02",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-09",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Innovacell GmbH",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": true,
+   "isUnapprovedDevice": true
+  },
+  "descriptionModule": {
+   "briefSummary": "The objective of this study is the final assessment of clinical safety and efficacy of autologous autologous skeletal muscle derived cells for patients with urge fecal incontinence due to external anal sphincter dysfunction caused by its disruption and/or weakness."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Fecal Incontinence"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 290,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "aSMDC",
+     "type": "EXPERIMENTAL",
+     "description": "Autologous skeletal muscle derived cells for the treatment of urge fecal incontinence",
+     "interventionNames": [
+      "Biological: aSMDC"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Placebo control is the vehicle solution used for the study product",
+     "interventionNames": [
+      "Other: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "BIOLOGICAL",
+     "name": "aSMDC",
+     "description": "Autologous Muscle Derived Cells for injection into the external anal sphincter",
+     "armGroupLabels": [
+      "aSMDC"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo",
+     "description": "Placebo control is the vehicle solution used for the study product",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Changes in frequency of incontinence episodes",
+     "description": "Urge fecal incontinence",
+     "timeFrame": "12 Months"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must be at least 18 years old\n* Patients who are mentally competent and able to understand all study requirements\n* Female patients of childbearing potential willing to use appropriate methods of contraception\n* Patient has symptoms of urge fecal incontinence with a disease duration of at least 6 months and did not improve sufficiently by conservative treatment performed for at least 3 months\n* Urge fecal incontinence episodes that occur more than twice a week\n* Maximal incremental voluntary squeeze pressure (increase to resting pressure) on anal manometry is 100mmHg or less in women and 150mmHg or less in men\n* 9\\. Ultrasound of the anal canal showing intact external anal sphincter or a maximal overall extent of external anal sphincter injury and tear of 180 degrees\n\nExclusion Criteria:\n\n* Patients for whom the investigator determines that FI has a different cause than external anal sphincter dysfunction.\n* Patients with global fragmentation of the external anal sphincter as assessed by anal canal ultrasound\n* Patients who underwent any anorectal surgery within 6 months before screening visit\n* Patients who underwent a total of two or more external anal sphincter-related surgeries\n* Patients who currently have anal fistulas or fissures or have recurrent anal fistulas or fissures\n* Patients with poorly controlled chronic constipation including obstructed defecation syndrome\n* Patients with indications against a surgery under anesthesia\n* Patients with a malignant disease not in remission for 5 years or more\n* Patients who have undergone radiation therapy of the bowel and pelvis\n* Patients who have undergone chemotherapy within last 5 years prior to study enrolment and/or chemotherapy related neuropathy of the bowel and pelvis\n* Patients with compromised immune system and/or rheumatic disease, and patients under immunosuppressive therapy\n* Patients with a diagnosis of chronic inflammatory bowel disease (e.g Crohn's disease, Colitis Ulcerosa)\n* Patients suffering from a disease which has not been resolved within 4 weeks prior to screening including fever and/or diarrhea of unknown reasons (4 weeks)\n* Patients diagnosed with human immunodeficiency virus (HIV), acute or chronic viral hepatitis HCV, acute or chronic viral hepatitis HBV, active Syphilis or HTLV (tested upon risk assessment by investigator)\n* Patients diagnosed with any kind of skeletal muscle disease and/or neuronal disorders\n* Patients with severe myocardial disorders, irregular pulse or a pacemaker\n* Patients with implantations of metal components in the electrical stimulation treatment area\n* Patients with uncontrolled diabetes mellitus type I or II, or suffering from diabetic peripheral neuropathic pain\n* Patients with clinically relevant abnormal laboratory values judged by the responsible investigator as relevant for the study treatment",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Bennett INstitute for Urogynecology and Incontinence",
+     "status": "RECRUITING",
+     "city": "Grand Rapids",
+     "state": "Michigan",
+     "zip": "49546",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.96336,
+      "lon": -85.66809
+     }
+    },
+    {
+     "facility": "Medical University Graz",
+     "status": "COMPLETED",
+     "city": "Graz",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.06733,
+      "lon": 15.44197
+     }
+    },
+    {
+     "facility": "Landeskrankenhaus Hall in Tirol",
+     "status": "COMPLETED",
+     "city": "Hall in Tirol",
+     "zip": "6060",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.28333,
+      "lon": 11.51667
+     }
+    },
+    {
+     "facility": "Medical Center Unimed EOOD",
+     "status": "COMPLETED",
+     "city": "Sevlievo",
+     "country": "Bulgaria",
+     "geoPoint": {
+      "lat": 43.02295,
+      "lon": 25.10364
+     }
+    },
+    {
+     "facility": "Fakultni nem. u sv. Anny v Brne",
+     "status": "COMPLETED",
+     "city": "Brno",
+     "state": "Brno",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 49.19522,
+      "lon": 16.60796
+     }
+    },
+    {
+     "facility": "The Institute for the Care of Mother and Child",
+     "status": "COMPLETED",
+     "city": "Prague",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Deaconess Hospital Group Croix Saint - Simon",
+     "status": "COMPLETED",
+     "city": "Paris",
+     "state": "France",
+     "zip": "75020",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "Hospital Bichat - Claude Bernard",
+     "status": "COMPLETED",
+     "city": "Paris",
+     "state": "France",
+     "zip": "75877",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "CHU Rennes - Hospital Pontchaillou",
+     "status": "COMPLETED",
+     "city": "Rennes",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.11109,
+      "lon": -1.67431
+     }
+    },
+    {
+     "facility": "CHU de Rouen",
+     "status": "COMPLETED",
+     "city": "Rouen",
+     "country": "France",
+     "geoPoint": {
+      "lat": 49.44313,
+      "lon": 1.09932
+     }
+    },
+    {
+     "facility": "Magen Darm Zentrum Wiener Platz",
+     "status": "COMPLETED",
+     "city": "Cologne",
+     "state": "North Rhine-Westphalia",
+     "zip": "51065",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.93333,
+      "lon": 6.95
+     }
+    },
+    {
+     "facility": "Heidelberg University, Medical Faculty Mannheim, Department of surgery",
+     "status": "COMPLETED",
+     "city": "Mannheim",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.4891,
+      "lon": 8.46694
+     }
+    },
+    {
+     "facility": "I.R.C.C.S. Policlinico San Donato",
+     "status": "COMPLETED",
+     "city": "San Donato Milanese",
+     "state": "Milano",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.41047,
+      "lon": 9.26838
+     }
+    },
+    {
+     "facility": "IRCCS Ospedale San Raffaele",
+     "status": "COMPLETED",
+     "city": "Milan",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Hokkaido Railway Company JR Sapporo Hospital",
+     "status": "COMPLETED",
+     "city": "Sapporo",
+     "state": "Hokkaido",
+     "zip": "060-0033",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "Tsujinaka Hospital, Coloproctological Surgery",
+     "status": "COMPLETED",
+     "city": "Chiba",
+     "zip": "227-08771",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6,
+      "lon": 140.11667
+     }
+    },
+    {
+     "facility": "Teikyo University Chiba Medical Center",
+     "status": "COMPLETED",
+     "city": "Chiba",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6,
+      "lon": 140.11667
+     }
+    },
+    {
+     "facility": "Kurume Hospital",
+     "status": "WITHDRAWN",
+     "city": "Fukuoka",
+     "zip": "839-0865",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "Hiroshima Memorial Hospital",
+     "status": "COMPLETED",
+     "city": "Hiroshima",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.4,
+      "lon": 132.45
+     }
+    },
+    {
+     "facility": "Meiwa Hospital",
+     "status": "COMPLETED",
+     "city": "Hyōgo",
+     "zip": "663-8186",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.36667,
+      "lon": 144.43333
+     }
+    },
+    {
+     "facility": "Matsushima Hospital",
+     "status": "COMPLETED",
+     "city": "Kanagawa",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 37.58333,
+      "lon": 139.91667
+     }
+    },
+    {
+     "facility": "Coloproctology Center Takano Hospital",
+     "status": "COMPLETED",
+     "city": "Kumamoto",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 32.80589,
+      "lon": 130.69181
+     }
+    },
+    {
+     "facility": "Japan Post Kyoto Teishin Hospital",
+     "status": "COMPLETED",
+     "city": "Kyoto",
+     "zip": "604-8798",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.02107,
+      "lon": 135.75385
+     }
+    },
+    {
+     "facility": "Jichi Medical University Hospital",
+     "status": "COMPLETED",
+     "city": "Tochigi",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.38333,
+      "lon": 139.73333
+     }
+    },
+    {
+     "facility": "Juntendo University Hospital",
+     "status": "COMPLETED",
+     "city": "Tokyo",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie",
+     "status": "COMPLETED",
+     "city": "Krakow",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "IATROS Medicinski Center",
+     "status": "COMPLETED",
+     "city": "Ljubljana",
+     "state": "Osrednjeslovenska",
+     "zip": "1000",
+     "country": "Slovenia",
+     "geoPoint": {
+      "lat": 46.05108,
+      "lon": 14.50513
+     }
+    },
+    {
+     "facility": "Corporacio Sanitaria Parc Tauli",
+     "status": "COMPLETED",
+     "city": "Barcelona",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital de Mataro",
+     "status": "COMPLETED",
+     "city": "Mataró",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.54211,
+      "lon": 2.4445
+     }
+    },
+    {
+     "facility": "Hosp. General Universitario Morales Meseguer",
+     "status": "COMPLETED",
+     "city": "Murcia",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.98704,
+      "lon": -1.13004
+     }
+    },
+    {
+     "facility": "Luis Garcia Florez",
+     "status": "COMPLETED",
+     "city": "Oviedo",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.36029,
+      "lon": -5.84476
+     }
+    },
+    {
+     "facility": "Skånes Universitetssjukhus, Malmo",
+     "status": "COMPLETED",
+     "city": "Malmö",
+     "state": "Sweden",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 55.60587,
+      "lon": 13.00073
+     }
+    },
+    {
+     "facility": "Östersund sjukhus, Kirurgiska kliniken",
+     "status": "COMPLETED",
+     "city": "Östersund",
+     "state": "Sweden",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 63.1792,
+      "lon": 14.63566
+     }
+    },
+    {
+     "facility": "Danderyd Sjukhus",
+     "status": "COMPLETED",
+     "city": "Danderyd",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.40398,
+      "lon": 18.02376
+     }
+    },
+    {
+     "facility": "St. Mary's Hospital",
+     "status": "COMPLETED",
+     "city": "London",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D005242",
+     "term": "Fecal Incontinence"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D012002",
+     "term": "Rectal Diseases"
+    },
+    {
+     "id": "D007410",
+     "term": "Intestinal Diseases"
+    },
+    {
+     "id": "D005767",
+     "term": "Gastrointestinal Diseases"
+    },
+    {
+     "id": "D004066",
+     "term": "Digestive System Diseases"
+    }
+   ]
+  }
+ },
+ "hasResults": false,
+ "_note": "Contact and investigator names removed. Source https://clinicaltrials.gov/api/v2/studies/NCT04976153"
+}

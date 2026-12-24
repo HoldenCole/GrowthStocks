@@ -1,0 +1,612 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01338610",
+   "orgStudyIdInfo": {
+    "id": "C-10-079"
+   },
+   "organization": {
+    "fullName": "Alcon Research",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "ESBA105 in Patients With Severe Dry Eye",
+   "officialTitle": "Evaluation of ESBA105 in the Persistent Relief of Ocular Discomfort in Patients With Severe Dry Eye"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2013-04",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2011-06"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2012-02",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2012-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2011-04-18",
+   "studyFirstSubmitQcDate": "2011-04-18",
+   "studyFirstPostDateStruct": {
+    "date": "2011-04-19",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2013-02-28",
+   "resultsFirstSubmitQcDate": "2013-04-18",
+   "resultsFirstPostDateStruct": {
+    "date": "2013-04-19",
+    "type": "ESTIMATED"
+   },
+   "lastUpdateSubmitDate": "2013-04-18",
+   "lastUpdatePostDateStruct": {
+    "date": "2013-04-19",
+    "type": "ESTIMATED"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Alcon Research",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study was to evaluate the efficacy of ESBA105 over vehicle in reducing the ocular symptoms of dry eye disease, as measured by a mean global Visual Analog Scale (VAS) discomfort score.",
+   "detailedDescription": "Following Run-In, patients qualifying for treatment were randomized 2:1 to receive ESBA105 (experimental group) or Vehicle (control group) for 4 weeks. Patients not qualifying for treatment (based on global VAS discomfort score), were discontinued from the study."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Eyes Dry Chronic"
+   ],
+   "keywords": [
+    "Ocular discomfort"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 334,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "ESBA105",
+     "type": "EXPERIMENTAL",
+     "description": "ESBA105 ophthalmic solution, 1 drop in each eye 3 times per day for 4 weeks",
+     "interventionNames": [
+      "Biological: ESBA105 ophthalmic solution"
+     ]
+    },
+    {
+     "label": "Vehicle",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "ESBA105 vehicle, 1 drop in each eye 3 times per day for 4 weeks",
+     "interventionNames": [
+      "Other: ESBA105 vehicle"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "BIOLOGICAL",
+     "name": "ESBA105 ophthalmic solution",
+     "armGroupLabels": [
+      "ESBA105"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "ESBA105 vehicle",
+     "description": "Inactive ingredients used as Run-In and placebo comparator",
+     "armGroupLabels": [
+      "Vehicle"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Visual Analog Scale (VAS) Global Ocular Discomfort Score, Area Under the Curve, Day 0 to Day 28",
+     "description": "An electronic Visual Analog Scale (eVAS) was used by the subject to assess ocular discomfort, both frequency and severity, at Day 0 (pre-treatment) and daily thereafter for 28 days. Assessments were entered into a LogPad® (handheld electronic device). The VAS frequency score ranged from 0 (rarely) to 100 (all the time), and the VAS severity score ranged from 0 (very mildly uncomfortable) to 100 (very severely uncomfortable). The Global Ocular Discomfort Score is a composite of the frequency and severity VAS scores (0-100).",
+     "timeFrame": "Up to 28 days"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Ongoing physician diagnosis of dry eye for at least 6 months.\n* Use of artificial tears, gels, lubricants, or re-wetting drops on a regular basis.\n* Experience persistent ocular discomfort.\n* Other protocol-defined inclusion criteria may apply.\n\nExclusion Criteria:\n\n* Contact lens wearers.\n* Severe Sjogren's Syndrome.\n* History of corneal surgery including refractive surgeries.\n* Intraocular surgery within 6 months of Visit 1.\n* Intraocular or periocular injection within 6 months of Visit 1.\n* Lid function abnormalities.\n* Use of steroids, tetracycline, doxycycline, etc., within 30 days of Visit 1.\n* Any acute infectious or non-infectious ocular condition of the anterior or posterior segments in either eye within 30 days of Visit 1.\n* Diseases/conditions of ocular surface associated with clinically significant scarring/destruction of conjunctiva/cornea.\n* Other protocol-defined exclusion criteria may apply.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Contact Alcon Call Center for Trial Locations",
+     "city": "Fort Worth",
+     "state": "Texas",
+     "zip": "76134",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.72541,
+      "lon": -97.32085
+     }
+    }
+   ]
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Of the 334 enrolled, 210 subjects did not qualify for Run-In and were exited from the study without exposure to product. Of the 124 entering Run-In, 39 did not qualify for treatment. The 85 subjects qualifying for treatment were randomized 2:1 to receive either ESBA105 or Vehicle.",
+   "recruitmentDetails": "Subjects were recruited from 16 investigative sites located within the United States. Participant flow data is presented for all subjects exposed to product.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Run-In Only",
+     "description": "ESBA105 vehicle"
+    },
+    {
+     "id": "FG001",
+     "title": "ESBA105",
+     "description": "ESBA105 vehicle (Run-In), ESBA105 ophthalmic solution (treatment)"
+    },
+    {
+     "id": "FG002",
+     "title": "Vehicle",
+     "description": "ESBA105 vehicle (Run-In), ESBA105 vehicle (treatment)"
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "39"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "56"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "29"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "34"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "55"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "28"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Patient Decision Unrelated to Advs Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Protocol Violation",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Adverse Event",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Baseline data is presented for all subjects exposed to product.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Run-In Only",
+     "description": "ESBA105 vehicle"
+    },
+    {
+     "id": "BG001",
+     "title": "ESBA105",
+     "description": "ESBA 105 vehicle (Run-In), ESBA105 ophthalmic solution (treatment)"
+    },
+    {
+     "id": "BG002",
+     "title": "Vehicle",
+     "description": "ESBA105 vehicle (Run-In), ESBA105 vehicle (treatment)"
+    },
+    {
+     "id": "BG003",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "39"
+      },
+      {
+       "groupId": "BG001",
+       "value": "56"
+      },
+      {
+       "groupId": "BG002",
+       "value": "29"
+      },
+      {
+       "groupId": "BG003",
+       "value": "124"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Customized",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "classes": [
+      {
+       "title": "<65",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "24"
+          },
+          {
+           "groupId": "BG001",
+           "value": "32"
+          },
+          {
+           "groupId": "BG002",
+           "value": "21"
+          },
+          {
+           "groupId": "BG003",
+           "value": "77"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "≥65",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "24"
+          },
+          {
+           "groupId": "BG002",
+           "value": "8"
+          },
+          {
+           "groupId": "BG003",
+           "value": "47"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "35"
+          },
+          {
+           "groupId": "BG001",
+           "value": "45"
+          },
+          {
+           "groupId": "BG002",
+           "value": "26"
+          },
+          {
+           "groupId": "BG003",
+           "value": "106"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "11"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          },
+          {
+           "groupId": "BG003",
+           "value": "18"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Region of Enrollment",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "participants",
+     "classes": [
+      {
+       "title": "United States",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "39"
+          },
+          {
+           "groupId": "BG001",
+           "value": "56"
+          },
+          {
+           "groupId": "BG002",
+           "value": "29"
+          },
+          {
+           "groupId": "BG003",
+           "value": "124"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Visual Analog Scale (VAS) Global Ocular Discomfort Score, Area Under the Curve, Day 0 to Day 28",
+     "description": "An electronic Visual Analog Scale (eVAS) was used by the subject to assess ocular discomfort, both frequency and severity, at Day 0 (pre-treatment) and daily thereafter for 28 days. Assessments were entered into a LogPad® (handheld electronic device). The VAS frequency score ranged from 0 (rarely) to 100 (all the time), and the VAS severity score ranged from 0 (very mildly uncomfortable) to 100 (very severely uncomfortable). The Global Ocular Discomfort Score is a composite of the frequency and severity VAS scores (0-100).",
+     "populationDescription": "All subjects randomized to treatment and receiving at least 1 administration of study medication (intent-to-treat). Mixed model repeated measure (MMRM) approach was used to handle missing data during randomized treatment period.",
+     "reportingStatus": "POSTED",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Units on a scale x days",
+     "timeFrame": "Up to 28 days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "ESBA105",
+       "description": "ESBA105 ophthalmic solution"
+      },
+      {
+       "id": "OG001",
+       "title": "Vehicle",
+       "description": "ESBA105 vehicle"
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "56"
+        },
+        {
+         "groupId": "OG001",
+         "value": "29"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "63.8773",
+           "spread": "2.4832"
+          },
+          {
+           "groupId": "OG001",
+           "value": "70.2194",
+           "spread": "2.39802"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "Adverse events were collected for the duration of the study.",
+   "description": "The safety population includes all subjects exposed to product. Individual subject adverse events, solicited and unsolicited, were collected from time of first instillation of test article (Run-In) until the subject exited the study.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Run-In",
+     "description": "ESBA105 vehicle, all participants",
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 124,
+     "otherNumAffected": 0,
+     "otherNumAtRisk": 124
+    },
+    {
+     "id": "EG001",
+     "title": "ESBA105",
+     "description": "ESBA105 ophthalmic solution",
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 56,
+     "otherNumAffected": 0,
+     "otherNumAtRisk": 56
+    },
+    {
+     "id": "EG002",
+     "title": "Vehicle",
+     "description": "ESBA105 vehicle",
+     "seriousNumAffected": 0,
+     "seriousNumAtRisk": 29,
+     "otherNumAffected": 0,
+     "otherNumAtRisk": 29
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "Sponsor reserves the right of prior review of any publication or presentation of information related to the study."
+   }
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C547155",
+     "term": "ESBA105"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}
