@@ -30,3 +30,5 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Where I end up against the reader's range.** They would sign with a buy price shown as $3 to $4.50. I show about $2 to $4. The gap is the satellite path and the exit multiple.
 
 **Strongest argument against my verdict, which I accept as unresolved:** the company won $1.77B of work in nine months, its finance chief says revenue is at a new level, and a case close to consensus is worth more than the price. The relay price and the next satellite batch are unknown, and either could move the base by more than a dollar.
+
+**Correction, 24 December.** Fourth-quarter 2026 amortization was entered as a yearly rate ($24.6M) when the model wanted the amount left in the year ($6.1M). Found while reviewing Firefly. FY26 operating margin moves from -18% to -16%. Weighted value moves by a tenth of a cent, and the verdict does not change.

@@ -105,3 +105,14 @@ The owner wants high-growth frontier companies that could help build a "sci-fi" 
 - `std.py` can count cash twice when a company tags only cash including restricted cash (ILMN), counts current restricted cash twice, and omits software capex (PL). Check cash against the filing.
 - An in-the-money convert must not be counted both as debt and as shares in the year-5 price.
 - At least one case should assume management delivers on time, or the memo must say none does.
+
+## Lessons from the frontier reviews (24 December, second batch)
+- First forecast period: `amort_d` and `dep_<class>_r` are the amount for the part of the year still to come, not a yearly rate. Two models carried four times too much amortization.
+- Go-or-stop tests in an rNPV must count the company costs that go with the drug. Test that better odds or a higher price never lowers a case's value.
+- Unvested awards: count them in the shares or as future stock pay, never both.
+- Odds shown in the memo must be the odds the value uses, after any case that stops a drug or project. A "certain approval" test must drop the case in which it is stopped.
+- The big idea must be worth at least as much as the bull case, and its odds must not overlap the bull's.
+- Give base and bear stated odds of a sale of the company where buyers have paid for similar ones.
+- Never let the memo's sell trigger fire in its own base case.
+- When a company deals with another one in this project (Firefly and AST, Beam and CRISPR), both models must use the same facts.
+- State which changes flip the signal, in both directions, to the cent, when the price is within 25% of a range.

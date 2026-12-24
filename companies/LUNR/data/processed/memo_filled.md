@@ -5,7 +5,7 @@
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 30% | 50% | 20% | |
-| Value per share today | $0.11 | $1.79 | $10.99 | $3.13 |
+| Value per share today | $0.11 | $1.79 | $10.98 | $3.13 |
 | Against price | -99% | -82% | +9% | -69% |
 | Share price in 5 years | $0.24 | $3.55 | $21 | $6.12 |
 | Yearly return, 5 years | -52% | -19% | 16% | -10% |
@@ -49,7 +49,7 @@ To earn 10% a year from today's price without the big idea, buyers in FY31 must 
 
 **The market's view.** The average analyst target is about $24. Buyers see $1.87B of backlog against a $2.5B market value, a new spending wave on moon bases and missile-tracking satellites, and a stock down 78% from its high.
 
-**My view.** If consensus comes true, the company is worth about $12 today, some 20% above the price. My bull case sits just below consensus sales for 2030 and is worth $10.99. Analysts treat that as the central case. I give it 20%. The bull is also the only case where management delivers on time.
+**My view.** If consensus comes true, the company is worth about $12 today, some 20% above the price. My bull case sits just below consensus sales for 2030 and is worth $10.98. Analysts treat that as the central case. I give it 20%. The bull is also the only case where management delivers on time.
 
 | | Consensus | My base | My bull |
 |---|---|---|---|
@@ -73,7 +73,7 @@ My figures leave out one-off costs. The data provider does not define its EBITDA
 - The finance chief said in November that the company is "probably getting to a new level of revenue going forward versus seeing a decline over time".
 - NASA wants regular lunar deliveries. The company is one of eight on a new ten-year, $10B contract.
 
-If you put bull odds at 40% and bear at 10%, the weighted value rises to $5.30. To justify the price with only base and bull outcomes, bull odds must be 90%.
+If you put bull odds at 40% and bear at 10%, the weighted value rises to $5.30. To justify the price with only base and bull outcomes, bull odds must be 91%.
 
 ![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.4}
 
@@ -138,7 +138,7 @@ Suppose people live on the Moon by 2036. This company lands a fifth of the cargo
 |---|---|---|---|---|---|---|
 | Revenue | $210M | $942M | $961M | $1.1B | $1.3B | $1.8B |
 | Gross margin | 4% | 20% | 17% | 18% | 26% | 30% |
-| Operating margin | -42% | -18% | -12% | -9% | -1% | 7% |
+| Operating margin | -42% | -16% | -12% | -9% | -1% | 7% |
 | EBITDA before stock pay | -$75M | -$55M | -$34M | $5.2M | $118M | $276M |
 | Free cash flow | -$56M | -$154M | -$212M | -$110M | $29M | $189M |
 
@@ -160,7 +160,7 @@ I weight a ten-year cash flow model equally with a year-five exit value in base 
 | Value per share | Bear | Base | Bull |
 |---|---|---|---|
 | Cash flow model | $0.01 | $1.48 | $9.32 |
-| Year-five exit, discounted | $0.14 | $2.10 | $12.65 |
+| Year-five exit, discounted | $0.14 | $2.10 | $12.64 |
 | Year-ten exit, discounted (not used in the value) | $0.05 | $3.16 | $12.09 |
 | Break-up | $0.08 | n/a | n/a |
 
