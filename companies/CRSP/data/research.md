@@ -1,7 +1,7 @@
 # CRISPR Therapeutics AG (CRSP): research dossier
 
 As of 2026-12-24. Prices at the 2026-12-23 close. USD unless stated. Labels: reported, guidance, consensus, inference (mine), secondary (press or data vendor).
-Consolidated statement totals are in `shared/data/raw/facts_CRSP.json`. Model inputs, one per row, are in `processed/facts.csv`.
+Consolidated statement totals are in `shared/data/raw/facts_CRSP.json`. Model inputs, one per row, are in `processed/facts.csv`. Rows about peers, competitors, benchmarks or other Vertex products start with `NOT CRSP` in the note column.
 
 ## Ten facts that matter most for valuation
 
