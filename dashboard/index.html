@@ -68,7 +68,7 @@ details{border-top:1px solid var(--line);padding-block:14px}summary{cursor:point
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const M=window.META,S=window.STOCKS,PX=window.PX,R=M.rules,by=Object.fromEntries(S.map(s=>[s.t,s]));
 const cur=s=>M.money[s.cur][0],num=(v,d)=>v==null||!isFinite(v)?'n/a':v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const money=(s,v,d)=>v==null?'n/a':(v<0?'-':'')+cur(s)+num(Math.abs(v),d??(Math.abs(v)<100?2:0)),pct=(v,d=0)=>v==null||!isFinite(v)?'n/a':(v*100).toFixed(d).replace(/^-(0(\.0+)?)$/,'$1')+'%',sg=(v,d=0)=>(v>0?'+':'')+pct(v,d),X=v=>v==null||!isFinite(v)||v<=0?'n/m':num(v,1)+'x';
+const money=(s,v,d)=>v==null?'n/a':(v<0?'-':'')+cur(s)+num(Math.abs(v),(s.cur==='JPY'||s.cur==='KRW')&&Math.abs(v)>=100?0:d??(Math.abs(v)<100?2:0)),pct=(v,d=0)=>v==null||!isFinite(v)?'n/a':(v*100).toFixed(d).replace(/^-(0(\.0+)?)$/,'$1')+'%',sg=(v,d=0)=>(v>0?'+':'')+pct(v,d),X=v=>v==null||!isFinite(v)||v<=0?'n/m':num(v,1)+'x';
 const edge=(s,v)=>cur(s).length>2?money(s,v).slice(cur(s).length):money(s,v);// long currency codes would collide on a phone
 const mil=(s,v)=>v==null?'n/a':(v<0?'-':'')+cur(s)+(Math.abs(v)>=1000?num(Math.abs(v)/1000,1)+'B':num(Math.abs(v),0)+'M');
 const day=d=>d?new Date(d+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'no date';

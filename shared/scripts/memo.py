@@ -13,7 +13,7 @@ CUR={k:v[0] for k,v in MONEY.items()}
 def fm(v,f,cur):
     s=CUR[cur]; sg='-' if isinstance(v,(int,float)) and v<0 else ''; a=abs(v) if isinstance(v,(int,float)) else v
     if f=='px': return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'
-    if f=='px2': return f'{sg}{s}{a:,.2f}'
+    if f=='px2': return f'{sg}{s}{a:,.0f}' if cur in ('JPY','KRW') and a>=100 else f'{sg}{s}{a:,.2f}'
     if f=='r': a=round(a,2) if a<2 else round(a,1) if a<20 else round(a) if a<100 else 5*round(a/5); return f'{sg}{s}{a:,.2f}' if a<20 else f'{sg}{s}{a:,.0f}'  # rounded: for prices that are only estimates
     if f=='m': return f'{sg}{s}{a/1000:,.1f}B' if a>=1000 else f'{sg}{s}{a:,.0f}M' if a>=10 else f'{sg}{s}{a:,.1f}M'
     if f=='p': return f'{v:.0%}'.replace('-0%','0%')
@@ -99,7 +99,7 @@ def build(t):
                     c=tb.cell(a,b); c.width=Inches(w[b]); p=c.paragraphs[0]; p.paragraph_format.space_after=Pt(1); p.paragraph_format.space_before=Pt(1); p.paragraph_format.line_spacing=1.0; txt=r[b] if b<len(r) else ''
                     runs(p,txt if a else f'**{txt}**' if txt else '',9.5,'FFFFFF' if a==0 else None); 
                     if a==0: shade(c,'1F3864')
-                    if b and re.match(r'^[-+(]?[AC$]{0,2}[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+                    if b and re.match(r'^[-+(]?(?:[AC]?\$|[€£¥₩]|[A-Z]{3} )?[\d.,]+[%xBM)]*$|^n/[am]$',txt.replace('**','')): p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
             sp=D.add_paragraph(); sp.paragraph_format.space_after=Pt(4); sp.paragraph_format.line_spacing=.7
         elif re.match(r'^[-*] ',x): p=D.add_paragraph(style='List Bullet'); p.paragraph_format.space_after=Pt(3); runs(p,x[2:])
         elif re.match(r'^\d+\. ',x):

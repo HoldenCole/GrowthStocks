@@ -24,7 +24,7 @@ Data: daily prices to 2026-12-24 (StockAnalysis). Currency EUR. Technicals here 
 | Return | 1 month | 3 months | 6 months | 12 months |
 |---|---|---|---|---|
 | ONWD | +56% | -28% | -22% | -55% |
-| Relative to IWM | +57% | -24% | -12% | -59% |
+| Relative to IWM | +56% | -25% | -12% | -59% |
 | Relative to XBI | +55% | -28% | -22% | -65% |
 
 Support and resistance are averages of clustered swing highs and lows over the last 300 sessions, not precise levels.
