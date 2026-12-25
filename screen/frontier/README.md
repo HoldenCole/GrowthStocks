@@ -16,7 +16,7 @@
 | 9 | [Standard Nuclear](../ideas/STDN.md) (STDN) | Fuel for small reactors | $7.81 | about 61% | not given | Model and review done. Lock-up ends about 12 January |
 | 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model and review done |
 | 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Model and review done: a narrow Watch at $7.52, waiting for trial data in the second half of 2027 |
-| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Being modelled |
+| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Model and review done: Avoid at $18.66, 50 cents above the Watch limit |
 
 Values, signals and shared risks for the modelled names are in [summary.md](../../summary.md).
 
