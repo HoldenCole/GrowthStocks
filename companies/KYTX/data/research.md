@@ -75,7 +75,7 @@ One segment. No product sales, ever. Gilead paid $7.0m in 2022 and $5.7m in 2021
 | Research spending, $m | FY2025 | 9M26 |
 |---|---|---|
 | Miv-cel, outside costs | 76.1 | 38.9 |
-| Other programmes | 3.2 | 1.2 |
+| Other programs | 3.2 | 1.2 |
 | Staff and other | 54.4 | 41.7 |
 
 [10-K][k] ; [10-Q segment note][r22]
@@ -168,7 +168,7 @@ One segment. No product sales, ever. Gilead paid $7.0m in 2022 and $5.7m in 2021
 | Cash "through 2028" | [Dec 2025][b5] | Now "into 2028", loan included. [Q3][q3] |
 | Launch in 2027 | 2026 calls | Still held |
 | MG Phase 3 enrolled by mid-2027 | [Q3][q3] | Open |
-| About 10 centres at launch, reaching half of 2,000 to 2,500 patients | [April call][c422] | Open |
+| About 10 centers at launch, reaching half of 2,000 to 2,500 patients | [April call][c422] | Open |
 | Price at a "significant premium" to $500,000 to $600,000 | 2026 calls | Open |
 
 **Brokers** (consensus, secondary): six, all positive. Average $32, from $25 (HC Wainwright, 15 December) to $41 (Wells Fargo, 8 December, up from $33). Morgan Stanley $33. [stockanalysis][fc] The average is six times the price, so treat it as a sign of doubt in the market, not as a guide to value.
@@ -241,7 +241,7 @@ The July changes hold only if the $15m is drawn. The sales floor could start wit
 | 2Q26, into the market | 0.43m | about $7.90 net |
 | 3Q26, into the market | 0.73m | about $7.27 net |
 
-$90.7m is left on that market programme. [Stock note][r18]. Every buyer in a listed offering is under water at $5.17. The company sold shares within three days of its best news, and the price fell 32.5% on 17 December.
+$90.7m is left on that market program. [Stock note][r18]. Every buyer in a listed offering is under water at $5.17. The company sold shares within three days of its best news, and the price fell 32.5% on 17 December.
 
 ## E. Deals and rights
 
@@ -268,16 +268,18 @@ $90.7m is left on that market programme. [Stock note][r18]. Every buyer in a lis
 | | |
 |---|---|
 | Published 2019 estimate, one CAR-T dose | about $95,800 (secondary) |
-| Autolus, 3Q26, sales of $41m a quarter | gross margin **-18%** [Data][autl] |
-| Abeona, 3Q26, $13m a quarter | 30% [Data][abeo] |
+| Autolus, 3Q26, sales of $41.2m, cost of sales $17.9m | gross margin **57%**, nine months 44% [10-Q][autq] |
+| Abeona, 3Q26, sales of $13.5m, cost of sales $5.7m | **58%**, nine months 63% [Release][abeq] |
 | bluebird, FY2024, $84m a year | cost of goods above sales [10-K][blue] |
-| Iovance, 3Q26, $121m a quarter | 60% [Data][iova] |
+| Iovance, 3Q26, $121m a quarter | 60%, without depreciation and amortization [Data][iova] |
 
-**"Biologics-like margins at launch" has no support in these peers** (inference).
+Corrected on 25 December 2026. The first version said -18% for Autolus and 30% for Abeona. The data site adds research to the cost of revenue. The figures above are US GAAP cost of sales, with write-downs and royalties in it. Stock made before approval may flatter Abeona.
+
+**"Biologics-like margins at launch" has no support in these peers** (inference). They reach 57% to 60% after one to two and a half years.
 
 **Taxes.** Old losses: $245.1m federal, $333.8m California and other states. Little expected to be lost to ownership changes, except $12.1m of federal credits. [10-K][k]
 
-## G. Patients, payers and centres
+## G. Patients, payers and centers
 
 ### How many patients
 
@@ -289,7 +291,7 @@ $90.7m is left on that market programme. [Stock note][r18]. Every buyer in a lis
 | Colorado study, antibody-positive only (59%) | 1.25 | 3,400 |
 | Denmark, whole country, 2022 | 0.39 of all ages | 1,350 |
 
-[April slides][sl] ; [Crane 2024][crane] ; [Denmark][dk]. Scaling to 269.8m adults or 341.8m people is mine. [Census][cens] The Colorado centre is an SPS referral centre and ran the trial, so its rate may be high (inference). New cases were 0.35 per 100,000 a year, or about 940. Europe: Orphanet says 1 to 9 per million. [Orphanet][orph]
+[April slides][sl] ; [Crane 2024][crane] ; [Denmark][dk]. Scaling to 269.8m adults or 341.8m people is mine. [Census][cens] The Colorado center is an SPS referral center and ran the trial, so its rate may be high (inference). New cases were 0.35 per 100,000 a year, or about 940. Europe: Orphanet says 1 to 9 per million. [Orphanet][orph]
 
 If a third of them fail immune drugs, the ready pool is 1,100 to 2,500, and a one-time drug uses it up (inference).
 
@@ -317,7 +319,7 @@ Management expects about half of patients on Medicare or Medicaid. [Morgan Stanl
 - **Outpatient, Medicare:** the drug's average price plus 6%. [Avalere][aval] (secondary) So **outpatient use decides whether hospitals want this drug**. Management expects it, while 81% in the trial needed rescue drugs.
 - **State Medicaid:** varies by state and slow. [AJMC][ajmc] (secondary)
 
-**Centres.** About ten at launch, all already set up for CAR-T. The company says they cover about half of the ready patients. In a survey of 20 doctors with many patients, 85% would use it. [April slides][sl] (management claim)
+**Centers.** About ten at launch, all already set up for CAR-T. The company says they cover about half of the ready patients. In a survey of 20 doctors with many patients, 85% would use it. [April slides][sl] (management claim)
 
 ## H. Management, holders, lawsuits
 
@@ -387,7 +389,7 @@ These cost insurers about $327,000 to $767,000 a year in 2022. [Milliman][mil] T
 | Descartes-08 (Cartesian), no chemotherapy | 10 of 15 against 3 of 11 on placebo | Phase 3 result in 1Q27 |
 | Rese-cel (Cabaletta) | MG-ADL down 7.9 in ten | **Paused** after a death |
 | Rap-cel (Novartis) | | **Stopped** after three deaths |
-| Zola-cel (BMS) | | Enrolment paused; one death from infection |
+| Zola-cel (BMS) | | Enrollment paused; one death from infection |
 | JY231, made inside the body | 3 MG patients improved | Phase 1 (secondary) |
 | TPST-4003, made inside the body | none | First patients due late 2026 (secondary) |
 
@@ -415,7 +417,7 @@ Kyverna says its design (a different "on switch" and slow, usual manufacturing) 
 
 [Swissinfo][swi] ; [GEN][gen] ; [Precigen][pgen] ; [Mesoblast data][meso] ; [Vertex][vrtx] ; [bluebird 10-K][blue] ; [bluebird 2023][blue23] ; [Abeona data][abeo] ; [Abeona, Stifel][abst] ; [Recon][recon] ; [CSL][hem] ; [BioPharma Dive][roc] ; [Tecelra sale][tec] ; [Autolus data][autl]
 
-**What fits SPS?** Not deadly in months, patients known and few, cell-therapy centre care, about ten centres. That looks like bluebird and Abeona, with perhaps 15 to 60 patients in the first full year, not Zolgensma (inference).
+**What fits SPS?** Not deadly in months, patients known and few, cell-therapy center care, about ten centers. That looks like bluebird and Abeona, with perhaps 15 to 60 patients in the first full year, not Zolgensma (inference).
 
 ### What buyers paid
 
@@ -449,7 +451,7 @@ Kyverna says its design (a different "on switch" and slow, usual manufacturing) 
 
 **Bull.** Patients in wheelchairs and on canes walked again after one dose. The effect held for a year with 92% off drugs, against a disease with nothing approved. The company says the FDA agreed the trial plan. The FDA gave speed-up status and priority review, and decides in June 2027. It would be the first approved CAR-T for any immune disease. Its rivals have stopped after deaths, and the MG scores are the deepest around. The market pays under $220m for all this, and seven patients with MG point at a market where one drug sells above $6B a year across its uses. If approved, a short interest of 27% could add fuel.
 
-**Bear.** The file is 26 patients, unblinded, with a test that depends on effort, in a disease where blinded patients on placebo also felt better. The main factory had never seen an FDA inspector a year ago. Even with a yes, ten centres, chemotherapy, low Medicare rates and perhaps 2,000 ready patients point to a bluebird-like start. Cash runs out in late 2027, the loan has blacked-out floors, and the company has shown it will sell shares into good news. One death could stop the programme. MG has many drugs already, and in-body cells are coming. Makers of approved one-time drugs such as bluebird and Tecelra were sold for little.
+**Bear.** The file is 26 patients, unblinded, with a test that depends on effort, in a disease where blinded patients on placebo also felt better. The main factory had never seen an FDA inspector a year ago. Even with a yes, ten centers, chemotherapy, low Medicare rates and perhaps 2,000 ready patients point to a bluebird-like start. Cash runs out in late 2027, the loan has blacked-out floors, and the company has shown it will sell shares into good news. One death could stop the program. MG has many drugs already, and in-body cells are coming. Makers of approved one-time drugs such as bluebird and Tecelra were sold for little.
 
 **What the price assumes** (inference). About $217m for the business after year-end cash. My cost sum: at $700,000 a dose, $150,000 to make and treat, and 3% royalty, each patient leaves about $530,000. Yearly spending is running near $150m in cash. So **it takes about 285 patients a year to break even.** That is one in eight of the company's own ready pool, every year.
 
@@ -492,7 +494,7 @@ New shares needed first: perhaps $150m to $250m, or 25% to 50% more shares at ab
 
 ## L. Unit economics
 
-Nothing disclosed. My frame per patient, all inference: price $700,000; making it $100,000 to $150,000; royalty about 3%; support and freight extra. That is 75% to 80% gross margin **only at a few hundred patients a year**. At the 15 to 60 of a slow start, fixed factory minimums would push it near or below zero, as at Autolus and bluebird.
+Nothing disclosed. My frame per patient, all inference: price $700,000; making it $100,000 to $150,000; royalty about 3%; support and freight extra. That is 75% to 80% gross margin **only at a few hundred patients a year**. At the 15 to 60 of a slow start, fixed factory minimums would push it far lower, as at bluebird in 2024.
 
 [k]: https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm
 [q]: https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm
@@ -572,6 +574,8 @@ Nothing disclosed. My frame per patient, all inference: price $700,000; making i
 [tecp]: https://www.fiercepharma.com/pharma/adaptimmune-scores-fda-nod-first-engineered-cell-therapy-solid-tumor
 [tec]: https://www.biopharmadive.com/news/adaptimmune-sale-tecelra-us-worldmeds-cell-therapy/754231/
 [autl]: https://stockanalysis.com/stocks/autl/financials/?p=quarterly
+[autq]: https://www.sec.gov/Archives/edgar/data/0001730463/000173046326000148/autl-20260930.htm
+[abeq]: https://www.sec.gov/Archives/edgar/data/0000318306/000149315226050609/ex99-1.htm
 [abeo]: https://stockanalysis.com/stocks/abeo/financials/?p=quarterly
 [iova]: https://stockanalysis.com/stocks/iova/financials/?p=quarterly
 [meso]: https://stockanalysis.com/stocks/meso/financials/?p=quarterly
@@ -590,7 +594,7 @@ Nothing disclosed. My frame per patient, all inference: price $700,000; making i
 [orch]: https://www.sec.gov/Archives/edgar/data/1748907/000119312523251143/d537538dex991.htm
 [carl]: https://www.carlyle.com/media-room/news-release-archive/carlyle-sk-capital-partners-and-bluebird-bio-amend-merger-agreement
 [kite]: https://www.gilead.com/news-and-press/press-room/press-releases/2017/8/gilead-sciences-to-acquire-kite-pharma-for-119-billion
-[apex]: https://www.oncologypipeline.com/apexonco/node/1635
+[apex]: https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel
 [two]: https://www.fiercepharma.com/pharma/bristol-myers-buys-cell-therapy-partner-2seventy-286m-taking-full-control-abecma
 [nat]: https://www.nature.com/articles/d41573-026-00068-8
 [argx]: https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm

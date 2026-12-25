@@ -1,0 +1,5 @@
+**Trend: down, with a bounce.** The price of $5.29 is 4% above a falling 50-day average ($5.09) and 29% below the 200-day average ($7.44). It is 54% below its April high. It fell to $3.88 on 14 December, after a death in a rival's trial, and rose 17% and 27% on the 15th and 17th, after the FDA accepted the filing. That is news, not a new trend.
+
+**What matters for entry.** Support is near $4.98 and $4.26. Both are far above my start range of $2.01 to $2.68. The shares were last there between February and July 2025, when they fell to $1.78. Sellers may appear at $6.46, $7.08 and $7.53. A yes in June 2027 would lift my range only to $2.36 to $3.15, and the company sold shares 27% under the last price after its best news in 2025.
+
+**Risk sizing.** The stock moves about 9% on an average day. An FDA refusal, or one death in a trial, can halve it overnight, and a stop order does not protect against that. About $7M trades a day. Short sellers hold 27% of the free float, so good news can also push the price up sharply for a while. That is a reason not to bet against it either. I would hold none at this price.
