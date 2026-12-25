@@ -1,0 +1,1180 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.91,
+   "start": [
+    2.2,
+    2.93
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "nobig",
+   "label": "The same without the big idea",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.91,
+   "start": [
+    1.66,
+    2.41
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 0.59,
+   "start": [
+    0.2,
+    0.27
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.38,
+   "start": [
+    1.16,
+    1.82
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 9.79,
+   "start": [
+    8.29,
+    12.78
+   ],
+   "signal": "Start buying or better",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "bullx",
+   "label": "Bull case certain and buyers pay half more in FY31",
+   "cases": [
+    0.59,
+    2.39,
+    13.94
+   ],
+   "weighted": 13.94,
+   "start": [
+    11.48,
+    18.86
+   ],
+   "signal": "Start buying or better",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    6.7,
+    34.89
+   ],
+   "gap": 8.6e-05
+  },
+  {
+   "key": "o1",
+   "label": "Odds from makers of metal and parts only: 55%, 40% and 5%",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.36,
+   "start": [
+    1.67,
+    2.23
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "o2",
+   "label": "Odds with all printer makers: 52%, 31% and 17%",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 2.4,
+   "start": [
+    2.61,
+    3.54
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "o4",
+   "label": "Odds of my first draft: 50%, 37% and 13%",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 2.08,
+   "start": [
+    2.34,
+    3.14
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "o3",
+   "label": "Kinder odds: 30%, 40% and 30%",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 3.66,
+   "start": [
+    3.63,
+    5.19
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "t2",
+   "label": "Twice the tonnes sold, every case, same plants",
+   "cases": [
+    0.59,
+    6.05,
+    30.19
+   ],
+   "weighted": 5.98,
+   "start": [
+    5.74,
+    7.69
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    9,
+    98,
+    346
+   ],
+   "raised": [
+    82,
+    83,
+    112
+   ],
+   "p5": [
+    0.74,
+    10.8,
+    51.83
+   ],
+   "gap": 7e-05
+  },
+  {
+   "key": "t2c",
+   "label": "Twice the tonnes sold and twice the plants, every case",
+   "cases": [
+    0.52,
+    4.78,
+    23.82
+   ],
+   "weighted": 4.75,
+   "start": [
+    4.62,
+    6.37
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    9,
+    98,
+    346
+   ],
+   "raised": [
+    90,
+    130,
+    205
+   ],
+   "p5": [
+    0.65,
+    9.66,
+    45.31
+   ],
+   "gap": 7.5e-05
+  },
+  {
+   "key": "pp",
+   "label": "Part prices half more, every case",
+   "cases": [
+    0.59,
+    3.16,
+    17.49
+   ],
+   "weighted": 3.45,
+   "start": [
+    3.54,
+    4.74
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    6,
+    68,
+    237
+   ],
+   "raised": [
+    86,
+    111,
+    130
+   ],
+   "p5": [
+    0.73,
+    6.49,
+    33.14
+   ],
+   "gap": 9.6e-05
+  },
+  {
+   "key": "p0",
+   "label": "All prices a fifth lower, every case",
+   "cases": [
+    0.58,
+    1.01,
+    5.43
+   ],
+   "weighted": 1.28,
+   "start": [
+    1.61,
+    2.15
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    3,
+    39,
+    138
+   ],
+   "raised": [
+    98,
+    210,
+    286
+   ],
+   "p5": [
+    0.73,
+    2.1,
+    15.49
+   ],
+   "gap": 9.2e-05
+  },
+  {
+   "key": "p1",
+   "label": "All prices a fifth higher, every case",
+   "cases": [
+    0.59,
+    2.37,
+    14.76
+   ],
+   "weighted": 2.84,
+   "start": [
+    3.0,
+    4.01
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    5,
+    58,
+    208
+   ],
+   "raised": [
+    89,
+    124,
+    140
+   ],
+   "p5": [
+    0.73,
+    5.18,
+    28.19
+   ],
+   "gap": 8.2e-05
+  },
+  {
+   "key": "cf",
+   "label": "Plant costs what the company forecasts, every case",
+   "cases": [
+    0.73,
+    1.79,
+    9.89
+   ],
+   "weighted": 2.15,
+   "start": [
+    2.4,
+    3.2
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    63,
+    118,
+    158
+   ],
+   "p5": [
+    0.91,
+    4.35,
+    22.11
+   ],
+   "gap": 8.7e-05
+  },
+  {
+   "key": "oh",
+   "label": "Head office and research a quarter lower from FY28",
+   "cases": [
+    0.63,
+    1.78,
+    11.21
+   ],
+   "weighted": 2.24,
+   "start": [
+    2.48,
+    3.31
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    81,
+    123,
+    128
+   ],
+   "p5": [
+    0.79,
+    4.35,
+    23.26
+   ],
+   "gap": 8.8e-05
+  },
+  {
+   "key": "gr",
+   "label": "No more refunds",
+   "cases": [
+    0.52,
+    1.18,
+    9.21
+   ],
+   "weighted": 1.74,
+   "start": [
+    2.04,
+    2.72
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    99,
+    168,
+    192
+   ],
+   "p5": [
+    0.65,
+    3.13,
+    20.67
+   ],
+   "gap": 9e-05
+  },
+  {
+   "key": "idiq",
+   "label": "The Army spends the whole 99M ceiling by FY31 and 30% of it is income",
+   "cases": [
+    0.7,
+    1.69,
+    10.03
+   ],
+   "weighted": 2.11,
+   "start": [
+    2.37,
+    3.17
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    68,
+    133,
+    150
+   ],
+   "p5": [
+    0.87,
+    4.44,
+    22.45
+   ],
+   "gap": 8.9e-05
+  },
+  {
+   "key": "ti0",
+   "label": "Titan is worth nothing",
+   "cases": [
+    0.36,
+    0.79,
+    8.03
+   ],
+   "weighted": 1.37,
+   "start": [
+    1.7,
+    2.37
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.44,
+    2.55,
+    19.48
+   ],
+   "gap": 9.9e-05
+  },
+  {
+   "key": "tia",
+   "label": "Titan sells at the best share of my list, 22%, every case",
+   "cases": [
+    2.15,
+    2.18,
+    9.79
+   ],
+   "weighted": 3.0,
+   "start": [
+    3.01,
+    4.02
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    2.71,
+    4.96,
+    21.89
+   ],
+   "gap": 9e-05
+  },
+  {
+   "key": "tiy",
+   "label": "Titan at my shares, but of the study's full value, yttrium included",
+   "cases": [
+    0.79,
+    1.95,
+    11.32
+   ],
+   "weighted": 2.4,
+   "start": [
+    2.58,
+    3.44
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.99,
+    4.59,
+    23.96
+   ],
+   "gap": 8.7e-05
+  },
+  {
+   "key": "tiq",
+   "label": "Titan fetches 60% of the study's full value, certain, every case",
+   "cases": [
+    10.77,
+    9.46,
+    17.19
+   ],
+   "weighted": 10.96,
+   "start": [
+    8.65,
+    11.53
+   ],
+   "signal": "Watch",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    12.51,
+    14.8,
+    31.7
+   ],
+   "gap": 9.9e-05
+  },
+  {
+   "key": "tiz",
+   "label": "Titan fetches the study's full value, certain, every case",
+   "cases": [
+    18.89,
+    15.8,
+    23.51
+   ],
+   "weighted": 18.19,
+   "start": [
+    13.02,
+    17.35
+   ],
+   "signal": "Start buying or better",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    20.68,
+    22.96,
+    39.85
+   ],
+   "gap": 7.1e-05
+  },
+  {
+   "key": "w0",
+   "label": "No share sale in 2027: the window is shut",
+   "cases": [
+    0.34,
+    1.06,
+    9.8
+   ],
+   "weighted": 1.66,
+   "start": [
+    1.98,
+    2.65
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    94,
+    156,
+    164
+   ],
+   "p5": [
+    0.42,
+    2.8,
+    21.91
+   ],
+   "gap": 9.7e-05
+  },
+  {
+   "key": "w1",
+   "label": "The 2027 share sale is certain, US$35.6M",
+   "cases": [
+    0.7,
+    1.52,
+    9.74
+   ],
+   "weighted": 2.01,
+   "start": [
+    2.29,
+    3.05
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.87,
+    4.0,
+    21.78
+   ],
+   "gap": 9e-05
+  },
+  {
+   "key": "s1",
+   "label": "A stop always comes at the end of 2027",
+   "cases": [
+    0.98,
+    1.85,
+    9.79
+   ],
+   "weighted": 2.29,
+   "start": [
+    2.47,
+    3.3
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    1.1,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "s0",
+   "label": "A stop always comes in June 2029",
+   "cases": [
+    0.45,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.84,
+   "start": [
+    2.14,
+    2.87
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.6,
+    3.64,
+    21.89
+   ],
+   "gap": 1.7e-05
+  },
+  {
+   "key": "am",
+   "label": "The Army order brings no income",
+   "cases": [
+    0.57,
+    1.31,
+    9.59
+   ],
+   "weighted": 1.85,
+   "start": [
+    2.14,
+    2.86
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    96,
+    160,
+    177
+   ],
+   "p5": [
+    0.7,
+    3.44,
+    21.5
+   ],
+   "gap": 9e-05
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    0.61,
+    1.61,
+    12.02
+   ],
+   "weighted": 2.25,
+   "start": [
+    2.49,
+    3.32
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.78,
+    22.2
+   ],
+   "gap": 8.7e-05
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "cases": [
+    0.57,
+    1.22,
+    8.32
+   ],
+   "weighted": 1.67,
+   "start": [
+    1.99,
+    2.65
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.51,
+    21.56
+   ],
+   "gap": 8.7e-05
+  },
+  {
+   "key": "xl",
+   "label": "Buyers in FY31 pay a quarter less",
+   "cases": [
+    0.59,
+    1.02,
+    7.59
+   ],
+   "weighted": 1.53,
+   "start": [
+    1.79,
+    2.38
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    2.11,
+    15.38
+   ],
+   "gap": 9e-05
+  },
+  {
+   "key": "xh",
+   "label": "Buyers in FY31 pay half more",
+   "cases": [
+    0.59,
+    2.39,
+    13.94
+   ],
+   "weighted": 2.76,
+   "start": [
+    2.84,
+    4.12
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    6.7,
+    34.89
+   ],
+   "gap": 8.6e-05
+  },
+  {
+   "key": "x10",
+   "label": "Buyers in FY31 pay ten times sales, base and bull",
+   "cases": [
+    0.59,
+    3.36,
+    15.29
+   ],
+   "weighted": 3.29,
+   "start": [
+    3.24,
+    4.87
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    9.76,
+    39.22
+   ],
+   "gap": 8e-05
+  },
+  {
+   "key": "px1",
+   "label": "New shares are always sold at 85% of today's price, every case",
+   "cases": [
+    0.67,
+    2.27,
+    9.02
+   ],
+   "weighted": 2.21,
+   "start": [
+    2.46,
+    3.3
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.84,
+    5.96,
+    20.08
+   ],
+   "gap": 0.0
+  },
+  {
+   "key": "brok",
+   "label": "Broker sales come true (US$84M in FY28, US$543M in FY31), bull costs, certain",
+   "cases": [
+    0.49,
+    26.56,
+    36.1
+   ],
+   "weighted": 36.1,
+   "start": [
+    30.86,
+    46.59
+   ],
+   "signal": "Start buying or better",
+   "rev31": [
+    543,
+    543,
+    543
+   ],
+   "raised": [
+    507,
+    326,
+    259
+   ],
+   "p5": [
+    0.13,
+    55.29,
+    73.41
+   ],
+   "gap": 8.7e-05
+  },
+  {
+   "key": "plan",
+   "label": "The company's aims come true, certain: 1,400 t in 2028, 10,000 t of parts and Titan at the study's value",
+   "cases": [
+    88.85,
+    93.33,
+    84.59
+   ],
+   "weighted": 84.59,
+   "start": [
+    74.73,
+    104.32
+   ],
+   "signal": "Start buying or better",
+   "rev31": [
+    1039,
+    975,
+    989
+   ],
+   "raised": [
+    500,
+    519,
+    523
+   ],
+   "p5": [
+    160.27,
+    149.84,
+    151.66
+   ],
+   "gap": 9.1e-05
+  }
+ ],
+ "bull_watch": 0.73,
+ "bull_start": 0.95,
+ "mult_watch": 4.0,
+ "mult_start": 5.5,
+ "bulk": {
+  "chance": 0.08,
+  "win_odds": [
+   0.062,
+   0.389,
+   0.549
+  ],
+  "lose_odds": [
+   0.538,
+   0.39,
+   0.072
+  ],
+  "win": [
+   5.48,
+   8.12
+  ],
+  "lose": [
+   1.86,
+   2.48
+  ],
+  "win_w": 5.94,
+  "lose_w": 1.56,
+  "win_signal": "Avoid",
+  "lose_signal": "Avoid"
+ }
+}
