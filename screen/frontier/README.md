@@ -128,3 +128,14 @@ After these two searches I also took three near misses from earlier pages for fu
 | Wave Life Sciences | Research done, being modelled |
 | BioAge | Research done, being modelled |
 | PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Being researched |
+
+## Sixth search: larger companies that fell, and fields nobody had searched
+
+25 December 2026. The search started from 23,421 listed names, kept those worth about $1B to $20B whose sales still grow and whose shares are down 40% or more, and read 430 of them. It also covered thirteen new fields. **Nothing is plainly cheap, but a few names are close to a fair price.** Full table on the [page](larger_fallen.md).
+
+| Company | The product | Price | Return a year on my middle guess | State |
+|---|---|---|---|---|
+| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Being researched |
+| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Being researched |
+| [IBA](../ideas/IBAB.md) (IBAB, Brussels) | Proton machines against cancer | €15.02 | 12.6% | Maybe: sales grow only about 6% a year, and the sum trusts a margin goal it has not reached |
+| ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | 8.8% | Best near miss, no page |
