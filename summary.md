@@ -1,6 +1,6 @@
 # Growth stock summary
 
-Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23; Swedish crowns 2026-12-23; Swiss francs 2026-12-23; yen 2026-12-24; won 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23; Swedish crowns 2026-12-23; Swiss francs 2026-12-23; yen 2026-12-25; won 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
 
 ## Ranking
 
@@ -24,8 +24,8 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 16 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.08 | Too dear | $11.74 to $15.65 | $9.32 to $11.74 |  | -2% |
 | 17 | [4D Molecular Therapeutics (FDMT)](companies/FDMT/writeup.docx) | $9.48 | Watch | $4.78 to $6.37 | $3.73 to $4.78 | $1.38 to $1.84 | -1% |
 | 18 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
-| 19 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
-| 20 | [QPS Holdings (464A)](companies/464A/writeup.docx) | ¥1,350 | Too dear | ¥670.65 to ¥894.20 | ¥515.82 to ¥670.65 |  | 0% |
+| 19 | [QPS Holdings (464A)](companies/464A/writeup.docx) | ¥1,328 | Too dear | ¥670.65 to ¥894.20 | ¥515.82 to ¥670.65 |  | 1% |
+| 20 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
 | 21 | [PYC Therapeutics (PYC)](companies/PYC/writeup.docx) | A$1.52 | Watch | A$0.75 to A$1.00 | A$0.61 to A$0.75 | A$0.52 to A$0.70 | -3% |
 | 22 | [Precision BioSciences (DTIL)](companies/DTIL/writeup.docx) | $7.52 | Watch | $4.09 to $5.52 | $3.07 to $4.09 | $2.54 to $3.39 | 1% |
 | 23 | [AIRO Group (AIRO)](companies/AIRO/writeup.docx) | $3.46 | Watch | $1.43 to $1.90 | $1.13 to $1.43 | $1.06 to $1.41 | -4% |
@@ -47,9 +47,9 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 39 | [Cartesian Therapeutics (RNAC)](companies/RNAC/writeup.docx) | $5.62 | Too dear | $2.35 to $3.14 | $1.81 to $2.35 |  | -5% |
 | 40 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
 | 41 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
-| 42 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
+| 42 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥422.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
 | 43 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
-| 44 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
+| 44 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,350 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
 | 45 | [Hyliion (HYLN)](companies/HYLN/writeup.docx) | $2.06 | Too dear | $0.32 to $0.42 | $0.26 to $0.32 |  | -17% |
 | 46 | [Clarity Pharmaceuticals (CU6)](companies/CU6/writeup.docx) | A$2.10 | Too dear | A$0.62 to A$0.83 | A$0.49 to A$0.62 |  | -13% |
 
@@ -79,8 +79,8 @@ The return is what today's price earns if my average five-year price forecast is
 | Beam Therapeutics | 4 | 3 | 3 | 1 |
 | 4D Molecular Therapeutics | 2 | 4 | 3 | 1 |
 | Intellia Therapeutics | 2 | 3 | 2 | 2 |
-| Fervo Energy | 2 | 5 | 3 | 1 |
 | QPS Holdings | 3 | 3 | 3 | 2 |
+| Fervo Energy | 2 | 5 | 3 | 1 |
 | PYC Therapeutics | 2 | 3 | 4 | 1 |
 | Precision BioSciences | 2 | 3 | 3 | 2 |
 | AIRO Group | 3 | 4 | 2 | 2 |
@@ -134,7 +134,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | One trial decides | **DTIL**, **OCS**, **IMTX**, **PYC**, **504A**, **304360**, **CU6**, **FDMT**, **ALLO**, **RNAC**, **WVE**, NTLA, ONWD, KYTX | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
 | Engineered immune cells cause deaths | **KYTX**, **ALLO**, RNAC | Both companies in bold give patients engineered immune cells. Several rivals stopped or paused trials after deaths in 2026, and the FDA can stop a whole class at once. Cartesian's cells use a shorter-lived method without chemotherapy, but it treats the same muscle disease as Kyverna. |
 
-**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72. The average pair is 0.24.
+**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.74, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72. The average pair is 0.24.
 
 ## Off the list
 
