@@ -98,7 +98,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
 | Laser and anti-drone weapons stay prototypes | **LASR**, **EOS**, LPTH | Governments keep testing and do not order in volume. LightPath makes the camera lenses for part of the same demand. |
 | Aid for Ukraine ends | **PRIUA**, **AIRO**, PL | 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. Most of AIRO's drones are bought by European states and given to Ukraine. |
-| China sets the price or closes the tap | **MP**, LASR, LPTH | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. |
+| China sets the price or closes the tap | **MP**, LASR, LPTH, NB | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. NioCorp counts on high prices for two magnet metals that China controls. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
 | One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, **AMBQ**, **464A**, **AIRO**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. Two buyers made 79% of AIRO's sales in 2025. |
 | One trial decides | **DTIL**, **OCS**, **IMTX**, **PYC**, **504A**, **304360**, NTLA, ONWD | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
@@ -111,3 +111,4 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 - **Illumina (ILMN):** It fits none of the frontier themes. No big idea: it is a mature company. Too large at $36B, over the $20B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
 - **BWX Technologies (BWXT):** It fits none of the frontier themes. No big idea: it is a mature company. Too slow: 13% a year even in my bull case, under the 15% floor.
 - **Zealand Pharma (ZEAL):** Too slow: 12% a year even in my bull case, under the 15% floor.
+- **NioCorp Developments (NB):** One mine with a dated loan decision, not a frontier company. A full mine grows about 3% a year.
