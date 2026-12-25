@@ -1,0 +1,23 @@
+# Spine and bone repair makers whose sales grew 20% or more in a year that ended with sales near Kuros's 2026 size (100 to 300 in 2024 dollars). Rule in data/spot_check.md part 3.
+# cpi = World Bank US consumer price index (2010 = 100) in the start year; 2024 = 143.86. Sales in $M as first reported or in SEC XBRL. LifeCell and SeaSpine were added after the review.
+company,start_year,sales_start,prior_sales,cpi,end_year,sales_end,single_product,fate,source
+NuVasive,2007,154.3,98.1,95.09,2012,620.3,0,independent until 2023,https://www.sec.gov/Archives/edgar/data/1142596/000093639208000129/a38222exv99w1.htm; data.sec.gov companyfacts CIK1142596
+Globus Medical,2007,122.6,82.0,95.09,2012,386.0,0,independent,https://www.sec.gov/Archives/edgar/data/1237831/000119312512137943/d319036ds1.htm; https://www.biospace.com/globus-medical-inc-announces-2006-results
+Kyphon,2003,131.0,76.3,84.36,2006,407.8,1,bought by Medtronic 2007,https://www.sec.gov/Archives/edgar/data/0001123313/000112331306000023/body10k.htm; FY2006 10-K
+LDR Holding,2013,111.6,90.9,106.83,2015,164.5,1,bought by Zimmer Biomet 2016,data.sec.gov companyfacts CIK1348324
+Alphatec (first run),2008,101.3,80.0,98.74,2013,204.7,0,independent; sales later halved,https://www.sec.gov/Archives/edgar/data/0001350653/000119312509044992/d10k.htm; CIK1350653
+Alphatec (second run),2020,144.9,113.4,118.69,2025,764.2,0,independent,data.sec.gov companyfacts CIK1350653
+SI-BONE,2023,138.9,106.4,139.74,2025,200.9,1,independent,data.sec.gov companyfacts CIK1459839
+Treace Medical,2023,187.1,141.8,139.74,2025,212.7,1,independent; growth gone,data.sec.gov companyfacts CIK1630627
+Paragon 28,2022,181.4,147.5,134.21,2024,256.2,0,bought by Zimmer Biomet 2025,data.sec.gov companyfacts CIK1531978
+Orthovita (Vitoss),2009,92.9,76.9,98.39,2010,94.7,1,bought by Stryker 2011; Vitoss about 70 in 2025,https://www.sec.gov/Archives/edgar/data/0000913756/000119312511068558/d10k.htm; Kuros June 2026 deck p9
+Osteotech (Grafton),1999,75.6,59.2,76.39,2004,88.6,1,bought by Medtronic 2010 at 1.3x sales,https://www.sec.gov/Archives/edgar/data/874734/000089155401501764/d25296_10-k.txt; FY2004 10-K
+Xtant Medical,2016,90.0,59.3,110.07,2021,55.3,0,independent; tiny,data.sec.gov companyfacts CIK1453593
+MiMedx,2014,118.2,59.2,108.57,2019,299.3,1,independent; accounts restated,data.sec.gov companyfacts CIK1376339
+Osiris,2016,109.4,79.7,110.07,2018,142.8,1,bought by Smith and Nephew 2019,data.sec.gov companyfacts CIK1360886
+Axogen,2019,106.7,83.9,117.24,2024,187.3,1,independent,data.sec.gov companyfacts CIK805928
+Vericel,2021,156.2,124.2,124.27,2025,276.3,1,independent,data.sec.gov companyfacts CIK887359
+Organogenesis,2017,198.5,138.7,112.41,2022,450.9,0,independent,data.sec.gov companyfacts CIK1661181
+OrthoPediatrics,2023,148.7,122.3,139.74,2025,236.3,0,independent; grew partly by deals,data.sec.gov companyfacts CIK1425450
+LifeCell (AlloDerm),2006,141.7,94.4,92.45,2010,341.4,1,bought by KCI in 2008 for about 1.8bn; 2010 sales as reported by KCI,https://www.sec.gov/Archives/edgar/data/849448/000114036108005134/form10k.htm; https://sec.gov/Archives/edgar/data/831967/000083196711000002/r4qtr2010pr020111.htm
+SeaSpine,2021,191.5,154.3,124.27,2022,237.5,0,merged into Orthofix in 2023,data.sec.gov companyfacts CIK1637761; https://www.businesswire.com/news/home/20230306005295/en

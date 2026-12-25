@@ -179,7 +179,7 @@ The top three customers were 3.8%, 3.4% and 2.3% of 2025 sales, against 24.7%, 1
 - CEO pay: CHF 1.12M in 2025, CHF 3.91M in 2024. Bonus is half sales, half adjusted EBITDA (tariffs and share pay left out); paid at 115%. [R] [2025 report][ar25]
 - **Insiders sold about 1.53M shares for CHF 22.5M in 2024, at CHF 8 to 20.90, and 0.62M for CHF 17.0M in 2025, at up to CHF 32.06.** They bought about 0.14M, mostly in one re-filed set of notices. [I] [SIX][sixi], `raw/insider_trades_six_2026-12-25.csv`
 - An executive bought 1,800 shares at CHF 17.00 on 22 Sept 2026, near the low.
-- **The audit chair left the board at once on 4 Sept 2025** "for personal and professional reasons". [R] [release][arp1] On 18 Sept Kuros said a media outlet had asked about an allegation concerning the resignation. It was running an internal investigation, called the matter personal to the former director, and saw no effect on strategy, results or operations. [R] [release][arp] No finding was reported.
+- **The audit chair left the board at once on 4 Sept 2025** "for personal and professional reasons". [R] [release][brd1] On 18 Sept Kuros said a Dutch financial media outlet had asked about an allegation concerning the resignation. It was running an internal investigation, called the matter personal to the former member, and saw no effect on strategy, results or operations. [R] [release][brd2] No finding was reported.
 
 ## I. Industry
 
@@ -261,7 +261,7 @@ Other studies are small, look back in time and involve Kuros staff or consultant
 - The FDA file: one death (cause not shown, patient had influenza), migration, seroma and non-union reports; a Swiss surgeon reported deep infection in 11 of 93 patients (Kuros says it sees no trend); eight or nine broken MIS applicators, the latest in November 2026. [R] [FDA file][fdam] A complaint report does not prove the product was at fault. But late filing is a quality-system failing, and the FDA can act on it.
 - One RCT, sponsor-funded, one form. If PROOF or PRECISE fails, the main sales claim breaks. The company's other RCT product failed.
 - Extra Medicare payment for rivals, usually for two to three years. [I]
-- Insiders sold CHF 39.5M over two years; the audit chair left under an unresolved allegation.
+- Insiders sold CHF 39.5M over two years; a board member left in September 2025 (part H gives the company's statement; no finding was reported).
 - Thin cash, profit that is not turning into cash, and a bridge loan on standby.
 
 **Legal.** A 2025 warranty claim (0.5M provision) was settled in 2026 and the insurer pays. [R] [2025 report, pp134, 141][ar25] No recall, FDA warning letter or patent suit found.
@@ -331,8 +331,8 @@ Sales abroad go to distributors at about half the US price. [G] [June 2026][tjun
 [s232]: https://www.spscommerce.com/community/articles/section-232-medical-device-tariffs-the-investigation-that-never-closed
 [woll]: https://www.boerse-express.com/news/articles/kuros-biosciences-aktie-wollowick-wird-chief-medical-officer-957309
 [sixi]: https://www.ser-ag.com/en/resources/notifications-market-participants/management-transactions.html
-[arp1]: https://cdn.financialreports.eu/financialreports/media/filings/916/2025/ISS/916_iss_2025-09-04_c765a843-b0bd-48cd-9f6f-51a295e52657.html
-[arp]: https://cdn.financialreports.eu/financialreports/media/filings/916/2025/ISS/916_iss_2025-09-18_8dbdbbc8-93db-45e9-9970-31b1aa9c6728.html
+[brd1]: https://cdn.financialreports.eu/financialreports/media/filings/916/2025/ISS/916_iss_2025-09-04_c765a843-b0bd-48cd-9f6f-51a295e52657.html
+[brd2]: https://cdn.financialreports.eu/financialreports/media/filings/916/2025/ISS/916_iss_2025-09-18_8dbdbbc8-93db-45e9-9970-31b1aa9c6728.html
 [mord]: https://www.mordorintelligence.com/industry-reports/bone-grafts-and-substitutes-market
 [orv]: https://www.sec.gov/Archives/edgar/data/913756/000119312510058527/d10k.htm
 [mdt13]: https://www.sec.gov/Archives/edgar/data/64670/000006467013000006/mdt-2013426x10k.htm
