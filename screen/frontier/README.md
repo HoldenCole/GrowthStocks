@@ -101,7 +101,7 @@ No listed company makes only brain links.
 
 | Company | The product | Price | Sales growth | My return guess | State |
 |---|---|---|---|---|---|
-| [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Being researched |
+| [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Research done, model being built |
 | [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Research done, model being built |
 | [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Research done, model being built |
 | [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Being researched |

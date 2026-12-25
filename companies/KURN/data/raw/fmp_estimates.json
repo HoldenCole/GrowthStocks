@@ -1,0 +1,25 @@
+{
+ "asof": "2026-12-25",
+ "symbol": "KURN.SW",
+ "fmp": "Access denied: the analyst endpoints for this symbol need a higher plan. Not retried.",
+ "substitute": {
+  "source": "https://stockanalysis.com/quote/swx/KURN/forecast/",
+  "dated": "2026-08-14",
+  "revenue_2026_usd_m": {
+   "avg": 218.1,
+   "low": 215.6,
+   "high": 220.3
+  },
+  "revenue_2027_usd_m": 282.3,
+  "eps_2026": 0.46,
+  "eps_2027": 0.71,
+  "eps_currency": "not stated on the page",
+  "price_target_chf": {
+   "avg": 34.33,
+   "UBS": 33,
+   "Berenberg": 32,
+   "Kepler": 38
+  }
+ },
+ "warning": "Average 2026 sales sits above the top of the guidance raised on 15 Oct 2026 (USD 204.5M). Treat as stale or mis-scaled."
+}
