@@ -1,0 +1,1053 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, close",24700,KRW,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,raw file shared/data/raw/px_098460.json
+px_high_2026,Highest close of 2026,43500,KRW,2026-04-27,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_low_2026,Lowest close of 2026,20450,KRW,2026-11-06,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_high_2022,Highest close of 2022,23800,KRW,2022-01-03,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_low_2022,Lowest close of 2022,11600,KRW,2022-10-20,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_high_2023,Highest close of 2023,18370,KRW,2023,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_low_2023,Lowest close of 2023,10900,KRW,2023-10-20,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_high_2024,Highest close of 2024,21900,KRW,2024-03-04,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_low_2024,Lowest close of 2024,7610,KRW,2024-12-09,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_high_2025,Highest close of 2025,28800,KRW,2025-12-03,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+px_low_2025,Lowest close of 2025,8650,KRW,2025,reported,https://stockanalysis.com/quote/kosdaq/098460/history/,from price file
+adv_20d,"Average daily traded value, 20 days",28.2,KRW bn,to 2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/098460/history/,price times volume in price file
+adv_60d,"Average daily traded value, 60 days",37.7,KRW bn,to 2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/098460/history/,price times volume in price file
+adv_250d,"Average daily traded value, 250 days",80.3,KRW bn,to 2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/098460/history/,price times volume in price file
+sh_issued,Shares issued,68204213,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"after cancelling 450,542 on 2026-06-02"
+sh_treasury_sep,Treasury shares,2042463,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+sh_treasury_nov,Treasury shares after October staff grant,1820414,shares,2026-11-16,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"222,049 shares given to staff on 2026-10-23"
+sh_out_sep,Shares outstanding,66161750,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+sh_out_nov,Shares outstanding,66383799,shares,2026-11-16,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+sh_rsu,"Unvested stock grants outstanding, no exercise price",1608074,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"plans 4 to 14; 222,049 of these were delivered on 2026-10-23"
+sh_diluted_model,Shares outstanding plus all remaining grants,67769824,shares,2026-11-16,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"66,161,750 + 1,608,074; treasury shares are used, so no new issue is needed"
+mcap_out,Market value on shares outstanding,1639.7,KRW bn,2026-12-24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"24,700 x 66,383,799"
+mcap_dil,Market value with all grants,1673.9,KRW bn,2026-12-24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"24,700 x 67,769,824"
+sh_authorised,Authorised shares,250000000,shares,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+sh_cancelled,Treasury shares cancelled,450542,shares,2026-06-02,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260513900966,"book cost KRW 6,070.6M"
+sh_block_plan,Treasury shares planned for sale to fund investment,450542,shares,2026-09-30 to 2026-12-29,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000686,floor of 115% of 3-month average price; first window May to August 2026 failed
+sh_rsu_approved,Treasury shares approved for staff pay,1760221,shares,2026 to 2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000686,
+ipo_price,"IPO price, before later bonus issue and split",11500,KRW,2008-06-03,reported,http://www.38.co.kr/html/fund/?o=v&no=473,"secondary; 1,055,000 new shares; par KRW 500"
+ipo_shares,New shares sold at IPO,1055000,shares,2008-06-03,reported,http://www.38.co.kr/html/fund/?o=v&no=473,secondary
+split_2021,Share split 5 for 1: shares after split,68654755,shares,2021-04-13,reported,https://m.thebell.co.kr/m/newsview.asp?svccode=&newskey=202103050201388520108580,"secondary; from 13,730,951"
+buyback_2017,"Treasury shares bought through trust, 2017 programme",1322420,shares,2017-07-17 to 2018-01-16,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,post-split share count as printed
+buyback_2018,"Treasury shares bought through trust, 2018 programme",575900,shares,2018-11-13 to 2019-05-13,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,post-split share count as printed
+buyback_2022,"Treasury shares bought through trust, 2022 programme",576051,shares,2022-01-18 to 2022-07-18,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,post-split share count as printed
+buyback_2023,"Treasury shares bought through trust, 2023 programme",1424486,shares,2023-09-25 to 2024-03-25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,post-split share count as printed
+buyback_2023_krw,Cash spent on buybacks in 2023,17277.9,KRW M,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+buyback_none,"Buybacks in 2024, 2025 and 9M 2026",0,KRW M,2024-01 to 2026-09,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,cash flow statements show none
+own_holdings,Koh Young Holdings stake,13731160,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,20.13% of issued
+own_group_pct,Holdings plus officers,20.98,%,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,"14,310,822 shares"
+own_founder_in_holdings,Founder Kwang-il Koh share of Koh Young Holdings,93.77,%,2026-11-16,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+own_holdings_debt,Koh Young Holdings debt,97.5,KRW bn,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,assets KRW 239.1bn; net profit KRW 1.6bn
+own_pledge,Holdings shares under contract (loans or similar),3134435,shares,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,4.60% of issued
+own_allianz,Allianz Global Investors,4.81,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"3,281,647 shares"
+own_jpm,JP Morgan,3.34,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"2,277,551 shares on share register; see 5% filings for group total"
+own_robo,Robo Global,3.29,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+own_goldman,Goldman Sachs,3.2,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+own_samsung_am,Samsung Asset Management,3.11,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+own_small,Shares held by holders below 1%,55.61,%,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"121,069 holders"
+foreign_2022_07,Foreign ownership,59.5,%,2022-07,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; broker page
+foreign_2025_11,Foreign ownership,17.8,%,2025-11,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/_10070210-098460.pdf,secondary; broker page
+foreign_2026_02,Foreign ownership,15.2,%,2026-02,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; broker page
+foreign_2026_04,Foreign ownership,21.2,%,2026-04,reported,https://stock.pstatic.net/stock-research/company/61/20260427_company_638083000.pdf,secondary; broker page
+foreign_2026_07,Foreign ownership,25.0,%,2026-07,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; broker page
+foreign_2026_08,Foreign ownership,25.8,%,2026-08,reported,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,secondary; broker page
+agm_pay_vote_2024,Votes against directors pay cap at 2024 AGM,41.4,%,2024-03-28,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+agm_ceo_vote_2026,Votes against re-election of the founder,14.7,%,2026-03-27,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+rev_2015,Sales,145.9,KRW bn,FY2015,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2015,Operating profit,23.4,KRW bn,FY2015,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2016,Sales,171.8,KRW bn,FY2016,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2016,Operating profit,33.2,KRW bn,FY2016,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2017,Sales,203.4,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2017,Operating profit,43.7,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2018,Sales,238.2,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2018,Operating profit,46.0,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2019,Sales,222.1,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2019,Operating profit,33.3,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2020,Sales,179.5,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2020,Operating profit,15.8,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2021,Sales,247.3,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2021,Operating profit,41.4,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2022,Sales,275.4,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+op_2022,Operating profit,44.3,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,
+rev_2023,Sales,225.6,KRW bn,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+op_2023,Operating profit,20.4,KRW bn,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rev_2024,Sales,202.5,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+op_2024,Operating profit,3.3,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rev_2025,Sales,232.6,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+op_2025,Operating profit,17.3,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+np_2023,Net profit,21926,KRW M,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+np_2024,Net profit,20999,KRW M,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,helped by KRW 23.1bn of currency gains
+np_2025,Net profit,14756,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+spi_2017,"Sales, solder paste inspection (SPI)",111.6,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2018,"Sales, solder paste inspection (SPI)",112.2,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2019,"Sales, solder paste inspection (SPI)",103.6,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2020,"Sales, solder paste inspection (SPI)",73.9,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2021,"Sales, solder paste inspection (SPI)",98.3,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2022,"Sales, solder paste inspection (SPI)",108.9,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2023,"Sales, solder paste inspection (SPI)",87.2,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2024,"Sales, solder paste inspection (SPI)",74.7,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+spi_2025,"Sales, solder paste inspection (SPI)",84.5,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2017,"Sales, board inspection (AOI)",81.1,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2018,"Sales, board inspection (AOI)",113.9,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2019,"Sales, board inspection (AOI)",99.2,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2020,"Sales, board inspection (AOI)",79.0,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2021,"Sales, board inspection (AOI)",106.2,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2022,"Sales, board inspection (AOI)",130.1,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2023,"Sales, board inspection (AOI)",113.8,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2024,"Sales, board inspection (AOI)",95.5,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+aoi_2025,"Sales, board inspection (AOI)",118.8,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2017,"Sales, other products (chip packaging, coating, robot, parts)",10.7,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2018,"Sales, other products (chip packaging, coating, robot, parts)",12.2,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2019,"Sales, other products (chip packaging, coating, robot, parts)",19.2,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2020,"Sales, other products (chip packaging, coating, robot, parts)",26.8,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2021,"Sales, other products (chip packaging, coating, robot, parts)",42.8,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2022,"Sales, other products (chip packaging, coating, robot, parts)",36.3,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2023,"Sales, other products (chip packaging, coating, robot, parts)",24.7,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2024,"Sales, other products (chip packaging, coating, robot, parts)",32.3,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherprod_2025,"Sales, other products (chip packaging, coating, robot, parts)",29.3,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2017,Sales to servers and networks,35.7,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2018,Sales to servers and networks,56.5,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2019,Sales to servers and networks,59.3,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2020,Sales to servers and networks,53.2,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2021,Sales to servers and networks,78.9,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2022,Sales to servers and networks,72.4,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2023,Sales to servers and networks,47.7,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2024,Sales to servers and networks,41.6,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+server_2025,Sales to servers and networks,65.4,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2017,Sales to car electronics,56.2,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2018,Sales to car electronics,68.1,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2019,Sales to car electronics,54.3,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2020,Sales to car electronics,32.5,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2021,Sales to car electronics,75.9,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2022,Sales to car electronics,102.1,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2023,Sales to car electronics,82.4,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2024,Sales to car electronics,71.5,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+auto_2025,Sales to car electronics,76.9,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2017,Sales to phones,28.0,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2018,Sales to phones,44.1,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2019,Sales to phones,51.6,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2020,Sales to phones,45.8,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2021,Sales to phones,31.6,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2022,Sales to phones,31.7,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2023,Sales to phones,27.8,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2024,Sales to phones,30.1,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+mobile_2025,Sales to phones,28.1,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2017,Sales to IoT and other electronics,49.3,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2018,Sales to IoT and other electronics,52.8,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2019,Sales to IoT and other electronics,53.0,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2020,Sales to IoT and other electronics,44.1,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2021,Sales to IoT and other electronics,55.5,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2022,Sales to IoT and other electronics,63.9,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2023,Sales to IoT and other electronics,64.4,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2024,Sales to IoT and other electronics,54.9,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+iot_2025,Sales to IoT and other electronics,57.2,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2017,Sales to other fields,34.2,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2018,Sales to other fields,16.7,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2019,Sales to other fields,3.9,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2020,Sales to other fields,3.9,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2021,Sales to other fields,5.3,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2022,Sales to other fields,5.4,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2023,Sales to other fields,3.3,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2024,Sales to other fields,4.4,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+otherfield_2025,Sales to other fields,5.0,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2017,Sales in Korea,23.7,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2018,Sales in Korea,26.2,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2019,Sales in Korea,26.3,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2020,Sales in Korea,34.6,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2021,Sales in Korea,34.4,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2022,Sales in Korea,28.8,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2023,Sales in Korea,25.7,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2024,Sales in Korea,27.7,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+korea_2025,Sales in Korea,24.1,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2017,Sales in the US,46.2,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2018,Sales in the US,56.9,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2019,Sales in the US,53.6,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2020,Sales in the US,40.8,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2021,Sales in the US,62.4,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2022,Sales in the US,79.8,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2023,Sales in the US,62.9,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2024,Sales in the US,53.0,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+us_2025,Sales in the US,63.2,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2017,Sales in Europe,40.9,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2018,Sales in Europe,48.4,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2019,Sales in Europe,37.7,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2020,Sales in Europe,23.6,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2021,Sales in Europe,40.3,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2022,Sales in Europe,49.4,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2023,Sales in Europe,45.0,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2024,Sales in Europe,27.7,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+europe_2025,Sales in Europe,22.5,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2017,Sales in China,47.8,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2018,Sales in China,57.3,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2019,Sales in China,54.8,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2020,Sales in China,50.9,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2021,Sales in China,60.0,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2022,Sales in China,63.9,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2023,Sales in China,40.2,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2024,Sales in China,50.4,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+china_2025,Sales in China,61.1,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2017,Sales in Japan,18.4,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2018,Sales in Japan,10.3,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2019,Sales in Japan,10.2,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2020,Sales in Japan,4.4,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2021,Sales in Japan,6.2,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2022,Sales in Japan,5.9,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2023,Sales in Japan,5.7,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2024,Sales in Japan,4.9,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+japan_2025,Sales in Japan,5.7,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2017,Sales in other Asia,26.4,KRW bn,FY2017,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2018,Sales in other Asia,39.2,KRW bn,FY2018,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2019,Sales in other Asia,39.4,KRW bn,FY2019,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2020,Sales in other Asia,25.3,KRW bn,FY2020,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2021,Sales in other Asia,44.0,KRW bn,FY2021,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2022,Sales in other Asia,46.5,KRW bn,FY2022,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2023,Sales in other Asia,46.1,KRW bn,FY2023,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2024,Sales in other Asia,39.0,KRW bn,FY2024,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+asia_ex_2025,Sales in other Asia,56.0,KRW bn,FY2025,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20260203_098460_jongsun.park_2535.pdf,secondary; company IR data in Eugene report
+q_rev_1Q20,Sales,50.7,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_rev_2Q20,Sales,38.9,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_rev_3Q20,Sales,41.1,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_rev_4Q20,Sales,48.9,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_rev_1Q21,Sales,58.8,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_rev_2Q21,Sales,67.2,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_rev_3Q21,Sales,61.9,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_rev_4Q21,Sales,59.4,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_rev_1Q22,Sales,68.3,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_2Q22,Sales,65.2,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_3Q22,Sales,72.2,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_4Q22,Sales,69.7,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_1Q23,Sales,63.7,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_2Q23,Sales,53.0,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_3Q23,Sales,50.1,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_4Q23,Sales,58.8,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_rev_1Q24,Sales,53.0,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_2Q24,Sales,52.5,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_3Q24,Sales,46.3,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_4Q24,Sales,50.7,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_1Q25,Sales,51.1,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_2Q25,Sales,52.1,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_3Q25,Sales,60.3,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_4Q25,Sales,69.1,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_1Q26,Sales,72.7,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_2Q26,Sales,88.8,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_rev_3Q26,Sales,106.6,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q_op_1Q20,Operating profit,5.9,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_op_2Q20,Operating profit,2.0,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_op_3Q20,Operating profit,3.5,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_op_4Q20,Operating profit,4.4,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_op_1Q21,Operating profit,9.4,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_op_2Q21,Operating profit,11.5,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_op_3Q21,Operating profit,10.4,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_op_4Q21,Operating profit,10.0,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_op_1Q22,Operating profit,11.6,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_2Q22,Operating profit,9.5,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_3Q22,Operating profit,11.9,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_4Q22,Operating profit,11.3,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_1Q23,Operating profit,9.7,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_2Q23,Operating profit,3.1,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_3Q23,Operating profit,1.8,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_4Q23,Operating profit,5.8,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_op_1Q24,Operating profit,2.2,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_2Q24,Operating profit,3.2,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_3Q24,Operating profit,0.7,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_4Q24,Operating profit,-2.7,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_1Q25,Operating profit,3.2,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_2Q25,Operating profit,2.5,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_3Q25,Operating profit,4.7,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_4Q25,Operating profit,6.9,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_1Q26,Operating profit,9.9,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_2Q26,Operating profit,14.6,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_op_3Q26,Operating profit,19.3,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q_server_1Q20,Sales to servers and networks,14.6,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_server_2Q20,Sales to servers and networks,12.4,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_server_3Q20,Sales to servers and networks,10.4,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_server_4Q20,Sales to servers and networks,15.9,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_server_1Q21,Sales to servers and networks,18.0,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_server_2Q21,Sales to servers and networks,26.0,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_server_3Q21,Sales to servers and networks,19.5,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_server_4Q21,Sales to servers and networks,15.5,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_server_1Q22,Sales to servers and networks,19.6,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_2Q22,Sales to servers and networks,19.6,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_3Q22,Sales to servers and networks,19.1,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_4Q22,Sales to servers and networks,14.1,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_1Q23,Sales to servers and networks,14.3,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_2Q23,Sales to servers and networks,10.6,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_3Q23,Sales to servers and networks,12.6,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_4Q23,Sales to servers and networks,10.2,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_server_1Q24,Sales to servers and networks,10.2,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_2Q24,Sales to servers and networks,9.9,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_3Q24,Sales to servers and networks,10.1,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_4Q24,Sales to servers and networks,11.4,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_1Q25,Sales to servers and networks,10.8,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_2Q25,Sales to servers and networks,13.1,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_3Q25,Sales to servers and networks,16.8,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_4Q25,Sales to servers and networks,24.7,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_1Q26,Sales to servers and networks,31.5,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_2Q26,Sales to servers and networks,34.2,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_server_3Q26,Sales to servers and networks,49.5,KRW bn,3Q26,reported,https://www.bloter.net/news/articleView.html?idxno=678897,secondary; company IR data
+q_auto_1Q20,Sales to car electronics,7.1,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_auto_2Q20,Sales to car electronics,5.9,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_auto_3Q20,Sales to car electronics,8.0,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_auto_4Q20,Sales to car electronics,11.5,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_auto_1Q21,Sales to car electronics,17.5,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_auto_2Q21,Sales to car electronics,17.7,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_auto_3Q21,Sales to car electronics,20.4,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_auto_4Q21,Sales to car electronics,20.3,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_auto_1Q22,Sales to car electronics,22.2,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_2Q22,Sales to car electronics,15.9,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_3Q22,Sales to car electronics,32.2,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_4Q22,Sales to car electronics,31.8,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_1Q23,Sales to car electronics,24.7,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_2Q23,Sales to car electronics,13.6,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_3Q23,Sales to car electronics,16.9,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_4Q23,Sales to car electronics,27.1,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_auto_1Q24,Sales to car electronics,18.7,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_2Q24,Sales to car electronics,19.3,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_3Q24,Sales to car electronics,16.5,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_4Q24,Sales to car electronics,17.0,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_1Q25,Sales to car electronics,18.1,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_2Q25,Sales to car electronics,14.6,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_3Q25,Sales to car electronics,18.9,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_4Q25,Sales to car electronics,25.3,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_1Q26,Sales to car electronics,16.8,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_auto_2Q26,Sales to car electronics,24.4,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_1Q20,Sales to phones,20.5,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_mobile_2Q20,Sales to phones,8.4,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_mobile_3Q20,Sales to phones,8.8,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_mobile_4Q20,Sales to phones,8.1,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_mobile_1Q21,Sales to phones,10.1,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_mobile_2Q21,Sales to phones,9.0,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_mobile_3Q21,Sales to phones,5.0,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_mobile_4Q21,Sales to phones,7.5,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_mobile_1Q22,Sales to phones,9.6,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_2Q22,Sales to phones,11.0,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_3Q22,Sales to phones,5.4,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_4Q22,Sales to phones,5.7,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_1Q23,Sales to phones,5.2,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_2Q23,Sales to phones,9.1,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_3Q23,Sales to phones,8.1,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_4Q23,Sales to phones,5.5,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_mobile_1Q24,Sales to phones,10.4,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_2Q24,Sales to phones,7.4,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_3Q24,Sales to phones,5.0,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_4Q24,Sales to phones,7.4,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_1Q25,Sales to phones,8.1,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_2Q25,Sales to phones,7.7,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_3Q25,Sales to phones,8.0,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_4Q25,Sales to phones,4.4,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_1Q26,Sales to phones,3.5,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_mobile_2Q26,Sales to phones,5.9,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_1Q20,Sales to IoT and other electronics,8.1,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_iot_2Q20,Sales to IoT and other electronics,11.2,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_iot_3Q20,Sales to IoT and other electronics,12.3,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_iot_4Q20,Sales to IoT and other electronics,12.5,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_iot_1Q21,Sales to IoT and other electronics,12.4,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_iot_2Q21,Sales to IoT and other electronics,13.1,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_iot_3Q21,Sales to IoT and other electronics,15.1,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_iot_4Q21,Sales to IoT and other electronics,14.9,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_iot_1Q22,Sales to IoT and other electronics,16.6,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_2Q22,Sales to IoT and other electronics,18.1,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_3Q22,Sales to IoT and other electronics,13.6,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_4Q22,Sales to IoT and other electronics,15.6,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_1Q23,Sales to IoT and other electronics,18.4,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_2Q23,Sales to IoT and other electronics,18.6,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_3Q23,Sales to IoT and other electronics,11.5,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_4Q23,Sales to IoT and other electronics,15.9,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_iot_1Q24,Sales to IoT and other electronics,13.1,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_2Q24,Sales to IoT and other electronics,14.5,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_3Q24,Sales to IoT and other electronics,13.5,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_4Q24,Sales to IoT and other electronics,13.9,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_1Q25,Sales to IoT and other electronics,13.4,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_2Q25,Sales to IoT and other electronics,15.2,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_3Q25,Sales to IoT and other electronics,14.5,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_4Q25,Sales to IoT and other electronics,14.1,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_1Q26,Sales to IoT and other electronics,19.7,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_iot_2Q26,Sales to IoT and other electronics,22.9,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_1Q20,"Sales, solder paste inspection (SPI)",21.5,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_spi_2Q20,"Sales, solder paste inspection (SPI)",15.2,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_spi_3Q20,"Sales, solder paste inspection (SPI)",17.2,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_spi_4Q20,"Sales, solder paste inspection (SPI)",20.0,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_spi_1Q21,"Sales, solder paste inspection (SPI)",22.9,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_spi_2Q21,"Sales, solder paste inspection (SPI)",28.6,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_spi_3Q21,"Sales, solder paste inspection (SPI)",23.7,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_spi_4Q21,"Sales, solder paste inspection (SPI)",23.1,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_spi_1Q22,"Sales, solder paste inspection (SPI)",27.9,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_2Q22,"Sales, solder paste inspection (SPI)",25.2,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_3Q22,"Sales, solder paste inspection (SPI)",26.0,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_4Q22,"Sales, solder paste inspection (SPI)",29.8,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_1Q23,"Sales, solder paste inspection (SPI)",26.7,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_2Q23,"Sales, solder paste inspection (SPI)",23.8,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_3Q23,"Sales, solder paste inspection (SPI)",18.2,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_4Q23,"Sales, solder paste inspection (SPI)",18.5,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_spi_1Q24,"Sales, solder paste inspection (SPI)",15.9,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_2Q24,"Sales, solder paste inspection (SPI)",20.5,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_3Q24,"Sales, solder paste inspection (SPI)",18.5,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_4Q24,"Sales, solder paste inspection (SPI)",19.9,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_1Q25,"Sales, solder paste inspection (SPI)",20.0,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_2Q25,"Sales, solder paste inspection (SPI)",19.3,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_3Q25,"Sales, solder paste inspection (SPI)",21.6,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_4Q25,"Sales, solder paste inspection (SPI)",23.6,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_1Q26,"Sales, solder paste inspection (SPI)",28.0,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_spi_2Q26,"Sales, solder paste inspection (SPI)",30.2,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_1Q20,"Sales, board inspection (AOI)",24.4,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_aoi_2Q20,"Sales, board inspection (AOI)",18.4,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_aoi_3Q20,"Sales, board inspection (AOI)",17.2,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_aoi_4Q20,"Sales, board inspection (AOI)",19.0,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_aoi_1Q21,"Sales, board inspection (AOI)",27.1,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_aoi_2Q21,"Sales, board inspection (AOI)",24.0,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_aoi_3Q21,"Sales, board inspection (AOI)",27.0,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_aoi_4Q21,"Sales, board inspection (AOI)",28.1,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_aoi_1Q22,"Sales, board inspection (AOI)",30.3,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_2Q22,"Sales, board inspection (AOI)",28.7,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_3Q22,"Sales, board inspection (AOI)",36.7,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_4Q22,"Sales, board inspection (AOI)",34.4,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_1Q23,"Sales, board inspection (AOI)",32.0,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_2Q23,"Sales, board inspection (AOI)",23.8,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_3Q23,"Sales, board inspection (AOI)",23.3,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_4Q23,"Sales, board inspection (AOI)",34.6,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_aoi_1Q24,"Sales, board inspection (AOI)",29.0,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_2Q24,"Sales, board inspection (AOI)",23.6,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_3Q24,"Sales, board inspection (AOI)",20.9,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_4Q24,"Sales, board inspection (AOI)",22.0,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_1Q25,"Sales, board inspection (AOI)",24.3,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_2Q25,"Sales, board inspection (AOI)",26.3,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_3Q25,"Sales, board inspection (AOI)",30.9,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_4Q25,"Sales, board inspection (AOI)",37.3,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_1Q26,"Sales, board inspection (AOI)",32.5,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_aoi_2Q26,"Sales, board inspection (AOI)",47.6,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_1Q20,"Sales, other products (chip packaging, coating, robot, parts)",4.9,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_otherprod_2Q20,"Sales, other products (chip packaging, coating, robot, parts)",5.3,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_otherprod_3Q20,"Sales, other products (chip packaging, coating, robot, parts)",6.6,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_otherprod_4Q20,"Sales, other products (chip packaging, coating, robot, parts)",9.9,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_otherprod_1Q21,"Sales, other products (chip packaging, coating, robot, parts)",8.8,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_otherprod_2Q21,"Sales, other products (chip packaging, coating, robot, parts)",14.7,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_otherprod_3Q21,"Sales, other products (chip packaging, coating, robot, parts)",11.2,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_otherprod_4Q21,"Sales, other products (chip packaging, coating, robot, parts)",8.2,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_otherprod_1Q22,"Sales, other products (chip packaging, coating, robot, parts)",10.2,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_2Q22,"Sales, other products (chip packaging, coating, robot, parts)",11.2,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_3Q22,"Sales, other products (chip packaging, coating, robot, parts)",9.5,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_4Q22,"Sales, other products (chip packaging, coating, robot, parts)",5.4,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_1Q23,"Sales, other products (chip packaging, coating, robot, parts)",5.0,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_2Q23,"Sales, other products (chip packaging, coating, robot, parts)",5.4,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_3Q23,"Sales, other products (chip packaging, coating, robot, parts)",8.6,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_4Q23,"Sales, other products (chip packaging, coating, robot, parts)",5.7,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_otherprod_1Q24,"Sales, other products (chip packaging, coating, robot, parts)",8.2,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_2Q24,"Sales, other products (chip packaging, coating, robot, parts)",8.4,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_3Q24,"Sales, other products (chip packaging, coating, robot, parts)",6.9,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_4Q24,"Sales, other products (chip packaging, coating, robot, parts)",8.8,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_1Q25,"Sales, other products (chip packaging, coating, robot, parts)",6.8,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_2Q25,"Sales, other products (chip packaging, coating, robot, parts)",6.5,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_3Q25,"Sales, other products (chip packaging, coating, robot, parts)",7.8,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_4Q25,"Sales, other products (chip packaging, coating, robot, parts)",8.2,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_1Q26,"Sales, other products (chip packaging, coating, robot, parts)",12.2,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_2Q26,"Sales, other products (chip packaging, coating, robot, parts)",11.0,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_otherprod_3Q26,"Sales, other products (chip packaging, coating, robot, parts)",18.9,KRW bn,3Q26,reported,https://www.bloter.net/news/articleView.html?idxno=678897,secondary; company IR data
+q_us_1Q20,Sales in the US,10.3,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_us_2Q20,Sales in the US,7.1,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_us_3Q20,Sales in the US,13.6,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_us_4Q20,Sales in the US,9.8,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_us_1Q21,Sales in the US,11.2,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_us_2Q21,Sales in the US,16.4,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_us_3Q21,Sales in the US,17.5,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_us_4Q21,Sales in the US,17.4,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_us_1Q22,Sales in the US,19.3,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_2Q22,Sales in the US,19.6,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_3Q22,Sales in the US,21.0,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_4Q22,Sales in the US,19.9,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_1Q23,Sales in the US,17.3,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_2Q23,Sales in the US,17.4,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_3Q23,Sales in the US,11.9,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_4Q23,Sales in the US,16.3,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_us_1Q24,Sales in the US,10.1,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_2Q24,Sales in the US,15.9,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_3Q24,Sales in the US,13.9,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_4Q24,Sales in the US,13.0,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_1Q25,Sales in the US,12.9,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_2Q25,Sales in the US,11.4,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_3Q25,Sales in the US,22.4,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_4Q25,Sales in the US,16.5,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_1Q26,Sales in the US,18.9,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_us_2Q26,Sales in the US,21.0,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_1Q20,Sales in China,21.7,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_china_2Q20,Sales in China,10.9,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_china_3Q20,Sales in China,8.3,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_china_4Q20,Sales in China,9.9,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_china_1Q21,Sales in China,16.8,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_china_2Q21,Sales in China,16.8,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_china_3Q21,Sales in China,13.7,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_china_4Q21,Sales in China,12.7,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_china_1Q22,Sales in China,18.6,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_2Q22,Sales in China,12.1,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_3Q22,Sales in China,18.4,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_4Q22,Sales in China,14.8,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_1Q23,Sales in China,12.2,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_2Q23,Sales in China,11.0,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_3Q23,Sales in China,7.4,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_4Q23,Sales in China,9.5,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_china_1Q24,Sales in China,14.9,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_2Q24,Sales in China,11.0,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_3Q24,Sales in China,10.2,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_4Q24,Sales in China,14.2,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_1Q25,Sales in China,14.9,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_2Q25,Sales in China,13.3,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_3Q25,Sales in China,13.8,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_4Q25,Sales in China,19.2,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_1Q26,Sales in China,17.1,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_china_2Q26,Sales in China,18.0,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_1Q20,Sales in other Asia,7.4,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_asia_ex_2Q20,Sales in other Asia,7.1,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_asia_ex_3Q20,Sales in other Asia,4.5,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_asia_ex_4Q20,Sales in other Asia,6.2,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_asia_ex_1Q21,Sales in other Asia,12.5,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_asia_ex_2Q21,Sales in other Asia,12.5,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_asia_ex_3Q21,Sales in other Asia,9.7,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_asia_ex_4Q21,Sales in other Asia,9.4,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_asia_ex_1Q22,Sales in other Asia,9.3,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_2Q22,Sales in other Asia,13.1,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_3Q22,Sales in other Asia,13.0,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_4Q22,Sales in other Asia,11.1,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_1Q23,Sales in other Asia,16.2,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_2Q23,Sales in other Asia,7.5,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_3Q23,Sales in other Asia,12.1,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_4Q23,Sales in other Asia,10.2,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_asia_ex_1Q24,Sales in other Asia,12.0,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_2Q24,Sales in other Asia,8.5,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_3Q24,Sales in other Asia,7.9,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_4Q24,Sales in other Asia,10.6,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_1Q25,Sales in other Asia,13.9,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_2Q25,Sales in other Asia,11.7,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_3Q25,Sales in other Asia,13.6,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_4Q25,Sales in other Asia,16.9,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_1Q26,Sales in other Asia,18.6,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_asia_ex_2Q26,Sales in other Asia,31.2,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_1Q20,Sales in Europe,4.9,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_europe_2Q20,Sales in Europe,4.8,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_europe_3Q20,Sales in Europe,4.3,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_europe_4Q20,Sales in Europe,9.5,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_europe_1Q21,Sales in Europe,9.0,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_europe_2Q21,Sales in Europe,8.3,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_europe_3Q21,Sales in Europe,9.8,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_europe_4Q21,Sales in Europe,13.2,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_europe_1Q22,Sales in Europe,11.0,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_2Q22,Sales in Europe,9.6,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_3Q22,Sales in Europe,11.6,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_4Q22,Sales in Europe,17.2,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_1Q23,Sales in Europe,13.0,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_2Q23,Sales in Europe,9.8,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_3Q23,Sales in Europe,8.3,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_4Q23,Sales in Europe,13.9,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_europe_1Q24,Sales in Europe,8.4,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_2Q24,Sales in Europe,7.4,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_3Q24,Sales in Europe,6.0,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_4Q24,Sales in Europe,5.8,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_1Q25,Sales in Europe,4.1,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_2Q25,Sales in Europe,5.3,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_3Q25,Sales in Europe,4.9,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_4Q25,Sales in Europe,8.3,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_1Q26,Sales in Europe,9.6,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_europe_2Q26,Sales in Europe,11.1,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_1Q20,Sales in Korea,5.3,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_korea_2Q20,Sales in Korea,7.2,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_korea_3Q20,Sales in Korea,9.1,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_korea_4Q20,Sales in Korea,13.0,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_korea_1Q21,Sales in Korea,7.1,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_korea_2Q21,Sales in Korea,11.0,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_korea_3Q21,Sales in Korea,10.7,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_korea_4Q21,Sales in Korea,5.6,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_korea_1Q22,Sales in Korea,8.4,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_2Q22,Sales in Korea,9.4,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_3Q22,Sales in Korea,6.6,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_4Q22,Sales in Korea,4.5,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_1Q23,Sales in Korea,3.4,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_2Q23,Sales in Korea,6.0,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_3Q23,Sales in Korea,8.6,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_4Q23,Sales in Korea,7.8,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_korea_1Q24,Sales in Korea,5.9,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_2Q24,Sales in Korea,8.9,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_3Q24,Sales in Korea,6.8,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_4Q24,Sales in Korea,6.1,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_1Q25,Sales in Korea,4.5,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_2Q25,Sales in Korea,8.6,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_3Q25,Sales in Korea,4.7,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_4Q25,Sales in Korea,6.3,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_1Q26,Sales in Korea,6.2,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_korea_2Q26,Sales in Korea,5.8,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_1Q20,Sales in Japan,1.1,KRW bn,1Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_japan_2Q20,Sales in Japan,1.8,KRW bn,2Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_japan_3Q20,Sales in Japan,1.2,KRW bn,3Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_japan_4Q20,Sales in Japan,0.4,KRW bn,4Q20,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20220719고영.pdf,secondary; company IR data
+q_japan_1Q21,Sales in Japan,2.2,KRW bn,1Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_japan_2Q21,Sales in Japan,2.3,KRW bn,2Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_japan_3Q21,Sales in Japan,0.6,KRW bn,3Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_japan_4Q21,Sales in Japan,1.1,KRW bn,4Q21,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/유진20230419고영.pdf,secondary; company IR data
+q_japan_1Q22,Sales in Japan,1.8,KRW bn,1Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_2Q22,Sales in Japan,1.4,KRW bn,2Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_3Q22,Sales in Japan,1.7,KRW bn,3Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_4Q22,Sales in Japan,1.1,KRW bn,4Q22,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_1Q23,Sales in Japan,1.5,KRW bn,1Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_2Q23,Sales in Japan,1.3,KRW bn,2Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_3Q23,Sales in Japan,1.8,KRW bn,3Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_4Q23,Sales in Japan,1.1,KRW bn,4Q23,reported,https://file.alphasquare.co.kr/media/pdfs/company-report/20241104_098460_jongsun.park_2231.pdf,secondary; company IR data
+q_japan_1Q24,Sales in Japan,1.7,KRW bn,1Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_2Q24,Sales in Japan,0.7,KRW bn,2Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_3Q24,Sales in Japan,1.5,KRW bn,3Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_4Q24,Sales in Japan,1.0,KRW bn,4Q24,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_1Q25,Sales in Japan,1.0,KRW bn,1Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_2Q25,Sales in Japan,1.8,KRW bn,2Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_3Q25,Sales in Japan,0.9,KRW bn,3Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_4Q25,Sales in Japan,2.0,KRW bn,4Q25,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_1Q26,Sales in Japan,2.3,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+q_japan_2Q26,Sales in Japan,1.6,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,secondary; company IR data
+geo_3Q26_americas,"Sales by customer location, Americas",29.06,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q26_europe,"Sales by customer location, Europe",10.845,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q26_asia,"Sales by customer location, Asia excluding Korea",59.071,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q26_korea,"Sales by customer location, Korea",7.602,KRW bn,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q25_americas,"Sales by customer location, Americas",21.927,KRW bn,3Q25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q25_europe,"Sales by customer location, Europe",4.932,KRW bn,3Q25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q25_asia,"Sales by customer location, Asia excluding Korea",28.508,KRW bn,3Q25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_3Q25_korea,"Sales by customer location, Korea",4.919,KRW bn,3Q25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M26_americas,"Sales by customer location, Americas",67.246,KRW bn,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M26_europe,"Sales by customer location, Europe",31.67,KRW bn,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M26_asia,"Sales by customer location, Asia excluding Korea",150.838,KRW bn,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M26_korea,"Sales by customer location, Korea",18.316,KRW bn,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M25_americas,"Sales by customer location, Americas",46.113,KRW bn,9M25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M25_europe,"Sales by customer location, Europe",14.276,KRW bn,9M25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M25_asia,"Sales by customer location, Asia excluding Korea",87.904,KRW bn,9M25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_9M25_korea,"Sales by customer location, Korea",15.208,KRW bn,9M25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,accounts note 25
+geo_FY2025_americas,"Sales by customer location, Americas",62.494,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2025_europe,"Sales by customer location, Europe",22.576,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2025_asia,"Sales by customer location, Asia excluding Korea",126.184,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2025_korea,"Sales by customer location, Korea",21.393,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2024_americas,"Sales by customer location, Americas",52.812,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2024_europe,"Sales by customer location, Europe",27.788,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2024_asia,"Sales by customer location, Asia excluding Korea",99.486,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+geo_FY2024_korea,"Sales by customer location, Korea",22.452,KRW bn,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,accounts note 25; the segment note 36 prints other 2025 numbers in shifted columns
+dart_aoi_9M26,"Sales by product in the DART report, AOI",142071,KRW M,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,DART puts some chip-packaging machines in AOI; company IR data does not
+dart_spi_9M26,"Sales by product in the DART report, SPI",103424,KRW M,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,DART puts some chip-packaging machines in AOI; company IR data does not
+dart_other_9M26,"Sales by product in the DART report, OTHER",22574,KRW M,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,DART puts some chip-packaging machines in AOI; company IR data does not
+dart_aoi_FY25,"Sales by product in the DART report, AOI",117955,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+dart_spi_FY25,"Sales by product in the DART report, SPI",86019,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+dart_other_FY25,"Sales by product in the DART report, OTHER",28673,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+kya_sales_2025,Sales of the US subsidiary,72.5,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"AOI 32.1, SPI 18.2, other 22.2; 82 staff"
+cust_10pct,Customers at 10% or more of sales,0,count,"9M 2026, FY2025, FY2024",reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_rev,Sales,106577,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_cogs,Cost of sales,40387,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_gp,Gross profit,66189,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_sga,Selling and administrative costs,34990,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_rd,Research cost expensed,11851,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_op,Operating profit,19348,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_oth_inc,Other income (negative: currency gains reversed),-10160,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_oth_exp,Other expense,18738,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_pbt,Loss before tax,-8875,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_np,Net loss,-6813,KRW M,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_rev,Sales,268070,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_gp,Gross profit,170814,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_sga,Selling and administrative costs,97024,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_rd,Research cost expensed,30037,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_op,Operating profit,43753,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+9m_26_np,Net profit,24589,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q3_26_fx_hit,Net currency loss below operating profit,-28.9,KRW bn,3Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,other income minus other expense; The Bell gives the same KRW 28.9bn
+gm_1Q25,Gross margin,69.8,%,1Q25,reported,https://bbn.kiwoom.com/rfCR12026,secondary; agrees with accounts
+gm_2Q25,Gross margin,61.1,%,2Q25,reported,https://bbn.kiwoom.com/rfCR12026,secondary; agrees with accounts
+gm_3Q25,Gross margin,62.2,%,3Q25,reported,https://bbn.kiwoom.com/rfCR12026,secondary; agrees with accounts
+gm_4Q25,Gross margin,63.0,%,4Q25,reported,https://bbn.kiwoom.com/rfCR12026,secondary; agrees with accounts
+gm_1Q26,Gross margin,66.8,%,1Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001840,
+gm_2Q26,Gross margin,63.2,%,2Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,
+gm_3Q26,Gross margin,62.1,%,3Q26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+ttm_rev,"Sales, last 12 months",337.2,KRW bn,to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,FY25 232.6 - 9M25 163.5 + 9M26 268.1
+ttm_op,"Operating profit, last 12 months",50.7,KRW bn,to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+ttm_np,"Net profit, last 12 months",32.4,KRW bn,to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+q4_needed,Fourth-quarter sales needed to pass the 2022 record,7.3,KRW bn,4Q26,inference,https://www.thebell.co.kr/front/newsview.asp?key=202612161434287800107235,
+bs_cash,Cash,39156,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+bs_deposits,Short-term deposits,95046,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+bs_receivables,Trade and other receivables,138989,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,31% more than at end 2025
+bs_inventory,Inventories,60751,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+bs_payables,Trade and other payables,56016,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"26,967 at end 2025"
+bs_adv,Customer advances (contract liabilities),5386,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"23,084 at end 2025"
+bs_lease,Lease liabilities,13799,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+bs_debt,Bank loans and bonds,0,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,none
+bs_assets,Total assets,450281,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+bs_equity,Total equity,358423,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+net_cash_ex_lease,"Cash and deposits, no debt",134.2,KRW bn,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,before leases of 13.8bn
+net_cash,Net cash after leases,120.4,KRW bn,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+adv_2024,Customer advances,2293,KRW M,2024-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+cfo_9m26,Cash from operations,16403,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+capex_9m26,Spending on buildings and equipment,2122,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+intang_9m26,Spending on intangibles,6422,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+fcf_9m26,Free cash flow after lease payments,2.6,KRW bn,9M26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,16.4 - 2.1 - 6.4 - 5.2
+rec_old,Receivables more than 12 months old,12463,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,9.0% of receivables
+rec_allow,Allowance for bad debts,5658,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,4.11%
+inv_allow,Inventory write-down allowance,8993,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+fx_sens,Pre-tax effect of a 10% move in the dollar,18.1,KRW bn,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,no hedging
+fx_usd_assets,Dollar financial assets,189.9,KRW bn,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+usdkrw_2026-03-30,"Won per US dollar, Seoul close",1515.7,KRW per USD,2026-03-30,reported,https://biz.kebhana.com/cont/hanafx/file/Daily260331.pdf,Hana Bank daily
+usdkrw_2026-06-29,"Won per US dollar, Seoul close",1545.2,KRW per USD,2026-06-29,reported,https://biz.kebhana.com/cont/hanafx/file/Daily260630.pdf,Hana Bank daily
+usdkrw_2026-09-30,"Won per US dollar, Seoul close",1352.8,KRW per USD,2026-09-30,reported,https://biz.kebhana.com/cont/hanafx/file/Daily261001.pdf,Hana Bank daily
+usdkrw_2026-12-23,"Won per US dollar, Seoul close",1338.9,KRW per USD,2026-12-23,reported,https://biz.kebhana.com/cont/hanafx/file/Daily261224.pdf,Hana Bank daily
+fx_fall_q3,Fall of the dollar against the won in the third quarter,-12.5,%,2026-06-29 to 2026-09-30,inference,https://biz.kebhana.com/cont/hanafx/file/Daily261001.pdf,
+staff_parent_sep26,"Staff, parent company",493,people,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+staff_parent_dec25,"Staff, parent company",472,people,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+staff_cost_9m26,"Staff cost, group",68544,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"49,291 in 9M25"
+staff_cost_fy25,"Staff cost, group",69723,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"62,319 in FY2024"
+mat_fy25,Materials used less stock change,72848,KRW M,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"83,783 - 10,935; 31.3% of sales"
+mat_fy24,Materials used less stock change,64605,KRW M,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,31.9% of sales
+commission_fy25,Sales commissions to agents,4499,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rd_total_FY2025,"Research spending, parent company",41884,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,20.5% of parent sales
+rd_cap_FY2025,Research spending booked as an asset,7321,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rd_total_FY2024,"Research spending, parent company",46036,KRW M,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,26.6% of parent sales
+rd_cap_FY2024,Research spending booked as an asset,4249,KRW M,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rd_total_FY2023,"Research spending, parent company",44648,KRW M,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,22.2% of parent sales
+rd_cap_FY2023,Research spending booked as an asset,2345,KRW M,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+dev_asset,Capitalised development cost on the balance sheet,15608,KRW M,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"11,456 at end 2025"
+tax_9m26,Tax rate,23.2,%,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+founder_pay,Pay of the founder and chief executive,540,KRW M,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"salary 489, bonus 51; plus 62,281 cash-settled share units unpaid"
+rel_rent,Payments to Koh Young Holdings (rent and fees),3779,KRW M,9M26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,the holding company is the landlord of the office
+dps_2025,Dividend per share,140,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,"also 140 for 2024 and 2023; payout 62.8%, 44.0%, 41.9%"
+div_total,Dividends paid,9263,KRW M,2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+factory,New plant building at Yeoju,29.439,KRW bn,2026-08-06 to 2027-08-31,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260806900463,own cash; about doubles capacity per ETNews
+contract_34,AI-server inspection order from an unnamed North American customer,34.0,KRW bn,signed 2025-12-30,reported,https://www.hankyung.com/article/202512303141i,secondary; about 60% prepaid; no DART contract filing found and not in the major-contract table of the 2025 annual report
+q3_server_share,Servers as share of sales,46,%,3Q26,reported,https://www.leadeconomy.co.kr/news/articleView.html?idxno=11329,secondary; 28% a year earlier
+q3_server_growth,Growth in server sales,192,%,3Q26 on year,reported,https://www.thebell.co.kr/front/newsview.asp?key=202612161434287800107235,Bloter says 195%
+q3_nonserver,Sales excluding servers,57.1,KRW bn,3Q26,inference,https://www.bloter.net/news/articleView.html?idxno=678897,106.6 - 49.5; up 31% from 43.5 in 3Q25
+9m_server,Sales to servers,115.2,KRW bn,9M26,inference,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,31.5 + 34.2 + 49.5; 40.7 in 9M25
+9m_growth_from_server,Share of nine-month sales growth that came from servers,71,%,9M26,inference,https://stock.pstatic.net/stock-research/company/63/20260729_company_654218000.pdf,74.5 of 104.6
+packaging_q3,Chip-packaging inspection sales,15.1,KRW bn,3Q26,inference,https://www.bloter.net/news/articleView.html?idxno=678897,about 80% of 18.9bn other sales
+ai_sw_1Q26,AI software and solutions sales,8.1,KRW bn,1Q26,reported,https://stock.pstatic.net/stock-research/company/61/20260427_company_638083000.pdf,secondary; +46%
+ai_sw_2Q26,AI software and solutions sales,10.4,KRW bn,2Q26,reported,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,secondary
+ai_sw_3Q26,"AI software and solutions sales, more than",10.0,KRW bn,3Q26,reported,https://www.leadeconomy.co.kr/news/articleView.html?idxno=11329,secondary
+customers_n,Customers served,3400,companies,2026-08,reported,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,secondary; largest five each below 20% of sales
+leadtime,"Time from order to shipment, upper end",2,months,2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,the company gives no order book
+cons_IBK_2026_rev,"IBK forecast, sales",340.4,KRW bn,FY2026,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_IBK_2026_op,"IBK forecast, operating profit",57.9,KRW bn,FY2026,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_IBK_2027_rev,"IBK forecast, sales",388.5,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_IBK_2027_op,"IBK forecast, operating profit",68.2,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_IBK_2028_rev,"IBK forecast, sales",444.0,KRW bn,FY2028,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_IBK_2028_op,"IBK forecast, operating profit",84.0,KRW bn,FY2028,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+cons_iM_2026_rev,"iM forecast, sales",346.0,KRW bn,FY2026,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_iM_2026_op,"iM forecast, operating profit",55.0,KRW bn,FY2026,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_iM_2027_rev,"iM forecast, sales",405.0,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_iM_2027_op,"iM forecast, operating profit",70.0,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_iM_2028_rev,"iM forecast, sales",461.0,KRW bn,FY2028,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_iM_2028_op,"iM forecast, operating profit",81.0,KRW bn,FY2028,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+cons_eug_q4_rev,"Eugene forecast, sales",109.3,KRW bn,4Q26,consensus,https://stockhub.kr/en/news/news_13682a3fedf4,
+cons_eug_q4_op,"Eugene forecast, operating profit",15.2,KRW bn,4Q26,consensus,https://stockhub.kr/en/news/news_13682a3fedf4,
+cons_mirae_2027,"Mirae forecast, sales",450.0,KRW bn,FY2027,consensus,https://news.nate.com/view/20261112n05735,+19% on year; so 2026 about 378
+tp_mirae,"Target price, Mirae",52500,KRW,2026-11-12,consensus,https://news.nate.com/view/20261112n05735,
+tp_avg,"Average target price, six months",44500,KRW,2026-11-12,consensus,https://news.nate.com/view/20261112n05735,
+tp_eugene,"Target price, Eugene",41000,KRW,2026-11,consensus,https://stockhub.kr/en/news/news_13682a3fedf4,
+q3_beat,Q3 sales above consensus,16,%,3Q26,reported,https://www.irobotnews.com/news/articleView.html?idxno=49367,consensus 91.6bn
+rb_fda1,FDA clearance K241333 of Geniant Cranial,2025-01-17,date,2025-01-17,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241333.pdf,predicate is ROSA ONE Brain; stated mean error up to 1.5 mm
+rb_fda2,"FDA clearance K253856, software 3.2",2026-09-10,date,2026-09-10,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253856.pdf,
+rb_japan,Japan approval,2026-01-16,date,2026-01-16,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260120900212,
+rb_china,China application filed,2026-04,date,2026-04,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+rb_ship_ytd,Robots shipped abroad in 2026,7,units,to 2026-09,reported,https://www.bloter.net/news/articleView.html?idxno=678897,"secondary; 5 US, 2 Japan"
+rb_goal,"Robot shipment goal, 2026",10,units,FY2026,guidance,https://www.bloter.net/news/articleView.html?idxno=678897,was 20 or more at the start of the year
+rb_goal_old,Robot shipment goal set for 2026 at the start of the year,20,units,FY2026,guidance,https://www.leadeconomy.co.kr/news/articleView.html?idxno=7155,secondary
+rb_cases,"Brain operations done with the robot, cumulative",1130,cases,2026-10,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,
+rb_cases25,"Brain operations done with the robot, cumulative",830,cases,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+rb_price,"Robot price, estimate",1.2,USD M,2026,inference,https://www.dailypharm.com/user/news/341025,secondary; USD 1.0M in dealsite 2025
+rb_goal_10y,Goal: robot share of group sales within ten years,50,%,2025-03,guidance,https://dealsite.co.kr/articles/124857,secondary; said by the chief financial officer
+rb_other_rev,"Upper limit of robot, software and other sales in the quarter",3.8,KRW bn,3Q26,inference,https://www.bloter.net/news/articleView.html?idxno=678897,18.9bn other less packaging
+ros_2014,"ROSA maker Medtech, sales",2.524,EUR M,year to June 2014,reported,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2015/10/FCACT032231_20151016.pdf,
+ros_2015,"ROSA maker Medtech, sales",6.517,EUR M,year to June 2015,reported,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2015/10/FCACT032231_20151016.pdf,20 robots; fleet 48
+ros_2016,"ROSA maker Medtech, sales",11.2,EUR M,year to June 2016,reported,https://uk.marketscreener.com/quote/stock/MEDTECH-14962016/news/MEDTECH-Fiscal-2016-Revenue-Increases-73-to-11-2-Million-22723304/,search extract; 34 robots
+ros_deal,Price Zimmer paid for Medtech,132,USD M,2016-07,reported,https://www.sec.gov/Archives/edgar/data/0001136869/000119312516649891/d223411dex991.htm,
+mzor_2013,Mazor Robotics sales,19.983,USD M,FY2013,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,spine robot; Medtronic later paid USD 1.64bn
+mzor_2014,Mazor Robotics sales,21.208,USD M,FY2014,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,spine robot; Medtronic later paid USD 1.64bn
+mzor_2015,Mazor Robotics sales,26.096,USD M,FY2015,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,spine robot; Medtronic later paid USD 1.64bn
+mzor_2016,Mazor Robotics sales,36.379,USD M,FY2016,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,spine robot; Medtronic later paid USD 1.64bn
+mzor_2017,Mazor Robotics sales,64.947,USD M,FY2017,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,spine robot; Medtronic later paid USD 1.64bn
+clpt_2010,ClearPoint Neuro sales,2.67,USD M,FY2010,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2011,ClearPoint Neuro sales,3.82,USD M,FY2011,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2012,ClearPoint Neuro sales,5.06,USD M,FY2012,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2013,ClearPoint Neuro sales,3.93,USD M,FY2013,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2014,ClearPoint Neuro sales,3.6,USD M,FY2014,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2015,ClearPoint Neuro sales,4.59,USD M,FY2015,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2016,ClearPoint Neuro sales,5.75,USD M,FY2016,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2017,ClearPoint Neuro sales,7.38,USD M,FY2017,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2018,ClearPoint Neuro sales,7.35,USD M,FY2018,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2019,ClearPoint Neuro sales,11.2,USD M,FY2019,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2020,ClearPoint Neuro sales,12.8,USD M,FY2020,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2021,ClearPoint Neuro sales,16.3,USD M,FY2021,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2022,ClearPoint Neuro sales,20.6,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2023,ClearPoint Neuro sales,24.0,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2024,ClearPoint Neuro sales,31.4,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+clpt_2025,ClearPoint Neuro sales,37.0,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001285550/us-gaap/Revenues.json,
+rival_mdt,Medtronic Stealth AXiS cleared in the US for brain surgery,2026-03-27,date,2026-03-27,reported,https://news.medtronic.com/2026-03-27-Medtronic-Receives-FDA-Clearance-for-Stealth-AXiS-TM-Surgical-System-for-Cranial-and-ENT-Procedures,
+china_mkt,China brain-robot public tenders,360,CNY M,2025,reported,https://finance.sina.com.cn/stock/observe/2026-07-31/doc-iniksnxe9352683.shtml,secondary; about 127 units
+china_price,China price per brain robot,2.8,CNY M,2025,inference,https://finance.sina.com.cn/stock/observe/2026-07-31/doc-iniksnxe9352683.shtml,360 / 127
+smc_rosa,Epilepsy operations on a rival ROSA robot at Samsung Medical Center,109,cases,2021 to 2026-11,reported,https://www.medigatenews.com/news/1751450916,secondary; the hospital was an early Kymero site
+peer_tri_2021,Test Research (TRI) sales,5607,TWD M,FY2021,reported,https://stockanalysis.com/quote/tpe/3030/financials/,secondary
+peer_tri_2022,Test Research (TRI) sales,6709,TWD M,FY2022,reported,https://stockanalysis.com/quote/tpe/3030/financials/,secondary
+peer_tri_2023,Test Research (TRI) sales,4435,TWD M,FY2023,reported,https://stockanalysis.com/quote/tpe/3030/financials/,secondary
+peer_tri_2024,Test Research (TRI) sales,6356,TWD M,FY2024,reported,https://stockanalysis.com/quote/tpe/3030/financials/,secondary
+peer_tri_2025,Test Research (TRI) sales,8467,TWD M,FY2025,reported,https://stockanalysis.com/quote/tpe/3030/financials/,secondary
+peer_viscom_2021,Viscom sales,79.8,EUR M,FY2021,reported,https://stockanalysis.com/quote/etr/V6C/financials/,secondary
+peer_viscom_2022,Viscom sales,105.5,EUR M,FY2022,reported,https://stockanalysis.com/quote/etr/V6C/financials/,secondary
+peer_viscom_2023,Viscom sales,118.8,EUR M,FY2023,reported,https://stockanalysis.com/quote/etr/V6C/financials/,secondary
+peer_viscom_2024,Viscom sales,84.1,EUR M,FY2024,reported,https://stockanalysis.com/quote/etr/V6C/financials/,secondary
+peer_viscom_2025,Viscom sales,81.7,EUR M,FY2025,reported,https://stockanalysis.com/quote/etr/V6C/financials/,secondary
+peer_pemtron_2021,Pemtron sales,57871,KRW M,FY2021,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/,secondary
+peer_pemtron_2022,Pemtron sales,61158,KRW M,FY2022,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/,secondary
+peer_pemtron_2023,Pemtron sales,73716,KRW M,FY2023,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/,secondary
+peer_pemtron_2024,Pemtron sales,57005,KRW M,FY2024,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/,secondary
+peer_pemtron_2025,Pemtron sales,69862,KRW M,FY2025,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/,secondary
+peer_sinictek_2021,Sinic-Tek sales,356.2,CNY M,FY2021,reported,https://stockanalysis.com/quote/she/301568/financials/,secondary
+peer_sinictek_2022,Sinic-Tek sales,387.4,CNY M,FY2022,reported,https://stockanalysis.com/quote/she/301568/financials/,secondary
+peer_sinictek_2023,Sinic-Tek sales,367.8,CNY M,FY2023,reported,https://stockanalysis.com/quote/she/301568/financials/,secondary
+peer_sinictek_2024,Sinic-Tek sales,348.7,CNY M,FY2024,reported,https://stockanalysis.com/quote/she/301568/financials/,secondary
+peer_sinictek_2025,Sinic-Tek sales,481.5,CNY M,FY2025,reported,https://stockanalysis.com/quote/she/301568/financials/,secondary
+peer_vitrox_2021,ViTrox sales,723.35,MYR M,FY2021,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+peer_vitrox_2022,ViTrox sales,770.83,MYR M,FY2022,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+peer_vitrox_2023,ViTrox sales,605.29,MYR M,FY2023,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+peer_vitrox_2024,ViTrox sales,586.04,MYR M,FY2024,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+peer_vitrox_2025,ViTrox sales,882.01,MYR M,FY2025,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+peer_camt_2021,Camtek sales,269.7,USD M,FY2021,reported,https://stockanalysis.com/stocks/camt/financials/,secondary
+peer_camt_2022,Camtek sales,320.9,USD M,FY2022,reported,https://stockanalysis.com/stocks/camt/financials/,secondary
+peer_camt_2023,Camtek sales,315.4,USD M,FY2023,reported,https://stockanalysis.com/stocks/camt/financials/,secondary
+peer_camt_2024,Camtek sales,429.2,USD M,FY2024,reported,https://stockanalysis.com/stocks/camt/financials/,secondary
+peer_camt_2025,Camtek sales,496.1,USD M,FY2025,reported,https://stockanalysis.com/stocks/camt/financials/,secondary
+peer_onto_2021,Onto Innovation sales,788.9,USD M,FY2021,reported,https://stockanalysis.com/stocks/onto/financials/,secondary
+peer_onto_2022,Onto Innovation sales,1005,USD M,FY2022,reported,https://stockanalysis.com/stocks/onto/financials/,secondary
+peer_onto_2023,Onto Innovation sales,815.9,USD M,FY2023,reported,https://stockanalysis.com/stocks/onto/financials/,secondary
+peer_onto_2024,Onto Innovation sales,987.3,USD M,FY2024,reported,https://stockanalysis.com/stocks/onto/financials/,secondary
+peer_onto_2025,Onto Innovation sales,1005,USD M,FY2025,reported,https://stockanalysis.com/stocks/onto/financials/,secondary
+mult_tri_ps,TRI price to sales,4.88,x,2026-12-24,reported,https://stockanalysis.com/quote/tpe/3030/statistics/,secondary; last 12 months
+mult_tri_pe,TRI price to earnings,15.5,x,2026-12-24,reported,https://stockanalysis.com/quote/tpe/3030/statistics/,secondary; last 12 months
+mult_tri_ev,TRI enterprise value to EBITDA,12.45,x,2026-12-24,reported,https://stockanalysis.com/quote/tpe/3030/statistics/,secondary; last 12 months
+mult_camt_ps,Camtek price to sales,6.98,x,2026-12-24,reported,https://stockanalysis.com/stocks/camt/statistics/,secondary; last 12 months
+mult_camt_pe,Camtek price to earnings,30.7,x,2026-12-24,reported,https://stockanalysis.com/stocks/camt/statistics/,secondary; last 12 months
+mult_camt_ev,Camtek enterprise value to EBITDA,23.6,x,2026-12-24,reported,https://stockanalysis.com/stocks/camt/statistics/,secondary; last 12 months
+mult_onto_ps,Onto price to sales,6.31,x,2026-12-24,reported,https://stockanalysis.com/stocks/onto/statistics/,secondary; last 12 months
+mult_onto_pe,Onto price to earnings,55.4,x,2026-12-24,reported,https://stockanalysis.com/stocks/onto/statistics/,secondary; last 12 months
+mult_onto_ev,Onto enterprise value to EBITDA,21.6,x,2026-12-24,reported,https://stockanalysis.com/stocks/onto/statistics/,secondary; last 12 months
+mult_vitrox_ps,ViTrox price to sales,11.85,x,2026-12-24,reported,https://stockanalysis.com/quote/klse/VITROX/statistics/,secondary; last 12 months
+mult_vitrox_pe,ViTrox price to earnings,57.57,x,2026-12-24,reported,https://stockanalysis.com/quote/klse/VITROX/statistics/,secondary; last 12 months
+mult_vitrox_ev,ViTrox enterprise value to EBITDA,30.62,x,2026-12-24,reported,https://stockanalysis.com/quote/klse/VITROX/statistics/,secondary; last 12 months
+mult_koh_ps,Koh Young price to sales,4.85,x,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary; last 12 months
+mult_koh_pe,Koh Young price to earnings,51.3,x,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary; last 12 months
+mult_koh_ev,Koh Young enterprise value to EBITDA,23.3,x,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary; last 12 months
+mult_viscom_ps,Viscom price to sales,0.75,x,2026-12-24,reported,https://stockanalysis.com/quote/etr/V6C/statistics/,secondary
+own_ps_2021,Koh Young price to sales,6.48,x,end 2021,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_pe_2021,Koh Young price to earnings,40.5,x,end 2021,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ev_2021,Koh Young enterprise value to EBITDA,27.8,x,end 2021,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ps_2022,Koh Young price to sales,3.1,x,end 2022,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_pe_2022,Koh Young price to earnings,21.8,x,end 2022,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ev_2022,Koh Young enterprise value to EBITDA,13.1,x,end 2022,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ps_2023,Koh Young price to sales,4.81,x,end 2023,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_pe_2023,Koh Young price to earnings,49.5,x,end 2023,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ev_2023,Koh Young enterprise value to EBITDA,29.0,x,end 2023,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ps_2024,Koh Young price to sales,2.63,x,end 2024,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_pe_2024,Koh Young price to earnings,25.4,x,end 2024,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ev_2024,Koh Young enterprise value to EBITDA,25.9,x,end 2024,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ps_2025,Koh Young price to sales,6.5,x,end 2025,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_pe_2025,Koh Young price to earnings,102.4,x,end 2025,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+own_ev_2025,Koh Young enterprise value to EBITDA,44.8,x,end 2025,reported,https://stockanalysis.com/quote/kosdaq/098460/financials/ratios/,secondary
+tri_q_1Q24,TRI sales,1511,TWD M,1Q24,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_2Q24,TRI sales,1727,TWD M,2Q24,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_3Q24,TRI sales,1626,TWD M,3Q24,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_4Q24,TRI sales,1492,TWD M,4Q24,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_1Q25,TRI sales,1941,TWD M,1Q25,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_2Q25,TRI sales,2378,TWD M,2Q25,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_3Q25,TRI sales,2068,TWD M,3Q25,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_4Q25,TRI sales,2081,TWD M,4Q25,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_1Q26,TRI sales,2441,TWD M,1Q26,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_2Q26,TRI sales,2947,TWD M,2Q26,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+tri_q_3Q26,TRI sales,2899,TWD M,3Q26,reported,https://stockanalysis.com/quote/tpe/3030/financials/?p=quarterly,secondary
+vitrox_3Q26,ViTrox sales,485.1,MYR M,3Q26,reported,https://www.thestar.com.my/business/business-news/2026/11/06/vitroxs-3q26-profit-more-than-triples,"secondary; 228.6 a year earlier, +112%"
+tri_ai,AI servers as share of TRI sales,49,%,2026-01 to 2026-05,reported,https://uanalyze.com.tw/articles/1664656359,secondary
+st_spi_px,Sinic-Tek price per 3D SPI machine,176,CNY thousand,2020 to 2022,reported,https://pdf.dfcfw.com/pdf/H2_AN202311221612033392_1.pdf,prospectus; 175 to 177
+st_aoi_px,Sinic-Tek price per 3D AOI machine,429,CNY thousand,2022,reported,https://pdf.dfcfw.com/pdf/H2_AN202311221612033392_1.pdf,range 429 to 484 over 2021 to 2022
+koh_px_old,"Koh Young price per machine, old press figure",100,KRW M,2015,reported,https://economist.co.kr/article/view/ecn201507110011,secondary
+koh_units_est,Implied machines sold a year at that old price,2000,units,FY2025,inference,https://economist.co.kr/article/view/ecn201507110011,(84.5+118.8)bn / 100M; a rough guide only
+capex_csp_26,Capital spending of nine large cloud companies,957,USD bn,2026,consensus,https://www.trendforce.com/presscenter/news/20261014-13269.html,TrendForce; +106%
+capex_csp_27,"Capital spending of nine large cloud companies, more than",1500,USD bn,2027,consensus,https://www.trendforce.com/presscenter/news/20261014-13269.html,TrendForce; +60%
+ai_srv_26,Growth in AI server shipments,32.2,%,2026,consensus,https://www.trendforce.com/presscenter/news/20261014-13269.html,TrendForce
+ai_srv_27,Growth in AI server shipments,36,%,2027,consensus,https://www.trendforce.com/presscenter/news/20261014-13269.html,"TrendForce, nearly 36%"
+jabil_ai,Jabil AI sales expected,27.6,USD bn,fiscal 2027,guidance,https://finance.technews.tw/2026/12/17/jabil-reports-strong-financial-results/,secondary; +92%; Jabil is a customer
+deal_orbotech,KLA bought Orbotech for,3260,USD M,2019-02,reported,https://www.sec.gov/Archives/edgar/data/319201/000031920119000031/klac10k2019.htm,about 3.6 times 2017 sales (inference)
+deal_cyberoptics,Nordson bought CyberOptics for about,380,USD M,2022,reported,https://www.sec.gov/Archives/edgar/data/72331/000007233122000071/ndsn-aug20228kxex991.htm,18.5 times EBITDA; about USD 100M of sales
+next_result,"Next result date, expected",2027-02-04,date,2027-02-04,consensus,https://quartr.com/companies/koh-young-technology-inc_25726,secondary
+pledge_1_shares,Shares pledged by Koh Young Holdings to Kookmin Bank,600000,shares,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,loan due 2027-07-17
+pledge_1_loan,Loan from Kookmin Bank secured on shares,10,KRW bn,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,"rate 3.77%, due 2027-07-17"
+pledge_2_shares,Shares pledged by Koh Young Holdings to Hana Bank,1000000,shares,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,loan due 2027-07-15
+pledge_2_loan,Loan from Hana Bank secured on shares,23,KRW bn,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,"rate 4.12%, due 2027-07-15"
+pledge_3_shares,Shares pledged by Koh Young Holdings to Kookmin Bank,600000,shares,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,loan due 2027-07-31
+pledge_3_loan,Loan from Kookmin Bank secured on shares,10,KRW bn,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,"rate 3.38%, due 2027-07-31"
+pledge_4_shares,Shares pledged by Koh Young Holdings to Shinhan Bank,934435,shares,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,loan due 2027-07-28
+pledge_4_loan,Loan from Shinhan Bank secured on shares,10,KRW bn,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,"rate 3.98%, due 2027-07-28"
+pledge_loans_total,Loans secured on the founder holding company shares,53,KRW bn,2026-10-23,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000487,all due 15 to 31 July 2027
+grant_2026-12-22,"Free shares granted to staff, due on 2026-12-22",247896,shares,2023-12-22 to 2026-12-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2027-04-19,"Free shares granted to staff, due on 2027-04-19",190270,shares,2024-04-19 to 2027-04-19,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2027-07-22,"Free shares granted to staff, due on 2027-07-22",15000,shares,2024-07-22 to 2027-07-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2027-08-09,"Free shares granted to staff, due on 2027-08-09",5000,shares,2024-08-09 to 2027-08-09,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2027-09-19,"Free shares granted to staff, due on 2027-09-19",559280,shares,2024-09-19 to 2027-09-19,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2028-01-20,"Free shares granted to staff, due on 2028-01-20",3192,shares,2025-01-20 to 2028-01-20,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2028-04-07,"Free shares granted to staff, due on 2028-04-07",2221,shares,2025-04-07 to 2028-04-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2028-08-11,"Free shares granted to staff, due on 2028-08-11",1975,shares,2025-08-11 to 2028-08-11,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+grant_2028-11-11,"Free shares granted to staff, due on 2028-11-11",523688,shares,2025-11-11 to 2028-11-11,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,"at grant, before leavers; paid from treasury shares; no exercise price"
+mkt_spi_2011,World market for solder paste inspection,177,USD M,2011,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,printed in the annual report; source outside the company
+mkt_aoi_2011,World market for optical inspection of boards,378,USD M,2011,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,printed in the annual report; source outside the company
+share_spi_2011,Koh Young share of solder paste inspection,43,%,2011,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,
+mkt_spi_2012,World market for solder paste inspection,195,USD M,2012,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2012,World market for optical inspection of boards,344,USD M,2012,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2012,Koh Young share of solder paste inspection,44,%,2012,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2012,Koh Young share of optical inspection,3,%,2012,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2013,World market for solder paste inspection,173.5,USD M,2013,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2013,World market for optical inspection of boards,308.5,USD M,2013,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2013,Koh Young share of solder paste inspection,46,%,2013,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2013,Koh Young share of optical inspection,8,%,2013,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2014,World market for solder paste inspection,195.5,USD M,2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2014,World market for optical inspection of boards,363,USD M,2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2014,Koh Young share of solder paste inspection,44,%,2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2014,Koh Young share of optical inspection,14,%,2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2015,World market for solder paste inspection,173,USD M,2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2015,World market for optical inspection of boards,342,USD M,2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2015,Koh Young share of solder paste inspection,49,%,2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2015,Koh Young share of optical inspection,13,%,2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2017,World market for solder paste inspection,194.2,USD M,2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2017,World market for optical inspection of boards,343.7,USD M,2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2017,Koh Young share of solder paste inspection,53,%,2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2017,Koh Young share of optical inspection,23,%,2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2018,World market for solder paste inspection,203.1,USD M,2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2018,World market for optical inspection of boards,349.7,USD M,2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2018,Koh Young share of solder paste inspection,53,%,2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2018,Koh Young share of optical inspection,28,%,2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+mkt_spi_2019,World market for solder paste inspection,189.1,USD M,2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+mkt_aoi_2019,World market for optical inspection of boards,312.1,USD M,2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,printed in the annual report; source outside the company
+share_spi_2019,Koh Young share of solder paste inspection,52,%,2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_aoi_2019,Koh Young share of optical inspection,30,%,2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+share_goal,Goal: share of all board inspection within five years,50,%,set by 2019-03,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,reached 38% in 2022 per IBK
+share_spi_2022,Koh Young share of solder paste inspection,47,%,2022,reported,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,secondary
+share_aoi_2022,Koh Young share of optical inspection,33,%,2022,reported,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,secondary
+share_smt_2022,Koh Young share of all board inspection,38,%,2022,reported,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,secondary
+staff_parent_2018,"Staff, parent company",408,people,2018-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,
+staff_pay_2018,"Pay of parent staff, total",31415,KRW M,FY2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,
+staff_parent_2019,"Staff, parent company",473,people,2019-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200330003964,
+staff_pay_2019,"Pay of parent staff, total",33622,KRW M,FY2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200330003964,
+staff_parent_2020,"Staff, parent company",434,people,2020-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+staff_pay_2020,"Pay of parent staff, total",26757,KRW M,FY2020,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+staff_parent_2021,"Staff, parent company",490,people,2021-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220314000332,
+staff_pay_2021,"Pay of parent staff, total",34121,KRW M,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220314000332,
+staff_parent_2022,"Staff, parent company",469,people,2022-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,
+staff_pay_2022,"Pay of parent staff, total",37706,KRW M,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,
+staff_parent_2023,"Staff, parent company",456,people,2023-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,
+staff_pay_2023,"Pay of parent staff, total",29505,KRW M,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,
+staff_parent_2024,"Staff, parent company",462,people,2024-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,
+staff_pay_2024,"Pay of parent staff, total",34799,KRW M,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,
+production_2018,Production value,87.4,KRW bn,FY2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,
+production_2019,Production value,81.4,KRW bn,FY2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200330003964,
+production_2020,Production value,62.7,KRW bn,FY2020,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210310000580,
+production_2025,Production value,81.1,KRW bn,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+customers_2018,Customers of the solder paste line,2100,companies,2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190329003107,"the same 2,100 was printed for 2018 to 2021"
+customers_2022,Customers of the solder paste line,2250,companies,2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,"the same 2,100 was printed for 2018 to 2021"
+customers_2023,Customers of the solder paste line,3600,companies,2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,"the same 2,100 was printed for 2018 to 2021"
+dart_aoi_FY21,Filed report: sales of optical inspection (AOI),120277,KRW M,FY 2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220314000332,
+dart_spi_FY21,Filed report: sales of solder paste inspection (SPI),97215,KRW M,FY 2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220314000332,
+dart_other_FY21,Filed report: sales of other products,29809,KRW M,FY 2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220314000332,
+dart_aoi_FY22,Filed report: sales of optical inspection (AOI),140603,KRW M,FY 2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,
+dart_spi_FY22,Filed report: sales of solder paste inspection (SPI),108969,KRW M,FY 2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,
+dart_other_FY22,Filed report: sales of other products,25788,KRW M,FY 2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230314001195,
+dart_aoi_FY23,Filed report: sales of optical inspection (AOI),114862,KRW M,FY 2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,
+dart_spi_FY23,Filed report: sales of solder paste inspection (SPI),89582,KRW M,FY 2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,
+dart_other_FY23,Filed report: sales of other products,21187,KRW M,FY 2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240313001729,
+dart_aoi_1Q24,Filed report: sales of optical inspection (AOI),28768,KRW M,1Q 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516000979,
+dart_spi_1Q24,Filed report: sales of solder paste inspection (SPI),16996,KRW M,1Q 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516000979,
+dart_other_1Q24,Filed report: sales of other products,7262,KRW M,1Q 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516000979,
+dart_aoi_H124,Filed report: sales of optical inspection (AOI),53769,KRW M,H1 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,
+dartq_aoi_2Q24,Filed reports: quarterly sales of optical inspection (AOI),25001,KRW M,2Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,this report less the one before
+dart_spi_H124,Filed report: sales of solder paste inspection (SPI),37258,KRW M,H1 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,
+dartq_spi_2Q24,Filed reports: quarterly sales of solder paste inspection (SPI),20262,KRW M,2Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,this report less the one before
+dart_other_H124,Filed report: sales of other products,14473,KRW M,H1 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,
+dartq_other_2Q24,Filed reports: quarterly sales of other products,7211,KRW M,2Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240814002833,this report less the one before
+dart_aoi_9M24,Filed report: sales of optical inspection (AOI),74955,KRW M,9M 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,
+dartq_aoi_3Q24,Filed reports: quarterly sales of optical inspection (AOI),21186,KRW M,3Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,this report less the one before
+dart_spi_9M24,Filed report: sales of solder paste inspection (SPI),55405,KRW M,9M 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,
+dartq_spi_3Q24,Filed reports: quarterly sales of solder paste inspection (SPI),18147,KRW M,3Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,this report less the one before
+dart_other_9M24,Filed report: sales of other products,21439,KRW M,9M 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,
+dartq_other_3Q24,Filed reports: quarterly sales of other products,6966,KRW M,3Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241114002444,this report less the one before
+dart_aoi_FY24,Filed report: sales of optical inspection (AOI),98499,KRW M,FY 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,
+dartq_aoi_4Q24,Filed reports: quarterly sales of optical inspection (AOI),23544,KRW M,4Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,this report less the one before
+dart_spi_FY24,Filed report: sales of solder paste inspection (SPI),74288,KRW M,FY 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,
+dartq_spi_4Q24,Filed reports: quarterly sales of solder paste inspection (SPI),18883,KRW M,4Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,this report less the one before
+dart_other_FY24,Filed report: sales of other products,29751,KRW M,FY 2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,
+dartq_other_4Q24,Filed reports: quarterly sales of other products,8312,KRW M,4Q24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001353,this report less the one before
+dart_aoi_1Q25,Filed report: sales of optical inspection (AOI),24502,KRW M,1Q 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250515001295,
+dart_spi_1Q25,Filed report: sales of solder paste inspection (SPI),19366,KRW M,1Q 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250515001295,
+dart_other_1Q25,Filed report: sales of other products,7257,KRW M,1Q 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250515001295,
+dart_aoi_H125,Filed report: sales of optical inspection (AOI),49636,KRW M,H1 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,
+dartq_aoi_2Q25,Filed reports: quarterly sales of optical inspection (AOI),25134,KRW M,2Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,this report less the one before
+dart_spi_H125,Filed report: sales of solder paste inspection (SPI),39501,KRW M,H1 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,
+dartq_spi_2Q25,Filed reports: quarterly sales of solder paste inspection (SPI),20135,KRW M,2Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,this report less the one before
+dart_other_H125,Filed report: sales of other products,14078,KRW M,H1 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,
+dartq_other_2Q25,Filed reports: quarterly sales of other products,6821,KRW M,2Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002694,this report less the one before
+dart_aoi_9M25,Filed report: sales of optical inspection (AOI),80479,KRW M,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,
+dartq_aoi_3Q25,Filed reports: quarterly sales of optical inspection (AOI),30843,KRW M,3Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,this report less the one before
+dart_spi_9M25,Filed report: sales of solder paste inspection (SPI),61118,KRW M,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,
+dartq_spi_3Q25,Filed reports: quarterly sales of solder paste inspection (SPI),21617,KRW M,3Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,this report less the one before
+dart_other_9M25,Filed report: sales of other products,21905,KRW M,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,
+dartq_other_3Q25,Filed reports: quarterly sales of other products,7827,KRW M,3Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001499,this report less the one before
+dartq_aoi_4Q25,Filed reports: quarterly sales of optical inspection (AOI),37476,KRW M,4Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,this report less the one before
+dartq_spi_4Q25,Filed reports: quarterly sales of solder paste inspection (SPI),24901,KRW M,4Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,this report less the one before
+dartq_other_4Q25,Filed reports: quarterly sales of other products,6768,KRW M,4Q25,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,this report less the one before
+dart_aoi_1Q26,Filed report: sales of optical inspection (AOI),35411,KRW M,1Q 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001840,
+dart_spi_1Q26,Filed report: sales of solder paste inspection (SPI),31971,KRW M,1Q 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001840,
+dart_other_1Q26,Filed report: sales of other products,5352,KRW M,1Q 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515001840,
+dart_aoi_H126,Filed report: sales of optical inspection (AOI),84926,KRW M,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,
+dartq_aoi_2Q26,Filed reports: quarterly sales of optical inspection (AOI),49515,KRW M,2Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,this report less the one before
+dart_spi_H126,Filed report: sales of solder paste inspection (SPI),63841,KRW M,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,
+dartq_spi_2Q26,Filed reports: quarterly sales of solder paste inspection (SPI),31870,KRW M,2Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,this report less the one before
+dart_other_H126,Filed report: sales of other products,12726,KRW M,H1 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,
+dartq_other_2Q26,Filed reports: quarterly sales of other products,7374,KRW M,2Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003639,this report less the one before
+dartq_aoi_3Q26,Filed reports: quarterly sales of optical inspection (AOI),57145,KRW M,3Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,this report less the one before
+dartq_spi_3Q26,Filed reports: quarterly sales of solder paste inspection (SPI),39583,KRW M,3Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,this report less the one before
+dartq_other_3Q26,Filed reports: quarterly sales of other products,9848,KRW M,3Q26,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001027,this report less the one before
+fleet_10000,Machines installed since the start,10000,units,2017-07,reported,https://smt.iconnect007.com/index.php/article/105216/koh-young-technology-delivers-10000th-inspection-system/105219/?skin=SMT,"secondary, search extract"
+fleet_13000,Machines installed since the start,13000,units,2018-11,reported,https://iconnect007.com/article/113668/koh-young-technology-celebrates-delivery-of-13000th-inspection-system/113671/smt,"secondary; the last 1,000 took three months"
+fleet_24000,Machines installed since the start,24000,units,2025 Q1,reported,https://epp-europe-news.com/artikel/manufacturer-reaches-sales-milestone,secondary
+px_avg_1718,"Average sales per machine, mid 2017 to late 2018",90,KRW M,2017-07 to 2018-11,inference,https://iconnect007.com/article/113668/koh-young-technology-celebrates-delivery-of-13000th-inspection-system/113671/smt,"SPI and AOI sales of about 270bn / 3,000 machines; includes software and options"
+px_avg_1925,"Average sales per machine, late 2018 to early 2025",114,KRW M,2018-11 to 2025-03,inference,https://epp-europe-news.com/artikel/manufacturer-reaches-sales-milestone,"SPI and AOI sales of about 1,250bn / 11,000 machines"
+gii_aoi_2024,3D AOI world market,997,USD M,2024,reported,https://www.giiresearch.com/report/qyr1857147-3d-automated-optical-inspection-aoi-global-market.html,"secondary, report seller; 9,600 machines at about USD 120,000"
+gii_aoi_2031,3D AOI world market forecast,2259,USD M,2031,consensus,https://www.giiresearch.com/report/qyr1857147-3d-automated-optical-inspection-aoi-global-market.html,"secondary, report seller"
+starlink,"Starlink supply-chain order, deliveries",4Q26 to 2027,period,2026-12-02,reported,https://www.widedaily.com/news/articleView.html?idxno=305466,secondary; amount not published
+ibk_other_2027,"IBK forecast, other products",107.4,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,55.0 in 2026; so IBK sees growth from packaging and robots
+ibk_aoi_2027,"IBK forecast, AOI",163.5,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,168.8 in 2026
+ibk_spi_2027,"IBK forecast, SPI",117.6,KRW bn,FY2027,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,116.6 in 2026
+tp_ibk,"Target price, IBK",42000,KRW,2026-08-20,consensus,https://stock.pstatic.net/stock-research/company/40/20260820_company_422486000.pdf,
+tp_im,"Target price, iM",39000,KRW,2026-08-03,consensus,https://stock.pstatic.net/stock-research/company/61/20260803_company_429847000.pdf,
+mzor_units_2010,Mazor robots sold,9,units,FY2010,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,
+mzor_units_2011,Mazor robots sold,11,units,FY2011,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,
+mzor_units_2016,Mazor robots sold,41,units,FY2016,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,
+mzor_units_2017,Mazor robots sold,75,units,FY2017,reported,https://www.sec.gov/Archives/edgar/data/0001566844/000117891318001361/zk1821501.htm,
+ros_units_2015,"ROSA robots sold, brain and spine",20,units,year to June 2015,reported,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2015/10/FCACT032231_20151016.pdf,
+ros_units_2016,"ROSA robots sold, brain and spine",34,units,year to June 2016,reported,https://uk.marketscreener.com/quote/stock/MEDTECH-14962016/news/MEDTECH-Fiscal-2016-Revenue-Increases-73-to-11-2-Million-22723304/,secondary; search extract
+ros_us_2019,ROSA systems installed in the US,100,units,2019-03,reported,https://www.orthoworld.com/?p=7711,secondary
+seeg_25,Surgeons whose centre does 25 or fewer sEEG cases a year,67.4,%,"survey, 54 replies",reported,https://scholars.duke.edu/publication/1695111,secondary; 93.6% already place electrodes with a robot
+dbs_us,Brain stimulation admissions in the US a year,5547,cases,average 2013 to 2017,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10593574,
+syn_sale,Price paid for Synaptive Medical,15,USD M,2025-06,reported,https://www.torys.com/work/2025/06/eba0decf-e3ea-441b-9903-d1988d3f798a,about; secured debt about USD 104M (canhealth.com)
+vitrox_ttm,"ViTrox sales, last 12 months",1456,MYR M,to 2026-09-30,reported,https://stockanalysis.com/quote/klse/VITROX/financials/,secondary
+pemtron_q_4Q24,Pemtron sales,14224,KRW M,4Q24,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_1Q25,Pemtron sales,11093,KRW M,1Q25,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_2Q25,Pemtron sales,16712,KRW M,2Q25,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_3Q25,Pemtron sales,17863,KRW M,3Q25,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_4Q25,Pemtron sales,24195,KRW M,4Q25,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_1Q26,Pemtron sales,16939,KRW M,1Q26,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_2Q26,Pemtron sales,24004,KRW M,2Q26,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+pemtron_q_3Q26,Pemtron sales,21827,KRW M,3Q26,reported,https://stockanalysis.com/quote/kosdaq/168360/financials/?p=quarterly,secondary
+camt_3Q26,Camtek sales,161.3,USD M,3Q26,reported,https://www.prnewswire.com/il/news-releases/camtek-announces-results-for-the-third-quarter-of-2026-302929209.html,+28%
+camt_2027,"Camtek outlook, sales above",800,USD M,FY2027,guidance,https://www.prnewswire.com/il/news-releases/camtek-announces-results-for-the-third-quarter-of-2026-302929209.html,about +35%
+onto_3Q26,Onto sales,409.7,USD M,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000704532/000119312526453582/onto-ex99_1.htm,+88%
+onto_backlog,"Onto order backlog, more than",1300,USD M,2026-09,reported,https://www.sec.gov/Archives/edgar/data/0000704532/000119312526453582/onto-ex99_1.htm,
+viscom_orders,Viscom orders,90.0,EUR M,9M26,reported,https://quartr.com/events/viscom-ag-v6c-q3-2026_F3kxc8AA,secondary; +42%
+viscom_backlog,Viscom order backlog,49.6,EUR M,2026-09-30,reported,https://quartr.com/events/viscom-ag-v6c-q3-2026_F3kxc8AA,secondary
+officer_sale,Shares sold in the market by one officer,2500,shares,2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000804,
+plant_area,Floor area of the second Yeoju plant,12800,square metres,2027-08,guidance,https://m.etnews.com/20260806000401,secondary; same as the first plant
+own_group_jpm,"JP Morgan group holding, filed report",6.35,%,2026-12-21,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000249,"4,328,608 shares; the filer is a broker, so part may be hedges (inference)"
+own_group_allianz,"Allianz group holding, filed report",5.0,%,2026-10-26,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000069,"3,412,064 shares"
+own_group_samsung,"Samsung Asset Management holding, filed report",3.9,%,2026-09-10,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260929000545,"2,658,233 shares; 6.75% on 2026-03-03"
+own_bg_2024,Baillie Gifford holding,7.23,%,2024-11-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250206000563,
+own_bg_2025,Baillie Gifford holding,1.84,%,2025-01-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250206000563,"4,917,994 shares on 2025-01-17; 3,656,274 sold, all dated 2025-01-22, two days after the jump on US clearance"
+block_2018_shares,Own shares sold in a block,505200,shares,2018-01-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180123000258,"before the five for one split; 2,526,000 today"
+block_2018_price,Price of the 2018 block,84100,KRW,2018-01-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180123000258,"16,820 after the split; equal to the close on the day of the decision"
+block_2018_value,Value of the 2018 block,42.487,KRW bn,2018-01-22,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20180123000258,

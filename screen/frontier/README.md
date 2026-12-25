@@ -104,4 +104,4 @@ No listed company makes only brain links.
 | [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Model built, in review |
 | [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Model built, in review |
 | [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Modelled, not independently reviewed, then left off the dashboard: good company, but at the top of its cycle and with no robot sales. Watch on price at €23.55, my range is €15 to €20 |
-| [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Being researched |
+| [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Researched, then left off: AI servers made 71% of the growth, the last two booms ended in falls of about a quarter, and the surgery robot is under 4% of sales. Look again if robot shipments pass about 30 a year |
