@@ -1,0 +1,778 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,2.06,USD,2026-12-24,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_prev,Share price close,1.95,USD,2026-12-23,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_52w_high,52-week high (intraday 18 Jun 2026),8.49,USD,2026-06-18,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_52w_low,52-week low,1.64,USD,to 2026-12-24,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+px_all_low,Lowest price since Dec 2021 (intraday),0.5181,USD,2023-10-11,reported,https://stockanalysis.com/stocks/hyln/history/,secondary; day after truck review was announced
+px_y21,Year-end close 2021,6.20,USD,2021-12-31,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_y22,Year-end close 2022,2.34,USD,2022-12-30,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_y23,Year-end close 2023,0.8137,USD,2023-12-29,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_y24,Year-end close 2024,2.61,USD,2024-12-31,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_y25,Year-end close 2025,1.84,USD,2025-12-31,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_vfg_day,One-day move after VFG letter and Q1 results,33.96,%,2026-05-13,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_short1,One-day move on short report,-17.23,%,2026-06-23,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_short2,Next-day move,-19.34,%,2026-06-24,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+px_q3,One-day move after Q3 results,-7.02,%,2026-11-11,reported,https://stockanalysis.com/stocks/hyln/history/,secondary
+shares_nov,Shares outstanding,178923821,shares,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,cover page
+shares_q3,Shares outstanding,178883166,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+mcap_24,Market value at 2.06,368.6,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,178.92M shares x price
+mcap_23,Market value at 1.95,348.9,USD million,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,178.92M shares x price
+ev_24,Enterprise value before leases,247.2,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,368.6 less 121.4 cash and investments
+ev_ltm_sales,Enterprise value to LTM sales,15.5,x,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,247.2 / 15.94; sales are research contracts
+ev_27,Enterprise value to 2027 consensus sales,6.7,x,2026-12-24,inference,https://stockanalysis.com/stocks/hyln/forecast/,247.2 / 36.7; 3 analysts or fewer
+cash_per_share,Cash and investments per share,0.68,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,121.4 / 178.88
+pct_cash,Cash and investments as share of market value,33,%,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+fd_shares,Shares plus unvested stock units plus options,187.93,million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,178.88 + 8.88 + 0.17; before any share sale
+short_int,Shares sold short,15770000,shares,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+short_prior,Shares sold short a month earlier,14860000,shares,Nov 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+short_pct_out,Short interest of shares outstanding,8.82,%,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+short_pct_float,Short interest of float,12.63,%,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+short_days,Days to cover,7.53,days,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+own_ins,Held by insiders,21.78,%,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+own_inst,Held by institutions,31.90,%,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+float,Float,124910000,shares,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+beta,Beta,3.80,x,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+adv20,20-day average volume,1540000,shares,Dec 2026,reported,https://stockanalysis.com/stocks/hyln/statistics/,secondary
+cash_eq,Cash and equivalents,16.706,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+inv_st,Short-term investments,37.9,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+inv_lt,Long-term investments,66.7,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,stockanalysis net cash leaves this out
+cash_tot_q323,Cash and investments,291.4,USD million,2023-12-31,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,12.9 + 278.5
+cash_tot_24,Cash and investments,219.7,USD million,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,
+cash_q125,Cash and investments,198.8,USD million,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000087/exhibit991033125.htm,
+cash_q225,Cash and investments,185.3,USD million,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000131/exhibit991063025.htm,
+cash_q325,Cash and investments,164.7,USD million,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051324/exhibit991093025.htm,
+cash_q425,Cash and investments,152.4,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+cash_q126,Cash and investments,139.3,USD million,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,
+cash_q226,Cash and investments,132.4,USD million,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+cash_q326,Cash and investments,121.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+burn_ltm,"Operating cash use plus capex, last 12 months",46.25,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,42.14 + 4.11
+runway,Years of cash at LTM burn,2.6,years,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,121.4 / 46.25; before any factory spending
+cum_ocf,Operating cash used FY2021 to Q3 2026,447.91,USD million,FY2021 to 9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,80.5+116.88+116.96+56.74+46.55+30.28
+spend_q424,Company-stated cash used,17.8,USD million,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,
+spend_q125,Company-stated cash used,20.9,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000087/exhibit991033125.htm,
+spend_q225,Company-stated cash used,13.5,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000131/exhibit991063025.htm,
+spend_q325,Company-stated cash used,20.6,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051324/exhibit991093025.htm,
+spend_q425,Company-stated cash used,12.4,USD million,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+spend_q126,Company-stated cash used,13.0,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,
+spend_q226,Company-stated cash used,6.9,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+spend_q326,Company-stated cash used,11.0,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+ar_q3,Receivables,6.618,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,"about 6.5 from one customer, the Navy"
+seg_pers,Personnel cost,20.0,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+seg_dev26,Product development cost,2.9,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+seg_dev25,Product development cost,13.2,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+seg_da,Depreciation and amortisation,6.0,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+gm_ltm,Gross margin,7.5,%,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,"1.20 / 15.94; a contract fee, not a product margin"
+custA,Largest customer share of sales,100,%,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,Office of Naval Research
+commercial_sales,Commercial KARNO sales ever recognised,0,USD,to 2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,all sales are research services
+backlog_onr,Navy funding left to earn,45.5,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+onr_total,Total Navy research awards,67.1,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+nol_fed,Federal tax losses,447.4,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,full allowance; Section 382 risk
+nol_state,State tax losses,12.5,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+rd_credit,Research tax credits,4.7,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+nol_value,"Tax losses at 21 percent, undiscounted",93.95,USD million,2025-12-31,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,447.4 x 21%; worth nothing without profits
+lease_debt,Lease liabilities,8.65,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,only debt-like item
+lease_hq_rent,"HQ lease extension base rent, 63 months to Jul 2032",9.8,USD million,2026 to 2032,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+emp_22,Staff,250,people,2022-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/hyln-20221231.htm,about
+emp_cut,Jobs cut in truck shutdown,175,people,Nov 2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,67% of staff
+emp_23,"Staff, excluding wind-down staff",85,people,2023-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,about
+emp_24,Staff,93,people,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm,about
+emp_25,Staff,113,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,about; all in the US
+opex_per_head,LTM R&D and SG&A per employee,0.52,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,58.26 / 113
+opt_n,Options outstanding,168788,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+opt_k,Average option strike,0.20,USD,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/hyln-20260630.htm,one narrow old plan; strikes not split further
+rsu_n,Unvested stock units,8878685,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+rsu_n_q2,Unvested stock units,9837512,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/hyln-20260630.htm,
+rsu_grant_26,Stock units granted,4100000,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,2.3M need share-price thresholds
+rsu_psu26,Of which price-linked,2300000,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+rsu_psu26_fv,Value of each 2026 price-linked unit,1.57,USD,2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,105% volatility used
+rsu_forf,Stock units forfeited,1400000,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+psu25_n,Price-linked units granted,2700000,shares,2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/R52.htm,
+psu25_fv,Value of each 2025 price-linked unit,1.46,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/R52.htm,90% volatility
+psu25_lo,"Lowest price threshold, 2025 awards",4.00,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+psu25_hi,"Highest price threshold, 2025 awards",6.00,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+psu24_n,Price-linked units granted,2700000,shares,2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/R52.htm,valued at 0.83 each
+unrec_24plan,"Unrecognised stock pay, 2024 plan",6.7,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/R52.htm,
+unrec_20plan,"Unrecognised stock pay, 2020 plan",1.9,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/R52.htm,
+pool,Shares reserved for future awards,19433439,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/hyln-20260630.htm,
+pool_add,"Shares added to the plan, approved by holders",8000000,shares,2026-05-19,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+vote_pool_for,Votes for the plan increase,72466721,votes,2026-05-19,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026036465/hyln-20260519.htm,
+vote_pool_against,Votes against,8607662,votes,2026-05-19,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026036465/hyln-20260519.htm,
+vote_pay_for,Votes for executive pay,76638179,votes,2026-05-19,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026036465/hyln-20260519.htm,
+vote_pay_against,Votes against executive pay,4601903,votes,2026-05-19,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026036465/hyln-20260519.htm,
+warrants,Warrants outstanding,0,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,none disclosed; public ones redeemed around Jan 2021
+atm_size,At-the-market share sale programme,100,USD million,2026-08-11,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,
+atm_used,Shares sold under it,0,shares,to Q3 2026 call,reported,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,management statement; secondary
+atm_fee,"Commission, maximum",3,%,2026-08-11,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,
+atm_ref_px,Reference price in the prospectus,3.93,USD,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,
+atm_sh_ref,Shares at the reference price,25.4,million,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,
+atm_sh_now,Shares if all sold at 2.06,48.5,million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,100 / 2.06
+atm_dil,Rise in share count if all sold at 2.06,27,%,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000121390026087832/ea0301490-424b5_hyliion.htm,48.5 / 178.9
+bb_auth,Buyback authorised,20,USD million,2023-12-20,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,
+bb_sh,Shares bought back,10610070,shares,H1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm,
+bb_cost,Cost of buyback,14.0,USD million,2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm,
+bb_px,Average price paid,1.32,USD,2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm,
+bb_23_sh,Shares bought back,37062,shares,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,at 0.85
+bb_left,Buyback left,6.1,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,paused
+spac_net,Net cash from the 2020 merger,520,USD million,2020-10-01,reported,https://investors.hyliion.com/news/news-details/2020/Hyliion-Reports-Third-Quarter-2020-Financial-Results/,about; read through a search summary
+fin_cf_20,Cash from financing,644.5,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001759631.json,"merger, private placement and warrants"
+fin_cf_21,Cash from financing,15.9,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001759631.json,mostly warrant exercises; no share sale since
+loan_prop,"Equipment loan planned for 2026, high end",15,USD million,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,dropped in Nov 2026
+g26_rev_feb,2026 revenue guidance,10,USD million,2026-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+g26_rev_aug,2026 revenue guidance,15,USD million,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+g26_rev_nov,2026 revenue guidance,18,USD million,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+g26_q4,Implied Q4 2026 revenue,3,USD million,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,down from 7.45 in Q3
+g26_cash_feb,Year-end 2026 cash guidance,100,USD million,2026-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+g26_cash_lo,"Year-end 2026 cash guidance, low",115,USD million,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+g26_cash_hi,"Year-end 2026 cash guidance, high",120,USD million,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,
+g26_use_lo,"2026 net cash use, low",30,USD million,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+g26_use_hi,"2026 net cash use, high",35,USD million,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+g26_awd_lo,"2026 military awards target, low",40,USD million,2026-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+g26_awd_hi,"2026 military awards target, high",50,USD million,2026-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+g26_awd_pend,Awards still expected before year end,8,USD million,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,about 1 Navy and 7 other branch; none announced by 25 Dec
+g25_rev_lo,"2025 revenue guidance, low",10,USD million,2025-02-25,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,
+g25_rev_hi,"2025 revenue guidance, high",15,USD million,2025-02-25,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,
+g25_rev_aug_lo,"2025 revenue guidance, low",5,USD million,2025-08-12,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000131/exhibit991063025.htm,
+g25_rev_aug_hi,"2025 revenue guidance, high",10,USD million,2025-08-12,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000131/exhibit991063025.htm,
+g25_rev_nov,2025 revenue guidance,4,USD million,2025-11-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051324/exhibit991093025.htm,
+g25_rev_act,"2025 revenue, actual",3.48,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,65% below the first low end
+g_units_mid25,Early units promised by mid-2025,10,units,2025-02-25,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,
+g_units_act25,Units delivered in 2025,2,units,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,
+units_deliv,Units delivered to the Navy so far,3,units,2026-11-10,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,"two in 2025, one in Q3 2026"
+units_total,"Early units planned, about",10,units,2026-11-10,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,rest due by Feb 2027
+g_capex_mw,Printer and plant spend per MW a year,1.5,USD million per MW,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,once fully implemented; to be validated
+g_rev_mw_lo,"Annual sales per MW of capacity, low",2.5,USD million per MW,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+g_rev_mw_hi,"Annual sales per MW of capacity, high",3.0,USD million per MW,2026-08-11,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+loi_cores,Cores in letters of intent,750,cores,2026-05-12,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,non-binding
+loi_value,"Value of letters at current pricing, more than",400,USD million,2026-05-12,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,non-binding; company figure
+loi_feb25,"Cores in letters, more than",100,cores,2025-02-25,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,non-binding
+loi_q325,"Cores in letters, about",500,cores,2025-11-11,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051324/exhibit991093025.htm,non-binding
+loi_mw,Power in letters,150,MW,2026-05-12,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,750 x 200 kW
+loi_px_core,Price per core implied by letters,533333,USD per core,2026-05-12,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,400M / 750; a floor
+loi_px_kw,Price per kW implied by letters,2667,USD per kW,2026-05-12,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,
+loi_vfg,"VFG Holdings letter, cores up to",250,cores,2026-05-12,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,"non-binding, five years"
+loi_vfg_mw,"VFG Holdings letter, MW up to",50,MW,2026-05-12,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,non-binding
+loi_vfg_sh,VFG share of all letters,33,%,2026-05-12,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034113/exhibit991033126.htm,250 / 750
+loi_dc25,"Data centre developer letter, MW up to",70,MW,2025-02-25,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,non-binding; unnamed
+loi_mesa,"Mesa Natural Gas letter, units up to",12,units,May 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000087/exhibit991033125.htm,non-binding
+loi_alk,Al Khorayef letter,12,units,Feb 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000050/exhibit991123124.htm,non-binding
+loi_mmr,MMR Group letter,3,units,Jun 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000131/exhibit991063025.htm,non-binding
+loi_ana,"ANA letter, units up to",6,units,Oct 2024,reported,https://investors.hyliion.com/news/news-details/2024/Hyliion-Signs-Letter-of-Intent-with-ANA-to-Deploy-KARNO-Generators-in-the-Mobile-Power-Generation-Market/default.aspx,non-binding
+loi_flex,"Flexnode letter, units up to",10,units,Aug 2024,reported,https://investors.hyliion.com/news/news-details/2024/Hyliion-Signs-Letter-of-Intent-with-Flexnode-to-Deploy-Up-to-10-KARNO-Generators-to-Power-High-Performance-Flexible-Micro-Data-Centers/default.aspx,non-binding
+loi_h2e,"H2 Energy and Victory letter, units up to",10,units,Apr 2024,reported,https://investors.hyliion.com/news/news-details/2024/Hyliion-and-Victory-Execute-Letter-of-Intent-to-Deploy-up-to-10-KARNO-Generators-to-H2-Energy-Group/default.aspx,non-binding
+yrs_15mw,Years to deliver all letters at 15 MW a year,10,years,2026-11-10,inference,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,150 / 15
+px_unit,Price per 200 kW core,500000,USD,2026-01-14,guidance,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,management; secondary transcript
+px_kw,Price per kW,2500,USD per kW,2026-01-14,inference,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,500000 / 200
+px_engine_lo,"Rival engine price per 200 kW, management view, low",250000,USD,2026-01-14,guidance,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,
+px_engine_hi,"Rival engine price per 200 kW, management view, high",300000,USD,2026-01-14,guidance,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,
+px_fc_lo,"Fuel cell price per 200 kW, management view, low",600000,USD,2026-01-14,guidance,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,
+px_fc_hi,"Fuel cell price per 200 kW, management view, high",700000,USD,2026-01-14,guidance,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,
+ask_100,Yearly output one prospect asked for,100,MW a year,2026-08-12,guidance,https://stockanalysis.com/stocks/hyln/transcripts/668133-q2-2026/,management remark; no order
+ask_400,Yearly output another prospect asked for,400,MW a year,2026-08-12,guidance,https://stockanalysis.com/stocks/hyln/transcripts/668133-q2-2026/,management remark; no order
+printers,"Metal printers in use, about",30,printers,2026-08-11,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,
+cap_lo,"Output possible today, low",5,MW a year,2026,guidance,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,management; secondary
+cap_hi,"Output possible today, high",10,MW a year,2026,guidance,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,
+cap_speed,"Output with speed gains, up to",15,MW a year,2026,guidance,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,
+cap_site,"Output of a fully built Austin site, up to",250,MW a year,2026,guidance,https://stockanalysis.com/stocks/hyln/transcripts/731469-q3-2026/,
+cap_site_capex,Spend to fill the Austin site,375,USD million,2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,250 x 1.5
+cap_site_rev_lo,"Sales of a full Austin site, low",625,USD million,2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,250 x 2.5
+cap_site_rev_hi,"Sales of a full Austin site, high",750,USD million,2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055735/exhibit991063026.htm,250 x 3.0
+pw_core,Design power per core,200,kW,2026,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072808/exhibit991093026.htm,due by end of 2026
+pw_shown,"Power shown, gross, on a test bench",175,kW,2026-02-24,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011277/exhibit991123125.htm,company test
+pw_q325,Power shown,150,kW,2025-11-11,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051324/exhibit991093025.htm,more than; company test
+pw_alpha,Alpha version power,125,kW,Dec 2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,
+eff_10k,"First efficiency expected, about",45,%,2026-02-25,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,"expectation, not a measurement"
+eff_claim,"Efficiency claimed, up to",50,%,2023 to 2026,guidance,https://stockanalysis.com/stocks/hyln/transcripts/77155-investor-day-2023/,no test result published
+eff_inv23,Heat efficiency goal at investor day,60,%,2023,guidance,https://stockanalysis.com/stocks/hyln/transcripts/77155-investor-day-2023/,near
+life_h,Hours before overhaul claimed,20000,hours,Dec 2023,guidance,https://stockanalysis.com/stocks/hyln/transcripts/365737-fireside-chat/,no run hours published
+nox,"Nitrogen oxides, natural gas, below",2.5,ppm,Oct 2025,reported,https://www.hyliion.com/news/hyliion-achieves-successful-emission-testing-of-the-karno-power-module/,company's own test
+noise,Noise at six feet,67,decibels,2024-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/hyln-20241231.htm,
+ul_kw,"Power covered by first UL listing, up to",150,kW,2026-02-25,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+itc,Tax credit for buyers,30,%,2026 to 2036,guidance,https://www.businesswire.com/news/home/20250723976611/en/Hyliions-KARNO-Power-Module-Qualifies-for-a-30-Tax-Credit-Under-One-Big-Beautiful-Bill-Act,company claim; read through a search summary
+con_helmur,Navy contract for two multi-megawatt systems,41699946,USD,2026-07-20,reported,https://www.usaspending.gov/award/CONT_AWD_N0001426C1309_9700_-NONE-_-NONE-,fully funded; to 2029-07-20
+con_helmur_sys,Systems in it,2,systems,2026-07-21,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026049453/hyln-20260721.htm,2+ MW and 3+ MW
+con_helmur_offers,Offers received,1,offers,2026-07-20,reported,https://www.usaspending.gov/award/CONT_AWD_N0001426C1309_9700_-NONE-_-NONE-,full and open competition
+con_helm_ob,"Older Navy contract, funded",17945215,USD,2026-09-11,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,to 2027-02-05
+con_helm_ex,"Older Navy contract, exercised",19028620,USD,2026-09-11,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_helm_max,"Older Navy contract, with all options",21551644,USD,2026-09-11,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_helm_t1,First funding,13913886,USD,2024-09-04,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_helm_t2,Added funding,1086500,USD,2025-03-14,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_helm_t3,"Added funding, two 3-shaft units",640247,USD,2026-01-29,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_helm_t4,Added funding,2304582,USD,2026-09-11,reported,https://www.usaspending.gov/award/CONT_AWD_N0001424C1305_9700_-NONE-_-NONE-,
+con_sbir2,Small-business phase II,1486872,USD,2026-05-29,reported,https://www.usaspending.gov/award/CONT_AWD_N6833525C0397_9700_-NONE-_-NONE-,to 2027-07-30
+con_sbir1,Small-business phase I,239703,USD,2024,reported,https://www.usaspending.gov/award/CONT_AWD_N6833524C0449_9700_-NONE-_-NONE-,
+con_doe,Energy department grant,6000000,USD,2025-01-15,reported,https://www.highergov.com/grant/DEFE0032681/,to 2028-09-30; zero paid out
+con_doe_share,Company share of grant project,2400000,USD,2025-01-15,reported,https://www.highergov.com/grant/DEFE0032681/,secondary
+ge_cash,Cash paid to GE for KARNO,15,USD million,2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390022050923/ea164875-8k_hyliionhold.htm,
+ge_shares,Shares given to GE,5500000,shares,2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390022050923/ea164875-8k_hyliionhold.htm,
+ge_total,"Total paid to GE, about",37,USD million,2022,inference,https://www.sec.gov/Archives/edgar/data/1759631/000121390022050923/ea164875-8k_hyliionhold.htm,15 + about 22 of shares
+ge_rd,Bought research written off at once,28.8,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/hyln-20221231.htm,
+pat_us,US patents issued,73,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+pat_us_p,US patents pending,16,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+pat_f,Foreign patents issued,32,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+pat_f_p,Foreign patents pending,21,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+pat_k,Patents tied to KARNO,90,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/hyln-20251231.htm,
+truck_cost,Truck shutdown cost,20.4,USD million,2023 to 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,
+truck_cost_q4,Of which booked,11.5,USD million,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,
+truck_orders,Truck orders with deposits,210,trucks,2022-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/hyln-20221231.htm,11 fleets; none earned lasting sales
+truck_rev,Truck-era revenue,2.98,USD million,FY2021 to FY2023,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,0.20 + 2.11 + 0.67
+truck_built,Production trucks written off as unsold,30,trucks,2023-12-31,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,
+truck_rd,Research spend in the truck years,250.87,USD million,FY2021 to FY2023,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/hyln-20231231.htm,58.26+110.37+82.24; includes GE deal write-off
+own_ceo,Chief executive holding,34079715,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,19.1%; before the June gift
+own_ceo_after,Chief executive direct holding after trust gift,32812262,shares,2026-06-26,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026046264/xslF345X06/wk-form4_1782852553.xml,
+own_gift,Shares given to a family trust,2500000,shares,2026-06-26,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026046264/xslF345X06/wk-form4_1782852553.xml,"gift, no payment"
+own_dando,All directors and officers,38215000,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,21.4%
+own_cfo,Finance chief holding,605841,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+own_cto,Technology chief holding,272146,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+own_blk,BlackRock holding,10119991,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1759631/000201238326002595/xslSCHEDULE_13G_X02/primary_doc.xml,5.7%
+own_colle,Colle Capital holding,9548288,shares,2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,5.4%; from an old filing
+own_ssga,State Street holding,2917269,shares,2026-09-30,reported,https://www.defenseworld.net/2026/12/13/hyliion-holdings-corp-hyln-shares-sold-by-state-street-corp.html,cut 49% in Q3; secondary; via FMP news summary
+pay_ceo,Chief executive pay,2.99,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+pay_cfo,Finance chief pay,1.17,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+pay_cto,Technology chief pay,2.32,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,includes retention awards
+bonus_co,Company bonus goals paid,0,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,"deliveries, performance and cost goals all missed"
+bonus_ind,"Individual part paid, of target",25,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026024125/hyln-20260407.htm,
+con_dir,Director consulting fee,25000,USD a month,from Aug 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/hyln-20260930.htm,
+ins_buy_1,Director open-market purchase,50000,shares,2026-08-27,reported,https://site.financialmodelingprep.com/,at 3.40; from Form 4 data
+ins_buy_2,Director open-market purchase,30000,shares,2026-11-19,reported,https://site.financialmodelingprep.com/,at 2.06
+ins_buy_3,Director open-market purchase,10000,shares,2026-11-20,reported,https://site.financialmodelingprep.com/,at 1.86
+ins_buy_usd,"Open-market purchases, last 12 months",250400,USD,to 2026-12-24,inference,https://site.financialmodelingprep.com/,170000 + 61800 + 18600
+ins_sell_open,Free-choice open-market sales,0,shares,to 2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026076312/xslF345X06/wk-form4_1796083012.xml,"sales are company-ordered, for tax, code J; one form opened"
+smelters,Smelters in minerals report,337,smelters,2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000121390026062857/ea0292569-sd_hyliion.htm,48 possibly from covered countries
+con26_rev_sa,2026 revenue consensus,18.17,USD million,FY2026,consensus,https://stockanalysis.com/stocks/hyln/forecast/,3 analysts: weak
+con27_rev_sa,2027 revenue consensus,36.70,USD million,FY2027,consensus,https://stockanalysis.com/stocks/hyln/forecast/,3 analysts or fewer: weak
+con26_eps_sa,2026 EPS consensus,-0.38,USD,FY2026,consensus,https://stockanalysis.com/stocks/hyln/forecast/,weak; 9M actual is already about -0.21
+con27_eps_sa,2027 EPS consensus,-0.27,USD,FY2027,consensus,https://stockanalysis.com/stocks/hyln/forecast/,weak
+con26_fcf_sa,2026 free cash flow consensus,-39.6,USD million,FY2026,consensus,https://stockanalysis.com/stocks/hyln/forecast/,weak
+tgt_sa,Average price target,7.75,USD,Dec 2026,consensus,https://stockanalysis.com/stocks/hyln/forecast/,4 analysts
+tgt_need,Needham target,9,USD,2026-11-13,consensus,https://stockanalysis.com/stocks/hyln/forecast/,Buy
+tgt_craig,Craig-Hallum target,7,USD,2026-09-29,consensus,https://stockanalysis.com/stocks/hyln/forecast/,"Buy, new cover"
+tgt_north,Northland target,10,USD,2026-09-16,consensus,https://stockanalysis.com/stocks/hyln/forecast/,Outperform
+tgt_fmp,"Average price target, FMP",8.5,USD,Dec 2026,consensus,https://site.financialmodelingprep.com/,"high 10, low 7"
+fmp2026_rev,"2026 revenue estimate, FMP average",17.125,USD million,FY2026,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2026_rev_lo,"2026 revenue estimate, low",11.8,USD million,FY2026,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2026_rev_hi,"2026 revenue estimate, high",27.27,USD million,FY2026,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2026_ni,2026 net income estimate,-66.1,USD million,FY2026,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2026_eps,2026 EPS estimate,-0.28,USD,FY2026,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2027_rev,"2027 revenue estimate, FMP average",32.425,USD million,FY2027,consensus,https://site.financialmodelingprep.com/,"3 analysts for sales, 1 for EPS: weak"
+fmp2027_rev_lo,"2027 revenue estimate, low",22.34,USD million,FY2027,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2027_rev_hi,"2027 revenue estimate, high",51.64,USD million,FY2027,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2027_ni,2027 net income estimate,-64.8,USD million,FY2027,consensus,https://site.financialmodelingprep.com/,"3 analysts for sales, 1 for EPS: weak"
+fmp2027_eps,2027 EPS estimate,-0.29,USD,FY2027,consensus,https://site.financialmodelingprep.com/,"3 analysts for sales, 1 for EPS: weak"
+fmp2028_rev,"2028 revenue estimate, FMP average",83.6,USD million,FY2028,consensus,https://site.financialmodelingprep.com/,"4 analysts for sales, 3 for EPS; EPS weak"
+fmp2028_rev_lo,"2028 revenue estimate, low",39.77,USD million,FY2028,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2028_rev_hi,"2028 revenue estimate, high",170.45,USD million,FY2028,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2028_ni,2028 net income estimate,-20.0,USD million,FY2028,consensus,https://site.financialmodelingprep.com/,"4 analysts for sales, 3 for EPS; EPS weak"
+fmp2028_eps,2028 EPS estimate,-0.209,USD,FY2028,consensus,https://site.financialmodelingprep.com/,"4 analysts for sales, 3 for EPS; EPS weak"
+fmp2029_rev,"2029 revenue estimate, FMP average",365.5,USD million,FY2029,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2029_rev_lo,"2029 revenue estimate, low",251.84,USD million,FY2029,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2029_rev_hi,"2029 revenue estimate, high",582.07,USD million,FY2029,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2029_ni,2029 net income estimate,54.51,USD million,FY2029,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2029_eps,2029 EPS estimate,0.311,USD,FY2029,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2030_rev,"2030 revenue estimate, FMP average",374.0,USD million,FY2030,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2030_rev_lo,"2030 revenue estimate, low",257.7,USD million,FY2030,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2030_rev_hi,"2030 revenue estimate, high",595.6,USD million,FY2030,consensus,https://site.financialmodelingprep.com/,band looks formula-made
+fmp2030_ni,2030 net income estimate,42.1,USD million,FY2030,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+fmp2030_eps,2030 EPS estimate,0.24,USD,FY2030,consensus,https://site.financialmodelingprep.com/,"2 analysts for sales, 1 for EPS: weak"
+mkt_env_gw,On-site power for new US industry to 2030,25.5,GW,2026-10-05,reported,https://www.power-eng.com/onsite-power/data-centers-btm-enverus-forecast/,Enverus; secondary
+mkt_env_dc,Of which data centres,22.5,GW,2026-10-05,reported,https://www.power-eng.com/onsite-power/data-centers-btm-enverus-forecast/,Enverus; secondary
+mkt_env_gas,New gas plant needed for it,29.6,GW,2026-10-05,reported,https://www.power-eng.com/onsite-power/data-centers-btm-enverus-forecast/,Enverus; secondary
+mkt_env_small,"Share from engines, small turbines and fuel cells",61,%,2026-10-05,reported,https://www.power-eng.com/onsite-power/data-centers-btm-enverus-forecast/,Enverus; secondary
+mkt_env_small_gw,That share in GW,18.1,GW,2026-10-05,inference,https://www.power-eng.com/onsite-power/data-centers-btm-enverus-forecast/,29.6 x 61%
+mkt_usd,"Its equipment value at 1,450 USD per kW",26.2,USD billion,to 2030,inference,https://www.fool.com/earnings/call-transcripts/2026/08/07/propetro-pump-q2-2026-earnings-call-transcript,18.1 GW x 1450; about 5 a year
+mkt_lek_share,"Share of new data centre power made on site, 2026 to 2031",35,%,Dec 2026,reported,https://www.lek.com/insights/energy-environment/powering-data-center-constraints-reshape-data-center-power-strategy,L.E.K.; secondary
+mkt_lek_gw,"US data centre capacity today, about",50,GW,Dec 2026,reported,https://www.lek.com/insights/energy-environment/powering-data-center-constraints-reshape-data-center-power-strategy,secondary
+mkt_semi_gw,"Yearly on-site equipment market by 2029, more than",50,GW,2026,reported,https://newsletter.semianalysis.com/p/us-grid-constraints-towards-40gw,SemiAnalysis; far above Enverus; secondary
+mkt_perm,Permian power demand in 2038,26,GW,2024-09-30,reported,https://jpt.spe.org/texas-orders-major-power-upgrades-to-keep-the-permian-pumping,"ERCOT; whole basin, not on-site only"
+mkt_musv_n,Navy medium drone ships planned to FY2031,47,ships,2026-08-21,reported,https://www.executivebiz.com/?p=474929,secondary
+mkt_musv_usd,Cost of that plan,3.1,USD billion,to FY2031,reported,https://www.executivebiz.com/?p=474929,secondary
+mkt_musv_27,"FY2027 request, three ships",171,USD million,FY2027,reported,https://www.executivebiz.com/?p=474929,secondary
+mkt_musv_karno,KARNO sales if every ship took 800 kW,94,USD million,to FY2031,inference,https://www.executivebiz.com/?p=474929,47 x 4 cores x 0.5M
+cost_modo,"On-site engine power, all-in",125,USD per MWh,2026-09-10,reported,https://modoenergy.com/research/en/us-data-center-onsite-gas-speed-to-power,illustrative; secondary
+cost_grid,Grid power beside it,66,USD per MWh,2026-09-10,reported,https://modoenergy.com/research/en/us-data-center-onsite-gas-speed-to-power,secondary
+eia_ind_26,US industrial power price,90.4,USD per MWh,2026,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,forecast for full year
+eia_com_26,US commercial power price,139.8,USD per MWh,2026,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,
+eia_ind_27,US industrial power price,91.6,USD per MWh,2027,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,forecast
+eia_com_27,US commercial power price,142.3,USD per MWh,2027,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,forecast
+eia_hh_26,Henry Hub gas,3.42,USD per MMBtu,2026,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,
+eia_hh_27,Henry Hub gas,2.91,USD per MMBtu,2027,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,forecast
+eia_gas_ind_26,Industrial gas price,4.91,USD per thousand cubic feet,2026,reported,https://www.eia.gov/outlooks/steo/archives/dec26.pdf,
+pump_mw_lo,"Installed engine plant cost, low",1400,USD per kW,2026-08,reported,https://www.fool.com/earnings/call-transcripts/2026/08/07/propetro-pump-q2-2026-earnings-call-transcript,ProPetro guidance; includes site works; secondary
+pump_mw_hi,"Installed engine plant cost, high",1500,USD per kW,2026-08,reported,https://www.fool.com/earnings/call-transcripts/2026/08/07/propetro-pump-q2-2026-earnings-call-transcript,ProPetro
+eff_g3520,"Caterpillar G3520K efficiency, up to",46.0,%,Dec 2026,reported,https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/126540.html,2.5 MW engine
+lcoe_karno,KARNO power cost before site works and upkeep,81,USD per MWh,2026,inference,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,"2500 per kW, 45%, gas 4.73, 10% over 15 years, 8000 hours"
+lcoe_karno_itc,Same with a 30% tax credit,69,USD per MWh,2026,inference,https://stockanalysis.com/stocks/hyln/transcripts/538429-28th-annual-needham-growth-conference-virtual/,
+lcoe_eng,Large engine power cost before upkeep,63,USD per MWh,2026,inference,https://www.fool.com/earnings/call-transcripts/2026/08/07/propetro-pump-q2-2026-earnings-call-transcript,"1450 per kW with site works, 46%"
+ms_eff_meas,Mainspring measured efficiency at a shop,41.5,%,Nov 2020 to Aug 2021,reported,https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf,"230 kW, net AC; state report, maker's data"
+ms_eff,Mainspring efficiency on its product page,46,%,Dec 2026,reported,https://www.mainspringenergy.com/product,"maker's claim, net AC, lower heating value"
+ms_nox,"Mainspring nitrogen oxides, below",1.5,ppm,Dec 2026,reported,https://www.mainspringenergy.com/product,maker's claim
+ms_unit,Mainspring unit size,250,kW,Dec 2026,reported,https://www.mainspringenergy.com/product,
+ms_maint,"Mainspring upkeep target, below",0.007,USD per kWh,2024,reported,https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf,target
+ms_px,"Mainspring price target, below",2500,USD per kW,2024,reported,https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf,target
+ms_aep_max,"AEP order for Mainspring, up to",1600,MW,2026-10-13,reported,https://www.utilitydive.com/news/aep-mainspring-linear-generators-bloom-fuel-cell-google-wyoming/833104/,through 2034; secondary
+ms_aep_1,First firm part,190,MW,2026-10-13,reported,https://www.utilitydive.com/news/aep-mainspring-linear-generators-bloom-fuel-cell-google-wyoming/833104/,deliveries from 2027
+ms_aep_usd,"Possible value, up to",4.0,USD billion,2026-10-13,reported,https://www.utilitydive.com/news/aep-mainspring-linear-generators-bloom-fuel-cell-google-wyoming/833104/,secondary; press also ties 4.0 to a Bloom plant
+ms_aep_kw,Price per kW implied,2500,USD per kW,2026-10-13,inference,https://www.utilitydive.com/news/aep-mainspring-linear-generators-bloom-fuel-cell-google-wyoming/833104/,4.0B / 1.6 GW; upper limit both ways
+ms_g,Mainspring Series G raise,242,USD million,2026,reported,https://www.utilitydive.com/news/aep-mainspring-linear-generators-bloom-fuel-cell-google-wyoming/833104/,secondary
+ms_raised,Mainspring money raised in all,1040,USD million,2026-07-15,reported,https://forgeglobal.com/mainspring_ipo/,secondary
+ms_val,Mainspring value after the round,1070,USD million,2026-07-15,reported,https://forgeglobal.com/mainspring_ipo/,secondary
+ms_val22,Mainspring value,1040,USD million,2022-09-21,reported,https://forgeglobal.com/mainspring_ipo/,flat for four years
+ms_plant,Mainspring Pittsburgh plant cost,175,USD million,Jul 2026,reported,https://www.latitudemedia.com/news/one-year-inside-mainsprings-data-center-pipeline/,"for up to 1,000 units a year; secondary"
+ms_plant_mw,Its output,250,MW a year,Jul 2026,inference,https://www.latitudemedia.com/news/one-year-inside-mainsprings-data-center-pipeline/,1000 x 250 kW
+ms_plant_permw,Its cost per MW a year,0.7,USD million per MW,Jul 2026,inference,https://www.latitudemedia.com/news/one-year-inside-mainsprings-data-center-pipeline/,175 / 250; KARNO target is 1.5
+be_q3_rev,Bloom revenue,1235.8,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,up 138%
+be_q3_prod,Bloom product revenue,1073.6,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,
+be_q3_gm,Bloom gross margin,33.8,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,
+be_q3_pgm,Bloom product gross margin,37.9,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,
+be_q3_sgm,Bloom service gross margin,17.8,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,
+be_g26_lo,"Bloom 2026 revenue guidance, low",4400,USD million,FY2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,its own guidance
+be_g26_hi,"Bloom 2026 revenue guidance, high",4600,USD million,FY2026,reported,https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm,its own guidance
+be_wy_mw,AEP Wyoming fuel cell plant,702,MW,2026-10,reported,https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google-signs-up-to-1-6-gw-mainspring-generator-deal/,secondary
+be_wy_usd,Its cost,4.0,USD billion,2026-10,reported,https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google-signs-up-to-1-6-gw-mainspring-generator-deal/,secondary
+be_wy_kw,Whole plant cost per kW,5698,USD per kW,2026-10,inference,https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google-signs-up-to-1-6-gw-mainspring-generator-deal/,4.0B / 702 MW
+in_q3_eq,INNIO equipment sales,777.6,USD million,Q3 2026,reported,https://finviz.com/news/408510/innio-reports-record-third-quarter-2026-financial-results-with-revenue-up-57-net-income-up-176-and-adjusted-ebitda-up-70-raises-2026-full-year-guidance,secondary copy of release
+in_q3_gw,INNIO power delivered,1.2,GW,Q3 2026,reported,https://finviz.com/news/408510/innio-reports-record-third-quarter-2026-financial-results-with-revenue-up-57-net-income-up-176-and-adjusted-ebitda-up-70-raises-2026-full-year-guidance,
+in_eq_kw,INNIO equipment sales per kW,648,USD per kW,Q3 2026,inference,https://finviz.com/news/408510/innio-reports-record-third-quarter-2026-financial-results-with-revenue-up-57-net-income-up-176-and-adjusted-ebitda-up-70-raises-2026-full-year-guidance,777.6M / 1.2 GW; bare equipment
+in_q3_mar,INNIO adjusted EBITDA margin,21.0,%,Q3 2026,reported,https://finviz.com/news/408510/innio-reports-record-third-quarter-2026-financial-results-with-revenue-up-57-net-income-up-176-and-adjusted-ebitda-up-70-raises-2026-full-year-guidance,
+in_bklg,INNIO equipment orders in hand,8.0,USD billion,2026-09-30,reported,https://finviz.com/news/408510/innio-reports-record-third-quarter-2026-financial-results-with-revenue-up-57-net-income-up-176-and-adjusted-ebitda-up-70-raises-2026-full-year-guidance,up 142%
+in_ipo,INNIO listing price,27,USD,2026-06-03,reported,https://www.renaissancecapital.com/IPO-Center/News/119553/innio-holding-prices-upsized-us-ipo-at-27-the-high-end-of-the-range,
+in_px,INNIO share price,15.97,USD,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,down 41% from listing; secondary
+cat_pe,Caterpillar power and energy sales,8.8,USD billion,Q3 2026,reported,https://www.utilitydive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873586/,secondary
+cat_pe_p,Caterpillar power and energy profit,2.1,USD billion,Q3 2026,reported,https://www.utilitydive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873586/,secondary
+cat_bk,Caterpillar orders in hand,78,USD billion,2026-09-30,reported,https://www.utilitydive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873586/,secondary
+cmi_ps,Cummins Power Systems sales,2.289,USD billion,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000026172/000002617226000035/cmi2026q38-kex99.htm,
+cmi_psm,Cummins Power Systems EBITDA margin,25.4,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000026172/000002617226000035/cmi2026q38-kex99.htm,
+cps_fy09_kw,Capstone product sales per kW,950,USD per kW,FY2009,inference,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,32.4M / 34.1 MW
+cps_fy09_u,Capstone units shipped,494,units,FY2009,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cps_ch11,Capstone old-company share left with holders,62.5,%,2023-12-07,reported,https://www.sec.gov/Archives/edgar/data/1009759/000110465923124877/tm2332548d1_8k12g3.htm,new shares pro rata
+deal_gedp,GE engine unit sale price,3250,USD million,2018-06-25,reported,https://www.ge.com/news/press-releases/ge-sell-distributed-power-business-advent-international-325-billion,
+deal_gedp_rev,Its sales,1317,USD million,FY2017,reported,https://www.ge.com/news/press-releases/ge-sell-distributed-power-business-advent-international-325-billion,
+deal_gedp_x,Price to sales,2.47,x,2018-06-25,inference,https://www.ge.com/news/press-releases/ge-sell-distributed-power-business-advent-international-325-billion,
+deal_inf,Infinia first bid in bankruptcy,6,USD million,2013-09,reported,https://www.csp-world.com/news/20130929/001196/end-dish-stirling-csp-technology-infinia-files-bankruptcy,Stirling maker; secondary
+deal_ses,Stirling Energy Systems planned Calico size,850,MW,2011-09-30,reported,https://www.power-eng.com/renewables/solar-energy/solar-manufacturer-stirling-energy-systems-files-for-bankruptcy/,filed Chapter 7 in Sept 2011
+be_rev_2016,Bloom Energy revenue,208.5,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2017,Bloom Energy revenue,365.6,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2018,Bloom Energy revenue,632.6,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2019,Bloom Energy revenue,785.2,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2020,Bloom Energy revenue,794.2,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2021,Bloom Energy revenue,972.2,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2022,Bloom Energy revenue,1199.1,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2023,Bloom Energy revenue,1333.5,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2024,Bloom Energy revenue,1473.9,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_rev_2025,Bloom Energy revenue,2024.0,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,fiscal year named by its end
+be_gp_2016,Bloom Energy gross profit,-103.5,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2017,Bloom Energy gross profit,-16.3,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2018,Bloom Energy gross profit,105.8,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2019,Bloom Energy gross profit,97.6,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2020,Bloom Energy gross profit,165.8,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2021,Bloom Energy gross profit,197.6,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2022,Bloom Energy gross profit,148.3,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2023,Bloom Energy gross profit,197.8,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2024,Bloom Energy gross profit,404.6,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+be_gp_2025,Bloom Energy gross profit,587.4,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json,
+cgrn_rev_2010,Capstone revenue,61.6,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2011,Capstone revenue,81.9,USD million,FY2011,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2012,Capstone revenue,109.4,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2013,Capstone revenue,127.6,USD million,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2014,Capstone revenue,133.1,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2015,Capstone revenue,115.5,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2016,Capstone revenue,85.2,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2017,Capstone revenue,77.2,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2018,Capstone revenue,82.8,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2019,Capstone revenue,83.4,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2020,Capstone revenue,68.9,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2021,Capstone revenue,67.6,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2022,Capstone revenue,69.6,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2023,Capstone revenue,73.9,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2024,Capstone revenue,91.2,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2025,Capstone revenue,85.6,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_rev_2026,Capstone revenue,106.0,USD million,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,fiscal year named by its end
+cgrn_gp_2010,Capstone gross profit,-8.4,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2012,Capstone gross profit,5.4,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2014,Capstone gross profit,21.7,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2017,Capstone gross profit,1.8,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2020,Capstone gross profit,9.0,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2023,Capstone gross profit,9.1,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2024,Capstone gross profit,14.3,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2025,Capstone gross profit,23.3,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+cgrn_gp_2026,Capstone gross profit,33.9,USD million,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001009759.json,
+fcel_rev_2009,FuelCell Energy revenue,88.0,USD million,FY2009,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2010,FuelCell Energy revenue,69.8,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2011,FuelCell Energy revenue,122.6,USD million,FY2011,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2012,FuelCell Energy revenue,120.6,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2013,FuelCell Energy revenue,187.7,USD million,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2014,FuelCell Energy revenue,180.3,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2015,FuelCell Energy revenue,163.1,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2016,FuelCell Energy revenue,108.3,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2017,FuelCell Energy revenue,95.7,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2018,FuelCell Energy revenue,89.4,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2019,FuelCell Energy revenue,60.8,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2020,FuelCell Energy revenue,70.9,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2021,FuelCell Energy revenue,69.6,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2022,FuelCell Energy revenue,130.5,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2023,FuelCell Energy revenue,123.4,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2024,FuelCell Energy revenue,112.1,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2025,FuelCell Energy revenue,158.2,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+fcel_rev_2026,FuelCell Energy revenue,151.8,USD million,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json,fiscal year named by its end
+plug_rev_2009,Plug Power revenue,12.3,USD million,FY2009,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2010,Plug Power revenue,19.5,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2011,Plug Power revenue,27.6,USD million,FY2011,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2012,Plug Power revenue,26.1,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2013,Plug Power revenue,26.6,USD million,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2014,Plug Power revenue,64.2,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2015,Plug Power revenue,103.3,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2016,Plug Power revenue,82.8,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2017,Plug Power revenue,100.2,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2018,Plug Power revenue,174.2,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2019,Plug Power revenue,230.0,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2020,Plug Power revenue,-93.2,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2021,Plug Power revenue,502.3,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2022,Plug Power revenue,701.4,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2023,Plug Power revenue,891.3,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2024,Plug Power revenue,628.8,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_rev_2025,Plug Power revenue,709.9,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,fiscal year named by its end
+plug_gp_2023,Plug Power gross profit,-507.8,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,
+plug_gp_2024,Plug Power gross profit,-624.9,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,
+plug_gp_2025,Plug Power gross profit,-242.0,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json,
+enph_rev_2010,Enphase revenue,61.7,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2011,Enphase revenue,149.5,USD million,FY2011,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2012,Enphase revenue,216.7,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2013,Enphase revenue,232.8,USD million,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2014,Enphase revenue,343.9,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2015,Enphase revenue,357.2,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2016,Enphase revenue,322.6,USD million,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2017,Enphase revenue,286.2,USD million,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2018,Enphase revenue,316.2,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2019,Enphase revenue,624.3,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2020,Enphase revenue,774.4,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2021,Enphase revenue,1382.0,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2022,Enphase revenue,2330.9,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2023,Enphase revenue,2290.8,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2024,Enphase revenue,1330.4,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_rev_2025,Enphase revenue,1473.0,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,fiscal year named by its end
+enph_gp_2010,Enphase gross profit,6.5,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,
+enph_gp_2015,Enphase gross profit,108.2,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,
+enph_gp_2018,Enphase gross profit,94.4,USD million,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,
+enph_gp_2025,Enphase gross profit,687.0,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001463101.json,
+eose_rev_2019,Eos Energy revenue,0.5,USD million,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2020,Eos Energy revenue,0.2,USD million,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2021,Eos Energy revenue,4.6,USD million,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2022,Eos Energy revenue,17.9,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2023,Eos Energy revenue,16.4,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2024,Eos Energy revenue,15.6,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_rev_2025,Eos Energy revenue,114.2,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,fiscal year named by its end
+eose_gp_2023,Eos Energy gross profit,-73.4,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,
+eose_gp_2024,Eos Energy gross profit,-83.3,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,
+eose_gp_2025,Eos Energy gross profit,-143.8,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001805077.json,
+gwh_rev_2022,ESS Tech revenue,0.9,USD million,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,fiscal year named by its end
+gwh_rev_2023,ESS Tech revenue,7.5,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,fiscal year named by its end
+gwh_rev_2024,ESS Tech revenue,6.3,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,fiscal year named by its end
+gwh_rev_2025,ESS Tech revenue,1.6,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,fiscal year named by its end
+gwh_gp_2023,ESS Tech gross profit,-13.0,USD million,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,
+gwh_gp_2024,ESS Tech gross profit,-45.4,USD million,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,
+gwh_gp_2025,ESS Tech gross profit,-27.7,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819438.json,
+acpw_rev_2009,Active Power revenue,40.3,USD million,FY2009,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2010,Active Power revenue,65.0,USD million,FY2010,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2011,Active Power revenue,75.5,USD million,FY2011,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2012,Active Power revenue,76.3,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2013,Active Power revenue,61.7,USD million,FY2013,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2014,Active Power revenue,49.1,USD million,FY2014,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_rev_2015,Active Power revenue,57.4,USD million,FY2015,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,fiscal year named by its end
+acpw_gp_2012,Active Power gross profit,24.7,USD million,FY2012,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001044435.json,
+cgrn_rev_1999,Capstone revenue,6.694,USD million,1999,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_ni_1999,Capstone net loss,-29.53,USD million,1999,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_rev_2000,Capstone revenue,23.163,USD million,2000,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_ni_2000,Capstone net loss,-31.424,USD million,2000,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_rev_2001,Capstone revenue,35.956,USD million,2001,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_ni_2001,Capstone net loss,-46.859,USD million,2001,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_rev_2002,Capstone revenue,19.529,USD million,2002,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_ni_2002,Capstone net loss,-74.355,USD million,2002,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_rev_FY2004,Capstone revenue,12.607,USD million,FY2004,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_ni_FY2004,Capstone net loss,-47.739,USD million,FY2004,reported,https://www.sec.gov/Archives/edgar/data/1009759/000095012904004038/a99618e10vk.htm,
+cgrn_rev_FY2005,Capstone revenue,16.968,USD million,FY2005,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_ni_FY2005,Capstone net loss,-39.449,USD million,FY2005,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_rev_FY2006,Capstone revenue,24.103,USD million,FY2006,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_ni_FY2006,Capstone net loss,-47.073,USD million,FY2006,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_rev_FY2007,Capstone revenue,21.018,USD million,FY2007,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_ni_FY2007,Capstone net loss,-36.728,USD million,FY2007,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_rev_FY2008,Capstone revenue,31.305,USD million,FY2008,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_ni_FY2008,Capstone net loss,-36.113,USD million,FY2008,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_rev_FY2009,Capstone revenue,43.949,USD million,FY2009,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+cgrn_ni_FY2009,Capstone net loss,-41.717,USD million,FY2009,reported,https://www.sec.gov/Archives/edgar/data/0001009759/000104746909006335/a2193442z10-k.htm,
+be_rev_2014,Bloom Energy revenue,248.14,USD million,FY2014,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+be_gp_2014,Bloom Energy gross profit,-113.622,USD million,FY2014,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+be_sys_2014,Bloom 100 kW systems accepted,351,systems,FY2014,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+be_rev_2015,Bloom Energy revenue,172.889,USD million,FY2015,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+be_gp_2015,Bloom Energy gross profit,-181.684,USD million,FY2015,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+be_sys_2015,Bloom 100 kW systems accepted,349,systems,FY2015,reported,https://www.sec.gov/Archives/edgar/data/1664703/000095012316019581/filename1.htm,
+peer_BE_mcap,BE market value,62800,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_BE_ev,BE enterprise value,63100,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_BE_rev,BE LTM revenue,3830,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_BE_evs,BE EV to sales,16.48,x,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_BE_gm,BE gross margin,31.77,%,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_BE_fps,BE price to forward sales,9.45,x,2026-12-24,reported,https://stockanalysis.com/stocks/be/statistics/,secondary
+peer_INIO_mcap,INIO market value,11980,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_INIO_ev,INIO enterprise value,13740,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_INIO_rev,INIO LTM revenue,3510,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_INIO_evs,INIO EV to sales,3.91,x,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_INIO_gm,INIO gross margin,33.08,%,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_INIO_fps,INIO price to forward sales,2.32,x,2026-12-24,reported,https://stockanalysis.com/stocks/inio/statistics/,secondary
+peer_CAT_mcap,CAT market value,269190,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CAT_ev,CAT enterprise value,307290,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CAT_rev,CAT LTM revenue,77770,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CAT_evs,CAT EV to sales,3.95,x,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CAT_gm,CAT gross margin,29.54,%,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CAT_fps,CAT price to forward sales,3.14,x,2026-12-24,reported,https://stockanalysis.com/stocks/cat/statistics/,secondary
+peer_CMI_mcap,CMI market value,62580,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_CMI_ev,CMI enterprise value,66510,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_CMI_rev,CMI LTM revenue,35830,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_CMI_evs,CMI EV to sales,1.86,x,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_CMI_gm,CMI gross margin,26.24,%,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_CMI_fps,CMI price to forward sales,1.58,x,2026-12-24,reported,https://stockanalysis.com/stocks/cmi/statistics/,secondary
+peer_GEV_mcap,GEV market value,214240,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GEV_ev,GEV enterprise value,201620,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GEV_rev,GEV LTM revenue,44040,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GEV_evs,GEV EV to sales,4.58,x,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GEV_gm,GEV gross margin,21.79,%,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GEV_fps,GEV price to forward sales,4.11,x,2026-12-24,reported,https://stockanalysis.com/stocks/gev/statistics/,secondary
+peer_GNRC_mcap,GNRC market value,14130,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_GNRC_ev,GNRC enterprise value,15160,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_GNRC_rev,GNRC LTM revenue,4620,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_GNRC_evs,GNRC EV to sales,3.28,x,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_GNRC_gm,GNRC gross margin,38.18,%,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_GNRC_fps,GNRC price to forward sales,2.25,x,2026-12-24,reported,https://stockanalysis.com/stocks/gnrc/statistics/,secondary
+peer_PSIX_mcap,PSIX market value,896.78,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_PSIX_ev,PSIX enterprise value,924.88,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_PSIX_rev,PSIX LTM revenue,674.43,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_PSIX_evs,PSIX EV to sales,1.37,x,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_PSIX_gm,PSIX gross margin,25.58,%,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_PSIX_fps,PSIX price to forward sales,1.18,x,2026-12-24,reported,https://stockanalysis.com/stocks/psix/statistics/,secondary
+peer_BW_mcap,BW market value,660.32,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_BW_ev,BW enterprise value,832.88,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_BW_rev,BW LTM revenue,985.92,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_BW_evs,BW EV to sales,0.84,x,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_BW_gm,BW gross margin,17.87,%,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_BW_fps,BW price to forward sales,0.54,x,2026-12-24,reported,https://stockanalysis.com/stocks/bw/statistics/,secondary
+peer_POWL_mcap,POWL market value,6070,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_POWL_ev,POWL enterprise value,5210,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_POWL_rev,POWL LTM revenue,1260,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_POWL_evs,POWL EV to sales,4.15,x,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_POWL_gm,POWL gross margin,31.28,%,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_POWL_fps,POWL price to forward sales,3.72,x,2026-12-24,reported,https://stockanalysis.com/stocks/powl/statistics/,secondary
+peer_AMSC_mcap,AMSC market value,1210,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_AMSC_ev,AMSC enterprise value,1040,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_AMSC_rev,AMSC LTM revenue,349.05,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_AMSC_evs,AMSC EV to sales,2.99,x,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_AMSC_gm,AMSC gross margin,28.42,%,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_AMSC_fps,AMSC price to forward sales,3.13,x,2026-12-24,reported,https://stockanalysis.com/stocks/amsc/statistics/,secondary
+peer_FCEL_mcap,FCEL market value,489.29,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_FCEL_ev,FCEL enterprise value,35.97,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_FCEL_rev,FCEL LTM revenue,151.81,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_FCEL_evs,FCEL EV to sales,0.24,x,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_FCEL_gm,FCEL gross margin,-45.87,%,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_FCEL_fps,FCEL price to forward sales,2.55,x,2026-12-24,reported,https://stockanalysis.com/stocks/fcel/statistics/,secondary
+peer_PLUG_mcap,PLUG market value,1550,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_PLUG_ev,PLUG enterprise value,2300,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_PLUG_rev,PLUG LTM revenue,767.63,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_PLUG_evs,PLUG EV to sales,2.99,x,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_PLUG_gm,PLUG gross margin,-9.82,%,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_PLUG_fps,PLUG price to forward sales,1.74,x,2026-12-24,reported,https://stockanalysis.com/stocks/plug/statistics/,secondary
+peer_BLDP_mcap,BLDP market value,394.75,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+peer_BLDP_ev,BLDP enterprise value,116.75,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+peer_BLDP_rev,BLDP LTM revenue,96.12,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+peer_BLDP_evs,BLDP EV to sales,1.21,x,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+peer_BLDP_gm,BLDP gross margin,17.66,%,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+peer_BLDP_fps,BLDP price to forward sales,2.98,x,2026-12-24,reported,https://stockanalysis.com/stocks/bldp/statistics/,secondary
+enph_rev_2008,Enphase revenue,1.668,USD million,FY2008,reported,https://www.sec.gov/Archives/edgar/data/1463101/000119312511230109/ds1a.htm,first shipped mid-2008
+enph_gp_2008,Enphase gross profit,-5.807,USD million,FY2008,reported,https://www.sec.gov/Archives/edgar/data/1463101/000119312511230109/ds1a.htm,
+enph_rev_2009,Enphase revenue,20.194,USD million,FY2009,reported,https://www.sec.gov/Archives/edgar/data/1463101/000119312511230109/ds1a.htm,first shipped mid-2008
+enph_gp_2009,Enphase gross profit,-3.029,USD million,FY2009,reported,https://www.sec.gov/Archives/edgar/data/1463101/000119312511230109/ds1a.htm,
+acc_FY2021_Grossprofit,Gross profit,-2.537,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Interestincome,Interest income,0.779,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Cashfromoperations,Cash from operations,-80.502,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Netincome,Net income,-96.048,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Operatingincome,Operating income,-96.097,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Capitalspending,Capital spending,2.38,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_RD,R&D,58.261,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Revenue,Revenue,0.2,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_SGA,SG&A,35.299,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2021_Stockpay,Stock pay,4.922,USD million,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963123000011/,reported (audited)
+acc_FY2022_Grossprofit,Gross profit,-6.672,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Interestincome,Interest income,5.724,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Cashfromoperations,Cash from operations,-116.877,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Netincome,Net income,-153.357,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Operatingincome,Operating income,-159.03,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Capitalspending,Capital spending,2.885,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_RD,R&D,110.37,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Revenue,Revenue,2.106,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_SGA,SG&A,41.988,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2022_Stockpay,Stock pay,6.979,USD million,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963124000015/,reported (audited)
+acc_FY2023_Grossprofit,Gross profit,-1.044,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Interestincome,Interest income,13.808,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Cashfromoperations,Cash from operations,-116.962,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Netincome,Net income,-123.51,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Operatingincome,Operating income,-137.369,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Capitalspending,Capital spending,7.401,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_RD,R&D,82.24,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Revenue,Revenue,0.672,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_SGA,SG&A,42.611,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_FY2023_Stockpay,Stock pay,6.217,USD million,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000051/,reported (audited)
+acc_Q1_2024_Grossprofit,Gross profit,0.0,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Interestincome,Interest income,3.396,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Cashfromoperations,Cash from operations,-22.702,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Netincome,Net income,-15.592,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q1_2024_Operatingincome,Operating income,-18.991,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Capitalspending,Capital spending,2.818,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_RD,R&D,7.968,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Revenue,Revenue,0.0,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_SGA,SG&A,6.592,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q1_2024_Stockpay,Stock pay,1.32,USD million,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000088/,reported (unaudited)
+acc_Q2_2024_Grossprofit,Gross profit,0.0,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_Interestincome,Interest income,3.129,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_Cashfromoperations,Cash from operations,-10.694,USD million,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,derived: 6M less Q1
+acc_Q2_2024_Netincome,Net income,-10.856,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q2_2024_Operatingincome,Operating income,-14.017,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_Capitalspending,Capital spending,5.236,USD million,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,derived: 6M less Q1
+acc_Q2_2024_RD,R&D,8.311,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_Revenue,Revenue,0.0,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_SGA,SG&A,6.262,USD million,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,reported (unaudited)
+acc_Q2_2024_Stockpay,Stock pay,1.125,USD million,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000175963125000132/,derived: 6M less Q1
+acc_Q3_2024_Grossprofit,Gross profit,0.0,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Interestincome,Interest income,2.979,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Cashfromoperations,Cash from operations,-9.895,USD million,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,derived: 9M less 6M
+acc_Q3_2024_Netincome,Net income,-11.202,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Operatingincome,Operating income,-14.181,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Capitalspending,Capital spending,2.494,USD million,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,derived: 9M less 6M
+acc_Q3_2024_RD,R&D,9.462,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Revenue,Revenue,0.0,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_SGA,SG&A,5.648,USD million,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,reported (unaudited)
+acc_Q3_2024_Stockpay,Stock pay,1.096,USD million,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828025051326/,derived: 9M less 6M
+acc_FY2024_Grossprofit,Gross profit,0.094,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Interestincome,Interest income,12.216,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Cashfromoperations,Cash from operations,-56.738,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Netincome,Net income,-52.048,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Operatingincome,Operating income,-64.299,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Capitalspending,Capital spending,16.525,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_RD,R&D,37.004,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Revenue,Revenue,1.509,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_SGA,SG&A,24.382,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2024_Stockpay,Stock pay,4.615,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_Q4_2024_Grossprofit,Gross profit,0.094,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Interestincome,Interest income,2.712,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Cashfromoperations,Cash from operations,-13.447,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Netincome,Net income,-14.398,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Operatingincome,Operating income,-17.11,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Capitalspending,Capital spending,5.977,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_RD,R&D,11.263,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Revenue,Revenue,1.509,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_SGA,SG&A,5.88,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2024_Stockpay,Stock pay,1.074,USD million,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q1_2025_Grossprofit,Gross profit,0.012,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Interestincome,Interest income,2.468,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Cashfromoperations,Cash from operations,-14.004,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Netincome,Net income,-17.254,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q1_2025_Operatingincome,Operating income,-19.722,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Capitalspending,Capital spending,7.334,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_RD,R&D,12.23,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Revenue,Revenue,0.489,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_SGA,SG&A,6.081,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2025_Stockpay,Stock pay,1.295,USD million,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q2_2025_Grossprofit,Gross profit,0.131,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_Interestincome,Interest income,2.209,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_Cashfromoperations,Cash from operations,-9.995,USD million,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_Q2_2025_Netincome,Net income,-13.414,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q2_2025_Operatingincome,Operating income,-15.623,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_Capitalspending,Capital spending,4.241,USD million,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_Q2_2025_RD,R&D,10.137,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_Revenue,Revenue,1.515,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_SGA,SG&A,5.963,USD million,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2025_Stockpay,Stock pay,1.386,USD million,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_9M_2025_Grossprofit,Gross profit,0.096,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Interestincome,Interest income,6.637,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Cashfromoperations,Cash from operations,-34.691,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Netincome,Net income,-44.005,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Operatingincome,Operating income,-50.642,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Capitalspending,Capital spending,22.003,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_RD,R&D,32.503,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Revenue,Revenue,2.763,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_SGA,SG&A,17.228,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2025_Stockpay,Stock pay,4.059,USD million,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Grossprofit,Gross profit,-0.047,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Interestincome,Interest income,1.96,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Cashfromoperations,Cash from operations,-10.692,USD million,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M
+acc_Q3_2025_Netincome,Net income,-13.337,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Operatingincome,Operating income,-15.297,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Capitalspending,Capital spending,10.428,USD million,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M
+acc_Q3_2025_RD,R&D,10.136,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Revenue,Revenue,0.759,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_SGA,SG&A,5.184,USD million,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2025_Stockpay,Stock pay,1.378,USD million,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M
+acc_FY2025_Grossprofit,Gross profit,0.17,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Interestincome,Interest income,8.351,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Cashfromoperations,Cash from operations,-46.549,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Netincome,Net income,-57.188,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Operatingincome,Operating income,-65.553,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Capitalspending,Capital spending,23.74,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_RD,R&D,42.467,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Revenue,Revenue,3.475,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_SGA,SG&A,22.757,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_FY2025_Stockpay,Stock pay,5.478,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,reported (audited)
+acc_Q4_2025_Grossprofit,Gross profit,0.074,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Interestincome,Interest income,1.714,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Cashfromoperations,Cash from operations,-11.858,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Netincome,Net income,-13.183,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Operatingincome,Operating income,-14.911,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Capitalspending,Capital spending,1.737,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_RD,R&D,9.964,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Revenue,Revenue,0.712,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_SGA,SG&A,5.529,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q4_2025_Stockpay,Stock pay,1.419,USD million,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/,derived: year less 9M
+acc_Q1_2026_Grossprofit,Gross profit,0.21,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Interestincome,Interest income,1.49,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Cashfromoperations,Cash from operations,-12.726,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Netincome,Net income,-11.737,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q1_2026_Operatingincome,Operating income,-13.227,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Capitalspending,Capital spending,1.874,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_RD,R&D,7.67,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Revenue,Revenue,2.832,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_SGA,SG&A,6.181,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q1_2026_Stockpay,Stock pay,1.452,USD million,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026034116/,reported (unaudited)
+acc_Q2_2026_Grossprofit,Gross profit,0.366,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_Interestincome,Interest income,1.37,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_Cashfromoperations,Cash from operations,-7.09,USD million,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_Q2_2026_Netincome,Net income,-13.928,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q2_2026_Operatingincome,Operating income,-15.298,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_Capitalspending,Capital spending,0.212,USD million,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_Q2_2026_RD,R&D,9.495,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_Revenue,Revenue,4.944,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_SGA,SG&A,6.427,USD million,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,reported (unaudited)
+acc_Q2_2026_Stockpay,Stock pay,1.742,USD million,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026055738/,derived: 6M less Q1
+acc_9M_2026_Grossprofit,Gross profit,1.128,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Interestincome,Interest income,4.234,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Cashfromoperations,Cash from operations,-30.278,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Netincome,Net income,-36.729,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Operatingincome,Operating income,-40.963,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Capitalspending,Capital spending,2.372,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_RD,R&D,25.864,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Revenue,Revenue,15.228,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_SGA,SG&A,16.899,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_9M_2026_Stockpay,Stock pay,4.844,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_LTM_Q3_2026_Grossprofit,Gross profit,1.202,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Interestincome,Interest income,5.948,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Cashfromoperations,Cash from operations,-42.136,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Netincome,Net income,-49.912,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Operatingincome,Operating income,-55.874,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Capitalspending,Capital spending,4.109,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_RD,R&D,35.828,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Revenue,Revenue,15.94,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_SGA,SG&A,22.428,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_LTM_Q3_2026_Stockpay,Stock pay,6.263,USD million,LTM Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: FY2025 less 9M 2025 plus 9M 2026
+acc_Q3_2026_Grossprofit,Gross profit,0.552,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Interestincome,Interest income,1.374,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Cashfromoperations,Cash from operations,-10.462,USD million,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M
+acc_Q3_2026_Netincome,Net income,-11.064,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Operatingincome,Operating income,-12.438,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Capitalspending,Capital spending,0.286,USD million,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M
+acc_Q3_2026_RD,R&D,8.699,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Revenue,Revenue,7.452,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_SGA,SG&A,4.291,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,reported (unaudited)
+acc_Q3_2026_Stockpay,Stock pay,1.65,USD million,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1759631/000162828026072811/,derived: 9M less 6M

@@ -1,0 +1,158 @@
+{
+ "source": "FMP financial-estimates annual limit 8 (selected fields; low/high bands and selling-cost fields are formula-made by FMP and the selling-cost field is plainly wrong), price-target-consensus, grades",
+ "fetched": "2026-12-25",
+ "estimates": [
+  {
+   "date": "2030-12-31",
+   "revenueLow": 257697951,
+   "revenueAvg": 374000000,
+   "revenueHigh": 595603260,
+   "ebitdaAvg": 203949828,
+   "netIncomeAvg": 42102392,
+   "epsAvg": 0.24,
+   "numAnalystsRevenue": 2,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2029-12-31",
+   "revenueLow": 251841179,
+   "revenueAvg": 365500000,
+   "revenueHigh": 582066822,
+   "ebitdaAvg": 163813317,
+   "netIncomeAvg": 54505055,
+   "epsAvg": 0.3107,
+   "numAnalystsRevenue": 2,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2028-12-31",
+   "revenueLow": 39766486,
+   "revenueAvg": 83600000,
+   "revenueHigh": 170453621,
+   "ebitdaAvg": 7149471,
+   "netIncomeAvg": -20000000,
+   "epsAvg": -0.20913,
+   "numAnalystsRevenue": 4,
+   "numAnalystsEps": 3
+  },
+  {
+   "date": "2027-12-31",
+   "revenueLow": 22341860,
+   "revenueAvg": 32424999,
+   "revenueHigh": 51637527,
+   "ebitdaAvg": -51763160,
+   "netIncomeAvg": -64800000,
+   "epsAvg": -0.29,
+   "numAnalystsRevenue": 3,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2026-12-31",
+   "revenueLow": 11799672,
+   "revenueAvg": 17125000,
+   "revenueHigh": 27271940,
+   "ebitdaAvg": -57910199,
+   "netIncomeAvg": -66099999,
+   "epsAvg": -0.28,
+   "numAnalystsRevenue": 2,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2025-12-31",
+   "revenueLow": 2583869,
+   "revenueAvg": 3750000,
+   "revenueHigh": 5971957,
+   "ebitdaAvg": -45715000,
+   "netIncomeAvg": -51671000,
+   "epsAvg": -0.32825,
+   "numAnalystsRevenue": 1,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2024-12-31",
+   "revenueLow": 344515,
+   "revenueAvg": 500000,
+   "revenueHigh": 796261,
+   "ebitdaAvg": -53121000,
+   "netIncomeAvg": -56268000,
+   "epsAvg": -0.28,
+   "numAnalystsRevenue": 1,
+   "numAnalystsEps": 1
+  },
+  {
+   "date": "2023-12-31",
+   "revenueLow": 1178896,
+   "revenueAvg": 1400000,
+   "revenueHigh": 1700474,
+   "ebitdaAvg": -106183275,
+   "netIncomeAvg": -109694275,
+   "epsAvg": -0.63,
+   "numAnalystsRevenue": 2,
+   "numAnalystsEps": 2
+  }
+ ],
+ "price_target": {
+  "high": 10,
+  "low": 7,
+  "consensus": 8.5,
+  "median": 8.5
+ },
+ "grades": [
+  [
+   "2026-08-13",
+   "Northland",
+   "Market Perform",
+   "Outperform",
+   "upgrade"
+  ],
+  [
+   "2024-08-13",
+   "Northland",
+   "Market Perform",
+   "Market Perform",
+   "maintain"
+  ],
+  [
+   "2023-10-12",
+   "Northland",
+   "Outperform",
+   "Market Perform",
+   "downgrade"
+  ],
+  [
+   "2023-10-12",
+   "Cantor Fitzgerald",
+   "Neutral",
+   "Underweight",
+   "downgrade"
+  ],
+  [
+   "2023-08-14",
+   "Goldman Sachs",
+   "Sell",
+   "Sell",
+   "maintain"
+  ],
+  [
+   "2022-06-21",
+   "JP Morgan",
+   "Neutral",
+   "Underweight",
+   "downgrade"
+  ],
+  [
+   "2022-03-02",
+   "UBS",
+   "Sell",
+   "Neutral",
+   "upgrade"
+  ],
+  [
+   "2021-10-11",
+   "UBS",
+   "Neutral",
+   "Sell",
+   "downgrade"
+  ]
+ ]
+}
