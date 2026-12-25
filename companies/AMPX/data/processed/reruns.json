@@ -1,0 +1,1301 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.47,
+   "start": [
+    1.31,
+    1.79
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 0.46,
+   "start": [
+    0.38,
+    0.5
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 2.17,
+   "start": [
+    1.94,
+    2.65
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 7.77,
+   "start": [
+    6.68,
+    9.97
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "oldod",
+   "label": "Odds of the first draft: 65%, 29% and 6%",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.4,
+   "start": [
+    1.25,
+    1.69
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "wide",
+   "label": "Odds of the wide list of 157: 66%, 26% and 8%",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.49,
+   "start": [
+    1.33,
+    1.82
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "grow",
+   "label": "Wide list, sales growth alone, profit ignored: 59%, 29% and 12%",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.84,
+   "start": [
+    1.62,
+    2.26
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rev",
+   "label": "The reviewer's odds: 55%, 35% and 10%",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.79,
+   "start": [
+    1.59,
+    2.2
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "kind",
+   "label": "Kinder odds: 30%, 40% and 30%",
+   "cases": [
+    0.46,
+    2.17,
+    7.77
+   ],
+   "weighted": 3.34,
+   "start": [
+    2.91,
+    4.2
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "peace",
+   "label": "A lasting ceasefire by mid-2027, every case",
+   "cases": [
+    0.39,
+    1.92,
+    7.31
+   ],
+   "weighted": 1.32,
+   "start": [
+    1.17,
+    1.61
+   ],
+   "cash": [
+    83,
+    81,
+    84
+   ],
+   "rev31": [
+    105,
+    367,
+    806
+   ],
+   "ebm": [
+    0.027,
+    0.114,
+    0.185
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "war",
+   "label": "No ceasefire before 2037, every case",
+   "cases": [
+    0.54,
+    2.37,
+    8.03
+   ],
+   "weighted": 1.59,
+   "start": [
+    1.43,
+    1.93
+   ],
+   "cash": [
+    85,
+    87,
+    89
+   ],
+   "rev31": [
+    133,
+    420,
+    867
+   ],
+   "ebm": [
+    0.072,
+    0.139,
+    0.197
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p350",
+   "label": "Starting price $350 per kWh, volume higher, same sales and margin",
+   "cases": [
+    0.52,
+    2.3,
+    7.95
+   ],
+   "weighted": 1.56,
+   "start": [
+    1.39,
+    1.88
+   ],
+   "cash": [
+    87,
+    87,
+    89
+   ],
+   "rev31": [
+    122,
+    407,
+    858
+   ],
+   "ebm": [
+    0.067,
+    0.137,
+    0.196
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p700",
+   "label": "Starting price $700 per kWh, volume lower, same sales and margin",
+   "cases": [
+    0.43,
+    2.09,
+    7.66
+   ],
+   "weighted": 1.41,
+   "start": [
+    1.26,
+    1.72
+   ],
+   "cash": [
+    85,
+    86,
+    88
+   ],
+   "rev31": [
+    107,
+    385,
+    838
+   ],
+   "ebm": [
+    0.025,
+    0.12,
+    0.19
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ero0",
+   "label": "Price premium never erodes, every case",
+   "cases": [
+    0.91,
+    3.46,
+    10.18
+   ],
+   "weighted": 2.3,
+   "start": [
+    2.03,
+    2.7
+   ],
+   "cash": [
+    93,
+    94,
+    93
+   ],
+   "rev31": [
+    175,
+    512,
+    987
+   ],
+   "ebm": [
+    0.182,
+    0.211,
+    0.239
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ero2",
+   "label": "Price premium erodes 5 points a year faster, every case",
+   "cases": [
+    0.36,
+    1.45,
+    5.56
+   ],
+   "weighted": 1.04,
+   "start": [
+    0.91,
+    1.3
+   ],
+   "cash": [
+    82,
+    81,
+    81
+   ],
+   "rev31": [
+    96,
+    330,
+    707
+   ],
+   "ebm": [
+    -0.019,
+    0.062,
+    0.133
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "us0",
+   "label": "US volume grows half as fast, every case",
+   "cases": [
+    0.4,
+    1.16,
+    4.07
+   ],
+   "weighted": 0.88,
+   "start": [
+    0.77,
+    1.09
+   ],
+   "cash": [
+    83,
+    78,
+    76
+   ],
+   "rev31": [
+    101,
+    276,
+    547
+   ],
+   "ebm": [
+    0.015,
+    0.036,
+    0.09
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "us+",
+   "label": "US volume grows half as fast again, every case",
+   "cases": [
+    0.54,
+    3.96,
+    16.48
+   ],
+   "weighted": 2.65,
+   "start": [
+    2.38,
+    3.17
+   ],
+   "cash": [
+    88,
+    95,
+    102
+   ],
+   "rev31": [
+    128,
+    614,
+    1496
+   ],
+   "ebm": [
+    0.07,
+    0.204,
+    0.275
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "eu+",
+   "label": "Other European volume grows half as fast again, every case",
+   "cases": [
+    0.52,
+    3.04,
+    12.19
+   ],
+   "weighted": 2.06,
+   "start": [
+    1.85,
+    2.48
+   ],
+   "cash": [
+    87,
+    91,
+    95
+   ],
+   "rev31": [
+    124,
+    499,
+    1172
+   ],
+   "ebm": [
+    0.063,
+    0.17,
+    0.241
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "gm+",
+   "label": "Gross margin 5 points higher from 2027, sales multiple held",
+   "cases": [
+    0.63,
+    2.56,
+    8.5
+   ],
+   "weighted": 1.74,
+   "start": [
+    1.54,
+    2.06
+   ],
+   "cash": [
+    100,
+    109,
+    118
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.093,
+    0.177,
+    0.243
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "gm-",
+   "label": "Gross margin 5 points lower from 2027, sales multiple held",
+   "cases": [
+    0.34,
+    1.76,
+    7.04
+   ],
+   "weighted": 1.22,
+   "start": [
+    1.06,
+    1.53
+   ],
+   "cash": [
+    71,
+    64,
+    59
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    -0.007,
+    0.077,
+    0.143
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "gme+",
+   "label": "Gross margin 5 points higher from 2027, 19 times EBITDA held",
+   "cases": [
+    0.69,
+    3.13,
+    9.9
+   ],
+   "weighted": 2.04,
+   "start": [
+    1.81,
+    2.51
+   ],
+   "cash": [
+    100,
+    109,
+    118
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.093,
+    0.177,
+    0.243
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "gme-",
+   "label": "Gross margin 5 points lower from 2027, 19 times EBITDA held",
+   "cases": [
+    0.34,
+    1.2,
+    5.65
+   ],
+   "weighted": 0.96,
+   "start": [
+    0.86,
+    1.15
+   ],
+   "cash": [
+    71,
+    64,
+    59
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    -0.007,
+    0.077,
+    0.143
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "china",
+   "label": "Cells cost 10% more from 2027: Chinese supply is cut off",
+   "cases": [
+    0.32,
+    1.66,
+    6.91
+   ],
+   "weighted": 1.17,
+   "start": [
+    1.02,
+    1.48
+   ],
+   "cash": [
+    67,
+    59,
+    54
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    -0.024,
+    0.066,
+    0.134
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "nwc",
+   "label": "Receivables stay at 36% of sales, every case",
+   "cases": [
+    0.42,
+    2.07,
+    7.57
+   ],
+   "weighted": 1.4,
+   "start": [
+    1.24,
+    1.71
+   ],
+   "cash": [
+    75,
+    76,
+    83
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "naf",
+   "label": "Clean US cells cost 25% more, not 12%",
+   "cases": [
+    0.4,
+    1.94,
+    7.33
+   ],
+   "weighted": 1.33,
+   "start": [
+    1.17,
+    1.64
+   ],
+   "cash": [
+    83,
+    81,
+    80
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.014,
+    0.093,
+    0.159
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "pp",
+   "label": "A ceasefire also cuts every price by 8%",
+   "cases": [
+    0.42,
+    2.02,
+    7.42
+   ],
+   "weighted": 1.37,
+   "start": [
+    1.22,
+    1.68
+   ],
+   "cash": [
+    85,
+    86,
+    88
+   ],
+   "rev31": [
+    107,
+    378,
+    822
+   ],
+   "ebm": [
+    0.022,
+    0.113,
+    0.184
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale50",
+   "label": "The bear is sold at even odds, as in the first draft",
+   "cases": [
+    0.63,
+    2.17,
+    7.77
+   ],
+   "weighted": 1.58,
+   "start": [
+    1.41,
+    1.88
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "raise0",
+   "label": "No planned share sale, only when cash runs short",
+   "cases": [
+    0.35,
+    2.13,
+    7.84
+   ],
+   "weighted": 1.39,
+   "start": [
+    1.23,
+    1.72
+   ],
+   "cash": [
+    33,
+    34,
+    43
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "raise2",
+   "label": "Planned share sale of $100M in 2027",
+   "cases": [
+    0.56,
+    2.21,
+    7.7
+   ],
+   "weighted": 1.54,
+   "start": [
+    1.38,
+    1.84
+   ],
+   "cash": [
+    138,
+    139,
+    141
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "grant",
+   "label": "All of the $74.8M grant arrives as money to keep",
+   "cases": [
+    0.85,
+    2.56,
+    8.16
+   ],
+   "weighted": 1.86,
+   "start": [
+    1.63,
+    2.18
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_lo",
+   "label": "Buyers in 2031 pay a quarter less",
+   "cases": [
+    0.44,
+    1.92,
+    6.62
+   ],
+   "weighted": 1.3,
+   "start": [
+    1.15,
+    1.53
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_hi",
+   "label": "Buyers in 2031 pay half more",
+   "cases": [
+    0.51,
+    2.69,
+    10.09
+   ],
+   "weighted": 1.81,
+   "start": [
+    1.57,
+    2.3
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_dr",
+   "label": "Buyers in 2031 pay 3.5 times sales in base and bull, as for AeroVironment",
+   "cases": [
+    0.46,
+    3.19,
+    8.25
+   ],
+   "weighted": 1.8,
+   "start": [
+    1.56,
+    2.28
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_hot",
+   "label": "Buyers in 2031 pay 7 times sales in base and bull, as for Ondas today",
+   "cases": [
+    0.46,
+    5.3,
+    13.4
+   ],
+   "weighted": 2.77,
+   "start": [
+    2.29,
+    3.73
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    0.5,
+    2.54,
+    9.34
+   ],
+   "weighted": 1.71,
+   "start": [
+    1.53,
+    2.06
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "cases": [
+    0.44,
+    1.91,
+    6.69
+   ],
+   "weighted": 1.3,
+   "start": [
+    1.16,
+    1.59
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "nosale",
+   "label": "No odds of a sale of the company",
+   "cases": [
+    0.34,
+    2.12,
+    7.82
+   ],
+   "weighted": 1.38,
+   "start": [
+    1.2,
+    1.73
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "broker",
+   "label": "Bull certain, and buyers in 2031 pay half more",
+   "cases": [
+    0.51,
+    2.69,
+    10.09
+   ],
+   "weighted": 10.09,
+   "start": [
+    8.41,
+    13.44
+   ],
+   "cash": [
+    86,
+    87,
+    88
+   ],
+   "rev31": [
+    113,
+    394,
+    846
+   ],
+   "ebm": [
+    0.043,
+    0.127,
+    0.193
+   ],
+   "signal": "Start buying or better"
+  }
+ ],
+ "walk": [
+  {
+   "step": "Extra cost of clean US cells back to 20% to 30%",
+   "cases": [
+    0.37,
+    1.95,
+    7.51
+   ],
+   "weighted": 1.33,
+   "start": [
+    1.18,
+    1.65
+   ],
+   "effect": 0.14
+  },
+  {
+   "step": "Price cut at a ceasefire back",
+   "cases": [
+    0.36,
+    1.79,
+    7.29
+   ],
+   "weighted": 1.26,
+   "start": [
+    1.11,
+    1.56
+   ],
+   "effect": 0.07
+  },
+  {
+   "step": "Makers absorb a different share by case",
+   "cases": [
+    0.36,
+    1.78,
+    7.43
+   ],
+   "weighted": 1.26,
+   "start": [
+    1.11,
+    1.57
+   ],
+   "effect": 0.0
+  },
+  {
+   "step": "Freight share flat at the end",
+   "cases": [
+    0.36,
+    1.85,
+    7.5
+   ],
+   "weighted": 1.29,
+   "start": [
+    1.14,
+    1.6
+   ],
+   "effect": -0.03
+  },
+  {
+   "step": "Receivables fall as before",
+   "cases": [
+    0.36,
+    1.92,
+    7.74
+   ],
+   "weighted": 1.33,
+   "start": [
+    1.18,
+    1.63
+   ],
+   "effect": -0.04
+  },
+  {
+   "step": "Operating margin after year 10 of the base back to 7%",
+   "cases": [
+    0.36,
+    1.81,
+    7.74
+   ],
+   "weighted": 1.3,
+   "start": [
+    1.14,
+    1.6
+   ],
+   "effect": 0.03
+  },
+  {
+   "step": "Sales multiples back to 0.6, 1.7 and 3.0",
+   "cases": [
+    0.36,
+    1.77,
+    7.5
+   ],
+   "weighted": 1.27,
+   "start": [
+    1.12,
+    1.56
+   ],
+   "effect": 0.03
+  },
+  {
+   "step": "Bear sold at even odds",
+   "cases": [
+    0.54,
+    1.77,
+    7.5
+   ],
+   "weighted": 1.38,
+   "start": [
+    1.24,
+    1.67
+   ],
+   "effect": -0.11
+  },
+  {
+   "step": "Odds back to 65, 29 and 6",
+   "cases": [
+    0.54,
+    1.77,
+    7.5
+   ],
+   "weighted": 1.31,
+   "start": [
+    1.18,
+    1.58
+   ],
+   "effect": 0.07
+  }
+ ],
+ "bull_watch": 0.62,
+ "bull_start": 0.81,
+ "mult_watch": 6.5,
+ "mult_start": 8.0,
+ "guide": {
+  "chance": 0.092,
+  "win_odds": [
+   0.07,
+   0.473,
+   0.457
+  ],
+  "lose_odds": [
+   0.698,
+   0.271,
+   0.031
+  ],
+  "win": [
+   4.0,
+   5.84
+  ],
+  "lose": [
+   1.03,
+   1.38
+  ],
+  "win_w": 4.61,
+  "lose_w": 1.15,
+  "win_signal": "Avoid",
+  "lose_signal": "Avoid"
+ }
+}
