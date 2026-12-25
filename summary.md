@@ -130,11 +130,12 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 ## Off the list
 
 - **Rocket Lab Corp (RKLB):** Too large at $42B, over the $20B limit.
-- **Illumina (ILMN):** It fits none of the frontier themes. I found no sourced case for something much bigger than my bull case. Too large at $36B, over the $20B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
-- **BWX Technologies (BWXT):** It fits none of the frontier themes. I found no sourced case for something much bigger than my bull case. Too slow: 13% a year even in my bull case, under the 15% floor.
-- **Zealand Pharma (ZEAL):** Too slow: 12% a year even in my bull case, under the 15% floor.
+- **Illumina (ILMN):** It fits none of the frontier themes. I found no sourced case for something much bigger than my bull case. Too large at $36B, over the $20B limit. Too slow: 11.3% a year even in my bull case, under the 15% floor.
+- **BWX Technologies (BWXT):** It fits none of the frontier themes. I found no sourced case for something much bigger than my bull case. Too slow: 13.5% a year even in my bull case, under the 15% floor.
+- **Zealand Pharma (ZEAL):** Too slow: 11.6% a year even in my bull case, under the 15% floor.
 - **NioCorp Developments (NB):** One mine with a dated loan decision, not a frontier company. A full mine grows about 3% a year.
 - **Smart Eye (SEYE):** Useful car software, but I found no sourced case for something much bigger than my good case. That good case is already in the value.
-- **Basler (BSL):** A good camera maker at the top of its cycle, not a frontier company. It shows no robot sales, and my bull case grows about 10% a year. The model has not had an independent review. Too slow: 10% a year even in my bull case, under the 15% floor.
+- **Basler (BSL):** A good camera maker at the top of its cycle, not a frontier company. It shows no robot sales, and my bull case grows about 10% a year. The model has not had an independent review. Too slow: 9.7% a year even in my bull case, under the 15% floor.
 - **BioAge Labs (BIOA):** One inflammation pill and a pile of cash, not a frontier company yet. Its first idea, drugs that slow aging, has no trial behind it and no sourced size. The page stays, because the buying range is still useful if the price falls.
 - **PROCEPT BioRobotics (PRCT):** A good robot for one common operation, not a frontier company. No trial goes beyond the prostate, and I found no source for something much bigger than my bull case.
+- **Insulet (PODD):** Too slow: 14.8% a year even in my bull case, under the 15% floor.
