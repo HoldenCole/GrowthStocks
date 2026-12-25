@@ -16,8 +16,8 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 8 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.57 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
 | 9 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
 | 10 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
-| 11 | [Precision BioSciences (DTIL)](companies/DTIL/writeup.docx) | $7.52 | Watch | $4.55 to $6.07 | $3.42 to $4.55 | $2.97 to $3.97 | 3% |
-| 12 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
+| 11 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
+| 12 | [Precision BioSciences (DTIL)](companies/DTIL/writeup.docx) | $7.52 | Watch | $4.09 to $5.52 | $3.07 to $4.09 | $2.54 to $3.39 | 1% |
 | 13 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $19.97 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -1% |
 | 14 | [MP Materials (MP)](companies/MP/writeup.docx) | $41.56 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
 | 15 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.68 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -5% |
@@ -28,11 +28,12 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 20 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
 | 21 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
 | 22 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
-| 23 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
-| 24 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
-| 25 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
-| 26 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
-| 27 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
+| 23 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
+| 24 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
+| 25 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
+| 26 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
+| 27 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
+| 28 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
 
 The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
 
@@ -52,8 +53,8 @@ The return is what today's price earns if my average five-year price forecast is
 | Planet Labs PBC | 3 | 4 | 4 | 1 |
 | Primoco UAV | 3 | 3 | 3 | 1 |
 | Intellia Therapeutics | 2 | 3 | 2 | 2 |
-| Precision BioSciences | 2 | 3 | 3 | 2 |
 | Fervo Energy | 2 | 5 | 3 | 1 |
+| Precision BioSciences | 2 | 3 | 3 | 2 |
 | Firefly Aerospace | 2 | 4 | 3 | 1 |
 | MP Materials | 3 | 4 | 3 | 1 |
 | Standard Nuclear | 2 | 4 | 4 | 1 |
@@ -64,6 +65,7 @@ The return is what today's price earns if my average five-year price forecast is
 | AST SpaceMobile | 2 | 5 | 2 | 1 |
 | Infleqtion | 1 | 4 | 5 | 1 |
 | Voyager Technologies | 2 | 4 | 2 | 1 |
+| Oculis Holding | 2 | 3 | 3 | 1 |
 | Intuitive Machines | 2 | 3 | 2 | 1 |
 | ONWARD Medical | 2 | 3 | 2 | 1 |
 | Innovacell | 2 | 2 | 3 | 1 |
@@ -82,7 +84,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | AST pays Firefly | **ASTS**, **FLY** | AST agreed to pay Firefly $400M in cash, 10M to 14M of its own shares, and $500M for engines and services. If AST runs short of money, both are hurt. |
 | Gene editing safety and the FDA | **NTLA**, **BEAM**, **CRSP**, **DTIL** | All four edit genes in the liver. One serious liver event or one tougher FDA rule hits all of them on the same day. Weekly moves were about 0.7 linked. |
 | Insurers and Medicare push back on price | **CAI**, **NTLA**, **ONWD**, **MOBI**, BEAM, CRSP | Caris depends on one very high test price. Intellia's signal turns on a net price near $2M per patient. Medicare has proposed about $543 for a rival of ONWARD's device, which lists at $29,000. Mobia's Medicare rate is temporary, and three large insurers refuse its implant. |
-| New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, **ONWD**, **DTIL**, **IMTX**, **475040**, **304360**, 504A, MOBI, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. ONWARD needs about 40% more shares by the end of 2027. A weak market makes the same cash cost more shares. |
+| New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, **ONWD**, **DTIL**, **IMTX**, **475040**, **304360**, 504A, OCS, MOBI, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. ONWARD needs about 40% more shares by the end of 2027. A weak market makes the same cash cost more shares. |
 | Investors stop paying for the future | **INFQ**, **LUNR**, **ASTS**, **LPTH**, **FLY**, **LASR**, **VOYG**, **FRVO**, **QNT**, TWST, PL, NTLA, MP, BEAM, CRSP, CAI, STDN | Measured, not judged. Bold: the stock moved more than 2.5 times as much as US small caps. Plain: more than 1.5 times. In a sell-off these fall together, whatever the story. The Australian pair cannot be measured this way. |
 | Small reactors arrive late | **STDN**, **SLX** | Standard Nuclear sells fuel to reactors that are not running yet. Silex needs buyers for enriched uranium in the 2030s. |
 | Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
@@ -91,7 +93,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | China sets the price or closes the tap | **MP**, LASR, LPTH | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
 | One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
-| One trial decides | **DTIL**, **IMTX**, **504A**, **304360**, NTLA, ONWD | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
+| One trial decides | **DTIL**, **OCS**, **IMTX**, **504A**, **304360**, NTLA, ONWD | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
 
 **Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72. The average pair is 0.30.
 
