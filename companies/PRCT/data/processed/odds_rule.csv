@@ -1,0 +1,57 @@
+# US filers, SIC 3841-3845 and 3851. First year with sales of $250M to $550M and growth of 15% or more. Start 2010 to 2022 (2007 to 2009 where tagged). Next five years, or to the last report before a sale.
+# Sales, operating income and cash paid for companies: SEC XBRL frames API. Growth takes off cash paid for companies divided by 3. Fates and deal notes are from filings and common record, checked only by the last year filed.
+company,sic,start_year,sales_start,growth_in_start,end_year,sales_end,bought,growth,op_end,margin_end,deal_led,not_medical,fate,left_out,sale_year,stock_pay_end
+"Shockwave Medical, Inc.",3841,2022,489.7,1.065,2023,730.2,94.4,0.4268,159.1,0.2179,,,sold 2024,,2024,
+"DEXCOM, INC.",3841,2014,259.2,0.62,2019,1476.0,11.8,0.4153,142.3,0.0964,,,still files,,,
+Zeltiq Aesthetics Inc,3845,2015,255.4,0.464,2016,354.2,0,0.3868,13.2,0.0373,,,sold 2017,,2017,
+"TransMedics Group, Inc.",3845,2024,441.5,0.827,2025,605.5,0,0.3713,108.6,0.1793,,,still files,start after 2022: too young,,
+"Axonics, Inc.",3841,2022,273.7,0.518,2023,366.4,0,0.3386,-26.1,-0.0711,,,sold 2024,,2024,44.536
+"Inspire Medical Systems, Inc.",3841,2022,407.9,0.747,2025,912.0,0,0.3077,51.0,0.0559,,,still files,,,
+"ALPHATEC HOLDINGS, INC.",3841,2022,350.9,0.443,2025,764.2,55.0,0.2858,-82.1,-0.1075,,,still files,,,73.719
+INSULET CORP,3841,2016,367.0,0.391,2021,1098.8,0,0.2452,126.0,0.1147,,,still files,,,
+"iRhythm Technologies, Inc.",3841,2020,265.2,0.236,2025,747.1,0,0.2302,-57.4,-0.0768,,,still files,,,88.283
+"Penumbra, Inc.",3841,2016,263.3,0.415,2021,747.6,29.7,0.2288,-7.5,-0.01,,,still files,,,65.763
+"Inari Medical, Inc.",3841,2021,277.0,0.983,2023,493.6,240.4,0.2218,-14.0,-0.0284,,,sold 2025,,2025,40.337
+CYNOSURE INC,3845,2014,292.4,0.294,2016,433.5,0,0.2177,27.3,0.0631,bought Palomar,,sold 2017,,2017,
+"Tandem Diabetes Care, Inc.",3841,2019,362.3,0.97,2024,940.2,0,0.2101,-99.1,-0.1054,,,still files,,,101.383
+"ABIOMED, INC.",3841,2015,329.5,0.431,2020,847.5,52.2,0.2029,229.6,0.2709,,,sold 2022,,2022,
+"AtriCure, Inc.",3841,2021,274.3,0.328,2025,534.5,0,0.1815,-9.4,-0.0177,,,still files,,,44.685
+ZOLL MEDICAL CORP,3845,2010,444.0,0.153,2011,523.7,0,0.1796,48.2,0.0921,,,sold 2012,,2012,
+WRIGHT MEDICAL GROUP N.V.,3842,2015,405.3,0.175,2019,920.9,478.4,0.1707,11.6,0.0126,merged with Tornier,,sold 2020,,2020,
+"ALIGN TECHNOLOGY, INC.",3842,2010,387.1,0.239,2015,845.5,195.2,0.1505,188.6,0.2231,,,still files,,,
+"NUVASIVE, INC",3841,2009,370.3,0.481,2014,762.4,50.9,0.1502,,,,,merged 2023,,2023,
+"UFP Technologies, Inc.",3841,2022,353.8,0.715,2025,602.8,212.2,0.1457,92.3,0.1532,bought DAS and others,foam and packaging parts,still files,,,
+Glaukos Corporation,3841,2021,294.0,0.307,2025,507.4,12.4,0.1438,-199.6,-0.3933,,,still files,,,63.218
+CANTEL MEDICAL LLC,3841,2011,321.7,0.174,2016,664.8,173.2,0.1354,97.3,0.1463,bought Byrne,,sold 2021,,2021,
+Warby Parker Inc.,3851,2021,540.8,0.374,2025,871.9,0,0.1268,-5.3,-0.0061,,glasses shops,still files,,,34.536
+NovoCure Limited,3841,2019,351.3,0.416,2024,605.2,0,0.1149,-170.5,-0.2817,,,still files,,,160.035
+SONOSITE INC,3841,2010,275.4,0.211,2011,306.0,0,0.1112,,,,,sold 2012,,2012,
+MERIT MEDICAL SYSTEMS INC,3841,2010,296.8,0.153,2015,542.1,252.9,0.0906,37.5,0.0692,bought BioSphere,,still files,,,
+MASIMO CORP,3845,2010,405.4,0.161,2015,630.1,37.4,0.0879,120.2,0.1908,,,still files,,,
+"GLOBUS MEDICAL, INC.",3841,2011,331.5,0.15,2016,564.0,183.5,0.0869,154.1,0.2733,,,still files,,,
+THORATEC CORP,3845,2009,280.0,0.302,2014,477.6,161.1,0.0865,69.9,0.1464,,,sold 2015,,2015,
+VOLCANO CORP,3845,2010,294.1,0.291,2013,393.7,69.4,0.08,-29.9,-0.076,,,sold 2015,,2015,16.084
+Natus Medical Inc,3845,2012,292.3,0.255,2017,501.0,244.5,0.0749,8.7,0.0174,bought CareFusion lines,,sold 2022,,2022,
+BIOVENTUS INC.,3841,2021,430.9,0.342,2025,568.1,0,0.0715,54.0,0.095,bought Misonix and Bioness,,still files,,,
+CYBERONICS INC,3845,2012,254.3,0.164,2014,291.6,0,0.0707,88.7,0.3041,,,merged 2015,,2015,
+MEDICAL ACTION INDUSTRIES INC,3842,2010,362.5,0.249,2013,441.6,0,0.068,6.3,0.0142,bought AVID,,sold 2014,,2014,
+"CRYOLIFE, INC.",3841,2018,262.8,0.386,2023,354.0,59.1,0.0493,5.7,0.0162,bought Jotec,,still files,,,
+NEVRO CORP.,3841,2017,326.7,0.43,2022,406.4,0,0.0446,6.2,0.0152,,,"sold 2025, far below its peak",,2025,
+The Beauty Health Company,3841,2021,260.1,1.184,2025,300.8,0,0.037,-20.8,-0.0692,,beauty treatments,still files,,,14.824
+SYNERON MEDICAL LTD.,3845,2012,263.6,0.155,2016,298.1,11.0,0.028,3.2,0.0108,bought Candela,,sold 2017,,2017,
+"SmileDirectClub, Inc.",3843,2018,423.2,1.9,2022,470.7,0,0.027,-262.1,-0.5568,,,still files,,,
+ICU MEDICAL INC/DE,3841,2010,283.0,0.236,2015,341.7,56.8,0.0267,68.6,0.2007,,,still files,,,
+"RTI SURGICAL, INC.",3842,2014,262.8,0.327,2018,280.9,21.0,0.0103,-2.5,-0.0089,bought Pioneer,,became Surgalign,,,
+InMode Ltd.,3845,2021,357.6,0.735,2025,370.5,0,0.0089,85.4,0.2305,,,still files,,,
+ACCURAY INCORPORATED,3841,2012,409.2,0.841,2017,383.4,3.9,-0.0136,-9.8,-0.0256,bought TomoTherapy,,still files,,,
+"HEARTWARE INTERNATIONAL, INC.",3841,2014,278.4,0.339,2015,276.8,7.0,-0.014,-37.2,-0.1345,,,sold 2016,,2016,23.805
+"MIMEDX GROUP, INC.",3841,2017,321.1,0.311,2022,267.8,0,-0.0356,-14.7,-0.055,,,still files,,,
+"INOGEN, INC.",3842,2018,358.1,0.436,2023,315.7,100.0,-0.0465,-109.4,-0.3465,,,still files,,,
+"AngioDynamics, Inc",3841,2012,341.9,0.541,2017,261.7,0,-0.0521,-14.2,-0.0542,bought Navilyst,,still files,,,
+STAAR Surgical Co,3851,2023,322.4,0.347,2025,239.4,0,-0.1382,-91.7,-0.383,,,still files,start after 2022: too young,,
+"AMERICAN SCIENCE & ENGINEERING, INC.",3844,2010,278.6,0.151,2015,103.0,0,-0.1805,-5.3,-0.0518,,security X-ray machines,still files,,,
+"SURGALIGN HOLDINGS, INC.",3842,2018,280.4,2.105,2022,82.0,0,-0.2646,-78.5,-0.9571,"same firm as RTI, spun lines",,bankrupt 2023,same firm as RTI Surgical,,
+"OraSure Technologies, Inc.",3841,2022,387.5,0.658,2025,115.0,8.7,-0.3385,-72.0,-0.6257,,virus tests,still files,,,
+LUMINEX CORP,3841,2020,417.4,0.247,2020,417.4,0,,42.4,0.1017,,,sold 2021,sold before the next report,2021,
+"Paragon 28, Inc.",3841,2024,256.2,0.184,2024,256.2,0,,-40.8,-0.1592,,,still files,start after 2022: too young,,
+WRIGHT MEDICAL GROUP INC,3842,2014,298.0,0.23,2014,298.0,0,,-99.8,-0.3349,bought BioMimetic and others,,still files,sold before the next report,2015,

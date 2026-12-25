@@ -26,7 +26,7 @@ Words used: **BPH** = benign enlarged prostate, which blocks urine. **Aquablatio
 | Item | What was tried |
 |---|---|
 | Surgery-centre payment for Aquablation, 2026 and 2027 | Company guide, Boston Scientific guide, searches. Latest found: $6,666, proposed for 2025. Rate files not opened, as instructed |
-| Final 2027 hospital rates for APC 5376 and 5375 | The Federal Register text gives the proposed 5376 rate only and points to rate files, which I did not open |
+| Final 2027 hospital rates for APC 5376 and 5375 | The Federal Register text gives the proposed 5376 rate only and points to rate files, which I did not open. $10,688 for 5376 seen in a search extract only |
 | Doctor fees by code: Aquablation and TURP final 2026; all codes 2027 | Federal Register text, CMS fact sheets, 10-K, calls. Only the work values, the conversion factor and the 2026 proposed units were found |
 | 2026 and 2027 fees for UroLift in office and robotic prostate removal | Same sources |
 | Cost of the WATER IV trial | Calls, 10-K part read. Only figure: $10M to $15M extra for the cancer programme in a year, from a 2025 talk |
@@ -34,7 +34,7 @@ Words used: **BPH** = benign enlarged prostate, which blocks urine. **Aquablatio
 | Exact handpieces in the field now | Only "normalized" on calls |
 | Procedures by payer, and private rates | Not disclosed. One old remark: private 20% to 30% above Medicare |
 | Gross margin by line | Not disclosed |
-| Usage by robot age or by HYDROS v AquaBeam, by quarter | Only "about 35% more" and cohort remarks |
+| Usage by HYDROS v AquaBeam, and by robot age for each quarter | Only "about 35% more". Yearly figures by age group were given at the investor day: see "Use by age of robot" |
 | Independent US count of all BPH operations, all payers, 2025-26 | Medicare part only, to 2024. NIDDK report runs to 2023 |
 | Waterjet repeat-operation rate in the 103,019-patient claims study | Abstract gives the total only. Journal PDF returned errors |
 | WATER III 12-month paper | Lecture mention only |
@@ -130,6 +130,18 @@ End base in 2022: 93, 114, 139, 167. Worldwide base at end 2025: 912. [R] [10-K]
 - A replacement brings about $315K after trade-in, up from $275K in Q1. [G] [Q3 call][q326]
 - In Q3, two robots went out on lease and revenue on three waits for cash. [G] [Q3 call][q326]
 - About 340 to 360 AquaBeams will be left in the US at the end of 2026. 2026 replacements: 50 to 60, against a first plan of 5 to 10. [G] [Q3 call][q326] This is a finite pool, worth about $110M at $315K each. [I]
+**Use by age of robot** (added 25 December 2026, after the review). [G] Investor day, February 2026, [slide 88](https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm) and [talk](https://stockanalysis.com/stocks/prct/transcripts/547559-investor-day-2026/):
+
+| US robots installed | Robots | 2025 procedures | A month per robot [I] | 2026 plan |
+|---|---|---|---|---|
+| Before 2025 | about 500 ("500 + accounts") | 36,000 | 5.9 | 38,000 |
+| In 2025 | 213 | about 7,000 | about 5.5 | 14,000 ("2x what they did in 2025") |
+| In 2026 | about 200 planned | none | n/a | 8,000 |
+| **All** | | **43,000** | 6.0 | **60,000**, the low end of the first guide |
+
+- The company now expects about 54,000 for 2026. If the newer groups did their usual 5.5, the oldest fell to about 5.5 a month. That last figure is the reviewer's estimate, not a company figure. [I]
+- So robots do not get busier with age. It supports flat use, and gives no support for a rise.
+
 - HYDROS sites do about 35% more procedures than AquaBeam sites. Management says surgeons move cases to hospitals with the newer robot. If so, some HYDROS gain is only a shift. [G] [Q3 call][q326]; [I]
 
 ### Service and outside the US
@@ -342,14 +354,15 @@ Company: 400,000 US BPH operations a year, 300,000 of them resective, in about 2
 
 | | 2023 | 2024 | 2025 | 2026 | 2027 |
 |---|---|---|---|---|---|
-| Aquablation (APC 5376) | $8,558 | ~$8,800 | $9,247 | **$9,672** | ~$10,797 proposed; final MISSING |
-| Laser, HoLEP, TURP (APC 5375) | n/a | ~$5,000 | n/a | $5,478 | MISSING |
+| Aquablation (APC 5376) | $8,558 | ~$8,800 | $9,247 | **$9,672** | ~$10,797 proposed; final $10,688* |
+| Laser, HoLEP, TURP (APC 5375) | n/a | ~$5,000 | n/a | $5,478 | $6,292 proposed [S] [news page](https://www.urologybillco.com/resources/weekly-news/urology-opps-billing-changes-2027); final MISSING |
 | Rezum (APC 5374) | n/a | n/a | n/a | $3,601 | MISSING |
 | Artery blocking (APC 5193) | n/a | n/a | $11,341 | ~$11,874 | n/a |
 
 [2023][q422], [2024][q423], [2025][q225c] on company calls. 2026: [laser and Rezum][bsx] and [level 6][hol], two Boston Scientific guides that quote Medicare; the $3,601 also appears in the [2027 rule][opps27]. 2027: [final rule text][opps27], which quotes the proposed rate for another code in the group. Artery blocking: [Terumo][terumo] (extract; the link gave "not found" on recheck), [2026 rule][opps26].
 
-- The hospital gets $4,194 more than for a laser case in 2026. After a $3,570 handpiece, $624 is left. [I] The 2027 gap is MISSING.
+- *$10,688 is **not confirmed**. The reviewer saw it in a search extract of a urology society's summary. I searched again and opened the Federal Register text: it gives the proposed $10,797 only.
+- The hospital gets $4,194 more than for a laser case in 2026. After a $3,570 handpiece, $624 is left. [I] For 2027 the gap is $4,505 on the proposed rates, or $4,396 with the unconfirmed final rate.
 - **Medicare turned down a move to a higher group.** The claims showed an average cost of $10,342 over 7,557 cases, against $9,746 for the group. [R] [2026 rule][opps26] So the average hospital loses about $670 on a Medicare case. [I]
 - **Artery blocking pays hospitals more than Aquablation.** Radiologists do it, not urologists. [I] Several insurers call it unproven. [S] [Premera][prem] (extract)
 
