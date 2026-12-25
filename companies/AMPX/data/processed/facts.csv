@@ -1,0 +1,780 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,8.23,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/ampx/history?range=1Y&period=Daily,secondary
+px_prev,Share price close,7.99,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/ampx/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high (intraday),24.23,USD,to 2026-12-24,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+px_52w_low,52-week low (intraday),5.15,USD,to 2026-12-24,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+px_2jun26,Share price close,22.91,USD,2026-06-02,reported,https://stockanalysis.com/api/symbol/s/ampx/history?range=1Y&period=Daily,secondary
+sh_basic,Common shares outstanding (cover),146643613,shares,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+mktcap_basic,"Market value, basic",1206.9,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/ampx/history?range=1Y&period=Daily,
+rev_q1_22,Revenue,2.11,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+rev_q2_22,Revenue,0.691,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+rev_q3_22,Revenue,0.816,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q4_22,Revenue,0.792,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rev_q1_23,Revenue,0.679,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q2_23,Revenue,1.632,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q3_23,Revenue,2.798,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q4_23,Revenue,3.944,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rev_q1_24,Revenue,2.336,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q2_24,Revenue,3.345,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q3_24,Revenue,7.855,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q4_24,Revenue,10.631,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rev_q1_25,Revenue,11.284,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q2_25,Revenue,15.067,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q3_25,Revenue,21.426,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q4_25,Revenue,25.234,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rev_q1_26,Revenue,28.536,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q2_26,Revenue,34.032,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_q3_26,Revenue,39.145,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_fy21,Revenue,2.772,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rev_fy22,Revenue,4.409,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rev_fy23,Revenue,9.053,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rev_fy24,Revenue,24.167,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rev_fy25,Revenue,73.011,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rev_9m_25,Revenue,47.777,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_9m_26,Revenue,101.713,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rev_ltm_q3_26,Revenue,126.947,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+cogs_q1_22,Cost of revenue,3.149,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+cogs_q2_22,Cost of revenue,2.055,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+cogs_q3_22,Cost of revenue,2.326,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q4_22,Cost of revenue,2.471,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cogs_q1_23,Cost of revenue,4.196,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q2_23,Cost of revenue,4.664,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q3_23,Cost of revenue,7.046,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q4_23,Cost of revenue,7.823,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cogs_q1_24,Cost of revenue,6.781,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q2_24,Cost of revenue,9.876,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q3_24,Cost of revenue,12.956,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q4_24,Cost of revenue,12.884,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cogs_q1_25,Cost of revenue,13.645,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q2_25,Cost of revenue,13.727,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q3_25,Cost of revenue,18.108,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q4_25,Cost of revenue,19.267,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cogs_q1_26,Cost of revenue,22.796,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q2_26,Cost of revenue,24.752,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_q3_26,Cost of revenue,28.63,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_fy21,Cost of revenue,7.101,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cogs_fy22,Cost of revenue,10.063,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cogs_fy23,Cost of revenue,23.729,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cogs_fy24,Cost of revenue,42.497,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cogs_fy25,Cost of revenue,64.747,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cogs_9m_25,Cost of revenue,45.48,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_9m_26,Cost of revenue,76.178,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cogs_ltm_q3_26,Cost of revenue,95.445,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+gp_q1_22,Gross profit,-1.039,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+gp_q2_22,Gross profit,-1.364,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+gp_q3_22,Gross profit,-1.51,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q4_22,Gross profit,-1.679,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+gp_q1_23,Gross profit,-3.517,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q2_23,Gross profit,-3.032,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q3_23,Gross profit,-4.248,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q4_23,Gross profit,-3.879,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+gp_q1_24,Gross profit,-4.445,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q2_24,Gross profit,-6.531,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q3_24,Gross profit,-5.101,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q4_24,Gross profit,-2.253,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+gp_q1_25,Gross profit,-2.361,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q2_25,Gross profit,1.34,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q3_25,Gross profit,3.318,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q4_25,Gross profit,5.967,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+gp_q1_26,Gross profit,5.74,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q2_26,Gross profit,9.28,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_q3_26,Gross profit,10.515,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_fy21,Gross profit,-4.329,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+gp_fy22,Gross profit,-5.654,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+gp_fy23,Gross profit,-14.676,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+gp_fy24,Gross profit,-18.33,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+gp_fy25,Gross profit,8.264,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+gp_9m_25,Gross profit,2.297,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_9m_26,Gross profit,25.535,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+gp_ltm_q3_26,Gross profit,31.502,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+rd_q1_22,Research and development,0.369,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+rd_q2_22,Research and development,0.478,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+rd_q3_22,Research and development,0.49,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q4_22,Research and development,0.688,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rd_q1_23,Research and development,0.8,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q2_23,Research and development,0.772,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q3_23,Research and development,0.815,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q4_23,Research and development,1.29,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rd_q1_24,Research and development,1.581,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q2_24,Research and development,1.662,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q3_24,Research and development,1.817,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q4_24,Research and development,2.284,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rd_q1_25,Research and development,2.003,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q2_25,Research and development,2.162,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q3_25,Research and development,2.509,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q4_25,Research and development,2.756,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+rd_q1_26,Research and development,3.799,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q2_26,Research and development,4.099,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_q3_26,Research and development,6.407,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_fy21,Research and development,1.45,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rd_fy22,Research and development,2.027,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rd_fy23,Research and development,3.677,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rd_fy24,Research and development,7.344,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rd_fy25,Research and development,9.43,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+rd_9m_25,Research and development,6.674,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_9m_26,Research and development,14.305,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+rd_ltm_q3_26,Research and development,17.061,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+sga_q1_22,"Selling, general and administrative",1.502,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+sga_q2_22,"Selling, general and administrative",2.319,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+sga_q3_22,"Selling, general and administrative",2.323,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q4_22,"Selling, general and administrative",4.28,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sga_q1_23,"Selling, general and administrative",5.434,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q2_23,"Selling, general and administrative",6.279,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q3_23,"Selling, general and administrative",4.068,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q4_23,"Selling, general and administrative",4.575,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sga_q1_24,"Selling, general and administrative",4.293,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q2_24,"Selling, general and administrative",4.739,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q3_24,"Selling, general and administrative",4.335,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q4_24,"Selling, general and administrative",5.359,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sga_q1_25,"Selling, general and administrative",5.307,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q2_25,"Selling, general and administrative",5.991,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q3_25,"Selling, general and administrative",5.501,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q4_25,"Selling, general and administrative",6.157,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sga_q1_26,"Selling, general and administrative",8.628,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q2_26,"Selling, general and administrative",9.479,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_q3_26,"Selling, general and administrative",8.834,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_fy21,"Selling, general and administrative",4.844,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sga_fy22,"Selling, general and administrative",10.36,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sga_fy23,"Selling, general and administrative",20.356,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sga_fy24,"Selling, general and administrative",18.726,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sga_fy25,"Selling, general and administrative",22.956,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sga_9m_25,"Selling, general and administrative",16.799,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_9m_26,"Selling, general and administrative",26.941,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sga_ltm_q3_26,"Selling, general and administrative",33.098,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+impair_q1_22,Impairment and other operating expense,0.0,USD m,Q1 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q2_22,Impairment and other operating expense,0.0,USD m,Q2 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q3_22,Impairment and other operating expense,0.0,USD m,Q3 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q4_22,Impairment and other operating expense,0.0,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q1_23,Impairment and other operating expense,0.0,USD m,Q1 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q2_23,Impairment and other operating expense,0.0,USD m,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q3_23,Impairment and other operating expense,0.0,USD m,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q4_23,Impairment and other operating expense,0.0,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q1_24,Impairment and other operating expense,0.0,USD m,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q2_24,Impairment and other operating expense,0.0,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q3_24,Impairment and other operating expense,0.0,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q4_24,Impairment and other operating expense,1.862,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q1_25,Impairment and other operating expense,0.0,USD m,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q2_25,Impairment and other operating expense,0.0,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q3_25,Impairment and other operating expense,0.0,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q4_25,Impairment and other operating expense,22.524,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q1_26,Impairment and other operating expense,0.0,USD m,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q2_26,Impairment and other operating expense,0.0,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_q3_26,Impairment and other operating expense,0.0,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_fy21,Impairment and other operating expense,0.0,USD m,FY2021,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_fy22,Impairment and other operating expense,0.0,USD m,FY2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_fy23,Impairment and other operating expense,0.0,USD m,FY2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_fy24,Impairment and other operating expense,1.862,USD m,FY2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_fy25,Impairment and other operating expense,22.524,USD m,FY2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_9m_25,Impairment and other operating expense,0.0,USD m,9M 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_9m_26,Impairment and other operating expense,0.0,USD m,9M 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+impair_ltm_q3_26,Impairment and other operating expense,22.524,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: operating expenses less R&D less SG&A
+opinc_q1_22,Operating income,-2.91,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+opinc_q2_22,Operating income,-4.161,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+opinc_q3_22,Operating income,-4.323,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q4_22,Operating income,-6.647,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+opinc_q1_23,Operating income,-9.751,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q2_23,Operating income,-10.083,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q3_23,Operating income,-9.131,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q4_23,Operating income,-9.744,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+opinc_q1_24,Operating income,-10.319,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q2_24,Operating income,-12.932,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q3_24,Operating income,-11.253,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q4_24,Operating income,-11.758,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+opinc_q1_25,Operating income,-9.671,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q2_25,Operating income,-6.813,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q3_25,Operating income,-4.692,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q4_25,Operating income,-25.47,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+opinc_q1_26,Operating income,-6.687,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q2_26,Operating income,-4.298,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_q3_26,Operating income,-4.726,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_fy21,Operating income,-10.623,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+opinc_fy22,Operating income,-18.041,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+opinc_fy23,Operating income,-38.709,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+opinc_fy24,Operating income,-46.262,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+opinc_fy25,Operating income,-46.646,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+opinc_9m_25,Operating income,-21.176,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_9m_26,Operating income,-15.711,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+opinc_ltm_q3_26,Operating income,-41.181,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+ni_q1_22,Net income,-2.878,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+ni_q2_22,Net income,-4.154,USD m,Q2 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+ni_q3_22,Net income,-4.244,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q4_22,Net income,-6.056,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+ni_q1_23,Net income,-9.102,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q2_23,Net income,-9.448,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q3_23,Net income,-8.492,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q4_23,Net income,-9.734,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+ni_q1_24,Net income,-9.886,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q2_24,Net income,-12.517,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q3_24,Net income,-10.85,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q4_24,Net income,-11.418,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+ni_q1_25,Net income,-9.371,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q2_25,Net income,-6.37,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q3_25,Net income,-3.892,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q4_25,Net income,-24.391,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+ni_q1_26,Net income,-5.046,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q2_26,Net income,-3.154,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_q3_26,Net income,-3.499,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_fy21,Net income,-9.896,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+ni_fy22,Net income,-17.332,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+ni_fy23,Net income,-36.776,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+ni_fy24,Net income,-44.671,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+ni_fy25,Net income,-44.024,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+ni_9m_25,Net income,-19.633,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_9m_26,Net income,-11.699,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+ni_ltm_q3_26,Net income,-36.09,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+sbc_q1_22,Stock compensation,0.456,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+sbc_q2_22,Stock compensation,0.89,USD m,Q2 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"derived: 6M less Q1; CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+sbc_q3_22,Stock compensation,0.777,USD m,Q3 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+sbc_q4_22,Stock compensation,0.586,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sbc_q1_23,Stock compensation,0.726,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_q2_23,Stock compensation,0.924,USD m,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+sbc_q3_23,Stock compensation,1.115,USD m,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+sbc_q4_23,Stock compensation,1.115,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sbc_q1_24,Stock compensation,1.247,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_q2_24,Stock compensation,1.941,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+sbc_q3_24,Stock compensation,1.72,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+sbc_q4_24,Stock compensation,2.435,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sbc_q1_25,Stock compensation,1.822,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_q2_25,Stock compensation,1.906,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+sbc_q3_25,Stock compensation,1.763,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+sbc_q4_25,Stock compensation,1.919,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+sbc_q1_26,Stock compensation,2.058,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_q2_26,Stock compensation,2.541,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+sbc_q3_26,Stock compensation,2.472,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+sbc_fy21,Stock compensation,2.473,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sbc_fy22,Stock compensation,2.709,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sbc_fy23,Stock compensation,3.88,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sbc_fy24,Stock compensation,7.343,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sbc_fy25,Stock compensation,7.41,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+sbc_9m_25,Stock compensation,5.491,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_9m_26,Stock compensation,7.071,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+sbc_ltm_q3_26,Stock compensation,8.99,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+cfo_q1_22,Cash from operations,-3.043,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+cfo_q2_22,Cash from operations,-2.449,USD m,Q2 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"derived: 6M less Q1; CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+cfo_q3_22,Cash from operations,-2.692,USD m,Q3 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+cfo_q4_22,Cash from operations,-5.698,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cfo_q1_23,Cash from operations,-6.492,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_q2_23,Cash from operations,-5.583,USD m,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+cfo_q3_23,Cash from operations,-8.678,USD m,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+cfo_q4_23,Cash from operations,-4.8,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cfo_q1_24,Cash from operations,-9.779,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_q2_24,Cash from operations,-7.959,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+cfo_q3_24,Cash from operations,-9.529,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+cfo_q4_24,Cash from operations,-6.085,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cfo_q1_25,Cash from operations,-14.126,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_q2_25,Cash from operations,-4.265,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+cfo_q3_25,Cash from operations,-9.246,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+cfo_q4_25,Cash from operations,-3.497,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+cfo_q1_26,Cash from operations,-37.275,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_q2_26,Cash from operations,-2.851,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+cfo_q3_26,Cash from operations,-7.838,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+cfo_fy21,Cash from operations,-8.016,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cfo_fy22,Cash from operations,-13.882,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cfo_fy23,Cash from operations,-25.553,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cfo_fy24,Cash from operations,-33.352,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cfo_fy25,Cash from operations,-31.134,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+cfo_9m_25,Cash from operations,-27.637,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_9m_26,Cash from operations,-47.964,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+cfo_ltm_q3_26,Cash from operations,-51.461,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+capex_q1_22,Capital spending,0.034,USD m,Q1 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"reported (unaudited); CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+capex_q2_22,Capital spending,0.16,USD m,Q2 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"derived: 6M less Q1; CAUTION may be the shell company (Kensington Capital Acquisition Corp. IV) before the Sept 2022 merger, not Amprius"
+capex_q3_22,Capital spending,0.553,USD m,Q3 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+capex_q4_22,Capital spending,0.734,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+capex_q1_23,Capital spending,1.14,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_q2_23,Capital spending,1.728,USD m,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+capex_q3_23,Capital spending,8.931,USD m,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+capex_q4_23,Capital spending,5.751,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+capex_q1_24,Capital spending,3.896,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_q2_24,Capital spending,1.605,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+capex_q3_24,Capital spending,1.333,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+capex_q4_24,Capital spending,-3.627,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+capex_q1_25,Capital spending,0.913,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_q2_25,Capital spending,0.716,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+capex_q3_25,Capital spending,0.414,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+capex_q4_25,Capital spending,2.357,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: year less 9M
+capex_q1_26,Capital spending,0.98,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_q2_26,Capital spending,1.819,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 6M less Q1
+capex_q3_26,Capital spending,5.18,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: 9M less 6M
+capex_fy21,Capital spending,0.609,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+capex_fy22,Capital spending,1.481,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+capex_fy23,Capital spending,17.55,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+capex_fy24,Capital spending,3.207,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+capex_fy25,Capital spending,4.4,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (audited)
+capex_9m_25,Capital spending,2.043,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_9m_26,Capital spending,7.979,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,reported (unaudited)
+capex_ltm_q3_26,Capital spending,10.336,USD m,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,derived: FY2025 less 9M 2025 plus 9M 2026
+rpo_q3_22,Remaining performance obligations (all due within a year),8.447,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q4_22,Remaining performance obligations (all due within a year),10.1,USD m,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q1_23,Remaining performance obligations (all due within a year),11.0,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q2_23,Remaining performance obligations (all due within a year),10.4,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q3_23,Remaining performance obligations (all due within a year),11.3,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q4_23,Remaining performance obligations (all due within a year),9.4,USD m,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q1_24,Remaining performance obligations (all due within a year),14.0,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q2_24,Remaining performance obligations (all due within a year),18.5,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q3_24,Remaining performance obligations (all due within a year),14.4,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q4_24,Remaining performance obligations (all due within a year),15.9,USD m,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q1_25,Remaining performance obligations (all due within a year),36.8,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q2_25,Remaining performance obligations (all due within a year),29.1,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q3_25,Remaining performance obligations (all due within a year),53.3,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q4_25,Remaining performance obligations (all due within a year),44.5,USD m,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q1_26,Remaining performance obligations (all due within a year),46.1,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q2_26,Remaining performance obligations (all due within a year),36.5,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+rpo_q3_26,Remaining performance obligations (all due within a year),46.0,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q3_22,Cash,73.803,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q4_22,Cash,69.696,USD m,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q1_23,Cash,64.187,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q2_23,Cash,65.01,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q3_23,Cash,53.396,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q4_23,Cash,45.761,USD m,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q1_24,Cash,39.045,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q2_24,Cash,46.447,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q3_24,Cash,35.045,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q4_24,Cash,55.155,USD m,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q1_25,Cash,48.417,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q2_25,Cash,54.189,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q3_25,Cash,73.224,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q4_25,Cash,90.465,USD m,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q1_26,Cash,62.352,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q2_26,Cash,74.517,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+cash_q3_26,Cash,60.685,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q3_22,Inventory,0.503,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q4_22,Inventory,0.5,USD m,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q1_23,Inventory,0.845,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q2_23,Inventory,0.503,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q3_23,Inventory,0.487,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q4_23,Inventory,0.73,USD m,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q1_24,Inventory,0.858,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q2_24,Inventory,1.527,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q3_24,Inventory,2.664,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q4_24,Inventory,6.574,USD m,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q1_25,Inventory,4.003,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q2_25,Inventory,4.335,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q3_25,Inventory,4.679,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q4_25,Inventory,6.735,USD m,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q1_26,Inventory,8.246,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q2_26,Inventory,11.51,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+inv_q3_26,Inventory,15.89,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q3_22,Receivables,0.782,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q4_22,Receivables,0.7,USD m,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q1_23,Receivables,0.555,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q2_23,Receivables,1.13,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q3_23,Receivables,1.887,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q4_23,Receivables,1.3,USD m,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q1_24,Receivables,1.442,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q2_24,Receivables,1.738,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q3_24,Receivables,4.59,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q4_24,Receivables,5.6,USD m,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q1_25,Receivables,10.396,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q2_25,Receivables,10.766,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q3_25,Receivables,21.917,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q4_25,Receivables,23.737,USD m,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q1_26,Receivables,35.261,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q2_26,Receivables,40.65,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+ar_q3_26,Receivables,45.859,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q3_22,Prepaid and other current assets,2.319,USD m,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q4_22,Prepaid and other current assets,2.394,USD m,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q1_23,Prepaid and other current assets,1.841,USD m,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q2_23,Prepaid and other current assets,1.479,USD m,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q3_23,Prepaid and other current assets,2.738,USD m,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q4_23,Prepaid and other current assets,1.987,USD m,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q1_24,Prepaid and other current assets,3.351,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q2_24,Prepaid and other current assets,2.172,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q3_24,Prepaid and other current assets,2.641,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q4_24,Prepaid and other current assets,1.454,USD m,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q1_25,Prepaid and other current assets,3.307,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q2_25,Prepaid and other current assets,2.564,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q3_25,Prepaid and other current assets,6.884,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q4_25,Prepaid and other current assets,5.5,USD m,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q1_26,Prepaid and other current assets,8.095,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q2_26,Prepaid and other current assets,4.907,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+prepaid_q3_26,Prepaid and other current assets,18.901,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q3_22,Common shares outstanding,84.254,m shares,Q3 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q4_22,Common shares outstanding,84.61,m shares,Q4 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q1_23,Common shares outstanding,84.61,m shares,Q1 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q2_23,Common shares outstanding,84.61,m shares,Q2 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q3_23,Common shares outstanding,84.61,m shares,Q3 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q4_23,Common shares outstanding,88.869,m shares,Q4 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q1_24,Common shares outstanding,92.274,m shares,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q2_24,Common shares outstanding,107.978,m shares,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q3_24,Common shares outstanding,111.339,m shares,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q4_24,Common shares outstanding,116.934,m shares,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q1_25,Common shares outstanding,120.546,m shares,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q2_25,Common shares outstanding,125.076,m shares,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q3_25,Common shares outstanding,130.444,m shares,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q4_25,Common shares outstanding,134.537,m shares,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q1_26,Common shares outstanding,139.284,m shares,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q2_26,Common shares outstanding,146.081,m shares,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+shout_q3_26,Common shares outstanding,146.634,m shares,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,"point in time, reported"
+gm_q1_22,Gross margin,-49.2,percent,Q1 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+gm_q2_22,Gross margin,-197.4,percent,Q2 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+gm_q3_22,Gross margin,-185.0,percent,Q3 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+gm_q4_22,Gross margin,-212.0,percent,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q4_22,Implied net orders = revenue + change in RPO,2.4,USD m,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q4_22,Implied book to bill,3.09,x,Q4 2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q1_23,Gross margin,-518.0,percent,Q1 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q1_23,Implied net orders = revenue + change in RPO,1.6,USD m,Q1 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q1_23,Implied book to bill,2.33,x,Q1 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q2_23,Gross margin,-185.8,percent,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q2_23,Implied net orders = revenue + change in RPO,1.0,USD m,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q2_23,Implied book to bill,0.63,x,Q2 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q3_23,Gross margin,-151.8,percent,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q3_23,Implied net orders = revenue + change in RPO,3.7,USD m,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q3_23,Implied book to bill,1.32,x,Q3 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q4_23,Gross margin,-98.4,percent,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q4_23,Implied net orders = revenue + change in RPO,2.0,USD m,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q4_23,Implied book to bill,0.52,x,Q4 2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q1_24,Gross margin,-190.3,percent,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q1_24,Implied net orders = revenue + change in RPO,6.9,USD m,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q1_24,Implied book to bill,2.97,x,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q2_24,Gross margin,-195.2,percent,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q2_24,Implied net orders = revenue + change in RPO,7.8,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q2_24,Implied book to bill,2.35,x,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q3_24,Gross margin,-64.9,percent,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q3_24,Implied net orders = revenue + change in RPO,3.8,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q3_24,Implied book to bill,0.48,x,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q4_24,Gross margin,-21.2,percent,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q4_24,Implied net orders = revenue + change in RPO,12.1,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q4_24,Implied book to bill,1.14,x,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q1_25,Gross margin,-20.9,percent,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q1_25,Implied net orders = revenue + change in RPO,32.2,USD m,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q1_25,Implied book to bill,2.85,x,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q2_25,Gross margin,8.9,percent,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q2_25,Implied net orders = revenue + change in RPO,7.4,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q2_25,Implied book to bill,0.49,x,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q3_25,Gross margin,15.5,percent,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q3_25,Implied net orders = revenue + change in RPO,45.6,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q3_25,Implied book to bill,2.13,x,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q4_25,Gross margin,23.6,percent,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q4_25,Implied net orders = revenue + change in RPO,16.4,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q4_25,Implied book to bill,0.65,x,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q1_26,Gross margin,20.1,percent,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q1_26,Implied net orders = revenue + change in RPO,30.1,USD m,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q1_26,Implied book to bill,1.06,x,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q2_26,Gross margin,27.3,percent,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q2_26,Implied net orders = revenue + change in RPO,24.4,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q2_26,Implied book to bill,0.72,x,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_q3_26,Gross margin,26.9,percent,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,gross profit / revenue
+orders_q3_26,Implied net orders = revenue + change in RPO,48.6,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,RPO includes deferred revenue and grants
+btb_q3_26,Implied book to bill,1.24,x,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_fy2022,Gross margin,-128.2,percent,FY2022,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_fy2023,Gross margin,-162.1,percent,FY2023,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_fy2024,Gross margin,-75.8,percent,FY2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_fy2025,Gross margin,11.3,percent,FY2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_9m_2026,Gross margin,25.1,percent,9M 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+gm_ltm_q3_2026,Gross margin,24.8,percent,LTM Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+rev_na_q1_25,Revenue North America,1.92,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928725000040/ampx-20250331.htm,
+rev_emea_q1_25,"Revenue Europe, Middle East, Africa",6.3,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928725000040/ampx-20250331.htm,
+rev_apac_q1_25,Revenue Asia Pacific,3.06,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928725000040/ampx-20250331.htm,
+rev_na_q2_25,Revenue North America,2.06,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025038983/ampx-20250630.htm,
+rev_emea_q2_25,"Revenue Europe, Middle East, Africa",11.85,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025038983/ampx-20250630.htm,
+rev_apac_q2_25,Revenue Asia Pacific,1.15,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025038983/ampx-20250630.htm,
+rev_na_q3_25,Revenue North America,5.28,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025050308/ampx-20250930.htm,
+rev_emea_q3_25,"Revenue Europe, Middle East, Africa",13.91,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025050308/ampx-20250930.htm,
+rev_apac_q3_25,Revenue Asia Pacific,2.24,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000162828025050308/ampx-20250930.htm,
+rev_na_q4_25,Revenue North America,2.5,USD m,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,year less nine months
+rev_emea_q4_25,"Revenue Europe, Middle East, Africa",20.5,USD m,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,year less nine months
+rev_apac_q4_25,Revenue Asia Pacific,2.2,USD m,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,year less nine months
+rev_na_q1_26,Revenue North America,6.06,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+rev_emea_q1_26,"Revenue Europe, Middle East, Africa",16.52,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+rev_apac_q1_26,Revenue Asia Pacific,5.96,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+rev_na_q2_26,Revenue North America,5.6,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+rev_emea_q2_26,"Revenue Europe, Middle East, Africa",23.31,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+rev_apac_q2_26,Revenue Asia Pacific,5.12,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+rev_na_q3_26,Revenue North America,12.2,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+rev_emea_q3_26,"Revenue Europe, Middle East, Africa",23.26,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+rev_apac_q3_26,Revenue Asia Pacific,3.68,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+rev_na_fy24,Revenue North America,8.2,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_emea_fy24,"Revenue Europe, Middle East, Africa",10.7,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_apac_fy24,Revenue Asia Pacific,5.3,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_na_fy25,Revenue North America,11.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_emea_fy25,"Revenue Europe, Middle East, Africa",52.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_apac_fy25,Revenue Asia Pacific,8.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_ukr_fy24,Revenue from customers based in Ukraine,6.4,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_fy24,Share of revenue from customers based in Ukraine,26,percent,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_ukr_fy25,Revenue from customers based in Ukraine,33.0,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_fy25,Share of revenue from customers based in Ukraine,45,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_ukr_q1_25,Revenue from customers based in Ukraine,4.6,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q1_25,Share of revenue from customers based in Ukraine,41,percent,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+rev_ukr_q2_25,Revenue from customers based in Ukraine,8.2,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q2_25,Share of revenue from customers based in Ukraine,54,percent,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+rev_ukr_q3_25,Revenue from customers based in Ukraine,8.9,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q3_25,Share of revenue from customers based in Ukraine,42,percent,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+rev_ukr_q4_25,Revenue from customers based in Ukraine,11.3,USD m,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q4_25,Share of revenue from customers based in Ukraine,45,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+rev_ukr_q1_26,Revenue from customers based in Ukraine,10.0,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q1_26,Share of revenue from customers based in Ukraine,35,percent,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+rev_ukr_q2_26,Revenue from customers based in Ukraine,10.4,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q2_26,Share of revenue from customers based in Ukraine,31,percent,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+rev_ukr_q3_26,Revenue from customers based in Ukraine,8.7,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_q3_26,Share of revenue from customers based in Ukraine,22,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+rev_ukr_9m_26,Revenue from customers based in Ukraine,29.1,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,excludes European makers whose drones end up in Ukraine
+ukr_share_9m_26,Share of revenue from customers based in Ukraine,29,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+exukr_growth_q3_26,Growth of sales outside Ukraine-based customers,143,percent,Q3 2026 vs Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,30.4 vs 12.5
+mix_uav,Share of sales from drones,75,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/721824-canaccord-genuity-s-46th-annual-growth-conference/,rest mainly light electric vehicles
+mix_sicore_q1_26,SiCore share of sales,97,percent,Q1 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,
+mix_sicore_q2_26,SiCore share of sales,98,percent,Q2 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+sales_via_packers,Share of cells sold to battery pack makers (about),50,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/582706-the-38th-annual-roth-conference/,
+bom_lo,"Battery share of drone parts cost, low",5,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,
+bom_hi,"Battery share of drone parts cost, high",15,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,
+packs_yr,"Packs bought per drone a year, company sizing (2 to 3)",2.5,packs,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/660082-21st-annual-needham-technology-media-consumer-conference/,midpoint
+riv_2nd,"Second largest rival, most sales a year",80,USD m,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+riv_3rd,"Third largest rival, most sales a year",40,USD m,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+cust_q1_24,Customers shipped to in quarter,82,customers,Q1 2024,guidance,https://stockanalysis.com/stocks/ampx/transcripts/178158-q1-2024/,
+cust_q3_24,Customers shipped to in quarter,94,customers,Q3 2024,guidance,https://stockanalysis.com/stocks/ampx/transcripts/220412-q3-2024/,
+cust_q4_24,Customers shipped to in quarter,98,customers,Q4 2024,guidance,https://stockanalysis.com/stocks/ampx/transcripts/248804-q4-2024/,
+cust_q2_25,Customers shipped to in quarter,93,customers,Q2 2025,guidance,https://stockanalysis.com/stocks/ampx/transcripts/344526-q2-2025/,
+cust_q3_25,Customers shipped to in quarter,159,customers,Q3 2025,guidance,https://stockanalysis.com/stocks/ampx/transcripts/372665-q3-2025/,
+cust_fy24,Customers shipped to in year,235,customers,FY2024,guidance,https://stockanalysis.com/stocks/ampx/transcripts/329289-q1-2025/,
+cust_cum,Cumulative customers,550,customers,Mar 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/403377-q4-2025/,
+top1_fy25,Largest customer share of revenue,37,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,27.1 USD m
+top3_q3_26,"Three customers above 10%, combined share",49,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+top2_9m_26,"Two customers above 10%, combined share",30,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+ar_top3,Three customers share of receivables,64,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+billhold_q1_25,Bill-and-hold revenue,5.4,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+billhold_q2_25,Bill-and-hold revenue,6.2,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+billhold_q3_25,Bill-and-hold revenue,4.5,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+billhold_q1_26,Bill-and-hold revenue,5.8,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+billhold_q2_26,Bill-and-hold revenue,0,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+billhold_q3_26,Bill-and-hold revenue,0,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+billhold_undel_mar26,Bill-and-hold goods not yet delivered,17.1,USD m,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+billhold_undel_jun26,Bill-and-hold goods not yet delivered,3.0,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+dso_q3_26,Receivable days,108,days,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,receivables / revenue x 92
+dso_q3_25,Receivable days,94,days,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json,
+cap_gwh,Contract capacity claimed (at least),2.0,GWh a year,Feb-Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+cap_us_mwh_lo,"US capacity to be added, low",270,MWh a year,by about 2028,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+cap_us_mwh_hi,"US capacity to be added, high",300,MWh a year,by about 2028,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+cap_us_rev,Revenue capacity of that US addition,200,USD m a year,2030,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+price_floor,"Long-run cell price floor, 70% cylindrical",350,USD per kWh,2026-11,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+price_pack_lo,"Pack-level price, low",600,USD per kWh,2026-11,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,pack level
+price_pack_hi,"Pack-level price, high",1300,USD per kWh,2026-11,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,pack level
+price_implied_us,Implied price of US capacity (200 / 285 MWh),702,USD per kWh,2030,inference,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+vol_impl_lo,Implied 2026 volume at 700 USD/kWh,207,MWh,FY2026E,inference,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,145 USD m guide
+vol_impl_hi,Implied 2026 volume at 350 USD/kWh,414,MWh,FY2026E,inference,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,145 USD m guide
+util_impl_hi,Implied highest use of 2 GWh claimed capacity,21,percent,FY2026E,inference,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+bnef_pack,World average battery pack price,117,USD per kWh,2026,reported,https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/,secondary
+bnef_bev_cell,Average battery electric car cell price,78,USD per kWh,2026,reported,https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/,secondary
+bnef_na_pack,North America pack price,145,USD per kWh,2026,reported,https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/,secondary
+bnef_cn_pack,China pack price,88,USD per kWh,2026,reported,https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/,secondary
+gm_exco_9m26,Gross margin without Colorado costs,26.3,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+freight_q3,Freight as share of revenue,11,percent,Q3 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+freight_save,Margin gain from sea freight,5,points,2027,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+gm_prod_lo,"Product margin range, low (low 20s)",20,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,said as low 20s
+gm_prod_hi,"Product margin range, high (high 30s)",38,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,said as high 30s
+g_rev26,2026 revenue,145,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_gm26,2026 gross margin at least,28,percent,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_ebitda26,2026 adjusted EBITDA at least,2.5,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_grant26,Government grant income inside the 2026 outlook,8.0,USD m,Nov 2026,guidance,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm,
+g_netloss26,"2026 net loss to common, at most",10,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_capex26,"2026 capital spending, at most",10,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_q4rev,Q4 2026 revenue implied,43.3,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_rev30,2030 revenue capacity target,800,USD m,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_gm30,2030 gross margin above,30,percent,Nov 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+g_ebm30,2030 adjusted EBITDA margin at least,20,percent,Aug 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+g_rev26_mar,"2026 revenue, first guide",125,USD m,Mar 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/403377-q4-2025/,
+g_rev26_may,2026 revenue guide,130,USD m,May 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,
+g_rev26_aug,2026 revenue guide,140,USD m,Aug 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+g_ebitda26_aug,2026 adjusted EBITDA guide (more than),4,USD m,Aug 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+g_rev30_old,2030 capacity target before November,600,USD m,Aug 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/662391-q2-2026/,
+g_ebitda26_exgrant,2026 adjusted EBITDA outlook without grant income,-5.3,USD m,FY2026E,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm,2.7 less 8.0
+g_q4gm_impl,Q4 gross margin needed for 28%,34.9,percent,Q4 2026,inference,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+ebitda_9m26,"Adjusted EBITDA, November definition",-3.14,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm,
+ebitda_h1_aug,Adjusted EBITDA H1 as shown in August,-2.781,USD m,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000056/ampx-2026x08x04x8kex991.htm,
+ebitda_h1_nov,Adjusted EBITDA H1 implied in November,-2.112,USD m,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm,9M -3.140 less Q3 -1.028
+ebitda_h1_diff,Lift from keeping grant income in,0.669,USD m,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm,
+cons_rev2026_lo,Broker revenue estimate lo,144.248,USD m,FY2026,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_rev2026_avg,Broker revenue estimate avg,145.028,USD m,FY2026,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_rev2026_hi,Broker revenue estimate hi,145.348,USD m,FY2026,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_ebitda2026,Broker EBITDA estimate,4.779,USD m,FY2026,consensus,raw/fmp_estimates.json (FMP financial-estimates),
+cons_rev2027_lo,Broker revenue estimate lo,199.588,USD m,FY2027,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_rev2027_avg,Broker revenue estimate avg,212.506,USD m,FY2027,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_rev2027_hi,Broker revenue estimate hi,228.545,USD m,FY2027,consensus,raw/fmp_estimates.json (FMP financial-estimates),9 analysts
+cons_ebitda2027,Broker EBITDA estimate,19.643,USD m,FY2027,consensus,raw/fmp_estimates.json (FMP financial-estimates),
+cons_rev2028_lo,Broker revenue estimate lo,261.136,USD m,FY2028,consensus,raw/fmp_estimates.json (FMP financial-estimates),8 analysts
+cons_rev2028_avg,Broker revenue estimate avg,352.859,USD m,FY2028,consensus,raw/fmp_estimates.json (FMP financial-estimates),8 analysts
+cons_rev2028_hi,Broker revenue estimate hi,456.677,USD m,FY2028,consensus,raw/fmp_estimates.json (FMP financial-estimates),8 analysts
+cons_ebitda2028,Broker EBITDA estimate,78.724,USD m,FY2028,consensus,raw/fmp_estimates.json (FMP financial-estimates),
+cons_rev2029_lo,Broker revenue estimate lo,419.882,USD m,FY2029,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_rev2029_avg,Broker revenue estimate avg,471.317,USD m,FY2029,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_rev2029_hi,Broker revenue estimate hi,527.984,USD m,FY2029,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_ebitda2029,Broker EBITDA estimate,101.152,USD m,FY2029,consensus,raw/fmp_estimates.json (FMP financial-estimates),
+cons_rev2030_lo,Broker revenue estimate lo,550.252,USD m,FY2030,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_rev2030_avg,Broker revenue estimate avg,617.657,USD m,FY2030,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_rev2030_hi,Broker revenue estimate hi,691.919,USD m,FY2030,consensus,raw/fmp_estimates.json (FMP financial-estimates),6 analysts
+cons_ebitda2030,Broker EBITDA estimate,149.839,USD m,FY2030,consensus,raw/fmp_estimates.json (FMP financial-estimates),
+pt_avg,Average price target,19.2,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ampx/forecast/,11 analysts
+pt_lo,Lowest price target,14,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/ampx/forecast/,
+pt_hi,Highest price target,26,USD,2026-11-19,consensus,https://stockanalysis.com/stocks/ampx/forecast/,Clear Street; page summary shows 25
+opt_out,Options outstanding,6499889,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+opt_strike,Option average strike (about),2.4,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,derived from Dec 2025 table
+rsu_out,Share awards not yet vested,4346050,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+war_pub,Public warrants,9330959,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,strike 11.50
+war_priv,Private warrants,140000,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,strike 11.50
+war_pipe,PIPE warrants,1003600,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,strike 12.50
+war_strike,Public and private warrant strike,11.5,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,expire 2027-09-14
+war_pipe_strike,PIPE warrant strike,12.5,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,expire 2027-09-14
+sh_diluted_tsm,Shares after options (net) and awards at 8.23,155.6,m shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,warrants out of the money
+sh_diluted_all,"Shares if every option, award and warrant became a share",168.0,m shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+war_cash,Cash if all warrants are exercised,121.5,USD m,by 2027-09-14,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm,
+war_exch_in,Public warrants exchanged,7128458,warrants,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+war_exch_out,Shares issued for them,2726631,shares,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm,
+atm_total,"Share-sale programme size, used in full",100,USD m,Oct 2023 to Dec 2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+atm_shares,Shares sold under it,25.5,m shares,to 2025-12-04,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+atm_net,Net cash raised,97.5,USD m,to 2025-12-04,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+atm_shares25,Shares sold under it,10.72,m shares,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+nol_fed,Federal tax losses,131.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,127.2 never expire; 3.8 older
+nol_state,State tax losses,52.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+employees,Employees,97,people,latest annual,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+short_int,Shares sold short,23.38,m shares,page of 2026-12-25,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+short_pct,Share of company sold short,15.95,percent,page of 2026-12-25,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+ota_total,"IBAS agreement, total",74.793,USD m,2026-09-23,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000065/attachment0001redacted2026.htm,
+ota_oblig,IBAS committed so far,22.3,USD m,2026-09-23,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000065/attachment0001redacted2026.htm,2025 budget money
+ota_unfund,IBAS not yet funded,52.5,USD m,2026-09-23,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000065/attachment0001redacted2026.htm,needs Congress
+ota_match,Required match,0,USD m,2026-09-23,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000065/attachment0001redacted2026.htm,cost share written as zero
+ota_cost,Whole project cost including in-kind,100,USD m,2026-09-23,guidance,https://dronexl.co/2026/09/30/amprius-75m-drone-battery-grant-unfunded/,secondary; also in company release
+ota_cells,Planned output,12,m cells a year,2026-09-23,guidance,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000065/ampx-20260923.htm,2028
+ota_rev,"Revenue at full output, per CEO",150,USD m a year,2026-09-23,guidance,https://dronexl.co/2026/09/30/amprius-75m-drone-battery-grant-unfunded/,"secondary, CNBC remark"
+ota_rev_cell,Implied price per cell,12.5,USD,2028,inference,https://dronexl.co/2026/09/30/amprius-75m-drone-battery-grant-unfunded/,150 / 12
+diu_total,DIU contract,18.1,USD m,2026,reported,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+diu_q4,DIU work due in Q4 2026,6,USD m,Q4 2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+co_exit,Paid to end Colorado lease,20,USD m,2026-01-30,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000045/ampx-20260331.htm,
+co_saved,Payments avoided (more than),110,USD m,2026-01-30,guidance,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,
+fre_lease,Fremont lease payments to June 2034 (about),10.5,USD m,2026-08,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000062/ampx-20260807.htm,
+pilot_cap,Fremont pilot line,10,MWh a year,2026-12-16,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,
+berz_24,Purchases from Berzelius,10.3,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000026/ampx-20260428.htm,
+berz_25,Purchases from Berzelius,23.6,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000026/ampx-20260428.htm,
+berz_q126,Purchases from Berzelius,10.4,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000026/ampx-20260428.htm,
+berz_25_pct,Berzelius share of cost of revenue,36,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000026/ampx-20260428.htm,
+berz_q126_pct,Berzelius share of cost of revenue,46,percent,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000026/ampx-20260428.htm,10.4 / 22.8
+comp_ndaa,Cost share of 11 parts to be sourced outside China (more than),95,percent,2026,guidance,https://amprius.com/ndaa/,
+mkt_def26,Allied defence drone cell demand,445,USD m,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,company or its consultant
+mkt_share,Amprius share of it (about),30,percent,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,company or its consultant
+mkt5_26,Five target battery markets,7,USD bn,2026,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,company or its consultant
+mkt5_30,Five target battery markets,13,USD bn,2030,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,company or its consultant
+mkt5_35,Five target battery markets,35,USD bn,2035,guidance,https://stockanalysis.com/stocks/ampx/transcripts/583652-q1-2026/,company or its consultant
+mkt_loit,Growth of loitering munition and interceptor cells to 2030,58,percent a year,to 2030,guidance,https://stockanalysis.com/stocks/ampx/transcripts/725039-q3-2026/,company or its consultant
+avav_ukr_24,AeroVironment sales to Ukraine,274.1,USD m,FY Apr 2024,reported,https://www.sec.gov/Archives/edgar/data/1368622/000155837025008838/avav-20250430x10k.htm,dollars from a search extract of the filing
+avav_ukr_25,AeroVironment sales to Ukraine,149.6,USD m,FY Apr 2025,reported,https://www.sec.gov/Archives/edgar/data/1368622/000155837025008838/avav-20250430x10k.htm,dollars from a search extract; 18% seen in filing
+avav_ukr_chg,Fall in one year,-45,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1368622/000155837025008838/avav-20250430x10k.htm,
+ddp3_drones,Drone Dominance phase 3 first order,60000,drones,2027,reported,https://www.thedroneu.com/blog/drone-dominance-gauntlet-iii-10-companies-fort-pickett-100000-drones-march-2027/,secondary
+ddp3_usd,Drone Dominance phase 3 money,450,USD m,2027,reported,https://www.thedroneu.com/blog/drone-dominance-gauntlet-iii-10-companies-fort-pickett-100000-drones-march-2027/,secondary
+tw_cells,"Taiwan drone cells sold to Ukraine a month, at least",5,m cells,2026,reported,https://militarnyi.com/en/news/taiwan-3rd-supplier-of-batteries-ukr-drones/,secondary; 5 to 7
+tw_usd,Taiwan battery exports to Ukraine,11.85,USD m,Q1 2026,reported,https://militarnyi.com/en/news/taiwan-3rd-supplier-of-batteries-ukr-drones/,secondary
+stark,"Stark Future supply agreement, revenue opportunity (more than)",100,USD m,2027 to 2029,guidance,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000056/ampx-2026x08x04x8kex991.htm,not a firm order
+ord_eu,European drone maker order,24,USD m,Aug 2026,reported,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000056/ampx-2026x08x04x8kex991.htm,
+ord_lev,Chinese light vehicle order,21,USD m,Mar 2026,reported,https://stockanalysis.com/stocks/ampx/transcripts/403377-q4-2025/,
+ord_uas25,Drone maker repeat order,35,USD m,Sep 2025,reported,https://stockanalysis.com/stocks/ampx/transcripts/372665-q3-2025/,
+ord_uas25a,Drone maker order,15,USD m,Feb 2025,reported,https://stockanalysis.com/stocks/ampx/transcripts/248804-q4-2024/,
+riv_ses_e,SES AI H10E energy cell,396,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,SES table; 400 cycles
+riv_ampx_sa03,Amprius SA03 cell,395,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,SES table; 300 cycles
+riv_ses_b,SES AI H10B balanced cell,380,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,"6C, 400 cycles"
+riv_ampx_sa504,Amprius SA504 cell,386,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,"6C, 400 cycles"
+riv_ses_p,SES AI H10P power cell,340,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,"7C, 800 cycles"
+riv_ampx_sa08,Amprius SA08 cell,353,Wh/kg,2026,reported,https://www.unmannedsystemstechnology.com/wp-content/uploads/2026/06/Drone-Cell-Performance-Comparison-Table.pdf,"5C, 250 cycles"
+riv_mol_p70,Molicel P70X 21700 cylindrical,340,Wh/kg,2026,reported,https://www.aap.com.au/aapreleases/cision20260721ae08929/,"7.0 Ah, 30C claimed; unveiled Jul 2026"
+riv_ampx_sa128,Amprius SA128 cylindrical,320,Wh/kg,2026,reported,https://finance.yahoo.com/news/amprius-technologies-reaches-deal-scale-114826119.html,6.8 Ah
+riv_grepow,"Grepow pack, best in table",365.8,Wh/kg,2026,reported,https://www.grepow.com/semi-solid-state-battery/380wh-kg-series-high-energy-density-battery-pack.html,pack level
+ses_cap,SES AI Chungju drone line,1,m cells a year,2026-10,reported,https://www.sec.gov/Archives/edgar/data/0001819142/000181914226000066/ses-ex99d1.htm,
+ses_cap27,SES AI plan,3,m cells a year,Q2 2027,guidance,https://www.sec.gov/Archives/edgar/data/0001819142/000181914226000066/ses-ex99d1.htm,
+envx_pipe,Enovix drone pipeline,150,USD m,Q3 2026,guidance,https://www.sec.gov/Archives/edgar/data/0001828318/000182831826000069/enovixq32026financialres.htm,
+envx_g27_lo,Enovix 2027 revenue guide low,65,USD m,FY2027,guidance,https://www.sec.gov/Archives/edgar/data/0001828318/000182831826000069/enovixq32026financialres.htm,
+envx_g27_hi,Enovix 2027 revenue guide high,85,USD m,FY2027,guidance,https://www.sec.gov/Archives/edgar/data/0001828318/000182831826000069/enovixq32026financialres.htm,
+envx_capex,Enovix cost to double its Korean drone line,19,USD m,Q2 2027,guidance,https://www.sec.gov/Archives/edgar/data/0001828318/000182831826000069/enovixq32026financialres.htm,
+catl_gm,CATL gross margin,22.72,percent,9M 2026,reported,https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/,secondary
+peer_ampx_mc,AMPX market value,1207,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+peer_ampx_ps,AMPX price to sales,9.51,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+peer_ampx_evs,AMPX enterprise value to sales,9.08,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+peer_ampx_gm,AMPX gross margin last 12 months,24.82,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+peer_ampx_52w,AMPX 52-week price change,-5.6,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ampx/statistics/,secondary
+peer_envx_mc,ENVX market value,295,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/envx/statistics/,secondary
+peer_envx_ps,ENVX price to sales,7.58,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/envx/statistics/,secondary
+peer_envx_evs,ENVX enterprise value to sales,11.1,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/envx/statistics/,secondary
+peer_envx_gm,ENVX gross margin last 12 months,22.31,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/envx/statistics/,secondary
+peer_envx_52w,ENVX 52-week price change,-83.5,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/envx/statistics/,secondary
+peer_ses_mc,SES market value,132,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/ses/statistics/,secondary
+peer_ses_ps,SES price to sales,5.74,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ses/statistics/,secondary
+peer_ses_evs,SES enterprise value to sales,0.07,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ses/statistics/,secondary
+peer_ses_gm,SES gross margin last 12 months,13.94,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ses/statistics/,secondary
+peer_ses_52w,SES 52-week price change,-81.5,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ses/statistics/,secondary
+peer_sldp_mc,SLDP market value,321,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/sldp/statistics/,secondary
+peer_sldp_ps,SLDP price to sales,82.23,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/sldp/statistics/,secondary
+peer_sldp_evs,SLDP enterprise value to sales,23.84,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/sldp/statistics/,secondary
+peer_sldp_gm,SLDP gross margin last 12 months,-226.91,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/sldp/statistics/,secondary
+peer_sldp_52w,SLDP 52-week price change,-69.0,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/sldp/statistics/,secondary
+peer_umac_mc,UMAC market value,634,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/umac/statistics/,secondary
+peer_umac_ps,UMAC price to sales,14.53,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/umac/statistics/,secondary
+peer_umac_evs,UMAC enterprise value to sales,8.65,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/umac/statistics/,secondary
+peer_umac_gm,UMAC gross margin last 12 months,34.73,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/umac/statistics/,secondary
+peer_umac_52w,UMAC 52-week price change,-6.2,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/umac/statistics/,secondary
+peer_rcat_mc,RCAT market value,373,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/rcat/statistics/,secondary
+peer_rcat_ps,RCAT price to sales,5.07,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/rcat/statistics/,secondary
+peer_rcat_evs,RCAT enterprise value to sales,1.97,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/rcat/statistics/,secondary
+peer_rcat_gm,RCAT gross margin last 12 months,8.69,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/rcat/statistics/,secondary
+peer_rcat_52w,RCAT 52-week price change,-73.4,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/rcat/statistics/,secondary
+peer_onds_mc,ONDS market value,3060,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/onds/statistics/,secondary
+peer_onds_ps,ONDS price to sales,9.23,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/onds/statistics/,secondary
+peer_onds_evs,ONDS enterprise value to sales,7.04,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/onds/statistics/,secondary
+peer_onds_gm,ONDS gross margin last 12 months,36.36,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/onds/statistics/,secondary
+peer_onds_52w,ONDS 52-week price change,-42.3,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/onds/statistics/,secondary
+peer_avav_mc,AVAV market value,6850,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_avav_ps,AVAV price to sales,3.3,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_avav_evs,AVAV enterprise value to sales,3.47,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_avav_gm,AVAV gross margin last 12 months,27.71,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_avav_52w,AVAV 52-week price change,-48.2,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_ens_mc,ENS market value,4730,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/ens/statistics/,secondary
+peer_ens_ps,ENS price to sales,1.25,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ens/statistics/,secondary
+peer_ens_evs,ENS enterprise value to sales,1.4,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ens/statistics/,secondary
+peer_ens_gm,ENS gross margin last 12 months,29.99,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ens/statistics/,secondary
+peer_ens_52w,ENS 52-week price change,-11.3,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ens/statistics/,secondary
+peer_ulbi_mc,ULBI market value,265,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/ulbi/statistics/,secondary
+peer_ulbi_ps,ULBI price to sales,1.38,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ulbi/statistics/,secondary
+peer_ulbi_evs,ULBI enterprise value to sales,1.61,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/ulbi/statistics/,secondary
+peer_ulbi_gm,ULBI gross margin last 12 months,25.67,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ulbi/statistics/,secondary
+peer_ulbi_52w,ULBI 52-week price change,172.1,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/ulbi/statistics/,secondary
+peer_kulr_mc,KULR market value,64,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/kulr/statistics/,secondary
+peer_kulr_ps,KULR price to sales,3.05,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/kulr/statistics/,secondary
+peer_kulr_evs,KULR enterprise value to sales,0.6,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/kulr/statistics/,secondary
+peer_kulr_gm,KULR gross margin last 12 months,0.18,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/kulr/statistics/,secondary
+peer_kulr_52w,KULR 52-week price change,-61.0,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/kulr/statistics/,secondary
+peer_mvst_mc,MVST market value,102,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/mvst/statistics/,secondary
+peer_mvst_ps,MVST price to sales,0.35,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/mvst/statistics/,secondary
+peer_mvst_evs,MVST enterprise value to sales,0.84,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/mvst/statistics/,secondary
+peer_mvst_gm,MVST gross margin last 12 months,26.33,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/mvst/statistics/,secondary
+peer_mvst_52w,MVST 52-week price change,-91.5,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/mvst/statistics/,secondary
+peer_eose_mc,EOSE market value,630,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/eose/statistics/,secondary
+peer_eose_ps,EOSE price to sales,2.36,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/eose/statistics/,secondary
+peer_eose_evs,EOSE enterprise value to sales,3.92,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/eose/statistics/,secondary
+peer_eose_gm,EOSE gross margin last 12 months,-72.0,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/eose/statistics/,secondary
+peer_eose_52w,EOSE 52-week price change,-85.6,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/eose/statistics/,secondary
+peer_abat_mc,ABAT market value,118,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/abat/statistics/,secondary
+peer_abat_ps,ABAT price to sales,5.22,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/abat/statistics/,secondary
+peer_abat_evs,ABAT enterprise value to sales,3.31,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/abat/statistics/,secondary
+peer_abat_gm,ABAT gross margin last 12 months,-14.28,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/abat/statistics/,secondary
+peer_abat_52w,ABAT 52-week price change,-80.0,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/abat/statistics/,secondary
+peer_dfli_mc,DFLI market value,2.8,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/dfli/statistics/,secondary
+peer_dfli_ps,DFLI price to sales,0.06,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/dfli/statistics/,secondary
+peer_dfli_evs,DFLI enterprise value to sales,0.72,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/dfli/statistics/,secondary
+peer_dfli_gm,DFLI gross margin last 12 months,24.36,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/dfli/statistics/,secondary
+peer_dfli_52w,DFLI 52-week price change,-95.7,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/dfli/statistics/,secondary
+peer_flux_mc,FLUX market value,4.0,USD m,2026-12-25 page,reported,https://stockanalysis.com/stocks/flux/statistics/,secondary
+peer_flux_ps,FLUX price to sales,0.11,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/flux/statistics/,secondary
+peer_flux_evs,FLUX enterprise value to sales,0.33,x,2026-12-25 page,reported,https://stockanalysis.com/stocks/flux/statistics/,secondary
+peer_flux_gm,FLUX gross margin last 12 months,29.75,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/flux/statistics/,secondary
+peer_flux_52w,FLUX 52-week price change,-86.7,percent,2026-12-25 page,reported,https://stockanalysis.com/stocks/flux/statistics/,secondary
+fall_ampx,AMPX share price change since 2 June 2026,-64,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/ampx/history?range=1Y&period=Daily,secondary prices
+fall_rcat,RCAT share price change since 2 June 2026,-84,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/rcat/history?range=1Y&period=Daily,secondary prices
+fall_onds,ONDS share price change since 2 June 2026,-62,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/onds/history?range=1Y&period=Daily,secondary prices
+fall_umac,UMAC share price change since 2 June 2026,-63,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/umac/history?range=1Y&period=Daily,secondary prices
+fall_avav,AVAV share price change since 2 June 2026,-34,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/avav/history?range=1Y&period=Daily,secondary prices
+fall_ktos,KTOS share price change since 2 June 2026,-47,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/ktos/history?range=1Y&period=Daily,secondary prices
+fall_envx,ENVX share price change since 2 June 2026,-84,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/envx/history?range=1Y&period=Daily,secondary prices
+fall_qs,QS share price change since 2 June 2026,-72,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/qs/history?range=1Y&period=Daily,secondary prices
+fall_sldp,SLDP share price change since 2 June 2026,-61,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/sldp/history?range=1Y&period=Daily,secondary prices
+fall_ses,SES share price change since 2 June 2026,-74,percent,2026-06-02 to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/ses/history?range=1Y&period=Daily,secondary prices
+deal_ulbi_ev,"EnerSys to buy Ultralife, enterprise value",320,USD m,2026-10-27,reported,https://www.sec.gov/Archives/edgar/data/0001289308/000119312526434415/d143472dex991.htm,
+deal_ulbi_rev,Ultralife revenue,191,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0001289308/000119312526434415/d143472dex991.htm,
+deal_ulbi_evs,Deal value to sales,1.68,x,2026-10-27,inference,https://www.sec.gov/Archives/edgar/data/0001289308/000119312526434415/d143472dex991.htm,
+deal_umac,"Unusual Machines buys Upgrade Energy, up to",52,USD m,2026-10-19,reported,https://dronexl.co/2026/10/26/unusual-machines-upgrade-energy-battery-chinese-cells/,secondary; 26 at close; Amprius customer
+ins_12m,"Insider sales, last 12 months",73.0,USD m,2025-12-25 to 2026-12-25,inference,raw/fmp_insider_trades.json (FMP search-insider-trades),5.23 m shares; no buys
+ins_sun_12m,of which Kang Sun,46.7,USD m,same,inference,raw/fmp_insider_trades.json (FMP search-insider-trades),
+ins_nov_may,Insider sales Nov 2025 to 20 May 2026,79.4,USD m,same,inference,raw/fmp_insider_trades.json (FMP search-insider-trades),matches short seller figure
+ins_after,Insider sales since 21 May 2026,7.25,USD m,same,inference,raw/fmp_insider_trades.json (FMP search-insider-trades),largely tax sales
