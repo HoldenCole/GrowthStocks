@@ -1,6 +1,6 @@
 # Growth stock summary
 
-Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23; won 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
 
 ## Ranking
 
@@ -29,6 +29,7 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 21 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
 | 22 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
 | 23 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
+| 24 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
 
 The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
 
@@ -61,6 +62,7 @@ The return is what today's price earns if my average five-year price forecast is
 | Voyager Technologies | 2 | 4 | 2 | 1 |
 | Intuitive Machines | 2 | 3 | 2 | 1 |
 | ONWARD Medical | 2 | 3 | 2 | 1 |
+| StradVision | 2 | 3 | 2 | 1 |
 
 ## Shared risks
 
@@ -74,7 +76,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | AST pays Firefly | **ASTS**, **FLY** | AST agreed to pay Firefly $400M in cash, 10M to 14M of its own shares, and $500M for engines and services. If AST runs short of money, both are hurt. |
 | Gene editing safety and the FDA | **NTLA**, **BEAM**, **CRSP**, **DTIL** | All four edit genes in the liver. One serious liver event or one tougher FDA rule hits all of them on the same day. Weekly moves were about 0.7 linked. |
 | Insurers and Medicare push back on price | **CAI**, **NTLA**, **ONWD**, BEAM, CRSP | Caris depends on one very high test price. Intellia's signal turns on a net price near $2M per patient. Medicare has proposed about $543 for a rival of ONWARD's device, which lists at $29,000. |
-| New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, **ONWD**, **DTIL**, **IMTX**, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. ONWARD needs about 40% more shares by the end of 2027. A weak market makes the same cash cost more shares. |
+| New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, **ONWD**, **DTIL**, **IMTX**, **475040**, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. ONWARD needs about 40% more shares by the end of 2027. A weak market makes the same cash cost more shares. |
 | Investors stop paying for the future | **INFQ**, **LUNR**, **ASTS**, **LPTH**, **FLY**, **LASR**, **VOYG**, **FRVO**, **QNT**, TWST, PL, NTLA, MP, BEAM, CRSP, CAI, STDN | Measured, not judged. Bold: the stock moved more than 2.5 times as much as US small caps. Plain: more than 1.5 times. In a sell-off these fall together, whatever the story. The Australian pair cannot be measured this way. |
 | Small reactors arrive late | **STDN**, **SLX** | Standard Nuclear sells fuel to reactors that are not running yet. Silex needs buyers for enriched uranium in the 2030s. |
 | Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
@@ -82,13 +84,13 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | Aid for Ukraine ends | **PRIUA**, PL | 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. |
 | China sets the price or closes the tap | **MP**, LASR, LPTH | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
-| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
+| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. |
 | One trial decides | **DTIL**, **IMTX**, NTLA, ONWD | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
 
 **Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72, ASTS and LUNR 0.72. The average pair is 0.35.
 
 ## Off the list
 
-- **Rocket Lab Corp (RKLB):** Too large at $42B, over the $25B limit.
-- **Illumina (ILMN):** It fits none of the frontier themes. No big idea: it is a mature company. Too large at $36B, over the $25B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
+- **Rocket Lab Corp (RKLB):** Too large at $42B, over the $20B limit.
+- **Illumina (ILMN):** It fits none of the frontier themes. No big idea: it is a mature company. Too large at $36B, over the $20B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
 - **BWX Technologies (BWXT):** It fits none of the frontier themes. No big idea: it is a mature company. Too slow: 13% a year even in my bull case, under the 15% floor.
