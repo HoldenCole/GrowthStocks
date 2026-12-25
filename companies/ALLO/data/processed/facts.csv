@@ -1,0 +1,351 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,"Share price, close",0.747,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,pricing date for this dossier
+2,"Share price, close the day before",0.7263,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,
+3,"52-week high, intraday",4.46,USD,2026-04-13,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,day of the interim trial result; closed at 3.06
+4,"52-week low, intraday",0.5801,USD,2026-12-09,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,
+5,Lowest close,0.5951,USD,2026-12-08,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,
+6,First close below 1.00,0.9319,USD,2026-11-10,reported,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,day after the autoimmune data; down 12.1%
+7,Closes below 1.00 in a row,32,trading days,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,30th was 22 December. Nasdaq tests the closing bid; closes are used here
+8,"Average daily volume, 20 days",9585098,shares,to 2026-12-23,inference,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,from daily price file
+9,"Average daily value traded, 20 days",7.05,USD m,to 2026-12-23,inference,https://stockanalysis.com/api/symbol/s/allo/history?range=1Y&period=Daily,from daily price file
+10,Market value on cover-page shares,258.8,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,346467307 x 0.747; excludes the 21 December insider shares
+11,"Common shares, 10-Q cover",346467307,shares,2026-11-03,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+12,Common shares outstanding,346.28,million shares,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+13,Common shares outstanding,229.41,million shares,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+14,Common shares outstanding,212.21,million shares,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+15,Common shares outstanding,168.64,million shares,2023-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+16,Common shares outstanding,144.44,million shares,2022-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+17,"Share count growth a year, end 2022 to Sept 2026",26.3,percent,2022-12-31 to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,(346.28/144.44)^(1/3.75)-1
+18,Insider purchase plan shares issued,2318982,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000129654926000010/xslF345X06/wk-form4_1797882827.xml,sum of ten Form 4 filings
+19,Options outstanding,37872299,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+20,"Options, average strike",5.43,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,far above the share price
+21,"Options, average life left",7.22,years,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+22,Options exercisable,23839247,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+23,"Options exercisable, average strike",7.48,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+24,Options granted in nine months,7967711,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+25,"Options granted in nine months, average strike",1.89,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+26,Share awards (RSU and PSU) outstanding,16707459,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+27,Of which performance awards,4689631,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,vest on a first FDA approval before 22 March 2028; no cost booked
+28,Options and awards left out of loss per share,56040432,shares,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+29,Shares plus share awards plus insider plan shares,365.5,million shares,2026-12-21,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,346.47 + 16.71 + 2.32; options left out because strikes are above the price
+30,Shares if every option and award counted,402.5,million shares,2026-11-03,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,346.47 + 56.04; overstates dilution at this price
+31,Shares reserved for the 2018 plan,7609820,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+32,Yearly automatic plan increase,5,percent of shares,to 2028,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026028948/allo-20260430.htm,
+33,Authorised common shares,800,million shares,2026-06-18,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026044618/allo-20260618.htm,raised from 400m
+34,"April 2026 offering, shares",100200000,shares,2026-04-16,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,includes 12.7m option shares
+35,"April 2026 offering, price",2.0,USD,2026-04-16,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526157128/d112190d424b5.htm,2.7 times the 24 December price
+36,"April 2026 offering, gross",200.4,USD m,2026-04-16,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+37,"April 2026 offering, net",187.9,USD m,2026-04-16,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+38,"At-the-market sales, shares",12476533,shares,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+39,"At-the-market sales, net",20.7,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,
+40,"At-the-market sales, average price",1.68,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526157128/d112190d424b5.htm,
+41,At-the-market capacity left,135.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,"new programme 22 June 2026, none used by 30 September"
+42,At-the-market capacity against market value,52,percent,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R8.htm,135.0 / 258.8
+43,"May 2024 offering, shares",37931035,shares,2024-05,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026028948/allo-20260430.htm,
+44,"May 2024 offering, price",2.9,USD,2024-05,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026028948/allo-20260430.htm,
+45,Cash and cash equivalents,29.27,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+46,Short-term investments,263.688,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+47,Long-term investments,95.915,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+48,Cash and investments,388.873,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,sum of the three lines above; excludes restricted cash
+49,Cash and investments a share,1.12,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,388.873 / 346.467
+50,Restricted cash,10.292,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,not in the 388.9
+51,Employees,152,people,2026-03-02,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/allo-20251231.htm,150 full-time
+52,Columvi sales,327,CHF m,9M26,reported,https://www.roche.com/media/releases/med-cor-2026-10-22,NOT ALLO. up 67% at constant exchange rates
+53,"Lease liability, total",76.936,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+54,"Lease liability, current",8.897,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+55,"Lease payments left, undiscounted",96.102,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+56,Lease payments due,3.308,USD m,rest of 2026,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+57,Lease payments due,13.574,USD m,2027,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+58,Lease payments due,14.038,USD m,2028,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+59,Lease payments due,15.437,USD m,2029,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+60,Lease payments due,16.148,USD m,2030,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+61,Lease payments due,33.597,USD m,2031 on,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+62,Lease discount rate,6.52,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+63,Other long-term liabilities,12.231,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,includes the CIRM grant liability; its own value is not given
+64,Cash less leases,311.9,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,388.873 - 76.936
+65,Cash less leases and CIRM grant received,302.7,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,less 9.2 received; the first look has 303
+66,Cash less all liabilities,270.1,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,388.873 - 118.768
+67,Market value less cash (enterprise value),-130.1,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,"258.8 - 388.9, before leases"
+68,Total liabilities,118.768,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+69,Equity,392.552,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+70,"Property and equipment, net",64.821,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+71,Accumulated deficit,2146.4,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/R2.htm,
+72,CIRM grant received,9.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,cut from up to 15.0 in April 2025
+73,"CIRM grant, cap on royalties",9,times award,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,low single-digit royalty; booked as a liability
+74,"CIRM grant, own spending required",15.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+75,Research and development,192.3,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+76,General and administrative,65.2,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+77,Operating loss,-273.2,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+78,Net loss,-257.59,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+79,Operating cash flow,-200.3,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+80,Stock-based compensation,51.74,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+81,Research and development,150.15,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+82,General and administrative,56.78,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+83,Operating loss,-209.31,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+84,Net loss,-190.89,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+85,Operating cash flow,-149.25,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+86,Stock-based compensation,37.64,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+87,Research and development,104.66,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+88,General and administrative,47.79,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+89,Operating loss,-147.81,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+90,Net loss,-135.65,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+91,Operating cash flow,-81.03,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+92,Stock-based compensation,27.73,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+93,"Operating loss, quarter",-42.4,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,year less nine months
+94,"Operating cash flow, quarter",-27.6,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,year to date less prior year to date
+95,"Operating loss, quarter",-46.09,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+96,"Operating cash flow, quarter",-12.91,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,flattered by 23.7m from escrow
+97,"Operating loss, quarter",-46.92,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+98,"Operating cash flow, quarter",-32.0,USD m,2Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,year to date less prior year to date
+99,"Operating loss, quarter",-54.79,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+100,"Operating cash flow, quarter",-36.12,USD m,3Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,year to date less prior year to date
+101,"Operating loss, last 12 months",-190.2,USD m,12 months to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,"the first look says 194, from a data vendor"
+102,"Operating cash flow, last 12 months",-108.6,USD m,12 months to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+103,"Operating cash flow, last 12 months, without the escrow receipt",-132.3,USD m,12 months to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,-108.6 - 23.7
+104,Years of cash at last 12 months burn,2.9,years,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,388.9 / 132.3; rising spend shortens it
+105,Years of cash at 3Q26 pace,2.7,years,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,388.9 / (4 x 36.12)
+106,Revenue,4.64,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026034583/allo-20260512.htm,"one-off, end of the Overland licence; no cash"
+107,Revenue,0,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+108,Cema-cel outside spending,14.0,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,6.1 a year earlier
+109,Cema-cel outside spending,28.6,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,19.2 a year earlier
+110,Capital spending,0.18,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+111,Impairments,15.72,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json,
+112,Federal tax losses carried forward,1121.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R20.htm,no expiry
+113,Valuation allowance,501.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R20.htm,full
+114,"Cash runway, latest",2029.25,year (end of 1Q 2029),2026-11-06,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,"""into the first quarter of 2029""; the release says ""into 2029"""
+115,"Cash runway, March 2026 wording",2028.25,year (end of 1Q 2028),2026-03,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/allo-20251231.htm,before the April offering
+116,2026 operating cash expense guidance,165,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071040/allo-20260930xexx991q326.htm,was 150 in March; excludes deals
+117,2026 total operating expense guidance,225,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071040/allo-20260930xexx991q326.htm,was 210 in March; includes 35 of share cost
+118,2026 share cost in guidance,35,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071040/allo-20260930xexx991q326.htm,
+119,4Q26 operating expense implied by guidance,72.6,USD m,4Q26,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071040/allo-20260930xexx991q326.htm,225 - 104.66 - 47.79; well above 54.8 in 3Q26
+120,"ALPHA3, patients to be randomised",220,patients,2026-11,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,about 110 an arm; was about 240
+121,"ALPHA3, registry size",250,patients,2026-11-25,reported,https://clinicaltrials.gov/study/NCT06500273,estimated
+122,"ALPHA3, side group of test-negative patients",140,patients,2026-11,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,watched only
+123,"ALPHA3, effect it is sized to find (hazard ratio)",0.5,ratio,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,"halving the risk of relapse, new treatment or death"
+124,"ALPHA3, sites",85,sites,2026-11,reported,https://stockanalysis.com/stocks/allo/transcripts/782494-jefferies-global-healthcare-conference/,"""over 85""; secondary transcript"
+125,"ALPHA3, sites on the registry",89,sites,2026-11-25,reported,https://clinicaltrials.gov/study/NCT06500273,"67 US, 9 South Korea, 7 Australia, 6 Canada"
+126,"ALPHA3, sites planned with Europe",100,sites,end 2026,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+127,"ALPHA3, early look at the main goal",2027.5,year (mid),mid-2027,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+128,"ALPHA3, enrolment complete",2027.99,year (end),end 2027,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+129,"ALPHA3, main result",2028.5,year (mid),mid-2028,guidance,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+130,"ALPHA3, main completion date on the registry",2027.99,year (December 2027),2026-11-25,reported,https://clinicaltrials.gov/study/NCT06500273,before the company date of mid-2028
+131,"ALPHA3, top of the chance of error spent at the early look",0.05,probability,2026-11-16,reported,https://stockanalysis.com/stocks/allo/transcripts/782493-ubs-global-biopharma-conference-2026/,"management: 0.05 would be ""on the high end"""
+132,"ALPHA3, share of events at the early look",50,percent,2026-11-16,reported,https://stockanalysis.com/stocks/allo/transcripts/782493-ubs-global-biopharma-conference-2026/,"management: ""in the ballpark"""
+133,"ALPHA3, expected median time to event without treatment",6,months,2026-11-16,reported,https://stockanalysis.com/stocks/allo/transcripts/782493-ubs-global-biopharma-conference-2026/,management
+134,"FDA review time after filing, company view",12,"months, low end",2026-09-09,guidance,https://stockanalysis.com/stocks/allo/transcripts/743576-citigroup-s-biopharma-back-to-school-summit-2026/,"""at least a year, if not 18 months"""
+135,"Interim, treated patients cleared",7,patients of 12,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+136,"Interim, watched patients cleared",2,patients of 12,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+137,"Interim, treated cleared",58.3,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+138,"Interim, watched cleared",16.7,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+139,"Interim, difference",41.6,points,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,no p-value given
+140,"Interim, company bar for a useful difference, low end",25,points,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,range 25 to 30
+141,"Interim, two-sided Fisher exact p-value",0.089,probability,2026-04-13,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,my sum; not significant at 0.05
+142,"Interim, one-sided Fisher exact p-value",0.045,probability,2026-04-13,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,my sum
+143,"Interim, median change in tumour DNA, treated",-97.7,percent,day 45,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+144,"Interim, median change in tumour DNA, watched",26.6,percent,day 45,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+145,"Interim, advanced stage (III-IV), treated",100,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+146,"Interim, advanced stage (III-IV), watched",83.3,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+147,"Interim, highest risk score (IPI 4-5), treated",41.7,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+148,"Interim, highest risk score (IPI 4-5), watched",16.7,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+149,"Interim, double hit, treated",50.0,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+150,"Interim, double hit, watched",16.7,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+151,"Interim, immune storm (CRS), nerve toxicity (ICANS), graft-versus-host",0,patients of 12,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+152,"Interim, other nerve events, treated",6,patients of 12,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,none severe; 1 of 12 watched
+153,"Interim, treated fully as outpatients",10,patients of 12,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+154,Share of screening and treatment at community sites,33,percent,2026-04-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,
+155,Deaths in the dropped arm tied to the dropped drug,1,patients,2025-08-01,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312525171091/d75167d8k.htm,"ALLO-647 arm; liver failure from adenovirus, day 54"
+156,"Test positive rate, high end",25,percent,2025-08-01,reported,https://stockanalysis.com/stocks/allo/transcripts/369953-study-result/,"""one in four to one in six"""
+157,"Test positive rate, low end",16.7,percent,2025-08-01,reported,https://stockanalysis.com/stocks/allo/transcripts/369953-study-result/,
+158,Watched patients expected to clear without treatment,20,percent,2026-03-12,reported,https://stockanalysis.com/stocks/allo/transcripts/415520-q4-2025/,management model
+159,Pace to April 2026 in the two kept arms,1.2,patients a month,June 2024 to early 2026,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,24 patients over about 20 months; patients in the dropped arm not disclosed
+160,Pace needed to finish by end 2027,9.8,patients a month,April 2026 to December 2027,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,196 / 20
+161,"People to screen for 220, high",1320,patients,whole trial,inference,https://stockanalysis.com/stocks/allo/transcripts/369953-study-result/,220 / 16.7%
+162,"People to screen for 220, low",880,patients,whole trial,inference,https://stockanalysis.com/stocks/allo/transcripts/369953-study-result/,220 / 25%
+163,Events needed for 80% power at hazard ratio 0.5,65,events,whole trial,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,"textbook formula, two-sided 5%, equal arms; company gives no number"
+164,Events needed for 90% power at hazard ratio 0.5,87,events,whole trial,inference,https://www.sec.gov/Archives/edgar/data/1737287/000119312526151999/d49895d8k.htm,same formula
+165,"Hazard ratio needed to win at the early look, about",0.38,ratio,mid-2027,inference,https://stockanalysis.com/stocks/allo/transcripts/782493-ubs-global-biopharma-conference-2026/,"0.35 to 0.41; O Brien-Fleming z of 2.963 at half the events, on 65 to 87 events"
+166,"Older trials, lymphoma patients new to CAR-T",33,patients,2019 to 2022,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,ALPHA and ALPHA2; all got the since-dropped ALLO-647
+167,"Older trials, response",58,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+168,"Older trials, complete response",42,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+169,"Older trials, complete response at 6 months",30,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+170,"Older trials, complete response at 12 months",24,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+171,"Older trials, median length of response",11.1,months,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+172,"Older trials, median length of response, complete responders",23.1,months,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+173,"Older trials, median time without progression",3.9,months,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+174,"Older trials, median survival",14.4,months,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+175,"Older trials, severe adverse events (grade 3+)",94,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+176,"Older trials, immune storm, any grade",24,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+177,"Older trials, severe infection",15,percent,median follow-up 10.1 months,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,n=33
+178,"Older trials, chosen dose plan, complete response",58,percent,n=12,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,
+179,"Older trials, chosen dose plan, complete response at 12 months",33,percent,n=12,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,
+180,"Older trials, complete response in small tumours",6,patients of 6,under 1000 mm2,reported,https://ascopubs.org/doi/10.1200/JCO-24-01933,the idea behind ALPHA3
+181,"EXPAND trial, patients treated before it was stopped",2,patients,Nov 2023 to Feb 2024,reported,https://clinicaltrials.gov/study/NCT05714345,
+182,"Yescarta ZUMA-1, response",83,percent,n=101,reported,https://ascopost.com/articles/2023/03-march/axicabtagene-ciloleucel-in-refractory-large-b-cell-lymphoma-5-year-results-of-the-zuma-1-trial/,NOT ALLO. 
+183,"Yescarta ZUMA-1, complete response",58,percent,n=101,reported,https://ascopost.com/articles/2023/03-march/axicabtagene-ciloleucel-in-refractory-large-b-cell-lymphoma-5-year-results-of-the-zuma-1-trial/,NOT ALLO. 
+184,"Yescarta ZUMA-1, survival at 5 years",42.6,percent,5 years,reported,https://ascopost.com/articles/2023/03-march/axicabtagene-ciloleucel-in-refractory-large-b-cell-lymphoma-5-year-results-of-the-zuma-1-trial/,NOT ALLO. 
+185,"Yescarta ZUMA-7 second line, hazard ratio",0.4,ratio,n=359,reported,https://pubmed.ncbi.nlm.nih.gov/34891224/,NOT ALLO. Phase 3 win; interval 0.31 to 0.51
+186,"Yescarta ZUMA-7, complete response",65,percent,n=180,reported,https://pubmed.ncbi.nlm.nih.gov/34891224/,NOT ALLO. 32 for standard care
+187,"Yescarta ZUMA-7, event-free at 24 months",41,percent,24 months,reported,https://pubmed.ncbi.nlm.nih.gov/34891224/,NOT ALLO. 16 for standard care
+188,"Yescarta ZUMA-7, severe nerve events",21,percent,n=180,reported,https://pubmed.ncbi.nlm.nih.gov/34891224/,NOT ALLO. 
+189,"Yescarta ZUMA-12 first line, complete response",86,percent,n=40,reported,https://pubmed.ncbi.nlm.nih.gov/39938019/,"NOT ALLO. one arm, high risk"
+190,"Yescarta ZUMA-12 first line, event-free at 36 months",73.0,percent,36 months,reported,https://pubmed.ncbi.nlm.nih.gov/39938019/,NOT ALLO. 
+191,"Yescarta ZUMA-23 first line, Phase 3 size",300,patients,2026,reported,https://clinicaltrials.gov/study/NCT05605899,"NOT ALLO. active, no longer recruiting; same first-line high-risk patients"
+192,"Yescarta ZUMA-23, main completion",2031.2,year (March 2031),2026,reported,https://clinicaltrials.gov/study/NCT05605899,NOT ALLO. 
+193,"Breyanzi TRANSCEND, response",73,percent,n=257,reported,https://pubmed.ncbi.nlm.nih.gov/37890149/,NOT ALLO. 
+194,"Breyanzi TRANSCEND, complete response",53,percent,n=257,reported,https://pubmed.ncbi.nlm.nih.gov/37890149/,NOT ALLO. 
+195,"Breyanzi TRANSCEND, median length of response",23.1,months,2 years,reported,https://pubmed.ncbi.nlm.nih.gov/37890149/,NOT ALLO. 
+196,"Breyanzi TRANSCEND, progression-free at 2 years",40.6,percent,2 years,reported,https://pubmed.ncbi.nlm.nih.gov/37890149/,NOT ALLO. 
+197,"Kymriah BELINDA second line, hazard ratio",1.07,ratio,n=322,reported,https://pubmed.ncbi.nlm.nih.gov/34904798/,NOT ALLO. Phase 3 failure
+198,"Epkinly, response",61,percent,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshots-epkinly,NOT ALLO. 
+199,"Epkinly, complete response",38,percent,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshots-epkinly,NOT ALLO. 
+200,"Epkinly, median length of response",15.6,months,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/drug-trials-snapshots-epkinly,NOT ALLO. 
+201,"Epkinly, 3-year update, complete response",41,percent,3 years,reported,https://link.springer.com/10.1007/s00277-026-06798-4,NOT ALLO. 
+202,"Epkinly, 3-year update, median length of complete response",36.1,months,3 years,reported,https://link.springer.com/10.1007/s00277-026-06798-4,NOT ALLO. 
+203,"Columvi, complete response",43,percent,n=132,reported,https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-columvi,NOT ALLO. 
+204,"Columvi, median length of response",18.4,months,n=132,reported,https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-columvi,NOT ALLO. 
+205,"Columvi, 5-year update, median length of complete response",43.4,months,61.9 months,reported,https://www.pharmacytimes.com/view/glofitamab-shows-durable-5-year-remissions-in-r-r-lbcl,NOT ALLO. secondary
+206,"Epkinly with R-CHOP first line, hazard ratio for progression",0.49,ratio,2026-10-05,reported,https://www.onclive.com/view/epcoritamab-plus-r-chop-meets-pfs-end-point-in-newly-diagnosed-dlbcl,"NOT ALLO. secondary; Phase 3 win, IPI 3-5; interval 0.35 to 0.69"
+207,Epkinly first-line trial size,900,patients,2026,reported,https://clinicaltrials.gov/study/NCT05578976,NOT ALLO. 
+208,"Columvi first-line trial SKYGLO, size",1130,patients,2026,reported,https://clinicaltrials.gov/study/NCT06047080,NOT ALLO. 
+209,"Columvi first-line trial SKYGLO, main completion",2027.75,year (October 2027),2026,reported,https://clinicaltrials.gov/study/NCT06047080,NOT ALLO. 
+210,"Polivy first line POLARIX, progression-free at 5 years",64.9,percent,5 years,reported,https://pubmed.ncbi.nlm.nih.gov/40991874/,NOT ALLO. 59.1 for R-CHOP; hazard ratio 0.77
+211,"Blood test studies, positive after first treatment",22,percent,n=137,reported,https://pubmed.ncbi.nlm.nih.gov/40802906/,NOT ALLO. 
+212,"Blood test studies, positive patients free of progression at 2 years",29,percent,2 years,reported,https://pubmed.ncbi.nlm.nih.gov/40802906/,NOT ALLO. 97 if negative
+213,"Blood test studies, positive patients who progressed or died",68,percent,n=137,reported,https://pubmed.ncbi.nlm.nih.gov/40802906/,NOT ALLO. so about a third did not
+214,"Blood test studies, HOVON-902, positive patients free of progression at 3 years",17,percent,3 years,reported,https://pubmed.ncbi.nlm.nih.gov/41385760/,NOT ALLO. 85 if negative
+215,"Blood test studies, DIRECT, positive",24.5,percent,n=155,reported,https://pubmed.ncbi.nlm.nih.gov/41428995/,NOT ALLO. 38 of 155
+216,"Blood test studies, DIRECT, positive patients free of progression at 2 years",42,percent,2 years,reported,https://pubmed.ncbi.nlm.nih.gov/41428995/,NOT ALLO. 95 if negative
+217,US new cases of this lymphoma,5.6,per 100000 people a year,2019 to 2023,reported,https://seer.cancer.gov/statfacts/html/dlbcl.html,NOT ALLO. falling 0.8% a year
+218,Patients who relapse after first treatment,30,percent,10-K 2025,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/allo-20251231.htm,"""about 30%"""
+219,"Company patient pool, US and larger Europe",14000,patients a year,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,14700 in the April deck
+220,"Company market size, December",6000,USD m a year,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,
+221,"Company market size, April",5000,USD m a year,2026-04-13,guidance,https://stockanalysis.com/stocks/allo/transcripts/648671-study-result/,
+222,"Price per patient implied, December",428571,USD,2026-12-13,inference,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,6bn / 14000; company says figures are not a price forecast
+223,"Price per patient implied, April",340136,USD,2026-04-13,inference,https://stockanalysis.com/stocks/allo/transcripts/648671-study-result/,5bn / 14700
+224,"Company sales picture, low",3000,USD m a year,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,"""illustrative""; 7000 patients"
+225,"Company sales picture, high",4500,USD m a year,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,"""illustrative""; 10000 patients"
+226,"Company sales picture, April, low",2500,USD m a year,2026-04-13,guidance,https://stockanalysis.com/stocks/allo/transcripts/648671-study-result/,
+227,"Company sales picture, April, high",3500,USD m a year,2026-04-13,guidance,https://stockanalysis.com/stocks/allo/transcripts/648671-study-result/,
+228,"Company share of test-positive patients, low",50,percent,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,
+229,"Company share of test-positive patients, high",70,percent,2026-12-13,guidance,https://stockanalysis.com/news/pr/367479-allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market/,
+230,"Patients who get this blood test now, low",10,percent,2026-12-13,reported,https://stockanalysis.com/stocks/allo/transcripts/807351-investor-update/,survey of 152 doctors; range 10 to 20
+231,"Patients who get this blood test now, high",20,percent,2026-12-13,reported,https://stockanalysis.com/stocks/allo/transcripts/807351-investor-update/,
+232,Doctors who would test if it changed treatment,83,percent,2026-12-13,reported,https://stockanalysis.com/stocks/allo/transcripts/807351-investor-update/,
+233,Patients treated outside big centres,80,percent,2026-12-13,reported,https://stockanalysis.com/stocks/allo/transcripts/807351-investor-update/,
+234,US practices able to give CAR-T,200,practices,2026-12-13,reported,https://stockanalysis.com/stocks/allo/transcripts/807351-investor-update/,of 2000 to 3000
+235,"Eligible patients offered CAR-T now, low",15,percent,2026-11,reported,https://stockanalysis.com/stocks/allo/transcripts/782494-jefferies-global-healthcare-conference/,
+236,"Eligible patients offered CAR-T now, high",20,percent,2026-11,reported,https://stockanalysis.com/stocks/allo/transcripts/782494-jefferies-global-healthcare-conference/,
+237,"Drop in test-positive rate from new first-line drugs, low",5,percent,2026-11,reported,https://stockanalysis.com/stocks/allo/transcripts/782494-jefferies-global-healthcare-conference/,"management: ""5% to 10% on the overall rate"""
+238,"Drop in test-positive rate from new first-line drugs, high",10,percent,2026-11,reported,https://stockanalysis.com/stocks/allo/transcripts/782494-jefferies-global-healthcare-conference/,
+239,"Yescarta, US list price",503580,USD,2025,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT ALLO. secondary; 373000 at launch
+240,"Yescarta, patients treated worldwide",3929,patients,2024,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT ALLO. secondary, estimate"
+241,"Breyanzi, US list price",531350,USD,2025,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT ALLO. secondary; 410300 at launch
+242,"Breyanzi, patients treated worldwide",1045,patients,2024,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT ALLO. secondary, estimate"
+243,"Kymriah, US list price",593533,USD,2025,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT ALLO. secondary; 475000 at launch
+244,"Kymriah, patients treated worldwide",849,patients,2024,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT ALLO. secondary, estimate"
+245,Yescarta sales,294,USD m,3Q26,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results,NOT ALLO. 349 a year earlier
+246,Yescarta sales,973,USD m,9M26,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results,NOT ALLO. 1127 a year earlier
+247,"Yescarta sales, US",114,USD m,3Q26,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results,NOT ALLO. 
+248,Tecartus sales,206,USD m,9M26,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results,NOT ALLO. 254 a year earlier
+249,Gilead cell therapy sales,1179,USD m,9M26,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results,NOT ALLO. 1381 a year earlier
+250,Breyanzi sales,526,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT ALLO. 359 a year earlier
+251,"Breyanzi sales, US",994,USD m,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,NOT ALLO. 591 in 2024
+252,Breyanzi sales,1358,USD m,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,NOT ALLO. 747 in 2024
+253,Breyanzi sales,1422,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT ALLO. 966 a year earlier
+254,Yescarta sales,1495,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000003/exhibit991earningspressrel.htm,NOT ALLO. 1570 in 2024
+255,"Yescarta sales, US",595,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000003/exhibit991earningspressrel.htm,NOT ALLO. 662 in 2024
+256,Gilead cell therapy sales,1839,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000003/exhibit991earningspressrel.htm,NOT ALLO. 1973 in 2024
+257,Epkinly sales,491,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm,NOT ALLO. 333 a year earlier
+258,Epkinly sales,179,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm,NOT ALLO. 122 a year earlier
+259,"Cost to make one dose, company target, low",10000,USD,2026-03-12,guidance,https://quartr.com/events/allogene-therapeutics-inc-allo-corporate-presentation_ozAJLEWD,"secondary summary of the March deck: ""<$10K-20K""; 10-K says cost cannot be reliably estimated"
+260,"Cost to make one dose, company target, high",20000,USD,2026-03-12,guidance,https://quartr.com/events/allogene-therapeutics-inc-allo-corporate-presentation_ozAJLEWD,
+261,"Factory capacity, low",30000,doses a year,2026-12-02,guidance,https://stockanalysis.com/stocks/allo/transcripts/782502-piper-sandler-38th-annual-healthcare-conference/,
+262,"Factory capacity, high",60000,doses a year,2026-12-02,guidance,https://stockanalysis.com/stocks/allo/transcripts/782502-piper-sandler-38th-annual-healthcare-conference/,
+263,"Factory floor area, Newark",118000,square feet,lease to 2036-07-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+264,"Yescarta, Medicare hospital outpatient payment a dose",562501,USD,2026-07-21,reported,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,NOT ALLO. national average; third-party copy of the CMS table; best guide found to price after discounts
+265,"Breyanzi, Medicare hospital outpatient payment a dose",579571,USD,2026-07-21,reported,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,NOT ALLO. national average; third-party copy of the CMS table; best guide found to price after discounts
+266,"Kymriah, Medicare hospital outpatient payment a dose",611693,USD,2026-07-21,reported,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,NOT ALLO. national average; third-party copy of the CMS table; best guide found to price after discounts
+267,"MD Anderson trial of Breyanzi in the same test-positive patients, size",50,patients,2026-12-14,reported,https://clinicaltrials.gov/study/NCT07316010,"NOT ALLO. recruiting since 17 March 2026, same Foresight test, one arm"
+268,"Servier, first-use milestones left",60.0,EUR m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,of up to 75.0
+269,"Servier, sales milestones",80.0,EUR m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,maximum
+270,"Servier, royalty outside US",10,percent,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,
+271,"Servier, US royalty, low end",10,percent,2025-12-31,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,"filing says ""low tens to mid-teens""; no exact rate"
+272,"Servier, US royalty, high end",15,percent,2025-12-31,inference,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,"my reading of ""mid-teens"""
+273,"Pfizer, milestones across all targets",840.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,maximum; 30 or 60 a target
+274,"Pfizer, sales milestones per target",325.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,maximum; plus single-digit royalty
+275,"Cellectis, milestones per product",185.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,"other targets, not CD19"
+276,Escrow money released to Allogene,23.7,USD m,2026-02-13,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026017242/R14.htm,
+277,"Foresight/Natera test, total commitment",37.3,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+278,"Foresight/Natera test, cost",5.0,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+279,"Foresight/Natera test, cost",5.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+280,"Overland, Allogene stake after exit",3,percent,2026-05-12,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026034583/allo-20260512.htm,"""about 3%""; no payment"
+281,MD Anderson commitment left,6.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+282,"ALLO-329 autoimmune, treated",18,patients,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+283,"ALLO-329 autoimmune, scleroderma patients judged",10,patients,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+284,"ALLO-329 autoimmune, reached 5-point skin gain",8,patients of 10,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+285,"ALLO-329 autoimmune, later relapsed or worsened",2,patients of 10,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+286,"ALLO-329 autoimmune, off immune-suppressing drugs",9,patients of 10,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+287,"ALLO-329 autoimmune, immune storm, all mild",4,patients of 18,2026-11-09,reported,https://stockanalysis.com/stocks/allo/transcripts/788419-study-update/,
+288,"ALLO-329 autoimmune, Phase 1 size",66,patients,2026,reported,https://clinicaltrials.gov/study/NCT07085104,main completion February 2028
+289,"ALLO-316 kidney cancer, response",25,percent,2026-07-14,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,5 of 20
+290,"ALLO-316 kidney cancer, response, high CD70",31.3,percent,2026-07-14,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,5 of 16
+291,"ALLO-316 kidney cancer, median survival",15.2,months,2026-07-14,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+292,"ALLO-316 kidney cancer, severe immune overreaction, any grade",36.4,percent,2026-07-14,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,8 of 22
+293,"ALLO-316 kidney cancer, immune storm",68.2,percent,2026-07-14,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026071191/allo-20260930.htm,
+294,Holder: Pfizer,22032040,shares,2026-02,reported,https://www.sec.gov/Archives/edgar/data/1737287/000007800326000022/xslSCHEDULE_13D_X01/primary_doc.xml,
+295,Holder: Citadel,24680425,shares,2026-11-16,reported,https://www.sec.gov/Archives/edgar/data/1737287/000110465926128279/xslSCHEDULE_13G_X02/primary_doc.xml,7.1%
+296,Holder: BlackRock,23211736,shares,2026-10-27,reported,https://www.sec.gov/Archives/edgar/data/1737287/000201238326003872/xslSCHEDULE_13G_X02/primary_doc.xml,6.7%
+297,Holder: State Street,16326197,shares,2026-11-10,reported,https://www.sec.gov/Archives/edgar/data/1737287/000009375126000608/xslSCHEDULE_13G_X02/primary_doc.xml,4.7%
+298,Holder: Frazier public fund,19445046,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000123191926000912/xslSCHEDULE_13G_X02/primary_doc.xml,5.6%
+299,Holder: Belldegrun,13610578,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1737287/000129654926000008/xslSCHEDULE_13G_X02/primary_doc.xml,3.9%; before the December purchase
+300,"TPG sold its whole stake, shares",18716306,shares,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1737287/000199937126021654/xslSCHEDULE_13D_X02/primary_doc.xml,
+301,TPG sale price,1.55,USD,2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1737287/000199937126021654/xslSCHEDULE_13D_X02/primary_doc.xml,
+302,Directors and officers as a group,13.2,percent,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026028948/allo-20260430.htm,before the April offering
+303,Short interest,56.94,million shares,2026-12,reported,https://stockanalysis.com/stocks/allo/statistics/,secondary; 21.97% of float
+304,"Short interest, days to cover",4.91,days,2026-12,reported,https://stockanalysis.com/stocks/allo/statistics/,secondary
+305,Insider bought new shares from the company: Belldegrun (chair),1267587,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000129654926000010/xslF345X06/wk-form4_1797882827.xml,at 0.7889 under the new purchase plan; not an open-market trade
+306,"Insider bought new shares from the company: Chang (director, former CEO)",500000,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000161102426000007/xslF345X06/wk-form4_1797881979.xml,at 0.7889 under the new purchase plan; not an open-market trade
+307,Insider bought new shares from the company: Kazam (director),158448,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000122135526000005/xslF345X06/wk-form4_1797882731.xml,at 0.7889 under the new purchase plan; not an open-market trade
+308,Insider bought new shares from the company: Roberts (CEO),126758,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000185104426000007/xslF345X06/wk-form4_1797881885.xml,at 0.7889 under the new purchase plan; not an open-market trade
+309,Insider bought new shares from the company: Douglas (general counsel),126758,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000136215526000004/xslF345X06/wk-form4_1797882071.xml,at 0.7889 under the new purchase plan; not an open-market trade
+310,Insider bought new shares from the company: Witte (director),31689,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000170096926000004/xslF345X06/wk-form4_1797882333.xml,at 0.7889 under the new purchase plan; not an open-market trade
+311,Insider bought new shares from the company: Humer (director),31689,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000154807226000004/xslF345X06/wk-form4_1797882227.xml,at 0.7889 under the new purchase plan; not an open-market trade
+312,Insider bought new shares from the company: Mayo (director),25351,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000184906126000002/xslF345X06/wk-form4_1797882600.xml,at 0.7889 under the new purchase plan; not an open-market trade
+313,Insider bought new shares from the company: Barrett (director),25351,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000176415726000006/xslF345X06/wk-form4_1797882403.xml,at 0.7889 under the new purchase plan; not an open-market trade
+314,Insider bought new shares from the company: Beneski (technology chief),25351,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000205791826000009/xslF345X06/wk-form4_1797882142.xml,at 0.7889 under the new purchase plan; not an open-market trade
+315,Insider purchase total,1.83,USD m,2026-12-21,inference,https://www.sec.gov/Archives/edgar/data/1737287/000129654926000010/xslF345X06/wk-form4_1797882827.xml,2318982 x 0.7889
+316,Insider purchase plan size,10000000,shares,2026-12-17,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526501722/d158153ds8.htm,
+317,Insider sale: Messemer (director),23850,shares,2026-12-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000175442426000005/xslF345X06/wk-form4_1797976141.xml,"at 0.7412, preset plan"
+318,Insider sale: Parker (then CFO),36342,shares,2026-10-21,reported,https://www.sec.gov/Archives/edgar/data/1737287/000149187426000005/0001491874-26-000005-index.htm,at 1.34
+319,"CEO salary, Roberts",680000,USD,2026-07-01,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526245484/d65280d8k.htm,
+320,"CEO new options, Roberts",476190,options,2026-07-01,reported,https://www.sec.gov/Archives/edgar/data/1737287/000119312526245484/d65280d8k.htm,
+321,"Total pay 2025, Chang",6136093,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026036992/allo-20260520xdefa14a.htm,
+322,"Total pay 2025, Roberts, corrected",2325114,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026036992/allo-20260520xdefa14a.htm,the April proxy printed 1987723
+323,"Total pay 2025, Parker, corrected",2281353,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1737287/000162828026036992/allo-20260520xdefa14a.htm,the April proxy printed 1943962
+324,"Broker target, average",9.0,USD,2026-12,consensus,https://stockanalysis.com/stocks/allo/forecast/,12 analysts
+325,"Broker target, low",4,USD,2026-11-10,consensus,https://stockanalysis.com/stocks/allo/forecast/,Citi
+326,"Broker target, high",14,USD,2026-11-10,consensus,https://stockanalysis.com/stocks/allo/forecast/,Canaccord
+327,"Broker target, average, second source",6.43,USD,2026-12,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary
+328,Consensus revenue,4.67,USD m,FY2026,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 8 analysts
+329,Consensus profit a share,-0.604,USD,FY2026,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 8 analysts
+330,Consensus revenue,11.63,USD m,FY2027,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 8 analysts
+331,Consensus profit a share,-0.643,USD,FY2027,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 8 analysts
+332,Consensus revenue,79.32,USD m,FY2028,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 10 analysts
+333,Consensus profit a share,-0.57,USD,FY2028,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 11 analysts
+334,Consensus revenue,350.48,USD m,FY2029,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 5 analysts
+335,Consensus profit a share,-0.027,USD,FY2029,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 4 analysts
+336,Consensus revenue,667.78,USD m,FY2030,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 5 analysts
+337,Consensus profit a share,0.702,USD,FY2030,consensus,companies/ALLO/data/raw/fmp_estimates.json,secondary; 4 analysts
+338,Caribou cash when it stopped both donor-cell drugs,94.8,USD m,2026-09-30,reported,https://finviz.com/news/417709/caribou-biosciences-reports-third-quarter-2026-financial-results,NOT ALLO. stopped 6 October 2026
+339,"Roche paid for Poseida, upfront",1000,USD m,2024-11-26,reported,https://www.roche.com/investors/updates/inv-update-2024-11-26b,NOT ALLO. 9.00 a share plus up to 4.00 contingent
+340,Atara FDA decision date,2027.25,year (31 March 2027),2026,reported,https://www.cancernetwork.com/view/fda-accepts-resubmitted-tabelecleucel-bla-for-ebv-positive-ptld,NOT ALLO. donor T-cells; refused in January 2026 over a one-arm trial
+341,Cellectis staff cut on leaving donor CAR-T,70,percent,2026-09-14,reported,https://www.biopharmadive.com/news/cellectis-restructure-in-vivo-gene-editing-allogeneic-heart-disease/830281/,NOT ALLO. 
+342,"Success rate: Cancer, Phase 3 start to approval",43.9,percent,published,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ALLO. 2011 to 2020
+343,"Success rate: Cancer with a patient-picking test, Phase 3 start to approval",65.5,percent,published,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ALLO. 
+344,"Success rate: CAR-T, Phase 3 start to approval",66.7,percent,published,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ALLO. 3 cases only
+345,"Success rate: Cancer, Phase 2 start to approval",11,percent,published,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT ALLO. rounded
+346,"Success rate: CAR-T and TCR blood cancer, Phase 1 start to approval",17.2,percent,published,reported,https://newdigs.tuftsmedicalcenter.org/wp-content/uploads/2023/10/NEWDIGS-Success-Rate-Comparison-2023F210v056.pdf,NOT ALLO. 
+347,"Success rate: CAR-T, Phase 1 start to approval",13.6,percent,published,reported,https://synapse.mskcc.org/synapse/works/224822,NOT ALLO. range 7.3 to 23.9
+348,Nasdaq: days below 1.00 before a notice,30,business days in a row,2025-01,reported,https://www.sec.gov/files/rules/sro/nasdaq/2025/34-102245.pdf,rule 5810(c)(3)(A)
+349,Nasdaq: first cure period,180,calendar days,2025-01,reported,https://www.sec.gov/files/rules/sro/nasdaq/2025/34-102245.pdf,
+350,Nasdaq: longest total cure period,360,days,2025-01,reported,https://www.sec.gov/files/rules/sro/nasdaq/2025/34-102245.pdf,
