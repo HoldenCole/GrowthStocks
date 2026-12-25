@@ -1,0 +1,295 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_ref,Share price close,92.66,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary; valuation date
+px_last,Share price close,94.37,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary; short session
+px_52w_high,High (intraday),150.44,USD,2026-08-05,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary; since IPO and 52 weeks
+px_52w_low,Low (intraday),61.96,USD,2026-03-12,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary
+px_move_aug6,One-day share price move,-38.89,percent,2026-08-06,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary; day after Q2 results
+px_move_report,"One-day share price move, short report day",-6.1,percent,2026-11-18,reported,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,secondary
+ipo_price,IPO price,60,USD,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+ipo_net,IPO net proceeds,286.9,USDm,2025-11-07,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/0002070849-26-000082.txt,
+rev_prenatal_q1_24,"Revenue, prenatal",31.554,USDm,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q1_24,"Revenue, oncology",0.342,USDm,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q1_24,"Revenue, other",1.031,USDm,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q1_24,"Revenue, total",32.927,USDm,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q2_24,"Revenue, prenatal",34.525,USDm,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q2_24,"Revenue, oncology",0.371,USDm,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q2_24,"Revenue, other",1.263,USDm,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q2_24,"Revenue, total",36.159,USDm,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q3_24,"Revenue, prenatal",36.601,USDm,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q3_24,"Revenue, oncology",1.138,USDm,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q3_24,"Revenue, other",0.68,USDm,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q3_24,"Revenue, total",38.419,USDm,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q4_24,"Revenue, prenatal",43.22,USDm,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q4_24,"Revenue, oncology",1.094,USDm,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q4_24,"Revenue, other",0.763,USDm,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q4_24,"Revenue, total",45.077,USDm,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q1_25,"Revenue, prenatal",56.076,USDm,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q1_25,"Revenue, oncology",2.177,USDm,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q1_25,"Revenue, other",0.71,USDm,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q1_25,"Revenue, total",58.963,USDm,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q2_25,"Revenue, prenatal",60.852,USDm,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_oncology_q2_25,"Revenue, oncology",4.947,USDm,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_other_q2_25,"Revenue, other",0.774,USDm,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_total_q2_25,"Revenue, total",66.573,USDm,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+rev_prenatal_q3_25,"Revenue, prenatal",74.071,USDm,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_oncology_q3_25,"Revenue, oncology",8.691,USDm,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_other_q3_25,"Revenue, other",0.761,USDm,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_total_q3_25,"Revenue, total",83.523,USDm,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_prenatal_q3_26,"Revenue, prenatal",104.289,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_oncology_q3_26,"Revenue, oncology",17.054,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_other_q3_26,"Revenue, other",1.638,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_total_q3_26,"Revenue, total",122.981,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_prenatal_q4_25,"Revenue, prenatal",86.1,USDm,Q4 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,
+rev_oncology_q4_25,"Revenue, oncology",9.1,USDm,Q4 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,
+rev_total_q4_25,"Revenue, total",96.05,USDm,Q4 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+rev_prenatal_fy25,"Revenue, prenatal",277.1,USDm,FY25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,
+rev_oncology_fy25,"Revenue, oncology",25.0,USDm,FY25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,
+rev_total_fy25,"Revenue, total",305.112,USDm,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+rev_prenatal_incl_other_q1_26,"Revenue, prenatal including trial support and other",97.7,USDm,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,from the call; includes other
+rev_oncology_q1_26,"Revenue, oncology",10.7,USDm,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,
+rev_total_q1_26,"Revenue, total",108.388,USDm,Q1 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+rev_prenatal_incl_other_q2_26,"Revenue, prenatal including trial support and other",95.8,USDm,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,from the call; includes other
+rev_oncology_q2_26,"Revenue, oncology",13.7,USDm,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,
+rev_total_q2_26,"Revenue, total",109.45,USDm,Q2 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+rev_prenatal_9m26,"Revenue, prenatal",295.062,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_oncology_9m26,"Revenue, oncology",41.438,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_other_9m26,"Revenue, trial support and other",4.317,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_total_9m26,"Revenue, total",340.817,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,
+rev_ltm,"Revenue, last 12 months",436.87,USDm,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,Q4 25 plus 9M 26
+rev_fy23,Revenue,71.729,USDm,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+rev_fy24,Revenue,152.582,USDm,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+tests_acc_q1_24,Tests accessioned,89290,tests,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_acc_q2_24,Tests accessioned,97623,tests,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_acc_q3_24,Tests accessioned,107934,tests,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_acc_q4_24,Tests accessioned,114959,tests,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_acc_q1_25,Tests accessioned,137101,tests,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_acc_q2_25,Tests accessioned,147587,tests,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_del_q3_24,Tests delivered and billable,108523,tests,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_del_q4_24,Tests delivered and billable,116000,tests,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,rounded by company
+tests_del_q1_25,Tests delivered and billable,131000,tests,Q1 25,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,rounded by company
+tests_del_q2_25,Tests delivered and billable,144690,tests,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tests_del_q3_25,Tests delivered and billable,165000,tests,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000078/a991blln-earningspressrele.htm,rounded by company
+tests_del_q4_25,Tests delivered and billable,170000,tests,Q4 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,rounded by company
+tests_del_q1_26,Tests delivered and billable,188000,tests,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,rounded by company
+tests_del_q2_26,Tests delivered and billable,196000,tests,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,rounded by company
+tests_del_q3_26,Tests delivered and billable,206000,tests,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000078/a991blln-earningspressrele.htm,rounded by company
+tests_del_fy23,Tests delivered and billable,264000,tests,FY23,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,rounded by company
+tests_del_fy24,Tests delivered and billable,405000,tests,FY24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,rounded by company
+tests_del_fy25,Tests delivered and billable,610000,tests,FY25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,rounded by company
+tests_del_9m_26,Tests delivered and billable,590000,tests,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/0002070849-26-000082.txt,rounded by company
+tests_prenatal_q3_26,Prenatal tests delivered,190000,tests,Q3 26,consensus,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,"one analyst estimate on the call, not contradicted; company does not disclose the split"
+tests_oncology_q3_26,Oncology tests delivered,16000,tests,Q3 26,inference,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,"206,000 less 190,000; weak"
+asp_q4_24,Overall average price per test,382,USD,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_fy24,Overall average price per test,368,USD,FY24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_fy25,Overall average price per test,495,USD,FY25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_q3_25,Overall average price per test,501,USD,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000078/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_q4_25,Overall average price per test,561,USD,Q4 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000013/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_q1_26,Overall average price per test,571,USD,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,includes prior-period revenue
+asp_q2_26,Overall average price per test,551,USD,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,includes prior-period revenue
+asp_q3_26,Overall average price per test,589,USD,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000078/a991blln-earningspressrele.htm,includes prior-period revenue
+asp_ex_trueup_q1_26,Average price per test without prior-period revenue,522,USD,Q1 26,inference,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,reported price less stated prior-period revenue per test
+asp_ex_trueup_q2_26,Average price per test without prior-period revenue,537,USD,Q2 26,inference,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,reported price less stated prior-period revenue per test
+asp_ex_trueup_q3_26,Average price per test without prior-period revenue,552,USD,Q3 26,reported,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,company figure
+trueup_fy24,Revenue from tests delivered in earlier periods,11.2,USDm,FY24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,
+trueup_fy25,Revenue from tests delivered in earlier periods,17.1,USDm,FY25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,
+trueup_q3_24,Revenue from tests delivered in earlier periods,1.4,USDm,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+trueup_q4_24,Revenue from tests delivered in earlier periods,1.1,USDm,Q4 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,
+trueup_q1_25,Revenue from tests delivered in earlier periods,2.9,USDm,Q1 25,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,
+trueup_q2_25,Revenue from tests delivered in earlier periods,2.1,USDm,Q2 25,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,
+trueup_q3_25,Revenue from tests delivered in earlier periods,3.7,USDm,Q3 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R27.htm,
+trueup_q4_25,Revenue from tests delivered in earlier periods,8.4,USDm,Q4 25,reported,https://stockanalysis.com/stocks/blln/transcripts/529049-q4-2025/,
+trueup_q1_26,Revenue from tests delivered in earlier periods,9.2,USDm,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,
+trueup_q2_26,Revenue from tests delivered in earlier periods,2.8,USDm,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,
+trueup_q3_26,Revenue from tests delivered in earlier periods,7.6,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R27.htm,
+trueup_9m_25,Revenue from tests delivered in earlier periods,6.9,USDm,9M 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R27.htm,
+trueup_9m_26,Revenue from tests delivered in earlier periods,19.6,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R27.htm,
+asp_bridge_oncology,Part of Q3 yearly rise in revenue per test from oncology,30,USD,Q3 26 v Q3 25,inference,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,oncology revenue / all tests: 82.8 less 52.7
+asp_bridge_trueup,Part from more prior-period revenue,14.5,USD,Q3 26 v Q3 25,inference,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R27.htm,36.9 less 22.4
+asp_bridge_prenatal,Part from underlying prenatal and other revenue per test,46,USD,Q3 26 v Q3 25,inference,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R8.htm,(105.927-7.6)/206 less (74.832-3.7)/165; assumes true-up is all prenatal
+asp_prenatal_mgmt,"Prenatal price per test, management description",500,USD,2026-09,guidance,https://stockanalysis.com/stocks/blln/transcripts/745781-wells-fargo-21st-annual-healthcare-conference/,around
+asp_prenatal_if_covered,Prenatal price per test if everything were covered,800,USD,2026-09,guidance,https://stockanalysis.com/stocks/blln/transcripts/745781-wells-fargo-21st-annual-healthcare-conference/,management: 800 or more
+paid_rate_carrier_aneuploidy,Share of carrier and aneuploidy tests paid,70,percent,2026-09,guidance,https://stockanalysis.com/stocks/blln/transcripts/745781-wells-fargo-21st-annual-healthcare-conference/,about
+paid_rate_sgnipt_22q,Share of single-gene and 22q tests paid,20,percent,2026-09,guidance,https://stockanalysis.com/stocks/blln/transcripts/745781-wells-fargo-21st-annual-healthcare-conference/,about
+clfs_0449u,"Medicare rate, carrier screen 0449U",1825,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,as stated in the prospectus; Medicare file not opened
+clfs_81420,"Medicare rate, aneuploidy 81420",759,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,as stated in the prospectus; Medicare file not opened
+clfs_sgnipt,"Medicare rate, single-gene NIPT",1153.62,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,as stated in the prospectus; Medicare file not opened
+clfs_0487u,"Medicare rate, Northstar Select 0487U",2920,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,as stated in the prospectus; Medicare file not opened
+clfs_0486u,"Medicare rate, Northstar Response 0486U",1644,USD,2025,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,as stated in the prospectus; Medicare file not opened
+clfs_2027_carrier,"Proposed 2027 change, carrier/single-gene code",112,percent,2027 proposal,consensus,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,analyst on call; management says more than 100
+clfs_cut_start,Earliest start of Medicare lab price cuts,2027-04-01,date,2026-12-16,reported,https://myadlm.org/cln/The-Lab-Advocate/2026/December/Congress-advances-healthcare-extenders-package-as-laboratory-funding-priorities-remain-unresolved,secondary; stopgap law protects to 31 Mar 2027
+clfs_cut_cap,Largest cut per test per year 2027 to 2029,15,percent,2027-2029,reported,https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs,
+ar_q4_24,Accounts receivable,24.709,USDm,Q4 24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ar_q3_25,Accounts receivable,34.646,USDm,Q3 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ar_q4_25,Accounts receivable,41.617,USDm,Q4 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ar_q1_26,Accounts receivable,61.305,USDm,Q1 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ar_q2_26,Accounts receivable,74.894,USDm,Q2 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ar_q3_26,Accounts receivable,88.283,USDm,Q3 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q4_24,Days to collect (receivables / quarter revenue x days),50.4,days,Q4 24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q3_25,Days to collect (receivables / quarter revenue x days),38.2,days,Q3 25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q4_25,Days to collect (receivables / quarter revenue x days),39.9,days,Q4 25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q1_26,Days to collect (receivables / quarter revenue x days),50.9,days,Q1 26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q2_26,Days to collect (receivables / quarter revenue x days),62.3,days,Q2 26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+dso_q3_26,Days to collect (receivables / quarter revenue x days),66.0,days,Q3 26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+held_claims,Claims held by agreement with one large new in-network payer,10,USDm,Q2 26,guidance,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,more than; partly already in revenue
+medicaid_paid_2020,Medicaid and CHIP paid to BillionToOne,0.302,USDm,2020,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,sum of HHS rows for its lab numbers; small rows are suppressed
+medicaid_paid_2021,Medicaid and CHIP paid to BillionToOne,3.098,USDm,2021,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,sum of HHS rows for its lab numbers; small rows are suppressed
+medicaid_paid_2022,Medicaid and CHIP paid to BillionToOne,10.603,USDm,2022,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,sum of HHS rows for its lab numbers; small rows are suppressed
+medicaid_paid_2023,Medicaid and CHIP paid to BillionToOne,29.195,USDm,2023,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,sum of HHS rows for its lab numbers; small rows are suppressed
+medicaid_paid_2024,Medicaid and CHIP paid to BillionToOne,38.532,USDm,2024,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,"sum of HHS rows for its lab numbers; small rows are suppressed; 2024 preliminary, Nov-Dec incomplete"
+medicaid_share_2023,Medicaid paid / company revenue,40.7,percent,2023,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,floor; service-date basis
+medicaid_share_2024,Medicaid paid / company revenue,25.3,percent,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,floor; 2024 data incomplete
+medicaid_share_2024_adj,"Same, using Jan-Oct 2024 pace",27.9,percent,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,35.46 x 12/10 / 152.582
+medicaid_share_2025,Medicaid share of revenue,MISSING,percent,2025-2026,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,not disclosed; HHS data stop at Dec 2024
+carrier_ratio_blln_2023,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.92,ratio,2023,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_blln_2024,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.82,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_natera_2023,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.52,ratio,2023,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_natera_2024,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.48,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_myriad_2023,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.53,ratio,2023,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_myriad_2024,Medicaid SMA carrier lines / NIPT lines (81329/81420),0.52,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_wide_blln_2024,"Same, adding large-panel code 81443",0.82,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_wide_natera_2024,"Same, adding large-panel code 81443",0.58,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+carrier_ratio_wide_myriad_2024,"Same, adding large-panel code 81443",0.59,ratio,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+medicaid_paid_per_nipt_blln_2024,Medicaid paid on 13 listed prenatal and unlisted codes / NIPT patient,629,USD,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+medicaid_paid_per_nipt_natera_2024,Medicaid paid on 13 listed prenatal and unlisted codes / NIPT patient,530,USD,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+medicaid_paid_per_nipt_myriad_2024,Medicaid paid on 13 listed prenatal and unlisted codes / NIPT patient,597,USD,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,
+medicaid_unlisted_share_2024,Unlisted codes share of BillionToOne Medicaid payments,6.3,percent,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,"81479 and 81599; Natera 0.8, Myriad 0.9"
+medicaid_unlisted_avg_2024,Average Medicaid payment per unlisted-code line,244,USD,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,"national; short report says 2,380 in Tennessee"
+medicaid_nipt_patients_2024,Medicaid NIPT patients billed by BillionToOne,60174,patients,2024,reported,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,patients counted once per month row
+medicaid_nipt_share_2024,Share of Medicaid NIPT patients in HHS data,8.2,percent,2024,inference,https://opendata.hhs.gov/datasets/medicaid-provider-spending/,"60,174 / 737,997"
+lives_contracted,Lives under payer contracts,300,millions,2026-05,guidance,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,
+share_us_babies,US babies tested,9.1,percent,mid 2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,1 in 11
+share_prenatal_claim,Prenatal market share claimed,20,percent,2026-09,guidance,https://stockanalysis.com/stocks/blln/transcripts/745781-wells-fargo-21st-annual-healthcare-conference/,about
+births_2025,US births,3612012,births,2025,reported,https://www.cdc.gov/nchs/products/databriefs/db571.htm,search extract of CDC brief
+births_medicaid_share,Births paid by Medicaid,40.2,percent,2024,reported,https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf,search extract
+mix_independent,Independent clinics share of prenatal market,40,percent,2026-11,guidance,https://stockanalysis.com/stocks/blln/transcripts/789713-stifel-2026-healthcare-conference-2026/,
+mix_health_systems,Health systems share of prenatal market,60,percent,2026-11,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,
+reps_2024,"Sales reps, end of year",137,people,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,"120 prenatal, 17 oncology"
+reps_2025,"Sales reps, end of year",231,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,"177 prenatal, 54 oncology"
+reps_added_h1_26,Sales reps added,70,people,H1 26,guidance,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,about
+gm_q1_24,Gross margin,50,percent,Q1 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+gm_q2_24,Gross margin,51,percent,Q2 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+gm_q3_24,Gross margin,53,percent,Q3 24,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+gm_q4_24,Gross margin,57,percent,Q4 24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_q1_25,Gross margin,64,percent,Q1 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+gm_q2_25,Gross margin,65,percent,Q2 25,reported,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+gm_q3_25,Gross margin,70,percent,Q3 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_q4_25,Gross margin,71.4,percent,Q4 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_q1_26,Gross margin,73,percent,Q1 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_q2_26,Gross margin,70.5,percent,Q2 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_q3_26,Gross margin,70.9,percent,Q3 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+gm_prenatal,"Gross margin, prenatal",75,percent,Q3 26,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,call
+gm_oncology,"Gross margin, oncology",45,percent,Q3 26,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,call
+cost_per_test_q3_25,Cost per test,151,USD,Q3 25,reported,https://stockanalysis.com/stocks/blln/transcripts/484229-q3-2025/,
+cost_per_test_q4_25,Cost per test,161,USD,Q4 25,reported,https://stockanalysis.com/stocks/blln/transcripts/529049-q4-2025/,
+cost_per_test_q1_26,Cost per test,152,USD,Q1 26,reported,https://stockanalysis.com/stocks/blln/transcripts/540610-q1-2026/,
+cost_per_test_q2_26,Cost per test,161,USD,Q2 26,reported,https://stockanalysis.com/stocks/blln/transcripts/661649-q2-2026/,
+cost_per_test_q3_26,Cost per test,169,USD,Q3 26,reported,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,
+opinc_fy23,Operating income,-69.5,USDm,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_fy24,Operating income,-47.15,USDm,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_fy25,Operating income,16.02,USDm,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_q3_25,Operating income,9.63,USDm,Q3 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_q4_25,Operating income,10.33,USDm,Q4 25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_q1_26,Operating income,17.83,USDm,Q1 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_q2_26,Operating income,5.5,USDm,Q2 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opinc_q3_26,Operating income,11.02,USDm,Q3 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+ebitda_adj_fy25,Adjusted EBITDA,38.8,USDm,FY25,reported,https://stockanalysis.com/stocks/blln/transcripts/529049-q4-2025/,company measure
+ebitda_adj_9m26,Adjusted EBITDA,64.8,USDm,9M 26,reported,https://quartr.com/events/billiontoone-inc-blln-q3-2026_F48JrJgO,secondary
+ebitda_adj_q3_26,Adjusted EBITDA,22.7,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000078/a991blln-earningspressrele.htm,
+sbc_fy23,Stock-based pay,4.85,USDm,FY23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+sbc_fy24,Stock-based pay,8.36,USDm,FY24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+sbc_fy25,Stock-based pay,15.91,USDm,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+sbc_q3_26,Stock-based pay,9.7,USDm,Q3 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+sbc_9m_26,Stock-based pay,24.43,USDm,9M 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+da_ltm,"Depreciation and amortisation, last 12 months",7.22,USDm,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,1.68+1.74+1.83+1.97
+capex_fy25,Capital spending,8.88,USDm,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+capex_9m26,Capital spending,12.47,USDm,9M 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+cfo_fy25,Operating cash flow,24.59,USDm,FY25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+cfo_9m26,Operating cash flow,37.1,USDm,9M 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/0002070849-26-000082.txt,
+nol_federal,Federal tax losses carried forward,147.0,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,no expiry; section 382 may limit
+nol_state,State and city tax losses,67.9,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,start to expire 2026
+rd_credit_fed,Federal research credits,5.5,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000017/blln-20251231.htm,
+valuation_allowance,Valuation allowance on tax assets,48.731,USDm,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+guide_rev_2026_low,"2026 revenue guidance, low",460,USDm,2026-11-04,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,excludes further prior-period revenue
+guide_rev_2026_high,"2026 revenue guidance, high",470,USDm,2026-11-04,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,
+guide_q4_low,"Q4 2026 revenue implied, low",119.2,USDm,Q4 26,inference,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,460 less 340.8
+guide_q4_high,"Q4 2026 revenue implied, high",129.2,USDm,Q4 26,inference,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,
+guide_prenatal_2027,Prenatal growth framework 2027 without new health systems,20,percent,2027,guidance,https://stockanalysis.com/stocks/blln/transcripts/789703-ubs-global-healthcare-conference/,about; not formal guidance
+guide_oncology_vol_2027,Oncology test volume growth framework 2027,100,percent,2027,guidance,https://stockanalysis.com/stocks/blln/transcripts/789703-ubs-global-healthcare-conference/,more than
+guide_gm,Gross margin floor,70,percent,2026,guidance,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,at least
+cons_rev_2026,"Revenue, analyst average",459.55,USDm,2026,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 454.72, high 462.12; 6 analysts"
+cons_rev_2027,"Revenue, analyst average",588.66,USDm,2027,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 584.04, high 596.37; 7 analysts"
+cons_rev_2028,"Revenue, analyst average",730.58,USDm,2028,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 639.14, high 786.51; 7 analysts"
+cons_rev_2029,"Revenue, analyst average",899.0,USDm,2029,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 856.77, high 924.46; 3 analysts weak"
+cons_rev_2030,"Revenue, analyst average",1034.45,USDm,2030,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 985.86, high 1063.75; 5 analysts"
+cons_eps_2026,"EPS, analyst average",0.966,USD,2026,consensus,FMP connector (see raw/fmp_estimates.json),secondary; 4 analysts
+cons_eps_2027,"EPS, analyst average",1.095,USD,2027,consensus,FMP connector (see raw/fmp_estimates.json),secondary; 4 analysts
+cons_eps_2028,"EPS, analyst average",1.674,USD,2028,consensus,FMP connector (see raw/fmp_estimates.json),secondary; 7 analysts
+cons_eps_2029,"EPS, analyst average",2.555,USD,2029,consensus,FMP connector (see raw/fmp_estimates.json),secondary; 2 analysts weak
+cons_eps_2030,"EPS, analyst average",2.965,USD,2030,consensus,FMP connector (see raw/fmp_estimates.json),secondary; 4 analysts
+cons_rev_2026_sa,"Revenue, analyst average",462.72,USDm,2026,consensus,https://stockanalysis.com/stocks/blln/forecast/,secondary
+cons_rev_2027_sa,"Revenue, analyst average",578.71,USDm,2027,consensus,https://stockanalysis.com/stocks/blln/forecast/,secondary
+pt_avg,"Price target, average",126.63,USD,2026-12,consensus,https://stockanalysis.com/stocks/blln/forecast/,"secondary; 9 analysts, 105 to 145"
+sh_a,Class A shares,43272198,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/blln-20260930.htm,1 vote
+sh_b,Class B shares,4502650,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/blln-20260930.htm,"15 votes, held by the two founders"
+opt_n,Options outstanding,8071301,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,
+opt_k,"Options, average strike",17.71,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,
+opt_ex_n,Options exercisable,4465456,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,
+opt_ex_k,"Options exercisable, average strike",9.54,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,
+rsu_n,Restricted shares outstanding,236120,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,
+warrants,Warrants outstanding,0,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R13.htm,"all bank warrants net exercised May 2026: 113,116 shares; liability nil at 30 June"
+dil_sh_q3,Diluted weighted shares,53732158,shares,Q3 26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+opt_unrec,Option cost not yet booked,82.0,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,over 2.4 years
+rsu_unrec,Restricted share cost not yet booked,19.5,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R14.htm,over 3.2 years
+founder_votes,Founders share of votes,63.3,percent,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000024/blln-20260421.htm,31.1 plus 32.2
+evergreen,"Yearly plan top-up from 1 Jan 2027, maximum",5,percent,2027-2035,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000024/blln-20260421.htm,plus up to 1 for the employee purchase plan
+cash,Cash,561.512,USDm,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+debt_principal,Debt principal,80,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R13.htm,
+debt_fv,Debt at fair value,88.982,USDm,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json,
+debt_rate,Interest rate,8,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R13.htm,
+debt_maturity,Maturity,2031-08-05,date,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R13.htm,
+debt_cov_rev,Minimum six-month revenue,120,USDm,from Q4 26,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R13.htm,actual Q2+Q3 26: 232.4
+lease_base_rent,"New oncology lab, base rent over 12 years",46.7,USDm,from 2027-08,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000042/0002070849-26-000042.txt,"62,659 sq ft; landlord pays up to 12.5 of fit-out"
+ev,Enterprise value at 92.66,4581,USDm,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,"options by treasury method: 54.5m shares; cash 561.5, debt 89.0"
+ev_sales_ltm,EV / last 12 months sales,10.5,x,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/blln/history?range=1Y&period=Daily,
+short_interest,Shares sold short,3.09,millions,2026-12,reported,https://stockanalysis.com/stocks/blln/statistics/,secondary; 10.4 percent of float
+ps_ntra,"Price to sales, NTRA",15.65,x,2026-12-24,reported,https://stockanalysis.com/stocks/ntra/statistics/,secondary; forward 13.05; gross margin 65.14 percent
+ps_gh,"Price to sales, GH",18.67,x,2026-12-24,reported,https://stockanalysis.com/stocks/gh/statistics/,secondary; forward 14.29; gross margin 65.19 percent
+ps_tem,"Price to sales, TEM",8.04,x,2026-12-24,reported,https://stockanalysis.com/stocks/tem/statistics/,secondary; forward 6.44; gross margin 64.46 percent
+ps_cai,"Price to sales, CAI",4.63,x,2026-12-24,reported,https://stockanalysis.com/stocks/cai/statistics/,secondary; forward 4.08; gross margin 69.27 percent
+ps_neo,"Price to sales, NEO",3.01,x,2026-12-24,reported,https://stockanalysis.com/stocks/neo/statistics/,secondary; forward 2.73; gross margin 44.77 percent
+ps_mygn,"Price to sales, MYGN",0.69,x,2026-12-24,reported,https://stockanalysis.com/stocks/mygn/statistics/,secondary; forward 0.76; gross margin 68.33 percent
+ps_lh,"Price to sales, LH",2.12,x,2026-12-24,reported,https://stockanalysis.com/stocks/lh/statistics/,secondary; forward 2.0; gross margin 28.96 percent
+ps_vcyt,"Price to sales, VCYT",4.82,x,2026-12-24,reported,https://stockanalysis.com/stocks/vcyt/statistics/,secondary; forward 4.59; gross margin 74.16 percent
+ps_cdna,"Price to sales, CDNA",8.73,x,2026-12-24,reported,https://stockanalysis.com/stocks/cdna/statistics/,secondary; forward 7.82; gross margin 70.97 percent
+ps_adpt,"Price to sales, ADPT",17.27,x,2026-12-24,reported,https://stockanalysis.com/stocks/adpt/statistics/,secondary; forward 14.71; gross margin 46.24 percent
+ps_blln,"Price to sales, BLLN",10.32,x,2026-12-24,reported,https://stockanalysis.com/stocks/blln/statistics/,secondary; forward 8.31; gross margin 71.41 percent
+ins_sales,Insiders sales of shares since the lock-up ended,52.5,USDm,2026-06-24 to 2026-12-17,inference,FMP connector (see raw/fmp_insider_trades.json),secondary; six officers; no open-market buys; short report says 58.5
+ins_sales_ceo,CEO share sales,26.7,USDm,2026-07-06 to 2026-11-02,inference,FMP connector (see raw/fmp_insider_trades.json),secondary; includes trusts
+ins_sales_cto,President/CTO share sales,13.05,USDm,2026-07-13 to 2026-12-17,inference,FMP connector (see raw/fmp_insider_trades.json),secondary
+ins_plan_shares,Shares and options in the September 2026 sale plans,213720,shares,to 2027-03-31,reported,https://www.sec.gov/Archives/edgar/data/2070849/000207084926000082/R19.htm,six officers
+myriad_prenatal_price,Price Labcorp pays for Myriad prenatal unit,210,USDm,2026-10-19,reported,https://www.sec.gov/Archives/edgar/data/0000899923/000162828026070135/ex991mygn-xearningsrelease.htm,plus inventory; closes early 2027
+myriad_prenatal_ps,Price / 2026 sales,1.31,x,2026-10-19,inference,https://www.sec.gov/Archives/edgar/data/0000899923/000162828026070135/ex991mygn-xearningsrelease.htm,210/160
+myriad_prenatal_rev,Myriad prenatal revenue,39.3,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0000899923/000162828026070135/ex991mygn-xearningsrelease.htm,down 12 percent
+myriad_prenatal_tests,Myriad prenatal tests,138000,tests,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0000899923/000162828026070135/ex991mygn-xearningsrelease.htm,down 11 percent
+myriad_prenatal_asp,Myriad prenatal revenue per test,285,USD,Q3 26,inference,https://www.sec.gov/Archives/edgar/data/0000899923/000162828026070135/ex991mygn-xearningsrelease.htm,
+ntra_rev,Natera revenue,794.0,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0001604821/000160482126000032/ntra-20260930xex991.htm,up 34.1 percent
+ntra_tests,Natera tests processed,1093100,tests,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0001604821/000160482126000032/ntra-20260930xex991.htm,"339,500 oncology"
+ntra_non_onc,Natera tests outside oncology,753600,tests,Q3 26,inference,https://www.sec.gov/Archives/edgar/data/0001604821/000160482126000032/ntra-20260930xex991.htm,women's health plus organ health; up 10.4 percent
+gh_onc_rev,Guardant oncology revenue,231.3,USDm,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0001576280/000157628026000043/gh-09302026xexhibit991.htm,up 25 percent
+gh_onc_tests,Guardant oncology tests,117000,tests,Q3 26,reported,https://www.sec.gov/Archives/edgar/data/0001576280/000157628026000043/gh-09302026xexhibit991.htm,up 58 percent
+gh_onc_rev_per_test,Guardant oncology revenue per test,1977,USD,Q3 26,inference,https://www.sec.gov/Archives/edgar/data/0001576280/000157628026000043/gh-09302026xexhibit991.htm,"2,488 a year earlier"
+tem_rev,Tempus revenue,411.5,USDm,Q3 26,reported,https://finviz.com/news/413037/tempus-reports-third-quarter-2026-results,
+cai_rev,Caris revenue,275.4,USDm,Q3 26,reported,https://finviz.com/news/415814/caris-life-sciences-reports-third-quarter-2026-financial-results-and-increases-2026-revenue-guidance,
+cai_cases,Caris clinical cases,61500,cases,Q3 26,reported,https://finviz.com/news/415814/caris-life-sciences-reports-third-quarter-2026-financial-results-and-increases-2026-revenue-guidance,
+tam_prenatal,Company estimate of US prenatal market,2.5,USDbn,2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tam_selection,"Company estimate, therapy choice",6,USDbn,2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tam_response,"Company estimate, response tracking",15,USDbn,2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tam_mrd,"Company estimate, leftover cancer",30,USDbn,2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,
+tam_early,"Company estimate, early detection",50,USDbn,2025,guidance,https://www.sec.gov/Archives/edgar/data/2070849/000119312525270155/d903739d424b4.htm,no product in development at IPO
+clear_lod,"Northstar Clear, 95 percent detection limit",30,parts per million,2026-12-15,reported,https://finviz.com/news/433534/billiontoone-launches-northstar-clear-an-ultrasensitive-tissue-free-mrd-test-with-proven-performance-against-both-exome-and-genome-based-tissue-informed-testing,company white paper
+clear_concordance,"Northstar Clear agreement with tissue-based tests, bowel cancer",96,percent,2026-12-15,reported,https://finviz.com/news/433534/billiontoone-launches-northstar-clear-an-ultrasensitive-tissue-free-mrd-test-with-proven-performance-against-both-exome-and-genome-based-tissue-informed-testing,company
+unity_sens,"UNITY single-gene test sensitivity, prospective study",94.4,percent,2026-08,reported,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,"2,212 pregnancies; Green Journal"
+unity_spec,"Same, specificity",99.5,percent,2026-08,reported,https://stockanalysis.com/stocks/blln/transcripts/728319-q3-2026/,
+fp_ebitda_at_risk,Short seller estimate of EBITDA at risk,73,USDm,2026-11-18,inference,https://fuzzypandaresearch.com/billiontoone-undisclosed-fraudulent-deductible-capping-medicaid-inappropriate-billing/,ALLEGATION; about 80 percent
+fp_rev_at_risk,Short seller estimate of revenue at risk,88,USDm,2026-11-18,inference,https://fuzzypandaresearch.com/billiontoone-undisclosed-fraudulent-deductible-capping-medicaid-inappropriate-billing/,ALLEGATION; range 45 to 133
+fp_penalties,Short seller extrapolated penalties,1200,USDm,2026-11-18,inference,https://fuzzypandaresearch.com/billiontoone-undisclosed-fraudulent-deductible-capping-medicaid-inappropriate-billing/,ALLEGATION; back of the envelope by its own words
