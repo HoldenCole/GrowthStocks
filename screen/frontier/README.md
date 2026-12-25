@@ -159,7 +159,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Company | State |
 |---|---|
-| Fiberpro | Draft model done, independent review running |
+| Fiberpro | Done: Avoid at ₩12,240 after a review, start buying at ₩6,138 to ₩8,184 |
 | Hyliion | Done: Avoid at $2.06 after a review, start buying at $0.32 to $0.42. No commercial sale yet |
 | IperionX | Done: Avoid at $12.33 after a review, start buying at $2.20 to $2.93. Almost no paying customers yet |
 

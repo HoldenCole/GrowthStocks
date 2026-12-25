@@ -1,0 +1,1534 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6089,
+   "start": [
+    6138,
+    8184
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_in",
+   "label": "Odds 21/43/36: bought-in sales left in",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 7077,
+   "start": [
+    7013,
+    9388
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_first",
+   "label": "Odds 25/55/20: first strong year of each company only",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 5688,
+   "start": [
+    5769,
+    7693
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_27",
+   "label": "Odds 29/36/36: lines at -2% and +7%",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6820,
+   "start": [
+    6791,
+    9083
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_nav",
+   "label": "Odds 33/33/33: aircraft, missile and arms codes only (six cases)",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6457,
+   "start": [
+    6482,
+    8646
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_lin",
+   "label": "Odds 29/50/21: without those codes",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 5605,
+   "start": [
+    5697,
+    7596
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_rkt",
+   "label": "Odds 24/48/28: Rocket Lab counted here too",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6327,
+   "start": [
+    6356,
+    8474
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_mar",
+   "label": "Odds 55/36/9: only the 11 cases with an operating margin of 10% or more",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 3748,
+   "start": [
+    4020,
+    5359
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "idea0",
+   "label": "Without the big idea",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6089,
+   "start": [
+    5399,
+    7468
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "idea8",
+   "label": "Big idea at 8%, well above what the list supports",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6089,
+   "start": [
+    7032,
+    9376
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "t_exfo",
+   "label": "Test gear falls like EXFO and does not come back: base takes the bear path",
+   "cases": [
+    1382,
+    3998,
+    13007
+   ],
+   "weighted": 5596,
+   "start": [
+    5707,
+    7610
+   ],
+   "p5": [
+    2525,
+    7243,
+    24837
+   ],
+   "rev5": [
+    34,
+    61,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.17,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "t_nofall",
+   "label": "Test gear never falls in the base: level of 2026 kept, then its old growth",
+   "cases": [
+    1382,
+    5178,
+    13007
+   ],
+   "weighted": 6186,
+   "start": [
+    6208,
+    8277
+   ],
+   "p5": [
+    2525,
+    9145,
+    24837
+   ],
+   "rev5": [
+    34,
+    73,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.222,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "c_wrong",
+   "label": "Customer C is not Santec: its orders are not tied to that boom. Fall of a quarter, not half, in the base",
+   "cases": [
+    1382,
+    5100,
+    13007
+   ],
+   "weighted": 6147,
+   "start": [
+    6180,
+    8240
+   ],
+   "p5": [
+    2525,
+    9076,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "a_makes",
+   "label": "The buyer that fits Hanwha makes the sensor itself in the base too: new home orders as in the bear",
+   "cases": [
+    1382,
+    4109,
+    13007
+   ],
+   "weighted": 5652,
+   "start": [
+    5752,
+    7669
+   ],
+   "p5": [
+    2525,
+    7374,
+    24837
+   ],
+   "rev5": [
+    34,
+    61,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.186,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "a_wrong",
+   "label": "Customer A is not Hanwha, so no in-house rival: home sales grow 8% a year in the base, and stay near 16B in the bear",
+   "cases": [
+    1695,
+    5294,
+    13007
+   ],
+   "weighted": 6322,
+   "start": [
+    6337,
+    8449
+   ],
+   "p5": [
+    2992,
+    9517,
+    24837
+   ],
+   "rev5": [
+    39,
+    76,
+    139
+   ],
+   "om36": [
+    0.159,
+    0.249,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "b_wrong",
+   "label": "Customer B is not Inertial Labs or VIAVI, and buys on: 400 units a year from 2027 in base and bull",
+   "cases": [
+    1382,
+    5738,
+    13169
+   ],
+   "weighted": 6507,
+   "start": [
+    6481,
+    8641
+   ],
+   "p5": [
+    2525,
+    10203,
+    25003
+   ],
+   "rev5": [
+    34,
+    79,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.257,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "g_no3",
+   "label": "No third Gulf order in any case",
+   "cases": [
+    1256,
+    4108,
+    10325
+   ],
+   "weighted": 4949,
+   "start": [
+    5163,
+    6885
+   ],
+   "p5": [
+    2343,
+    7541,
+    20267
+   ],
+   "rev5": [
+    32,
+    64,
+    120
+   ],
+   "om36": [
+    0.079,
+    0.185,
+    0.229
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "g_two",
+   "label": "The Gulf buyer orders twice a year for good in the base",
+   "cases": [
+    1382,
+    5329,
+    13007
+   ],
+   "weighted": 6262,
+   "start": [
+    6281,
+    8374
+   ],
+   "p5": [
+    2525,
+    9509,
+    24837
+   ],
+   "rev5": [
+    34,
+    75,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.247,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "g_four",
+   "label": "The Gulf buyer orders four times a year from 2028 in the base",
+   "cases": [
+    1382,
+    6478,
+    13007
+   ],
+   "weighted": 6836,
+   "start": [
+    6766,
+    9021
+   ],
+   "p5": [
+    2525,
+    11370,
+    24837
+   ],
+   "rev5": [
+    34,
+    86,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.293,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_u",
+   "label": "Export units a quarter higher in every case",
+   "cases": [
+    1535,
+    5579,
+    15065
+   ],
+   "weighted": 6939,
+   "start": [
+    6869,
+    9159
+   ],
+   "p5": [
+    2746,
+    9947,
+    28446
+   ],
+   "rev5": [
+    36,
+    78,
+    155
+   ],
+   "om36": [
+    0.129,
+    0.26,
+    0.326
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_d",
+   "label": "Export units a quarter lower in every case",
+   "cases": [
+    1229,
+    4388,
+    10946
+   ],
+   "weighted": 5238,
+   "start": [
+    5405,
+    7207
+   ],
+   "p5": [
+    2303,
+    7982,
+    21220
+   ],
+   "rev5": [
+    32,
+    67,
+    124
+   ],
+   "om36": [
+    0.079,
+    0.201,
+    0.241
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p_dn",
+   "label": "Export price 15% lower from 2027 (chip-type units), costs unchanged",
+   "cases": [
+    1078,
+    4032,
+    9720
+   ],
+   "weighted": 4716,
+   "start": [
+    4897,
+    6529
+   ],
+   "p5": [
+    1918,
+    7118,
+    18212
+   ],
+   "rev5": [
+    33,
+    69,
+    130
+   ],
+   "om36": [
+    0.077,
+    0.197,
+    0.234
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "g5",
+   "label": "Base sales grow 5% a year from 2026 (all lines scaled, half of the fixed cost follows)",
+   "cases": [
+    1382,
+    5922,
+    13007
+   ],
+   "weighted": 6558,
+   "start": [
+    6524,
+    8698
+   ],
+   "p5": [
+    2525,
+    10352,
+    24837
+   ],
+   "rev5": [
+    34,
+    80,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.253,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w_dn",
+   "label": "Dollar 10% weaker (1,201 won)",
+   "cases": [
+    930,
+    3823,
+    9939
+   ],
+   "weighted": 4629,
+   "start": [
+    4823,
+    6431
+   ],
+   "p5": [
+    1619,
+    6715,
+    18715
+   ],
+   "rev5": [
+    32,
+    67,
+    129
+   ],
+   "om36": [
+    0.062,
+    0.19,
+    0.242
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w_up",
+   "label": "Dollar 10% stronger (1,468 won, near the rate of spring 2026)",
+   "cases": [
+    1832,
+    6142,
+    16067
+   ],
+   "weighted": 7546,
+   "start": [
+    7423,
+    9931
+   ],
+   "p5": [
+    3428,
+    11209,
+    30933
+   ],
+   "rev5": [
+    36,
+    77,
+    150
+   ],
+   "om36": [
+    0.144,
+    0.27,
+    0.329
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "m_dn",
+   "label": "Margin two points lower for good in every case",
+   "cases": [
+    1187,
+    4552,
+    12043
+   ],
+   "weighted": 5584,
+   "start": [
+    5684,
+    7578
+   ],
+   "p5": [
+    2136,
+    8114,
+    22874
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.085,
+    0.213,
+    0.269
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_up",
+   "label": "Margin two points higher for good in every case",
+   "cases": [
+    1577,
+    5415,
+    13971
+   ],
+   "weighted": 6594,
+   "start": [
+    6592,
+    8789
+   ],
+   "p5": [
+    2914,
+    9817,
+    26800
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.125,
+    0.253,
+    0.309
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_28",
+   "label": "Base keeps the margin of 2026, 28%, for good",
+   "cases": [
+    1382,
+    6332,
+    13007
+   ],
+   "weighted": 6763,
+   "start": [
+    6732,
+    8976
+   ],
+   "p5": [
+    2525,
+    11598,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.28,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "stk",
+   "label": "Stock (inventory) five points of sales higher in every case",
+   "cases": [
+    1340,
+    4893,
+    12823
+   ],
+   "weighted": 5988,
+   "start": [
+    6063,
+    8084
+   ],
+   "p5": [
+    2471,
+    8842,
+    24582
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "capx",
+   "label": "Spending on plant 50% higher from 2027",
+   "cases": [
+    1158,
+    4515,
+    11941
+   ],
+   "weighted": 5532,
+   "start": [
+    5665,
+    7553
+   ],
+   "p5": [
+    2131,
+    8141,
+    22910
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.089,
+    0.219,
+    0.275
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    1477,
+    5549,
+    14705
+   ],
+   "weighted": 6820,
+   "start": [
+    6773,
+    9030
+   ],
+   "p5": [
+    2525,
+    9374,
+    26131
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    1302,
+    4542,
+    11702
+   ],
+   "weighted": 5522,
+   "start": [
+    5642,
+    7523
+   ],
+   "p5": [
+    2525,
+    8659,
+    23873
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r12",
+   "label": "Discount rate 12%, as for the two other Korean companies in this project",
+   "cases": [
+    1232,
+    4184,
+    10662
+   ],
+   "weighted": 5066,
+   "start": [
+    5242,
+    6989
+   ],
+   "p5": [
+    2525,
+    8421,
+    23128
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "pmed",
+   "label": "Middle peer multiple (27) in every case",
+   "cases": [
+    1785,
+    5383,
+    13007
+   ],
+   "weighted": 6390,
+   "start": [
+    6396,
+    8621
+   ],
+   "p5": [
+    3971,
+    10398,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "plow",
+   "label": "Lower-quarter peer multiple (15) in every case",
+   "cases": [
+    1382,
+    4584,
+    11110
+   ],
+   "weighted": 5415,
+   "start": [
+    5402,
+    7203
+   ],
+   "p5": [
+    2525,
+    7533,
+    18035
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "xpeer",
+   "label": "Exit at the peer multiple alone",
+   "cases": [
+    1382,
+    5658,
+    15211
+   ],
+   "weighted": 6977,
+   "start": [
+    6823,
+    9476
+   ],
+   "p5": [
+    2525,
+    11384,
+    32740
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "xown",
+   "label": "Exit at own later cash flows alone",
+   "cases": [
+    1167,
+    4287,
+    10759
+   ],
+   "weighted": 5125,
+   "start": [
+    4885,
+    6513
+   ],
+   "p5": [
+    1753,
+    6468,
+    16777
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no exit price, no buyer",
+   "cases": [
+    1131,
+    4151,
+    10646
+   ],
+   "weighted": 5019,
+   "start": [
+    4356,
+    5809
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale0",
+   "label": "No sale of the company",
+   "cases": [
+    1348,
+    4854,
+    13020
+   ],
+   "weighted": 6019,
+   "start": [
+    6035,
+    8264
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale25",
+   "label": "Odds of a sale 25% in every case",
+   "cases": [
+    1433,
+    5178,
+    12986
+   ],
+   "weighted": 6194,
+   "start": [
+    6047,
+    8062
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "exl",
+   "label": "A buyer pays the Exail multiple, 8.1 times sales, in base and bull",
+   "cases": [
+    1382,
+    5462,
+    13495
+   ],
+   "weighted": 6450,
+   "start": [
+    6401,
+    8534
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "first",
+   "label": "All inputs of my very first run",
+   "cases": [
+    1095,
+    3888,
+    11406
+   ],
+   "weighted": 5295,
+   "start": [
+    5387,
+    7183
+   ],
+   "p5": [
+    1701,
+    6241,
+    20588
+   ],
+   "rev5": [
+    34,
+    68,
+    139
+   ],
+   "om36": [
+    0.064,
+    0.18,
+    0.242
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "d1",
+   "label": "All inputs of the first draft, before the review",
+   "cases": [
+    1352,
+    4431,
+    12321
+   ],
+   "weighted": 5870,
+   "start": [
+    5974,
+    7965
+   ],
+   "p5": [
+    2313,
+    7952,
+    23546
+   ],
+   "rev5": [
+    34,
+    68,
+    139
+   ],
+   "om36": [
+    0.123,
+    0.208,
+    0.262
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "win3",
+   "label": "After a third Gulf order of the same size by end 2027 (73% chance)",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 7217,
+   "start": [
+    7137,
+    9546
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "lose3",
+   "label": "After no third Gulf order by end 2027",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 3039,
+   "start": [
+    3374,
+    4499
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "winbig",
+   "label": "If orders from the Gulf and new weapons makers over all of 2027 add up to $12M or more. A sum over a year, not one event (20% chance)",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 10766,
+   "start": [
+    10136,
+    13877
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "h1rec",
+   "label": "After a good first half of 2027: odds 20/60/20, as the ten best second years in my list ended",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 5868,
+   "start": [
+    5930,
+    7906
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "h1rev",
+   "label": "The same with the kinder count of the review, 20/50/30",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6670,
+   "start": [
+    6666,
+    8888
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "h1dn",
+   "label": "After a weak first half: odds 28/44/28, as the other 18 ended",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 6212,
+   "start": [
+    6253,
+    8338
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "h1n50",
+   "label": "After 11.6B or more, first-draft method, noise of 50%, from the change between half-years (odds 2%/45%/54%), big idea left out",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 9227,
+   "start": [
+    8143,
+    11394
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "h1n38",
+   "label": "After 11.6B or more, first-draft method, noise of 38%, measured with the half that came after (odds 0%/38%/62%), big idea left out",
+   "cases": [
+    1382,
+    4984,
+    13007
+   ],
+   "weighted": 9940,
+   "start": [
+    8764,
+    12292
+   ],
+   "p5": [
+    2525,
+    8966,
+    24837
+   ],
+   "rev5": [
+    34,
+    72,
+    139
+   ],
+   "om36": [
+    0.105,
+    0.233,
+    0.289
+   ],
+   "signal": "Start buying"
+  }
+ ]
+}
