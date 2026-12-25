@@ -1,0 +1,751 @@
+statement,line,period,value,unit,status,source_url,note
+income,operating_expenses,FY2022,7796000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,OperatingExpenses
+income,operating_expenses,FY2022Q1,1256000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,OperatingExpenses
+income,operating_expenses,FY2022Q2,3028000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,OperatingExpenses
+income,operating_expenses,FY2022Q3,1386000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,OperatingExpenses
+income,operating_expenses,FY2022Q4,2126000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,OperatingExpenses year to date less prior year to date
+income,operating_expenses,FY2023,37410000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,OperatingExpenses
+income,operating_expenses,FY2023Q1,2082000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,OperatingExpenses
+income,operating_expenses,FY2023Q2,2201000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,OperatingExpenses
+income,operating_expenses,FY2023Q3,29192000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,OperatingExpenses
+income,operating_expenses,FY2023Q4,3935000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,OperatingExpenses year to date less prior year to date
+income,operating_expenses,FY2024,13757000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,OperatingExpenses
+income,operating_expenses,FY2024Q1,3443000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,OperatingExpenses
+income,operating_expenses,FY2024Q2,2917000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,OperatingExpenses
+income,operating_expenses,FY2024Q3,5110000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,OperatingExpenses
+income,operating_expenses,FY2024Q4,2287000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,OperatingExpenses year to date less prior year to date
+income,operating_expenses,FY2025,11958000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OperatingExpenses
+income,operating_expenses,FY2025Q1,1395000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,OperatingExpenses
+income,operating_expenses,FY2025Q2,2901000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,OperatingExpenses
+income,operating_expenses,FY2025Q3,2599000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,OperatingExpenses
+income,operating_expenses,FY2025Q4,5063000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OperatingExpenses year to date less prior year to date
+income,operating_expenses,FY2026,38309000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OperatingExpenses
+income,operating_expenses,FY2026Q1,12018000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,OperatingExpenses
+income,operating_expenses,FY2026Q2,9502000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,OperatingExpenses
+income,operating_expenses,FY2026Q3,7330000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,OperatingExpenses
+income,operating_expenses,FY2026Q4,9459000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OperatingExpenses year to date less prior year to date
+income,operating_expenses,FY2027Q1,8071000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,OperatingExpenses
+income,exploration_expense,FY2022,3309000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ExplorationExpense
+income,exploration_expense,FY2022Q1,621000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,ExplorationExpense
+income,exploration_expense,FY2022Q2,491000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,ExplorationExpense
+income,exploration_expense,FY2022Q3,845000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,ExplorationExpense
+income,exploration_expense,FY2022Q4,1352000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ExplorationExpense year to date less prior year to date
+income,exploration_expense,FY2023,5348000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ExplorationExpense
+income,exploration_expense,FY2023Q1,1288000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,ExplorationExpense
+income,exploration_expense,FY2023Q2,1317000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,ExplorationExpense
+income,exploration_expense,FY2023Q3,1410000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,ExplorationExpense
+income,exploration_expense,FY2023Q4,1333000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ExplorationExpense year to date less prior year to date
+income,exploration_expense,FY2024,2552000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ExplorationExpense
+income,exploration_expense,FY2024Q1,1100000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,ExplorationExpense
+income,exploration_expense,FY2024Q2,828000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,ExplorationExpense
+income,exploration_expense,FY2024Q3,489000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,ExplorationExpense
+income,exploration_expense,FY2024Q4,135000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ExplorationExpense year to date less prior year to date
+income,exploration_expense,FY2025,310000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ExplorationExpense
+income,exploration_expense,FY2025Q1,138000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,ExplorationExpense
+income,exploration_expense,FY2025Q2,261000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,ExplorationExpense
+income,exploration_expense,FY2025Q3,495000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,ExplorationExpense
+income,exploration_expense,FY2025Q4,-584000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ExplorationExpense year to date less prior year to date
+income,exploration_expense,FY2026Q1,7084000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,ExplorationExpense
+income,general_admin,FY2025,7823000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,GeneralAndAdministrativeExpense
+income,general_admin,FY2026,22233000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,GeneralAndAdministrativeExpense
+income,general_admin,FY2026Q1,4934000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,GeneralAndAdministrativeExpense
+income,general_admin,FY2027Q1,5772000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,GeneralAndAdministrativeExpense
+income,interest_income,FY2025,94000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,InterestIncomeOperating
+income,interest_income,FY2025Q2,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,InterestIncomeOperating
+income,interest_income,FY2025Q3,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,InterestIncomeOperating
+income,interest_income,FY2025Q4,94000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,InterestIncomeOperating year to date less prior year to date
+income,interest_income,FY2026,9146000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,InterestIncomeOperating
+income,interest_income,FY2026Q1,560000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,InterestIncomeOperating
+income,interest_income,FY2026Q2,2384000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,InterestIncomeOperating
+income,interest_income,FY2026Q3,2823000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,InterestIncomeOperating
+income,interest_income,FY2026Q4,3379000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,InterestIncomeOperating year to date less prior year to date
+income,interest_income,FY2027Q1,3347000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,InterestIncomeOperating
+income,interest_expense,FY2022,2827000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,InterestExpense
+income,interest_expense,FY2022Q1,605000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,InterestExpense
+income,interest_expense,FY2022Q2,1022000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,InterestExpense
+income,interest_expense,FY2022Q3,679000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,InterestExpense
+income,interest_expense,FY2022Q4,521000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,InterestExpense year to date less prior year to date
+income,interest_expense,FY2023,2336000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,InterestExpense
+income,interest_expense,FY2023Q1,258000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,InterestExpense
+income,interest_expense,FY2023Q2,-38000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,InterestExpense
+income,interest_expense,FY2023Q3,142000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,InterestExpense
+income,interest_expense,FY2023Q4,1974000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,InterestExpense year to date less prior year to date
+income,interest_expense,FY2024,4490000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,InterestExpense
+income,interest_expense,FY2024Q1,-2075000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,InterestExpense
+income,interest_expense,FY2024Q2,-1176000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,InterestExpense
+income,interest_expense,FY2024Q3,1016000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,InterestExpense
+income,interest_expense,FY2024Q4,223000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,InterestExpense year to date less prior year to date
+income,interest_expense,FY2025Q1,-44000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,InterestExpense
+income,interest_expense,FY2025Q2,-4000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,InterestExpense
+income,income_tax,FY2023,-304000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,IncomeTaxExpenseBenefit
+income,income_tax,FY2023Q3,-186000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,IncomeTaxExpenseBenefit
+income,income_tax,FY2023Q4,-118000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2024,-139000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,IncomeTaxExpenseBenefit
+income,income_tax,FY2024Q1,101000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,IncomeTaxExpenseBenefit
+income,income_tax,FY2024Q2,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2024Q3,-202000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2024Q4,-38000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2025,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,IncomeTaxExpenseBenefit
+income,income_tax,FY2025Q2,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,IncomeTaxExpenseBenefit
+income,income_tax,FY2025Q3,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,IncomeTaxExpenseBenefit
+income,income_tax,FY2025Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2026,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,IncomeTaxExpenseBenefit
+income,income_tax,FY2026Q1,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,IncomeTaxExpenseBenefit
+income,income_tax,FY2026Q2,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,IncomeTaxExpenseBenefit
+income,income_tax,FY2026Q3,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,IncomeTaxExpenseBenefit
+income,income_tax,FY2026Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,IncomeTaxExpenseBenefit year to date less prior year to date
+income,income_tax,FY2027Q1,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,IncomeTaxExpenseBenefit
+income,net_income_incl_nci,FY2022,-10887000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ProfitLoss
+income,net_income_incl_nci,FY2022Q1,-2088000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,ProfitLoss; sign corrected: the filer tagged this loss as a positive number
+income,net_income_incl_nci,FY2022Q2,-3992000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,ProfitLoss
+income,net_income_incl_nci,FY2022Q3,-2000000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,ProfitLoss
+income,net_income_incl_nci,FY2022Q4,-2807000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ProfitLoss year to date less prior year to date
+income,net_income_incl_nci,FY2023,-40080000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ProfitLoss; sign corrected: the filer tagged this loss as a positive number
+income,net_income_incl_nci,FY2023Q1,-3877000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,ProfitLoss
+income,net_income_incl_nci,FY2023Q2,-2429000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,ProfitLoss
+income,net_income_incl_nci,FY2023Q3,-29343000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,ProfitLoss
+income,net_income_incl_nci,FY2023Q4,-4431000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,"FY less nine months, after the sign correction"
+income,net_income_incl_nci,FY2024,-11435000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ProfitLoss
+income,net_income_incl_nci,FY2024Q1,-3213000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,ProfitLoss
+income,net_income_incl_nci,FY2024Q2,-3291000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,ProfitLoss
+income,net_income_incl_nci,FY2024Q3,-4056000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,ProfitLoss
+income,net_income_incl_nci,FY2024Q4,-436000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ProfitLoss year to date less prior year to date
+income,net_income_incl_nci,FY2025,-17982000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProfitLoss
+income,net_income_incl_nci,FY2025Q1,-2071000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,ProfitLoss
+income,net_income_incl_nci,FY2025Q2,-518000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,ProfitLoss
+income,net_income_incl_nci,FY2025Q3,-5375000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ProfitLoss
+income,net_income_incl_nci,FY2025Q4,-9987000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProfitLoss year to date less prior year to date
+income,net_income_incl_nci,FY2026,-50781000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProfitLoss
+income,net_income_incl_nci,FY2026Q1,-43507000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ProfitLoss
+income,net_income_incl_nci,FY2026Q2,-1205000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,ProfitLoss
+income,net_income_incl_nci,FY2026Q3,325000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ProfitLoss
+income,net_income_incl_nci,FY2026Q4,-6394000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProfitLoss year to date less prior year to date
+income,net_income_incl_nci,FY2027Q1,3761000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ProfitLoss
+income,net_income_nci,FY2023,228000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2023Q3,-92000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2023Q4,320000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetIncomeLossAttributableToNoncontrollingInterest year to date less prior year to date
+income,net_income_nci,FY2024,458000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2024Q1,174000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2024Q2,96000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2024Q3,-169000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2024Q4,897000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetIncomeLossAttributableToNoncontrollingInterest year to date less prior year to date
+income,net_income_nci,FY2025,-577000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2025Q1,31000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2025Q2,-68000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2025Q3,-78000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2025Q4,-400000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLossAttributableToNoncontrollingInterest year to date less prior year to date
+income,net_income_nci,FY2026,-2226000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2026Q1,-848000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2026Q2,-582000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2026Q3,-344000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_nci,FY2026Q4,-452000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLossAttributableToNoncontrollingInterest year to date less prior year to date
+income,net_income_nci,FY2027Q1,-420000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetIncomeLossAttributableToNoncontrollingInterest
+income,net_income_company,FY2022,-10887000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetIncomeLoss
+income,net_income_company,FY2022Q1,-2088000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,NetIncomeLoss
+income,net_income_company,FY2022Q2,-3992000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,NetIncomeLoss
+income,net_income_company,FY2022Q3,-2000000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,NetIncomeLoss
+income,net_income_company,FY2022Q4,-2807000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetIncomeLoss year to date less prior year to date
+income,net_income_company,FY2023,-40308000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetIncomeLoss
+income,net_income_company,FY2023Q1,-3877000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,NetIncomeLoss
+income,net_income_company,FY2023Q2,-2429000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,NetIncomeLoss
+income,net_income_company,FY2023Q3,-29435000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,NetIncomeLoss
+income,net_income_company,FY2023Q4,-4567000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetIncomeLoss year to date less prior year to date
+income,net_income_company,FY2024,-11898000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetIncomeLoss
+income,net_income_company,FY2024Q1,-3387000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,NetIncomeLoss
+income,net_income_company,FY2024Q2,-3387000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,NetIncomeLoss
+income,net_income_company,FY2024Q3,-4056000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,NetIncomeLoss
+income,net_income_company,FY2024Q4,-1338000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetIncomeLoss year to date less prior year to date
+income,net_income_company,FY2025,-17405000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLoss
+income,net_income_company,FY2025Q1,-2102000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,NetIncomeLoss
+income,net_income_company,FY2025Q2,-450000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetIncomeLoss
+income,net_income_company,FY2025Q3,-5297000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetIncomeLoss
+income,net_income_company,FY2025Q4,-9587000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLoss year to date less prior year to date
+income,net_income_company,FY2026,-48555000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLoss
+income,net_income_company,FY2026Q1,-42659000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetIncomeLoss
+income,net_income_company,FY2026Q2,-623000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetIncomeLoss
+income,net_income_company,FY2026Q3,669000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetIncomeLoss
+income,net_income_company,FY2026Q4,-5942000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetIncomeLoss year to date less prior year to date
+income,net_income_company,FY2027Q1,4181000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetIncomeLoss
+income,warrant_fair_value_change,FY2022,14000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,FairValueAdjustmentOfWarrants
+income,warrant_fair_value_change,FY2023,3338000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,FairValueAdjustmentOfWarrants
+income,warrant_fair_value_change,FY2023Q1,-257000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,FairValueAdjustmentOfWarrants
+income,warrant_fair_value_change,FY2023Q4,-510000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,FairValueAdjustmentOfWarrants year to date less prior year to date
+income,warrant_fair_value_change,FY2024Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,FairValueAdjustmentOfWarrants year to date less prior year to date
+income,warrant_fair_value_change,FY2025,144000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,FairValueAdjustmentOfWarrants
+income,warrant_fair_value_change,FY2025Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,FairValueAdjustmentOfWarrants year to date less prior year to date
+income,warrant_fair_value_change,FY2025Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,FairValueAdjustmentOfWarrants year to date less prior year to date
+income,warrant_fair_value_change,FY2026,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,FairValueAdjustmentOfWarrants
+income,warrant_fair_value_change,FY2027Q1,2688000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,FairValueAdjustmentOfWarrants
+cashflow,operating_cash_flow,FY2022,-6150000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2022Q1,-1609000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2022Q2,-1349000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2022Q3,-1456000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2022Q4,-1736000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2023,-17295000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2023Q1,-1738000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2023Q2,-2386000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2023Q3,-7341000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2023Q4,-5830000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2024,-11732000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2024Q1,-2737000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2024Q2,-1888000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2024Q3,-991000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2024Q4,-6116000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2025,-10662000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2025Q1,-642000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2025Q2,-1338000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2025Q3,-3895000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2025Q4,-4787000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2026,-15898000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2026Q1,-6725000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInOperatingActivities
+cashflow,operating_cash_flow,FY2026Q2,-782000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2026Q3,-4380000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2026Q4,-4011000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInOperatingActivities year to date less prior year to date
+cashflow,operating_cash_flow,FY2027Q1,-6217000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInOperatingActivities
+cashflow,investing_cash_flow,FY2022,-16000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2022Q1,-16000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2022Q2,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2022Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2022Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2023,21000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2023Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2023Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2025,-5000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2025Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2025Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2026,-29657000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2026Q1,-14022000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInInvestingActivities
+cashflow,investing_cash_flow,FY2026Q2,-9006000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2026Q3,-4628000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2026Q4,-2001000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInInvestingActivities year to date less prior year to date
+cashflow,investing_cash_flow,FY2027Q1,-5624000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInInvestingActivities
+cashflow,financing_cash_flow,FY2022,4301000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2022Q1,346000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2022Q2,299000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2022Q3,10000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2022Q4,3646000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2023,14637000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2023Q1,-21000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2023Q2,-526000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2023Q3,14168000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2023Q4,1016000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2024,11403000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2024Q1,1494000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2024Q2,1424000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2024Q3,551000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2024Q4,7934000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2025,34209000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2025Q1,-1220000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2025Q2,1670000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2025Q3,4712000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2025Q4,29047000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2026,437133000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2026Q1,157952000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInFinancingActivities
+cashflow,financing_cash_flow,FY2026Q2,153392000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2026Q3,123906000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2026Q4,1883000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,NetCashProvidedByUsedInFinancingActivities year to date less prior year to date
+cashflow,financing_cash_flow,FY2027Q1,-172000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,NetCashProvidedByUsedInFinancingActivities
+cashflow,share_based_comp,FY2022,1745000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ShareBasedCompensation
+cashflow,share_based_comp,FY2022Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2022Q4,177000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2023,1794000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ShareBasedCompensation
+cashflow,share_based_comp,FY2023Q4,6000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2024,2881000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ShareBasedCompensation
+cashflow,share_based_comp,FY2024Q4,102000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2025,789000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ShareBasedCompensation
+cashflow,share_based_comp,FY2025Q3,7000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2025Q4,1000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2026,4441000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ShareBasedCompensation
+cashflow,share_based_comp,FY2026Q1,2302000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ShareBasedCompensation
+cashflow,share_based_comp,FY2026Q2,784000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2026Q3,825000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2026Q4,530000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ShareBasedCompensation year to date less prior year to date
+cashflow,share_based_comp,FY2027Q1,1671000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ShareBasedCompensation
+cashflow,proceeds_common_stock,FY2022,4737000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2022Q1,664000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2022Q2,299000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2022Q3,10000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2022Q4,3764000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2023,2499000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2023Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2023Q4,2488000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2024,6185000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2024Q1,1532000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2024Q2,1522000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2024Q3,609000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2024Q4,2522000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2025,45666000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2025Q1,692000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2025Q2,7136000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2025Q3,6688000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2025Q4,31150000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2026,467202000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2026Q1,170253000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ProceedsFromIssuanceOfCommonStock
+cashflow,proceeds_common_stock,FY2026Q2,164566000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2026Q3,131191000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2026Q4,1192000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ProceedsFromIssuanceOfCommonStock year to date less prior year to date
+cashflow,proceeds_common_stock,FY2027Q1,21000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ProceedsFromIssuanceOfCommonStock
+cashflow,share_issue_costs,FY2022,118000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2023,204000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2023Q1,21000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2023Q2,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2023Q3,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2023Q4,183000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2024,205000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2024Q1,38000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2024Q2,98000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2024Q3,58000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2024Q4,11000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2025,4234000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2025Q1,2000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2025Q2,1329000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2025Q3,800000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2025Q4,2103000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2026,30069000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2026Q1,12301000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PaymentsOfStockIssuanceCosts
+cashflow,share_issue_costs,FY2026Q2,11174000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2026Q3,6594000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2026Q4,0,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PaymentsOfStockIssuanceCosts year to date less prior year to date
+cashflow,share_issue_costs,FY2027Q1,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PaymentsOfStockIssuanceCosts
+cashflow,cash_change_total,FY2022,-2037000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2022Q1,-1449000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2022Q2,-1002000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2022Q3,-1402000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2022Q4,1816000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2023,-2939000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2023Q1,-2088000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2023Q2,-2768000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2023Q3,6721000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2023Q4,-4804000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2024,-329000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2024Q1,-1243000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2024Q2,-464000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2024Q3,-440000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2024Q4,1818000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2025,23542000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2025Q1,-1862000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2025Q2,327000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2025Q3,817000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2025Q4,24260000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2026,391552000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2026Q1,137205000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cashflow,cash_change_total,FY2026Q2,143604000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2026Q3,114898000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2026Q4,-4155000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect year to date less prior year to date
+cashflow,cash_change_total,FY2027Q1,-12013000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+income,eps_basic,FY2022Q1,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,EarningsPerShareBasicAndDiluted
+income,eps_basic,FY2022Q2,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,EarningsPerShareBasicAndDiluted
+income,eps_basic,FY2024,-0.31,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,EarningsPerShareBasic
+income,eps_basic,FY2025,-0.36,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,EarningsPerShareBasic
+income,eps_basic,FY2025Q2,-0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,EarningsPerShareBasic
+income,eps_basic,FY2025Q3,-0.11,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,EarningsPerShareBasic
+income,eps_basic,FY2026,-0.41,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,EarningsPerShareBasic
+income,eps_basic,FY2026Q1,-0.53,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,EarningsPerShareBasic
+income,eps_basic,FY2026Q2,0,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,EarningsPerShareBasic
+income,eps_basic,FY2026Q3,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,EarningsPerShareBasic
+income,eps_basic,FY2027Q1,0.03,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,EarningsPerShareBasic
+income,eps_diluted,FY2022Q1,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,EarningsPerShareBasicAndDiluted
+income,eps_diluted,FY2022Q2,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,EarningsPerShareBasicAndDiluted
+income,eps_diluted,FY2024,-0.31,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,EarningsPerShareDiluted
+income,eps_diluted,FY2025,-0.36,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,EarningsPerShareDiluted
+income,eps_diluted,FY2025Q2,-0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,EarningsPerShareDiluted
+income,eps_diluted,FY2025Q3,-0.11,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,EarningsPerShareDiluted
+income,eps_diluted,FY2026,-0.41,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,EarningsPerShareDiluted
+income,eps_diluted,FY2026Q1,-0.53,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,EarningsPerShareDiluted
+income,eps_diluted,FY2026Q2,0,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,EarningsPerShareDiluted
+income,eps_diluted,FY2026Q3,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,EarningsPerShareDiluted
+income,eps_diluted,FY2027Q1,0.01,USD per share,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,EarningsPerShareDiluted
+income,weighted_shares_basic,FY2022,26373722,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2022Q1,258023048,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,WeightedAverageNumberOfShareOutstandingBasicAndDiluted; before the 10 for 1 share reversal of March 2023
+income,weighted_shares_basic,FY2022Q2,261392248,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,WeightedAverageNumberOfShareOutstandingBasicAndDiluted; before the 10 for 1 share reversal of March 2023
+income,weighted_shares_basic,FY2022Q3,26576440,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2023,28705840,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2023Q1,27792631,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2023Q2,28056263,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2023Q3,28546379,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2024,34320024,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2024Q1,31967091,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2024Q2,33255557,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2024Q3,35160333,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2025,45072895,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2025Q1,38361344,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2025Q2,41168372,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2025Q3,45893738,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2026,117214449,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2026Q1,76059283,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2026Q2,116822155,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2026Q3,132104478,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_basic,FY2027Q1,145839603,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,WeightedAverageNumberOfSharesOutstandingBasic
+income,weighted_shares_diluted,FY2022Q1,258023048,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,WeightedAverageNumberOfShareOutstandingBasicAndDiluted; before the 10 for 1 share reversal of March 2023
+income,weighted_shares_diluted,FY2022Q2,261392248,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,WeightedAverageNumberOfShareOutstandingBasicAndDiluted; before the 10 for 1 share reversal of March 2023
+income,weighted_shares_diluted,FY2024,34320024,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2025,45072895,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2025Q2,41168372,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2025Q3,45893738,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2026,117214449,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2026Q1,76059283,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2026Q2,116822155,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2026Q3,136150592,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,WeightedAverageNumberOfDilutedSharesOutstanding
+income,weighted_shares_diluted,FY2027Q1,152037915,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,WeightedAverageNumberOfDilutedSharesOutstanding
+balance,cash,2021-09-30,5868000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2021-12-31,4866000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2022-03-31,3464000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000942/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2022-06-30,5280000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2022-09-30,3192000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2022-12-31,424000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2023-03-31,7145000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2023-06-30,2341000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2023-09-30,1098000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2023-12-31,634000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2024-03-31,194000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2024-06-30,2012000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2024-09-30,150000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2024-12-31,477000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2025-03-31,1294000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2025-06-30,25554000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2025-09-30,162759000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2025-12-31,306363000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2026-03-31,419196000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2026-06-30,415004000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CashAndCashEquivalentsAtCarryingValue
+balance,cash,2026-09-30,403364000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CashAndCashEquivalentsAtCarryingValue
+balance,restricted_cash,2025-06-30,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,RestrictedCashCurrent
+balance,restricted_cash,2026-03-31,2065000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,RestrictedCashCurrent
+balance,restricted_cash,2026-06-30,2102000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RestrictedCashCurrent
+balance,restricted_cash,2026-09-30,1729000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RestrictedCashCurrent
+balance,prepaid_other_current,2021-09-30,294000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2021-12-31,279000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2022-03-31,541000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2022-06-30,402000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2022-09-30,189000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2022-12-31,112000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2023-03-31,96000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2023-06-30,1385000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2023-09-30,968000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2023-12-31,432000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2024-03-31,261000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2024-06-30,916000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2024-09-30,587000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2025-06-30,1183000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2025-09-30,784000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2025-12-31,1286000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2026-06-30,1740000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PrepaidExpenseAndOtherAssetsCurrent
+balance,prepaid_other_current,2026-09-30,2441000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PrepaidExpenseAndOtherAssetsCurrent
+balance,current_assets,2021-09-30,6162000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,AssetsCurrent
+balance,current_assets,2021-12-31,5145000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,AssetsCurrent
+balance,current_assets,2022-03-31,4005000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,AssetsCurrent
+balance,current_assets,2022-06-30,5682000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,AssetsCurrent
+balance,current_assets,2022-09-30,3381000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,AssetsCurrent
+balance,current_assets,2022-12-31,536000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,AssetsCurrent
+balance,current_assets,2023-03-31,7241000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,AssetsCurrent
+balance,current_assets,2023-06-30,3726000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,AssetsCurrent
+balance,current_assets,2023-09-30,2066000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,AssetsCurrent
+balance,current_assets,2023-12-31,1066000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,AssetsCurrent
+balance,current_assets,2024-03-31,455000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,AssetsCurrent
+balance,current_assets,2024-06-30,2928000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,AssetsCurrent
+balance,current_assets,2024-09-30,1196000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,AssetsCurrent
+balance,current_assets,2024-12-31,738000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,AssetsCurrent
+balance,current_assets,2025-03-31,1373000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,AssetsCurrent
+balance,current_assets,2025-06-30,26737000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,AssetsCurrent
+balance,current_assets,2025-09-30,163543000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,AssetsCurrent
+balance,current_assets,2025-12-31,307649000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,AssetsCurrent
+balance,current_assets,2026-03-31,423502000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,AssetsCurrent
+balance,current_assets,2026-06-30,418846000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,AssetsCurrent
+balance,current_assets,2026-09-30,407534000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,AssetsCurrent
+balance,ppe_net,2022-06-30,850000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2023-06-30,839000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2024-06-30,837000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2025-06-30,839000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2026-03-31,7719000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2026-06-30,11569000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PropertyPlantAndEquipmentNet
+balance,ppe_net,2026-09-30,18546000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,PropertyPlantAndEquipmentNet
+balance,land,2025-06-30,807000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,Land
+balance,land,2026-06-30,5738000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Land
+balance,land,2026-09-30,5738000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Land
+balance,construction_in_progress,2025-06-30,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,ConstructionInProgressGross
+balance,construction_in_progress,2026-03-31,1847000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,ConstructionInProgressGross
+balance,construction_in_progress,2026-06-30,5651000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ConstructionInProgressGross
+balance,construction_in_progress,2026-09-30,12568000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,ConstructionInProgressGross
+balance,mineral_interests,2021-09-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2021-12-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2022-03-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2022-06-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2022-09-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2022-12-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2023-03-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2023-06-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2023-09-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2023-12-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2024-03-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2024-06-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2024-09-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2024-12-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2025-03-31,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2025-06-30,16085000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2025-09-30,25195000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2025-12-31,25726000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2026-03-31,25726000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2026-06-30,25726000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,mineral_interests,2026-09-30,25726000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CapitalizedCostsMineralInterestsInUnprovedProperties
+balance,goodwill,2025-06-30,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,Goodwill
+balance,goodwill,2025-12-31,2220000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,Goodwill
+balance,goodwill,2026-03-31,2220000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,Goodwill
+balance,goodwill,2026-06-30,2220000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Goodwill
+balance,goodwill,2026-09-30,2220000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Goodwill
+balance,intangibles_net,2025-06-30,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,IntangibleAssetsNetExcludingGoodwill
+balance,intangibles_net,2025-12-31,5973000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,IntangibleAssetsNetExcludingGoodwill
+balance,intangibles_net,2026-03-31,5822000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,IntangibleAssetsNetExcludingGoodwill
+balance,intangibles_net,2026-06-30,5672000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,IntangibleAssetsNetExcludingGoodwill
+balance,intangibles_net,2026-09-30,5522000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,IntangibleAssetsNetExcludingGoodwill
+balance,total_assets,2021-09-30,23289000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,Assets
+balance,total_assets,2021-12-31,22254000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,Assets
+balance,total_assets,2022-03-31,21096000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,Assets
+balance,total_assets,2022-06-30,22756000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,Assets
+balance,total_assets,2022-09-30,23046000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,Assets
+balance,total_assets,2022-12-31,21701000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,Assets
+balance,total_assets,2023-03-31,24456000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,Assets
+balance,total_assets,2023-06-30,20930000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,Assets
+balance,total_assets,2023-09-30,19255000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,Assets
+balance,total_assets,2023-12-31,18240000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,Assets
+balance,total_assets,2024-03-31,17614000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,Assets
+balance,total_assets,2024-06-30,20070000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,Assets
+balance,total_assets,2024-09-30,18323000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,Assets
+balance,total_assets,2024-12-31,17853000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,Assets
+balance,total_assets,2025-03-31,18470000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,Assets
+balance,total_assets,2025-06-30,43819000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,Assets
+balance,total_assets,2025-09-30,194685000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,Assets
+balance,total_assets,2025-12-31,348013000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,Assets
+balance,total_assets,2026-03-31,468973000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,Assets
+balance,total_assets,2026-06-30,466900000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Assets
+balance,total_assets,2026-09-30,462854000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Assets
+balance,payables_accrued,2021-09-30,310000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2021-12-31,458000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2022-03-31,720000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2022-06-30,817000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2022-09-30,3670000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2022-12-31,4520000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2023-03-31,3319000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2023-06-30,3491000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2023-09-30,3615000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2023-12-31,4001000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2024-03-31,5127000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2024-06-30,1843000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2024-09-30,2736000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2024-12-31,2552000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2025-03-31,1024000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2025-06-30,1795000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2025-09-30,3878000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2025-12-31,2849000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2026-03-31,3046000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2026-06-30,5638000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,payables_accrued,2026-09-30,4611000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,current_liabilities,2021-09-30,2778000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,LiabilitiesCurrent
+balance,current_liabilities,2021-12-31,2534000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,LiabilitiesCurrent
+balance,current_liabilities,2022-03-31,6684000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,LiabilitiesCurrent
+balance,current_liabilities,2022-06-30,5068000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,LiabilitiesCurrent
+balance,current_liabilities,2022-09-30,6670000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,LiabilitiesCurrent
+balance,current_liabilities,2022-12-31,7127000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,LiabilitiesCurrent
+balance,current_liabilities,2023-03-31,4678000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,LiabilitiesCurrent
+balance,current_liabilities,2023-06-30,3562000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,LiabilitiesCurrent
+balance,current_liabilities,2023-09-30,12557000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,LiabilitiesCurrent
+balance,current_liabilities,2023-12-31,11695000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,LiabilitiesCurrent
+balance,current_liabilities,2024-03-31,9133000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,LiabilitiesCurrent
+balance,current_liabilities,2024-06-30,11964000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,LiabilitiesCurrent
+balance,current_liabilities,2024-09-30,8124000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,LiabilitiesCurrent
+balance,current_liabilities,2024-12-31,3825000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,LiabilitiesCurrent
+balance,current_liabilities,2025-03-31,1122000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,LiabilitiesCurrent
+balance,current_liabilities,2025-06-30,1893000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,LiabilitiesCurrent
+balance,current_liabilities,2025-09-30,3976000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,LiabilitiesCurrent
+balance,current_liabilities,2025-12-31,9781000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,LiabilitiesCurrent
+balance,current_liabilities,2026-03-31,13628000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,LiabilitiesCurrent
+balance,current_liabilities,2026-06-30,16515000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,LiabilitiesCurrent
+balance,current_liabilities,2026-09-30,13498000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,LiabilitiesCurrent
+balance,warrant_liability,2025-06-30,6852000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,DerivativeLiabilitiesNoncurrent
+balance,warrant_liability,2025-12-31,13746000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,DerivativeLiabilitiesNoncurrent
+balance,warrant_liability,2026-03-31,11472000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,DerivativeLiabilitiesNoncurrent
+balance,warrant_liability,2026-06-30,10746000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,DerivativeLiabilitiesNoncurrent
+balance,warrant_liability,2026-09-30,6372000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,DerivativeLiabilitiesNoncurrent
+balance,earnout_liability,2022-12-31,1305000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2023-03-31,12314000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2023-06-30,10521000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2023-09-30,8428000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2023-12-31,7622000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2024-03-31,6667000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2024-06-30,3817000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2024-09-30,4633000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2024-12-31,3064000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2025-03-31,4327000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2025-06-30,5880000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2025-09-30,20376000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2025-12-31,16187000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2026-03-31,13508000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2026-06-30,14451000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,OtherLiabilitiesFairValueDisclosure
+balance,earnout_liability,2026-09-30,10325000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,OtherLiabilitiesFairValueDisclosure
+balance,deferred_reimbursements,2025-06-30,0,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,DeferredRevenue
+balance,deferred_reimbursements,2025-12-31,6770000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,DeferredRevenue
+balance,deferred_reimbursements,2026-03-31,6168000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,DeferredRevenue
+balance,deferred_reimbursements,2026-06-30,6177000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,DeferredRevenue
+balance,deferred_reimbursements,2026-09-30,5952000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,DeferredRevenue
+balance,lease_liability,2021-09-30,158000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,OperatingLeaseLiability
+balance,lease_liability,2021-12-31,142000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000259/,OperatingLeaseLiability
+balance,lease_liability,2022-03-31,123000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722000942/,OperatingLeaseLiability
+balance,lease_liability,2022-06-30,105000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,OperatingLeaseLiability
+balance,lease_liability,2022-09-30,86000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,OperatingLeaseLiability
+balance,lease_liability,2022-12-31,66000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,OperatingLeaseLiability
+balance,lease_liability,2023-03-31,247000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,OperatingLeaseLiability
+balance,lease_liability,2023-06-30,235000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,OperatingLeaseLiability
+balance,lease_liability,2023-09-30,221000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,OperatingLeaseLiability
+balance,lease_liability,2023-12-31,230000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,OperatingLeaseLiability
+balance,lease_liability,2024-03-31,215000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,OperatingLeaseLiability
+balance,lease_liability,2024-06-30,200000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,OperatingLeaseLiability
+balance,lease_liability,2024-09-30,184000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,OperatingLeaseLiability
+balance,lease_liability,2024-12-31,167000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,OperatingLeaseLiability
+balance,lease_liability,2025-03-31,150000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,OperatingLeaseLiability
+balance,lease_liability,2025-06-30,131000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,OperatingLeaseLiability
+balance,lease_liability,2025-09-30,112000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,OperatingLeaseLiability
+balance,lease_liability,2025-12-31,413000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,OperatingLeaseLiability
+balance,lease_liability,2026-03-31,379000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,OperatingLeaseLiability
+balance,lease_liability,2026-06-30,94000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,OperatingLeaseLiability
+balance,lease_liability,2026-09-30,347000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,OperatingLeaseLiability
+balance,total_liabilities,2021-09-30,9463000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,Liabilities
+balance,total_liabilities,2021-12-31,7958000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,Liabilities
+balance,total_liabilities,2022-03-31,6728000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,Liabilities
+balance,total_liabilities,2022-06-30,5091000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,Liabilities
+balance,total_liabilities,2022-09-30,7634000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,Liabilities
+balance,total_liabilities,2022-12-31,8432000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,Liabilities
+balance,total_liabilities,2023-03-31,34070000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,Liabilities
+balance,total_liabilities,2023-06-30,29797000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,Liabilities
+balance,total_liabilities,2023-09-30,24233000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,Liabilities
+balance,total_liabilities,2023-12-31,22492000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,Liabilities
+balance,total_liabilities,2024-03-31,18136000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,Liabilities
+balance,total_liabilities,2024-06-30,17536000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,Liabilities
+balance,total_liabilities,2024-09-30,14439000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,Liabilities
+balance,total_liabilities,2024-12-31,9646000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,Liabilities
+balance,total_liabilities,2025-03-31,9701000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,Liabilities
+balance,total_liabilities,2025-06-30,14658000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,Liabilities
+balance,total_liabilities,2025-09-30,43242000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,Liabilities
+balance,total_liabilities,2025-12-31,39965000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,Liabilities
+balance,total_liabilities,2026-03-31,34573000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,Liabilities
+balance,total_liabilities,2026-06-30,37106000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Liabilities
+balance,total_liabilities,2026-09-30,27607000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,Liabilities
+balance,redeemable_nci,2023-03-31,2233000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2023-06-30,2100000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2023-09-30,1926000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2023-12-31,1830000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2024-03-31,1572000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2024-06-30,1534000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2024-09-30,1503000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2024-12-31,1316000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2025-03-31,1238000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2025-06-30,838000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2025-09-30,-68000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2025-12-31,-650000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2026-03-31,-994000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2026-06-30,-1446000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,redeemable_nci,2026-09-30,-1866000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,common_stock,2021-09-30,115896000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,CommonStockValue
+balance,common_stock,2021-12-31,120935000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CommonStockValue
+balance,common_stock,2022-03-31,123045000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CommonStockValue
+balance,common_stock,2022-06-30,129055000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CommonStockValue
+balance,common_stock,2022-09-30,130684000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,CommonStockValue
+balance,common_stock,2022-12-31,130995000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,CommonStockValue
+balance,common_stock,2023-03-31,134445000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,CommonStockValue
+balance,common_stock,2023-06-30,140421000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CommonStockValue
+balance,common_stock,2023-09-30,147697000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,CommonStockValue
+balance,common_stock,2023-12-31,151810000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,CommonStockValue
+balance,common_stock,2024-03-31,159854000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,CommonStockValue
+balance,common_stock,2024-06-30,163823000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CommonStockValue
+balance,common_stock,2024-09-30,167275000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,CommonStockValue
+balance,common_stock,2024-12-31,172235000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,CommonStockValue
+balance,common_stock,2025-03-31,178172000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,CommonStockValue
+balance,common_stock,2025-06-30,208551000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CommonStockValue
+balance,common_stock,2025-09-30,374398000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,CommonStockValue
+balance,common_stock,2025-12-31,532208000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CommonStockValue
+balance,common_stock,2026-03-31,658235000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CommonStockValue
+balance,common_stock,2026-06-30,660049000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CommonStockValue
+balance,common_stock,2026-09-30,661741000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CommonStockValue
+balance,accumulated_deficit,2021-09-30,-101036000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2021-12-31,-105590000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2022-03-31,-107590000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2022-06-30,-110397000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2022-09-30,-114274000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2022-12-31,-116703000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2023-03-31,-145381000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2023-06-30,-150477000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2023-09-30,-153690000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2023-12-31,-156981000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2024-03-31,-161037000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2024-06-30,-161912000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2024-09-30,-163983000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2024-12-31,-164433000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2025-03-31,-169730000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2025-06-30,-179317000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2025-09-30,-221976000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2025-12-31,-222599000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2026-03-31,-221930000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2026-06-30,-227872000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RetainedEarningsAccumulatedDeficit
+balance,accumulated_deficit,2026-09-30,-223691000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,RetainedEarningsAccumulatedDeficit
+balance,shareholders_equity,2021-09-30,13263000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,StockholdersEquity
+balance,shareholders_equity,2021-12-31,14296000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,StockholdersEquity
+balance,shareholders_equity,2022-03-31,14368000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,StockholdersEquity
+balance,shareholders_equity,2022-06-30,17665000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,StockholdersEquity
+balance,shareholders_equity,2022-09-30,15412000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,StockholdersEquity
+balance,shareholders_equity,2022-12-31,13269000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,StockholdersEquity
+balance,shareholders_equity,2023-03-31,-11847000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,StockholdersEquity
+balance,shareholders_equity,2023-06-30,-10967000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,StockholdersEquity
+balance,shareholders_equity,2023-09-30,-6904000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,StockholdersEquity
+balance,shareholders_equity,2023-12-31,-6082000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,StockholdersEquity
+balance,shareholders_equity,2024-03-31,-2094000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,StockholdersEquity
+balance,shareholders_equity,2024-06-30,1000000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,StockholdersEquity
+balance,shareholders_equity,2024-09-30,2381000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,StockholdersEquity
+balance,shareholders_equity,2024-12-31,6891000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,StockholdersEquity
+balance,shareholders_equity,2025-03-31,7531000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,StockholdersEquity
+balance,shareholders_equity,2025-06-30,28323000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,StockholdersEquity
+balance,shareholders_equity,2025-09-30,151511000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,StockholdersEquity
+balance,shareholders_equity,2025-12-31,308698000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,StockholdersEquity
+balance,shareholders_equity,2026-03-31,435394000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,StockholdersEquity
+balance,shareholders_equity,2026-06-30,431240000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,StockholdersEquity
+balance,shareholders_equity,2026-09-30,437113000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,StockholdersEquity
+balance,total_liabilities_equity,2021-09-30,23289000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949721001727/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2021-12-31,22254000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2022-03-31,21096000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2022-06-30,22756000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2022-09-30,23046000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2022-12-31,21701000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2023-03-31,24456000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2023-06-30,20930000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2023-09-30,19255000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2023-12-31,18240000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2024-03-31,17614000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2024-06-30,20070000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2024-09-30,18323000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2024-12-31,17853000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2025-03-31,18470000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2025-06-30,43819000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2025-09-30,194685000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2025-12-31,348013000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2026-03-31,468973000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2026-06-30,466900000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,LiabilitiesAndStockholdersEquity
+balance,total_liabilities_equity,2026-09-30,462854000,USD,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,LiabilitiesAndStockholdersEquity
+balance,shares_outstanding,2021-09-30,259118369,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CommonStockSharesOutstanding
+balance,shares_outstanding,2021-12-31,264026990,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CommonStockSharesOutstanding
+balance,shares_outstanding,2022-03-31,268083716,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001717/,CommonStockSharesOutstanding
+balance,shares_outstanding,2022-06-30,27667060,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001700/,CommonStockSharesOutstanding
+balance,shares_outstanding,2022-09-30,27939322,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001070/,CommonStockSharesOutstanding
+balance,shares_outstanding,2022-12-31,28242065,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001072/,CommonStockSharesOutstanding
+balance,shares_outstanding,2023-03-31,30081655,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001028/,CommonStockSharesOutstanding
+balance,shares_outstanding,2023-06-30,31202131,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724001980/,CommonStockSharesOutstanding
+balance,shares_outstanding,2023-09-30,32913419,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723001892/,CommonStockSharesOutstanding
+balance,shares_outstanding,2023-12-31,34091844,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000311/,CommonStockSharesOutstanding
+balance,shares_outstanding,2024-03-31,36252990,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724000937/,CommonStockSharesOutstanding
+balance,shares_outstanding,2024-06-30,38062647,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002331/,CommonStockSharesOutstanding
+balance,shares_outstanding,2024-09-30,38720244,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949724002408/,CommonStockSharesOutstanding
+balance,shares_outstanding,2024-12-31,43671287,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725000398/,CommonStockSharesOutstanding
+balance,shares_outstanding,2025-03-31,47188119,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725001285/,CommonStockSharesOutstanding
+balance,shares_outstanding,2025-06-30,58491196,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,CommonStockSharesOutstanding
+balance,shares_outstanding,2025-09-30,100737151,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949725002940/,CommonStockSharesOutstanding
+balance,shares_outstanding,2025-12-31,120774400,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526041285/,CommonStockSharesOutstanding
+balance,shares_outstanding,2026-03-31,145327493,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526223959/,CommonStockSharesOutstanding
+balance,shares_outstanding,2026-06-30,145838380,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CommonStockSharesOutstanding
+balance,shares_outstanding,2026-09-30,145849630,shares,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,CommonStockSharesOutstanding
+income,exploration_expense,FY2026,16076000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/,operating expenses less general and administrative; the two lines sum to the total
+income,exploration_expense,FY2027Q1,2299000,USD,derived,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/,operating expenses less general and administrative; the two lines sum to the total

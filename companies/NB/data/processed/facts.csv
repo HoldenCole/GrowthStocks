@@ -1,0 +1,350 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, close",2.47,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,secondary
+px_prev,"Share price, close",2.45,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,secondary
+px_22dec,"Share price, close (up 17.05% on the day)",2.54,USD,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,secondary; no company news found
+px_52w_high,52-week high,8.18,USD,52 weeks to 2026-12-24,reported,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,secondary
+px_52w_low,52-week low,2.03,USD,2026-12-16,reported,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,secondary
+shares_basic,Common shares outstanding,146472789,shares,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,10-Q cover
+mcap_basic,Market value on basic shares,361.8,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/nb/history?range=1Y&period=Daily,"2.47 x 146,472,789"
+net_cash_per_share,Cash per basic share,2.754,USD,2026-09-30 cash; 2026-11-05 shares,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,403.364 / 146.473; no borrowings
+ev_basic,Market value less cash,-41.6,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,361.8 - 403.4; ignores warrants and earnout
+cash_per_share_classb,Cash per share including exchangeable Class B,2.689,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,403.364 / (146.473 + 3.516)
+short_interest,Shares sold short,9.0,m shares,2026-12 (latest shown),reported,https://stockanalysis.com/stocks/nb/statistics/,secondary; prior month 9.38m
+short_pct_shares,"Short interest, share of shares outstanding",6.14,%,2026-12,reported,https://stockanalysis.com/stocks/nb/statistics/,secondary
+short_pct_float,"Short interest, share of float",6.65,%,2026-12,reported,https://stockanalysis.com/stocks/nb/statistics/,secondary
+inst_pct,Held by institutions,28.31,%,2026-12,reported,https://stockanalysis.com/stocks/nb/statistics/,secondary
+insider_pct_sa,Held by insiders per data site,2.44,%,2026-12,reported,https://stockanalysis.com/stocks/nb/statistics/,secondary; proxy shows 8.16% on a wider definition
+cash,Cash,403.364,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+restricted_cash,Restricted cash (Johnson County road escrow),1.729,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+working_capital,Working capital,394.036,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+total_assets,Total assets,462.854,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+total_liab,Total liabilities,27.607,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+warrant_liab,"Warrant liability, fair value",6.372,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+earnout_liab,"Earnout share liability, fair value",10.325,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+payables,Payables and accrued,4.611,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+deferred_reimb,Deferred Defense Department reimbursements,5.952,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+equity,Shareholders equity,437.113,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+ppe,"Property, plant and equipment",18.546,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+cip,Of which construction in progress,12.568,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+land,Of which land,5.738,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+mineral,Mineral interests,25.726,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+intangibles,Intangibles,5.522,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+goodwill,Goodwill,2.22,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+acc_deficit,Accumulated deficit,-223.691,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+redeemable_nci,Redeemable non-controlling interest,-1.866,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+borrowings,Borrowings,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+cash_20230630,Cash,2.341,USD m,2023-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20240331,Cash,0.194,USD m,2024-03-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20240930,Cash,0.15,USD m,2024-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20250630,Cash,25.554,USD m,2025-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20250930,Cash,162.759,USD m,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20251231,Cash,306.363,USD m,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20260331,Cash,419.196,USD m,2026-03-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+cash_20260630,Cash,415.004,USD m,2026-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+ocf_fy2024,Operating cash flow,-11.732,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+ocf_fy2025,Operating cash flow,-10.662,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+ocf_fy2026,Operating cash flow,-15.898,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+icf_fy2026,Investing cash flow,-29.657,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+ocf_q1_fy2027,Operating cash flow,-6.217,USD m,Q1 FY2027,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+icf_q1_fy2027,Investing cash flow,-5.624,USD m,Q1 FY2027,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,
+opex_fy26,Operating expenses,38.309,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+ga_fy26,General and administrative,22.233,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+expl_fy26,Exploration expense,16.076,USD m,FY2026,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,total less general and administrative
+opex_q1fy27,Operating expenses,8.071,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+ga_q1fy27,General and administrative,5.772,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+expl_q1fy27,"Exploration expense, net of 0.424 government reimbursement",2.299,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+interest_income_q1fy27,Interest income,3.347,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+interest_yield,Yield on cash implied,3.3,% a year,Q1 FY2027,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,3.347 x 4 / average cash 409.2
+sbc_fy26,Share-based pay,4.441,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+sbc_q1fy27,Share-based pay,1.671,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+netloss_fy26,Net loss including minority,-50.781,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,mostly non-cash earnout and warrant losses
+ni_q1fy27,Net income to company,4.181,USD m,Q1 FY2027,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,driven by non-cash gains
+eq_raised_fy26,Net proceeds from share issues,467.202,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+spend_plan_low,"Planned spending, next 12 months, low",85,USD m,12 months from 2026-09-30,guidance,https://www.merlintrader.com/niocorp-developments-nb-stock-hub/,"secondary, quoting the 10-Q discussion; excludes construction"
+spend_plan_high,"Planned spending, next 12 months, high",95,USD m,12 months from 2026-09-30,guidance,https://www.merlintrader.com/niocorp-developments-nb-stock-hub/,"secondary, quoting the 10-Q discussion"
+spend_plan_overhead,Of which overhead,20,USD m,12 months from 2026-09-30,guidance,https://www.merlintrader.com/niocorp-developments-nb-stock-hub/,secondary; approximate
+spend_plan_prior_low,"Same plan as first given in the 10-K, low",65,USD m,12 months from 2026-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+spend_plan_prior_high,"Same plan as first given in the 10-K, high",75,USD m,12 months from 2026-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+portal_budget,Mine portal budget,44.6,USD m,2026-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+portal_spent,Portal spending to date,5.6,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+portal_spent_sep,Portal spending to date,12,USD m,2026-09-30,reported,https://www.merlintrader.com/niocorp-developments-nb-stock-hub/,secondary; approximate
+classb_vested,"Exchangeable Class B shares of the Nebraska unit, vested",3516140,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"one for one, to 17 Mar 2033; may be settled in cash"
+earnout_shares,Earnout shares,3391596,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"half vest above 12.00, half above 15.00, or on change of control, before 17 Mar 2033"
+earnout_trigger1,Earnout trigger 1,12,USD,to 2033-03-17,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+earnout_trigger2,Earnout trigger 2,15,USD,to 2033-03-17,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+ecrc_owned,Company share of the Nebraska unit,81.33,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"on all Class A and B shares of the unit, unvested included"
+options_n,Options outstanding,5039419,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+options_k,"Options, average strike",3.64,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+options_ex_n,Options exercisable,3660266,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+options_ex_k,"Exercisable options, average strike",3.19,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w1_n,Warrants expiring 2026-11-05,271500,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"expiry now past; two insiders exercised 239,999 on 13 Nov 2026, 623,159 of the two series were exercised by 5 Nov"
+w1_k,"Strike, warrants expiring 2026-11-05",1.75,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w2_n,Warrants expiring 2026-11-13,1487111,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"expiry now past; two insiders exercised 239,999 on 13 Nov 2026, 623,159 of the two series were exercised by 5 Nov"
+w2_k,"Strike, warrants expiring 2026-11-13",1.75,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w3_n,Warrants expiring 2028-03-17,15666526,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"each buys 1.11829212 shares, 17.52m in all"
+w3_k,"Strike, warrants expiring 2028-03-17",11.5,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w4_n,Warrants expiring 2028-09-17,296742,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w4_k,"Strike, warrants expiring 2028-09-17",2.31,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w5_n,Warrants expiring 2029-11-05,213545,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w5_k,"Strike, warrants expiring 2029-11-05",2.07,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w6_n,Warrants expiring 2029-11-13,761106,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+w6_k,"Strike, warrants expiring 2029-11-13",2.07,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+warrants_total,All warrants,18696530,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+warrants_avg_k,"All warrants, average strike",9.95,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+fd_company,"Fully diluted shares, company basis",173.1,m shares,2026-11-05,reported,https://www.merlintrader.com/niocorp-developments-nb-stock-hub/,"secondary, adding up the 10-Q; counts every option and warrant, leaves out the earnout shares"
+shares_core,Common plus vested Class B,149.99,m shares,2026-11-05,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+plan_reserve,Share plan reserve,11.3,m shares,2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726000784/n2574_x310-def14a.htm,
+sh_202305,Common shares on filing cover,30396120,shares,2023-05,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202310,Common shares on filing cover,32913419,shares,2023-10,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202409,Common shares on filing cover,38660244,shares,2024-09,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202505,Common shares on filing cover,55709163,shares,2025-05,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202509,Common shares on filing cover,77757089,shares,2025-09,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202511,Common shares on filing cover,119360725,shares,2025-11,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202602,Common shares on filing cover,125321172,shares,2026-02,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+sh_202605,Common shares on filing cover,145587048,shares,2026-05,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001512228.json,after the 10 for 1 reversal of March 2023
+w_ex_oct,Warrants exercised 30 Sep to 5 Nov 2026,623159,warrants,2026-11-05,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,rise in share count; all or mostly the 1.75 series
+r_nov24_n,"Registered sale and units, 5 and 13 Nov 2024: shares",3791958,shares,2024-11-05 and 2024-11-13,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_nov24_p,"Registered sale and units, 5 and 13 Nov 2024: price",1.57,USD,2024-11-05 and 2024-11-13,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_jan25_n,"Registered sale, 31 Jan 2025: shares",2577320,shares,2025-01-31,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_jan25_p,"Registered sale, 31 Jan 2025: price",1.94,USD,2025-01-31,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_apr25_n,"Registered sale, 21 Apr 2025, with pre-funded warrants: shares",8015812,shares,2025-04-21,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_apr25_p,"Registered sale, 21 Apr 2025, with pre-funded warrants: price",2.6,USD,2025-04-21,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_jul25_n,"Registered sale, 18 Jul 2025: shares",13850000,shares,2025-07-18,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_jul25_p,"Registered sale, 18 Jul 2025: price",3.25,USD,2025-07-18,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_jul25_net,"Registered sale, 18 Jul 2025: net proceeds",41.335,USD m,2025-07-18,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25a_n,"Registered sale, 19 Sep 2025: shares",10000000,shares,2025-09-19,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25a_p,"Registered sale, 19 Sep 2025: price",5.0,USD,2025-09-19,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25a_net,"Registered sale, 19 Sep 2025: net proceeds",46.048,USD m,2025-09-19,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25b_n,"Registered sale, 29 Sep 2025, with pre-funded warrants: shares",9760000,shares,2025-09-29,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25b_p,"Registered sale, 29 Sep 2025, with pre-funded warrants: price",6.15,USD,2025-09-29,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_sep25b_net,"Registered sale, 29 Sep 2025, with pre-funded warrants: net proceeds",55.365,USD m,2025-09-29,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_oct25_n,"Registered sale, 15 Oct 2025, with pre-funded warrants: shares",16077175,shares,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_oct25_p,"Registered sale, 15 Oct 2025, with pre-funded warrants: price",9.34,USD,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_oct25_net,"Registered sale, 15 Oct 2025, with pre-funded warrants: net proceeds",138.974,USD m,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_feb26_n,"Registered sale, 25 Feb 2026, with pre-funded warrants: shares",20000000,shares,2026-02-25,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_feb26_p,"Registered sale, 25 Feb 2026, with pre-funded warrants: price",5.0,USD,2026-02-25,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+r_feb26_net,"Registered sale, 25 Feb 2026, with pre-funded warrants: net proceeds",93.406,USD m,2026-02-25,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+sepa_fy26_n,Yorkville standby facility: shares issued,5727662,shares,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,facility expired 1 Apr 2026
+sepa_fy26_usd,Yorkville standby facility: proceeds,38.71,USD m,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+sepa_fy25_n,Yorkville standby facility: shares issued,5671742,shares,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+sepa_fy25_usd,Yorkville standby facility: proceeds,12.352,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+avg_raise_price,Average price of the five sales from July 2025 to February 2026,5.81,USD,2025-07 to 2026-02,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,"gross, weighted by shares"
+gxii_redeemed,Shares redeemed in the 2023 blank-cheque merger,28506605,shares,2023-03-17,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723000458/n2574_x103-8k.htm,about 288.8m of cash left
+gxii_net,Cash left from the 2023 merger,15.9,USD m,2023-03-17,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949723000458/n2574_x103-8k.htm,approximate
+s26_res_total,2026 study: Reserve,45929462,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_res_proven,2026 study: Proven part of reserve,7.57,m short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_g_nb,"2026 study: Reserve grade, niobium oxide",0.759,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_g_ti,"2026 study: Reserve grade, titanium oxide",2.68,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_g_sc,"2026 study: Reserve grade, scandium",69.3,ppm,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_g_treo,"2026 study: Reserve grade, total rare earth oxide",0.34,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rate_day,2026 study: Mining rate,3047,short tons a day,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_life,2026 study: Operating life,40,years,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_nb,"2026 study: Recovery, niobium",84.7,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_sc,"2026 study: Recovery, scandium",94.3,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_ti,"2026 study: Recovery, titanium",80.5,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_ndpr,"2026 study: Recovery, NdPr",93.04,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_tb,"2026 study: Recovery, terbium",94.4,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rec_dy,"2026 study: Recovery, dysprosium",94.6,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_fenb,2026 study: Ferroniobium a year,8095,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_sc,2026 study: Scandium oxide a year,118,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_ticl4,2026 study: Titanium tetrachloride a year,59890,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_ndpr,2026 study: NdPr oxide a year,672,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_dy,2026 study: Dysprosium oxide a year,67,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_v_tb,2026 study: Terbium oxide a year,17,short tons,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_fenb,"2026 study: Ferroniobium price, per kg of niobium",52.0,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_sc,"2026 study: Scandium oxide price, economic model",3443,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_sc_reserve,"2026 study: Scandium oxide price, reserve test",1966,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_ticl4,2026 study: Titanium tetrachloride price,1.86,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_ndpr,"2026 study: NdPr oxide price, economic model",138,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_ndpr_reserve,"2026 study: NdPr oxide price, reserve test",125,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_dy,"2026 study: Dysprosium oxide price, economic model",1308,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_dy_reserve,"2026 study: Dysprosium oxide price, reserve test",410,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_tb,"2026 study: Terbium oxide price, economic model",4523,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_p_tb_reserve,"2026 study: Terbium oxide price, reserve test",1845,USD/kg,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_life,2026 study: Revenue over mine life,37435,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_nb,2026 study: Niobium revenue over life,9781,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_sc,2026 study: Scandium revenue over life,14331,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_ti,2026 study: Titanium revenue over life,3946,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_ree,2026 study: Rare earth revenue over life,9378,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_ndpr,2026 study: of which NdPr,3255,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_dy,2026 study: of which dysprosium,3137,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_tb,2026 study: of which terbium,2827,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_ton,2026 study: Revenue per ton milled,815,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_opex_ton,2026 study: Operating cost per ton milled,255,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_npv8_pre,2026 study: Value before tax at 8%,4111,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_irr_pre,2026 study: Return before tax,24.0,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_npv8_post,2026 study: Value after tax at 8%,3441,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_irr_post,2026 study: Return after tax,22.8,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_payback,2026 study: Payback after tax,2.93,years,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_royalty,2026 study: Royalty,2,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_total,2026 study: Building cost,1849.0,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_plant,2026 study: Building cost: processing plant,870.5,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_mineinfra,2026 study: Building cost: mining infrastructure,144.9,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_mineind,2026 study: Building cost: mining indirects,169.2,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_owner,2026 study: Building cost: owner costs,296.4,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_cont,2026 study: Building cost: contingency,233.4,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_tail,2026 study: Building cost: tailings,56.9,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_site,2026 study: Building cost: site preparation and infrastructure,24.7,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_procind,2026 study: Building cost: processing indirects,33.6,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_water,2026 study: Building cost: water,13.0,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_sitewide,2026 study: Building cost: site-wide indirects,3.9,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_prepro,2026 study: Building cost: preproduction,2.5,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_sust,2026 study: Sustaining cost over life,2170.2,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cx_all,2026 study: Building plus sustaining,4019.2,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_cont_pct,2026 study: Contingency,14,%,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_ox_hydro,2026 study: Operating cost: chemical plant,128.01,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_ox_mine,2026 study: Operating cost: mining,71.34,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_ox_pyro,2026 study: Operating cost: smelting,17.69,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_ox_water,2026 study: Operating cost: water,14.44,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_ox_ga,2026 study: Operating cost: overhead,13.26,USD/short ton,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_months,2026 study: Months from go-ahead to end of ramp-up,35,months,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_rev_yr,2026 study: revenue a year,936,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"37,435 / 40"
+s26_ebitda,2026 study: EBITDA a year,608,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s26_sc_share,2026 study: scandium share of revenue,38.3,%,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"14,331 / 37,435"
+s26_sc_tonnes,"2026 study: scandium oxide a year, metric",107,tonnes,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,118 short tons x 0.9072
+s26_npv_post_0,2026 study: value after tax at 0%,17004,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_5,2026 study: value after tax at 5%,6009,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_6,2026 study: value after tax at 6%,4969,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_7,2026 study: value after tax at 7%,4141,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_8,2026 study: value after tax at 8%,3489,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_10,2026 study: value after tax at 10%,2467,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_12,2026 study: value after tax at 12%,1744,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_15,2026 study: value after tax at 15%,1022,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_18,2026 study: value after tax at 18%,529,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_post_20,2026 study: value after tax at 20%,282,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-10; error about 1.5%
+s26_npv_sc_m30,"2026 study: value after tax at 8%, scandium price -30%",2528,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_sc_m20,"2026 study: value after tax at 8%, scandium price -20%",2823,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_sc_m10,"2026 study: value after tax at 8%, scandium price -10%",3117,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_sc_p10,"2026 study: value after tax at 8%, scandium price +10%",3724,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_sc_p20,"2026 study: value after tax at 8%, scandium price +20%",4013,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_sc_p30,"2026 study: value after tax at 8%, scandium price +30%",4303,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_m30,"2026 study: value after tax at 8%, niobium price -30%",2785,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_m20,"2026 study: value after tax at 8%, niobium price -20%",2993,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_m10,"2026 study: value after tax at 8%, niobium price -10%",3193,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_p10,"2026 study: value after tax at 8%, niobium price +10%",3648,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_p20,"2026 study: value after tax at 8%, niobium price +20%",3847,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_nb_p30,"2026 study: value after tax at 8%, niobium price +30%",4051,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_m30,"2026 study: value after tax at 8%, rare earth prices -30%",2856,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_m20,"2026 study: value after tax at 8%, rare earth prices -20%",3046,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_m10,"2026 study: value after tax at 8%, rare earth prices -10%",3231,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_p10,"2026 study: value after tax at 8%, rare earth prices +10%",3605,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_p20,"2026 study: value after tax at 8%, rare earth prices +20%",3800,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_ree_p30,"2026 study: value after tax at 8%, rare earth prices +30%",3975,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,read off Figure 22-3
+s26_npv_capex_m30,"2026 study: value after tax at 8%, capital cost -30%",4639,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+s26_npv_capex_m20,"2026 study: value after tax at 8%, capital cost -20%",4284,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+s26_npv_capex_m10,"2026 study: value after tax at 8%, capital cost -10%",3880,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+s26_npv_capex_p10,"2026 study: value after tax at 8%, capital cost +10%",2913,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+s26_npv_capex_p20,"2026 study: value after tax at 8%, capital cost +20%",2345,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+s26_npv_capex_p30,"2026 study: value after tax at 8%, capital cost +30%",1761,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"read off Figure 22-3; the chart appears to apply the change twice, see research.md section L"
+nps_sc,Value lost per 1% fall in scandium price,29.6,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,slope of Figure 22-3
+nps_ree,Value lost per 1% fall in rare earth prices,18.6,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,slope of Figure 22-3
+nps_nb,Value lost per 1% fall in niobium price,21.1,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,slope of Figure 22-3
+nps_capex,"Value lost per 1% rise in capital cost, corrected",24.2,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,chart is a near-exact fit to the square of the change
+npv_reserve_prices,Value after tax at 8% at the report own reserve prices,1325,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"3,414 - 42.9 x 29.6 - 44 x 18.6; straight-line estimate"
+npv_sc_1000,"Value after tax at 8% with scandium at 1,000/kg",1314,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,other prices as in the study
+npv_sc_640,Value after tax at 8% with scandium at the China price of 640/kg,1005,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,other prices as in the study
+npv_sc_0,Value after tax at 8% with no scandium sales,454,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"straight-line, costs unchanged"
+ebitda_sc_1000,"EBITDA a year with scandium at 1,000/kg",354,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,608 less 71% of 358
+ebitda_half_sc,EBITDA a year with half the scandium sold,429,USD m,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+s22_res,2022 study: Reserve (all probable),36656,thousand tonnes,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_g_nb,"2022 study: Reserve grade, niobium oxide",0.81,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_rec_nb,"2022 study: Recovery, niobium",82.36,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_rec_ti,"2022 study: Recovery, titanium",40.31,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_rec_sc,"2022 study: Recovery, scandium",93.14,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_p_nb,2022 study: Niobium price,39.6,USD/kg,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_p_sc,2022 study: Scandium oxide price,3675,USD/kg,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_p_ti,2022 study: Titanium oxide price,0.88,USD/kg,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cx,"2022 study: Building cost, gross",1140.5,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cx_net,2022 study: Building cost after early sales,883.6,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cx_sust,2022 study: Sustaining cost,466.1,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cx_plant,2022 study: Processing plant,367.4,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cont,2022 study: Contingency,101.7,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_cont_pct,2022 study: Contingency,9.79,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_npv_pre,2022 study: Value before tax at 8%,2819,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_npv_post,2022 study: Value after tax at 8%,2350,USD m,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_irr_post,2022 study: Return after tax,27.6,%,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_payback,2022 study: Payback after tax,2.69,years,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_opex,2022 study: Operating cost,195.94,USD/tonne,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_life,2022 study: Mine life,38,years,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+s22_v_fenb,2022 study: Ferroniobium a year,7450,tonnes,study effective 2022-06-30,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949722001510/n2574_x36exh96-1.htm,
+cx_change,"Building cost, 2026 against 2022",62.1,%,2022 to 2026,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"1,849.0 / 1,140.5"
+sc_cn_2021,"Scandium oxide 99.99%, ex-works China, midpoint",945,USD/kg,2021,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,5 to 100 kg lots
+sc_cn_2022,"Scandium oxide 99.99%, ex-works China, midpoint",850,USD/kg,2022,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,5 to 100 kg lots
+sc_cn_2023,"Scandium oxide 99.99%, ex-works China, midpoint",720,USD/kg,2023,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,5 to 100 kg lots
+sc_cn_2024,"Scandium oxide 99.99%, ex-works China, midpoint",665,USD/kg,2024,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,5 to 100 kg lots
+sc_cn_2025,"Scandium oxide 99.99%, ex-works China, estimate",640,USD/kg,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,5 to 100 kg lots
+sc_us_2014,"Scandium oxide, US list price, 5 kg lots",5400,USD/kg,2014,reported,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/scandium/mcs-2016-scand.pdf,other basis than the China series
+sc_us_2020,"Scandium oxide, US list price, 5 kg lots, estimate",3800,USD/kg,2020,reported,https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-scandium.pdf,other basis than the China series
+sc_use_2025,World scandium oxide use,60,tonnes,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,
+sc_prod_2025,World scandium oxide output,80,tonnes,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf,approximate
+sc_dem_2026,"Scandium demand forecast, NioCorp consultant",51,tonnes,2026,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; one firm paid by the company
+sc_sup_2026,"Scandium supply forecast, NioCorp consultant",79,tonnes,2026,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_dem_2028,"Scandium demand forecast, NioCorp consultant",117,tonnes,2028,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; one firm paid by the company
+sc_sup_2028,"Scandium supply forecast, NioCorp consultant",141,tonnes,2028,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_dem_2030,"Scandium demand forecast, NioCorp consultant",228,tonnes,2030,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; one firm paid by the company
+sc_sup_2030,"Scandium supply forecast, NioCorp consultant",291,tonnes,2030,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_dem_2032,"Scandium demand forecast, NioCorp consultant",379,tonnes,2032,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; one firm paid by the company
+sc_sup_2032,"Scandium supply forecast, NioCorp consultant",529,tonnes,2032,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_dem_2035,"Scandium demand forecast, NioCorp consultant",711,tonnes,2035,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; one firm paid by the company
+sc_sup_2035,"Scandium supply forecast, NioCorp consultant",671,tonnes,2035,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_nbprice_old_2030,"Forecast NioCorp scandium price, September 2025 view",2000,USD/kg,2030,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_nbprice_new_2030,"Forecast NioCorp scandium price, June 2026 view",3250,USD/kg,2030,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; same firm nine months later
+sc_nbprice_old_2032,"Forecast NioCorp scandium price, September 2025 view",1500,USD/kg,2032,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_nbprice_new_2032,"Forecast NioCorp scandium price, June 2026 view",3250,USD/kg,2032,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; same firm nine months later
+sc_nbprice_old_2033,"Forecast NioCorp scandium price, September 2025 view",1800,USD/kg,2033,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_nbprice_new_2033,"Forecast NioCorp scandium price, June 2026 view",2900,USD/kg,2033,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; same firm nine months later
+sc_nbprice_old_2035,"Forecast NioCorp scandium price, September 2025 view",2500,USD/kg,2035,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG
+sc_nbprice_new_2035,"Forecast NioCorp scandium price, June 2026 view",3250,USD/kg,2035,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; same firm nine months later
+sc_dla,Price implied by the US stockpile order from Rio Tinto,6250,USD/kg,2025-09,reported,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,report calls it not a realistic market price
+sc_cn_jun26,"China scandium oxide price, midpoint of 850 to 900",875,USD/kg,2026-06,reported,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,"OnG; other index shows 3,333 in August 2026, not reconciled"
+srl_capex,Sunrise (Australia) scandium project: building cost,120,USD m,study 2026-03-03,guidance,https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzwr0cx4dr7d.pdf,
+srl_tpa,Sunrise (Australia) scandium project: output,60,tonnes a year,study 2026-03-03,guidance,https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzwr0cx4dr7d.pdf,
+srl_cash,Sunrise (Australia) scandium project: cash cost,534,USD/kg,study 2026-03-03,guidance,https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzwr0cx4dr7d.pdf,
+srl_npv2000,"Sunrise (Australia) scandium project: value at 2,000/kg",490,USD m,study 2026-03-03,guidance,https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzwr0cx4dr7d.pdf,
+srl_npv3000,"Sunrise (Australia) scandium project: value at 3,000/kg",890,USD m,study 2026-03-03,guidance,https://announcements.asx.com.au/asxpdf/20260303/pdf/06wzwr0cx4dr7d.pdf,
+sc_bloom_kgmw,Scandium oxide in Bloom fuel cells,75,kg/MW,2026-06,consensus,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,OnG; 75 to 100
+nb_us_unit,US ferroniobium import value,26,USD/kg gross,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf,"about 40 per kg of niobium at 65% content, my sum"
+nb_world,World niobium mine output,112000,tonnes,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf,
+nb_brazil,Brazil share of niobium output,93,%,2025,reported,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf,approximate
+tk_share,thyssenkrupp share of ferroniobium,50,%,contract 2014-11-10,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,"10 years from first output; cap 3,750 tonnes a year"
+tk_cap,thyssenkrupp cap,3750,tonnes a year,contract 2014-11-10,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+trx_share,Traxys take-or-pay share of ferroniobium,50,%,2026-10-13,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/n2574_x324-8k.htm,"or 3,700 tonnes a year; volume only, price floats"
+trx_years,Traxys term,15,years,2026-10-13,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/n2574_x324-8k.htm,plus two one-year options
+trx_exit,Months to first commercial output before Traxys may leave,60,months,2026-10-13,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/n2574_x324-8k.htm,
+trx_equity,Possible Traxys share purchase,30,USD m,2026-10,guidance,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/n2574_x324-8k.htm,"under discussion, no commitment"
+lmt_tpa,Lockheed scandium memorandum,15,tonnes a year,2026-08-04,guidance,https://www.niocorp.com/lockheed-martin-and-niocorp-sign-mou/,up to; non-binding; 10 years
+exim_pct,Export bank target share of building cost,65,%,2026-10-14,guidance,https://www.niocorp.com/exim-reiterates-target-to-finance-approximately-65-of-elk-creek-project-upfront-capex/,"letter of support, not a commitment"
+exim_usd,Export bank loan implied,1201.9,USD m,2026-10-14,inference,https://www.niocorp.com/exim-reiterates-target-to-finance-approximately-65-of-elk-creek-project-upfront-capex/,"65% x 1,849.0"
+exim_app_months,Months since the loan application,42.6,months,2023-06-06 to 2026-12-24,inference,https://www.niocorp.com/exim-reiterates-target-to-finance-approximately-65-of-elk-creek-project-upfront-capex/,
+exim_deadline_traxys,Latest date for loan approval in the Traxys contract,20271231,yyyymmdd,2027-12-31,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/n2574_x324-8k.htm,
+ukef,UK export agency expression of interest,200,USD m,2025-05-16,guidance,https://www.niocorp.com/british-export-credit-agency-issues-expression-of-interest-to-niocorp-for-potential-debt-guarantee-of-up-to-200-million-for-the-elk-creek-critical-minerals-project/,up to; non-binding
+dow_award,"Defense Department award, maximum",10.0,USD m,to 2028-12-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+dow_received,Defense Department money received,8.1,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+eq_need,Equity at 35% of building cost,647.2,USD m,2026-12-24,inference,https://www.niocorp.com/exim-reiterates-target-to-finance-approximately-65-of-elk-creek-project-upfront-capex/,
+eq_gap_low,"Equity gap today, all cash used",243.8,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"647.2 - 403.4; before interest, reserves and overhead"
+eq_gap_overrun,Equity gap if cost runs 25% over,405.5,USD m,2026-12-24,inference,https://onemine.org/documents/bias-and-error-in-mine-project-capital-cost-estimation,"35% x 2,311 - 403.4"
+new_sh_low,New shares for the gap at 2.47,98.7,m shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+new_sh_overrun,New shares for the overrun gap at 2.47,164.2,m shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,
+new_sh_noloan,New shares with no loan at 2.47,585.3,m shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1512228/000119312526449936/nb-20260930.htm,"(1,849.0 - 403.4) / 2.47"
+ppta_loan,Perpetua export bank loan,2900,USD m,2026-05-21,reported,https://perpetuaresources.com/export-import-bank-of-the-united-states-approves-2-9-billion-loan-for-developmen/,application May 2025; approved in 12 months; closing not done
+ppta_mcap,Perpetua market value,2090,USD m,2026-12,reported,https://stockanalysis.com/stocks/ppta/statistics/,secondary
+cbmm_implied,CBMM value implied by the 2011 stake sale,13000,USD m,2011,inference,https://www.stblaw.com/simpson-thacher-represents-japan-korea-consortium-in-1-95-billion-minority-investment-in-cbmm/,1.95bn for 15%
+catalao,Anglo American niobium and phosphate sale to China Molybdenum,1500,USD m,2016-04,reported,https://www.e-mj.com/news/latin-america/anglo-american-sells-brazil-niobium-and-phosphates-businesses/,secondary; two businesses
+br_capex,Average cost overrun against bankable study,25,%,"63 projects, paper of 2007",reported,https://onemine.org/documents/bias-and-error-in-mine-project-capital-cost-estimation,
+br_capex2,Weighted average cost overrun,26,%,2016 review,reported,https://enthalpy.com.au/wp-content/uploads/2021/08/The-Use-and-Abuse-of-Feasibility-Studies-%E2%80%93-Has-Anything-Changed.pdf,
+br_ontime,Projects on time and on budget within 10%,25,%,2016 review,reported,https://enthalpy.com.au/wp-content/uploads/2021/08/The-Use-and-Abuse-of-Feasibility-Studies-%E2%80%93-Has-Anything-Changed.pdf,
+br_slip,Average schedule slip,20,%,2016 review,reported,https://enthalpy.com.au/wp-content/uploads/2021/08/The-Use-and-Abuse-of-Feasibility-Studies-%E2%80%93-Has-Anything-Changed.pdf,
+h_blk,BlackRock,9013741,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000201238326002781/xslSCHEDULE_13G_X02/primary_doc.xml,6.2%
+h_bh,Brevan Howard,7684100,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000090514826004938/xslSCHEDULE_13G_X02/primary_doc.xml,5.3%
+h_group,Directors and officers as a group,10228610,shares,2026-02-09,reported,https://www.sec.gov/Archives/edgar/data/1512228/000153949726000784/n2574_x310-def14a.htm,"8.16%, includes options and warrants"
+nol_ca,"Tax losses, Canada",64.99,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,expire 2028 to 2045
+nol_us,"Tax losses, US federal",11.008,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+nol_state,"Tax losses, state",13.124,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+dta_va,Valuation allowance,46.335,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-20260630.htm,
+tax_ne_credit,Nebraska tax credits in the study,144.1,USD m,study effective 2026-08-10,guidance,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,
+tax_rate,"Tax rate in the study, federal plus state",24.99,%,study effective 2026-08-10,inference,https://niocorp.com/wp-content/uploads/NioCorp-NI-43-101-Technical-Report-Feasibility-Study-Elk-Creek-Project_FINAL.pdf,21% + 3.99%; before any deduction of one from the other
+pt_avg,"Average price target, 6 analysts",8.86,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/nb/forecast/,secondary
+pt_low,"Lowest price target, Jefferies",2.9,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/nb/forecast/,secondary
+pt_high,"Highest price target, Maxim",15,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/nb/forecast/,secondary; Maxim sold the shares in every 2025-26 deal
+cons_eps_fy27,EPS,-0.14,USD,FY2027,consensus,"https://financialmodelingprep.com (FMP connector, raw/fmp_estimates.json)",2 analysts: weak
+cons_rev_fy31,Revenue,412.5,USD m,FY2031,consensus,"https://financialmodelingprep.com (FMP connector, raw/fmp_estimates.json)",1 analyst: weak
