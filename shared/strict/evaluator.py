@@ -120,10 +120,10 @@ class Workbook:
         return s
 
     def ranges(s, W, p5):
-        """Both buying ranges by the shared rule (MODEL_GUIDE.md, "Two prices"). W: weighted value at low, own and high multiples (or discount rates). p5: weighted year-five price."""
-        G = {k: s.m.wb['Inputs'][v.split('!')[1].replace('$', '')].value for k, v in s.meta['G'].items() if k in ('mos', 'zr')}; me, pv = s.pub['frontier']['me'], s.pub['frontier']['pv']; y = float(s.value('y5')[0]); w = s.scalars['wacc'][1]
+        """Both buying ranges by the shared rule (MODEL_GUIDE.md, "Two prices"). A big idea that is left out counts as nothing. W: weighted value at low, own and high multiples (or discount rates). p5: weighted year-five price."""
+        G = {k: s.m.wb['Inputs'][v.split('!')[1].replace('$', '')].value for k, v in s.meta['G'].items() if k in ('mos', 'zr')}; f = s.pub.get('frontier') or {}; me, pv = f.get('me') or 0, f.get('pv') or 0; y = float(s.value('y5')[0]); w = s.scalars['wacc'][1]
         fair = [me*pv+(1-me)*x for x in W]; px5 = me*pv*(1+w)**y+(1-me)*p5; cap = px5/(1+G['zr'])**y; top = min(fair[2], cap); low = min(fair[0], top*(1-G['mos']))
-        return dict(weighted=W[1], start=[low, top], more=[fair[0]*(1-G['mos']), low], cap=cap, limited=bool(cap < fair[2]))
+        return dict(weighted=W[1], start=[low, top], more=[(fair[0] if fair[0]*(1-G['mos']) < low else low)*(1-G['mos']), low], cap=cap, limited=bool(cap < fair[2]))
 
     def check_ranges(s, z, want=None):
         a = np.array(z['start']+z['more']); b = np.array(want or [s.pub['zone']['start'][0], s.pub['zone']['start'][2], s.pub['zone']['more'][0], s.pub['zone']['more'][2]]); print(f'   whole cases: start and buy-more ranges {np.round(a, 2)}, published {np.round(b, 2)}')
