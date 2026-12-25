@@ -49,3 +49,14 @@ Verdict, price, both buying ranges from the BuyZone tab (start buying, buy more)
 4. Look at every page of `writeup.docx` as an image. Update `scorecard.json`, `catalysts.md` and `technicals_note.md` where reasons changed.
 5. Write `review.md` in the form of `companies/ONWD/review.md`: before and after table, each objection, accepted or not, what changed.
 6. Hand back in under 300 words: old and new value per case, value if the key event succeeds, weighted value, both ranges, strict range if any, signal, the three changes that moved value most, objections rejected and why, anything unverified.
+
+## Added 25 December 2026: first drafts have run too kind
+
+Of the first drafts reviewed on 25 December, Zealand, XVIVO, AIRO and NioCorp each came back with a lower signal from the reviewer. The same four causes kept returning. Check them before you hand back.
+
+1. **Bull odds need a list.** Make the list of similar companies or projects first, losers in, with a stated rule for which case each one falls in. A growth rate or a feeling is not a list. If the memo quotes a record (mines on time, launches that met plan), the odds must match it.
+2. **The big idea must not decide the word.** Give the signal with and without it. Its odds and its size each need a source.
+3. **One world.** Cash after a failure, a board that stops a bad project, a buyer who sees the books: decide who knows what on the day, and use it everywhere. Do not take a haircut and a discount rate for the same risk.
+4. **Later corrections.** If the first run gave another word, say so near the top of the memo, with the net size of the changes.
+
+This is not a request for lower numbers. Errors that made a value too low were found in the same reviews and count the same.
