@@ -1,0 +1,5 @@
+**Trend: down.** The price is below its 50-day average ($2.69) and far below its 200-day average ($4.24), and both are falling. It has lost 58% in a year and 70% from the high of $8.18 in January. The low was $2.03 on 16 December. The shares then rose 17% on 22 December, with the whole sector, after a Pentagon ban on Chinese magnets. I found no company news that day.
+
+**What matters for entry.** Every buyer of new shares since July 2025 is below cost, at $5.81 on average, so sellers may appear on the way up. The first levels are $2.82 and $3.56. Support is near $2.19. My start-buying range ends at $1.41, far below the December low, so I expect no entry before the loan decision. After a yes my range would be about $1.39 to $2.32, but the shares would jump that morning.
+
+**Risk sizing.** The shares move about 8% on an average day, and about $6.6M trades. The loan vote can come on any day from about March 2027 and move them far more. A stop order does not protect against a jump down overnight. In my numbers about nine outcomes in ten end below today's price, so size any position for that.

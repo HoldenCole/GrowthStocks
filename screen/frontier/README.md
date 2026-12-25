@@ -79,7 +79,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
 | [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Model and review done: Watch at $3.46, only for the 2027 sales guide in late March. Far too dear on price |
-| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Model reviewed, being corrected. Waiting for the US export bank |
+| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Model and review done, then left off: one mine, not a frontier company. Avoid at $2.47; look again when the US export bank decides |
 | Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
 | SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |
 
