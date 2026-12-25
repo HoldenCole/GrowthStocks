@@ -1,0 +1,19 @@
+{
+ "tried": "2026-12-24/25",
+ "symbol": "BSL.DE",
+ "endpoints": [
+  {
+   "endpoint": "analyst financial-estimates",
+   "result": "ACCESS DENIED: requires a higher plan (Starter)"
+  },
+  {
+   "endpoint": "analyst price-target-consensus",
+   "result": "ACCESS DENIED: requires a higher plan (Starter)"
+  },
+  {
+   "endpoint": "insiderTrades",
+   "result": "not_found for BSL.DE"
+  }
+ ],
+ "fallback": "stockanalysis.com forecast page and finanzen.net estimates page; see facts.csv ids cons_*"
+}

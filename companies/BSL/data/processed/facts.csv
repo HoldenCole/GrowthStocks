@@ -1,0 +1,281 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,23.55,EUR,2026-12-23,reported,https://stockanalysis.com/quote/etr/BSL/history/,secondary
+px_52w_high,52-week high (intraday),31.9,EUR,2026-06-22,reported,https://stockanalysis.com/quote/etr/BSL/history/,secondary
+px_52w_low,52-week low (intraday),11.42,EUR,2026-03-31,reported,https://stockanalysis.com/quote/etr/BSL/history/,secondary
+adv_20d,"Average value traded a day, 20 days",1111215,EUR,2026-12-23,inference,https://stockanalysis.com/quote/etr/BSL/history/,close times volume; secondary data
+adv_60d,"Average value traded a day, 60 days",1004293,EUR,2026-12-23,inference,https://stockanalysis.com/quote/etr/BSL/history/,close times volume; secondary data
+adv_250d,"Average value traded a day, 250 days",867905,EUR,2026-12-23,inference,https://stockanalysis.com/quote/etr/BSL/history/,close times volume; secondary data
+shares_issued,Shares issued,31500000,shares,2026-06-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,p15
+shares_own,Own shares,742470,shares,2026-06-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,p15
+shares_out,Shares outstanding,30757530,shares,2026-06-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,issued less own
+shares_dilution,"Options, warrants, convertibles",0,shares,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p100: no dilutive shares
+mcap,Market value,724.3,EUR M,2026-12-23,inference,https://stockanalysis.com/quote/etr/BSL/history/,23.55 x 30.758M
+ev_ex_leases,Enterprise value without leases,717.7,EUR M,2026-12-23,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,less net cash 6.6
+ev_incl_leases,Enterprise value with leases,735.3,EUR M,2026-12-23,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,plus leases 17.6
+sales_fy2015,Sales 2015,85.4,EUR M,FY2015,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2015-EQ-E-00.pdf,
+sales_fy2016,Sales 2016,97.5,EUR M,FY2016,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2016-EQ-E-00.pdf,
+sales_fy2017,Sales 2017,150.2,EUR M,FY2017,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2017-EQ-E-00.pdf,
+sales_fy2018,Sales 2018,150.0,EUR M,FY2018,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+sales_fy2019,Sales 2019,162.0,EUR M,FY2019,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,
+sales_fy2020,Sales 2020,170.5,EUR M,FY2020,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,
+sales_fy2021,Sales 2021,214.7,EUR M,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,
+sales_fy2022,Sales 2022,272.2,EUR M,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,
+sales_fy2023,Sales 2023,203.1,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,
+sales_fy2024,Sales 2024,183.7,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,
+sales_fy2025,Sales 2025,224.5,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+orders_fy2015,Incoming orders 2015,83.0,EUR M,FY2015,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2015-EQ-E-00.pdf,p2
+orders_fy2016,Incoming orders 2016,105.4,EUR M,FY2016,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2016-EQ-E-00.pdf,p2
+orders_fy2017,Incoming orders 2017,153.6,EUR M,FY2017,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2017-EQ-E-00.pdf,p2
+orders_fy2018,Incoming orders 2018,154.0,EUR M,FY2018,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,p3
+orders_fy2019,Incoming orders 2019,166.5,EUR M,FY2019,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,p18
+orders_fy2020,Incoming orders 2020,181.6,EUR M,FY2020,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,p2
+orders_fy2021,Incoming orders 2021,322.5,EUR M,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,p2
+orders_fy2022,Incoming orders 2022,248.4,EUR M,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,p2; net of cancelled 2021 orders
+orders_fy2023,Incoming orders 2023,166.9,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,p2
+orders_fy2024,Incoming orders 2024,192.4,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p2
+orders_fy2025,Incoming orders 2025,237.1,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p2
+sales_q1_2024,Sales Q1 2024,43.5,EUR M,Q1 2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2024-EQ-E-00.pdf,
+orders_q1_2024,Incoming orders Q1 2024,44.0,EUR M,Q1 2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2024-EQ-E-00.pdf,
+sales_q2_2024,Sales Q2 2024,49.5,EUR M,Q2 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2024-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q2_2024,Incoming orders Q2 2024,48.5,EUR M,Q2 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2024-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q3_2024,Sales Q3 2024,43.7,EUR M,Q3 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2024-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q3_2024,Incoming orders Q3 2024,41.0,EUR M,Q3 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2024-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q4_2024,Sales Q4 2024,47.0,EUR M,Q4 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q4_2024,Incoming orders Q4 2024,58.9,EUR M,Q4 2024,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q1_2025,Sales Q1 2025,59.5,EUR M,Q1 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2025-EQ-E-00.pdf,
+orders_q1_2025,Incoming orders Q1 2025,52.1,EUR M,Q1 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2025-EQ-E-00.pdf,
+sales_q2_2025,Sales Q2 2025,52.2,EUR M,Q2 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2025-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q2_2025,Incoming orders Q2 2025,61.2,EUR M,Q2 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2025-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q3_2025,Sales Q3 2025,56.3,EUR M,Q3 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2025-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q3_2025,Incoming orders Q3 2025,58.5,EUR M,Q3 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2025-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q4_2025,Sales Q4 2025,56.5,EUR M,Q4 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q4_2025,Incoming orders Q4 2025,65.3,EUR M,Q4 2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q1_2026,Sales Q1 2026,77.3,EUR M,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,
+orders_q1_2026,Incoming orders Q1 2026,85.6,EUR M,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,
+sales_q2_2026,Sales Q2 2026,75.1,EUR M,Q2 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q2_2026,Incoming orders Q2 2026,94.4,EUR M,Q2 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,cumulative less prior cumulative
+sales_q3_2026,Sales Q3 2026,75.0,EUR M,Q3 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,cumulative less prior cumulative
+orders_q3_2026,Incoming orders Q3 2026,98.6,EUR M,Q3 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,cumulative less prior cumulative
+sales_9m_2026,Sales nine months 2026,227.353,EUR M,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+sales_9m_2025,Sales nine months 2025,167.996,EUR M,9M 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,comparative
+orders_9m_2026,Orders nine months 2026,278.6,EUR M,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p6; +62%
+sales_ltm,"Sales, last twelve months",283.9,EUR M,2026-09-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,224.5 - 168.0 + 227.4
+orders_ltm,"Orders, last twelve months",343.9,EUR M,2026-09-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+ebit_ltm,"Operating profit, last twelve months",54.2,EUR M,2026-09-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,17.7 - 14.6 + 51.1
+ebitda_ltm,"EBITDA, last twelve months",69.3,EUR M,2026-09-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,34.9 - 27.2 + 61.6
+ni_ltm,"Net profit, last twelve months",38.7,EUR M,2026-09-30,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,11.6 - 11.1 + 38.2
+book_2018,Order book end 2018,23.1,EUR M,2018-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+book_2019,Order book end 2019,27.7,EUR M,2019-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,
+book_2020,Order book end 2020,32.4,EUR M,2020-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,
+book_2021,Order book end 2021,140.9,EUR M,2021-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,
+book_2022,Order book end 2022,102.5,EUR M,2022-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,
+book_2023,Order book end 2023,33,EUR M,2023-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,
+book_2024,Order book end 2024,39,EUR M,2024-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,
+book_2025,Order book end 2025,45.4,EUR M,2025-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,not published: 53.7 - 85.6 + 77.3
+book_q1_2026,Order book end Q1 2026,53.7,EUR M,2026-03-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,
+book_q2_2026,Order book end Q2 2026,75.5,EUR M,2026-06-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,
+book_q3_2026,Order book end Q3 2026,100.5,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+book_excess,"Part of order book above normal, from longer lead times",50,EUR M,2026-09-30,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,chief executive: two months of sales; secondary transcript
+orders_growth_adj,Order growth 9M 2026 without that part,33,%,9M 2026,inference,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,(278.6 - 50) / 171.8 - 1
+vdma_orders,"German vision component makers, orders",33,%,Jan-Aug 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,"p6, nominal"
+vdma_sales,"German vision component makers, sales",14,%,Jan-Aug 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,"p6, nominal"
+pullforward_q2,Orders placed early in Q2 2026,12.5,%,Q2 2026,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/553294-q2-2026/,midpoint of 10-15%; secondary transcript
+sales_cap_q,Supply-limited sales per quarter,75,EUR M,Q3 2026,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,set by parts
+leadtime_now,Lead time,4,months,2026-11,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,normal is 2
+capacity,"Camera capacity, three shifts",1000000,units a year,2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,"p42, approx."
+sales_germany_2023,Sales Germany 2023,27.674,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,p77
+sales_germany_2024,Sales Germany 2024,21.143,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p125
+sales_germany_2025,Sales Germany 2025,23.263,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+sales_emea_ex_germany_2023,Sales EMEA ex Germany 2023,47.149,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,p77
+sales_emea_ex_germany_2024,Sales EMEA ex Germany 2024,47.712,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p125
+sales_emea_ex_germany_2025,Sales EMEA ex Germany 2025,48.095,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+sales_americas_2023,Sales Americas 2023,33.015,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,p77
+sales_americas_2024,Sales Americas 2024,32.167,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p125
+sales_americas_2025,Sales Americas 2025,48.145,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+sales_asia_2023,Sales Asia 2023,95.265,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,p77
+sales_asia_2024,Sales Asia 2024,82.693,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p125
+sales_asia_2025,Sales Asia 2025,105.034,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94; China plus rest of Asia
+sales_china_2015,Sales China 2015,10.456,EUR M,FY2015,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2016-EQ-E-00.pdf,p45
+sales_china_2016,Sales China 2016,17.851,EUR M,FY2016,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2016-EQ-E-00.pdf,p45
+sales_china_2024,Sales China 2024,42.709,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+sales_china_2025,Sales China 2025,58.843,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+sales_china_peak,Sales China at the peak,80,EUR M,"2021 or 2022, year not named",guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/415576-q4-2025/,"""almost EUR 80 million"""
+mix_americas_9m26,"Share of sales, americas",19,%,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,rounded in chart
+mix_emea_incl_germany_9m26,"Share of sales, emea incl germany",28,%,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,rounded in chart
+mix_china_9m26,"Share of sales, china",28,%,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,rounded in chart
+mix_asia_ex_china_9m26,"Share of sales, asia ex china",25,%,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,rounded in chart
+mix_americas_q126,"Share of sales, americas",17,%,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,"p6, rounded in chart"
+mix_emea_incl_germany_q126,"Share of sales, emea incl germany",28,%,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,"p6, rounded in chart"
+mix_china_q126,"Share of sales, china",34,%,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,"p6, rounded in chart"
+mix_asia_ex_china_q126,"Share of sales, asia ex china",21,%,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q1-2026-EQ-E-00.pdf,"p6, rounded in chart"
+asia_growth_share,Asia share of 9M 2026 sales growth,73,%,9M 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,from rounded shares; 46% of 168.0 to 53% of 227.4
+camera_share_2025,"Digital cameras and systems, share of sales",81,%,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+camera_share_2024,"Digital cameras and systems, share of sales",80,%,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p94
+hightech_share,"Four fields (chips, consumer electronics, data centre, warehouses), share of sales",50,%,2026,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,"""by and large, half"""
+datacentre_share,"AI data centre hardware, share of sales",8,%,FY2025,inference,https://stockanalysis.com/quote/etr/BSL/transcripts/415576-q4-2025/,"""higher single digit""; 8 is my reading"
+cameras_2016,Cameras sold 2016,259,thousand,FY2016,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+cameras_2017,Cameras sold 2017,431,thousand,FY2017,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+cameras_2018,Cameras sold 2018,399,thousand,FY2018,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+cameras_2019,Cameras sold 2019,360,thousand,FY2019,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,
+cameras_2020,Cameras made 2020,400,thousand,FY2020,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,"output, approx."
+cameras_2021,Cameras made 2021,550,thousand,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,"output, approx."
+cameras_2022,Cameras made 2022,553,thousand,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,"output, approx."
+cameras_2023,Cameras made 2023,412,thousand,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,"output, approx."
+asp_2012,Average camera price 2012,578,EUR,FY2012,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"camera sales / units, p4 chart"
+asp_2014,Average camera price 2014,440,EUR,FY2014,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"camera sales / units, p4 chart"
+asp_2016,Average camera price 2016,375,EUR,FY2016,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"camera sales / units, p4 chart"
+asp_2017,Average camera price 2017,341,EUR,FY2017,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"camera sales / units, p4 chart"
+asp_2018,Average camera price 2018,353,EUR,FY2018,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"camera sales / units, p4 chart"
+gm_2019,Gross margin 2019,50.6,%,FY2019,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,
+gm_2020,Gross margin 2020,52.0,%,FY2020,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,
+gm_2021,Gross margin 2021,52.4,%,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,
+gm_2022,Gross margin 2022,48.4,%,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,
+gm_2023,Gross margin 2023,42.2,%,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,
+gm_2024,Gross margin 2024,45.1,%,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,restated
+gm_2025,Gross margin 2025,47.4,%,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+gm_q1_2025,Gross margin Q1 2025,47.5,%,Q1 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q2_2025,Gross margin Q2 2025,45.6,%,Q2 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q3_2025,Gross margin Q3 2025,48.4,%,Q3 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q4_2025,Gross margin Q4 2025,48.0,%,Q4 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q1_2026,Gross margin Q1 2026,51.5,%,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q2_2026,Gross margin Q2 2026,51.7,%,Q2 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11
+gm_q3_2026,Gross margin Q3 2026,55.4,%,Q3 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p11; about 2.0 points one-off
+ebit_2017,Operating profit 2017,30.5,EUR M,FY2017,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2017-EQ-E-00.pdf,
+ebit_2018,Operating profit 2018,24.8,EUR M,FY2018,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,
+ebit_2019,Operating profit 2019,17.0,EUR M,FY2019,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,
+ebit_2020,Operating profit 2020,20.1,EUR M,FY2020,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,
+ebit_2021,Operating profit 2021,28.4,EUR M,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,
+ebit_2022,Operating profit 2022,28.9,EUR M,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,
+ebit_2023,Operating profit 2023,-21.9,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,
+ebit_2024,Operating profit 2024,-10.1,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,restated
+ebit_2025,Operating profit 2025,17.7,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+ebit_q1_2025,Operating profit Q1 2025,6.2,EUR M,Q1 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q2_2025,Operating profit Q2 2025,2.5,EUR M,Q2 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q3_2025,Operating profit Q3 2025,5.8,EUR M,Q3 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q4_2025,Operating profit Q4 2025,3.1,EUR M,Q4 2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q1_2026,Operating profit Q1 2026,17.6,EUR M,Q1 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q2_2026,Operating profit Q2 2026,13.5,EUR M,Q2 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+ebit_q3_2026,Operating profit Q3 2026,20.0,EUR M,Q3 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+oneoff_ebit_q3,One-offs in Q3 2026 operating margin,3.2,points,Q3 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+oneoff_ebit_9m,One-offs in 9M 2026 operating margin,1.0,points,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p12
+guide_sales_low,"2026 sales guidance, low",295,EUR M,FY2026,guidance,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p8
+guide_sales_high,"2026 sales guidance, high",300,EUR M,FY2026,guidance,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p8
+guide_ebit_low,"2026 operating margin guidance, low",17.5,%,FY2026,guidance,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p8
+guide_ebit_high,"2026 operating margin guidance, high",19.5,%,FY2026,guidance,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p8
+implied_q4_ebit_low,"Implied Q4 2026 operating profit, low",0.5,EUR M,Q4 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+implied_q4_ebit_high,"Implied Q4 2026 operating profit, high",7.4,EUR M,Q4 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+goal_sales_2028,Sales goal by 2028,275,EUR M,2028,guidance,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p5; new plan due early 2027
+goal_ebit_2028,Operating margin goal by 2028,13,%,2028,guidance,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,"p5, at least"
+goal_old_2025,Sales goal set in 2023 for 2025,400,EUR M,2025,guidance,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,"p42; missed, 224.5"
+gm_normal,Gross margin at normal demand,48.5,%,n/a,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/553294-q2-2026/,"""even below 49%, 48%""; midpoint is mine"
+industry_growth,Long-run industry growth,7.5,% a year,n/a,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/553294-q2-2026/,midpoint of 7-8%
+breakeven,Break-even sales,180,EUR M,start of 2025,guidance,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,p5; about 190 after currency moves in mid 2025
+dropthrough_down,"Operating profit lost per euro of sales lost, before restructuring",0.56,ratio,2022 to 2023,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,(50.8 - 12.2) / 69.1
+dropthrough_up,Operating profit gained per euro of sales gained,0.61,ratio,9M 2025 to 9M 2026,inference,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,36.5 / 59.4
+cons_sales_2026,Consensus sales,299.7,EUR M,FY2026,consensus,https://stockanalysis.com/quote/etr/BSL/forecast/,3 brokers; secondary
+cons_sales_2027,Consensus sales,326.8,EUR M,FY2027,consensus,https://stockanalysis.com/quote/etr/BSL/forecast/,3 brokers; secondary
+cons_ebit_2026,Consensus operating profit,58.39,EUR M,FY2026,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ebit_2027,Consensus operating profit,55.22,EUR M,FY2027,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ebit_2028,Consensus operating profit,57.8,EUR M,FY2028,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ebitda_2026,Consensus EBITDA,72.92,EUR M,FY2026,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ebitda_2027,Consensus EBITDA,73.47,EUR M,FY2027,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ebitda_2028,Consensus EBITDA,76.67,EUR M,FY2028,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ni_2026,Consensus net profit,41.13,EUR M,FY2026,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ni_2027,Consensus net profit,39.43,EUR M,FY2027,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_ni_2028,Consensus net profit,41.09,EUR M,FY2028,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_eps_2026,Consensus EPS,1.34,EUR,FY2026,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_eps_2027,Consensus EPS,1.28,EUR,FY2027,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_eps_2028,Consensus EPS,1.34,EUR,FY2028,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_dps_2026,Consensus dividend per share,0.34,EUR,FY2026,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_dps_2027,Consensus dividend per share,0.33,EUR,FY2027,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_dps_2028,Consensus dividend per share,0.34,EUR,FY2028,consensus,https://www.finanzen.net/schaetzungen/basler,about 3 brokers; secondary
+cons_target,Average price target,31.67,EUR,2026-12-25,consensus,https://stockanalysis.com/quote/etr/BSL/forecast/,"31, 33, 31; secondary"
+cash,Cash,43.791,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+bank_debt_long,"Bank debt, long term",27.686,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+bank_debt_short,"Bank debt, short term",9.5,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+leases,Lease debt,17.6,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,14.8 + 2.8
+net_cash,"Net cash, company definition",6.6,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,"p2, without leases"
+equity,Equity,172.0,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p2
+inventory,Inventory,37.0,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p13; 92 days
+receivables,Receivables,61.1,EUR M,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p13; 73 days
+fcf_2021,"Free cash flow 2021, company definition",10.0,EUR M,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,before lease and interest payments
+fcf_2022,"Free cash flow 2022, company definition",-31.8,EUR M,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,before lease and interest payments; includes company purchases
+fcf_2023,"Free cash flow 2023, company definition",-9.2,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,before lease and interest payments
+fcf_2024,"Free cash flow 2024, company definition",1.4,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,before lease and interest payments
+fcf_2025,"Free cash flow 2025, company definition",18.5,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,before lease and interest payments
+fcf_9m26,Free cash flow nine months 2026,31.0,EUR M,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,
+fcf_after_leases_2025,Free cash flow 2025 after leases and interest,13.8,EUR M,FY2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,18.5 - 3.2 - 1.6
+kfw,KfW loans,44.2,EUR M,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p38; 0.75% to 2.19%
+covenant_eq,Loan test: equity ratio above,30,%,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p38; was 55.8
+covenant_lev,Loan test: net debt to EBITDA at most,3,x,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p38; was 0.5
+rd_full_2021,Full research and development cost 2021,28.1,EUR M,FY2021,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,
+rd_full_2022,Full research and development cost 2022,33.5,EUR M,FY2022,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,
+rd_full_2023,Full research and development cost 2023,33.0,EUR M,FY2023,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,
+rd_full_2024,Full research and development cost 2024,29.8,EUR M,FY2024,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,restated
+rd_full_2025,Full research and development cost 2025,28.7,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+rd_cap_2025,Development put on the balance sheet,8.2,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+rd_amort_2025,Development written off,8.118,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p96
+rd_total_9m26,Total development costs as printed in Q3 report,25.4,EUR M,9M 2026,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p6; not comparable with yearly full cost
+capex_tangible_2025,Equipment spending,1.54,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+capex_intangible_2025,Intangible spending,8.726,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,
+da_2025,Depreciation and amortisation,17.2,EUR M,FY2025,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,EBITDA 34.9 less 17.7
+personnel_2025,Personnel cost,82.44,EUR M,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p96
+staff_now,"Staff, full-time",837,people,2026-09-30,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q3-2026-EQ-E-00.pdf,p16
+staff_plan,Planned extra staff,50,people,2027,guidance,https://stockanalysis.com/quote/etr/BSL/transcripts/664384-q3-2026/,
+tax_rate_2025,Effective tax rate,28.33,%,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p99
+tax_rate_de,German group tax rate,29.27,%,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p99
+nol_corp,German corporate tax losses,18.55,EUR M,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p100
+nol_trade,German trade tax losses,27.666,EUR M,2025-12-31,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p100
+dps_2025,Dividend per share for 2025,0.11,EUR,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,p16
+payout,Payout policy,30,% of net profit,2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,p16
+top3_customers,"Top three customers, share of sales",17,%,FY2025,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p49
+founder_stake,Norbert Basler Holding,53,%,2026-02,reported,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,p14
+vote_against,Votes cast against clearing the supervisory board,33,%,2026-06-01,reported,https://irpages2.eqs.com/Download/Companies/basler/Quarterly%20Reports/DE0005102008-Q2-2026-EQ-E-00.pdf,p16
+mkt_interact_2022,"World machine vision market 2022, Interact Analysis",6.0,USD bn,2022,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,secondary
+mkt_interact_2023,"World machine vision market 2023, Interact Analysis",5.8,USD bn,2023,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,secondary
+mkt_interact_2024,"World machine vision market 2024, Interact Analysis",5.6,USD bn,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,secondary
+mkt_interact_2025,"World machine vision market 2025, Interact Analysis",5.9,USD bn,2025,reported,https://www.wileyindustrynews.com/en/news/global-machine-vision-market-set-to-grow-to-8-3-billion-dollars-by-2030,secondary
+mkt_interact_2030,"World machine vision market 2030, Interact Analysis",8.3,USD bn,2030,consensus,https://www.wileyindustrynews.com/en/news/global-machine-vision-market-set-to-grow-to-8-3-billion-dollars-by-2030,secondary; forecast
+share24_keyence,"World share 2024, keyence",14.2,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+share24_cognex,"World share 2024, cognex",11.4,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+share24_tkh,"World share 2024, tkh",6.8,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+share24_teledyne,"World share 2024, teledyne",6.5,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+share24_hikrobot,"World share 2024, hikrobot",6.2,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+share24_basler,"World share 2024, basler",3.4,%,2024,reported,https://www.vision-systems.com/cameras-accessories/article/55290772/when-will-growth-return-to-the-machine-vision-market,Interact Analysis; secondary
+mkt_yole_cam_2023,"Factory and warehouse cameras, Yole",5.0,USD bn,2023,reported,https://www.edge-ai-vision.com/wp-content/uploads/2024/08/BR08_Clouet_Yole_2024.pdf,secondary; approx.
+units_yole_2023,"Factory and warehouse cameras, Yole",7,million units,2023,reported,https://www.edge-ai-vision.com/wp-content/uploads/2024/08/BR08_Clouet_Yole_2024.pdf,secondary; approx.
+hik_asp_2020,Hikrobot average price per vision product 2020,1452.16,RMB,2020,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,printed p. 1-1-207
+hik_asp_2021,Hikrobot average price per vision product 2021,1441.33,RMB,2021,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,printed p. 1-1-207
+hik_asp_2022,Hikrobot average price per vision product 2022,1489.7,RMB,2022,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,printed p. 1-1-207
+hik_asp_h1_2023,Hikrobot average price per vision product H1_2023,1458.8,RMB,H1 2023,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,printed p. 1-1-207
+hik_gm_2020,Hikrobot vision gross margin 2020,41.45,%,FY2020,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,
+hik_gm_2022,Hikrobot vision gross margin 2022,48.46,%,FY2022,reported,https://pdf.dfcfw.com/pdf/H2_AN202309281600192025_1.pdf,
+evs_bsl,"EV / sales, bsl",2.59,x,2026-12-25,reported,https://stockanalysis.com/quote/etr/BSL/statistics/,secondary
+evebit_bsl,"EV / operating profit, bsl",13.47,x,2026-12-25,reported,https://stockanalysis.com/quote/etr/BSL/statistics/,secondary
+evs_cgnx,"EV / sales, cgnx",6.74,x,2026-12-25,reported,https://stockanalysis.com/stocks/cgnx/statistics/,secondary
+evebit_cgnx,"EV / operating profit, cgnx",26.96,x,2026-12-25,reported,https://stockanalysis.com/stocks/cgnx/statistics/,secondary
+evs_keyence,"EV / sales, keyence",12.7,x,2026-12-25,reported,https://stockanalysis.com/quote/tyo/6861/statistics/,secondary
+evebit_keyence,"EV / operating profit, keyence",23.38,x,2026-12-25,reported,https://stockanalysis.com/quote/tyo/6861/statistics/,secondary
+evs_tdy,"EV / sales, tdy",4.94,x,2026-12-25,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary
+evebit_tdy,"EV / operating profit, tdy",24.48,x,2026-12-25,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary
+evs_zbra,"EV / sales, zbra",2.92,x,2026-12-25,reported,https://stockanalysis.com/stocks/zbra/statistics/,secondary
+evebit_zbra,"EV / operating profit, zbra",17.68,x,2026-12-25,reported,https://stockanalysis.com/stocks/zbra/statistics/,secondary
+evs_tkh,"EV / sales, tkh",1.35,x,2026-12-25,reported,https://stockanalysis.com/quote/ams/TWEKA/statistics/,secondary
+evebit_tkh,"EV / operating profit, tkh",17.35,x,2026-12-25,reported,https://stockanalysis.com/quote/ams/TWEKA/statistics/,secondary
+evs_opt,"EV / sales, opt",9.36,x,2026-12-25,reported,https://stockanalysis.com/quote/sha/688686/statistics/,secondary
+evebit_opt,"EV / operating profit, opt",65.84,x,2026-12-25,reported,https://stockanalysis.com/quote/sha/688686/statistics/,secondary
+own_evs_2017,Basler EV / sales at year end 2017,4.0,x,2017-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2017-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2018,Basler EV / sales at year end 2018,2.6,x,2018-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2018-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2019,Basler EV / sales at year end 2019,3.3,x,2019-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2019-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2020,Basler EV / sales at year end 2020,4.1,x,2020-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2020-EQ-E-01.pdf,"report market value and net debt, without leases"
+own_evs_2021,Basler EV / sales at year end 2021,7.3,x,2021-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2021-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2022,Basler EV / sales at year end 2022,3.3,x,2022-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2022-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2023,Basler EV / sales at year end 2023,1.9,x,2023-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2023-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2024,Basler EV / sales at year end 2024,1.2,x,2024-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2024-EQ-E-00.pdf,"report market value and net debt, without leases"
+own_evs_2025,Basler EV / sales at year end 2025,2.2,x,2025-12-31,inference,https://irpages2.eqs.com/Download/Companies/basler/Annual%20Reports/DE0005102008-JA-2025-EQ-E-00.pdf,"report market value and net debt, without leases"
+deal_evs_isra,"Deal value / sales, isra",7.1,x,2020-02,inference,https://www.atlascopcogroup.com/en/media/press-releases/2020/20200210-isra,"1,094 / 154"
+deal_evs_perceptron,"Deal value / sales, perceptron",1.0,x,2020-09,inference,https://www.atlascopcogroup.com/en/media/press-releases/2020/20200928-peceptron,62.7 / 62.3
+deal_evs_matrox,"Deal value / sales, matrox",8.8,x,2022-03,inference,https://www.abiresearch.com/market-research/product/7780532-zebra-advances-machine-vision-posture-with/,875 / ~100; secondary
+deal_evs_moritex,"Deal value / sales, moritex",4.8,x,2023-08,inference,https://finance.yahoo.com/news/1-cognex-buy-japan-optics-074225336.html,~275 / 50-67; midpoint; secondary
+deal_evs_stemmer,"Deal value / sales, stemmer",2.1,x,2024-07,inference,https://www.vision-systems.com/cameras-accessories/article/55128371/us-private-equity-firm-initiates-buyout-of-stemmer-imaging,equity 312 / 146.3; secondary
+deal_evs_realsense,"Deal value / sales, realsense",5.9,x,2026-09,inference,https://www.prnewswire.com/news-releases/cognex-to-acquire-realsense-expanding-machine-vision-leadership-into-high-growth-robotic-perception-market-302885738.html,500 / 85 midpoint of 2026 sales
