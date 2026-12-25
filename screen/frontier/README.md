@@ -1,4 +1,4 @@
-# Frontier search: what seven studies found
+# Frontier search: what eight studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -162,3 +162,16 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Fiberpro | Research done, model being built |
 | Hyliion | Done: Avoid at $2.06 after a review, start buying at $0.32 to $0.42. No commercial sale yet |
 | IperionX | Done: Avoid at $12.33 after a review, start buying at $2.20 to $2.93. Almost no paying customers yet |
+
+## Eighth search: companies backed with real money by a buyer or partner
+
+[Full page](backed.md). I looked for proof from outside: stakes by big companies or governments, binding orders, large partner payments, and suppliers to several frontier leaders. **Nothing is both a good frontier company and fairly priced.** One name got a page. The angle failed its own test: of 134 such stakes first reported from 2020 to 2023, the middle one has lost 77%, and only 23% beat an index fund.
+
+| Name | What it does | Price, December 2026 | Result | State |
+|---|---|---|---|---|
+| [Keros](../ideas/KROS.md) (KROS) | Blood drug licensed to Takeda | $11.19 | Needs 26% odds, I give 25% | Being researched |
+| Prothena (PRTA) | Antibodies for Parkinson's | $7.49 | Needs 31% odds, I give 15% | Being researched. Near miss, proof in 2029 |
+| Immunocore (IMCR) | Immune drugs for cancer | $29.08 | About 11% a year | Being researched. Skin cancer trial reports in the second quarter of 2027 |
+| Seeing Machines (SEE, London) | Cameras that watch drivers | 3.13p | About 11% a year | Dropped: short of cash |
+
+**Lesson.** A famous backer is not a reason to buy. The useful sign is cash already paid and trials paid for by someone else, at a share price near the cash.

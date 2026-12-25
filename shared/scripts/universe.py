@@ -65,6 +65,9 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'LYNX':('Lyntris', 2132582, 's/LYNX', 'USD', 'ITA'),
  'BIOA':('BioAge Labs', 1709941, 's/BIOA', 'USD', 'XBI'),
  'WVE': ('Wave Life Sciences', 1631574, 's/WVE', 'USD', 'XBI'),
+ 'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
+ 'IMCR': ('Immunocore', 1671927, 's/IMCR', 'USD', 'XBI'),
+ 'PRTA': ('Prothena', 1559053, 's/PRTA', 'USD', 'XBI'),
  'KYTX':('Kyverna Therapeutics', 1994702, 's/KYTX', 'USD', 'XBI'),
  'PRCT':('PROCEPT BioRobotics', 1588978, 's/PRCT', 'USD', 'XBI'),
  # sixth search: larger companies that fell
