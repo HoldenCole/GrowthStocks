@@ -68,7 +68,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
 | Dimerix (DXB, ASX) | Kidney drug in a final-stage trial | US$75M value | 33% | 12% | Researched, then left off: one trial of a pill first sold for hepatitis in 1994, not a frontier company |
-| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Model reviewed, being corrected. Two trial results due in the first half of 2027 |
+| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Model and review done: Avoid at A$2.10. Two good trials in the first half of 2027 would lift my range to A$1.17 to A$1.56, still below the price |
 | EBR Systems (EBR, ASX) | Wireless heart pacer | A$0.205 | 50% | 7% | Passed over: it warns it may not be able to keep going |
 | PolyNovo (PNV, ASX) | Skin repair | see page | 88% | 12% | Passed over: price needs too much |
 
