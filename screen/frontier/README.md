@@ -90,7 +90,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model reviewed, being corrected |
 | [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Being modelled. Two final trials report in 2027 |
 | [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model done, in review. Final trial due in the first quarter of 2027 |
-| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model done, in review |
+| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model and review done: Watch at $98.80, 16% above my range of $62 to $83. The first 2027 sales guide in late February decides |
 | [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
 
 No listed company makes only brain links.

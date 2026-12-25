@@ -1,0 +1,836 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 69.3,
+   "start": [
+    62.3,
+    83.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "lv50",
+   "label": "Liver share stops at 50% in base",
+   "cases": [
+    5.4,
+    56.9,
+    176.0
+   ],
+   "weighted": 63.8,
+   "start": [
+    57.3,
+    76.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "lv65",
+   "label": "Liver share reaches 65%, the middle of the company's range, by 2033 in base",
+   "cases": [
+    5.4,
+    79.7,
+    176.0
+   ],
+   "weighted": 71.6,
+   "start": [
+    64.0,
+    85.3
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "don_dn",
+   "label": "Donors fall 3% a year until 2031 in base",
+   "cases": [
+    5.4,
+    53.4,
+    176.0
+   ],
+   "weighted": 62.7,
+   "start": [
+    56.3,
+    75.0
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "don_up",
+   "label": "Donors grow 3% a year from 2028 in base, as before 2025",
+   "cases": [
+    5.4,
+    86.4,
+    176.0
+   ],
+   "weighted": 73.9,
+   "start": [
+    66.0,
+    88.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "px_dn",
+   "label": "Product price 10% lower from 2028 in every case",
+   "cases": [
+    3.3,
+    62.7,
+    158.8
+   ],
+   "weighted": 60.8,
+   "start": [
+    54.2,
+    72.3
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "px_up",
+   "label": "Product price up 2% a year from 2027 in base",
+   "cases": [
+    5.4,
+    85.3,
+    176.0
+   ],
+   "weighted": 73.5,
+   "start": [
+    65.7,
+    87.6
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "fl_dn",
+   "label": "Flights bring in 20% less per case from 2027 in every case",
+   "cases": [
+    4.4,
+    69.4,
+    169.4
+   ],
+   "weighted": 66.1,
+   "start": [
+    59.5,
+    79.3
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "fl_c",
+   "label": "Flights cost 5 points more of their sales in every case",
+   "cases": [
+    4.5,
+    70.4,
+    172.0
+   ],
+   "weighted": 67.1,
+   "start": [
+    60.4,
+    80.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "sg_up",
+   "label": "Selling and administration 10% higher from 2027",
+   "cases": [
+    3.6,
+    66.9,
+    167.1
+   ],
+   "weighted": 64.3,
+   "start": [
+    57.7,
+    77.0
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m30",
+   "label": "Selling and administration cut so that base reaches a 30% margin in 2031",
+   "cases": [
+    5.4,
+    98.8,
+    176.0
+   ],
+   "weighted": 78.1,
+   "start": [
+    69.8,
+    93.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "ht0",
+   "label": "Heart trial brings nothing",
+   "cases": [
+    5.2,
+    70.0,
+    165.1
+   ],
+   "weighted": 65.6,
+   "start": [
+    59.0,
+    78.7
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "ht1",
+   "label": "Heart trial is sure to win",
+   "cases": [
+    5.8,
+    75.4,
+    179.2
+   ],
+   "weighted": 71.1,
+   "start": [
+    63.9,
+    85.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "lg0",
+   "label": "Lung trial brings nothing",
+   "cases": [
+    5.3,
+    71.1,
+    167.5
+   ],
+   "weighted": 66.6,
+   "start": [
+    59.9,
+    80.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "lg1",
+   "label": "Lung trial is sure to win",
+   "cases": [
+    5.7,
+    75.2,
+    179.9
+   ],
+   "weighted": 71.2,
+   "start": [
+    63.9,
+    85.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "kd0",
+   "label": "No kidney approval",
+   "cases": [
+    5.3,
+    69.9,
+    160.1
+   ],
+   "weighted": 64.4,
+   "start": [
+    57.8,
+    77.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "kd1",
+   "label": "Kidney is sure to be approved",
+   "cases": [
+    5.8,
+    76.0,
+    182.0
+   ],
+   "weighted": 72.0,
+   "start": [
+    63.8,
+    85.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "win3",
+   "label": "All three are sure to win",
+   "cases": [
+    6.5,
+    79.6,
+    189.2
+   ],
+   "weighted": 75.2,
+   "start": [
+    65.6,
+    87.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "htlate",
+   "label": "Heart and lung approvals two years later",
+   "cases": [
+    5.2,
+    69.8,
+    164.9
+   ],
+   "weighted": 65.5,
+   "start": [
+    58.7,
+    78.2
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "eu0",
+   "label": "Europe stays at 2026 volume in every case",
+   "cases": [
+    4.8,
+    62.3,
+    144.9
+   ],
+   "weighted": 58.0,
+   "start": [
+    52.0,
+    69.4
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "eu2",
+   "label": "Twice as many cases in Europe from 2028 in base",
+   "cases": [
+    5.4,
+    85.6,
+    176.0
+   ],
+   "weighted": 73.6,
+   "start": [
+    65.8,
+    87.7
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "cash",
+   "label": "Notes repaid in cash in every case",
+   "cases": [
+    5.4,
+    73.0,
+    182.3
+   ],
+   "weighted": 70.8,
+   "start": [
+    63.5,
+    85.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "fit",
+   "label": "Fitting out the building costs 50 more",
+   "cases": [
+    4.2,
+    72.0,
+    175.1
+   ],
+   "weighted": 68.3,
+   "start": [
+    61.4,
+    82.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "suit",
+   "label": "Lawsuit costs 100 more in 2028",
+   "cases": [
+    3.6,
+    71.4,
+    174.6
+   ],
+   "weighted": 67.7,
+   "start": [
+    60.8,
+    81.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    5.9,
+    79.6,
+    193.4
+   ],
+   "weighted": 76.0,
+   "start": [
+    62.9,
+    83.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    4.9,
+    67.5,
+    161.7
+   ],
+   "weighted": 63.8,
+   "start": [
+    57.2,
+    77.0
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "r12",
+   "label": "Discount rate 12%",
+   "cases": [
+    4.5,
+    62.9,
+    149.6
+   ],
+   "weighted": 59.2,
+   "start": [
+    52.9,
+    71.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_lo",
+   "label": "Exit multiples 25% lower, both years",
+   "cases": [
+    3.8,
+    61.6,
+    151.2
+   ],
+   "weighted": 58.8,
+   "start": [
+    48.4,
+    64.5
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_hi",
+   "label": "Exit multiples 25% higher, both years",
+   "cases": [
+    6.9,
+    82.7,
+    200.8
+   ],
+   "weighted": 79.2,
+   "start": [
+    70.9,
+    96.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "peer",
+   "label": "Exit at peer multiples in full, no weight on own cash flows",
+   "cases": [
+    9.1,
+    84.1,
+    198.1
+   ],
+   "weighted": 79.9,
+   "start": [
+    71.5,
+    96.9
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no sale price in 2031, no buyer",
+   "cases": [
+    1.6,
+    58.1,
+    150.5
+   ],
+   "weighted": 56.5,
+   "start": [
+    42.4,
+    56.5
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "nosale",
+   "label": "No buyer",
+   "cases": [
+    4.6,
+    68.0,
+    165.6
+   ],
+   "weighted": 64.8,
+   "start": [
+    56.7,
+    81.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "sale33",
+   "label": "A sale at the pace of the industry record, 33%",
+   "cases": [
+    6.3,
+    79.1,
+    188.7
+   ],
+   "weighted": 74.8,
+   "start": [
+    62.9,
+    83.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "sale10",
+   "label": "A sale in 10% of futures, as in the first draft",
+   "cases": [
+    5.1,
+    71.3,
+    172.5
+   ],
+   "weighted": 67.8,
+   "start": [
+    60.5,
+    82.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "conv",
+   "label": "Notes turn into shares in base too, at 94",
+   "cases": [
+    5.4,
+    72.0,
+    176.0
+   ],
+   "weighted": 69.0,
+   "start": [
+    61.6,
+    82.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "bund",
+   "label": "Centres stop buying the bundle: 30% of flight and surgeon sales per case go from 2028, in every case",
+   "cases": [
+    4.0,
+    60.4,
+    153.3
+   ],
+   "weighted": 59.0,
+   "start": [
+    53.0,
+    70.7
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "svc10",
+   "label": "Flights and surgeons bring in 10% less per case from 2028 in every case",
+   "cases": [
+    4.4,
+    68.8,
+    168.5
+   ],
+   "weighted": 65.7,
+   "start": [
+    59.1,
+    78.8
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_rev",
+   "label": "Case odds 32/40/28: the reviewer's",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 80.2,
+   "start": [
+    72.1,
+    96.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o_old",
+   "label": "Case odds 35/40/25: my first draft",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 75.1,
+   "start": [
+    67.5,
+    90.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o_raw",
+   "label": "Case odds 29/41/30: the first draft's rule without its guess",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 84.3,
+   "start": [
+    75.7,
+    100.9
+   ],
+   "cap": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "o_gm",
+   "label": "Case odds 40/30/30: my rule on companies with a gross margin of 40% or more",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 76.9,
+   "start": [
+    69.1,
+    92.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o_a",
+   "label": "Case odds 26/34/40: sales growth alone, profit ignored",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 96.6,
+   "start": [
+    86.7,
+    115.6
+   ],
+   "cap": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "gd_hi",
+   "label": "First 2027 guide with a middle of at least 924 (20% growth): case odds move to 26/38/36",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 92.1,
+   "start": [
+    82.7,
+    110.2
+   ],
+   "cap": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "gd_lo",
+   "label": "First 2027 guide below that: case odds move to 69/28/3",
+   "cases": [
+    5.5,
+    73.0,
+    176.0
+   ],
+   "weighted": 29.9,
+   "start": [
+    26.7,
+    36.1
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "bear2",
+   "label": "Bear is milder: liver share holds at 46%, prices hold and the bundle stays",
+   "cases": [
+    13.1,
+    73.0,
+    176.0
+   ],
+   "weighted": 72.5,
+   "start": [
+    64.9,
+    86.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "s_rev",
+   "label": "Stricter test at case odds 32/40/28",
+   "cases": [
+    22.2,
+    74.1,
+    113.3
+   ],
+   "weighted": 68.5,
+   "start": [
+    61.6,
+    82.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "s_old",
+   "label": "Stricter test at case odds 35/40/25",
+   "cases": [
+    20.8,
+    71.5,
+    110.3
+   ],
+   "weighted": 63.5,
+   "start": [
+    57.1,
+    76.2
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "s_raw",
+   "label": "Stricter test at case odds 29/41/30",
+   "cases": [
+    23.4,
+    76.2,
+    115.8
+   ],
+   "weighted": 72.8,
+   "start": [
+    65.5,
+    87.3
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "s_gm",
+   "label": "Stricter test at case odds 40/30/30",
+   "cases": [
+    21.5,
+    72.2,
+    111.1
+   ],
+   "weighted": 63.6,
+   "start": [
+    57.2,
+    76.3
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "snow",
+   "label": "Stricter test: each group at its own odds. Case columns are by trial case",
+   "cases": [
+    53.5,
+    56.9,
+    63.5
+   ],
+   "weighted": 57.0,
+   "start": [
+    51.3,
+    68.5
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "hwin",
+   "label": "Stricter test, heart trial wins and is approved",
+   "cases": [
+    54.7,
+    58.9,
+    65.4
+   ],
+   "weighted": 60.5,
+   "start": [
+    54.4,
+    72.6
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "hlose",
+   "label": "Stricter test, heart trial or approval fails",
+   "cases": [
+    53.0,
+    54.5,
+    57.4
+   ],
+   "weighted": 53.9,
+   "start": [
+    48.4,
+    64.9
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  }
+ ]
+}
