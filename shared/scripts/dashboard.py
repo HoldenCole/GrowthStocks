@@ -107,6 +107,7 @@ def signal(d,p):
 def broken(d,theme,was_off):
     L=RULES['limits']; o=[]; cap=d['px']*d['shares']*d['fx']; lim=L['max_cap_usd_m'] if was_off else L['remove_cap_usd_m']
     if not theme: o.append('It fits none of the frontier themes')
+    if d['about']['country'] in ('United States', 'USA'): d['about']['country'] = 'US'
     if d['about']['country'] not in RULES['countries']['allowed']: o.append(f"Based in {d['about']['country']}, outside the countries you chose")
     if not d['fr'] and not d['inBull']: o.append('No big idea: it is a mature company')
     if cap>lim: o.append(f'Too large at ${cap/1000:.0f}B, over the ${lim/1000:.0f}B limit')

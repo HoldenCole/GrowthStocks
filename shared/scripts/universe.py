@@ -54,6 +54,11 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'FDMT': ('4D Molecular Therapeutics', 1650648, 's/FDMT', 'USD', 'XBI'),
  'RNAC': ('Cartesian Therapeutics', 1453687, 's/RNAC', 'USD', 'XBI'),
  'TMDX': ('TransMedics', 1756262, 's/TMDX', 'USD', 'XBI'),
+ # seventh wave: fourth search, growing companies that already sell
+ 'KURN': ('Kuros Biosciences', None, 'a/SWX-KURN', 'CHF', 'XBI'),
+ 'SEYE': ('Smart Eye', None, 'a/STO-SEYE', 'SEK', 'SPY'),
+ 'BSL':  ('Basler', None, 'a/ETR-BSL', 'EUR', 'SPY'),
+ '098460':('Koh Young Technology', None, 'a/KOSDAQ-098460', 'KRW', 'SPY'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
