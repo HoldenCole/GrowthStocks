@@ -1,0 +1,338 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price close,9.48,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary; half-day session
+2,Share price close prior day,9.39,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+3,52-week high intraday,16.93,USD,2026-08-19,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+4,52-week low intraday,6.96,USD,2026-01-05,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+5,Close at end of 2023,20.26,USD,2023-12-29,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+6,Close at end of 2024,5.57,USD,2024-12-31,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+7,Close at end of 2025,7.5,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary
+8,Average daily volume 20 sessions,1.128,m shares,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary; my average of the daily file
+9,Beta 5 year,2.86,x,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary
+10,Short interest,12.68,m shares,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary; settlement date not shown
+11,Short interest prior month,11.24,m shares,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary
+12,Short interest as share of float,28.86,%,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary
+13,Short interest as share of shares outstanding,22.49,%,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary
+14,Days to cover,11.73,days,2026-12-24,reported,https://stockanalysis.com/stocks/fdmt/statistics/,secondary
+15,Common shares outstanding,56.379402,m shares,2026-11-09,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,cover page
+16,Common shares outstanding,56.374519,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+17,Common shares outstanding,57.607874,m shares,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,later fell because 6.6m were exchanged for pre-funded warrants
+18,Pre-funded warrants outstanding,16.004945,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R23.htm,strike 0.0001; no expiry; 9.99% holding cap
+19,Pre-funded warrants held by BVF group,7.544945,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000092189526003177/xslSCHEDULE_13G_X02/primary_doc.xml,only 2.932571m can be exercised under the cap
+20,Pre-funded warrants held by RA Capital,8.46,m shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000134682426000143/xslSCHEDULE_13G_X02/primary_doc.xml,
+21,Options outstanding,11.589618,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+22,Options average strike,13.36,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,
+23,Options exercisable,6.411199,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+24,Options outstanding,9.412808,m shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R23.htm,average strike 14.53
+25,Options intrinsic value at 7.50 a share,4.56,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R23.htm,shows most were out of the money
+26,RSUs unvested,1.799682,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+27,Options granted after quarter end,0.4374,m shares,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,average strike 12.15
+28,RSUs granted after quarter end,0.24655,m shares,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,
+29,Service-provider warrants,0.03,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,strike 18.00; expire 2027
+30,Equity plan shares left to grant,2.519067,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,2020 plan plus inducement plan
+31,ESPP shares reserved,0.390372,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,
+32,Common shares authorised,300,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,
+33,Weighted shares incl. pre-funded warrants,72.251127,m shares,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R24.htm,
+34,Weighted shares incl. pre-funded warrants,42.256629,m shares,3Q23,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+35,Market value of common shares only,534.5,USDm,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,56.379m x 9.48
+36,Market value incl. pre-funded warrants,686.2,USDm,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,72.384m x 9.48
+37,Market value incl. pre-funded warrants and RSUs,705.6,USDm,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,74.431m x 9.48; options left out
+38,Enterprise value incl. pre-funded warrants,331.2,USDm,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,686.2 less 375.0 cash and securities plus 20.0 loan
+39,All shares counted at face incl. every option,86.5,m shares,2026-12-18,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,overstates dilution: average option strike 13.36 is above the price
+40,Shelf registration filed: total,300,USDm,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,207.5 carried over plus 92.5 new
+41,New at-the-market programme size,300,USDm,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,Leerink; commission up to 3%
+42,Illustrative shares if programme sold in full at 10.00,30,m shares,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526503294/d141148ds3.htm,"company example, not a plan"
+43,Earlier at-the-market programme size,250,USDm,2024-06-07,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,
+44,At-the-market shares sold 1Q26,1.012145,m shares,1Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R6.htm,net 9.712m; 9.60 a share net
+45,At-the-market shares sold 2Q26,2.506327,m shares,2Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R6.htm,net 21.905m; 8.74 a share net
+46,At-the-market shares sold 3Q26,0,m shares,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R6.htm,none sold while the price was above 14
+47,At-the-market net proceeds,31.6,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,3.518472m shares
+48,At-the-market shares sold 2025,1.175,m shares,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,net 9.6m; about 8.17 a share
+49,Offering Nov 2025 price,10.51,USD,2025-11-07,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525272286/d89818d8k.htm,8.385809m shares plus 1.128949m pre-funded warrants
+50,Offering Nov 2025 net proceeds,93.3,USDm,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525272286/d89818d8k.htm,
+51,Offering Feb 2024 price,29.5,USD,2024-02-09,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312524030203/d185041d8k.htm,6.586015m shares plus 3.583476m pre-funded warrants
+52,Offering Feb 2024 net proceeds,281.4,USDm,2024-02,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312524030203/d185041d8k.htm,
+53,CF Foundation share purchase,7.5,USDm,2025-10,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R20.htm,"776,398 shares; 9.66 each; 3.6m more possible"
+54,Cash and cash equivalents,39.104,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+55,Marketable securities current,267.885,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+56,Marketable securities long-term,68.044,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+57,Cash and securities total,375.033,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+58,Cash and securities total,299.186,USDm,2023-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+59,Cash and securities total,505.46,USDm,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+60,Cash and securities total,458.441,USDm,2025-03-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+61,Cash and securities total,417.031,USDm,2025-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+62,Cash and securities total,372.228,USDm,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+63,Cash and securities total,514.034,USDm,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+64,Cash and securities total,457.631,USDm,2026-03-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+65,Cash and securities total,430.629,USDm,2026-06-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,sum of three balance sheet lines
+66,Operating cash flow,-47.758,USDm,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+67,Operating cash flow,-43.377,USDm,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,derived from year-to-date figures
+68,Operating cash flow,-46.498,USDm,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,derived from year-to-date figures
+69,Operating cash flow,28.551,USDm,4Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,4Q25 includes 85.0 from Otsuka
+70,Operating cash flow,-68.125,USDm,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+71,Operating cash flow,-69.999,USDm,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,derived from year-to-date figures
+72,Operating cash flow,-56.711,USDm,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,derived from year-to-date figures
+73,Operating cash flow,-194.835,USDm,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+74,R&D expense,64.98,USDm,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+75,G&A expense,11.687,USDm,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+76,R&D expense,68.282,USDm,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+77,G&A expense,12.524,USDm,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+78,R&D expense,69.776,USDm,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+79,G&A expense,15.587,USDm,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+80,Net loss,-78.056,USDm,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+81,Net loss per share,-1.08,USD,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+82,Net loss,-219.751,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+83,Net loss,-140.109,USDm,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+84,Net loss,-160.868,USDm,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+85,Revenue,85.209,USDm,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,85.0 is the Otsuka upfront
+86,Revenue,10.974,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+87,Revenue from Otsuka cost share,10.704,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,
+88,Revenue from CF Foundation,0.27,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,
+89,Direct R&D on 4D-150,129.419,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R29.htm,
+90,Direct R&D on 4D-150,56.927,USDm,9M25,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R29.htm,
+91,Direct R&D on 4D-150,43.139,USDm,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R29.htm,
+92,R&D staff cost not allocated,47.413,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R29.htm,
+93,All other R&D,26.206,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R29.htm,
+94,Stock pay total,18.594,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+95,Stock pay in R&D,6.734,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+96,Stock pay in G&A,11.86,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R21.htm,
+97,Stock pay,22.016,USDm,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R23.htm,
+98,Depreciation and amortisation,3.764,USDm,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+99,Capital spending,0.104,USDm,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+100,Capital spending,0.536,USDm,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001650648.json,
+101,Accrued clinical costs,16.395,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R14.htm,
+102,Total liabilities,90.806,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+103,Shareholders equity,337.943,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+104,Accumulated deficit,936.056,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,
+105,Lease liabilities,18.734,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R17.htm,ends 2029 to 2030
+106,Firm purchase commitments,4.3,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R17.htm,
+107,Federal tax losses,307.6,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R21.htm,298.1 never expires
+108,State tax losses,142.3,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R21.htm,
+109,Federal R&D credits usable,9.9,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R21.htm,
+110,Federal R&D credits lost to ownership change,21.1,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R21.htm,
+111,Valuation allowance,158.6,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/R21.htm,
+112,Employees,196,people,2026-03-06,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,144 in R&D
+113,Hercules loan drawn,20,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,
+114,Hercules facility total,200,USDm,2026-06-24,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,30 more open to 2027-06-15; 100 tied to milestones; 50 at lender discretion
+115,Hercules loan rate now,9.0,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,
+116,Hercules effective rate,10.9,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,
+117,Hercules floor rate later draws,9.25,%,2026-06-24,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,greater of prime+2.5% or 9.25%
+118,Hercules end charge low,3.7,%,2026-06-24,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,
+119,Hercules end charge high,6.5,%,2026-06-24,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,
+120,Hercules carrying value,19.679,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R18.htm,matures 2031-06-01
+121,Otsuka upfront received,85.0,USDm,4Q25,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,
+122,Otsuka milestones possible,335.5,USDm,2025-10-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525259302/d41653d8k.htm,regulatory and commercial; split not given
+123,Otsuka cost share expected at least,50,USDm,3 years from 2025-10-31,guidance,https://www.sec.gov/Archives/edgar/data/1650648/000119312525259302/d41653d8k.htm,
+124,Otsuka cost share still to be booked,29.3,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,2026 to 2032
+125,Otsuka receivable,4.0,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,
+126,Asia-Pacific share of global value assumed,10,%,2026,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/739654-morgan-stanley-24th-annual-global-healthcare-conference/,"management range: ""around 10%, maybe 15%"""
+127,UC licence milestones maximum,3.1,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R16.htm,low single-digit royalties; mid-teens to mid-twenties % of sublicence income
+128,CF Foundation payback multiple of award,6,x,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,plus up to 3x on sales
+129,CF Foundation award earned,1.8,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R15.htm,
+130,CF Foundation change of control payment maximum,18.9,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R25.htm,
+131,Aevitas milestones maximum 4D-175,144.1,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R16.htm,
+132,UPenn milestones maximum 4D-175,41.6,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R16.htm,
+133,CIRM grant,5.9,USDm,2026-04-12,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R26.htm,alpha-1 antitrypsin
+134,Paid to CEO-founded Reignite,1.0,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/R27.htm,research deal; option 1.0 per capsid
+135,Owned patents earliest expiry,2037,year,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,granted patents May 2037 to April 2042
+136,Owned patents latest expiry granted,2042,year,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+137,4FRONT-1 patients randomised,523,people,2026-03,reported,https://stockanalysis.com/news/pr/3004-4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones/,
+138,4FRONT-2 patients randomised,531,people,2026-08,reported,https://stockanalysis.com/news/pr/3004-4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones/,
+139,4FRONT original size per trial,400,people,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525314167/fdmt-20251210.htm,"raised to 480, then more"
+140,4FRONT allowed gap in the US,4.5,letters,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,lower end of 95% range must stay above minus 4.5
+141,4FRONT allowed gap Europe and Japan,4.0,letters,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,annual report says 4; one call says 3.9
+142,4FRONT stated power,90,%,2026-03,guidance,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,about 90% at 4 letters and 480 people; over 90% at 4.5
+143,4FRONT-1 result due,2,quarter of 2027,2026-09-30,guidance,https://stockanalysis.com/news/pr/3004-4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones/,
+144,4FRONT-2 result due second half,2027,year,2026-09-30,guidance,https://stockanalysis.com/news/pr/3004-4dmt-reports-third-quarter-2026-financial-results-operational-highlights-and-expected-upcoming-milestones/,
+145,4FRONT-2 maximum share previously treated,40,%,2026,reported,https://stockanalysis.com/stocks/fdmt/transcripts/796859-citi-annual-global-healthcare-conference-2026/,
+146,4FRONT steroid drops length,20,weeks,2026,reported,https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/prism-data/,
+147,Expected vision gain in control arm low,6,letters,2026-09,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+148,Expected vision gain in control arm high,8,letters,2026-09,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+149,"PRISM Broad, n=30: free of extra injections",77,%,24 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312524179950/d873208d8k.htm,
+150,"PRISM Broad, n=30: free of extra injections",57,%,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+151,"PRISM Broad, n=30: free of extra injections",46,%,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,
+152,"PRISM Recently diagnosed, n=15: free of extra injections",80,%,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+153,"PRISM Recently diagnosed, n=15: free of extra injections",66,%,2 years,reported,https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/prism-data/,
+154,"PRISM Severe, n=24: free of extra injections",63,%,24 weeks,reported,https://stockanalysis.com/stocks/fdmt/transcripts/163708-study-update/,
+155,"PRISM Severe, n=24: free of extra injections",22,%,2 years,reported,https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/prism-data/,
+156,PRISM Broad: cut in injections against schedule on paper,89,%,24 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312524179950/d873208d8k.htm,
+157,PRISM Broad: cut in injections against schedule on paper,83,%,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+158,PRISM Broad: cut in injections against schedule on paper,82,%,18 months,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525267934/d280681d8k.htm,
+159,PRISM Broad: cut in injections against schedule on paper,78,%,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,
+160,PRISM Recently diagnosed: cut in injections against schedule on paper,94,%,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+161,PRISM Recently diagnosed: cut in injections against schedule on paper,92,%,18 months,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312525267934/d280681d8k.htm,
+162,PRISM Recently diagnosed: cut in injections against schedule on paper,87,%,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,
+163,PRISM severe: cut in injections against own prior year,89,%,24 weeks,reported,https://stockanalysis.com/stocks/fdmt/transcripts/163708-study-update/,
+164,PRISM severe: cut in injections against own prior year,79,%,2 years,reported,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+165,PRISM broad mean extra injections,0.97,injections,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,6.0 on paper
+166,PRISM broad mean extra injections,2.7,injections,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,12.0 on paper
+167,PRISM recently diagnosed mean extra injections,0.33,injections,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+168,PRISM recently diagnosed mean extra injections,1.6,injections,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,
+169,PRISM broad extra injections in year two alone,1.73,injections,year 2,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,2.7 minus 0.97
+170,PRISM recently diagnosed extra injections in year two alone,1.27,injections,year 2,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,1.6 minus 0.33: about four times year one
+171,"PRISM broad but not recently diagnosed, n=15: mean extra injections",3.8,injections,2 years,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,(2.7x30 - 1.6x15)/15; cut of 68%
+172,PRISM controlled group: vision gap against aflibercept,-1.8,letters,weeks 20-24,reported,https://stockanalysis.com/stocks/fdmt/transcripts/163708-study-update/,high dose; severe patients; 51 people in three arms; ranges overlap
+173,PRISM controlled group: low-dose vision gap,1.8,letters,weeks 20-24,reported,https://stockanalysis.com/stocks/fdmt/transcripts/163708-study-update/,
+174,PRISM controlled group: vision gap after dropping 8 outliers,3.3,letters,week 24,reported,https://stockanalysis.com/stocks/fdmt/transcripts/163708-study-update/,picked afterwards
+175,PRISM aflibercept control arm size,10,people,2024-02,reported,https://clinicaltrials.gov/study/NCT05197270,
+176,PRISM broad vision change,4.2,letters,24 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312524179950/d873208d8k.htm,
+177,PRISM broad vision change,2.2,letters,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+178,PRISM recently diagnosed vision change,3.1,letters,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+179,PRISM broad retinal thickness change,-11,micron,52 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000095017025016708/fdmt-20250208.htm,
+180,"Mild inflammation, planned dose",2.8,%,2026-05-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,"2 of 71, within 28 weeks"
+181,Finished steroid drops on schedule,99,%,2026,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,70 of 71
+182,Patients treated with 4D-150 to date,400,people,2026-05,reported,https://stockanalysis.com/stocks/fdmt/transcripts/664144-bank-of-america-global-healthcare-conference-2026/,"""over 400""; management speech"
+183,SPECTRA diabetic eye: vision change,9.7,letters,60 weeks,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,n=9 at planned dose; retina swelling -174 micron
+184,SPECTRA diabetic eye: vision change,10.8,letters,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526403424/d147828d8k.htm,
+185,SPECTRA thickness change,-176,micron,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526403424/d147828d8k.htm,
+186,SPECTRA extra injections,5.2,injections,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526403424/d147828d8k.htm,13.0 on paper: cut of 61%
+187,SPECTRA free of extra injections,22,%,2 years,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526403424/d147828d8k.htm,2 of 9
+188,SPECTRA cut under final-trial rules,75,%,2 years,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526403424/d147828d8k.htm,company re-ran the rules afterwards
+189,4SIGHT planned size,514,people,2026-09,reported,https://clinicaltrials.gov/study/NCT07867080,main finish date 2029-01 on registry
+190,Lung trial: people in Phase 1,16,people,2025-12,reported,https://stockanalysis.com/stocks/fdmt/transcripts/532698-study-result/,
+191,Lung trial: chosen dose,250000000000000.0,vector genomes,2025-12,reported,https://stockanalysis.com/stocks/fdmt/transcripts/532698-study-result/,
+192,Lung trial: extra Phase 2 patients planned,6,people,2025-12,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/532698-study-result/,
+193,Lung trial: positive airway cells target low,10,%,2025-12,reported,https://stockanalysis.com/stocks/fdmt/transcripts/532698-study-result/,target band 10 to 25
+194,Vabysmo TENAYA: vision gap against control,0.7,letters,final,reported,https://clinicaltrials.gov/study/NCT03823287,NOT FDMT; n=671
+195,Vabysmo TENAYA: low end of 95% range,-1.1,letters,final,reported,https://clinicaltrials.gov/study/NCT03823287,NOT FDMT; margin -4
+196,Vabysmo LUCERNE: vision gap against control,0.0,letters,final,reported,https://clinicaltrials.gov/study/NCT03823300,NOT FDMT; n=658
+197,Vabysmo LUCERNE: low end of 95% range,-1.7,letters,final,reported,https://clinicaltrials.gov/study/NCT03823300,NOT FDMT; margin -4
+198,Eylea HD PULSAR 12-week: vision gap against control,-0.97,letters,final,reported,https://clinicaltrials.gov/study/NCT04423718,NOT FDMT; n=1011
+199,Eylea HD PULSAR 12-week: low end of 95% range,-2.87,letters,final,reported,https://clinicaltrials.gov/study/NCT04423718,NOT FDMT; margin -4
+200,Eylea HD PULSAR 16-week: vision gap against control,-1.14,letters,final,reported,https://clinicaltrials.gov/study/NCT04423718,NOT FDMT; n=1011
+201,Eylea HD PULSAR 16-week: low end of 95% range,-2.97,letters,final,reported,https://clinicaltrials.gov/study/NCT04423718,NOT FDMT; margin -4
+202,Kodiak DAZZLE: vision gap against control,-6.0,letters,final,reported,https://clinicaltrials.gov/study/NCT04049266,NOT FDMT; n=559
+203,Kodiak DAZZLE: low end of 95% range,-8,letters,final,reported,https://clinicaltrials.gov/study/NCT04049266,NOT FDMT; margin -4
+204,Kodiak GLEAM (diabetic): vision gap against control,-3.8,letters,final,reported,https://clinicaltrials.gov/study/NCT04611152,NOT FDMT; n=460
+205,Kodiak GLEAM (diabetic): low end of 95% range,-5.47,letters,final,reported,https://clinicaltrials.gov/study/NCT04611152,NOT FDMT; margin -4.5
+206,Kodiak GLIMMER (diabetic): vision gap against control,-4.7,letters,final,reported,https://clinicaltrials.gov/study/NCT04603937,NOT FDMT; n=459
+207,Kodiak GLIMMER (diabetic): low end of 95% range,-6.65,letters,final,reported,https://clinicaltrials.gov/study/NCT04603937,NOT FDMT; margin -4.5
+208,Kodiak BEACON (vein block): vision gap against control,-1.4,letters,final,reported,https://clinicaltrials.gov/study/NCT04592419,NOT FDMT; n=568
+209,Kodiak BEACON (vein block): low end of 95% range,-3.11,letters,final,reported,https://clinicaltrials.gov/study/NCT04592419,NOT FDMT; margin -4.5
+210,EyePoint LUGANO: vision gap against control,-3.8,letters,final,reported,https://stockanalysis.com/stocks/eypt/transcripts/735774-study-result/,NOT FDMT; n=432
+211,EyePoint LUGANO: low end of 95% range,-5.7,letters,final,reported,https://stockanalysis.com/stocks/eypt/transcripts/735774-study-result/,NOT FDMT; margin -4.5
+212,Outlook NORSE EIGHT: vision gap against control,-2.257,letters,final,reported,https://www.ophthalmologytimes.com/view/outlook-therapeutics-reveals-preliminary-topline-results-of-norse-eight,NOT FDMT; size not checked
+213,Outlook NORSE EIGHT: low end of 95% range,-4.044,letters,final,reported,https://www.ophthalmologytimes.com/view/outlook-therapeutics-reveals-preliminary-topline-results-of-norse-eight,NOT FDMT; margin -3.5
+214,EyePoint LUCIA: vision gap,-3.7,letters,2026-10-19,reported,https://stockanalysis.com/stocks/eypt/transcripts/775365-study-result/,NOT FDMT; n=475; missed
+215,Kodiak DAYBREAK tarcocimab: vision gap,-0.4,letters,2026-09-28,reported,https://stockanalysis.com/stocks/kod/transcripts/759665-study-result/,NOT FDMT; 7.2 v 7.6; met
+216,Kodiak DAYBREAK tabirafusp: vision gap,-1.3,letters,2026-09-28,reported,https://stockanalysis.com/stocks/kod/transcripts/759665-study-result/,NOT FDMT; 6.3 v 7.6; met
+217,EyePoint LUGANO free of extra injections,54,%,2026-08-17,reported,https://stockanalysis.com/stocks/eypt/transcripts/735774-study-result/,NOT FDMT; failed on vision all the same
+218,EyePoint LUGANO patients losing over 15 letters for other reasons,9,people,2026-08-17,reported,https://stockanalysis.com/stocks/eypt/transcripts/735774-study-result/,NOT FDMT; removing them cut the gap to 2.4
+219,Ocular SOL-1 kept vision week 36 drug,74.1,%,2026-02-17,reported,https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd,NOT FDMT; control 55.8
+220,Ocular SOL-1 rescue-free week 52,68.8,%,2026-02-17,reported,https://www.biospace.com/press-releases/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd,NOT FDMT; control 47.7
+221,Adverum LUNA cut in injections,88,%,52 weeks,reported,https://www.ophthalmologytimes.com/view/adverum-biotechnologies-announces-topline-52-week-results-from-luna-phase-2-trial-and-4-year-optic-results,NOT FDMT; 6E10 dose; 54% injection-free
+222,Adverum INFINITY high dose: low eye pressure serious cases,3,people,2021-2023,reported,https://clinicaltrials.gov/study/NCT04418427,NOT FDMT; of 12; dose 20 times 4D-150 (6E11 v 3E10)
+223,Spread of vision change implied by DAZZLE,13.0,letters SD,final,inference,https://clinicaltrials.gov/study/NCT04049266,0.78 x square root of 277
+224,Spread of vision change implied by LUGANO,10.1,letters SD,final,inference,https://stockanalysis.com/stocks/eypt/transcripts/735774-study-result/,from range half-width 1.9 with 216 per arm
+225,Spread of vision change implied by the company power claim,13.5,letters SD,2026-03,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,90% power; 4 letters; 240 per arm; no true gap
+226,Worst observed gap 4FRONT can show and still pass US,-2.2,letters,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,262 per arm; SD 13.5; -2.8 if SD 10
+227,Worst observed gap 4FRONT can show and still pass Europe and Japan,-1.7,letters,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,262 per arm; SD 13.5; margin 4; -2.3 if SD 10
+228,Chance one 4FRONT trial passes US if true gap is 0,97,%,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,SD 13.5; 92% at the 4-letter margin
+229,Chance one 4FRONT trial passes US if true gap is -1,84,%,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,SD 13.5; 72% at the 4-letter margin
+230,Chance one 4FRONT trial passes US if true gap is -1.8,63,%,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,SD 13.5; 46% at the 4-letter margin
+231,Chance one 4FRONT trial passes US if true gap is -3,25,%,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,SD 13.5; 13% at the 4-letter margin
+232,Chance one 4FRONT trial passes US if true gap is -3.8,9,%,2027,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,SD 13.5; 4% at the 4-letter margin
+233,PRISM recently diagnosed: extra injections per person,0.1,injections,months 0-6,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+234,PRISM recently diagnosed: extra injections per person,0.2,injections,months 6-12,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+235,PRISM recently diagnosed: extra injections per person,0.4,injections,months 12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+236,PRISM recently diagnosed: extra injections per person,0.9,injections,months 18-24,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,1.6 two-year total less first three periods; rounded inputs; small group
+237,PRISM broad: extra injections per person,0.4,injections,months 0-6,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+238,PRISM broad: extra injections per person,0.6,injections,months 6-12,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+239,PRISM broad: extra injections per person,0.6,injections,months 12-18,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526114075/fdmt-20251231.htm,
+240,PRISM broad: extra injections per person,1.1,injections,months 18-24,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526308409/d98747d8k.htm,2.7 two-year total less first three periods; rounded inputs; small group
+241,Regenxbio ATMOSPHERE size,671,people,2026,reported,https://clinicaltrials.gov/study/NCT04704921,NOT FDMT; result not found by 2026-12-25
+242,Regenxbio ASCENT size,735,people,2026,reported,https://clinicaltrials.gov/study/NCT05407636,NOT FDMT; result not found by 2026-12-25
+243,Regenxbio cash,251.0,USDm,2026-09-30,reported,https://stockanalysis.com/news/pr/269827-regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights/,NOT FDMT
+244,Ocular cash,530.6,USDm,2026-09-30,reported,https://stockanalysis.com/news/pr/1495-ocular-therapeutix-reports-third-quarter-2026-financial-results-and-business-highlights/,NOT FDMT
+245,Kodiak cash,88.7,USDm,2026-09-30,reported,https://stockanalysis.com/news/pr/272972-kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results/,NOT FDMT
+246,Eylea family US sales,5968.2,USDm,FY2024,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+247,Eylea family US sales,4384.7,USDm,FY2025,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+248,Eylea family US sales,3048.5,USDm,9M26,reported,https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results,NOT FDMT
+249,Eylea family world sales,9545.0,USDm,FY2024,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+250,Eylea family world sales,7891.0,USDm,FY2025,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+251,Eylea family world sales,5086.4,USDm,9M26,reported,https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results,NOT FDMT
+252,Eylea HD US sales,1201,USDm,FY2024,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+253,Eylea HD US sales,1637,USDm,FY2025,reported,https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results,NOT FDMT
+254,Eylea HD US sales,1763.5,USDm,9M26,reported,https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results,NOT FDMT
+255,Vabysmo world sales,2357,CHFm,FY2023,reported,https://www.roche.com/media/releases/med-cor-2024-02-01,NOT FDMT
+256,Vabysmo US sales,1914,CHFm,FY2023,reported,https://www.roche.com/media/releases/med-cor-2024-02-01,NOT FDMT
+257,Vabysmo world sales,3864,CHFm,FY2024,reported,https://www.roche.com/media/releases/med-cor-2025-01-30,NOT FDMT
+258,Vabysmo US sales,2940,CHFm,FY2024,reported,https://www.roche.com/media/releases/med-cor-2025-01-30,NOT FDMT
+259,Vabysmo world sales,4102,CHFm,FY2025,reported,https://www.roche.com/media/releases/med-cor-2026-01-29,NOT FDMT
+260,Vabysmo US sales,2857,CHFm,FY2025,reported,https://www.roche.com/media/releases/med-cor-2026-01-29,NOT FDMT
+261,Vabysmo world sales,3196,CHFm,9M26,reported,https://www.roche.com/media/releases/med-cor-2026-10-22,NOT FDMT
+262,Vabysmo US sales,2060,CHFm,9M26,reported,https://www.roche.com/media/releases/med-cor-2026-10-22,NOT FDMT
+263,Vabysmo US growth at fixed currency,2,%,9M26,reported,https://www.roche.com/media/releases/med-cor-2026-10-22,NOT FDMT
+264,Pavblu sales,300,USDm,3Q26,reported,https://biospace.com/press-releases/amgen-reports-third-quarter-2026-financial-results,"NOT FDMT; volume +71%, net price -18%"
+265,Share of US eye injections: Avastin,26.4,%,2023,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+266,Share of US eye injections: Avastin,23.3,%,2024,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+267,Share of US eye injections: Avastin,29.8,%,2025,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+268,Share of US eye injections: Eylea 2 mg,45.6,%,2023,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+269,Share of US eye injections: Eylea 2 mg,36.9,%,2024,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+270,Share of US eye injections: Eylea 2 mg,21.9,%,2025,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+271,Share of US eye injections: Eylea HD,0.6,%,2023,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+272,Share of US eye injections: Eylea HD,8.5,%,2024,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+273,Share of US eye injections: Eylea HD,12.7,%,2025,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; Vestrum database; all eye diseases; secondary
+274,Share of US eye injections: Vabysmo,18.4,%,2024,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; secondary
+275,Share of US eye injections: Vabysmo,18.9,%,2025,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; secondary
+276,Share of US eye injections: Pavblu,0.2,%,2024,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; secondary
+277,Share of US eye injections: Pavblu,11.8,%,2025,reported,https://www.managedhealthcareexecutive.com/view/bevacizumab-surpasses-eylea-as-the-most-common-retinal-disease-injection-asrs-2026,NOT FDMT; secondary
+278,Medicare payment per dose Eylea 2 mg,1427.0,USD,1Q27,inference,https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip,NOT FDMT; J0178: 713.495 x 2 units; limit is sales price plus a markup
+279,Medicare payment per dose Eylea HD 8 mg,2295.0,USD,1Q27,inference,https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip,NOT FDMT; J0177: 286.877 x 8 units; limit is sales price plus a markup
+280,Medicare payment per dose Vabysmo 6 mg,1879.0,USD,1Q27,inference,https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip,NOT FDMT; J2777: 31.313 x 60 units; limit is sales price plus a markup
+281,Medicare payment per dose Pavblu 2 mg,1497.0,USD,1Q27,inference,https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip,NOT FDMT; Q5147: 748.602 x 2 units; limit is sales price plus a markup
+282,Medicare payment per dose Lucentis 0.5 mg,78.0,USD,1Q27,inference,https://www.cms.gov/files/zip/january-2027-medicare-part-b-payment-limit-files-12-22-2026-final-file.zip,NOT FDMT; J2778: 15.609 x 5 units; limit is sales price plus a markup
+283,Medicare payment per dose Lucentis 0.5 mg,131.92,USD,4Q26,inference,https://www.cms.gov/files/zip/october-2026-medicare-part-b-payment-limit-files-final.zip,NOT FDMT; 26.384 x 5
+284,Lytenava list price,485,USD,2026,reported,https://stockanalysis.com/news/pr/251706-outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering/,NOT FDMT
+285,Encelto Medicare payment per implant,261579.65,USD,2026,reported,https://medicare.fcso.com/billing/encelto-cell-gene-therapy-drug,NOT FDMT; one-time eye therapy
+286,Largest charge on one Medicare Part B claim,99999.99,USD,2026,reported,https://medicare.fcso.com/billing/encelto-cell-gene-therapy-drug,bigger bills must be split
+287,World market for this drug class,16,USDbn,2026,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/796851-9th-annual-evercore-isi-healthconx-conference/,management figure
+288,US wet AMD patients treated,600000,people,2026,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+289,US wet AMD new patients a year,160000,people,2026,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+290,Average gap between injections,67,days,2026,reported,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,55 in 2021; Vestrum
+291,Patients on Medicare,90,%,2026,reported,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+292,Patients with both eyes affected,40,%,2026,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/688801-goldman-sachs-47th-annual-global-healthcare-conference-2026/,
+293,Share on Avastin low,30,%,2026-12,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/796851-9th-annual-evercore-isi-healthconx-conference/,range 30 to 40
+294,Five-year cost of branded drugs up to,73000,USD,2026-09,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/734492-investor-day-2026/,
+295,Price ceiling signalled for 4D-150,100000,USD,2026-12,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/796860-piper-sandler-38th-annual-healthcare-conference/,"""south of""; no price set"
+296,Cost of goods a dose at most,1000,USD,2026-12,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/796866-barclays-virtual-ophthalmology-day/,management target at scale
+297,Field force low,80,people,2026-06,guidance,https://stockanalysis.com/stocks/fdmt/transcripts/688801-goldman-sachs-47th-annual-global-healthcare-conference-2026/,range 80 to 100; other calls say 100 to 150
+298,Eye drugs Phase 3 to filing,51.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+299,Eye drugs filing to approval,91.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+300,Eye drugs Phase 3 to approval,46.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+301,Gene therapies Phase 3 to filing,50.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=10 only
+302,All drugs Phase 3 to approval,52.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+303,Roche buys Spark,4300,USDm,2019-02-25,reported,https://www.roche.com/media/releases/med-cor-2019-02-25,NOT FDMT; secondary; 122% premium
+304,Biogen buys Nightstar,800,USDm,2019,reported,https://pharmaphorum.com/news/biogens-ambitions-in-gene-therapy-are-hit-by-a-second-failed-phase-3-trial,NOT FDMT; secondary; both late drugs failed in 2021
+305,Novartis buys Gyroscope upfront,800,USDm,2021,reported,https://pharmaphorum.com/news/novartis-drops-geographic-atrophy-gene-therapy,NOT FDMT; secondary; drug dropped September 2023
+306,Astellas buys Iveric,5900,USDm,2023,reported,https://www.labiotech.eu/trends-news/astellas-ophthalmology-iveric-bio-takeover/,NOT FDMT; secondary; 40 a share; 64% above the unaffected price
+307,Merck buys EyeBio upfront,1300,USDm,2024,reported,https://insights.citeline.com/SC150339,NOT FDMT; secondary; up to 3000; year read from article
+308,Biogen buys Apellis,5600,USDm,2026-03-31,reported,https://www.ophthalmologytimes.com/view/biogen-to-acquire-apellis-in-5-6-billion-deal,NOT FDMT; secondary; 41 a share
+309,Lilly buys Verve upfront,1000,USDm,2025-06-17,reported,https://www.biopharminternational.com/view/lilly-to-acquire-verve-therapeutics-in-deal-targeting-one-time-gene-editing-treatments-for-cardiovascular-disease,NOT FDMT; secondary; 10.50 a share
+310,Lilly buys Adverum: cash a share,3.56,USD,2025-10-24,reported,https://finviz.com/news/203584/lilly-to-acquire-adverum-biotechnologies,NOT FDMT; plus up to 8.91 if approved and sales pass 1bn
+311,Consensus revenue 2026,15.11,USDm,2026-12-17,consensus,https://stockanalysis.com/stocks/fdmt/forecast/,S&P via vendor
+312,Consensus revenue 2027,18.73,USDm,2026-12-17,consensus,https://stockanalysis.com/stocks/fdmt/forecast/,
+313,Consensus loss a share 2026,-4.2,USD,2026-12-17,consensus,https://stockanalysis.com/stocks/fdmt/forecast/,11 analysts
+314,Consensus loss a share 2027,-4.33,USD,2026-12-17,consensus,https://stockanalysis.com/stocks/fdmt/forecast/,
+315,Average price target,28.77,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/fdmt/forecast/,14 analysts; low 18; high 37
+316,Consensus revenue 2028,48.34,USDm,2026-12-24,consensus,https://financialmodelingprep.com/ (connector; raw/fmp_estimates.json),secondary; 9 analysts
+317,Consensus revenue 2029,188.68,USDm,2026-12-24,consensus,https://financialmodelingprep.com/ (connector; raw/fmp_estimates.json),secondary; 4 analysts
+318,Consensus revenue 2030,395.39,USDm,2026-12-24,consensus,https://financialmodelingprep.com/ (connector; raw/fmp_estimates.json),secondary; 4 analysts
+319,CEO shares sold in 2026,400000,shares,2026-06-01 to 2026-10-05,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526417068/xslF345X06/ownership.xml,12 lines in raw/fmp_insider_trades.json; the two Forms 4 opened cite a plan adopted 2026-01-09
+320,CEO share sale proceeds 2026,5.01,USDm,2026,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526417068/xslF345X06/ownership.xml,sum of the 12 lines
+321,Cash per share left at end June 2027 at the 2026 pace after the loan,2.21,USD,2027-06-30,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,(375.0 - 3 x 64.9 - 20) / 72.4m shares; before closing costs and new money
+322,CEO direct holding,709153,shares,2026-10-05,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526417068/xslF345X06/ownership.xml,"600,000 more in family trusts per April proxy"
+323,Chief legal officer shares sold in 2026,23500,shares,2026,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526426810/xslF345X06/ownership.xml,option exercises then sales; plan of 2026-01-13
+324,Open-market purchases by insiders in the last 100 lines,0,trades,2024-11 to 2026-10,reported,https://www.sec.gov/Archives/edgar/data/1650648/000119312526417068/xslF345X06/ownership.xml,raw/fmp_insider_trades.json
+325,CEO total pay,2.051343,USDm,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,
+326,CEO options granted March 2026,750000,options,2026-03-25,reported,https://stockanalysis.com/api/symbol/s/fdmt/history?range=5Y&period=Daily,secondary: raw/fmp_insider_trades.json; strike 9.88
+327,CFO total pay,3.990903,USDm,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,"480,000 joining options"
+328,2025 bonus score set by the board,140,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,
+329,Holder: Novo Holdings,3.0,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000138832526000053/xslSCHEDULE_13G_X02/primary_doc.xml,
+330,Holder: State Street,2.469425,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000009375126000602/xslSCHEDULE_13G_X02/primary_doc.xml,
+331,Holder: BVF group,5.81186,m shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1650648/000092189526003177/xslSCHEDULE_13G_X02/primary_doc.xml,
+332,Holder: RA Capital,5.105622,m shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1650648/000134682426000143/xslSCHEDULE_13G_X02/primary_doc.xml,
+333,Holder: Janus Henderson,5.247151,m shares,2026-04-20,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,
+334,Holder: Goldman Sachs,4.286077,m shares,2026-04-20,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,
+335,Holder: BlackRock,3.062596,m shares,2026-04-20,reported,https://www.sec.gov/Archives/edgar/data/1650648/000114036126017427/ny20063669x1_def14a.htm,
+336,Quarters of cash at 9M26 pace,5.8,quarters,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,375.0 / 64.9; ends early 2028
+337,Quarters of cash at 3Q26 pace,6.6,quarters,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1650648/000119312526458477/fdmt-20260930.htm,375.0 / 56.7; ends mid-2028
