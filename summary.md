@@ -109,4 +109,4 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 - **Illumina (ILMN):** It fits none of the frontier themes. No big idea: it is a mature company. Too large at $36B, over the $20B limit. Too slow: 11% a year even in my bull case, under the 15% floor.
 - **BWX Technologies (BWXT):** It fits none of the frontier themes. No big idea: it is a mature company. Too slow: 13% a year even in my bull case, under the 15% floor.
 - **Zealand Pharma (ZEAL):** Too slow: 12% a year even in my bull case, under the 15% floor.
-- **AIRO Group (AIRO):** Based in United States (drones made in Denmark), outside the countries you chose.
+- **AIRO Group (AIRO):** Based in United States, outside the countries you chose.
