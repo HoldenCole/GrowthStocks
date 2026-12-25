@@ -1,0 +1,586 @@
+{
+ "runs": [
+  [
+   "base",
+   "As modelled",
+   [
+    182.894,
+    962.581,
+    13080.074,
+    3152.174,
+    4584.261
+   ]
+  ],
+  [
+   "win",
+   "Approval certain: only the futures where TED-A9 reaches the market, each case by its own chance",
+   [
+    0,
+    2851.11,
+    36327.94,
+    23233.368,
+    34454.888
+   ]
+  ],
+  [
+   "br1",
+   "The US trial starts and BlueRock wins, for certain. TED-A9 keeps my odds",
+   [
+    304.823,
+    1574.696,
+    26351.217,
+    9744.9,
+    14521.467
+   ]
+  ],
+  [
+   "lose",
+   "BlueRock misses, for certain",
+   [
+    182.894,
+    785.474,
+    1801.571,
+    807.919,
+    882.951
+   ]
+  ],
+  [
+   "nogo",
+   "The US trial never starts",
+   [
+    0.0,
+    385.669,
+    1443.222,
+    481.479,
+    504.548
+   ]
+  ],
+  [
+   "ind",
+   "The US trial starts for certain",
+   [
+    304.823,
+    1154.886,
+    14091.975,
+    4168.976,
+    6084.137
+   ]
+  ],
+  [
+   "typ",
+   "The odds of a typical nerve drug before money, 16.2%, in every case",
+   [
+    182.894,
+    997.906,
+    8122.34,
+    2178.289,
+    3257.544
+   ]
+  ],
+  [
+   "gene",
+   "BlueRock wins as often as gene therapy odds imply: 19.3% approval before money, in every case",
+   [
+    182.894,
+    1037.915,
+    9312.79,
+    2436.383,
+    3701.443
+   ]
+  ],
+  [
+   "sham",
+   "BlueRock and TED-A9 each get the odds of past cell, gene and protein trials, 1 in 8",
+   [
+    182.894,
+    810.334,
+    2277.166,
+    915.468,
+    1062.911
+   ]
+  ],
+  [
+   "br25",
+   "BlueRock's chance 25% in every case",
+   [
+    182.894,
+    908.465,
+    7440.823,
+    1997.265,
+    2830.576
+   ]
+  ],
+  [
+   "br50",
+   "BlueRock's chance 50% in every case",
+   [
+    182.894,
+    1031.457,
+    13080.074,
+    3186.611,
+    4759.888
+   ]
+  ],
+  [
+   "w40",
+   "Case weights 40/42/18, as in my first version",
+   [
+    182.894,
+    962.581,
+    13080.074,
+    2831.855,
+    4102.875
+   ]
+  ],
+  [
+   "pat2",
+   "Twice the patients, every maker and every region",
+   [
+    182.894,
+    1112.7,
+    30569.803,
+    6725.179,
+    8856.126
+   ]
+  ],
+  [
+   "path",
+   "Half the patients",
+   [
+    182.894,
+    912.08,
+    7317.825,
+    1974.473,
+    3064.746
+   ]
+  ],
+  [
+   "ds",
+   "DS Securities' patients and prices: sales of 1,556 billion won in 2043",
+   [
+    182.894,
+    3879.498,
+    15508.637,
+    5096.345,
+    7191.521
+   ]
+  ],
+  [
+   "dswin",
+   "Same, and approval certain",
+   [
+    0,
+    21476.29,
+    43778.606,
+    31762.909,
+    43818.593
+   ]
+  ],
+  [
+   "draft",
+   "Growth and selling cost of my first draft",
+   [
+    182.894,
+    1006.148,
+    20130.616,
+    4584.066,
+    6300.74
+   ]
+  ],
+  [
+   "cash0",
+   "Somebody else pays the whole trial and asks for nothing",
+   [
+    232.622,
+    1541.724,
+    18337.394,
+    4508.127,
+    6473.222
+   ]
+  ],
+  [
+   "tr70",
+   "The trial costs 30% less",
+   [
+    194.232,
+    1065.857,
+    14414.432,
+    3474.084,
+    4961.801
+   ]
+  ],
+  [
+   "tr130",
+   "The trial costs 30% more",
+   [
+    173.074,
+    873.735,
+    11900.792,
+    2868.948,
+    4129.636
+   ]
+  ],
+  [
+   "pt1",
+   "A partner always comes if BlueRock wins",
+   [
+    182.894,
+    1166.617,
+    13080.074,
+    3254.191,
+    4995.61
+   ]
+  ],
+  [
+   "pt0",
+   "No partner ever comes",
+   [
+    182.894,
+    803.887,
+    13080.074,
+    3072.827,
+    4264.596
+   ]
+  ],
+  [
+   "qb1",
+   "A buyer always comes if BlueRock wins, and pays by the drug's worth",
+   [
+    182.894,
+    877.541,
+    15316.377,
+    3556.914,
+    5028.288
+   ]
+  ],
+  [
+   "qb0",
+   "No buyer ever comes",
+   [
+    182.894,
+    944.168,
+    10476.424,
+    2622.237,
+    3940.739
+   ]
+  ],
+  [
+   "full",
+   "A buyer pays all of the drug's worth, not half of the gain",
+   [
+    182.894,
+    980.995,
+    15190.156,
+    3583.397,
+    5088.906
+   ]
+  ],
+  [
+   "via",
+   "Every buyer after a BlueRock win pays what ViaCyte fetched, US$320M",
+   [
+    424.102,
+    1898.634,
+    12121.659,
+    3500.879,
+    4977.176
+   ]
+  ],
+  [
+   "semma",
+   "A buyer always comes if BlueRock wins and pays what Vertex paid for Semma, US$950M",
+   [
+    7242.033,
+    14759.688,
+    26866.445,
+    14925.743,
+    17443.492
+   ]
+  ],
+  [
+   "free",
+   "No new shares: the money arrives as a gift",
+   [
+    294.022,
+    1364.9,
+    18999.71,
+    4570.599,
+    6253.016
+   ]
+  ],
+  [
+   "p1",
+   "2027 share sale at today's price before the discount, in every case",
+   [
+    224.73,
+    1005.236,
+    13080.074,
+    3186.052,
+    4622.062
+   ]
+  ],
+  [
+   "phalf",
+   "2027 share sale at half of today's price in every case",
+   [
+    182.894,
+    809.196,
+    10311.302,
+    2521.726,
+    3843.49
+   ]
+  ],
+  [
+   "own",
+   "2027 share sale at each case's own worth. Where that cannot pay for the trial, it does not start",
+   [
+    0.0,
+    385.669,
+    11766.864,
+    2546.207,
+    3536.135
+   ]
+  ],
+  [
+   "late",
+   "Launch one year later",
+   [
+    182.894,
+    923.34,
+    10754.636,
+    2667.466,
+    3885.059
+   ]
+  ],
+  [
+   "pe2",
+   "The filler company is worth twice as much",
+   [
+    296.286,
+    1791.234,
+    14742.653,
+    3933.033,
+    5445.371
+   ]
+  ],
+  [
+   "keep1",
+   "After a failure holders get all the cash back",
+   [
+    258.357,
+    1047.946,
+    13128.884,
+    3227.257,
+    4666.996
+   ]
+  ],
+  [
+   "noear",
+   "No early treatment in Korea",
+   [
+    182.894,
+    960.625,
+    12862.925,
+    3107.766,
+    4530.511
+   ]
+  ],
+  [
+   "r10",
+   "Discount rate 10%",
+   [
+    185.698,
+    1004.451,
+    17584.156,
+    4074.766,
+    5367.164
+   ]
+  ],
+  [
+   "r14",
+   "Discount rate 14%",
+   [
+    180.237,
+    929.253,
+    9878.031,
+    2494.304,
+    3871.731
+   ]
+  ],
+  [
+   "ml",
+   "Deal prices and end values 25% lower",
+   [
+    156.036,
+    745.843,
+    9388.604,
+    2297.453,
+    3583.042
+   ]
+  ],
+  [
+   "mh",
+   "Deal prices and end values 50% higher",
+   [
+    236.609,
+    1396.058,
+    20458.921,
+    4860.796,
+    6585.703
+   ]
+  ],
+  [
+   "all",
+   "All at once: approval certain, twice the patients, 50% higher deal prices and end values",
+   [
+    0,
+    5528.902,
+    134744.16,
+    84201.187,
+    100359.099
+   ]
+  ]
+ ],
+ "need": {
+  "pat": 5.648634995198275,
+  "pat_win": 0.7525674511746316,
+  "bp": 1735996.5677759028,
+  "bp_br": 425309.1345868553,
+  "bp_top": 108763.84072416587,
+  "br": null
+ },
+ "after_ind": {
+  "low": 3991.1967686106905,
+  "mid": 5073.364926997643,
+  "top": 6084.137438593909,
+  "odds": 0.014884979702300408,
+  "probs": [
+   0.24357239512855208,
+   0.5074424898511503,
+   0.24898511502029774
+  ]
+ },
+ "after_br": {
+  "low": 11852.855755308336,
+  "mid": 15065.421028876617,
+  "top": 17819.171287798847,
+  "odds": 0.04044117647058824,
+  "probs": [
+   0.16544117647058823,
+   0.4963235294117647,
+   0.3382352941176471
+  ]
+ },
+ "after_miss": {
+  "low": 922.2603110225747,
+  "mid": 1158.94919745722,
+  "top": 1158.94919745722,
+  "odds": 0,
+  "probs": [
+   0.28907922912205564,
+   0.5139186295503212,
+   0.19700214132762317
+  ]
+ },
+ "after": [
+  [
+   "base",
+   "As modelled",
+   11852.9,
+   15065.4,
+   17819.2
+  ],
+  [
+   "full",
+   "A buyer pays all of the drug's worth",
+   13361.4,
+   16979.0,
+   19992.0
+  ],
+  [
+   "via",
+   "A buyer pays US$320M, as for ViaCyte",
+   12991.4,
+   16659.5,
+   19424.3
+  ],
+  [
+   "qb0",
+   "No buyer at all",
+   9893.4,
+   12300.4,
+   15337.3
+  ],
+  [
+   "w40",
+   "Case weights 40/42/18, as in my first version",
+   11239.2,
+   14313.5,
+   16921.0
+  ],
+  [
+   "own",
+   "2027 shares sold at each case's own worth",
+   9098.2,
+   12063.4,
+   14191.0
+  ],
+  [
+   "px145",
+   "Bull sells its 2027 shares at 1.45 times today, as in my first version",
+   13031.9,
+   16448.7,
+   19450.8
+  ],
+  [
+   "g13",
+   "Growth of my first version: 20/13/13%",
+   10198.9,
+   12074.3,
+   14336.0
+  ],
+  [
+   "draft",
+   "Growth and selling cost of my first draft",
+   16829.7,
+   21419.6,
+   25325.3
+  ],
+  [
+   "ted13",
+   "TED-A9's own trial odds 1.3 times mine",
+   15378.6,
+   19439.7,
+   23009.5
+  ],
+  [
+   "ted07",
+   "TED-A9's own trial odds 0.7 times mine",
+   8262.2,
+   10320.4,
+   12163.3
+  ],
+  [
+   "pat2",
+   "Twice the patients",
+   24161.3,
+   30921.1,
+   36468.8
+  ],
+  [
+   "path",
+   "Half the patients",
+   8335.2,
+   9408.6,
+   11217.2
+  ]
+ ],
+ "own": {
+  "px": [
+   null,
+   null,
+   14224.013365722223
+  ]
+ },
+ "typ": 0.1624115279413043
+}

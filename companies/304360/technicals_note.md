@@ -1,0 +1,5 @@
+**Trend: down, and now moving sideways.** The price is about level with its 50-day average (₩19,846) and 16% below its falling 200-day average (₩23,961). It has lost 38% in a year and 53% from the January 2026 high of ₩42,600. It fell 16% on 15 June, the first session after the 24-month trial results. The low was ₩13,910 on 29 July.
+
+**What matters for entry.** Sellers may appear near ₩21,800 and ₩23,300. Buyers have stepped in near ₩18,600, ₩17,500 and ₩15,100. All of these are far above the top of my start-buying range, about ₩4,585. Nothing on the chart brings the price near a level where I would buy.
+
+**Risk sizing.** The stock moves about 5.5% on an average day. Only about ₩0.3B of shares trade a day, so orders should be small and carry a price limit. On 22 April 2027 holders of the preferred and the convertible can sell shares equal to 13.5% of the common stock. A share sale or trial news can move the price far more overnight, and a stop order does not protect against that.
