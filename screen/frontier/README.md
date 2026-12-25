@@ -127,7 +127,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | [Lyntris](../ideas/LYNX.md) | Researched, then left off: an ordinary defence supplier put together by a private equity firm. Its added sales earn a thin 17% before overheads |
 | Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.19 to $1.59 |
 | BioAge | Done, then left off the list: one inflammation pill and cash, not a frontier company yet. By price it would be Watch at $5.21, by a small margin. Start buying at $3.27 to $4.36 |
-| PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Modelled, being reviewed |
+| PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Reviewed (Avoid), being revised |
 
 ## Sixth search: larger companies that fell, and fields nobody had searched
 
@@ -135,7 +135,7 @@ After these two searches I also took three near misses from earlier pages for fu
 
 | Company | The product | Price | Return a year on my middle guess | State |
 |---|---|---|---|---|
-| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Research done, being modelled |
-| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Research done, being modelled |
+| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Modelled, being reviewed |
+| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Modelled, being reviewed |
 | [IBA](../ideas/IBAB.md) (IBAB, Brussels) | Proton machines against cancer | €15.02 | 12.6% | Maybe: sales grow only about 6% a year, and the sum trusts a margin goal it has not reached |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | 8.8% | Best near miss, no page |
