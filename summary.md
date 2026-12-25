@@ -6,7 +6,7 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 
 | | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |
 |---|---|---|---|---|---|---|---|
-| 1 | [XVIVO Perfusion (XVIVO)](companies/XVIVO/writeup.docx) | SEK 191.20 | Watch | SEK 136.28 to SEK 181.71 | SEK 105.98 to SEK 136.28 | SEK 119.13 to SEK 158.84 | 6% |
+| 1 | [XVIVO Perfusion (XVIVO)](companies/XVIVO/writeup.docx) | SEK 191.20 | Watch | SEK 132.25 to SEK 176.33 | SEK 102.73 to SEK 132.25 | SEK 115.31 to SEK 153.75 | 5% |
 | 2 | [Caris Life Sciences (CAI)](companies/CAI/writeup.docx) | $16.93 | Watch | $11.45 to $15.36 | $8.59 to $11.45 | $9.49 to $12.65 | 7% |
 | 3 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $21.11 to $28.15 | $16.54 to $21.11 |  | 2% |
 | 4 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.13 | Watch | $4.54 to $6.05 | $3.46 to $4.54 | $4.06 to $5.41 | 8% |
