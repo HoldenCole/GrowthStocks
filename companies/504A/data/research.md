@@ -503,3 +503,19 @@ Patent list: [filing pp.19-20][f]. Dates assume 20 years from filing with no ext
 [tig]: https://www.takeda.com/newsroom/newsreleases/2018/takeda-announces-intention-to-acquire-tigenix/
 [usc]: https://www.law.cornell.edu/uscode/text/42/262
 [emab]: https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/biosimilar-medicines-marketing-authorisation
+
+## Added after the review, 24 December 2026
+
+| Fact | Value | Source |
+|---|---|---|
+| Phase 2, ill ten years or less, 12 months | 5.5 fewer leaks a week (51 people) against 2.3 (63), effect size 0.52, p < .015. Six months: 5.3 against 3.0, 0.37 | [Phase 2 paper](https://discovery.ucl.ac.uk/10160961/1/1-s2.0-S1542356522007297-main.pdf). It calls the group checks explorative and post hoc, and the ten-year cut arbitrary |
+| Japan partner form | Joint selling. Innovacell will hold the approval. Main terms broadly agreed, one party left | [Talk, 11 November 2026](https://finance.logmi.jp/386290) |
+| Europe partner form | One contract for several countries, close in form to the US one | Same talk |
+| EVERSANA | Part of the fee is deferred without interest and recovered according to results. Royalty on net sales. Amount not published | [Notice, 23 July 2026](https://www2.jpx.co.jp/disc/504A0/140120260723597922.pdf) |
+| Listing plan | ¥6,932M for ICEF15 and ¥2,107M for staff, launch and equipment, both over 2026 and 2027 | [Notice](https://www2.jpx.co.jp/disc/504A0/140120260216562800.pdf), section 5 |
+| Seller's share of deal gains | 31% in all industries and 51% in health care, 2000 to 2011 | [BCG 2013](https://www.bcg.com/publications/2013/mergers-acquisitions-postmerger-integration-divide-conquer-deals-split-synergies) |
+| The same, large deals since 2007 | 54% | [BCG 2018](https://www.bcg.com/publications/2018/lofty-valuations-put-spotlight-synergies-2018-m-and-a-report) |
+| Sanofi's cell unit to Aastrom (now Vericel), 2014 | US$6.5M | [GEN](https://www.genengnews.com/news/aastrom-nabs-sanofis-cell-therapy-business-for-6-5m/) |
+| CO.DON | Insolvent in July 2022. A buyer took the business in January 2023 | [Bionity](https://bionity.com/en/news/1179327), [Jones Day](https://www.jonesday.com/en/practices/experience/2023/01/rejuvenate-acquires-entire-business-operations-of-cell-transplants-manufacturer-codon-aktiengesellschaft). Search only |
+| France, nerve stimulation | 5,656 test electrodes from 2018 to 2022. 13.7% of 2,722 patients had a bowel or gut reason | [ICS 2026, abstract 5](https://www.ics.org/2026/abstract/5) |
+| Share sales before a trial result, eight Japanese companies | Five of eight sold in the 18 months before. Read on 25 December 2026 | Table and links in `data/spot_check.md` |
