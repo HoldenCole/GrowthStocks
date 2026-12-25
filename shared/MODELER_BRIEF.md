@@ -60,3 +60,12 @@ Of the first drafts reviewed on 25 December, Zealand, XVIVO, AIRO and NioCorp ea
 4. **Later corrections.** If the first run gave another word, say so near the top of the memo, with the net size of the changes.
 
 This is not a request for lower numbers. Errors that made a value too low were found in the same reviews and count the same.
+
+### Drafts that ran too harsh (also 25 December 2026)
+Hyliion, IperionX and the first revision of Kyverna came back with ranges that were too low. Check these as well.
+
+1. **Money raised early.** A company with about a year of cash usually sells shares while it can, near the market price. Do not make it wait until its price has collapsed. Use its own record and a count of similar companies.
+2. **Worth after a failure.** Shares of failed or refused companies still trade. Use what similar ones fetched against their net cash three to six months later, bankruptcies in, not a guess of a few cents.
+3. **New shares after good news.** Compare your issue price with what real companies got within 30 days of the same kind of news. Use the record with its odds.
+4. **Good news must not lower the range.** If it does, two groups are mixed. Show only shares that still trade, and explain it.
+5. **When stopping pays more than going on,** say so, and give the stop odds and a date from the record of similar boards.
