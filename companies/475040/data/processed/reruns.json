@@ -1,0 +1,997 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 947.5,
+   "fair": 1215.0,
+   "start": [
+    1008.8,
+    1345.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "plan",
+   "label": "The prospectus comes true to 2029, then royalties grow 3% a year (shown in place of the bull case)",
+   "cases": [
+    326.9,
+    285.6,
+    8027.5
+   ],
+   "carry": [
+    47.6,
+    46.5,
+    8154.1
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    5622.0
+   ],
+   "weighted": 1848.8,
+   "fair": 2089.3,
+   "start": [
+    1824.0,
+    2432.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "roy3",
+   "label": "A quarter with royalties above 3,000 by the end of 2027: odds 15/50/35",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 1424.1,
+   "fair": 1677.3,
+   "start": [
+    1423.3,
+    1897.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "walk",
+   "label": "Aptiv drops the E2E project or its new camera: odds 75/20/5",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 478.4,
+   "fair": 759.9,
+   "start": [
+    594.5,
+    792.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "odds1",
+   "label": "Bull odds 25%, bear 31%",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 1107.2,
+   "fair": 1369.9,
+   "start": [
+    1149.1,
+    1532.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "odds2",
+   "label": "Bull odds 10%, bear 46%",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 628.1,
+   "fair": 905.2,
+   "start": [
+    728.2,
+    970.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w6",
+   "label": "Six new contracts a year, base and bull",
+   "cases": [
+    326.9,
+    524.6,
+    4495.5
+   ],
+   "carry": [
+    47.6,
+    743.6,
+    4531.6
+   ],
+   "stop": [
+    326.9,
+    430.8,
+    3810.8
+   ],
+   "weighted": 1247.6,
+   "fair": 1506.1,
+   "start": [
+    1271.3,
+    1695.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w4",
+   "label": "Four new contracts a year, base and bull",
+   "cases": [
+    326.9,
+    357.8,
+    3377.8
+   ],
+   "carry": [
+    47.6,
+    253.9,
+    3385.1
+   ],
+   "stop": [
+    326.9,
+    402.3,
+    3237.6
+   ],
+   "weighted": 950.7,
+   "fair": 1218.1,
+   "start": [
+    1018.9,
+    1358.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w3",
+   "label": "Three new contracts a year, base and bull",
+   "cases": [
+    326.9,
+    271.9,
+    2818.7
+   ],
+   "carry": [
+    47.6,
+    0.8,
+    2811.7
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    2950.9
+   ],
+   "weighted": 801.1,
+   "fair": 1073.0,
+   "start": [
+    891.2,
+    1188.3
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w2",
+   "label": "Two new contracts a year, base and bull",
+   "cases": [
+    326.9,
+    261.9,
+    2253.5
+   ],
+   "carry": [
+    47.6,
+    0.7,
+    2232.0
+   ],
+   "stop": [
+    326.9,
+    373.8,
+    2661.0
+   ],
+   "weighted": 683.6,
+   "fair": 959.0,
+   "start": [
+    792.4,
+    1056.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "w0",
+   "label": "Nothing more is won, base and bull",
+   "cases": [
+    326.9,
+    241.9,
+    1106.9
+   ],
+   "carry": [
+    47.6,
+    0.5,
+    1056.1
+   ],
+   "stop": [
+    326.9,
+    345.3,
+    2073.0
+   ],
+   "weighted": 445.5,
+   "fair": 728.1,
+   "start": [
+    592.9,
+    790.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sg_plan",
+   "label": "Signed contracts run on the prospectus plan in the base case: no delay, all the cars",
+   "cases": [
+    326.9,
+    730.0,
+    3520.3
+   ],
+   "carry": [
+    47.6,
+    1351.8,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    463.5,
+    3310.7
+   ],
+   "weighted": 1143.0,
+   "fair": 1404.6,
+   "start": [
+    1181.7,
+    1575.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sg60",
+   "label": "Signed cars at 60% of plan instead of 75%, base case",
+   "cases": [
+    326.9,
+    269.4,
+    3520.3
+   ],
+   "carry": [
+    47.6,
+    0.2,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    384.8,
+    3310.7
+   ],
+   "weighted": 940.3,
+   "fair": 1208.0,
+   "start": [
+    1002.6,
+    1336.8
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p+20",
+   "label": "Royalty per car 20% higher, base and bull",
+   "cases": [
+    326.9,
+    590.6,
+    5418.7
+   ],
+   "carry": [
+    47.6,
+    1055.8,
+    5478.4
+   ],
+   "stop": [
+    326.9,
+    391.3,
+    4284.2
+   ],
+   "weighted": 1461.3,
+   "fair": 1713.4,
+   "start": [
+    1472.2,
+    1962.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p-20",
+   "label": "Royalty per car 20% lower, base and bull",
+   "cases": [
+    326.9,
+    269.4,
+    1695.3
+   ],
+   "carry": [
+    47.6,
+    0.0,
+    1659.5
+   ],
+   "stop": [
+    326.9,
+    384.8,
+    2374.8
+   ],
+   "weighted": 575.3,
+   "fair": 854.0,
+   "start": [
+    673.4,
+    897.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p69",
+   "label": "Every car earns 6,900 won, as Cerence does on voice software, base and bull",
+   "cases": [
+    326.9,
+    269.5,
+    232.1
+   ],
+   "carry": [
+    47.6,
+    0.0,
+    158.8
+   ],
+   "stop": [
+    326.9,
+    385.0,
+    1624.4
+   ],
+   "weighted": 282.7,
+   "fair": 570.2,
+   "start": [
+    427.6,
+    570.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p103",
+   "label": "Every car earns 10,300 won, as Seeing Machines does, base and bull",
+   "cases": [
+    326.9,
+    373.6,
+    2459.8
+   ],
+   "carry": [
+    47.6,
+    331.8,
+    2443.7
+   ],
+   "stop": [
+    326.9,
+    391.5,
+    2766.8
+   ],
+   "weighted": 774.0,
+   "fair": 1046.7,
+   "start": [
+    854.6,
+    1139.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "jobs4",
+   "label": "Development jobs do not follow contracts: 6 a year in the base case, staff cost unchanged",
+   "cases": [
+    326.9,
+    418.0,
+    3520.3
+   ],
+   "carry": [
+    47.6,
+    487.8,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 1005.7,
+   "fair": 1271.4,
+   "start": [
+    1062.4,
+    1416.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "fix+10",
+   "label": "Fixed cost 10% higher, base and bull",
+   "cases": [
+    326.9,
+    244.1,
+    2700.4
+   ],
+   "carry": [
+    47.6,
+    0.2,
+    2690.4
+   ],
+   "stop": [
+    326.9,
+    348.6,
+    2890.2
+   ],
+   "weighted": 765.1,
+   "fair": 1038.1,
+   "start": [
+    844.7,
+    1126.3
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "fix-10",
+   "label": "Fixed cost 10% lower, base and bull",
+   "cases": [
+    326.9,
+    499.4,
+    4355.9
+   ],
+   "carry": [
+    47.6,
+    667.1,
+    4388.4
+   ],
+   "stop": [
+    326.9,
+    427.6,
+    3739.2
+   ],
+   "weighted": 1208.6,
+   "fair": 1468.3,
+   "start": [
+    1240.9,
+    1654.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "plat",
+   "label": "A third of the staff, not half, is needed however few jobs there are",
+   "cases": [
+    326.9,
+    404.7,
+    3530.5
+   ],
+   "carry": [
+    47.6,
+    443.6,
+    3541.8
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3315.9
+   ],
+   "weighted": 1001.9,
+   "fair": 1267.8,
+   "start": [
+    1058.7,
+    1411.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "notie",
+   "label": "Staff cost does not follow the number of jobs",
+   "cases": [
+    326.9,
+    271.6,
+    3489.7
+   ],
+   "carry": [
+    47.6,
+    0.0,
+    3499.9
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3294.9
+   ],
+   "weighted": 935.1,
+   "fair": 1203.0,
+   "start": [
+    998.7,
+    1331.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rent0",
+   "label": "The new leases are sublet: rent 3,000 a year from 2028, base case",
+   "cases": [
+    326.9,
+    360.5,
+    3520.3
+   ],
+   "carry": [
+    47.6,
+    296.4,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 980.4,
+   "fair": 1246.9,
+   "start": [
+    1038.8,
+    1385.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ip0",
+   "label": "Nobody ever buys the software, bear and base",
+   "cases": [
+    76.7,
+    64.1,
+    3520.3
+   ],
+   "carry": [
+    0.0,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    76.7,
+    71.6,
+    3310.7
+   ],
+   "weighted": 759.9,
+   "fair": 1033.0,
+   "start": [
+    872.3,
+    1163.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ip1",
+   "label": "The software always fetches 27,160, bear and base",
+   "cases": [
+    403.6,
+    307.3,
+    3520.3
+   ],
+   "carry": [
+    91.9,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    403.6,
+    419.0,
+    3310.7
+   ],
+   "weighted": 984.5,
+   "fair": 1250.9,
+   "start": [
+    1035.7,
+    1381.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ip2",
+   "label": "The software always fetches 54,320, bear and base",
+   "cases": [
+    837.5,
+    609.6,
+    3520.3
+   ],
+   "carry": [
+    242.6,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    837.5,
+    851.0,
+    3310.7
+   ],
+   "weighted": 1273.8,
+   "fair": 1531.5,
+   "start": [
+    1246.2,
+    1661.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rush",
+   "label": "The board always stops at the end of 2026, bear and base",
+   "cases": [
+    634.3,
+    731.8,
+    3520.3
+   ],
+   "carry": [
+    48.6,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    634.3,
+    731.8,
+    3310.7
+   ],
+   "weighted": 1254.4,
+   "fair": 1512.7,
+   "start": [
+    1231.1,
+    1641.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "wait1",
+   "label": "The board never stops in 2026: bear and base wait to the end of 2027",
+   "cases": [
+    224.5,
+    220.0,
+    3520.3
+   ],
+   "carry": [
+    46.7,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    224.5,
+    294.3,
+    3310.7
+   ],
+   "weighted": 881.7,
+   "fair": 1151.1,
+   "start": [
+    960.9,
+    1281.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "on",
+   "label": "The base case always carries on",
+   "cases": [
+    326.9,
+    46.5,
+    3520.3
+   ],
+   "carry": [
+    47.6,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    0.0,
+    3310.7
+   ],
+   "weighted": 842.2,
+   "fair": 1112.9,
+   "start": [
+    934.4,
+    1245.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "px_hi",
+   "label": "The base case always carries on, and sells every new share at today's price less 20%: new holders lose",
+   "cases": [
+    326.9,
+    391.6,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    391.6,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    0.0,
+    3310.7
+   ],
+   "weighted": 994.1,
+   "fair": 1260.2,
+   "start": [
+    1098.4,
+    1464.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "nobid",
+   "label": "Aptiv never buys the rest in the bull case",
+   "cases": [
+    326.9,
+    285.6,
+    3531.4
+   ],
+   "carry": [
+    47.6,
+    46.5,
+    3531.4
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 949.6,
+   "fair": 1217.1,
+   "start": [
+    1015.4,
+    1353.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "eb8",
+   "label": "Business sold at 8x EBITDA in 2031 instead of 12x, base and bull",
+   "cases": [
+    326.9,
+    282.7,
+    3042.9
+   ],
+   "carry": [
+    47.6,
+    37.0,
+    3041.7
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3065.8
+   ],
+   "weighted": 850.7,
+   "fair": 1121.1,
+   "start": [
+    860.8,
+    1147.8
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "eb16",
+   "label": "Business sold at 16x EBITDA in 2031, base and bull",
+   "cases": [
+    326.9,
+    290.1,
+    4013.0
+   ],
+   "carry": [
+    47.6,
+    61.6,
+    4036.6
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3563.3
+   ],
+   "weighted": 1047.9,
+   "fair": 1312.4,
+   "start": [
+    1117.2,
+    1489.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    333.3,
+    361.3,
+    4418.0
+   ],
+   "carry": [
+    52.1,
+    280.0,
+    4452.1
+   ],
+   "stop": [
+    333.3,
+    396.1,
+    3771.0
+   ],
+   "weighted": 1162.5,
+   "fair": 1482.0,
+   "start": [
+    1100.3,
+    1467.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "cases": [
+    320.8,
+    266.4,
+    2904.3
+   ],
+   "carry": [
+    43.6,
+    0.7,
+    2899.5
+   ],
+   "stop": [
+    320.8,
+    380.3,
+    2994.8
+   ],
+   "weighted": 813.6,
+   "fair": 1037.1,
+   "start": [
+    864.0,
+    1152.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bid",
+   "label": "Aptiv offers 30% above today's price within a year: 20% chance",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 947.5,
+   "fair": 1689.3,
+   "start": [
+    1364.5,
+    1819.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "me0",
+   "label": "No odds on the big idea",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 947.5,
+   "fair": 947.5,
+   "start": [
+    779.6,
+    1039.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "me10",
+   "label": "Big idea at 10%",
+   "cases": [
+    326.9,
+    285.7,
+    3520.4
+   ],
+   "carry": [
+    47.6,
+    47.0,
+    3531.5
+   ],
+   "stop": [
+    326.9,
+    388.1,
+    3310.7
+   ],
+   "weighted": 947.5,
+   "fair": 1839.2,
+   "start": [
+    1469.9,
+    1959.9
+   ],
+   "signal": "Avoid"
+  }
+ ],
+ "bull_odds": {
+  "watch": 0.515,
+  "start": 0.695,
+  "fair": 0.805
+ }
+}

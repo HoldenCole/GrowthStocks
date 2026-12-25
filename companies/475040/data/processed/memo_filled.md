@@ -1,0 +1,261 @@
+# StradVision (475040): fast growth, paid for by its largest owner
+
+> **Verdict: AVOID at ₩3,090.** Start buying at **₩1,010 to ₩1,345** and buy more at **₩860 to ₩1,010**, counting my 3% odds of the big idea. The price is 130% above the top of that range, and my limit for Watch is 25%. Below about ₩1,681 it would be a Watch. Confidence: medium to high that the price is too high on what is proven, low on the exact value. Prices as of 24 December 2026.
+
+| | Bear | Base | Bull | Weighted |
+|---|---|---|---|---|
+| Probability | 36% | 44% | 20% | |
+| Value per share today | ₩327 | ₩286 | ₩3,520 | ₩947 |
+| Against price | -89% | -91% | +14% | -69% |
+| Worth of a share in 5 years* | ₩482 | ₩424 | ₩5,498 | ₩1,460 |
+| Yearly return, 5 years | -31% | -33% | 12% | -14% |
+| Yearly return, 10 years | -14% | -15% | 15% | 0% |
+
+*If the board sells or stops, this is the money paid out, carried forward at 7% a year.
+
+**Read the returns with care.** The last column is the return on the average, which one big winner lifts. The average of the three 5-year returns is -23% a year. In 80% of my odds you lose most of your money.
+
+**The bull rests on contracts nobody has signed.** With no new contracts it is worth about ₩1,110, not ₩3,520. It needs five a year from 2029. The record is 4, 3, and 3 so far in 2026 plus two India jobs. The bull case is three quarters of the weighted value.
+
+The market values the company at ₩167.4B with options, about US$123M. All money is in Korean won (₩) unless marked. The company is run from South Korea.
+
+## When to buy: two prices, each a range
+
+The signal today is **too dear**. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+
+|  | Price | Return a year if I am right |
+|---|---|---|
+| Today | ₩3,090 | -9% |
+| Start buying | ₩1,010 to ₩1,345 | 8% at the top, 10% in the middle |
+| Buy more | ₩860 to ₩1,010 | 16% in the middle |
+
+The range moves the 2031 multiple in the carry-on route, by the same factors as for other companies on the list. Sales, odds and what a stop pays stay as in each case.
+
+
+
+"Too dear" means Avoid.
+
+**What would flip this signal.** Each line is one change with all else equal, rerun through the whole model. Fair value counts my odds of the big idea. The full list is in the WhatIf tab.
+
+| Change | Fair value, ₩ | Top of range, ₩ | Signal |
+|---|---|---|---|
+| Bull odds of 70% (I use 20%) | 2,759 | 3,106 | Start buying |
+| Bull odds of 52% | 2,198 | 2,479 | Watch |
+| The prospectus comes true, in place of my bull case | 2,089 | 2,432 | Avoid |
+| Royalty per car 20% higher, base and bull | 1,713 | 1,963 | Avoid |
+| A quarter with royalties above ₩3B by the end of 2027 (odds 15/50/35) | 1,677 | 1,898 | Avoid |
+| 20% chance that Aptiv bids 30% above today's price | 1,689 | 1,819 | Avoid |
+| Fixed cost 10% lower | 1,468 | 1,655 | Avoid |
+| The board always stops at the end of 2026, bear and base | 1,513 | 1,641 | Avoid |
+| **My numbers** | **1,215** | **1,345** | **Avoid** |
+| Nobody ever buys the software | 1,033 | 1,163 | Avoid |
+| Royalty per car 20% lower | 854 | 898 | Avoid |
+| Aptiv drops the self-driving project or its new camera (odds 75/20/5) | 760 | 793 | Avoid |
+| Nothing more is won after 2026 | 728 | 791 | Avoid |
+| Every car earns ₩6,900, as Cerence does on voice software | 570 | 570 | Avoid |
+
+If the bull case were certain, a share would be worth ₩3,520. If the prospectus were certain, about ₩8,030. If the base case were certain, ₩286. A lower price also flips it: Watch below about ₩1,681, start buying below ₩1,345.
+
+## The case in five points
+
+1. **Growth of 145% is mostly one contract.** Nine-month sales rose from ₩7.7B to ₩19.0B. A self-driving ("E2E") contract with Aptiv, the largest shareholder, made up ₩8.6B, or 45%. Without it and Aptiv's India jobs, sales grew 9%.
+2. **The part that repeats is not growing.** Royalties per car were ₩2.3B in 2024 and ₩2.4B in 2025. Sales that hold all royalties fell 10% in nine months and 43% in the third quarter.
+3. **The plan needs ten times more money per car.** It was about ₩1,365 in 2024. The prospectus needs ₩13,251 by 2028, and 60% of 2028 royalties come from contracts not yet won.
+4. **Cash lasts about four quarters** at the third quarter's pace. In my base case it cannot raise more at a price that is fair to new holders. So most of the time the board sells or stops.
+5. **Costs are high for the size.** Sales of about ₩74.9B would be needed to stop losing money in 2027, against ₩31.8B in my base case.
+
+![Value per share by scenario against today's price](charts/value.png){3.0}
+
+## Where I differ, and why the market may be right
+
+There is no broker forecast to compare with. KB, which ran the listing, wrote one report without a target. So I compare with the company's prospectus of June 2026.
+
+| ₩ billion | 2026 | 2027 | 2028 | 2029 |
+|---|---|---|---|---|
+| Sales, prospectus | 30.9 | 49.8 | 109.6 | 147.9 |
+| Sales, my base case | 27.5 | 31.8 | 33.3 | 45.0 |
+| Sales, my bull case | 30.0 | 45.9 | 59.4 | 78.8 |
+| Operating result, prospectus | -37.2 | -15.4 | 45.1 | 82.5 |
+| Operating result, my base case | -44.0 | -44.9 | -35.6 | -15.6 |
+
+None of my cases has management delivering on time. Even the bull case reaches only 54% of planned 2028 sales. These facts lead me there.
+
+- **The record so far.** Nine months brought 61% of the 2026 sales forecast. The prospectus left the E2E contract out of that forecast. Without it the figure is 34%.
+- **Older promises.** In 2019 the company expected nearly 7 million cars by 2021. It passed 5 million in June 2026.
+- **Other listings of this kind.** The Korean regulator studied 105 KOSDAQ firms priced on forecasts in 2022 to 2024. Six met every first-year forecast and 83 met none. First-year sales fell short by 28.5% to 44% on average, depending on the listing year.
+
+**Why the market may be right.**
+
+- **Aptiv has tied itself in.** It put in about ₩183B, is locked until June 2029 and chose this software for its next camera.
+- **Production may have begun.** Aptiv said in September that the new camera is being built for a Chinese maker's European model. That could bring the first Aptiv royalty.
+- **The chief executive has been buying:** 117,406 shares from July to September, at ₩3,045 to ₩4,538.
+- **Royalties cost little to earn.** If the cars come, profit follows fast. That is the bull case, worth ₩3,520.
+
+**What the price assumes.** At a 30% operating margin, sales must grow about 28% a year for ten years, to ₩348.3B, about twelve times today's. My base case grows 11% a year and my bull case 19%.
+
+## If the future arrives: the camera software in 20 million cars a year
+
+Suppose carmakers stop buying closed boxes of chip and software. They pick any chip and put one independent software on it. StradVision becomes that software, in 20 million cars a year. That is about half of what Mobileye ships today. At ₩19,500 a car plus development work, sales reach ₩430.0B at a 38% margin.
+
+| If it happens | |
+|---|---|
+| Share price in 2036 | ₩30,638 |
+| Times your money | 9.9x |
+| Return a year | 26% |
+| Growth needed a year, for ten years | 31% |
+| Worth today | ₩9,864 |
+| Chance the current price needs | 24% |
+
+**It fits the owner's aim, but the odds are long.** I give 3%. That lifts the weighted value from ₩947 to ₩1,215. At 10% it would be ₩1,839. The odds are low because the evidence points the other way. In China the market went to firms that sell the chip and the software together. Outside Aptiv, StradVision won 2 of 27 bids in two years.
+
+**What would raise my odds:** royalties above ₩3B in one quarter, a large contract with a carmaker or parts maker that is not Aptiv, and a self-driving product that passes the 80 km test in the E2E contract.
+
+## The business
+
+StradVision writes software that finds cars, people and lanes in a car's camera pictures. It runs on many makers' chips. It is paid in two ways.
+
+| ₩ billion | 2024 | 2025 | 9 months 2025 | 9 months 2026 |
+|---|---|---|---|---|
+| Development work, one-off | 6.0 | 8.4 | 3.1 | 14.8 |
+| Royalties per car, repeating | 2.3 | 2.4 | n/a | n/a |
+| Licences and other, one-off | 3.2 | 7.2 | n/a | n/a |
+| Royalties and licences together | 5.5 | 9.7 | 4.6 | 4.2 |
+| **Sales** | **11.5** | **18.1** | **7.7** | **19.0** |
+
+**The E2E contract, as the filings show it.** The amount is US$16.0M (₩23.7B). The firm amount is zero. Payment comes in six steps, each with a test, such as at most one driver takeover per 30 km and later per 80 km. The filing gives 21 July 2026 as the signing date. The half-year report had already booked ₩4.8B by 30 June, 75% of second-quarter sales. The company told the press on 29 June that a contract was signed. By 30 September ₩8.6B was booked and none of it was paid.
+
+**Sales are ahead of cash.** Work booked but not billed rose from ₩2.2B to ₩7.3B in nine months. The third-quarter operating loss halved, to ₩9.1B, but operating cash use hardly moved: ₩12.8B against ₩12.9B a year earlier.
+
+**Aptiv is 69% of sales, a 36% holder and a rival's owner.** It also holds about 18% of MAXIEYE, which it calls its key vision software partner in China.
+
+- **If it walks,** what is left covers about 15% of fixed cost and rent in 2027 and 39% in 2031. That is my bear case. The company cuts, then sells the software and the team. A share is worth ₩327.
+- **If it buys the rest,** a bid 30% above today's price is ₩4,017 a share, or about ₩141B for the shares it does not own. A 20% chance of that adds about ₩470 to my value and does not change the signal. I found no sign of a bid, so it is not in the bear and base cases. The bull gives it 5%.
+- Aptiv carries the stake at about US$143M. The market value was about US$42M in September. The first figure is an accounting number, not evidence of worth.
+
+**Rivals.** Mobileye sold 9.5 million systems last quarter at US$49.1 each, 5% less than a year ago. Horizon sells chip and software together and grew 33%. Qualcomm sells camera software with its own chip, and Nvidia leads high-end chips in China. Tesla, BYD, Xpeng and NIO build in-house. I found no independent test that ranks StradVision against them.
+
+**China.** The share of sales is not disclosed. Overseas sales were 94% of the nine months, and most of that is Aptiv. In the prospectus China is 1% of target cars in 2026 and 30% in 2028, almost none of it signed. After odds it is about ₩4.7B of 2028 royalties.
+
+**US rules.** On 24 November the US regulator proposed to delay automatic braking on all new cars from 2029 to 2031. The prospectus counts on 2029. Contracts in North America that are not yet won are about ₩5.4B of its 2028 royalties. I count none of them by name.
+
+## Growth, margins and cash
+
+**Royalties, cars times price.** The Royalties tab lists every signed contract.
+
+| | 2024 | 2027 | 2028 | 2029 | 2031 |
+|---|---|---|---|---|---|
+| Royalties, prospectus, ₩B | 2.3 | 26.7 | 92.3 | 130.4 | n/a |
+| of which signed | 2.3 | 15.1 | 36.9 | 51.2 | n/a |
+| **Royalties, my base case, ₩B** | 2.3 | 3.5 | 14.5 | 30.0 | 49.8 |
+| of which signed | 2.3 | 3.5 | 13.6 | 25.9 | 32.4 |
+| Cars, prospectus, millions | 1.7 | 2.9 | 7.0 | 9.9 | n/a |
+| Cars, my base case, millions | 1.7 | 0.8 | 1.9 | 3.4 | 5.3 |
+| Won per car, prospectus | 1,365 | 9,331 | 13,251 | 13,188 | n/a |
+| Won per car, my base case | 1,365 | 4,352 | 7,594 | 8,945 | 9,310 |
+| Royalties, my bull case, ₩B | 2.3 | 8.7 | 28.7 | 47.4 | 84.5 |
+
+- **Signed cars come one year late, at 75% of plan.** The delay has happened. The plan had 479,000 Aptiv cars in 2026. Aptiv had paid no royalty by the end of 2025, and its new camera started only in September. The company's own stress case takes a fifth off for cancelled cars. I take a quarter.
+- **That is a deep cut.** All base royalties are 16% of plan in 2028 and 23% in 2029. The company's stress case has 66% and 80%. Signed Aptiv cars are 44% and 59% of plan. Few new contracts explain the rest.
+
+| Real prices per car | Won | What it buys |
+|---|---|---|
+| StradVision, 2024 | 1,365 | Older, simple software |
+| Cerence, year to March 2026, US$5.09 | 6,900 | Voice software, not safety |
+| Prospectus 2028, customers other than Aptiv | 6,950 | A forecast |
+| Seeing Machines, year to June 2026, US$7.56 | 10,300 | Camera software that watches the driver |
+| Aptiv supply deal, 2024, no minimum | 10,769 | This software |
+| Prospectus 2028, signed Aptiv cars | 11,638 | A forecast |
+| Mobileye, third quarter 2026, US$49.1 | 66,700 | Chip and software |
+
+- **I use ₩10,500 for signed Aptiv cars and ₩9,000 for new contracts.** Seeing Machines is the closest match: safety software, paid by the car. Its figure is my division, without a one-off US$10M payment. At Cerence's price the bull case is worth less than closing today.
+- **New contracts: the record is 3.3 to 4 a year.** It won 4 in 2024 and 3 in 2025. In 2026 it is 3, or 5 with two India jobs. The base takes 3.5. The bull takes 5 from 2029, so it repeats the best year every year. The prospectus counts 5 to 6. I stay at the low end because StradVision won 5 of 7 bids with Aptiv but 2 of 27 with others.
+
+| New contracts a year | 0 | 2 | 3 | 4 | 6 |
+|---|---|---|---|---|---|
+| Base case, ₩ a share | 242 | 262 | 272 | 358 | 525 |
+| Bull case, ₩ a share | 1,107 | 2,254 | 2,819 | 3,378 | 4,496 |
+| Fair value, ₩ a share | 728 | 959 | 1,073 | 1,218 | 1,506 |
+
+**The cost base is mostly fixed.** The last twelve months cost ₩58B in cash before rent, of which about ₩54B does not move with sales. Rent is new: ₩24.3B of leases were signed in 2026, and ₩10.0B falls due within a year. The prospectus cost forecast appears to leave this out. The company does not say why. From 2028 half of the staff cost follows the number of jobs. The base case has 4.2 new jobs a year against about seven today, so it falls by about a fifth against today's pay.
+
+| ₩ billion | 2027 | 2028 | 2029 | 2030 | 2031 |
+|---|---|---|---|---|---|
+| Sales, base case | 31.8 | 33.3 | 45.0 | 56.8 | 64.9 |
+| Fixed cost and rent | 63.1 | 54.5 | 50.1 | 51.2 | 52.6 |
+| Sales needed to stop losing money | 74.9 | 61.0 | 54.1 | 54.8 | 56.0 |
+| Cash flow after equipment | -41.5 | -31.3 | -15.1 | -5.1 | 1.7 |
+| Cash at year end, new shares included | 46.4 | 15.1 | 12.0 | 12.0 | 13.7 |
+
+![Sales by type, base case](charts/revenue.png){4.1}
+
+At today's cost, with ₩17B of development work, it takes about 4.8 million cars at ₩10,769 to break even. It fitted 1.7 million in 2024, at ₩1,365. My base case gets there in 2030, with fewer staff.
+
+**Money runs short first.** Cash was ₩70.2B on 30 September. A ₩5.3B bond fell due in November. The third quarter used ₩15.5B.
+
+- **Base case: new money rarely comes.** Carrying on needs ₩52B more by 2030. On base-case numbers the running business is worth only about ₩47 a share, because the losses to 2030 use up nearly all that comes later. Nobody should pay more than that for new shares, so old holders would keep about 4% of the company. I give this route 30%, with Aptiv or a few large holders paying. The sale would come in the second quarter of 2027. The lock on new shares ends about 30 December 2026. In July management said it had no plan to raise more.
+- **A new rule adds pressure.** Since July 2026 KOSDAQ removes a share that stays under ₩1,000 for 30 trading days and does not recover within 90. The low in November was ₩1,887.
+- **Korean terms.** Vuno, another loss-making KOSDAQ firm, announced a rights issue in August at a provisional 25% discount. The final price was due in November, and I did not find it. I use 20%. Convertible prices reset down to a floor of 70%.
+- **Bear case:** no buyer. Mobile Appliance, a KOSDAQ driver-assistance firm, had to withdraw a convertible and a share sale in October because buyers did not pay.
+- **Bull case:** ₩20B of shares at about ₩2,821 and a ₩20B convertible in 2027, which turns into shares at about ₩3,526.
+
+## Valuation and scenarios
+
+| | Bear | Base | Bull |
+|---|---|---|---|
+| What happens | Aptiv stops. No new money. Sold or closed | Cars a year late, 75% of plan. Mostly sold or closed | Cars months late, planned price. More contracts |
+| Sales 2031, if it carries on | ₩390M | ₩64.9B | ₩114.7B |
+| Cars 2031, millions | 0.3 | 5.3 | 7.7 |
+| EBITDA 2031, after rent | -₩122M | ₩8.3B | ₩29.1B |
+| Value of the business in 2031 | None | 12x EBITDA, 1.5x sales | 12x EBITDA, 3.0x sales |
+| Value per share today | ₩327 | ₩286 | ₩3,520 |
+
+**What the board can do.** Each case puts odds on three routes.
+
+| Won a share today | Bear | Base | Bull |
+|---|---|---|---|
+| Sell or stop at the end of 2026 | 634 (25%) | 732 (15%) | Aptiv buys the rest: 3,311 (5%) |
+| Sell or stop at the end of 2027 | 224 (75%) | 294 (55%) | not used |
+| Carry on with new shares | not used | 47 (30%) | 3,531 (95%) |
+
+**What a sale or closing at the end of 2026 is worth.** On paper, on 31 December, a base-case share holds about ₩580 with nothing for the software, ₩1,080 if it fetches ₩27B and ₩1,580 at ₩54B. Selling takes about six months and uses cash. After that and the discount, the three figures are ₩330, ₩800 and ₩1,270. By my odds of the three prices that is ₩732.
+
+- **So stopping now beats carrying on in my base case.** I still give it only 15%. Aptiv and the chief executive hold 46%, vote together and want the product. I found no sign of a sale. If the board did stop, fair value would be ₩1,513, still far below the price.
+- **The sale prices come from six similar firms.** Emotion3D, camera software for cars, fetched US$20M (₩27B) in 2025. Embark went for less than its net assets. LeddarTech, Ghost Autonomy and Brodmann17 closed with no reported price. AiMotive was sold twice, at prices nobody published. The odds of ₩0, ₩27B and ₩54B are 40/35/25 in the base case and 50/30/20 in the bear.
+
+**Why these odds.** Bull 20%. The starting rate is 21%: in the regulator's study, 22 of 105 firms met at least one first-year forecast. I add 6 points because the bull needs only 54% of planned 2028 sales and Aptiv is locked in. I take off 7 because this is a third-year test. At two firms with later figures the gap grew: from 53% to 78%, and from 81% to 88%. The study has no third-year figures, so both moves are judgment. Bear 36%: one customer decides, little of its money is firm, and cash is short. The discount rate is 12%, as for other small loss-making firms in this project.
+
+**The growth test** (15% a year for five years in the bull case) **passes.** Bull sales grow 31% a year from 2026 to 2031. With only today's signed contracts and development work they grow 15%. The test is about size, not price.
+
+**Peers.** I use six firms that sell sensing chips or software for driver assistance, on enterprise value to sales: Horizon 10.1x, Arbe 8.9x, Hesai 3.6x, Ambarella 2.8x, Mobileye 1.3x and Innoviz 0.2x. The middle is 3.2x. Smart Eye (3.9x) and Cerence (1.3x) would not move it. Base and bull both get 12 times profit after rent. That is 1.5x sales in the base, near Mobileye, and 3.0x in the bull. StradVision trades at 3.9x trailing sales, leases left out. I do not use the three Korean software firms, at 37 times earnings, on which the listing was priced.
+
+## Trading: how much can you own?
+
+The median day over 60 days traded ₩430M (about US$0.3M). At a tenth of that, you could sell about ₩860M in a month of 20 trading days, or about US$0.6M. One day in December traded far more than a normal week. A daily move can reach 30% either way. The company trades only on KOSDAQ.
+
+The shares closed the first day at ₩7,200 against a listing price of ₩12,000. They have risen 64% from November's low of ₩1,887. I found no news that explains it.
+
+## Catalysts and entry
+
+- **About 30 December 2026:** 1.3M listing shares become free to sell, and the lock on new share sales ends.
+- **By late March 2027:** 2026 results. The company must explain a gap of more than 10% to its forecast.
+- **2027:** the next E2E steps, and the need for new money.
+
+I would wait. A share sale on fair terms could offer a better entry than today. What would change my mind: a quarter with royalties above ₩3B, paid E2E steps four and five, or a large contract outside Aptiv.
+
+## Main risks to owning it
+
+**Three years on, it went wrong.** Aptiv's camera sold fewer cars than planned, and Aptiv used MAXIEYE in China. The E2E project stopped after step two. Nobody bought new shares. By the end of 2027 cash was down to about ₩14.0B, and the software went to the only buyer who asked, or to nobody. Holders got about a tenth of today's price.
+
+**Accounting risk.** 78% of nine-month sales are booked by the share of work done, which needs judgment. The regulator opened a review of the 2025 accounts in April 2026. I could not find the result. The LSS funds hold 5.6% and are free to sell.
+
+**If you own it, sell on** any of these: Aptiv stops the E2E contract, cash falls below ₩25B on 30 June 2027 with no new money, or point-in-time sales stay under ₩4B for the whole of 2027. My base case has ₩8.0B of such sales and about ₩31B of cash, so none of the three fires in it.
+
+## What I could not verify
+
+- Price per car by contract. The company calls it a trade secret. The averages and the split of cars are my sums.
+- Cars fitted in 2025 and 2026, royalties alone in 2026, and the China share of sales.
+- Whether the bond due on 29 November was repaid (I assume it was), the result of the regulator's review, and what the new leases are for.
+- Full balance sheets for the first three quarters of 2025.
+- What the software and the team would sell for, and the odds that the board stops. Both are judgment. Ghost Autonomy's patents went to a buyer at no published price. If nobody ever buys, the weighted value falls to about ₩760.
+
+_(Sources: company filings on DART, including the June 2026 prospectus; Aptiv, Mobileye, Cerence, Seeing Machines, indie and Embark documents; StockAnalysis for prices and multiples; Korean press. Links are in data/research.md and in the model. 2026 quarters are reviewed, not audited.)_

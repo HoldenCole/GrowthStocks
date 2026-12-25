@@ -40,6 +40,7 @@ Verdict, price, both buying ranges from the BuyZone tab (start buying, buy more)
 - **Win, failure and weighted value must tie.** If the odds differ by case, average the wins by each case's own odds before showing them beside one overall chance.
 - **Odds used twice.** Published approval rates already include failed trials. A typical drug run through your own chain must give back the published rate.
 - **A buyer who ignores worth.** What a buyer pays must follow what the asset is worth in that case. An input that changes nothing when you move it is a fault or an irrelevance: find out which.
+- **A big idea smaller than the bull.** It must be worth clearly more today than the bull case after approval or success, on its own sales, and its odds come out of the bull's 100%. If nothing sourced is larger, leave it out.
 
 ## After the review: how to revise
 1. Read `data/skeptic_raw.md`. Settle each assumption on evidence first, write down the value and why, then change everything together and rerun once. Do not aim for or away from any verdict. If a later look makes you change an input again, say so in `review.md` with the size of the effect.
