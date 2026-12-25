@@ -50,7 +50,7 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 | ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
 | [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Model and two reviews done: Watch at $8.34, only for the PIONEER-1 trial result. Too dear on price |
 | [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Model and review done: Avoid at ₩3,090. The growth is mostly one contract with its largest owner |
-| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Model done, in its second review |
+| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Model and two reviews done: Watch at SEK 191.20, 5% above my range of SEK 136 to 182 |
 | [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Model and review done: Avoid by 11 cents at $6.44. A trial win due in the first half of 2027 would lift my range to $4.74 to $6.33 |
 
 **Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.

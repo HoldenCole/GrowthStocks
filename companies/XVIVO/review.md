@@ -1,0 +1,112 @@
+# Skeptic reviews of XVIVO and what changed
+
+**Where it stands after two reviews: Watch.** The price of 191.20 is 5% above the top of my start-buying range. The second review is first. The first review follows below, as it was written then.
+
+# Second review, 25 December 2026
+
+A new reader raised 14 points (`data/skeptic_raw_2.md`) and would not sign Start buying. I wrote rules first, then counted, then wrote all inputs in `data/spot_check.md`, then ran. **The rule now gives Watch, in all four tests.**
+
+| SEK per share, price 191.20 | Before | After |
+|---|---|---|
+| Bear / base / bull value | 30 / 155 / 411 | 32 / 140 / 380 |
+| Case odds | 39.6 / 40.6 / 19.8% | 40.1 / 35.9 / 24.0% |
+| Weighted value | 156 | 154 |
+| Odds of the big idea | 2% | 0.1% |
+| Weighted value with the idea | 176 | 155 |
+| Start buying | 152 to 203 | 136 to 182 |
+| Buy more | 122 to 152 | 106 to 136 |
+| Stricter test: weighted value | 144 | 142 |
+| Stricter test: start buying / buy more | 140 to 186 / 114 to 140 | 119 to 159 / 98 to 119 |
+| US heart approved (stricter test) | 155, range 150 to 200 | 150, range 127 to 170 |
+| US heart refused (stricter test) | 110, range 106 to 142 | 104, range 81 to 108 |
+| Signal | Start buying | **Watch** |
+
+| Top of the start range | With my odds of the idea | Without it |
+|---|---|---|
+| Three whole cases (published) | 182: Watch | 181: Watch |
+| Stricter test | 159: Watch | 158: Watch |
+
+**One rule I changed after a count, before any run.** I first wrote that the big idea's odds count companies whose sales grew fast enough. Seven of 258 did, which gives 1.3%. Most of them issued many new shares. The idea's value assumes 34 million shares, so I now count sales per share. One of 258 passes, which gives 0.1%. At 1.3% the top is 189, still Watch. The change does not decide the word.
+
+| # | Point | Verdict | What I did | Effect |
+|---|---|---|---|---|
+| 1 | 2% odds on the idea are too high and decide the signal | Right | Count of 258 companies, halved because one of two companies with pig organs in human trials is very likely the leaving customer, rounded down: 0.1% | Top of the range -11 at the new size |
+| 2 | The size is half sourced | Right | SEK 67,000 an organ, from my own 2036 prices and today's mix, not 100,000. Sales 9.3bn, not 14bn. The doubling and the 40% have no source, and the memo says so | Worth today 766, not 1,153 |
+| 3 | The memo hides that raised heart prices hold the signal up | Right | It stands on page 1. At both old prices: 132, top 149, **Avoid**. Abroad alone: top 163. US alone: top 169. The memo also says that each revision ran twice | Wording |
+| 4 | The heart price check mixes in US trial hearts | Right, my error | Taken out: 39.5M on about 52 to 102 hearts, SEK 390,000 to 760,000. 400,000 stays at the low end. At 500,000: 161, top 189. With 20% fewer hearts too: 151, top 178 | None |
+| 5 | Lung testing in 2027 is too high | Right | Rebuilt from the last four quarters without the lease entry and stock build. Base 2027 is 366M, not 419M. The quarters are in the memo | Value -11 |
+| 6 | The 92 dropouts were not slower | Right, in my favour | 70 of them reported again and are counted: 267 companies, 107 / 96 / 64. The two harsh tests are gone | Value +10. About 3 is the dropouts, about 7 the cuts, which moved with my lower sales |
+| 7 | "Companies like this" is loose, and no names are saved | Half right | Names saved in `data/processed/base_rate_companies.csv` and `base_rate_ten_years.csv`. I keep all industries, because 39 medical companies are few. With those alone, at the reader's cuts: 150 | None |
+| 8 | 104 approvals do not reproduce | Right, my error | 111 of 136 approved by March 2026, 114 of 139 by now: 82%. The reader's 84% divides later approvals by earlier decisions. Used 82% | Under +1, with the smaller write-down |
+| 9 | Bull too sells above its own cash flows | Right | In the memo: base 18% above, bull 24% above | None |
+| 10 | Bear spends too much on development | Right, by my own rule | From 2029 bear spends the same share of sales as base | Bear 30 to 32, weighted +1 |
+| 11, 12 | Buyer and leaving customer are fair | Agreed | Unchanged | None |
+| 13 | Give the chance of loss | Right | In the verdict box: 24% of the stricter mixes are worth more than the price, average return -1%, base return 2% a year | Wording |
+| 14 | No US heart sales in base in 2027 | Agreed, small | Not changed. 60 trial places at US$32,000 would be about SEK 20M | None |
+
+**What I rejected.** The reader's top of 187. My count gives lower odds for the idea, and the lung quarters give lower sales. I also did not take the 84%.
+
+**What I changed after seeing a first result.** No input. The first run gave 159 and a top of 186. The items that follow by rule (price path, exit multiples, long-run margin) made it 154 and 182. Both say Watch.
+
+**Strongest arguments against Watch.** For buying: the gap is only 5%, and one step up in exit multiples (9%) closes it. Lung testing on the old path would give 168 and Start buying. For Avoid: old heart prices, or no US heart sales at all, both give Avoid, and the stricter test is 4% from it.
+
+**Not confirmed.** The 48 US trial hearts are my estimate. The analyst's 18 cases come from a transcript. XVIVO publishes no heart price. I did not open the filings of the seven fast growers beyond sales and share counts.
+
+---
+
+# First review, as written before the second
+
+Two readers with no stake in the model checked it. One raised 15 objections (`data/skeptic_raw.md`). The other compared the figures with their sources (`data/fact_check.md`). I checked each point at source. **The rule still gives Start buying, but only just.** The price is 6% under the top of the range. Before, it was 18% under. Three of four tests now say Watch.
+
+| SEK per share, price 191.20 | Before | After |
+|---|---|---|
+| Bear / base / bull value | 38 / 187 / 387 | 30 / 155 / 411 |
+| Case odds | 30 / 50 / 20% | 39.6 / 40.6 / 19.8% |
+| Weighted value | 182 | 156 |
+| Weighted value, with my 2% odds of the big idea | 201 | 176 |
+| Start buying | 174 to 232 | 152 to 203 |
+| Buy more | 139 to 174 | 122 to 152 |
+| Stricter test: weighted value | 172 | 144 |
+| Stricter test: start buying / buy more | 162 to 215 / 133 to 162 | 140 to 186 / 114 to 140 |
+| Stricter test, US heart approved | not measured this way (230 was wrong) | 155, start buying 150 to 200 |
+| Stricter test, US heart refused | not measured this way (84 was wrong) | 110, start buying 106 to 142 |
+| Weighted return a year, 5 years / 10 years | 9% / 11% | 6% / 9% |
+
+At my 76% odds, the approved and refused values give back 144. They tie.
+
+| Top of the start range, against 191.20 | With the 2% idea | Without it |
+|---|---|---|
+| Three whole cases (published) | 203: Start buying | 184: Watch |
+| Stricter test | 186: Watch | 163: Watch |
+
+I wrote all 15 inputs with their reasons in `data/spot_check.md` before the run, put them in together, and ran once.
+
+| # | Objection | Verdict | What I did | Before to after |
+|---|---|---|---|---|
+| 1 | An approval of 230 and a refusal of 84 mix in news about lungs and the customer | Right, my error | Only the odds of the heart group move now. Replaced in the memo, WhatIf, `catalysts.md` and `sensitivity.py` | 230 / 84 to 155 / 110, from a start of 144 |
+| 2 | The margin is thin once tests are combined | Right | The four-way table stands under the verdict box. The title says "only just" | Without the idea: Start buying to Watch |
+| 3 | The chief executive said the FDA accepted the file | Right, I missed it | The memo gives both: accepted, by the call (a transcript); receipt only, in writing | No direct change in value |
+| 4 | Heart share abroad needs nearly all hearts at the centres in reach | Right | Rebuilt from registries: share of centres served times share of their hearts. Base reaches 60% of Europe's centres in 2031, for 30% of their hearts. The fastest example is SherpaPak, 27% of US hearts in four years | 2031 share 9.0 / 16.3 / 19.8% to 5.1 / 11.7 / 17.1%. Value -12 |
+| 5 | Heart sales are still at pre-launch prices | Right, I missed it | Quoted. Range worked out from sales and counts: SEK 390,000 to 760,000. Base takes 400,000. Tests: 25% higher 174, 25% lower 138, trial fee everywhere 136 | Abroad 300,000 to 400,000 (base). US 32,000 to 40,000 dollars. Value +13 and +8 |
+| 6 | Two new lung rivals cost the base nothing | Right | Share follows what happened after OCS Lung came: the field doubled and the older machine kept half. Price is flat, because I found no price cut after a rival came, but an identical fluid is new | 2031 share 8.2 / 14.2 / 18.9% to 6.5 / 10.7 / 17.6%. Value -12 for share, -4 for price |
+| 7 | Bull at 20% does not follow from its own reason | Right about the reason | New base rate: 197 US companies of this size and past growth. 39 of them grew like the bull case. That gives 19.8%, close to the old number, but the bear rises to 39.6% | Value -13 |
+| 8 | Base approval odds were raised to hit a target | Right, my error | One base rate, 76%, stated before the run. Base is 86% because the three cases must add up to it | 67% to 76% weighted. Value under +1 |
+| 9 | 67% is cautious, and panel files are left out | Right | Panel files added: 136 decided, 32 not. "Not refused" can mean "not yet", so I checked real approvals: 104, the same 76%. The heart office alone gives 85%, shown but not used. The launch date stays at the middle review time: a year earlier adds under 1 | As in 8 |
+| 10 | The trials are reported one-sidedly | Right | A table gives both trials, for and against | Wording |
+| 11 | The sell trigger is already true | Right, my error | It now counts only development put on the balance sheet: 175M today against a trigger of 200M, and never above 180M in base | Wording |
+| 12 | Say what the exit multiple means in earnings | Right | The memo says base sells at 28 times 2031 earnings and above its own cash flow value | Multiple kept |
+| 13 | Bear is about right | Agreed | Kept. At LifePort's sales multiple the weighted value is 158 | None |
+| 14 | 2027 profit is far under consensus | Right | The verdict box says the buyer pays 59 times my 2027 earnings. My guess about the analysts is marked as a guess. Short interest: 27 days of trading, no published short report found | Wording |
+| 15 | The takeover premium may count twice | Half right | Odds kept, and the no-buyer value is in the memo: 146, top 202, still Start buying | None |
+
+**Fact-check items also changed.** The 8.5M lease entry is out of the starting margin (12.7% to 11.9%), and profit after all development is -37M, not -29M. TorEx's fluid is called a copy. The "lower" price I put in TransMedics' mouth is gone. The Paragonix price is for all its boxes. US livers on a pump: 15.5%, not 12.5%. "Yes the first time" is now "not refused". Paragonix's later payments "may exceed" US$224M. US kidneys fell 0.4%, not 3%. Kidney growth in 2027 is 25%, not 30%. Peers do put some development on the balance sheet. OrganOx's sales come from its own accounts, GBP 55.2M, or 21.2 times. The loan is 85.3M.
+
+**What moved the value most.** Each input is put back to its old value alone, from the final model. Case odds took 13 away. Lung share took 12 away, and heart share abroad 12. The heart price abroad gave 13 back, and the US heart price 8. The exit multiples and long-run margin, which follow by rule, took 4. These do not add up exactly to the fall of 26, because they affect each other.
+
+**What I changed after seeing a first result.** No input. The first run gave 161. Then I brought the items that follow by rule up to date (share price path, exit multiples, long-run margin), and it became 156. The rules were written before the run. I later redefined one test of the case odds. It moves no published value.
+
+**What I rejected.** The odds of 30/55/15 for the cases (7): the count of companies gives more bear, not less bull. The heart share of 12% to 13% (4) I did not take as given, but the registries led me to 11.7%. A price for lung testing that falls 2% a year (6): no example shows it. As a test it gives 153, still Start buying. The approval odds of the heart office, 85% (9): only 40 files, and I do not know which office reviews this one.
+
+**Not confirmed.** Acceptance of the file in writing. The size of the US trial goals. SherpaPak's 27% at its source: both pages refused me. Canada's hearts are for 2023 and from a search extract. XVIVO publishes no heart price. MedTech Dive's page is not used.
+
+**Strongest argument against my verdict, which I accept as unresolved.** The signal rests on a 2% chance of a far-off idea. Below 0.8% it is Watch. The price is 22% above my weighted value. If the 92 companies that stopped reporting count as growing slower than my bull case, the value is 136 and the signal Watch. A reader who wants a margin of safety should wait for about 152, or for orders from the new heart centres.

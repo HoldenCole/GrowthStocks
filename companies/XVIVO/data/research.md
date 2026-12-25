@@ -11,10 +11,10 @@ Words used: **EVLP** = warming and testing a donor lung in a machine. **XPS** = 
 ## The 10 facts that matter most for valuation
 
 1. **The biggest customer now has its own approved rival product.** One US customer bought 132M in 2025, 16% of sales, up from 73M in 2023. [R] [2025 report, p74][ar25], [2024 report, p79][ar24] XVIVO expects sales to it to fall, "timing remains uncertain". [G] [Q3 report, p5][q3] At the division's 85% margin that is about 112M of gross profit, close to all of LTM operating profit (122M). [I]
-2. **There are now two new US rivals in lung testing, not one.** LungFX (22 June 2026) and Traferox TorEx (15 July 2026). TorEx uses its own fluid. [R] [FDA on LungFX][lungfx], [FDA on TorEx][torex] One broker puts the loss at only 4% to 6% of group sales. [C] [SB1][sb1]
+2. **There are now two new US rivals in lung testing, not one.** LungFX (22 June 2026) and Traferox TorEx (15 July 2026). The FDA calls TorEx's fluid "identical in composition and key characteristics" to STEEN. [R] [FDA on LungFX][lungfx], [FDA on TorEx][torex] One broker puts the loss at only 4% to 6% of group sales. [C] [SB1][sb1]
 3. **The European heart trial narrowly missed its main goal.** Events were 19% against 30% on ice, p = 0.059. The authors write "there was not a significant difference in the primary endpoint". [R] [Lancet][lancet] The often quoted 76% cut in severe early failure is a secondary result.
 4. **The US heart launch date looks tight.** Management aims for "late 2027". [G] [Q3 call][c3] Seven similar FDA reviews took 351 to 982 days, median 512. That points to January to February 2028. Three of the seven were fast enough for 2027. [I] [FDA files][pmax]
-5. **Profit depends on putting development on the balance sheet.** LTM operating profit is 122M. If all development were expensed it would be about **-29M**. [I] [Q3 report][q3], [2025 year-end][ye25]
+5. **Profit depends on putting development on the balance sheet.** LTM operating profit is 122M. If all development were expensed it would be about **-29M**, or -37M without the first-time lease entry of 8.5M (note 5: operating profit, booked as a receivable, not cash). [I] [Q3 report][q3], [2025 year-end][ye25]
 6. **Free cash flow is about 31M, not 175M.** Data sites leave out 175M of capitalised development. [I] [Q3 report][q3]
 7. **Growth is back, partly for one-off reasons.** Organic +30% in nine months. [R] Q3 had about 19M of help: 8.5M from an accounting change on leased machines and 10M of customer stocking. [R] [Q3 report, p13][q3] Without it, Q3 grew about 24% in kronor, not 34%. [I]
 8. **Lung is still the company.** Lung 59%, liver 18%, heart 9%, kidney 9%, services 6% of nine-month sales. [I] [Q3 report][q3]
@@ -40,7 +40,7 @@ Words used: **EVLP** = warming and testing a donor lung in a machine. **XPS** = 
 | Patent list with expiry dates | Reports say only "10 years" of write-off. US patents seen in search, ownership not confirmed |
 | FMP estimates | Refused on this plan (`raw/fmp_estimates.json`) |
 | Q1 2021 balance sheet; calls for Q1 2024 and 2021 strategy day | Image page; empty transcripts |
-| Whether the FDA formally accepted (filed) the heart application | Release says "received" only |
+| FDA acceptance of the heart application in writing | The chief executive said "accepted by the FDA in September" on the Q3 call (transcript). [G] [Q3 call][c3] The release and the Q3 report say "received" only |
 
 ## A. Segments
 
@@ -286,8 +286,8 @@ Buyers in 2020, 2021 and 2023 are under water today at 236, 335 and 275. [I]
 
 | Target | Buyer | Price | Price / prior sales |
 |---|---|---|---|
-| OrganOx | Terumo, Oct 2025 | US$1.5bn [Oxford][ox] | 21.7x 2024 sales of US$69.1M. [S] [MarketScreener][oxms] |
-| Paragonix | Getinge, Sept 2024 | US$253M + up to 224M [Getinge][para] | 5.9x to 11.1x 2023 sales of US$43.1M |
+| OrganOx | Terumo, Oct 2025 | US$1.5bn [Oxford][ox] | About 21x 2024 sales of GBP 55.226M (US$70.6M at the 2024 average rate). [R] [OrganOx accounts][oxacc] |
+| Paragonix | Getinge, Sept 2024 | US$253M, later payments "may exceed" 224M [Getinge][para] | 5.9x to 11.1x 2023 sales of US$43.1M |
 | XVIVO today | | EV about US$555M | 6.1x LTM |
 
 [I] Getinge paid SEK 1,555M of the extra amount in 2025 because Paragonix beat its goals. [R] [Getinge 2025 report][getar]
@@ -352,7 +352,7 @@ Buyers in 2020, 2021 and 2023 are under water today at 236, 335 and 275. [I]
 
 | Transplants | World 2024 | US 2024 | US 2025 | US from DCD donors, 2024 |
 |---|---|---|---|---|
-| Kidney | 110,467 | 28,492 | 27,573 | 30.5% |
+| Kidney (US 2025 is UNOS, 2024 is SRTR: different bases. UNOS alone says 102 fewer, -0.4%) | 110,467 | 28,492 | 27,573 | 30.5% |
 | Liver | 42,497 | 11,458 | 12,344 | 26.7% |
 | Heart | 10,287 | 4,636 | MISSING | 17.1% |
 | Lung | 8,236 | 3,404 | MISSING | n/d |
@@ -366,7 +366,7 @@ World: [global registry][godt]. US: [SRTR][srtr], [UNOS][unos]. **US deceased do
 |---|---|---|
 | Lung | XVIVO, most clinics | XVIVO leads. Two new US rivals. TransMedics US sales only about US$2M in Q3 |
 | Heart | Ice, Paragonix box | 12% of US adult hearts since 2018, TransMedics. XVIVO: half of Australian DBD hearts |
-| Liver | Ice | 12.5% of US livers in 2023, 37.2% of DCD livers. [Study][jama] TransMedics, OrganOx. XVIVO over half of Europe |
+| Liver | Ice | 15.5% of US livers in 2023, 50.0% of DCD livers. [Study](https://doi.org/10.1097/TP.0000000000005290) (The page behind my earlier 12.5% refused access) TransMedics, OrganOx. XVIVO over half of Europe |
 | Kidney | Ice | Organ Recovery Systems pumps, XVIVO, Paragonix KidneyVault (cleared Oct 2024, [FDA][k23]). Shares MISSING |
 
 **Rivals**
@@ -374,7 +374,7 @@ World: [global registry][godt]. US: [SRTR][srtr], [UNOS][unos]. **US deceased do
 | Company | Sales | Position |
 |---|---|---|
 | TransMedics | US$203M in Q3 2026 (+41%), 2026 guidance US$764M to 774M | Liver about 150M, heart about 33M of Q3 US sales. Owns planes. [R] [Results][tm], [Call][tmc] |
-| OrganOx (Terumo) | US$69.1M in 2024 | Warm liver. UK: GBP 30,000 a year lease, GBP 6,000 per set. [NICE][nice] |
+| OrganOx (Terumo) | GBP 55.2M in 2024 [Accounts][oxacc] | Warm liver. UK: GBP 30,000 a year lease, GBP 6,000 per set. [NICE][nice] |
 | Paragonix (Getinge) | US$43.1M in 2023 | Cold boxes for all organs |
 | Bridge to Life | private | First US clearance for cold pumped livers, Jan 2026. [FDA][btlfda] Raised US$110M in Aug 2026. [News][btl] |
 | Organ Recovery Systems | private | LifePort kidney pump |
@@ -413,7 +413,7 @@ World: [global registry][godt]. US: [SRTR][srtr], [UNOS][unos]. **US deceased do
 
 1. Core lung demand is spreading. Kit sales outside the largest customer rose 92% in nine months. [G] [Q3 call][c3]
 2. Europe can now buy the heart box. France pays. Australia went from about 30% of DBD hearts in 2024 to above 50% in 2026. [G] [Q4 2025 call][c425], [Q1 call][c1]
-3. The US heart prize is real. 4,636 hearts at the US$32,000 trial fee is US$148M a year, or 1.56bn kronor, against 65M of heart sales in nine months. [I] [SRTR][srtr], [Q3 2024 call][c324]
+3. The US heart prize is real. 4,636 hearts at US$32,000, the trial's cost recovery, is US$148M a year, or 1.56bn kronor, against 65M of heart sales in nine months. [I] [SRTR][srtr], [Q3 2024 call][c324]
 4. New rules push US agencies to use more organs. [R] [Medicare][cms]
 5. Buyers paid 6 to 22 times sales for peers. No holder has control. [I]
 6. No need for new shares: net cash, and positive cash flow in 2026.
@@ -459,7 +459,7 @@ Company dates: [Q3 report][q3]. Others: sections B and I.
 
 | Item | Figure | Source |
 |---|---|---|
-| US heart trial fee | US$32,000 per case | [G] [Q3 2024 call][c324] |
+| US heart, cost recovery in the trial (not a sale price; the US price is "not yet decided", Q1 2026 call) | US$32,000 per case | [G] [Q3 2024 call][c324] |
 | Same, check | 3 patients gave about 1M in Q3 2026, or about US$35,000 each | [I] [Q3 call][c3] |
 | Heart margin today | Below the rest of the range. "A couple of years post-launch" to fix | [G] [Q2 call][c2] |
 | Machine use against cold storage | about 10 times the sales per organ | [G] [Q4 2025 call][c425] |
@@ -540,3 +540,23 @@ Company dates: [Q3 report][q3]. Others: sections B and I.
 [bdo]: https://www.bdo.com/insights/industries/healthcare/guide-to-cms-final-fy-2027-medicare-inpatient-prospective-payment-systems-ipps-regulations
 [acs]: https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/kidney-xenotransplantation-reaches-two-major-clinical-milestones/
 [cryo]: https://pmc.ncbi.nlm.nih.gov/articles/PMC10256770
+
+## M. Added after the review, 25 December 2026
+
+- **Heart prices are still from before the launch.** The finance chief said sales are "still at pre-launch pricing". [G] [Q2 call][c2] Sales against counts give SEK 390,000 to 760,000 per heart, with some machines and kits. [I] See the HeartUS tab, part C.
+- **Hearts by region, 2024.** Europe 2,899 (43 countries), Australia 105, New Zealand 17, Canada 184 (2023, seen in a search extract). [R] [ANZOD][anz]
+- **US heart trial.** It met both goals set in advance: 92.1% success at 30 days, 91.4% alive at one year. One arm, no control group. The size of the goals was not found. [R]
+- **European heart trial at one year.** Bad outcomes 33% against 47%, survival 92% against 86%. Secondary results. [R] [Q3 report][q3]
+- **FDA base rate.** 136 files decided (sent in fiscal 2023 and 2024), 32 refused, withdrawn or deleted: 76% were not. By 31 March 2026 the FDA had approved 111 of the 136 (82%), some after a first refusal. By December 2026 it had approved 114 of 139 filed. An earlier note said 104: it counted by the day of the decision and was wrong. [R] Tables 1.7 and 1.9, and the FDA approval database (api.fda.gov/device/pma.json)
+- **US lung testing.** 3% of transplants (2015 to 2018), 6.3% (2018 to 2022, 51% of them on the older machine), 9% (March 2023 to June 2025). [R] Links in the MarketShare tab
+- **Refused or not reached:** Business Wire, MassDevice, CB Insights, Fierce Biotech, digitalhealth.net, MedTech Dive (refused); donatelife.gov.au (connection dropped). Nothing from them is used, except that the SherpaPak 27% share was seen in search extracts and is marked so.
+
+**Added after the second review, 25 December 2026**
+
+- **US trial hearts.** Sales of the US continued-access trial were SEK 8M in Q4 2025, 10M in Q1 2026 and 1M in Q2. [R] [2025 year-end, Q1 and Q2 reports] An analyst put the Q4 cases at 18, and the 60 places were full by March. [G] [Q4 2025 call][c425], [Q1 call][c1] About 48 US hearts since October 2025 is my estimate. [I]
+- **Heart box sales** were "limited" in both the first and second quarter, and customers hold "a few kits as safety stock". [G] [Q2 call][c2]
+- **Lung testing by quarter,** my split of Thoracic sales: 72.6, 86.3, 80.8, 86.0 from Q4 2025 to Q3 2026. Without the lease entry and stock build the last is 67.5. [I] Organic tab
+- **How companies like this grew.** 289 US companies, 267 with a later report, 70 of those dropped out within five years. For ten years: 258 companies, 7 grew sales 25.5% a year, 1 grew sales per share 24.6% a year. [R] SEC frames and company data. Names: `processed/base_rate_companies.csv` and `processed/base_rate_ten_years.csv`
+
+[oxacc]: https://find-and-update.company-information.service.gov.uk/company/06557113/filing-history
+[anz]: https://anzdata.syd1.digitaloceanspaces.com/assets/common/ANZOD_AR-2025-Section-7_F.pdf
