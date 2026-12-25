@@ -17,6 +17,16 @@ Checked again on 24 December 2026 by opening each page. Amounts in US$ millions 
 
 Runway guidance was checked too. The [third-quarter release](https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm) says cash lasts "into mid-2029" with "an additional $200 million expected to be drawn". My base case without share sales runs out in the first half of 2029.
 
+## Added 25 December 2026: new alpha-1 patients
+
+| Input | In the model | In the source | Source |
+|---|---|---|---|
+| New US patients a year, net of deaths | 150 / 300 / 600 | Medicare plasma users: 1,542 (2020), 1,645 (2023), 1,638 (2025) | [Medicare yearly file](https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256) |
+| Same, from a test lab | 675 finds a year in base, before deaths | 515,480 tested from 2003 to 2017, 0.4% severe; more than 100,000 tests a year by 2017, so about 400 finds | [US National Detection Program](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7168939/) |
+| Patients already found | 10,000 / 12,500 / 15,000 | 10,000 to 15,000 | [Beam at UBS](https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/) |
+
+Sums and reasons: `data/new_patients.md`.
+
 ## Adjustments to reported history
 
 - **Restricted cash** (6.7) is moved from cash to other assets, so the cash line ties to the filing's cash and securities.
