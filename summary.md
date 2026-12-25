@@ -44,11 +44,11 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 36 | [Kyverna Therapeutics (KYTX)](companies/KYTX/writeup.docx) | $5.29 | Too dear | $2.01 to $2.68 | $1.70 to $2.01 |  | -7% |
 | 37 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
 | 38 | [IperionX (IPX)](companies/IPX/writeup.docx) | $12.33 | Too dear | $2.20 to $2.93 | $1.65 to $2.20 |  | -19% |
-| 39 | [Cartesian Therapeutics (RNAC)](companies/RNAC/writeup.docx) | $5.62 | Too dear | $2.35 to $3.14 | $1.81 to $2.35 |  | -5% |
-| 40 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
-| 41 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
-| 42 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥422.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
-| 43 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
+| 39 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
+| 40 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
+| 41 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥422.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
+| 42 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
+| 43 | [Cartesian Therapeutics (RNAC)](companies/RNAC/writeup.docx) | $5.62 | Too dear | $1.91 to $2.68 | $1.43 to $1.91 |  | -8% |
 | 44 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,350 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
 | 45 | [Hyliion (HYLN)](companies/HYLN/writeup.docx) | $2.06 | Too dear | $0.32 to $0.42 | $0.26 to $0.32 |  | -17% |
 | 46 | [Clarity Pharmaceuticals (CU6)](companies/CU6/writeup.docx) | A$2.10 | Too dear | A$0.62 to A$0.83 | A$0.49 to A$0.62 |  | -13% |
@@ -99,11 +99,11 @@ The return is what today's price earns if my average five-year price forecast is
 | Kyverna Therapeutics | 2 | 4 | 1 | 1 |
 | Oculis Holding | 2 | 3 | 3 | 1 |
 | IperionX | 2 | 4 | 2 | 1 |
-| Cartesian Therapeutics | 2 | 3 | 1 | 1 |
 | Intuitive Machines | 2 | 3 | 2 | 1 |
 | ONWARD Medical | 2 | 3 | 2 | 1 |
 | Innovacell | 2 | 2 | 3 | 1 |
 | StradVision | 2 | 3 | 2 | 1 |
+| Cartesian Therapeutics | 2 | 3 | 1 | 1 |
 | S.Biomedics | 2 | 3 | 2 | 1 |
 | Hyliion | 1 | 3 | 3 | 1 |
 | Clarity Pharmaceuticals | 2 | 2 | 3 | 1 |
