@@ -65,6 +65,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'LYNX':('Lyntris', 2132582, 's/LYNX', 'USD', 'ITA'),
  'BIOA':('BioAge Labs', 1709941, 's/BIOA', 'USD', 'XBI'),
  'WVE': ('Wave Life Sciences', 1631574, 's/WVE', 'USD', 'XBI'),
+ 'GERN': ('Geron', 886744, 's/GERN', 'USD', 'XBI'),
+ '3993': ('PKSHA Technology', None, 'a/TYO-3993', 'JPY', 'SPY'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
  'IMCR': ('Immunocore', 1671927, 's/IMCR', 'USD', 'XBI'),
  'PRTA': ('Prothena', 1559053, 's/PRTA', 'USD', 'XBI'),

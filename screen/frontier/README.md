@@ -1,4 +1,4 @@
-# Frontier search: what eight studies found
+# Frontier search: what nine studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -175,3 +175,17 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Seeing Machines (SEE, London) | Cameras that watch drivers | 3.13p | About 11% a year | Dropped: short of cash |
 
 **Lesson.** A famous backer is not a reason to buy. The useful sign is cash already paid and trials paid for by someone else, at a share price near the cash.
+
+## Ninth search: start from the price, then look for the frontier
+
+[Full page](cheap_first.md). I began with 23,421 listed companies, kept every one that is cheap on a plain measure, and only then looked for frontier work inside. **Nothing is both a good frontier company and fairly priced.** Two names got a page. In past years, cheap names with sales did no better than dear ones: the middle one lost 35% in three years. Names near their cash lost 33%, against 66% for dearer ones, but only a third beat an index fund.
+
+| Name | What it does | Price, December 2026 | Result | State |
+|---|---|---|---|---|
+| [PKSHA](../ideas/3993.md) (3993, Tokyo) | AI agents for Japanese companies | ¥2,798 | About 15% a year | Being researched. Fair price, but only partly frontier |
+| [Geron](../ideas/GERN.md) (GERN) | Drug that blocks telomerase | $0.99 | About 10% a year | Being researched. Its patent ends about 2037 |
+| MapLight (MPLT) | Brain circuit drug for schizophrenia | $6.85 | Needs 59% odds, I give 25% | Near miss, below its cash |
+| Lexeo (LXEO) | Gene therapy for a fatal heart disease | $3.17 | Needs over 100% odds | Watch, reports in the second half of 2027 |
+| Neurogene (NGNE) | Gene therapy for Rett syndrome | $19.08 | Needs over 100% odds | Watch, reports in the second half of 2027 |
+
+**Lesson.** Cheap and growing nearly always means ordinary. Where a frontier company is cheap, there is a reason you can name: a failed trial, one drug, or nothing to sell before 2030.
