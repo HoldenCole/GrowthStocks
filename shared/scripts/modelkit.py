@@ -584,11 +584,11 @@ class Model:
         r += 1; m.put(ws, r, 1, 'The weighted IRR above is the return on the probability-weighted future price. It is higher than the average of the IRRs because one big winner lifts the mean.', italic=True)
         r += 2; m.put(ws, r, 1, 'When to buy: see the BuyZone tab.', bold=True)
         r += 1; m.put(ws, r, 1, 'Bear case loss from current price'); m.put(ws, r, 2, f"=B{V['UP']}", 'p')
-        r += 2; m.sec(ws, r, 'How sensitive is the answer to the probabilities?', 6); r += 1; m.head(ws, r, ['Bear probability', 'Bull probability', 'Base probability', 'Weighted value', 'vs price', 'Signal, big idea left out'])
+        r += 2; m.sec(ws, r, 'How sensitive is the answer to the probabilities?', 6); r += 1; m.head(ws, r, ['Bear probability', 'Bull probability', 'Base probability', 'Weighted value', 'vs price', 'Price against this value (for the signal see BuyZone)'])
         for bp in (.2, .3, .4, .5, .6):
             for up in (.1, .2, .3):
                 if bp+up > .95: continue
-                r += 1; m.put(ws, r, 1, bp, 'p', BLUE); m.put(ws, r, 2, up, 'p', BLUE); m.put(ws, r, 3, f'=1-A{r}-B{r}', 'p'); m.put(ws, r, 4, f"=A{r}*$B${V['val']}+C{r}*$C${V['val']}+B{r}*$D${V['val']}", 'px'); m.put(ws, r, 5, f"=D{r}/{m.G['price']}-1", 'p'); m.put(ws, r, 6, f"=IF(D{r}*(1-{m.G['mos']})>={m.G['price']},\"Buy more\",IF(D{r}>={m.G['price']},\"Start buying\",\"Too dear\"))")
+                r += 1; m.put(ws, r, 1, bp, 'p', BLUE); m.put(ws, r, 2, up, 'p', BLUE); m.put(ws, r, 3, f'=1-A{r}-B{r}', 'p'); m.put(ws, r, 4, f"=A{r}*$B${V['val']}+C{r}*$C${V['val']}+B{r}*$D${V['val']}", 'px'); m.put(ws, r, 5, f"=D{r}/{m.G['price']}-1", 'p'); m.put(ws, r, 6, f"=IF(D{r}*(1-{m.G['mos']})>={m.G['price']},\"25% or more below value\",IF(D{r}>={m.G['price']},\"Below value\",\"Above value\"))")
         ws.column_dimensions['A'].width = 62
         for x in 'BCDEF': ws.column_dimensions[x].width = 17
         m.V = V; m.checks += [('Probabilities sum to 100%', f"=ABS(Valuation!E{V['prob']}-1)<0.0001"), ('Method weights sum to 100% in each case', f"=ABS(SUM(Valuation!B{V['s:w_dcf']}:D{V['s:w_cust']})-3)<0.0001")]
