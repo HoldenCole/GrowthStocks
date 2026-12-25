@@ -1,0 +1,323 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price at close,2.10,AUD,2026-12-24,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary; shared/data/raw/px_CU6.json
+px_prev,Share price at close,2.13,AUD,2026-12-23,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+px_52w_high,52-week high,4.26,AUD,2026-03-17,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary; day the Co-PSMA data were shown
+px_52w_low,52-week low,1.34,AUD,2026-11-04,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+px_ath,All-time high,8.975,AUD,2024-09-23,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+px_atl,All-time low,0.36,AUD,2022-06-23,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+adv_60d,"Average daily value traded, 60 sessions",6300000,AUD,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,close times volume
+adv_60d_median,"Median daily value traded, 60 sessions",5150000,AUD,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,close times volume
+adv_20d,"Average daily value traded, 20 sessions",6430000,AUD,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,close times volume
+move_btd,One-day move on Breakthrough status,23.5,percent,2026-11-12,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+move_btd_next,Next-day move,-11.5,percent,2026-11-13,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+move_copsma_abs,One-day move on Co-PSMA abstract,24.8,percent,2026-02-16,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+move_copsma_data,One-day move on full Co-PSMA data,-6.1,percent,2026-03-17,reported,https://stockanalysis.com/quote/asx/CU6/history/,secondary
+shares_out,Ordinary shares on issue,373081230,shares,2026-12-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,
+options_out,Options on issue,32166657,options,2026-12-08,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,first look had 20.1M (30 June count)
+fd_shares,Shares plus all options,405247887,shares,2026-12-08,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,simple sum; no treasury method
+options_pct,Options as share of ordinary shares,8.62,percent,2026-12-08,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,
+mcap,Market value,783.47,AUD million,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,373081230 x 2.10
+mcap_fd,Market value with all options counted as shares,851.02,AUD million,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,405247887 x 2.10; ignores strike cash
+shares_fy21,Shares on issue,190418260,shares,2021-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,restated for the 20-for-1 split of 13 July 2021
+shares_fy22,Shares on issue,257938769,shares,2022-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02568447,
+shares_fy23,Shares on issue,260662670,shares,2023-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02702043,
+shares_fy24,Shares on issue,311645897,shares,2024-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02860766,
+shares_fy25,Shares on issue,321471612,shares,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+shares_fy26,Shares on issue,372971230,shares,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+wavg_shares_fy26,Weighted average shares,368025868,shares,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_30jun26,Options on issue,20204797,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_avg_strike,Average option strike,2.036,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_aug26,Options granted to staff,9374557,options,2026-08-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122289,strike not in the notice; AR says 10 percent above 5-day average price for service options
+opt_dec26,Options granted to two executives,2628866,options,2026-12-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,
+opt_dec26_strike,Strike of December 2026 executive options,2.031,AUD,2026-12-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176421,expire 1 July 2031
+opt_a_n,Options expiring Oct 2030,5169436,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_a_k,"Strike, Oct 2030 options",2.53,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_b_n,Options expiring Jul 2030,2262087,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_b_k,"Strike, Jul 2030 options",2.30,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_c_n,Options expiring Jul 2028,2306338,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_c_k,"Strike, Jul 2028 options",0.79,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_d_n,Options expiring 2027 (two lots),3915654,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,1994573 plus 1921081
+opt_d_k,"Strike, 2027 options",0.508,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_e_n,"Options expiring Nov 2028, lot 1",1692023,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_e_k,"Strike, Nov 2028 lot 1",0.793,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_f_n,"Options expiring Nov 2028, lot 2",1001946,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_f_k,"Strike, Nov 2028 lot 2",0.721,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_g_n,Options expiring Jul 2029,1289120,options,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+opt_g_k,"Strike, Jul 2029 options",5.505,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,far out of the money
+ipo_shares,Shares sold at listing,65714286,shares,2021-08-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+ipo_price,Listing price,1.40,AUD,2021-08-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+ipo_raise,Money raised at listing,92,AUD million,2021-08-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+raise24_shares,Shares issued in 2024 raise,47444105,shares,2024-04,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799405,placement plus entitlement offer
+raise24_price,2024 raise price,2.55,AUD,2024-03-26,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789381,
+raise24_total,2024 raise total,121,AUD million,2024-04,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799405,
+raise24_disc,2024 raise discount to last close,10.5,percent,2024-03-26,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789381,last close 2.85
+raise25_shares,Shares issued in 2025 placement,48485212,shares,2025-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02973216,
+raise25_price,2025 placement price,4.20,AUD,2025-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02973216,
+raise25_total,2025 placement total,203,AUD million,2025-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02973216,before costs
+raise25_prem,2025 placement premium to last close,2.2,percent,2025-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02973216,
+raise25_vs_now,Price now against 2025 placement price,-50.0,percent,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,2.10 / 4.20
+rest_pct,Rest super fund holding,6.37,percent,2026-11-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174112,up from 5.07 on 16 Nov 2026; only current holder above 5 percent found
+rest_shares,Rest super fund holding,23783553,shares,2026-11-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174112,
+vang_pct,Vanguard holding when it fell below 5 percent,4.893,percent,2026-12,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174853,
+citi_shares,Citigroup holding when it fell below 5 percent,17101680,shares,2026-12,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176870,had been 6.13 percent on 3 Dec
+taylor_shares,Executive chair interest in shares,16285811,shares,2026-12-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176955,
+taylor_options,Executive chair options,6722890,options,2026-12-07,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176955,
+parker_shares,CEO shares,1013000,shares,2026-04-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085268,after sale
+parker_sale_n,CEO shares sold,360896,shares,2026-04-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085268,notice says to meet tax on option exercise
+parker_sale_p,CEO sale price,3.0555,AUD,2026-04-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085268,
+top20_pct,Top 20 holders,59.16,percent,2026-09-22,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+holders_n,Number of holders,10946,holders,2026-09-22,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+short_latest,Short positions,8.71,percent of shares,2026-12-18,reported,https://download.asic.gov.au/short-selling/RR20261218-001-SSDailyAggShortPos.csv,
+short_latest_n,Short positions,32498993,shares,2026-12-18,reported,https://download.asic.gov.au/short-selling/RR20261218-001-SSDailyAggShortPos.csv,
+short_dec24,Short positions,1.76,percent of shares,2024-12-31,reported,https://download.asic.gov.au/short-selling/RR20241231-001-SSDailyAggShortPos.csv,
+short_apr25,Short positions,7.90,percent of shares,2025-04-30,reported,https://download.asic.gov.au/short-selling/RR20250430-001-SSDailyAggShortPos.csv,
+short_jul25,Short positions,9.22,percent of shares,2025-07-24,reported,https://download.asic.gov.au/short-selling/RR20250724-001-SSDailyAggShortPos.csv,day of placement
+short_oct25,Short positions,4.51,percent of shares,2025-10-31,reported,https://download.asic.gov.au/short-selling/RR20251031-001-SSDailyAggShortPos.csv,
+short_mar26,Short positions,8.58,percent of shares,2026-03-31,reported,https://download.asic.gov.au/short-selling/RR20260331-001-SSDailyAggShortPos.csv,
+short_oct26,Short positions,10.13,percent of shares,2026-10-30,reported,https://download.asic.gov.au/short-selling/RR20261030-001-SSDailyAggShortPos.csv,
+short_nov13,Short positions,10.43,percent of shares,2026-11-13,reported,https://download.asic.gov.au/short-selling/RR20261113-001-SSDailyAggShortPos.csv,"peak found, day after Breakthrough jump"
+cash_sep26,Cash plus term deposits,152.898,AUD million,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,bank 78.958 plus deposits 73.940
+cash_jun26,Cash plus term deposits,178.25,AUD million,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+cash_jun25,Cash plus term deposits,84.1,AUD million,2025-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,before the July 2025 placement
+debt,Borrowings,0,AUD million,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,
+ev,Market value less cash,630.6,AUD million,2026-12-24,inference,https://stockanalysis.com/quote/asx/CU6/history/,783.47 less 152.90; basic shares
+cash_per_share,Cash per share,0.41,AUD,2026-09-30,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,
+ocf_q1fy27,Operating cash flow,-23.146,AUD million,Q1FY2027,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,
+ocf_q4fy26,Operating cash flow,-19.262,AUD million,Q4FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120601,after 9.714 tax refund
+ocf_q3fy26,Operating cash flow,-25.486,AUD million,Q3FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088630,
+ocf_q2fy26,Operating cash flow,-25.099,AUD million,Q2FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054833,
+ocf_q1fy26,Operating cash flow,-22.695,AUD million,Q1FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019122,
+runway_q,Quarters of cash on the company form,6.6,quarters,2026-09-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,152.898 / 23.146; ends about May 2028 on flat spending
+ocf_fy26,Operating cash flow,-92545988,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+ocf_fy25,Operating cash flow,-54769024,AUD,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+ocf_fy24,Operating cash flow,-43237103,AUD,FY2024,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02860766,
+ocf_fy23,Operating cash flow,-27499957,AUD,FY2023,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02702043,
+ocf_fy22,Operating cash flow,-13313918,AUD,FY2022,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02568447,
+loss_fy26,Loss for the year,-107241828,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+loss_fy25,Loss for the year,-64295435,AUD,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+rd_fy26,Research and development expense,-91077196,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+rd_fy25,Research and development expense,-66879422,AUD,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+corp_fy26,Corporate and commercial expense,-27829479,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,2.4 times the year before
+corp_fy25,Corporate and commercial expense,-11677431,AUD,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+trials_fy26,Clinical trial cost inside R&D,70534798,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+sbc_fy26,Share-based pay,10110577,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+rdti_fy26,R&D tax refund booked,10526335,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,not sales
+rdti_fy25,R&D tax refund booked,9462828,AUD,FY2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+rdti_fy24,R&D tax refund booked,11506665,AUD,FY2024,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,see accounts.csv for page
+rdti_cash_may26,R&D tax refund received,9.8,AUD million,2026-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093858,
+rdti_age_limit,"Age limit for cash refund, drug research, in the bill",15,years,from 2028-07-01,reported,https://www.rsm.global/australia/insights/rdti-measures-introduced-parliament-minimal-changes,adviser note on the bill of 27 Oct 2026; not yet law; company dates from April 2010
+rdti_last,Last year with a cash refund if the bill passes,2028,fiscal year,bill of 2026-10-27,inference,https://www.rsm.global/australia/insights/rdti-measures-introduced-parliament-minimal-changes,my reading of the company start date
+interest_fy26,Interest received,6725619,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+nol,"Unused tax losses, unrecognised",208996583,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,all Australian; tax effect 62.7M at 30 percent
+nol_tax,Tax value of unused losses,62698975,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+fx_sens,Loss or gain for a 5 cent move in USD/AUD,3642543,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+employees,Employees,100,people,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+sales_fy26,Product sales,0,AUD,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+contingent_ms,Contingent milestones under licences,10798197,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+contingent_fy27,Part that may fall due in FY2027,510964,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,
+early_term,Cost if supply contracts end early,8734896,AUD,2026-06-30,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,note 24
+ansto_roy_lo,"ANSTO royalty, low end",2,percent of net sales,2010 licence,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,covers the copper cage chemistry
+ansto_roy_hi,"ANSTO royalty, high end",5,percent of net sales,2010 licence,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+ansto_sub,ANSTO share of sublicence income,25,percent,2010 licence,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+um_roy_lo,"Melbourne University royalty, low end",2.5,percent of net sales,2020 deeds,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,includes PSMA family
+um_roy_hi,"Melbourne University royalty, high end",5,percent of net sales,2020 deeds,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+um_sub_lo,"Melbourne University share of sublicence income, low",10,percent,2020 deeds,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+um_sub_hi,"Melbourne University share of sublicence income, high",30,percent,2020 deeds,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02410934,
+patent_exp,PSMA compound patent expiry,2038.43,year,US 5 June 2038,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02458502,before any extension
+clarify_n,CLARIFY patients dosed,383,patients,2026-10-27,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157562,
+clarify_mbq,Dose,200,MBq,Phase 3,reported,https://clinicaltrials.gov/study/NCT06056830,
+clarify_sites,CLARIFY sites,34,sites,2026,reported,https://clinicaltrials.gov/study/NCT06056830,"29 US, 4 Australia, 1 Puerto Rico"
+clarify_start,CLARIFY first patient,2023.97,year,2023-12-22,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758020,34 months to fill
+amplify_n,AMPLIFY patients dosed,232,patients,2026-03,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03070114,planned about 220; first look had about 220
+amplify_plan,AMPLIFY planned patients,220,patients,2024-10-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02866956,
+amplify_sites,AMPLIFY sites,22,sites,2026,reported,https://clinicaltrials.gov/study/NCT06970847,
+amplify_fu,AMPLIFY follow-up per patient,52,weeks,Phase 3,reported,https://clinicaltrials.gov/study/NCT06970847,ended 19 Nov 2026 [03167612]
+topline_from,Both trials: topline window opens,2027.0,year,H1 2027,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,first half of calendar 2027
+topline_to,Both trials: topline window closes,2027.5,year,H1 2027,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160364,
+cobra_n,COBRA evaluable patients,42,patients,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,52 enrolled; prior scan negative or unclear
+cobra_cdr_d0_lo,"COBRA correct detection rate, same day, low reader",21.4,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,AMPLIFY main measure
+cobra_cdr_d0_hi,"COBRA correct detection rate, same day, high reader",28.6,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_cdr_d1_lo,"COBRA correct detection rate, next day, low reader",28.6,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_cdr_d1_hi,"COBRA correct detection rate, next day, high reader",38.1,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_ppv_d0_lo,"COBRA region PPV, same day, low",39.1,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,AMPLIFY main measure
+cobra_ppv_d0_hi,"COBRA region PPV, same day, high",44.8,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_ppv_d1_lo,"COBRA region PPV, next day, low",32.7,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_ppv_d1_hi,"COBRA region PPV, next day, high",43.3,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_det_d0_lo,"COBRA detection rate, same day, low",44,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,no truth check needed
+cobra_det_d0_hi,"COBRA detection rate, same day, high",58,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_det_d1_lo,"COBRA detection rate, next day, low",58,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_det_d1_hi,"COBRA detection rate, next day, high",80,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cobra_mgmt,COBRA change of treatment plan,48,percent,2024-02,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02773419,
+cop_n,Co-PSMA patients,50,patients,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,"one site, investigator-led"
+cop_pos_cu,"Co-PSMA positive scans, copper next day",78,percent,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,39 of 50
+cop_pos_ga,"Co-PSMA positive scans, gallium at 1 hour",36,percent,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,18 of 50
+cop_les_cu,"Co-PSMA lesions per patient, copper",1.26,lesions,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,
+cop_les_ga,"Co-PSMA lesions per patient, gallium",0.48,lesions,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,
+cop_ratio,Co-PSMA lesion ratio,2.63,ratio,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,95 percent range 1.64 to 4.20
+cop_tp_cu,"Co-PSMA true positive, copper",71,percent,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,24 of 34 with a truth check
+cop_tp_ga,"Co-PSMA true positive, gallium",29,percent,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,10 of 34
+cop_notruth,Co-PSMA patients with no truth check,16,patients,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,of 50
+cop_mgmt,Co-PSMA patients with changed plan,22,patients,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,of 50
+cop_suv_cu,"Co-PSMA peak uptake, copper",13.6,SUVmax,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,
+cop_suv_ga,"Co-PSMA peak uptake, gallium",5.3,SUVmax,2026-03-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072992,
+prop_n,PROPELLER patients at the Phase 3 dose,18,patients,2023-02-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631037,30 in all
+prop_r1_cu,"PROPELLER cancer found, copper, reader 1",100,percent,2023-02-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631037,
+prop_r1_ga,"PROPELLER cancer found, gallium, reader 1",77.8,percent,2023-02-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631037,
+prop_r2_cu,"PROPELLER cancer found, copper, reader 2",85.7,percent,2023-02-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631037,
+prop_r2_ga,"PROPELLER cancer found, gallium, reader 2",83.3,percent,2023-02-14,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631037,
+disco_n,DISCO patients,45,patients,2025-06-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955702,63 planned
+disco_les_cu_lo,"DISCO lesions found, copper, low",393,lesions,2025-06-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955702,
+disco_les_ga_hi,"DISCO lesions found, gallium, high",265,lesions,2025-06-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955702,
+sartate_p3_n,SARTATE Phase 3 planned size,70,patients,2025-12-22,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03044057,start promised for 2026; still in planning on 25 Nov 2026
+sabre_n,SABRE patients,53,patients,2025-06-13,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02958114,
+sabre_cdr,"SABRE correct detection rate, same day",14.9,percent,2025-06-13,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02958114,range 6.2 to 28.3; weak result
+sec_n19,SECuRE patients at 8 GBq in update,19,patients,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,
+sec_psa50,SECuRE PSA fall of half or more,63,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,12 of 19
+sec_psa75,SECuRE PSA fall of 75 percent or more,53,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,10 of 19
+sec_psa90,SECuRE PSA fall of 90 percent or more,26,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,5 of 19
+sec_control,SECuRE scan disease control,81,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,13 of 16 checked
+sec_drymouth,SECuRE dry mouth,47,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,
+sec_nausea,SECuRE nausea,42,percent,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,
+sec_cycles,SECuRE median cycles given,2,cycles,2026-07-20,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122111,range 1 to 4
+sec_total,SECuRE planned size after change,84,patients,2026-12-02,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173954,54 in expansion plus dose-finding part
+sec_groups,Patients in the two new post-lutetium groups,30,patients,2026-12-02,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173954,about 15 each
+cl04_deaths,"Fatal (Grade 5) events, copper-67 SARTATE children's trial",1,patients,2025-02-28,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02921160,swelling of the brain; investigator blamed the disease; drug not ruled out; trial of 21 closed Apr 2025
+sec_dlt,"Dose-limiting events, SECuRE dose finding",1,patients,2025-03-05,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922690,Grade 4 low platelets
+pyl_sens_lo,"Pylarify sensitivity in pelvic nodes, low reader",28,percent,OSPREY,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,n=252; CLARIFY's main measure
+pyl_sens_hi,"Pylarify sensitivity in pelvic nodes, high reader",39,percent,OSPREY,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_spec_lo,"Pylarify specificity, low reader",95,percent,OSPREY,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_spec_hi,"Pylarify specificity, high reader",98,percent,OSPREY,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_clr_lo,"Pylarify location-matched PPV, patients, low reader",85,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,n=208
+pyl_clr_hi,"Pylarify location-matched PPV, patients, high reader",87,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_reg_lo,"Pylarify region PPV, low",67,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,only regions with a truth check
+pyl_reg_hi,"Pylarify region PPV, high",70,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_cdr_lo,"Pylarify correct detection among all scanned, low",47,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,uses filled-in guesses for unchecked patients
+pyl_cdr_hi,"Pylarify correct detection among all scanned, high",51,percent,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pyl_psa,CONDOR median PSA,0.82,ng/mL,CONDOR,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220089Orig1s000lbl.pdf,
+pos_sens_lo,"Posluma sensitivity, low reader",23,percent,LIGHTHOUSE,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,n=296
+pos_sens_hi,"Posluma sensitivity, high reader",30,percent,LIGHTHOUSE,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_spec_lo,"Posluma specificity, low reader",93,percent,LIGHTHOUSE,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_spec_hi,"Posluma specificity, high reader",97,percent,LIGHTHOUSE,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_cdr_lo,"Posluma correct detection among all scanned, low",48,percent,SPOTLIGHT,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,n=389
+pos_cdr_hi,"Posluma correct detection among all scanned, high",51,percent,SPOTLIGHT,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_ppv_lo,"Posluma region PPV, low",46,percent,SPOTLIGHT,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_ppv_hi,"Posluma region PPV, high",60,percent,SPOTLIGHT,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,
+pos_det,Posluma detection rate,83,percent,SPOTLIGHT,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216023s000lbl.pdf,64 percent at PSA under 0.5
+ga_sens,Gallium PSMA-11 sensitivity,47,percent,PSMA-PreRP,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ILLUCCIX%22,n=123; readers 36 to 60
+ga_spec,Gallium PSMA-11 specificity,90,percent,PSMA-PreRP,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ILLUCCIX%22,
+ga_cdr,Gallium correct detection among all scanned,54,percent,Study 2,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ILLUCCIX%22,n=635; uses filled-in guesses
+ga_ppv,Gallium patient true positive,91,percent,Study 2,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ILLUCCIX%22,192 of 210 with truth check
+curium_stage_n,"Curium copper-64 PSMA, surgery trial, patients",443,patients,completed 2026-10-30,reported,https://clinicaltrials.gov/study/NCT06235151,NCT06235151; no results posted
+curium_recur_n,"Curium copper-64 PSMA, recurrence trial, patients",235,patients,completed 2025-02-18,reported,https://clinicaltrials.gov/study/NCT06235099,NCT06235099; no results posted
+curium_window,Curium imaging window after injection,4,hours,Phase 3,reported,https://clinicaltrials.gov/study/NCT06235099,1 to 4 hours; same-day only
+pyl_s21,Pylarify sales,43.4,USD million,2021,reported,https://www.sec.gov/Archives/edgar/data/1521036/000162828023004697/exhibit991q42022earningspr.htm,launch mid-2021
+pyl_s22,Pylarify sales,527.4,USD million,2022,reported,https://www.sec.gov/Archives/edgar/data/1521036/000162828023004697/exhibit991q42022earningspr.htm,
+pyl_s23,Pylarify sales,851.3,USD million,2023,reported,https://investor.lantheus.com/node/15151,
+pyl_s24,Pylarify sales,1057.8,USD million,2024,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526073439/lnth-ex99_1.htm,
+pyl_s25,Pylarify sales,989.1,USD million,2025,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526073439/lnth-ex99_1.htm,first year without extra Medicare payment
+pyl_q425,Pylarify sales,240.2,USD million,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526073439/lnth-ex99_1.htm,
+pyl_q326,Pylarify sales,238.9,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526448606/lnth-ex99_1.htm,
+pyl_9m26,Pylarify sales,720.2,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526448606/lnth-ex99_1.htm,down 3.8 percent
+pyl_vol_q126,Pylarify US volume growth,5.8,percent,Q1 2026,reported,https://www.fool.com/earnings/call-transcripts/2026/05/08/lantheus-lnth-q1-2026-earnings-transcript/,secondary transcript
+pyl_vol_q425,Pylarify US volume growth,4,percent,Q4 2025,reported,https://finance.yahoo.com/news/lantheus-q4-earnings-call-highlights-220336515.html,secondary; about
+pyl_price_q126,Pylarify net price change,-11.6,percent,Q1 2026,inference,https://www.fool.com/earnings/call-transcripts/2026/05/08/lantheus-lnth-q1-2026-earnings-transcript/,revenue -6.5 percent on volume +5.8 percent
+pyl_gd26_lo,"Pylarify 2026 guide, low",-10,percent,2026,guidance,https://finance.yahoo.com/news/lantheus-q4-earnings-call-highlights-220336515.html,secondary
+pyl_gd26_hi,"Pylarify 2026 guide, high",-8,percent,2026,guidance,https://finance.yahoo.com/news/lantheus-q4-earnings-call-highlights-220336515.html,secondary
+mkt_g25_lo,"US PSMA scan market growth, low",17,percent,2025,guidance,https://www.fool.com/earnings/call-transcripts/2026/05/08/lantheus-lnth-q1-2026-earnings-transcript/,management said high teens to low 20s; number is my reading
+mkt_g25_hi,"US PSMA scan market growth, high",22,percent,2025,guidance,https://www.fool.com/earnings/call-transcripts/2026/05/08/lantheus-lnth-q1-2026-earnings-transcript/,same
+mkt_g26,US PSMA scan market growth,12,percent,2026,guidance,https://www.fool.com/earnings/call-transcripts/2026/05/08/lantheus-lnth-q1-2026-earnings-transcript/,management said low teens; number is my reading
+lnth_fc26,Lantheus prostate scan forecast,946,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,"merger proxy, company plan"
+lnth_fc27,Lantheus prostate scan forecast,1003,USD million,2027,guidance,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+lnth_fc28,Lantheus prostate scan forecast,1046,USD million,2028,guidance,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+lnth_fc29,Lantheus prostate scan forecast,1034,USD million,2029,guidance,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+lnth_fc30,Lantheus prostate scan forecast,991,USD million,2030,guidance,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+tlx_pm23,Telix Precision Medicine sales,329.2,USD million,2023,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062607,almost all Illuccix
+tlx_pm24,Telix Precision Medicine sales,508.5,USD million,2024,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062607,
+tlx_pm25,Telix Precision Medicine sales,621.9,USD million,2025,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062607,
+tlx_q126,Telix Precision Medicine sales,186,USD million,Q1 2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079580,
+tlx_q226,Telix Precision Medicine sales,202,USD million,Q2 2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116533,
+tlx_q326,Telix Precision Medicine sales,201,USD million,Q3 2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154959,"segment, not scans alone"
+tlx_dose_q326,Telix US dose growth on prior quarter,1,percent,Q3 2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154959,"7 percent in Q2, 5 percent in Q1"
+tlx_scans,US PSMA scans a year that could be done,670000,scans,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161750,"Telix estimate; 460000 recurrence, 151000 staging, 58000 therapy selection"
+tlx_scan_prebx,Extra scans if used before biopsy,821000,scans,future,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161750,not approved
+tlx_tam_price,Price Telix uses for market sizing,4000,USD per scan,2026,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161750,not a real price
+cu6_mkt,"US PSMA scan sales, company claim",2.0,USD billion a year,2026-11,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165003,
+cu6_mkt29,"US PSMA scan sales, company claim",3.0,USD billion a year,2029,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165003,said over 3
+mkt_q3run,"Pylarify plus Telix segment, quarter times four",1760,USD million,Q3 2026,inference,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154959,(238.9+201)x4; leaves out Posluma and Locametz
+cms_thr27,Medicare separate-payment threshold,635,USD a day,2027,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,drugs above this paid apart from the scan fee
+cms_thr26,Medicare separate-payment threshold,655,USD a day,2026,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,
+cms_thr25,Medicare separate-payment threshold,630,USD a day,2025,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,first year of the rule
+tp_posluma_end,Posluma extra payment ended,2026.75,year,2026-09-30,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,
+tp_goz_end,Gozellix extra payment ends,2028.75,year,2028-09-30,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,
+tp_tru_end,Pylarify TruVu extra payment ends,2029.75,year,2029-09-30,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,
+tp_len,Length of extra payment,3,years,rule,reported,https://public-inspection.federalregister.gov/2026-22739.pdf,product must be new
+ffs_share,Traditional Medicare hospital-outpatient share,20,percent,2024-11-11,reported,https://investor.lantheus.com/node/15851,company wording is loose; about one patient in five
+u_pyl,"Medicare rate, Pylarify",346.49,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table
+u_ill,"Medicare rate, Illuccix",478.52,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table
+u_pos,"Medicare rate, Posluma",715.022,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table
+u_goz,"Medicare rate, Gozellix",1171.30,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table; code A9616
+u_tru,"Medicare rate, Pylarify TruVu",652.52,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table; code A9613
+u_loc,"Medicare rate, Locametz",362.50,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table; code A9800
+u_det,"Medicare rate, Detectnet (copper-64)",594.28,USD per mCi,Oct 2026,reported,https://quickintell.com/medical-coding/hcpcs/group/a-codes,secondary table; code A9592
+d_pyl,"Medicare payment per dose, Pylarify",3118,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 9 mCi
+d_tru,"Medicare payment per dose, Pylarify TruVu",5873,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 9 mCi
+d_ill,"Medicare payment per dose, Illuccix",2393,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 5 mCi
+d_goz,"Medicare payment per dose, Gozellix",5857,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 5 mCi
+d_pos,"Medicare payment per dose, Posluma",5720,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 8 mCi
+d_loc,"Medicare payment per dose, Locametz",1813,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 5 mCi
+d_det,"Medicare payment per dose, Detectnet (copper-64)",2377,USD,Oct 2026,inference,https://quickintell.com/medical-coding/hcpcs/group/a-codes,at 4 mCi; an approved copper-64 scan
+cu64_dose_mci,Clarity dose in US units,5.4,mCi,Phase 3,inference,https://clinicaltrials.gov/study/NCT06056830,200 MBq / 37
+pluv22,Pluvicto sales,271,USD million,2022,reported,https://sec.gov/Archives/edgar/data/0001114448/000137036824000007/a240131-99_2.htm,first year
+pluv23,Pluvicto sales,980,USD million,2023,reported,https://sec.gov/Archives/edgar/data/0001114448/000137036824000007/a240131-99_2.htm,
+pluv24,Pluvicto sales,1392,USD million,2024,reported,https://novartis.com/sites/novartis_com/files/q4-2024-media-release-en.pdf,
+pluv25,Pluvicto sales,1994,USD million,2025,reported,https://www.novartis.com/sites/novartis_com/files/q4-2025-interim-financial-report-en.pdf,"figure seen in search summary, not opened"
+pluv9m26,Pluvicto sales,1967,USD million,9M 2026,reported,https://via.ritzau.dk/pressemeddelelse/15249857/novartis-pharma-ag?publisherId=90446,up 42 percent
+lut22,Lutathera sales,471,USD million,2022,reported,https://sec.gov/Archives/edgar/data/0001114448/000137036824000007/a240131-99_2.htm,
+lut23,Lutathera sales,605,USD million,2023,reported,https://sec.gov/Archives/edgar/data/0001114448/000137036824000007/a240131-99_2.htm,
+lut24,Lutathera sales,724,USD million,2024,reported,https://novartis.com/sites/novartis_com/files/q4-2024-media-release-en.pdf,
+vision_os,Pluvicto VISION median survival,15.3,months,label,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22,11.3 on control; hazard ratio 0.62; 551 v 280 patients
+vision_orr,Pluvicto VISION response rate,49,percent,label,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22,1.6 percent on control
+psmadd_hr,"Pluvicto PSMAddition hazard ratio, scan progression",0.72,ratio,label,reported,https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22,range 0.58 to 0.90; 572 per arm
+bio_p3,"Phase 3 to filing, all drugs",57.8,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=1928
+bio_nda,"Filing to approval, all drugs",90.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=1453
+bio_p3_loa,"Phase 3 to approval, all drugs",52.4,percent,2011-2020,inference,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,57.8 x 90.6; first look's 52 is right for all drugs
+bio_onc_loa,"Phase 3 to approval, cancer drugs",43.9,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=819
+bio_uro_loa,"Phase 3 to approval, urology drugs",58.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,only 26 cases
+bio_p2_onc,"Phase 2 to Phase 3, cancer drugs",24.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+bio_p2_onc_loa,"Phase 2 to approval, cancer drugs",10.8,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+spectron_doses,"SpectronRx contracted capacity, up to",400000,doses a year,2025-06-17,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02959122,5 years
+nucleus_doses,"Nucleus Spring House capacity, up to",600000,doses a year,from 2028,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082183,Rochester about 50000 now
+thera_ci,Theragenics output per cyclotron,100,curies a day,2026-03-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075644,14 cyclotrons
+nusano_years,Nusano copper-64 contract,3,years,2025-04,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939264,plus two-year renewals
+cu64_hl,Copper-64 half-life,12.7,hours,physics,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170280,fluorine-18 1.8 h; gallium-68 1.1 h
+cu64_shelf,Clarity product shelf life,48,hours,2026-11-25,guidance,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170280,rivals 6 to 10 h on the same slide
+d_lnth,"Curium buys Lantheus, up to",8.0,USD billion,2026-08-03,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526331138/d167446d8k.htm,102.50 cash plus up to 12 a share; closing expected H1 2027
+d_lnth_cash,Curium cash price per Lantheus share,102.50,USD,2026-08-03,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526331138/d167446d8k.htm,
+d_itm,"Telix buys ITM, upfront",1.65,USD billion,2026-09,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141478,mostly in Telix shares; up to 0.70 more
+d_rayze,Bristol buys RayzeBio,4.1,USD billion,2023-12,reported,https://finance.yahoo.com/news/novartis-buy-mariana-oncology-radiopharmaceutical-122000219.html,secondary
+d_fusion,"AstraZeneca buys Fusion, up to",2.4,USD billion,2024-03,reported,https://finance.yahoo.com/news/novartis-buy-mariana-oncology-radiopharmaceutical-122000219.html,secondary; 2.0 upfront [SS]
+d_point,Lilly buys POINT,1.4,USD billion,2023-10,reported,https://finance.yahoo.com/news/novartis-buy-mariana-oncology-radiopharmaceutical-122000219.html,secondary; lead drug later dropped by Lantheus
+d_mariana,"Novartis buys Mariana, upfront",1.0,USD billion,2024-05-02,reported,https://finance.yahoo.com/news/novartis-buy-mariana-oncology-radiopharmaceutical-122000219.html,secondary; up to 0.75 more; not yet in people
+d_ecyt,Novartis buys Endocyte,2.1,USD billion,2018-10-18,reported,https://finance.yahoo.com/news/novartis-buy-endocyte-2-1b-130646962.html,54 percent premium; became Pluvicto
+d_aaa,Novartis buys AAA,3.9,USD billion,2017-10-30,reported,https://www.cnbc.com/2017/10/30/novartis-to-buy-cancer-specialist-aaa.html,sales 78M USD in H1 2017
+d_blue,"Bracco buys Blue Earth, scan maker",0.45,USD billion,2019-07,reported,https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/bracco-imaging-acquire-blue-earth-diagnostics,search summary only; 140M USD sales expected in 2019
+d_ever,"Lantheus buys Evergreen, upfront",0.25,USD billion,2025-01,reported,https://nuclear.pharmacy.purdue.edu/news-and-updates/lantheus-acquire-evergreen-theragnostics-1-billion,search summary only; up to 1.0
+d_lmi,"Lantheus buys Life Molecular Imaging, upfront",0.35,USD billion,2025-01,reported,https://www.auntminnie.com/clinical-news/molecular-imaging/article/15711964/lantheus-to-acquire-life-molecular-imaging-for-350m,search summary only; up to 0.75
+d_prog,Lantheus shares issued for Progenics,26844877,shares,2020-06-19,reported,https://www.sec.gov/Archives/edgar/data/1521036/000162828020011352/lnth-20200630.htm,plus 99.6M USD later; brought Pylarify; filings seen in search summary
+splash_hr,"SPLASH survival hazard ratio, Lilly/Lantheus lutetium drug",1.11,ratio,2025-05,reported,https://www.apexonco.com/node/1301,search summary; not better than control; filing dropped
+lnth_mult_lo,"Trading multiple of peers in Lantheus proxy, low",7.9,times EBITDA,2026,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+lnth_mult_hi,"Trading multiple of peers in Lantheus proxy, high",10.5,times EBITDA,2026,reported,https://www.sec.gov/Archives/edgar/data/1521036/000119312526384284/d180727ddefm14a.htm,
+tp_avg,Average broker target,6.60,AUD,2026-12,consensus,https://stockanalysis.com/quote/asx/CU6/forecast/,6 analysts; secondary
+tp_low,Lowest broker target,4.19,AUD,2026-12,consensus,https://stockanalysis.com/quote/asx/CU6/forecast/,secondary
+tp_high,Highest broker target,8.40,AUD,2026-12,consensus,https://stockanalysis.com/quote/asx/CU6/forecast/,secondary
+tp_bell,Bell Potter target,6.00,AUD,2026-12,consensus,https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=CU6,secondary; the house that ran the 2025 raise
+tp_cana,Canaccord target,8.38,AUD,2026-11,consensus,https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=CU6,secondary
+tp_jard,Jarden target,7.00,AUD,2026-11-13,consensus,https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=CU6,secondary
+tp_jeff,Jefferies target,5.60,AUD,2026-07-29,consensus,https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=CU6,secondary
+rev_fy27e,Revenue estimate,2.75,AUD million,FY2027,consensus,https://stockanalysis.com/quote/asx/CU6/forecast/,secondary; highest 11.0
+eps_fy27e,Loss per share estimate,-0.30,AUD,FY2027,consensus,https://stockanalysis.com/quote/asx/CU6/forecast/,secondary; -0.23 to -0.39
+eps_fy28_bell,Bell Potter loss per share,-0.28,AUD,FY2028,consensus,https://www.fnarena.com/index.php/analysis-data/consensus-forecasts/stock-analysis/?code=CU6,secondary
+agm_rem,Votes for pay report,91.33,percent,2026-11-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170475,
+agm_plan,Votes for share plan change,88.67,percent,2026-11-25,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170475,
+bonus_taylor,"Executive chair bonus paid, share of maximum",96,percent,FY2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03146313,maximum 486000 AUD
+fee_pool,Directors' fee limit,900000,AUD a year,2026,reported,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156291,
