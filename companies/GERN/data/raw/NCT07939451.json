@@ -1,0 +1,256 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07939451",
+   "orgStudyIdInfo": {
+    "id": "MDS4001"
+   },
+   "organization": {
+    "fullName": "Geron Corporation",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Trial Evaluating Two Imetelstat Doses in Participants With Lower Risk Myelodysplastic Syndrome (MDS)",
+   "officialTitle": "A Randomized, Single-Blind, Multicenter Phase 4 Trial Evaluating Two Imetelstat Doses in Participants With Revised International Prognostic Scoring System (IPSS-R) Very Low, Low, or Intermediate Risk Myelodysplastic Syndrome (MDS)",
+   "acronym": "OptIMize"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-11",
+   "overallStatus": "NOT_YET_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2027-03",
+    "type": "ESTIMATED"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2030-07",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2031-01",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2026-11-03",
+   "studyFirstSubmitQcDate": "2026-11-09",
+   "studyFirstPostDateStruct": {
+    "date": "2026-11-16",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-09",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-16",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Geron Corporation",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study is testing two doses of imetelstat in adults with lower-risk myelodysplastic syndrome, or MDS. The study will include about 100 adults in several countries. To be eligible, participants must have lower-risk MDS, need frequent red blood cell transfusions, and have already tried-or cannot use-other treatments for anemia. Participants will be randomly placed into one of two groups. One group will receive the usual dose of imetelstat, 7.1 mg/kg of body weight. The other group will receive a lower dose, 3.55 mg/kg. Both doses are given through a vein during a roughly two-hour clinic visit every four weeks. Participants won't be told which dose they receive, but their study doctors and the study sponsor will know.\n\nThe main goal is to learn whether the lower dose can be safer while still reducing transfusion needs.\n\nBlood tests will be done often, especially early in treatment. If blood counts fall too much or other serious side effects occur, treatment may be delayed, lowered, or stopped. Participants in the lower-dose group who have no clear benefit after at least six treatment cycles may be allowed to move to the higher dose if they meet safety requirements. Study treatment can continue until the disease gets worse, side effects become too severe, patient chooses to stop, or the study ends. Study visits include blood tests, physical exams, vital signs, reviews of transfusions and side effects, and sometimes cardiac or bone marrow tests. Investigators will also collect extra blood samples to study imetelstat pharmacokinetic and how it affects blood cells and MDS-related genes.\n\nTaking part is voluntary. Participants may leave the study at any time."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "MDS (Myelodysplastic Syndrome)",
+    "MDS"
+   ],
+   "keywords": [
+    "imetelstat",
+    "dose optimization"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE4"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "SINGLE",
+     "whoMasked": [
+      "PARTICIPANT"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 100,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Arm A: imetelstat 7.1 mg/kg",
+     "type": "OTHER",
+     "description": "Participants will receive imetelstat at 7.1 mg/kg intravenous (IV) every 28 days (\u00b13 days), until disease progression or unacceptable toxicity, withdrawal from treatment or end of study.",
+     "interventionNames": [
+      "Drug: Imetelstat (7.1 mg/kg)"
+     ]
+    },
+    {
+     "label": "Arm B: imetelstat 3.55 mg/kg",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive imetelstat at 3.55 mg/kg intravenous (IV) every 28days (\u00b13 days), until disease progression or unacceptable toxicity, withdrawal of treatment or end of study.",
+     "interventionNames": [
+      "Drug: Imetelstat (3.55 mg/kg)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Imetelstat (7.1 mg/kg)",
+     "description": "imetelstat will be given intravenously at 7.1 mg/kg intravenous (IV) every 28 days (\u00b13 days), until disease progression or unacceptable toxicity, withdrawal from treatment or end of study.",
+     "armGroupLabels": [
+      "Arm A: imetelstat 7.1 mg/kg"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Imetelstat (3.55 mg/kg)",
+     "description": "imetelstat will be given intravenously at 3.55 mg/kg intravenous (IV) every 28 days (\u00b13 days), until disease progression or unacceptable toxicity, withdrawal from treatment or end of study.",
+     "armGroupLabels": [
+      "Arm B: imetelstat 3.55 mg/kg"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Rate of \u2265 12-week Red Blood Cell Transfusion Independence (RBC TI) with concurrent mean Hgb rise of at least 1.5 g/dL",
+     "description": "Proportion of participants who do not have any RBC transfusion with concurrent mean Hgb rise of at least 1.5 g/dL during any consecutive 12 weeks (84 days) starting from randomization until subsequent anticancer therapy or dose escalation if any",
+     "timeFrame": "Weeks 1-24"
+    },
+    {
+     "measure": "Rate of Grade 3/4 thrombocytopenia by laboratory values",
+     "description": "Proportion of participants who had at least one dose of trial treatment and who had experienced Grade 3 or Grade 4 thrombocytopenia events by laboratory values before subsequent anticancer therapy or dose escalation if any",
+     "timeFrame": "Weeks 1-24"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Rate of \u2265 12 weeks RBC TI",
+     "description": "Proportion of participants without any RBC transfusion during any consecutive 12 weeks (84 days) starting from randomization until subsequent anticancer therapy or dose escalation if any",
+     "timeFrame": "Weeks 1-24"
+    },
+    {
+     "measure": "Rate of \u2265 12 weeks RBC TI with concurrent mean Hgb rise of at least 1.5 g/dL",
+     "description": "It is defined as the proportion of participants who do not have any RBC transfusion with concurrent mean Hgb rise of at least 1.5 g/dL during any consecutive 12 weeks (84 days) at any time starting from randomization until subsequent anticancer therapy or dose escalation if any.",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Rate of RBC TI \u2265 8 weeks, \u226512 weeks, \u2265 16 weeks, or \u2265 24 weeks",
+     "description": "Proportion of participants without any RBC transfusion during any consecutive 8, 12, 16, or 24 weeks (56, 84, 112, or 168 days) respectively at any time starting from randomization until subsequent anti-cancer therapy or dose escalation if any",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Duration of RBC TI Response",
+     "description": "Duration of RBC TI defined as the first day of the longest RBC TI period to the date of the first RBC transfusion after the TI period started.",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Time to RBC TI Response",
+     "description": "It is defined as the interval from randomization to the first day of corresponsive RBC TI response",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Hgb peak and rise",
+     "description": "Hgb peak defined as the maximum Hgb value excluding values that were within 14 days after transfusion. Hgb rise defined as the difference between the Hgb peak and the pretreatment Hgb level",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Rate of Hgb rise of at least 1.5 g/dL lasting \u2265 12 weeks",
+     "description": "Defined as the proportion of participants who had Hgb rise lasting at least 12 weeks during any consecutive 12 weeks (84 days) starting from randomization until subsequent anticancer therapy or dose escalation if any",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Rate of Hematologic Improvement Including Erythroid Response (HI-E) as Per International Working Group (IWG) Response Criteria 2018",
+     "description": "For low transfusion burden participants (who received 3 to 7 RBC units in the 16 weeks prior to trial entry): Clinically meaningful HI-E response per revised IWG 2018 is defined as 16-week RBC TI, i.e., participants without any RBC transfusion during any consecutive 16 weeks.\n\nFor high transfusion burden participants (who received \u2265 8 RBC units in the 16 weeks prior to trial entry):\n\n* Major HI-E response per revised IWG 2018 is defined as 16-week RBC TI.\n* Minor HI-E response per revised IWG 2018 is defined as a reduction by at least 50% of RBC units over a 16-week period compared with the 16 weeks prior to trial entry.",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Rate of disease progression, including AML progression",
+     "description": "Proportion of participants who had disease progression (or AML progression) per modified IWG 2006 criteria",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Rate of Grade 3/4 neutropenia by laboratory values",
+     "description": "Defined as the proportion of participants who had at least one dose of trial treatment and who had experienced Grade 3 or Grade 4 neutropenia events by laboratory values before subsequent anticancer therapy or dose escalation, if any",
+     "timeFrame": "Weeks 1-24"
+    },
+    {
+     "measure": "Treatment Emergent Adverse Events (TEAEs)",
+     "description": "Incidence, severity, and type of treatment emergent adverse events (TEAEs, with a specific focus on bleeding and infection events), and other clinical laboratory values (including liver function test \\[LFT\\] abnormalities)",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Time to Resolution of Lab Events",
+     "description": "Time to resolution of Grade \u2265 3 neutrophil and platelet counts to baseline grade after end of dosing.",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Assessment of Plasma concentrations of imetelstat",
+     "description": "Concentrations of imetelstat in Plasma",
+     "timeFrame": "Cycles 1-6 (28 day cycles)"
+    },
+    {
+     "measure": "Assessment of Cmax",
+     "description": "Maximum Observed Plasma Concentration (Cmax)",
+     "timeFrame": "Cycles 1-6 (28 day cycles)"
+    },
+    {
+     "measure": "Assessment of AUC",
+     "description": "Area under the drug concentration-plasma time curve (AUC) from time zero to last measurable concentration",
+     "timeFrame": "Cycles 1-6 (28 day cycles)"
+    },
+    {
+     "measure": "Population PK/PD Model-Predicted Rates of Grade 3/4 Thrombocytopenia, Grade 3/4 Neutropenia, and Mean \u22651.5 g/dL Hemoglobin Increase Sustained for \u226512 Weeks",
+     "timeFrame": "Cycles 1-6 (28 day cycles)"
+    }
+   ],
+   "otherOutcomes": [
+    {
+     "measure": "Time to acute myeloid leukemia (AML) progression among participants with documented AML progression",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    },
+    {
+     "measure": "Assessment of biomarkers",
+     "description": "At baseline and change from baseline",
+     "timeFrame": "Cycles 1-2 (28 day cycles)"
+    },
+    {
+     "measure": "Assessment of Mutation status",
+     "description": "At baseline and change from baseline including at the time of suspected progression",
+     "timeFrame": "Up to End of Study (approximately 3.5 years)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Man or woman greater than or equal to (\u2265) 18 years of age\n* Diagnosis of MDS according to World Health Organization (WHO) 2016 classification confirmed by bone marrow aspirate and biopsy within 6 months prior to randomization that meets revised IPSS-R classification of very low, low, or intermediate risk disease\n* RBC transfusion dependent, defined as requiring at least 4 RBC units transfused over an 8-week period during the 16 weeks prior to randomization; pre-transfusion Hgb should be \u2264 9.0 g/dL to count towards the 4 units total.\n* Relapsed/refractory to, or ineligible for, erythropoiesis-stimulating agent (ESA) (EPO levels \\> 500 or per local guidelines); or Relapsed/refractory to, or ineligible for, erythroid maturation agent (EMA) (such as luspatercept) and has an endogenous serum EPO level \\>200 mU/mL at time of screening.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0, 1 or 2\n\nExclusion Criteria:\n\n* Participant has known allergies, hypersensitivity, or intolerance to imetelstat or its excipients\n* Prior treatment with imetelstat\n* Participant has received an experimental or investigational drug or used an invasive investigational medical device within 30 days of randomization\n* Has received corticosteroids greater than (\\>) 30 milligram per day (mg/day) prednisone or equivalent within 4 weeks prior to randomization, or growth factor treatment for a 7-day period or 7 half-lives of growth factor used prior to randomization, whichever is longer.\n* Has received ESA or EMA therapy within 4 weeks prior to randomization (8 weeks for long-acting ESAs) or any chemotherapy, immunomodulatory or immunosuppressive therapy, within 4 weeks prior to randomization",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES"
+  }
+ },
+ "derivedSection": {},
+ "hasResults": false
+}
