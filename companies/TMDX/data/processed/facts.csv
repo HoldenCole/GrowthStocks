@@ -1,0 +1,388 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,98.8,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/tmdx/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high (intraday),151.85,USD,to 2026-12-24,reported,https://stockanalysis.com/api/symbol/s/tmdx/history?range=1Y&period=Daily,secondary
+px_52w_low,52-week low (intraday),60.11,USD,to 2026-12-24,reported,https://stockanalysis.com/api/symbol/s/tmdx/history?range=1Y&period=Daily,secondary
+sh_basic,Common shares outstanding,34733883,shares,2026-11-02,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,10-Q cover
+sh_diluted_q3,"Diluted weighted shares, GAAP",40833175,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R19.htm,"includes 4,893,805 convertible shares"
+sh_basic_q3,Basic weighted shares,34691046,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R19.htm,
+mktcap_basic,Market value on basic shares,3431.7,USD M,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/tmdx/history?range=1Y&period=Daily,34.734M x 98.80
+rev_2022,Revenue 2022,93.5,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_2023,Revenue 2023,241.6,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_2024,Revenue 2024,441.5,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_2025,Revenue 2025,605.5,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_2022,Operating income 2022,-31.4,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_2023,Operating income 2023,-28.7,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_2024,Operating income 2024,37.5,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_2025,Operating income 2025,108.6,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_q1_24,Revenue,96.8,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q2_24,Revenue,114.3,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q3_24,Revenue,108.8,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q4_24,Revenue,121.6,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q1_25,Revenue,143.5,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q2_25,Revenue,157.4,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q3_25,Revenue,143.8,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q4_25,Revenue,160.8,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q1_26,Revenue,173.9,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q2_26,Revenue,189.9,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_q3_26,Revenue,203.0,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q4 = year less nine months
+rev_us_liver_q1_24,US liver revenue (product+service),66.9,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q2_24,US liver revenue (product+service),77.0,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q3_24,US liver revenue (product+service),76.7,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q4_24,US liver revenue (product+service),88.8,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q1_25,US liver revenue (product+service),108.7,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q2_25,US liver revenue (product+service),115.9,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q3_25,US liver revenue (product+service),107.9,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q4_25,US liver revenue (product+service),127.0,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q1_26,US liver revenue (product+service),139.0,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q2_26,US liver revenue (product+service),148.0,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_liver_q3_26,US liver revenue (product+service),150.2,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q1_24,US heart revenue (product+service),20.2,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q2_24,US heart revenue (product+service),27.2,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q3_24,US heart revenue (product+service),24.5,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q4_24,US heart revenue (product+service),24.7,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q1_25,US heart revenue (product+service),26.3,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q2_25,US heart revenue (product+service),32.2,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q3_25,US heart revenue (product+service),27.4,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q4_25,US heart revenue (product+service),26.0,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q1_26,US heart revenue (product+service),25.9,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q2_26,US heart revenue (product+service),33.4,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_heart_q3_26,US heart revenue (product+service),33.3,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q1_24,US lung revenue (product+service),4.7,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q2_24,US lung revenue (product+service),4.2,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q3_24,US lung revenue (product+service),3.7,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q4_24,US lung revenue (product+service),3.1,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q1_25,US lung revenue (product+service),3.6,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q2_25,US lung revenue (product+service),4.2,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q3_25,US lung revenue (product+service),3.7,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q4_25,US lung revenue (product+service),1.9,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q1_26,US lung revenue (product+service),2.2,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q2_26,US lung revenue (product+service),2.3,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_us_lung_q3_26,US lung revenue (product+service),2.0,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q1_24,Transplant revenue outside US,4.1,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q2_24,Transplant revenue outside US,4.7,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q3_24,Transplant revenue outside US,2.6,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q4_24,Transplant revenue outside US,3.9,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q1_25,Transplant revenue outside US,4.1,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q2_25,Transplant revenue outside US,4.2,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q3_25,Transplant revenue outside US,3.6,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q4_25,Transplant revenue outside US,4.8,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q1_26,Transplant revenue outside US,5.6,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q2_26,Transplant revenue outside US,5.2,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_outside_us_q3_26,Transplant revenue outside US,6.6,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,"segment note; earlier quarters from the 10-Q of that quarter, link per row in accounts.csv"
+rev_other_service_q1_24,Service revenue unrelated to transplant,0.9,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q2_24,Service revenue unrelated to transplant,1.1,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q3_24,Service revenue unrelated to transplant,1.3,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q4_24,Service revenue unrelated to transplant,1.1,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q1_25,Service revenue unrelated to transplant,0.9,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q2_25,Service revenue unrelated to transplant,1.0,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q3_25,Service revenue unrelated to transplant,1.2,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q4_25,Service revenue unrelated to transplant,1.0,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q1_26,Service revenue unrelated to transplant,1.3,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q2_26,Service revenue unrelated to transplant,1.1,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_other_service_q3_26,Service revenue unrelated to transplant,10.5,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,Q3 26 includes 9.4 PAD charter
+rev_product_q1_24,Product revenue,61.3,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q2_24,Product revenue,71.7,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q3_24,Product revenue,65.9,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q4_24,Product revenue,74.9,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q1_25,Product revenue,88.2,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q2_25,Product revenue,96.1,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q3_25,Product revenue,87.7,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q4_25,Product revenue,100.4,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q1_26,Product revenue,108.0,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q2_26,Product revenue,111.2,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_product_q3_26,Product revenue,113.4,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q1_24,Service revenue,35.5,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q2_24,Service revenue,42.6,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q3_24,Service revenue,42.9,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q4_24,Service revenue,46.7,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q1_25,Service revenue,55.3,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q2_25,Service revenue,61.3,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q3_25,Service revenue,56.1,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q4_25,Service revenue,60.4,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q1_26,Service revenue,66.0,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q2_26,Service revenue,78.8,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rev_service_q3_26,Service revenue,89.6,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+gm_product_q1_24,Product gross margin,0.77,ratio,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q2_24,Product gross margin,0.798,ratio,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q3_24,Product gross margin,0.8,ratio,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q4_24,Product gross margin,0.78,ratio,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q1_25,Product gross margin,0.815,ratio,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q2_25,Product gross margin,0.798,ratio,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q3_25,Product gross margin,0.787,ratio,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q4_25,Product gross margin,0.767,ratio,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q1_26,Product gross margin,0.775,ratio,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q2_26,Product gross margin,0.77,ratio,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_product_q3_26,Product gross margin,0.792,ratio,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue
+gm_service_q1_24,Service gross margin,0.358,ratio,Q1 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q2_24,Service gross margin,0.282,ratio,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q3_24,Service gross margin,0.191,ratio,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q4_24,Service gross margin,0.291,ratio,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q1_25,Service gross margin,0.295,ratio,Q1 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q2_25,Service gross margin,0.325,ratio,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q3_25,Service gross margin,0.276,ratio,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q4_25,Service gross margin,0.273,ratio,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q1_26,Service gross margin,0.265,ratio,Q1 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q2_26,Service gross margin,0.35,ratio,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+gm_service_q3_26,Service gross margin,0.321,ratio,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,1 - cost/revenue; includes aircraft
+rd_q1_24,R&D expense,11.4,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q2_24,R&D expense,13.9,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q3_24,R&D expense,14.3,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q4_24,R&D expense,16.5,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q1_25,R&D expense,17.2,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q2_25,R&D expense,15.9,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q3_25,R&D expense,15.3,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q4_25,R&D expense,20.7,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q1_26,R&D expense,24.9,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q2_26,R&D expense,31.6,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+rd_q3_26,R&D expense,29.2,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q1_24,SG&A expense,36.2,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q2_24,SG&A expense,42.9,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q3_24,SG&A expense,42.7,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q4_24,SG&A expense,46.9,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q1_25,SG&A expense,43.6,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q2_25,SG&A expense,44.1,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q3_25,SG&A expense,46.0,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q4_25,SG&A expense,51.4,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q1_26,SG&A expense,63.0,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q2_26,SG&A expense,57.8,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sga_q3_26,SG&A expense,61.3,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q1_24,Operating income,12.4,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q2_24,Operating income,12.5,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q3_24,Operating income,3.9,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q4_24,Operating income,8.6,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q1_25,Operating income,27.4,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q2_25,Operating income,36.6,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q3_25,Operating income,23.3,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q4_25,Operating income,21.3,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q1_26,Operating income,13.3,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q2_26,Operating income,23.7,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+opinc_q3_26,Operating income,28.1,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q1_24,Operating cash flow,-3.4,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q2_24,Operating cash flow,25.7,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q3_24,Operating cash flow,6.9,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q4_24,Operating cash flow,19.7,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q1_25,Operating cash flow,-2.9,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q2_25,Operating cash flow,91.6,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q3_25,Operating cash flow,69.6,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q4_25,Operating cash flow,34.5,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q1_26,Operating cash flow,24.5,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q2_26,Operating cash flow,17.3,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+cfo_q3_26,Operating cash flow,36.0,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+capex_q1_24,Purchases of property and equipment,44.2,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q2_24,Purchases of property and equipment,23.8,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q3_24,Purchases of property and equipment,48.2,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q4_24,Purchases of property and equipment,13.6,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q1_25,Purchases of property and equipment,27.0,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q2_25,Purchases of property and equipment,9.1,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q3_25,Purchases of property and equipment,7.6,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q4_25,Purchases of property and equipment,15.5,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q1_26,Purchases of property and equipment,36.7,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q2_26,Purchases of property and equipment,7.1,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+capex_q3_26,Purchases of property and equipment,8.4,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,Q1 26 includes a first HQ land parcel
+da_q1_24,Depreciation and amortisation,4.3,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q2_24,Depreciation and amortisation,4.6,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q3_24,Depreciation and amortisation,5.2,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q4_24,Depreciation and amortisation,5.7,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q1_25,Depreciation and amortisation,6.1,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q2_25,Depreciation and amortisation,6.7,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q3_25,Depreciation and amortisation,6.8,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q4_25,Depreciation and amortisation,7.5,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q1_26,Depreciation and amortisation,11.9,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q2_26,Depreciation and amortisation,10.2,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+da_q3_26,Depreciation and amortisation,10.8,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q1_24,Stock compensation,6.9,USD M,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q2_24,Stock compensation,7.6,USD M,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q3_24,Stock compensation,7.9,USD M,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q4_24,Stock compensation,10.8,USD M,Q4 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q1_25,Stock compensation,9.0,USD M,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q2_25,Stock compensation,9.4,USD M,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q3_25,Stock compensation,9.1,USD M,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q4_25,Stock compensation,9.4,USD M,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q1_26,Stock compensation,10.0,USD M,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q2_26,Stock compensation,8.6,USD M,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+sbc_q3_26,Stock compensation,12.6,USD M,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+logistics_rev_q1_24,Transplant logistics revenue,14.5,USD M,Q1 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q2_24,Transplant logistics revenue,19.1,USD M,Q2 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q3_24,Transplant logistics revenue,20.1,USD M,Q3 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q4_24,Transplant logistics revenue,21.7,USD M,Q4 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q1_25,Transplant logistics revenue,26.1,USD M,Q1 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q2_25,Transplant logistics revenue,29.8,USD M,Q2 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q3_25,Transplant logistics revenue,27.2,USD M,Q3 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q4_25,Transplant logistics revenue,28.6,USD M,Q4 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q1_26,Transplant logistics revenue,32,USD M,Q1 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q2_26,Transplant logistics revenue,41,USD M,Q2 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+logistics_rev_q3_26,Transplant logistics revenue,41,USD M,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 2026 rounded by company; earlier quarters from the call of that quarter
+own_flight_share_q4_23,Share of NOP missions needing air transport flown on own jets,0.35,ratio,Q4 2023,reported,https://stockanalysis.com/stocks/tmdx/transcripts/166978-q4-2023/,secondary (transcript)
+own_flight_share_q1_24,Share of NOP missions needing air transport flown on own jets,0.49,ratio,Q1 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/173777-q1-2024/,secondary (transcript)
+own_flight_share_q2_24,Share of NOP missions needing air transport flown on own jets,0.59,ratio,Q2 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/189859-q2-2024/,secondary (transcript)
+own_flight_share_q3_24,Share of NOP missions needing air transport flown on own jets,0.61,ratio,Q3 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/218666-q3-2024/,secondary (transcript)
+own_flight_share_q4_24,Share of NOP missions needing air transport flown on own jets,0.75,ratio,Q4 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/246068-q4-2024/,secondary (transcript)
+own_flight_share_q1_25,Share of NOP missions needing air transport flown on own jets,0.78,ratio,Q1 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/321876-q1-2025/,secondary (transcript)
+own_flight_share_q2_25,Share of NOP missions needing air transport flown on own jets,0.79,ratio,Q2 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/344465-q2-2025/,secondary (transcript)
+own_flight_share_q3_25,Share of NOP missions needing air transport flown on own jets,0.78,ratio,Q3 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/368924-q3-2025/,secondary (transcript)
+own_flight_share_q4_25,Share of NOP missions needing air transport flown on own jets,0.8,ratio,Q4 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+own_flight_share_q1_26,Share of NOP missions needing air transport flown on own jets,0.82,ratio,Q1 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/566833-q1-2026/,secondary (transcript)
+own_flight_share_q2_26,Share of NOP missions needing air transport flown on own jets,0.86,ratio,Q2 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/661016-q2-2026/,secondary (transcript)
+own_flight_share_q3_26,Share of NOP missions needing air transport flown on own jets,0.86,ratio,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+aircraft_owned_q4_23,Aircraft owned,11,aircraft,end Q4 2023,reported,https://stockanalysis.com/stocks/tmdx/transcripts/166978-q4-2023/,secondary (transcript)
+aircraft_owned_q4_24,Aircraft owned,19,aircraft,end Q4 2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/246068-q4-2024/,secondary (transcript)
+aircraft_owned_q1_25,Aircraft owned,21,aircraft,end Q1 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/321876-q1-2025/,secondary (transcript)
+aircraft_owned_q4_25,Aircraft owned,22,aircraft,end Q4 2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+aircraft_owned_q3_26,Aircraft owned,22,aircraft,end Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+aircraft_cost_2024,"Eight aircraft bought in 2024, total cost",112,USD M,FY2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/246068-q4-2024/,secondary (transcript); 14.0 each
+aircraft_gross,"Aircraft, gross cost on balance sheet",296.1,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R41.htm,
+ppe_net,PP&E net,376.5,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R41.htm,
+us_cases_2023,US OCS transplants,2347,cases,FY2023,reported,https://stockanalysis.com/stocks/tmdx/transcripts/166978-q4-2023/,secondary (transcript)
+us_cases_2024,US OCS transplants,3735,cases,FY2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,"secondary (transcript); first given as 3,715"
+us_cases_2025,US OCS transplants,5139,cases,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_cases_2025_liver,US OCS liver transplants,4197,cases,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_share_2025_liver,OCS share of US liver transplants,0.36,ratio,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript); company claim
+us_cases_2025_heart,US OCS heart transplants,854,cases,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_share_2025_heart,OCS share of US heart transplants,0.18,ratio,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript); company claim
+us_cases_2025_lung,US OCS lung transplants,88,cases,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_share_2025_lung,OCS share of US lung transplants,0.02,ratio,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript); company claim
+us_market_3organs_2025,US heart+liver+lung transplants used by company,19833,transplants,FY2025,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_market_3organs_2024,US heart+liver+lung transplants used by company,18894,transplants,FY2024,reported,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,secondary (transcript)
+us_liver_share_late26,"OCS share of US livers, ""mid to high 40%s""",0.46,ratio,Dec 2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/,"secondary (transcript); 0.46 is my midpoint reading, not a published figure"
+us_liver_share_target,"OCS liver share management thinks reachable, low end of 60-70%",0.6,ratio,no date,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/,secondary (transcript)
+rev_per_case_total_2025,US transplant revenue per OCS case,113.8,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,"584.6 / 5,139; revenue includes flights and services on non-OCS work, so it overstates price"
+rev_per_case_liver_2025,US liver revenue per OCS case,109.5,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,organ revenue / organ cases; same caveat
+rev_per_case_heart_2025,US heart revenue per OCS case,130.9,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,organ revenue / organ cases; same caveat
+rev_per_case_lung_2025,US lung revenue per OCS case,152.3,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,organ revenue / organ cases; same caveat
+price_ocs_press,OCS cost per transplant quoted in press,65,USD k,2026-05-31,reported,https://www.bostonglobe.com/2026/05/31/business/paragonix-transmedics-organ-transplants/,secondary
+price_ocs_2023,"Low end of ""70,000 to 80,000 per transplant""",70,USD k,Jan 2023,reported,https://stockanalysis.com/stocks/tmdx/transcripts/51905-jpmorgan-healthcare-conference/,secondary (transcript)
+price_paragonix_low,"Paragonix disposable price, low",10,USD k,2026-05-31,reported,https://www.bostonglobe.com/2026/05/31/business/paragonix-transmedics-organ-transplants/,secondary
+price_paragonix_high,"Paragonix disposable price, high",20,USD k,2026-05-31,reported,https://www.bostonglobe.com/2026/05/31/business/paragonix-transmedics-organ-transplants/,secondary
+us_tx_2024_kidney,US kidney transplants incl. living donors,28492,transplants,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_tx_2024_liver,US liver transplants incl. living donors,11458,transplants,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_tx_2024_heart,US heart transplants incl. living donors,4636,transplants,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_tx_2024_lung,US lung transplants incl. living donors,3404,transplants,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_donors_dbd_2024,US brain-death donors,9705,donors,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_donors_dcd_2024,US circulatory-death donors,7284,donors,FY2024,reported,https://srtr.hrsa.gov/adr/2024/Overview/,
+us_donors_2025,US deceased donors (-2.5%),16550,donors,FY2025,reported,https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/,
+us_tx_2025_liver,"US liver transplants, all donors",12344,transplants,FY2025,reported,https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/,709 from living donors
+us_tx_2025_kidney,"US kidney transplants, all donors",27573,transplants,FY2025,reported,https://unos.org/media-resources/releases/u-s-surpasses-49000-organ-transplants-while-deceased-organ-donations-dip/,"21,052 from deceased donors"
+us_donor_growth_q3_26,"US donor volume, change on year",-0.06,ratio,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); registry not reachable to confirm
+dcd_liver_nmp,US DCD livers preserved by warm machine only,0.356,ratio,Oct 2021-2025,reported,https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2026.16689/full,"peer-reviewed, UNOS data; warm machine = TransMedics or OrganOx"
+dcd_liver_nrp,US DCD livers preserved by regional perfusion only,0.217,ratio,Oct 2021-2025,reported,https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2026.16689/full,"peer-reviewed, UNOS data; warm machine = TransMedics or OrganOx"
+dcd_liver_nrpnmp,US DCD livers preserved by regional perfusion then warm machine,0.192,ratio,Oct 2021-2025,reported,https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2026.16689/full,"peer-reviewed, UNOS data; warm machine = TransMedics or OrganOx"
+dcd_liver_cold,US DCD livers preserved by plain ice,0.212,ratio,Oct 2021-2025,reported,https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2026.16689/full,"peer-reviewed, UNOS data; warm machine = TransMedics or OrganOx"
+dcd_share_livers_2025,DCD share of US deceased-donor livers,0.432,ratio,FY2025,reported,https://www.frontierspartnerships.org/journals/transplant-international/articles/10.3389/ti.2026.16689/full,"peer-reviewed; its liver total (13,824) is above UNOS (12,344)"
+guide_2026_rev_low,Revenue low,764,USD M,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 5 Nov 2026
+guide_2026_rev_high,Revenue high,774,USD M,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 5 Nov 2026
+guide_2026_rev_expad_low,Revenue low ex-PAD,750,USD M,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 5 Nov 2026
+guide_2026_rev_expad_high,Revenue high ex-PAD,760,USD M,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); 5 Nov 2026
+guide_2026_opm_low,Adjusted operating margin low,0.125,ratio,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); cut in Aug from about 16%
+guide_2026_opm_high,Adjusted operating margin high,0.14,ratio,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+guide_h2_gm,"Gross margin ex-PAD, H2 2026",0.59,ratio,H2 2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+guide_lt_gm,Long-term gross margin,0.6,ratio,long term,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+guide_lt_opm,Long-term operating margin,0.3,ratio,no date,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/788447-piper-sandler-38th-annual-healthcare-conference/,secondary (transcript); until Feb 2026 dated 2028
+guide_2027_growth_low,"First steer on 2027 growth, low",0.2,ratio,FY2027,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/788425-stifel-2026-healthcare-conference-2026/,secondary (transcript); not formal guidance; trial cases included
+guide_2027_growth_high,"First steer on 2027 growth, high",0.25,ratio,FY2027,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/788425-stifel-2026-healthcare-conference-2026/,secondary (transcript)
+target_cases_2028,US cases target,10000,cases,FY2028,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+target_cases_2030,US cases aim,20000,cases,2030,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/536827-44th-annual-j-p-morgan-healthcare-conference/,secondary (transcript)
+target_cases_2032,Cases aim,30000,cases,2032,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/536827-44th-annual-j-p-morgan-healthcare-conference/,secondary (transcript); with revenue above 2B USD
+trial_cases_low,"Extra yearly cases from both trials, low",2000,cases,after approval,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+trial_cases_high,"Extra yearly cases from both trials, high",5000,cases,after approval,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+cons_rev_2026,Consensus revenue,769.2,USD M,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates,9 analysts; fetched 2026-12-24; secondary; raw/fmp_estimates.json
+cons_eps_2026,Consensus EPS,1.63,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates,fetched 2026-12-24; secondary
+cons_ebit_2026,Consensus EBIT,94.7,USD M,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates,secondary
+cons_rev_2027,Consensus revenue,905.7,USD M,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates,9 analysts; fetched 2026-12-24; secondary; raw/fmp_estimates.json
+cons_eps_2027,Consensus EPS,2.39,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates,fetched 2026-12-24; secondary
+cons_ebit_2027,Consensus EBIT,136.6,USD M,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates,secondary
+cons_rev_2028,Consensus revenue,1045.5,USD M,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates,8 analysts; fetched 2026-12-24; secondary; raw/fmp_estimates.json
+cons_eps_2028,Consensus EPS,3.16,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates,fetched 2026-12-24; secondary
+cons_ebit_2028,Consensus EBIT,196.6,USD M,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates,secondary
+cons_rev_2029,Consensus revenue,1150.0,USD M,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates,6 analysts; fetched 2026-12-24; secondary; raw/fmp_estimates.json
+cons_eps_2029,Consensus EPS,4.15,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates,"only 3 analysts, weak"
+cons_ebit_2029,Consensus EBIT,225.7,USD M,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates,secondary
+cons_rev_2026_sp,"Consensus revenue, S&P via StockAnalysis",767.0,USD M,FY2026,consensus,https://stockanalysis.com/stocks/tmdx/forecast/,12 analysts; updated 2026-12-16; secondary
+cons_rev_2027_sp,"Consensus revenue, S&P via StockAnalysis",903.9,USD M,FY2027,consensus,https://stockanalysis.com/stocks/tmdx/forecast/,secondary
+cons_pt,Average price target,106.82,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/tmdx/forecast/,"13 analysts, 80 to 130; secondary"
+cash,Cash,493.0,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+restricted_cash,Restricted cash,18.4,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+conv_principal,"Convertible notes principal, 1.50% due 2028-06-01",459.996,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R17.htm,
+conv_fv,Convertible notes fair value,538.6,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R17.htm,
+term_loan,"CIBC term loan, matures July 2027",55.0,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R17.htm,
+finlease_liab,Finance lease liability (HQ),351.5,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R20.htm,
+hq_option,"HQ purchase option, accounting assumes exercised by 2027-12-31",374.6,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R20.htm,
+equity,Shareholders equity,550.7,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+receivables,Receivables,114.9,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+inventory,Inventory,58.4,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R40.htm,
+dta_net,Net deferred tax asset,72.8,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+conv_price,Conversion price,94.0,USD,2028-06-01,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R17.htm,"10.6388 shares per 1,000"
+conv_shares,Shares under the notes,4893805,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R19.htm,
+cc_strike,Capped call strike,94.0,USD,2028,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R51.htm,
+cc_cap,Capped call cap,141.88,USD,2028,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R51.htm,exercised over 40 trading days from 2028-04-03
+hq_rent_2028,HQ base rent from Jan 2028 if not bought,23.9,USD M/yr,2028,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R20.htm,+2% for 3 years then +3%; to Jan 2044
+opts_out,Options outstanding,2594430,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R21.htm,
+opts_strike,Average strike,44.99,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R21.htm,
+rsu_out,RSUs outstanding,606483,units,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R21.htm,
+grants_opts_9m26,Options granted,380796,options,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R55.htm,
+grants_rsu_9m26,RSUs granted,381633,units,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R55.htm,
+sbc_unrecognised,Unrecognised stock compensation,71.7,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R18.htm,over 2.6 years
+nol_fed,Federal tax losses,370.9,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R22.htm,74.0 expire 2030-37; Sec. 382 write-down taken
+nol_state,State tax losses,261.6,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R22.htm,
+tax_benefit_2025,One-off tax credit in 2025 net income,103.3,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R22.htm,valuation allowance release
+tax_rate_guide,"Tax rate, middle of 24-26%",0.25,ratio,FY2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/566833-q1-2026/,secondary (transcript)
+pad_price,"PAD Aviation, net consideration",7.4,USD M,2026-07-01,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R12.htm,"minority stake, consolidated"
+pad_rev_2026,PAD charter revenue in 2026 guidance,14,USD M,H2 2026,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+pad_gm_drag,PAD drag on gross margin,-0.026,ratio,Q3 2026,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+enh_a_n,ENHANCE Heart Part A enrolled,175,patients,2026-09,reported,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript)
+enh_total,ENHANCE planned size in registry,655,patients,2026-01-12,reported,https://clinicaltrials.gov/api/v2/studies?query.spons=TransMedics&pageSize=50&format=json,"primary completion listed 2027-01-30, now out of date against Part B plan"
+denovo_n,DENOVO Lung planned size,450,patients,2026-01-14,reported,https://clinicaltrials.gov/api/v2/studies?query.spons=TransMedics&pageSize=50&format=json,start listed 2026-03; now Q1 2027 per company
+kidney_fih,OCS Kidney first use in people (year; H2),2027,year,H2 2027,guidance,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,secondary (transcript); slipped from first half
+top_registry_n,National TOP registry size,10000,patients,to 2034-11,reported,https://clinicaltrials.gov/api/v2/studies?query.spons=TransMedics&pageSize=50&format=json,
+opo_tier3,Regions in lowest tier (lose contract),14,regions,2026-10-30,reported,https://public-inspection.federalregister.gov/2026-22381.pdf,
+opo_tier2,Regions in middle tier (must compete),21,regions,2026-10-30,reported,https://public-inspection.federalregister.gov/2026-22381.pdf,
+ipps_saving,CMS estimate of 10-year Medicare saving from checking non-kidney organ charges,1160,USD M,10 years from Oct 2028,reported,https://www.forvismazars.us/forsights/2026/09/cms-finalizes-reconciliation-of-non-renal-organ-costs,secondary
+btl_raise,Bridge to Life Series C plus debt,110,USD M,2026-08-12,reported,https://dealroom.co/news/144615-bridge-to-life-raises-110m-series-c-to-scale-fda-cleared-liver-perfusion/,secondary
+case_product_2023,US product revenue per US OCS case,68.5,USD k,FY2023,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(product - all outside-US transplant revenue) / US cases; treats outside-US revenue as product
+case_logistics_2023,Logistics revenue per US OCS case,4.8,USD k,FY2023,inference,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,logistics revenue / US cases; some flights carry non-OCS organs; logistics only from Q3 2023
+case_clinical_2023,Other transplant service revenue per US OCS case,21.0,USD k,FY2023,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(service - unrelated - logistics) / US cases
+case_product_2024,US product revenue per US OCS case,69.2,USD k,FY2024,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(product - all outside-US transplant revenue) / US cases; treats outside-US revenue as product
+case_logistics_2024,Logistics revenue per US OCS case,20.2,USD k,FY2024,inference,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,logistics revenue / US cases; some flights carry non-OCS organs
+case_clinical_2024,Other transplant service revenue per US OCS case,23.5,USD k,FY2024,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(service - unrelated - logistics) / US cases
+case_product_2025,US product revenue per US OCS case,69.2,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(product - all outside-US transplant revenue) / US cases; treats outside-US revenue as product
+case_logistics_2025,Logistics revenue per US OCS case,21.7,USD k,FY2025,inference,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,logistics revenue / US cases; some flights carry non-OCS organs
+case_clinical_2025,Other transplant service revenue per US OCS case,22.8,USD k,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/R25.htm,(service - unrelated - logistics) / US cases
+cases_9m26_implied,US OCS cases implied by product revenue,4552,cases,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,assumes 2025 product price per case (69.2k) held; company does not publish quarterly cases
+cases_q3_26_implied,US OCS cases implied by product revenue,1543,cases,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,same method
+case_total_q3_26,US transplant revenue per implied case,120.5,USD k,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,same method
+cagr_to_10000,"Yearly case growth needed from about 6,150 in 2026 to 10,000 in 2028",0.275,ratio,2026-2028,inference,https://stockanalysis.com/stocks/tmdx/transcripts/723973-q3-2026/,(10000/6150)^0.5 - 1
+us_liver_share_of_growth_9m26,Liver share of US transplant revenue growth,0.984,ratio,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1756262/000119312526449827/R21.htm,104.7 of 106.4
+ltm_revenue,"Revenue, last 12 months",727.6,USD M,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,sum of four quarters
+ltm_opinc,"Operating income, last 12 months",86.4,USD M,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+ltm_fcf,"Free cash flow, last 12 months",44.6,USD M,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,112.3 operating cash less 67.7 capex (30 of it land)
+ltm_sbc,"Stock compensation, last 12 months",40.6,USD M,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json,
+world_tx_2024_kidney,World kidney transplants,110467,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,WHO-linked observatory; includes living donors
+europe_tx_2024_kidney,WHO Europe region kidney transplants,28034,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,"53-country WHO region, not the EU"
+world_tx_2024_liver,World liver transplants,42497,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,WHO-linked observatory; includes living donors
+europe_tx_2024_liver,WHO Europe region liver transplants,11269,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,"53-country WHO region, not the EU"
+world_tx_2024_heart,World heart transplants,10287,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,WHO-linked observatory; includes living donors
+europe_tx_2024_heart,WHO Europe region heart transplants,2899,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,"53-country WHO region, not the EU"
+world_tx_2024_lung,World lung transplants,8236,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,WHO-linked observatory; includes living donors
+europe_tx_2024_lung,WHO Europe region lung transplants,2524,transplants,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,"53-country WHO region, not the EU"
+europe_liver_deceased,Share of European livers from deceased donors,0.82,ratio,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,
+donors_2024_italy,"Deceased donors, Italy",1795,donors,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,first three European launch countries
+donors_2024_netherlands,"Deceased donors, Netherlands",373,donors,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,first three European launch countries
+donors_2024_belgium,"Deceased donors, Belgium",381,donors,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,first three European launch countries
+donors_2024_usa,"Deceased donors, Usa",16989,donors,2024,reported,https://graphics.tts.org/2024-data-global-report.pdf,
+short_interest,Shares sold short,9.51,shares M,page updated 2026-12-24,reported,https://stockanalysis.com/stocks/tmdx/statistics/,secondary; settlement date not shown
+short_pct,"Short interest, share of shares outstanding",0.2737,ratio,page updated 2026-12-24,reported,https://stockanalysis.com/stocks/tmdx/statistics/,secondary; part is probably convertible-note hedging [inference]
+beta,Five-year beta,1.93,x,2026-12-24,reported,https://stockanalysis.com/stocks/tmdx/statistics/,secondary
+ceo_shares,CEO beneficial ownership,1495782,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526150357/d833933ddef14a.htm,4.3%
+ceo_pay_2025,CEO total pay,10.916,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526150357/d833933ddef14a.htm,8.199 in 2024; no performance shares
+holder_fmr,FMR stake,0.146,ratio,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526150357/d833933ddef14a.htm,
+holder_blackrock,BlackRock stake,0.143,ratio,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1756262/000119312526150357/d833933ddef14a.htm,
+recalls_open,Open Class II recall entries,10,entries,2026-12-25,reported,https://api.fda.gov/device/enforcement.json?search=recalling_firm:transmedics&limit=30,"four events: Apr 2025, Nov 2025, Jan 2026, May 2026; Class II is the middle of three levels"
+recall_liver_sets,Liver sets in the Nov 2025 cassette recall,1179,sets,2025-11-20,reported,https://api.fda.gov/device/enforcement.json?search=recalling_firm:transmedics&limit=30,
+pma_lung,FDA approval of OCS Lung (year),2018,year,2018-03-22,reported,https://api.fda.gov/device/pma.json?search=applicant:transmedics&limit=100&sort=decision_date:desc,
+pma_heart,FDA approval of OCS Heart (year),2021,year,2021-09-03,reported,https://api.fda.gov/device/pma.json?search=applicant:transmedics&limit=100&sort=decision_date:desc,
+pma_liver,FDA approval of OCS Liver (year),2021,year,2021-09-28,reported,https://api.fda.gov/device/pma.json?search=applicant:transmedics&limit=100&sort=decision_date:desc,
+strata_log_q3,Strata logistics revenue,44.9,USD M,Q3 2026,reported,https://finviz.com/news/414064/strata-critical-medical-announces-third-quarter-2026-results,rival flight broker; -3.5% on year while TransMedics logistics rose about 50%
+strata_log_gm,Strata logistics gross margin,0.208,ratio,Q3 2026,reported,https://finviz.com/news/414064/strata-critical-medical-announces-third-quarter-2026-results,best outside proxy for TransMedics flight margin
+organox_sales_2024,OrganOx 2024 sales,55.2,GBP M,FY2024,reported,https://www.medtechdive.com/news/Terumo-acquires-OrganOx-liver-transplant-device/758547/,secondary
+organox_price,Terumo price for OrganOx,1500,USD M,2025-10,reported,https://www.medtechdive.com/news/Terumo-acquires-OrganOx-liver-transplant-device/758547/,secondary; about 21 times 2024 sales [inference]
+sales_for_10x,Sales needed for ten times today's value,7.6,USD B,any year,inference,https://stockanalysis.com/api/symbol/s/tmdx/history?range=1Y&period=Daily,34.3B value / 20x earnings / 75% after tax / 30% margin; no dilution
+us3_pool_value,"All US heart, liver and lung transplants at Q3 revenue per case",2.4,USD B/yr,2025 volume,inference,https://stockanalysis.com/stocks/tmdx/transcripts/406201-q4-2025/,"19,833 x 120.5k = 100% share"
