@@ -1,0 +1,447 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_ref,Share price close,12.9,USD,2026-12-23,reported,https://stockanalysis.com/stocks/nvcr/history/,secondary; valuation date
+px_last,Share price close,13.05,USD,2026-12-24,reported,https://stockanalysis.com/stocks/nvcr/history/,secondary; short session
+px_52w_low,Lowest close in 52 weeks,10.03,USD,2026-02-09,reported,https://stockanalysis.com/stocks/nvcr/history/,secondary
+px_52w_high,Highest close in 52 weeks,19.99,USD,2026-07-23,reported,https://stockanalysis.com/stocks/nvcr/history/,secondary
+px_5y_high,Highest close since Dec 2021,118.81,USD,2023-01-05,reported,https://stockanalysis.com/stocks/nvcr/history/,secondary
+sh_basic,Ordinary shares outstanding,116915959,shares,2026-10-23,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,10-Q cover
+sh_dec25,Ordinary shares outstanding,112492667,shares,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sh_dec24,Ordinary shares outstanding,108516819,shares,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+mcap,Basic market value,1508.2,USD m,2026-12-23,inference,https://stockanalysis.com/stocks/nvcr/history/,116.916m x 12.90
+ev,Value less cash and investments plus $200m loan at face,1244.7,USD m,2026-12-23,inference,https://stockanalysis.com/stocks/nvcr/history/,excludes leases and restricted cash
+opt_n,Options outstanding,9594161,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+opt_k,Average option strike,28.06,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,idea page said MISSING
+opt_ex_n,Options exercisable,6595152,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+opt_ex_k,Average strike of exercisable options,32.97,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+opt_b0_10,Options with strike $0-10,278503,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b10_20,Options with strike $10-20,6183256,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b20_30,Options with strike $20-30,1497482,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b30_40,Options with strike $30-40,288977,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b40_60,Options with strike $40-60,882345,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b60_100,Options with strike $60-100,1440125,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b100_160,Options with strike $100-160,247403,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_b160_220,Options with strike $160-220,9262,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,bands sum to 10827353
+opt_gr,"Options granted, 9 months",992929,options,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,average strike 13.69
+opt_exd,"Options exercised, 9 months",528602,options,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,average strike 12.28
+opt_ff,"Options forfeited, 9 months",1697519,options,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,average strike 36.48
+rsu_n,Unvested stock units (RSU and PSU),10822678,units,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,missed by the idea page
+psu_np,of which PSUs not judged probable,1800308,units,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,27.78m USD of unbooked cost
+rsu_gr25,Stock units granted,5602761,units,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rsu_gr26,Stock units granted,5067499,units,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,average value 13.48
+rsu_v26,Stock units vested,3705128,units,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+rsu_f26,Stock units forfeited,3633397,units,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+plan_av,"Shares still free to grant, 2024 plan",13936367,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+espp_av,"Shares free, staff purchase plan",6040676,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+overhang,Options plus stock units over basic shares,17.5,percent,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,20.417m / 116.916m
+agm_for,Votes for bigger share plan,41680622,votes,2026-06-03,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000050/nvcr-20260603.htm,
+agm_ag,Votes against bigger share plan,41161139,votes,2026-06-03,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000050/nvcr-20260603.htm,passed with 50.3% of votes cast for or against
+burn25,Company-stated grant rate,4.39,percent,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000033/nvcr-20260420.htm,
+burn24,Company-stated grant rate,11.51,percent,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000033/nvcr-20260420.htm,includes one-time retention awards
+cash,Cash and equivalents,96.734,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sti,Short-term investments,366.745,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+rcash,Restricted cash,10.106,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+loan_face,Term loan drawn,200,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,Pharmakon funds; tranches C and D lapsed
+loan_carry,Term loan carrying value,196.337,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+loan_spread,Margin over 3-month SOFR,6.25,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,SOFR floor 3.25%
+loan_eff,Effective loan rate,11.7,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+loan_inst,Quarterly repayment from Q3 2027,25,USD m,Q3 2027 to Q2 2029,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,eight equal instalments
+loan_int,"Loan interest, 9 months",15.08,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,
+conv_paid,Zero-coupon convertible repaid,560.9,USD m,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,no convertible remains
+rev_us_q125,"Revenue, United States",93.2,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_us_q225,"Revenue, United States",94.3,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_us_q325,"Revenue, United States",96.609,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_us_q425,"Revenue, United States",101.6,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_us_q126,"Revenue, United States",96.0,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_us_q226,"Revenue, United States",103.0,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_us_q326,"Revenue, United States",111.901,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_de_q125,"Revenue, Germany",18.7,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_de_q225,"Revenue, Germany",19.1,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_de_q325,"Revenue, Germany",20.286,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_de_q425,"Revenue, Germany",21.3,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_de_q126,"Revenue, Germany",24.5,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_de_q226,"Revenue, Germany",23.3,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_de_q326,"Revenue, Germany",24.948,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_fr_q125,"Revenue, France",17.9,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_fr_q225,"Revenue, France",18.4,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_fr_q325,"Revenue, France",19.62,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_fr_q425,"Revenue, France",20.3,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_fr_q126,"Revenue, France",22.9,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_fr_q226,"Revenue, France",21.3,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_fr_q326,"Revenue, France",18.722,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_jp_q125,"Revenue, Japan",8.7,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_jp_q225,"Revenue, Japan",9.5,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_jp_q325,"Revenue, Japan",9.385,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_jp_q425,"Revenue, Japan",10.2,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_jp_q126,"Revenue, Japan",10.2,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_jp_q226,"Revenue, Japan",11.8,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_jp_q326,"Revenue, Japan",14.519,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_oth_q125,"Revenue, Other markets",11.9,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_oth_q225,"Revenue, Other markets",13.0,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_oth_q325,"Revenue, Other markets",15.706,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_oth_q425,"Revenue, Other markets",16.3,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_oth_q126,"Revenue, Other markets",15.7,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_oth_q226,"Revenue, Other markets",18.2,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_oth_q326,"Revenue, Other markets",18.821,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_cn_q125,"Revenue, China (Zai Lab)",4.6,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_cn_q225,"Revenue, China (Zai Lab)",4.6,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_cn_q325,"Revenue, China (Zai Lab)",5.598,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_cn_q425,"Revenue, China (Zai Lab)",4.6,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_cn_q126,"Revenue, China (Zai Lab)",4.8,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,
+rev_cn_q226,"Revenue, China (Zai Lab)",6.0,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,
+rev_cn_q326,"Revenue, China (Zai Lab)",4.488,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_us_fy23,"Revenue, United States",349.743,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_de_fy23,"Revenue, Germany",60.21,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_fr_fy23,"Revenue, France",11.736,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_jp_fy23,"Revenue, Japan",31.668,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_oth_fy23,"Revenue, Other markets",32.757,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_cn_fy23,"Revenue, China (Zai Lab)",23.224,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_prior_fy23,"Revenue, for services in earlier periods",17.249,USD m,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_us_fy24,"Revenue, United States",391.801,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_de_fy24,"Revenue, Germany",65.263,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_fr_fy24,"Revenue, France",55.73,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_jp_fy24,"Revenue, Japan",32.569,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_oth_fy24,"Revenue, Other markets",42.471,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_cn_fy24,"Revenue, China (Zai Lab)",17.386,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_prior_fy24,"Revenue, for services in earlier periods",36.401,USD m,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_us_fy25,"Revenue, United States",385.632,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_de_fy25,"Revenue, Germany",79.407,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_fr_fy25,"Revenue, France",76.189,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_jp_fy25,"Revenue, Japan",37.786,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_oth_fy25,"Revenue, Other markets",56.898,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_cn_fy25,"Revenue, China (Zai Lab)",19.441,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_prior_fy25,"Revenue, for services in earlier periods",22.995,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R73.htm,
+rev_prior_q125,Revenue booked now for care given in earlier periods,10.576,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,quarters do not add to the half-year or year figure
+rev_prior_q225,Revenue booked now for care given in earlier periods,7.851,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,quarters do not add to the half-year or year figure
+rev_prior_q325,Revenue booked now for care given in earlier periods,9.695,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,quarters do not add to the half-year or year figure
+rev_prior_q126,Revenue booked now for care given in earlier periods,9.62,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000042/R34.htm,quarters do not add to the half-year or year figure
+rev_prior_q226,Revenue booked now for care given in earlier periods,8.771,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000062/R34.htm,quarters do not add to the half-year or year figure
+rev_prior_q326,Revenue booked now for care given in earlier periods,14.011,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,quarters do not add to the half-year or year figure
+g_under_q126,Revenue growth without earlier-period revenue,13.9,percent,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+g_under_q226,Revenue growth without earlier-period revenue,15.8,percent,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+g_under_q326,Revenue growth without earlier-period revenue,13.9,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R34.htm,
+rev_lua_q125,"Revenue, lung device (Optune Lua)",1.5,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+rev_lua_q225,"Revenue, lung device (Optune Lua)",2.4,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+rev_lua_q325,"Revenue, lung device (Optune Lua)",3.1,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+rev_lua_q425,"Revenue, lung device (Optune Lua)",3.5,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+rev_lua_q126,"Revenue, lung device (Optune Lua)",3.1,USD m,Q1 2026,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+rev_lua_q226,"Revenue, lung device (Optune Lua)",5.4,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+rev_lua_q326,"Revenue, lung device (Optune Lua)",8.2,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+rev_pax_q226,"Revenue, pancreas device (Optune Pax)",1.6,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+rev_pax_q326,"Revenue, pancreas device (Optune Pax)",3.7,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+rev_gio_q326,Brain device revenue without China,177.0,USD m,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,193.399 - 4.488 - 8.2 - 3.7
+g_gio_q326,Growth of brain device revenue without China,11.7,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,includes earlier-period revenue
+act_total_dec24,"Active patients, total",4126,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_total_mar25,"Active patients, total",4268,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_total_jun25,"Active patients, total",4331,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_total_sep25,"Active patients, total",4416,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_total_dec25,"Active patients, total",4620,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_total_mar26,"Active patients, total",4791,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_total_jun26,"Active patients, total",5128,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_total_sep26,"Active patients, total",5260,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_dec24,"Active patients, gio",4077,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_mar25,"Active patients, gio",4162,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_jun25,"Active patients, gio",4194,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_sep25,"Active patients, gio",4277,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_dec25,"Active patients, gio",4464,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_mar26,"Active patients, gio",4543,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_jun26,"Active patients, gio",4636,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_sep26,"Active patients, gio",4729,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_us_dec24,"Active patients, gio us",2161,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_us_mar25,"Active patients, gio us",2157,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_us_jun25,"Active patients, gio us",2177,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_us_sep25,"Active patients, gio us",2176,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_us_dec25,"Active patients, gio us",2251,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_us_mar26,"Active patients, gio us",2250,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_us_jun26,"Active patients, gio us",2341,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_us_sep26,"Active patients, gio us",2324,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_de_dec24,"Active patients, gio de",564,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_de_mar25,"Active patients, gio de",573,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_de_jun25,"Active patients, gio de",581,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_de_sep25,"Active patients, gio de",595,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_de_dec25,"Active patients, gio de",623,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_de_mar26,"Active patients, gio de",641,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_de_jun26,"Active patients, gio de",637,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_de_sep26,"Active patients, gio de",656,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_fr_dec24,"Active patients, gio fr",426,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_fr_mar25,"Active patients, gio fr",463,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_fr_jun25,"Active patients, gio fr",453,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_fr_sep25,"Active patients, gio fr",499,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_fr_dec25,"Active patients, gio fr",509,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_fr_mar26,"Active patients, gio fr",503,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_fr_jun26,"Active patients, gio fr",471,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_fr_sep26,"Active patients, gio fr",493,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_jp_dec24,"Active patients, gio jp",420,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_jp_mar25,"Active patients, gio jp",445,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_jp_jun25,"Active patients, gio jp",451,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_jp_sep25,"Active patients, gio jp",474,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_jp_dec25,"Active patients, gio jp",542,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_jp_mar26,"Active patients, gio jp",535,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_jp_jun26,"Active patients, gio jp",553,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_jp_sep26,"Active patients, gio jp",592,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_gio_oth_dec24,"Active patients, gio oth",506,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_gio_oth_mar25,"Active patients, gio oth",524,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_gio_oth_jun25,"Active patients, gio oth",532,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_gio_oth_sep25,"Active patients, gio oth",533,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_gio_oth_dec25,"Active patients, gio oth",539,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_gio_oth_mar26,"Active patients, gio oth",614,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_gio_oth_jun26,"Active patients, gio oth",634,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_gio_oth_sep26,"Active patients, gio oth",664,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_lua_dec24,"Active patients, lua",49,patients,2024-12-31,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+act_lua_mar25,"Active patients, lua",106,patients,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,
+act_lua_jun25,"Active patients, lua",137,patients,2025-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,
+act_lua_sep25,"Active patients, lua",139,patients,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+act_lua_dec25,"Active patients, lua",156,patients,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+act_lua_mar26,"Active patients, lua",165,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_lua_jun26,"Active patients, lua",207,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_lua_sep26,"Active patients, lua",255,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_pax_mar26,"Active patients, pancreas",83,patients,2026-03-31,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+act_pax_jun26,"Active patients, pancreas",285,patients,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+act_pax_sep26,"Active patients, pancreas",276,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_lua_us_sep26,"Active lung patients, United States",97,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_lua_de_sep26,"Active lung patients, Germany",42,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_lua_jp_sep26,"Active lung patients, Japan",110,patients,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+act_total_dec23,"Active patients, total",3755,patients,2023-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511324000007/nvcr-20231231xpr.htm,
+act_total_dec22,"Active patients, total",3430,patients,2022-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511324000007/nvcr-20231231xpr.htm,
+rx_gio_all_q125,"New brain prescriptions, all",1608,prescriptions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,reporting stopped from Q1 2026
+rx_gio_us_q125,"New brain prescriptions, us",908,prescriptions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,reporting stopped from Q1 2026
+rx_gio_de_q125,"New brain prescriptions, de",198,prescriptions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,reporting stopped from Q1 2026
+rx_gio_fr_q125,"New brain prescriptions, fr",207,prescriptions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,reporting stopped from Q1 2026
+rx_gio_jp_q125,"New brain prescriptions, jp",118,prescriptions,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000009/nvcr-20250331xpr11.htm,reporting stopped from Q1 2026
+rx_gio_all_q225,"New brain prescriptions, all",1598,prescriptions,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,reporting stopped from Q1 2026
+rx_gio_us_q225,"New brain prescriptions, us",963,prescriptions,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,reporting stopped from Q1 2026
+rx_gio_de_q225,"New brain prescriptions, de",199,prescriptions,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,reporting stopped from Q1 2026
+rx_gio_fr_q225,"New brain prescriptions, fr",179,prescriptions,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,reporting stopped from Q1 2026
+rx_gio_jp_q225,"New brain prescriptions, jp",101,prescriptions,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000030/nvcr-20250630xpr111.htm,reporting stopped from Q1 2026
+rx_gio_all_q325,"New brain prescriptions, all",1675,prescriptions,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,reporting stopped from Q1 2026
+rx_gio_us_q325,"New brain prescriptions, us",954,prescriptions,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,reporting stopped from Q1 2026
+rx_gio_de_q325,"New brain prescriptions, de",227,prescriptions,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,reporting stopped from Q1 2026
+rx_gio_fr_q325,"New brain prescriptions, fr",191,prescriptions,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,reporting stopped from Q1 2026
+rx_gio_jp_q325,"New brain prescriptions, jp",130,prescriptions,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,reporting stopped from Q1 2026
+rx_gio_all_q425,"New brain prescriptions, all",1609,prescriptions,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,reporting stopped from Q1 2026
+rx_gio_us_q425,"New brain prescriptions, us",950,prescriptions,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,reporting stopped from Q1 2026
+rx_gio_de_q425,"New brain prescriptions, de",178,prescriptions,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,reporting stopped from Q1 2026
+rx_gio_fr_q425,"New brain prescriptions, fr",197,prescriptions,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,reporting stopped from Q1 2026
+rx_gio_jp_q425,"New brain prescriptions, jp",139,prescriptions,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,reporting stopped from Q1 2026
+rx_pax_q126,New pancreas prescriptions,169,prescriptions,Q1 2026,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+rx_pax_q226,New pancreas prescriptions,418,prescriptions,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+rx_pax_q326,New pancreas prescriptions,238,prescriptions,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+rx_fy23,"New prescriptions, all products",6083,prescriptions,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rx_fy24,"New prescriptions, all products",6472,prescriptions,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rx_fy25,"New prescriptions, all products",7035,prescriptions,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+dur_gio_all,"Months on brain device per prescription, all",7.8,months,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,average active / monthly prescriptions; prescriptions never started make true use longer
+dur_gio_us,"Months on brain device per prescription, us",6.9,months,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,average active / monthly prescriptions; prescriptions never started make true use longer
+dur_gio_de,"Months on brain device per prescription, de",8.8,months,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,average active / monthly prescriptions; prescriptions never started make true use longer
+dur_gio_fr,"Months on brain device per prescription, fr",7.3,months,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,average active / monthly prescriptions; prescriptions never started make true use longer
+dur_gio_jp,"Months on brain device per prescription, jp",11.4,months,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,average active / monthly prescriptions; prescriptions never started make true use longer
+npm_us_q326,"Net revenue per brain patient-month, us",16.0,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,country revenue includes some lung and pancreas sales; US and Germany also earlier-period sums
+npm_de_q326,"Net revenue per brain patient-month, de",12.9,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,country revenue includes some lung and pancreas sales; US and Germany also earlier-period sums
+npm_fr_q326,"Net revenue per brain patient-month, fr",12.9,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,country revenue includes some lung and pancreas sales; US and Germany also earlier-period sums
+npm_jp_q326,"Net revenue per brain patient-month, jp",8.5,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,country revenue includes some lung and pancreas sales; US and Germany also earlier-period sums
+npm_all_q326,"Net revenue per patient-month, all products, without China",12.1,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+npm_all_q325,"Net revenue per patient-month, all products, without China",12.3,USD thousand,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511325000043/nvcr-20250930xpr1111.htm,
+npm_pax_q326,Net revenue per pancreas patient-month,4.4,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,most use is not yet paid
+npm_lua_q326,Net revenue per lung patient-month,11.8,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+tam_gbm_dx,US glioblastoma cases a year,15000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_gbm,US glioblastoma patients suited to device,8200,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_nsclc_dx,US second-line metastatic lung cancer,114000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_nsclc,US second-line lung patients suited to device,30000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_pdac_dx,US pancreatic cancer cases,60000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_pdac,US locally advanced pancreatic patients suited,15000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+tam_bm,US lung-to-brain spread patients matching METIS,16000,patients a year,2026 estimate,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,company estimate
+pen_us,US brain prescriptions over suited patients,46,percent,FY 2025,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,3775 / 8200; company says about 40% on calls
+fr_tam,"French patients suited to brain device, low",1500,patients a year,2023-12,reported,https://www.has-sante.fr/upload/docs/evamed/CNEDIMTS-7362_OPTUNE_19%20d%C3%A9cembre%202023_7362_avis.pdf,regulator range 1500-2100
+fr_tam_hi,"French patients suited to brain device, high",2100,patients a year,2023-12,reported,https://www.has-sante.fr/upload/docs/evamed/CNEDIMTS-7362_OPTUNE_19%20d%C3%A9cembre%202023_7362_avis.pdf,
+fr_lua_tam,French lung patients suited,934,patients a year,2026-04,reported,https://www.has-sante.fr/upload/docs/evamed/CNEDIMTS-8017_OPTUNE_LUA_14%20avril%202026_8017_avis.pdf,
+mcr_ben_2019,Traditional Medicare patients using the device (E0766),179,patients,2019,reported,https://data.cms.gov/data-api/v1/dataset/3931609c-3f1d-4ab4-95f9-0e31d43613f0/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2019,Monthly claims paid by traditional Medicare,469,patient-months,2019,reported,https://data.cms.gov/data-api/v1/dataset/3931609c-3f1d-4ab4-95f9-0e31d43613f0/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2019,Average Medicare allowed amount per month,9881.66,USD,2019,reported,https://data.cms.gov/data-api/v1/dataset/3931609c-3f1d-4ab4-95f9-0e31d43613f0/data?filter%5BHCPCS_Cd%5D=E0766,"partial year: cover began 1 Sep 2019 (LCD L34823), my reading"
+mcr_ben_2020,Traditional Medicare patients using the device (E0766),581,patients,2020,reported,https://data.cms.gov/data-api/v1/dataset/c5da241c-71d2-4b04-9f44-b324ff4b4c01/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2020,Monthly claims paid by traditional Medicare,2522,patient-months,2020,reported,https://data.cms.gov/data-api/v1/dataset/c5da241c-71d2-4b04-9f44-b324ff4b4c01/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2020,Average Medicare allowed amount per month,13356.47,USD,2020,reported,https://data.cms.gov/data-api/v1/dataset/c5da241c-71d2-4b04-9f44-b324ff4b4c01/data?filter%5BHCPCS_Cd%5D=E0766,"public use file, not the rate file; 20% is the patient share"
+mcr_ben_2021,Traditional Medicare patients using the device (E0766),754,patients,2021,reported,https://data.cms.gov/data-api/v1/dataset/daedccd6-5881-4997-93cb-ad6f3d1dd2fd/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2021,Monthly claims paid by traditional Medicare,3506,patient-months,2021,reported,https://data.cms.gov/data-api/v1/dataset/daedccd6-5881-4997-93cb-ad6f3d1dd2fd/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2021,Average Medicare allowed amount per month,13386.1,USD,2021,reported,https://data.cms.gov/data-api/v1/dataset/daedccd6-5881-4997-93cb-ad6f3d1dd2fd/data?filter%5BHCPCS_Cd%5D=E0766,"public use file, not the rate file; 20% is the patient share"
+mcr_ben_2022,Traditional Medicare patients using the device (E0766),873,patients,2022,reported,https://data.cms.gov/data-api/v1/dataset/a9d1461a-9c63-49e1-8d91-696082e20e47/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2022,Monthly claims paid by traditional Medicare,4098,patient-months,2022,reported,https://data.cms.gov/data-api/v1/dataset/a9d1461a-9c63-49e1-8d91-696082e20e47/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2022,Average Medicare allowed amount per month,14065.72,USD,2022,reported,https://data.cms.gov/data-api/v1/dataset/a9d1461a-9c63-49e1-8d91-696082e20e47/data?filter%5BHCPCS_Cd%5D=E0766,"public use file, not the rate file; 20% is the patient share"
+mcr_ben_2023,Traditional Medicare patients using the device (E0766),820,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/87dc62d2-5671-4eb0-9b1a-dfe267a1fa1d/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2023,Monthly claims paid by traditional Medicare,4167,patient-months,2023,reported,https://data.cms.gov/data-api/v1/dataset/87dc62d2-5671-4eb0-9b1a-dfe267a1fa1d/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2023,Average Medicare allowed amount per month,15286.31,USD,2023,reported,https://data.cms.gov/data-api/v1/dataset/87dc62d2-5671-4eb0-9b1a-dfe267a1fa1d/data?filter%5BHCPCS_Cd%5D=E0766,"public use file, not the rate file; 20% is the patient share"
+mcr_ben_2024,Traditional Medicare patients using the device (E0766),833,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/27c150fd-8578-43b1-bba5-6388987e32af/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_clm_2024,Monthly claims paid by traditional Medicare,4353,patient-months,2024,reported,https://data.cms.gov/data-api/v1/dataset/27c150fd-8578-43b1-bba5-6388987e32af/data?filter%5BHCPCS_Cd%5D=E0766,
+mcr_rate_2024,Average Medicare allowed amount per month,15659.34,USD,2024,reported,https://data.cms.gov/data-api/v1/dataset/27c150fd-8578-43b1-bba5-6388987e32af/data?filter%5BHCPCS_Cd%5D=E0766,"public use file, not the rate file; 20% is the patient share"
+mcr_tot_2024,Traditional Medicare allowed total,68.2,USD m,2024,inference,https://data.cms.gov/data-api/v1/dataset/27c150fd-8578-43b1-bba5-6388987e32af/data?filter%5BHCPCS_Cd%5D=E0766,4353 x 15659; 17% of US revenue
+mcr_month,Revenue a month from all CMS payors at risk,13,USD m,2026-01-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000007/nvcr-20260130.htm,"about 40% of US revenue, my sum"
+list_us,"US list price a month, lung device",24700,USD,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,price table in Japanese ministry paper
+list_de,"German list price a month, lung device",24700,EUR,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,
+charge_us,Average amount billed to Medicare a month,20929.8,USD,2024,reported,https://data.cms.gov/data-api/v1/dataset/27c150fd-8578-43b1-bba5-6388987e32af/data?filter%5BHCPCS_Cd%5D=E0766,
+jp_gbm_arr,Japan brain array price,35900,JPY per array,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,limit 40 arrays a month
+jp_lua_s,"Japan lung array price, small",48800,JPY per array,2026-03-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,limit 60 arrays a month; company asked 62200
+jp_lua_l,"Japan lung array price, large",65000,JPY per array,2026-03-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,company asked 95700
+jp_lua_elig,"Japan lung patients suited, peak",1046,patients a year,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,ministry paper
+jp_lua_pk,Japan forecast lung patients in peak year 4,142,patients,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,ministry paper; 110 were active at Sep 2026
+jp_lua_pks,Japan forecast lung sales in peak year 4,1.37,JPY bn,2026-01,reported,https://www.mhlw.go.jp/content/10808000/001639438.pdf,
+sbc_fy2022,Share-based pay,107.0,USD m,FY 2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sbc_fy2023,Share-based pay,115.6,USD m,FY 2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sbc_fy2024,Share-based pay,160.0,USD m,FY 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sbc_fy2025,Share-based pay,104.832,USD m,FY 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,
+sbc_9m2026,Share-based pay,97.504,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001645113.json,includes a 43.4m one-off for units never handed over
+sbc_oneoff,Q1 2026 non-cash charge for a 2020 award to an executive officer (not named),43.4,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/,"901284 units; 10-Q says never distributed, now cancelled"
+sbc_q326,Share-based pay,17.483,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_cogs_q326,Share pay in cogs,561,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_cogs_9m26,Share pay in cogs,1697,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_ga_q326,Share pay in ga,9668,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_ga_9m26,Share pay in ga,72211,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_rd_q326,Share pay in rd,4102,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_rd_9m26,Share pay in rd,12160,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_sm_q326,Share pay in sm,3152,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+sbc_sm_9m26,Share pay in sm,11436,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000080/R41.htm,
+rd_preclinical_2023,R&D spend: preclinical,18936,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_preclinical_2024,R&D spend: preclinical,18827,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_preclinical_2025,R&D spend: preclinical,19990,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar_2023,R&D spend: lunar,6846,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar_2024,R&D spend: lunar,1842,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar_2025,R&D spend: lunar,480,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar2_2023,R&D spend: lunar2,2999,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar2_2024,R&D spend: lunar2,14645,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_lunar2_2025,R&D spend: lunar2,23117,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_innovate3_2023,R&D spend: innovate3,7810,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_innovate3_2024,R&D spend: innovate3,184,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_innovate3_2025,R&D spend: innovate3,8,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_metis_2023,R&D spend: metis,5758,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_metis_2024,R&D spend: metis,5399,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_metis_2025,R&D spend: metis,1565,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_panova3_2023,R&D spend: panova3,18243,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_panova3_2024,R&D spend: panova3,9535,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_panova3_2025,R&D spend: panova3,4518,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_d58_2023,R&D spend: d58,241,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_d58_2024,R&D spend: d58,5651,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_d58_2025,R&D spend: d58,16807,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_trident_2023,R&D spend: trident,20348,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_trident_2024,R&D spend: trident,18369,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_trident_2025,R&D spend: trident,13021,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherclin_2023,R&D spend: otherclin,6960,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherclin_2024,R&D spend: otherclin,13375,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherclin_2025,R&D spend: otherclin,12056,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinadmin_2023,R&D spend: clinadmin,25363,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinadmin_2024,R&D spend: clinadmin,19858,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinadmin_2025,R&D spend: clinadmin,20271,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_proddev_2023,R&D spend: proddev,18219,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_proddev_2024,R&D spend: proddev,18519,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_proddev_2025,R&D spend: proddev,25621,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinaff_2023,R&D spend: clinaff,15935,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinaff_2024,R&D spend: clinaff,7023,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_clinaff_2025,R&D spend: clinaff,6336,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherrd_2023,R&D spend: otherrd,43577,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherrd_2024,R&D spend: otherrd,43702,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_otherrd_2025,R&D spend: otherrd,55216,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_rdsbc_2023,R&D spend: rdsbc,31827,USD thousand,FY 2023,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_rdsbc_2024,R&D spend: rdsbc,32716,USD thousand,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+rd_rdsbc_2025,R&D spend: rdsbc,25538,USD thousand,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+coga_2025,Cost of revenue per active patient-month,2950,USD,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,without China sales
+coga_2024,Cost of revenue per active patient-month,2683,USD,FY 2024,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,without China sales
+tariff_ref,Tariff refund booked in cost of revenue,4.9,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+l2_cut,Spending removed by smaller LUNAR-2,90,USD m,2026-07,guidance,https://www.webull.com.au/news-detail/15276766716830720,secondary transcript; redirected to pancreas
+aebitda_fy2022,"Adjusted EBITDA (company measure, before share pay)",28.1,USD m,FY 2022,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511324000007/nvcr-20231231xpr.htm,
+aebitda_fy2023,"Adjusted EBITDA (company measure, before share pay)",-106.3,USD m,FY 2023,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+aebitda_fy2024,"Adjusted EBITDA (company measure, before share pay)",0.774,USD m,FY 2024,reported,https://www.novocure.com/novocure-reports-fourth-quarter-and-full-year-2024-financial-results-and-provides-company-update,
+aebitda_fy2025,"Adjusted EBITDA (company measure, before share pay)",-34.318,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+aebitda_q12026,"Adjusted EBITDA (company measure, before share pay)",-0.3,USD m,Q1 2026,reported,https://www.novocure.com/novocure-reports-first-quarter-2026-financial-results,
+aebitda_q22026,"Adjusted EBITDA (company measure, before share pay)",10.757,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000063/nvcr-20260630xpr.htm,
+aebitda_q32026,"Adjusted EBITDA (company measure, before share pay)",15.728,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+aebitda_9m2026,"Adjusted EBITDA (company measure, before share pay)",26.198,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+nol_fed,Swiss federal tax losses,1236.56,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R23.htm,expire 2026-2032
+nol_can,Swiss cantonal tax losses,1208.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R23.htm,
+tax_ch,Swiss combined tax rate,13.4,percent,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R23.htm,
+dta_int,"Swiss intangible tax asset, fully reserved",1581.6,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R23.htm,
+cashtax25,Cash taxes paid,30.7,USD m,FY 2025,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/R23.htm,
+emp,Employees,1605,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+salesf,Sales force,217,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,
+g26_rev_lo,"Revenue guidance 2026, low",736,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_rev_hi,"Revenue guidance 2026, high",743,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_ebitda_lo,"Adjusted EBITDA guidance 2026, low",24,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_ebitda_hi,"Adjusted EBITDA guidance 2026, high",34,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_new_lo,"Lung plus pancreas revenue guidance 2026, low",30,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_new_hi,"Lung plus pancreas revenue guidance 2026, high",34,USD m,2026-10-29,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,
+g26_first_lo,"First 2026 revenue guidance, low",675,USD m,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+g26_first_hi,"First 2026 revenue guidance, high",705,USD m,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000018/nvcr-20251231xpr1.htm,
+q4_imp_lo,"Q4 2026 revenue implied, low",185.0,USD m,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,6% growth
+q4_imp_hi,"Q4 2026 revenue implied, high",192.0,USD m,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000081/nvcr-20260930xpr.htm,10% growth
+cons_rev_2026,Broker revenue estimate,741.003,USD m,FY 2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP; 5 analysts"
+cons_eps_2026,Broker EPS estimate,-1.06213,USD,FY 2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP"
+cons_rev_2027,Broker revenue estimate,804.779,USD m,FY 2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP; 5 analysts"
+cons_eps_2027,Broker EPS estimate,-0.67688,USD,FY 2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP"
+cons_rev_2028,Broker revenue estimate,896.715,USD m,FY 2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP; 6 analysts"
+cons_eps_2028,Broker EPS estimate,-0.26147,USD,FY 2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP"
+cons_rev_2029,Broker revenue estimate,1406.8,USD m,FY 2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP; 4 analysts; jump of 57% looks stale"
+cons_eps_2029,Broker EPS estimate,1.9,USD,FY 2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP"
+cons_rev_2030,Broker revenue estimate,1739.5,USD m,FY 2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP; 3 analysts; jump of 57% looks stale"
+cons_eps_2030,Broker EPS estimate,4.53,USD,FY 2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=NVCR,"secondary, FMP"
+pt_fmp,Average price target,26,USD,2026-12-25,consensus,https://financialmodelingprep.com/stable/price-target-consensus?symbol=NVCR,secondary; range 20-32
+pt_sp,Average price target,25.14,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/nvcr/forecast/,secondary; 7 analysts; range 12-52; median 20
+psu27_t,2027 revenue needed for target payout,865,USD m,FY 2027,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000033/nvcr-20260420.htm,set March 2025; threshold 692; stretch 951.5
+psu27_th,2027 revenue threshold for any payout,692,USD m,FY 2027,guidance,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000033/nvcr-20260420.htm,
+n_ef11,"Recurrent glioblastoma, n",237,patients,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,"open label, no sham"
+os_t_ef11,"Median survival with device, ef11",6.6,months,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,
+os_c_ef11,"Median survival, control, ef11",6.0,months,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,
+hr_ef11,"Death hazard ratio, ef11",0.86,ratio,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,95% range 0.66-1.12; p=0.27
+hr_lo_ef11,"Low end of range, ef11",0.66,ratio,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,
+hr_hi_ef11,"High end of range, ef11",1.12,ratio,final,reported,https://doi.org/10.1016/j.ejca.2012.04.011,
+n_ef14,"New glioblastoma, n",695,patients,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,"open label, no sham"
+os_t_ef14,"Median survival with device, ef14",20.9,months,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+os_c_ef14,"Median survival, control, ef14",16.0,months,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+hr_ef14,"Death hazard ratio, ef14",0.63,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,95% range 0.53-0.76; p=0.001
+hr_lo_ef14,"Low end of range, ef14",0.53,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+hr_hi_ef14,"High end of range, ef14",0.76,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+n_lunar,"Lung second line, FDA analysis, n",291,patients,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,"open label, no sham"
+os_t_lunar,"Median survival with device, lunar",13.2,months,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+os_c_lunar,"Median survival, control, lunar",9.9,months,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+hr_lunar,"Death hazard ratio, lunar",0.76,ratio,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,95% range 0.58-0.99; p=0.042
+hr_lo_lunar,"Low end of range, lunar",0.58,ratio,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+hr_hi_lunar,"High end of range, lunar",0.99,ratio,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+n_panova3,"Pancreas locally advanced, n",571,patients,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,"open label, no sham"
+os_t_panova3,"Median survival with device, panova3",16.2,months,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,
+os_c_panova3,"Median survival, control, panova3",14.2,months,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,
+hr_panova3,"Death hazard ratio, panova3",0.82,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,95% range 0.68-0.99; p=0.039
+hr_lo_panova3,"Low end of range, panova3",0.68,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,
+hr_hi_panova3,"High end of range, panova3",0.99,ratio,final,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,
+n_innovate3,"Ovarian, n",558,patients,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,"open label, no sham"
+os_t_innovate3,"Median survival with device, innovate3",12.2,months,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,
+os_c_innovate3,"Median survival, control, innovate3",11.9,months,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,
+hr_innovate3,"Death hazard ratio, innovate3",1.01,ratio,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,95% range 0.83-1.24; p=0.89
+hr_lo_innovate3,"Low end of range, innovate3",0.83,ratio,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,
+hr_hi_innovate3,"High end of range, innovate3",1.24,ratio,final,reported,https://doi.org/10.1016/j.ejca.2025.115306,
+n_trident,"Early start in new glioblastoma, n",981,patients,2026-06-18,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000053/tridentdatapr.htm,both arms got device in maintenance
+os_t_trident,"Median survival, early start",17.7,months,2026-06-18,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000053/tridentdatapr.htm,
+os_c_trident,"Median survival, usual start",17.5,months,2026-06-18,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000053/tridentdatapr.htm,
+hr_trident,"Death hazard ratio, TRIDENT",0.953,ratio,2026-06-18,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000053/tridentdatapr.htm,p=0.519; range not given
+n_metis,"Brain spread from lung, n",298,patients,final,reported,https://doi.org/10.1016/j.ijrobp.2025.08.066,
+hr_metis,"Brain progression hazard ratio, METIS",0.72,ratio,final,reported,https://doi.org/10.1016/j.ijrobp.2025.08.066,range 0.53-0.98; p=0.044; not survival
+plan_hr_ef14_pfs,"Hazard ratio the trial was sized to find, ef14_pfs",0.78,ratio,plan,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+plan_hr_ef14_os,"Hazard ratio the trial was sized to find, ef14_os",0.76,ratio,plan,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC5820703/,
+plan_hr_lunar,"Hazard ratio the trial was sized to find, lunar",0.75,ratio,plan,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+plan_hr_panova3,"Hazard ratio the trial was sized to find, panova3",0.75,ratio,plan,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472160/,
+plan_hr_trident,"Hazard ratio the trial was sized to find, trident",0.8,ratio,plan,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC9354170/,
+plan_hr_metis,"Hazard ratio the trial was sized to find, metis",0.57,ratio,plan,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC9354224/,
+lunar_ici_hr,"Death hazard ratio with checkpoint drug, LUNAR",0.63,ratio,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,n=141; range 0.42-0.95
+lunar_doc_hr,"Death hazard ratio with docetaxel, LUNAR",0.88,ratio,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,n=150; range 0.61-1.26; p=0.47
+lunar_n_plan,LUNAR planned patients before cut,534,patients,plan,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,cut to 276 after interim look
+pan_wd_t,"PANOVA-3 consent withdrawn, device arm",37,patients,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,13.0%
+pan_wd_c,"PANOVA-3 consent withdrawn, control",14,patients,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,4.9%
+pan_op_t,"PANOVA-3 became operable, device arm",7.0,percent,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,table 14
+pan_op_c,"PANOVA-3 became operable, control",10.1,percent,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,table 14; text of report swaps labels
+pan_use,PANOVA-3 median share of day worn,62.1,percent,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,
+pan_dur,PANOVA-3 median device time,27.6,weeks,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250034B.pdf,
+lunar_dur,LUNAR median device time with checkpoint drug,13.86,weeks,final,reported,https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230042B.pdf,
+p4_dcr,PANOVA-4 disease control,74.4,percent,2026-03-26,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000023/nvcr-20260326.htm,"single arm, n=78, against 48% history"
+d58_n,KEYNOTE D58 patients enrolled,767,patients,2026-12-03,reported,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/d58lpipr.htm,drug is blinded; device in both arms
+cn_hr,"Chinese rival brain trial, death hazard ratio",0.628,ratio,2026-12,reported,https://www.tmtpost.com/8235110.html,secondary press; paper not found; n not given
+cn_os_t,"Chinese rival brain trial, device arm survival",27.57,months,2026-12,reported,https://www.tmtpost.com/8235110.html,secondary
+cn_os_c,"Chinese rival brain trial, control survival",19.93,months,2026-12,reported,https://www.tmtpost.com/8235110.html,secondary
+base_p2,Cancer drugs passing phase 2,24.6,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+base_p3,Cancer drugs passing phase 3,47.7,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,n=495
+base_file,Cancer drugs approved once filed,92.0,percent,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,
+own_rec,Novocure randomised pivotal trials that met main goal,57,percent,2011-2026,inference,https://www.sec.gov/Archives/edgar/data/1645113/000164511326000017/nvcr-20251231.htm,4 of 7
+own_soleus,Soleus Capital stake,9425776,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1645113/000121390026117546/xslSCHEDULE_13G_X02/primary_doc.xml,8.1%; was 10492391 in March
+own_vg,Vanguard Portfolio Management stake,6339994,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1645113/000210012126000048/xslSCHEDULE_13G_X02/primary_doc.xml,5.57%
+short,Shares sold short,11.34,m shares,2026-12,reported,https://stockanalysis.com/stocks/nvcr/statistics/,secondary; 9.7% of shares
