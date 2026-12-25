@@ -28,7 +28,7 @@ Values, signals and shared risks for the modelled names are in [summary.md](../.
 - [X-energy](../ideas/XE.md): the price needs nearly every planned reactor ordered.
 - [Ambiq](../ideas/AMBQ.md): model and review done. Avoid at $49.21; even my bull case is worth $43.
 - [PYC](../ideas/PYC.md): model and review done. Watch at A$1.52, only for its kidney data in late 2027. Too dear on price.
-- [QPS](../ideas/464A.md): being modelled.
+- [QPS](../ideas/464A.md): model and review done. Avoid at ¥1,350.
 
 **One bet, not two.** AST pays Firefly $900M in cash plus 10M to 14M of its shares. Standard Nuclear, Silex, Centrus and X-energy all need the same new reactors. Intellia, Beam, CRISPR and Precision share the fate of gene editing.
 
