@@ -145,7 +145,7 @@ It proves the pill switches off its target in the blood. It does not prove fewer
 |---|---|
 | Patients | About 180, 60 an arm, 16 US sites; first dosed September 2026 [8-K][dme] ; [registry][rdme] |
 | Arms | Pill 90 mg + sham injection; pill + anti-VEGF; anti-VEGF + dummy pill |
-| Main goal | Letters gained at week 12; 90% power for a 4-letter gap |
+| Main goal | Letters gained at week 12 [8-K][dme]. "We have 90% power" for a 4-letter gap: the chief executive on the Jefferies call, [transcript][jef] (secondary). The 8-K says nothing on power. Corrected 25 December 2026 |
 | Dates | Registry main completion November 2027; company says second half of 2027 |
 | Before October 2026 | About 90 patients, 8 weeks, goal of IL-6 in the eye, result mid-2027 |
 
@@ -251,7 +251,12 @@ No company bought or sold in 24 months. Class deals, all others' money:
 | Roche | Inflazome, NLRP3 | €380m upfront [BioSpace][inf] | September 2020 |
 | Novo | Rights to a Ventus NLRP3 drug | $70m near-term, up to $633m later (search summary) | September 2022 |
 
-All came before ZEUS failed.
+Those four came before ZEUS failed. Two came after it, both on 10 December 2026 (added 25 December 2026):
+
+| Buyer | Bought | Price | Date |
+|---|---|---|---|
+| Bristol Myers | Halia, whose pill blocks NEK7, a partner of NLRP3. Lead use: blood cancer, 30 patients measured | $1.8bn at closing, later payments not told [BioPharma Dive][hal] | 10 December 2026 |
+| Kiniksa | Licence to AC Immune's NLRP3 pills | About $69m up front and near term (CHF 58.5m), up to CHF 638.5m later, royalties up to 10% [release][kin] | 10 December 2026 |
 
 ## F. Costs
 
@@ -421,6 +426,9 @@ None disclosed. No product, price, making cost or sales force. For a common pill
 [dme]: https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm
 [vm]: https://clinicaltrials.gov/study/NCT05151731
 [vc]: https://clinicaltrials.gov/study/NCT05151744
+[hal]: https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/
+[kin]: https://finviz.com/news/432178/kiniksa-pharmaceuticals-announces-exclusive-global-in-licensing-agreement-with-ac-immune-for-nlrp3-inhibitor-portfolio
+[jef]: https://stockanalysis.com/stocks/bioa/transcripts/801086-jefferies-global-healthcare-conference/
 [vd]: https://www.sec.gov/Archives/edgar/data/1851194/000119312526006520/d98679dex991.htm
 [vp]: https://stockanalysis.com/api/symbol/s/vtyx/history?range=5Y&period=Daily
 [q16]: https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm
