@@ -1,6 +1,6 @@
 # DTIL catalysts, next 12 to 24 months
 
-Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, from the WhatIf tab. It is $5.03 today, or $5.49 with my 1% odds of the big idea.
+Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, from the WhatIf tab. It is $5.03 today. I count no big idea on top.
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
@@ -9,8 +9,8 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` section K
 | 10 Mar 2027 | UK cost review of GSK's Hibsago | The UK pays near GSK's price | A price near the value studies, under $47,000 | `hp`, `jpx`. $4.05 at $47,000 in the US in every case |
 | About 2Q27 | Muscle biopsies from about three boys | Dystrophin well above the 2% to 4% seen in HuidaGene's trial, no severe harm | Little dystrophin, or a serious event | `pd1`. $6.63 if good, $4.64 if the drug fails |
 | 31 May 2027 | GSK's trial of a second drug before Hibsago finishes | Little gain over Hibsago alone | Cure rate above 30%, which raises the bar | `up_`, `drain`. $3.30 with half the patients |
-| **2H27 (company's date)** | **First Phase 2 data for hepatitis B. This is the event the Watch rests on** | Many people stop pills and viral DNA stays away | Markers only, or the virus returns | `p2` and the case odds. My start-buying range that day would be about $7.12 to $10.63 if good (I give that 45%) and $2.57 to $3.66 if bad. This is not yet a cure rate |
-| Late 2027 to 2028 (est.) | People six months off pills | Viral DNA undetectable in 30% or more, no serious events | Under 20%, which is no better than Hibsago | `p2`, `cure`. $12.67 if Phase 2 works and $0.97 if it fails. Each is weighted by its own odds in each case, because a win is likelier in the better cases. My start-buying range that day would be about $13.00 to $18.98 after a win and $1.00 to $1.33 after a failure |
+| **2H27 (company's date)** | **First Phase 2 data for hepatitis B. This is the event the Watch rests on** | Many people stop pills and viral DNA stays away | Markers only, or the virus returns | `p2` and the case odds. My start-buying range that day would be about $6.89 to $9.19 if good (I give that 45%) and $2.39 to $3.19 if bad. This is not yet a cure rate |
+| Late 2027 to 2028 (est.) | People six months off pills | Viral DNA undetectable in 30% or more, no serious events | Under 20%, which is no better than Hibsago | `p2`, `cure`. $12.67 if Phase 2 works and $0.97 if it fails. Each is weighted by its own odds in each case, because a win is likelier in the better cases. My start-buying range that day would be about $12.11 to $16.15 after a win and $0.89 to $1.19 after a failure |
 | Autumn 2027 | First 12-month muscle biopsy | Dystrophin holds or rises | It fades | `pd2` |
 | Any time | A bid, or a hepatitis B partner | A bid above the market price. A partner paying $100M or more up front | None through Phase 2 | `qe`, `q_to`, `sh_b`. $6.08 at a one in four chance of an early bid, $3.49 if no buyer ever comes |
 | Any time | More share sales. About $49M is left to sell at the market | Sold after good data, above $10 | Sold below $3 before the result | `atm`, `pxi` |
@@ -18,13 +18,13 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` section K
 
 ## What would change the view
 
-The view is Watch, resting on the first Phase 2 data in the second half of 2027. On price alone it is on the edge: 24% above the top of my start-buying range, where Watch ends at 25%. It gets better if several of these happen:
+The view is Watch, resting on the first Phase 2 data in the second half of 2027. On price alone it is an Avoid: 36% above the top of my start-buying range, where Watch ends at 25%. It gets better if several of these happen:
 
 - At least 10 people are off pills for six months, with viral DNA undetectable in 40% or more.
 - A biopsy counts the viral DNA itself and shows a large fall.
 - 40 or more people take the new infusion plan with no serious event.
 - A partner pays $100M or more up front for hepatitis B.
-- The price falls to $6.07 or less with the facts unchanged. The stricter test asks for $3.97.
+- The price falls to $5.52 or less with the facts unchanged. The stricter test asks for $3.39.
 
 It gets worse if:
 
@@ -32,4 +32,4 @@ It gets worse if:
 2. The virus returns in nine or more of the first ten people who stop pills, or fewer than 20% stay controlled in 20 or more people. My base case expects seven in ten to relapse, so "most" would be a normal result.
 3. The company sells shares below $3 before the result.
 4. A boy is seriously harmed in the muscle disease trial.
-5. The first Phase 2 data slip past 2027, or come without any pill stops. The event is then gone and the price alone does not hold a Watch for long.
+5. The first Phase 2 data slip past 2027, or come without any pill stops. The event is then gone, and the price alone makes it an Avoid.

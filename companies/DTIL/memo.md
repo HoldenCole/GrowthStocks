@@ -1,6 +1,6 @@
 # Precision BioSciences (DTIL): a strong marker, but nobody has been shown to be cured
 
-> **Verdict: WATCH at {{price:px2}}, and it hangs on one dated event. Do not buy at this price.** Start buying at **{{ZV('start',0):px2}} to {{ZV('start',2):px2}}** and buy more at **{{ZV('more',0):px2}} to {{ZV('more',2):px2}}**, counting my {{FR('me'):p}} odds of the big idea below. The price is {{price/ZV('start',2)-1:p}} above the top of the start range, and Watch ends at 25%. A stricter test puts the top near $4. The event is the first Phase 2 data for hepatitis B, which the company expects in the second half of 2027. Confidence: low. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}, for one dated event only. Do not buy at this price.** Start buying at **{{ZV('start',0):px2}} to {{ZV('start',2):px2}}** and buy more at **{{ZV('more',0):px2}} to {{ZV('more',2):px2}}**. On price alone this is an Avoid: the price is {{price/ZV('start',2)-1:p}} above the top of the start range, and Watch ends at 25%. A stricter test puts the top near $3.40. The event is the first Phase 2 data for hepatitis B, which the company expects in the second half of 2027. Confidence: low. Prices as of {{date:d}}.
 
 **The price already assumes even odds or better that the hepatitis B drug works.** Precision's gene editor cuts the hidden viral DNA that daily pills leave behind. For today's price to be fair, Phase 2 needs about a {{R('z_c_need','Base','FY26'):p}} chance of working. That already counts that a win would make my better cases likelier. I give it {{R('z_c_p','Base','FY26'):p}}. The published rate for infection drugs is 38%. So far no patient has stopped pills, so no one is known to be cured.
 
@@ -23,7 +23,7 @@ In the last column, each result is weighted by its own odds in each case, becaus
 
 **How to act on it.** Do nothing now. Two things could make it a buy.
 
-- **The price falls** to {{ZV('start',2):px2}} or less with the facts unchanged. Below about $4 it would pass the stricter test too.
+- **The price falls** to {{ZV('start',2):px2}} or less with the facts unchanged. Below about $3.40 it would pass the stricter test too.
 - **The first Phase 2 data look good.** The table shows what each result would do to my start-buying range on the day.
 
 | Event | My chance | My start range that day |
@@ -33,7 +33,7 @@ In the last column, each result is weighted by its own odds in each case, becaus
 | Phase 2 works, about end of 2028 (my date) | {{R('z_c_p','Base','FY26'):p}} | {{R('z_a_low','Base','FY26'):px}} to {{R('z_a_top','Base','FY26'):px}} |
 | Phase 2 fails | {{1-R('z_c_p','Base','FY26'):p}} | {{R('z_l_low','Base','FY26'):px}} to {{R('z_l_top','Base','FY26'):px}} |
 
-**Why this is Watch and not Avoid.** My rule gives Watch if the price is within 25% of the range, or if a dated event could lift the range to the price. Both hold, but the first only just. Good first data would put today's price inside my range. The case against is real. The first data will be markers and early pill stops, not cures. The company gives no date for the cure test. And {{R('z_d_lt2','Base','FY26'):p}} of outcomes still end under $2. So Watch means wait for the data, not buy ahead of it. The shares will jump on good news, so compare the new price with the new range.
+**Why this is Watch and not Avoid.** My rule gives Watch if the price is within 25% of the range, or if a dated event could lift the range to the price. The first does not hold. The second does: good first data would put today's price inside my range. The case against is real. The first data will be markers and early pill stops, not cures. The company gives no date for the cure test. And {{R('z_d_lt2','Base','FY26'):p}} of outcomes still end under $2. So Watch means wait for the data, not buy ahead of it. The shares will jump on good news, so compare the new price with the new range.
 
 ## The case in five points
 
@@ -57,19 +57,11 @@ On sales, two analysts expect $114M in 2030. I have {{R('rev','Base','FY30'):m}}
 - **A buyer could come early.** Lilly paid about $940M in cash for Verve, another liver gene editor, after a Phase 1b trial. I give a bid before the result a {{K('qe','Bear'):p}}, {{K('qe'):p}} and {{K('qe','Bull'):p}} chance in bear, base and bull. At one in four in every case, the weighted value is {{R('z_t_bid2','Base','FY26'):px}}. It takes {{R('z_f_qe1','Base','FY26'):p}} for my start range to reach the price.
 - **The marker could mean more than I think.** If the drug really destroys nearly all of the hidden DNA, 30% is too low a cure rate and my bull case is nearer the truth. The bull case would have to be {{R('z_f_bull1','Base','FY26'):p}} likely for the price to fall in my start range.
 
-## If the future arrives: a few infusions end a lifetime of hepatitis B pills
+## If the future arrives: I count no big idea on top
 
-Suppose the drug destroys the hidden DNA in most patients, safely, and doctors use it first. By 2040 Precision sells {{FR('rev'):m}} a year at a {{FR('mg'):p}} margin. That is about 100,000 people a year at $45,000 each, most of them in Asia, or 1.5% of the 6.8 million on pills worldwide.
+For most companies on this list I add a big idea, larger than the bull case. Here I left it out. The idea was that this drug becomes the main treatment for hepatitis B, with {{4500:m}} of sales in 2040. That is worth {{FR('pv'):px}} a share today. My bull case with the drug approved is worth {{R('z_t_sure_bu','Base','FY26'):px}}, so it is the same future, and I would count it twice.
 
-| If it happens | |
-|---|---|
-| Share price in 2040 | {{FR('px'):px}} |
-| Times your money | {{FR('x'):x}} |
-| Return a year | {{FR('ret'):p}} |
-| Worth today | {{FR('pv'):px}} |
-| Chance the current price needs, on top of my three cases | {{FR('odds'):p}} |
-
-**I give it {{FR('me'):p}}.** The drug is approved in {{R('z_reach_w','Base','FY26'):p}} of my weighted outcomes. I give one in ten of those a chance to become the main treatment, and cut that by four tenths because my bull case already counts part of it. The big idea lifts my weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}.
+I found no larger idea with a source behind it. GSK hopes for a little over GBP 2bn a year from Hibsago, and my bull case already sells about that in today's money. Gilead sold $19.1bn of hepatitis C cures in 2015. But those cured nearly everyone, and nobody has yet stopped pills on this drug.
 
 ## The business
 
@@ -222,16 +214,16 @@ The first three lines keep my case odds and early bid odds as they are. But a wi
 
 **What flips the signal at today's price,** one change at a time in all cases:
 
-| | Now | Avoid on price below | Start buying from |
+| | Now | Watch on price from | Start buying from |
 |---|---|---|---|
 | Odds of the bull case | {{V('prob','Bull'):p1}} | {{R('z_f_bull0','Base','FY26'):p1}} | {{R('z_f_bull1','Base','FY26'):p1}} |
 | Phase 2 odds, times mine | 1.00 | {{R('z_f_p20','Base','FY26'):n2}} | {{R('z_f_p21','Base','FY26'):n2}} |
 | Phase 3 and approval odds, times mine | 1.00 | {{R('z_f_p30','Base','FY26'):n2}} | {{R('z_f_p31','Base','FY26'):n2}} |
 | Price a buyer pays, times mine | 1.00 | {{R('z_f_bp0','Base','FY26'):n2}} | {{R('z_f_bp1','Base','FY26'):n2}} |
 | Patients to draw on, times mine | 1.00 | {{R('z_f_pool0','Base','FY26'):n2}} | {{R('z_f_pool1','Base','FY26'):n2}} |
-| Share price | {{price:px2}} | above {{R('z_f_px0','Base','FY26'):px2}} | {{R('z_f_px1','Base','FY26'):px2}} |
+| Share price | {{price:px2}} | {{R('z_f_px0','Base','FY26'):px2}} or less | {{R('z_f_px1','Base','FY26'):px2}} |
 
-On price alone the signal is on a knife edge. Inputs just 1% to 5% worse take the price out of Watch. It takes 20% to 50% better ones to make it a buy. That is why I lean on the event and not on the price.
+On price alone the shares are an Avoid. Phase 2 odds 14% better than mine, or 10% more patients, would make them a Watch on price. A buy takes odds 55% better or 41% more patients. So the Watch rests on the event.
 
 ## Catalysts and entry
 

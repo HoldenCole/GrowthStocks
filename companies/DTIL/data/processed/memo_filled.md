@@ -1,6 +1,6 @@
 # Precision BioSciences (DTIL): a strong marker, but nobody has been shown to be cured
 
-> **Verdict: WATCH at $7.52, and it hangs on one dated event. Do not buy at this price.** Start buying at **$4.55 to $6.07** and buy more at **$3.42 to $4.55**, counting my 1% odds of the big idea below. The price is 24% above the top of the start range, and Watch ends at 25%. A stricter test puts the top near $4. The event is the first Phase 2 data for hepatitis B, which the company expects in the second half of 2027. Confidence: low. Prices as of 24 December 2026.
+> **Verdict: WATCH at $7.52, for one dated event only. Do not buy at this price.** Start buying at **$4.09 to $5.52** and buy more at **$3.07 to $4.09**. On price alone this is an Avoid: the price is 36% above the top of the start range, and Watch ends at 25%. A stricter test puts the top near $3.40. The event is the first Phase 2 data for hepatitis B, which the company expects in the second half of 2027. Confidence: low. Prices as of 24 December 2026.
 
 **The price already assumes even odds or better that the hepatitis B drug works.** Precision's gene editor cuts the hidden viral DNA that daily pills leave behind. For today's price to be fair, Phase 2 needs about a 52% chance of working. That already counts that a win would make my better cases likelier. I give it 30%. The published rate for infection drugs is 38%. So far no patient has stopped pills, so no one is known to be cured.
 
@@ -21,32 +21,32 @@ In the last column, each result is weighted by its own odds in each case, becaus
 
 ## When to buy: two prices, each a range
 
-The signal today is **watch**, a little too dear. Both ranges count my odds of the big idea. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+The signal today is **watch**, on one dated event only. On price alone it is too dear. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $7.52 | 3% |
-| Start buying | $4.60 to $6.10 | 7% at the top, 9% in the middle |
-| Buy more | $3.40 to $4.60 | 16% in the middle |
+| Today | $7.52 | 1% |
+| Start buying | $4.10 to $5.50 | 7% at the top, 9% in the middle |
+| Buy more | $3.10 to $4.10 | 15% in the middle |
 
 The low and high ends use a discount rate of 13% and 9%, as for NTLA, BEAM and CRSP. Deal prices move with the rate, because a buyer pays a share of what the drug is worth.
 
-**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $5.03 to $3.15. I would then start buying at $2.97 to $3.97 and buy more at $2.30 to $2.97. The hepatitis B result with its uptake and buyer, the price per patient, patients and rivals, the muscle drug and partner income are drawn apart. Price is a judgment call: a better cure would also earn a higher price, which would put the truth nearer my own figure. The truth is probably between the two.
+**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $5.03 to $3.15. I would then start buying at $2.54 to $3.39 and buy more at $1.94 to $2.54. The hepatitis B result with its uptake and buyer, the price per patient, patients and rivals, the muscle drug and partner income are drawn apart. Price is a judgment call: a better cure would also earn a higher price, which would put the truth nearer my own figure. The truth is probably between the two.
 
 
 **How to act on it.** Do nothing now. Two things could make it a buy.
 
-- **The price falls** to $6.07 or less with the facts unchanged. Below about $4 it would pass the stricter test too.
+- **The price falls** to $5.52 or less with the facts unchanged. Below about $3.40 it would pass the stricter test too.
 - **The first Phase 2 data look good.** The table shows what each result would do to my start-buying range on the day.
 
 | Event | My chance | My start range that day |
 |---|---|---|
-| Good first data, second half of 2027 (company's date) | 45% | $7.12 to $10.63 |
-| Bad first data | 55% | $2.57 to $3.66 |
-| Phase 2 works, about end of 2028 (my date) | 30% | $13.00 to $18.98 |
-| Phase 2 fails | 70% | $1.00 to $1.33 |
+| Good first data, second half of 2027 (company's date) | 45% | $6.89 to $9.19 |
+| Bad first data | 55% | $2.39 to $3.19 |
+| Phase 2 works, about end of 2028 (my date) | 30% | $12.11 to $16.15 |
+| Phase 2 fails | 70% | $0.89 to $1.19 |
 
-**Why this is Watch and not Avoid.** My rule gives Watch if the price is within 25% of the range, or if a dated event could lift the range to the price. Both hold, but the first only just. Good first data would put today's price inside my range. The case against is real. The first data will be markers and early pill stops, not cures. The company gives no date for the cure test. And 68% of outcomes still end under $2. So Watch means wait for the data, not buy ahead of it. The shares will jump on good news, so compare the new price with the new range.
+**Why this is Watch and not Avoid.** My rule gives Watch if the price is within 25% of the range, or if a dated event could lift the range to the price. The first does not hold. The second does: good first data would put today's price inside my range. The case against is real. The first data will be markers and early pill stops, not cures. The company gives no date for the cure test. And 68% of outcomes still end under $2. So Watch means wait for the data, not buy ahead of it. The shares will jump on good news, so compare the new price with the new range.
 
 ## The case in five points
 
@@ -67,22 +67,14 @@ On sales, two analysts expect $114M in 2030. I have $2.0M. The drug cannot be on
 **Why the market may be right.**
 
 - **Net cash is a floor of sorts.** Cash less the loan and $10M owed to Servier, an old partner, is about $4.07 a share, so the market pays only about half the price for the drugs. But the company will spend most of that cash before the result. I expect $76M net at the end of 2028.
-- **A buyer could come early.** Lilly paid about $940M in cash for Verve, another liver gene editor, after a Phase 1b trial. I give a bid before the result a 0%, 4% and 10% chance in bear, base and bull. At one in four in every case, the weighted value is $6.08. It takes 33% for my start range to reach the price.
-- **The marker could mean more than I think.** If the drug really destroys nearly all of the hidden DNA, 30% is too low a cure rate and my bull case is nearer the truth. The bull case would have to be 25% likely for the price to fall in my start range.
+- **A buyer could come early.** Lilly paid about $940M in cash for Verve, another liver gene editor, after a Phase 1b trial. I give a bid before the result a 0%, 4% and 10% chance in bear, base and bull. At one in four in every case, the weighted value is $6.08. It takes 43% for my start range to reach the price.
+- **The marker could mean more than I think.** If the drug really destroys nearly all of the hidden DNA, 30% is too low a cure rate and my bull case is nearer the truth. The bull case would have to be 28% likely for the price to fall in my start range.
 
-## If the future arrives: a few infusions end a lifetime of hepatitis B pills
+## If the future arrives: I count no big idea on top
 
-Suppose the drug destroys the hidden DNA in most patients, safely, and doctors use it first. By 2040 Precision sells $4.5B a year at a 42% margin. That is about 100,000 people a year at $45,000 each, most of them in Asia, or 1.5% of the 6.8 million on pills worldwide.
+For most companies on this list I add a big idea, larger than the bull case. Here I left it out. The idea was that this drug becomes the main treatment for hepatitis B, with $4.5B of sales in 2040. That is worth $51 a share today. My bull case with the drug approved is worth $51, so it is the same future, and I would count it twice.
 
-| If it happens | |
-|---|---|
-| Share price in 2040 | $219 |
-| Times your money | 29.1x |
-| Return a year | 27% |
-| Worth today | $51 |
-| Chance the current price needs, on top of my three cases | 5% |
-
-**I give it 1%.** The drug is approved in 17% of my weighted outcomes. I give one in ten of those a chance to become the main treatment, and cut that by four tenths because my bull case already counts part of it. The big idea lifts my weighted value from $5.03 to $5.49.
+I found no larger idea with a source behind it. GSK hopes for a little over GBP 2bn a year from Hibsago, and my bull case already sells about that in today's money. Gilead sold $19.1bn of hepatitis C cures in 2015. But those cured nearly everyone, and nobody has yet stopped pills on this drug.
 
 ## The business
 
@@ -235,16 +227,16 @@ The first three lines keep my case odds and early bid odds as they are. But a wi
 
 **What flips the signal at today's price,** one change at a time in all cases:
 
-| | Now | Avoid on price below | Start buying from |
+| | Now | Watch on price from | Start buying from |
 |---|---|---|---|
-| Odds of the bull case | 18.0% | 17.7% | 25.0% |
-| Phase 2 odds, times mine | 1.00 | 0.98 | 1.41 |
-| Phase 3 and approval odds, times mine | 1.00 | 0.99 | 1.22 |
-| Price a buyer pays, times mine | 1.00 | 0.98 | 1.48 |
-| Patients to draw on, times mine | 1.00 | 0.99 | 1.30 |
-| Share price | $7.52 | above $7.59 | $6.07 |
+| Odds of the bull case | 18.0% | 20.4% | 27.6% |
+| Phase 2 odds, times mine | 1.00 | 1.14 | 1.55 |
+| Phase 3 and approval odds, times mine | 1.00 | 1.05 | 1.33 |
+| Price a buyer pays, times mine | 1.00 | 1.17 | 1.68 |
+| Patients to draw on, times mine | 1.00 | 1.10 | 1.41 |
+| Share price | $7.52 | $6.89 or less | $5.52 |
 
-On price alone the signal is on a knife edge. Inputs just 1% to 5% worse take the price out of Watch. It takes 20% to 50% better ones to make it a buy. That is why I lean on the event and not on the price.
+On price alone the shares are an Avoid. Phase 2 odds 14% better than mine, or 10% more patients, would make them a Watch on price. A buy takes odds 55% better or 41% more patients. So the Watch rests on the event.
 
 ## Catalysts and entry
 
@@ -252,7 +244,7 @@ On price alone the signal is on a knife edge. Inputs just 1% to 5% worse take th
 |---|---|---|
 | Early 2027 | First Phase 2 dose, and the trial's design | Size and pill-stop rules, at last |
 | About 2Q27 | Muscle biopsies from about three boys | $6.63 if good, $4.64 if the drug fails |
-| Second half of 2027 | First Phase 2 data | My start range goes to $7.12 to $10.63 if good, $2.57 to $3.66 if bad |
+| Second half of 2027 | First Phase 2 data | My start range goes to $6.89 to $9.19 if good, $2.39 to $3.19 if bad |
 | During 2028 (est.) | People six months off pills | $12.67 if it works, $0.97 if not |
 | Any time | A serious event with a liver editor | $2.44 if odds and patients halve |
 

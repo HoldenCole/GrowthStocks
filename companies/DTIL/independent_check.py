@@ -58,7 +58,7 @@ def case(n, sc=I.SCAL, se=I.SERIES, zone=0, p2=None, sure=False, slip=False, ear
     ev28 = p2*win+(1-p2)*fail; g7 = lambda y: 1.07**(T(y)-T(2028)); gw = lambda y: (1+w)**(T(y)-T(2028))
     pf = lambda y: qe*bid*1.07**(T(y)-T(2027))+(1-qe)*pf_(y)
     pf_ = lambda y: p2*(s['q_to']*buy*g7(y)+(1-s['q_to'])*nob*(gw(y) if alone >= max(weak, fail) else g7(y)))+(1-p2)*fail*g7(y)
-    return dict(val=qe*bid0+(1-qe)*ev28*d28, bid=bid, bid0=bid0, qe=qe, win=win*d28, lose=fail*d28, buy28=buy, alone28=alone, weak28=weak, fail28=fail, nob28=nob, win28=win, cash28=C, net28=net, N28=N, VL=VL, pre=pre, fee=fee, al_b=al_b, bn=bn, drug=drug, lic=lic, dnpv=dnpv, part=part, p5=pf(2031), p10=pf(2036), rows=rows, p2=p2, pq=pq, q=s['q_to'], alone_ok=alone >= max(weak, fail))
+    return dict(val=qe*bid0+(1-qe)*ev28*d28, bid=bid, bid0=bid0, qe=qe, win=win*d28, lose=fail*d28, buy28=buy, alone28=alone, weak28=weak, fail28=fail, nob28=nob, win28=win, cash28=C, net28=net, N28=N, VL=VL, pre=pre, fee=fee, al_b=al_b, bn=bn, drug=drug, lic=lic, dnpv=dnpv, part=part, p5=pf(2031), p5n=pf_(2031), p10=pf(2036), rows=rows, p2=p2, pq=pq, q=s['q_to'], alone_ok=alone >= max(weak, fail))
 def allc(ch=None, key='val', **k):
     sc, se = copy.deepcopy(I.SCAL), copy.deepcopy(I.SERIES)
     if ch: ch(sc, se)
@@ -122,18 +122,19 @@ def main():
     cond = dict(p2w=sum(ww)/(1-Q), qe=Q, bid0=EQ/Q, reach=sum(a*b*r['pq'] for a, b, r in zip(pr, p2, r0)), win=av(ww, [r['win'] for r in r0]), win28=av(ww, [r['win28'] for r in r0]), lose=av(wl, [r['lose'] for r in r0]), lose28=av(wl, [r['fail28'] for r in r0]))
     cond['need'] = (PP-cond['lose'])/(cond['win']-cond['lose']); cond['need28'] = ((PP-(1-cond['p2w'])*cond['lose'])/cond['p2w'])*D28; cond['needb'] = ((PP-.616*cond['lose'])/.384)*D28; cond['cap28'] = cond['need28']*(sum(a*r['N28'] for a, r in zip(ww, r0))/sum(ww)+I.RSU+I.W1)-I.W1*I.K1
     # my range on the day of a good Phase 2 result, with the case odds moved
-    q = [x/sum(ww) for x in ww]; sc = copy.deepcopy(I.SCAL); at = lambda z: sum(a*case(n, zone=z, p2=1)['win28'] for a, n in zip(q, CASES)); rule = lambda lo, mid, hi: (min(lo, .75*hi), min(mid, hi), hi); a = rule(at(1), at(0), at(2)); cond.update(a_low=a[0], a_mid=a[1], a_top=a[2])
-    ql = [x/sum(wl) for x in wl]; atl = lambda z: sum(a*case(n, zone=z, p2=0)['fail28'] for a, n in zip(ql, CASES)); a = rule(atl(1), atl(0), atl(2)); cond.update(l_low=a[0], l_mid=a[1], l_top=a[2])
+    q = [x/sum(ww) for x in ww]; sc = copy.deepcopy(I.SCAL); at = lambda z: sum(a*case(n, zone=z, p2=1)['win28'] for a, n in zip(q, CASES)); cap = lambda w, pn, y, k='p5n': sum(a*case(n, p2=b)[k] for a, b, n in zip(w, pn, CASES))/sum(w)/1.07**(T(2031)-T(y))     # the top must still return 7% a year to my 2031 price, as on the BuyZone tab
+    def rule(lo, mid, hi, c): hi = min(hi, c); return min(lo, .75*hi), min(mid, hi), hi
+    a = rule(at(1), at(0), at(2), cap(q, [1]*3, 2028)); cond.update(a_low=a[0], a_mid=a[1], a_top=a[2])
+    ql = [x/sum(wl) for x in wl]; atl = lambda z: sum(a*case(n, zone=z, p2=0)['fail28'] for a, n in zip(ql, CASES)); a = rule(atl(1), atl(0), atl(2), cap(ql, [0]*3, 2028)); cond.update(l_low=a[0], l_mid=a[1], l_top=a[2])
     # the first Phase 2 data, 2H27: 80% of drugs that will work look good by then, and 30% of those that will fail
     for tag, hw, hl in (('g', .8, .3), ('b', .2, .7)):
-        wt = [x*(y*hw+(1-y)*hl) for x, y in zip(pr, p2)]; pn = [y*hw/(y*hw+(1-y)*hl) for y in p2]; up7 = (1.11)**T(2027); v7 = lambda z: sum(a*case(n, zone=z, p2=b)['val'] for a, b, n in zip(wt, pn, CASES))/sum(wt)*(1+I.ZONE[z])**T(2027); a = rule(v7(1), v7(0), v7(2)); cond.update({f'{tag}_low': a[0], f'{tag}_mid': a[1], f'{tag}_top': a[2], f'{tag}_p2': sum(a*b for a, b in zip(wt, pn))/sum(wt), f'{tag}_ch': sum(wt)})
+        wt = [x*(y*hw+(1-y)*hl) for x, y in zip(pr, p2)]; pn = [y*hw/(y*hw+(1-y)*hl) for y in p2]; up7 = (1.11)**T(2027); v7 = lambda z: sum(a*case(n, zone=z, p2=b)['val'] for a, b, n in zip(wt, pn, CASES))/sum(wt)*(1+I.ZONE[z])**T(2027); a = rule(v7(1), v7(0), v7(2), cap(wt, pn, 2027, 'p5')); cond.update({f'{tag}_low': a[0], f'{tag}_mid': a[1], f'{tag}_top': a[2], f'{tag}_p2': sum(a*b for a, b in zip(wt, pn))/sum(wt), f'{tag}_ch': sum(wt)})
     # ---- what flips the signal: Watch needs the top of the range at price/1.25, Start buying needs it at the price
     fl = {}
     pt = lambda x: (lambda sc, se: se.update(part={n: [x*v for v in w] for n, w in se['part'].items()}))
     for k, lab, f, hi, now in (('bull', 'Odds of the bull case (from bear and base in proportion)', bull, 1, .18), ('p2', 'Odds that Phase 2 works, times mine (capped at certain)', lambda x: scale('p2', x, 1), 7, 1), ('bp', 'Price a buyer or licensee pays, times mine', lambda x: both(scale('sh_b', x), scale('sh_l', x), setv(bcap=1e5)), 30, 1), ('q', 'Chance of a buyer after Phase 2, times mine (capped at certain)', lambda x: scale('q_to', x, 1), 7, 1), ('qe', 'Chance of a bid by the end of 2027, the same in every case', lambda x: setv(qe=x), 1, Q), ('hp', 'Prices per patient, times mine', lambda x: both(scale('hp', x), scale('jpx', x), scale('cpx', x)), 30, 1), ('up', 'Share of patients treated each year, times mine', lambda x: scale('up_', x), 12, 1), ('pool', 'Patients to draw on, times mine', lambda x: both(scale('us0', x), scale('jp0', x), scale('cn0', x)), 30, 1), ('p3', 'Odds of Phase 3 and approval, times mine (capped at certain)', lambda x: both(scale('p3', x, 1), scale('pa', x, 1)), 4, 1), ('part', 'Partner income, times mine', pt, 60, 1)):
         lo = 0
         g = lambda x, f=f: top(f(x)); fl[k] = [lab, now, solve(g, P/1.25, lo, hi), solve(g, P, lo, hi)]
-    fr = lambda me: rng(base[3], allc(zone=1)[3], allc(zone=2)[3], allc(key='p5')[3], me)['top']; fl['me'] = ['My odds of the big idea', I.FRONT['odds'], solve(fr, P/1.25, 0, 1), solve(fr, P, 0, 1)]
     z = rng(base[3], allc(zone=1)[3], allc(zone=2)[3], allc(key='p5')[3])
     # ---- spread of outcomes, worth today: each case x Phase 2 x buyer x (if alone) Phase 3
     out = []

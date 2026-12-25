@@ -41,4 +41,4 @@ SERIES = dict(                                                  # FY26 (fourth q
 BASIC = 38.170796+5.893964; RSU = 3.028292; W1, K1 = 6.1075, 7.25; W2, K2 = 2.5, 20.0; OPT = (.146113, 151.40)
 PRICE = 7.52; VAL = '2026-12-24'; OFFER = 116.5; CASH0 = 108.18; LOAN, LOANP, LOANF, RATE = 22.424, 22.5, .225, .0569; SERV = 10.0
 ZONE = [.11, .13, .09]                                            # discount rate: as used, low, high. Deal prices follow, because they are a share of what the drug is worth
-FRONT = dict(years=14, rev=4500, margin=.42, mult=11, shares=95, odds=.01)
+FRONT = dict(years=14, rev=4500, margin=.42, mult=11, shares=95, odds=0)   # the old big idea. Left out: it is worth no more than the bull case with the drug approved. Odds of zero take it out of every sum. See data/spot_check.md

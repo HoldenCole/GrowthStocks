@@ -48,6 +48,20 @@ Key inputs, read back from the finished workbook and compared with the source. I
 | August 2025 event, company's words | see the Safety tab | "quickly resolved within minutes of ceasing the infusion, and the patient is doing well"; "not dose-related or dose-limiting" | Release, 6 Aug 2025 |
 | "Evaluable" | 28 days of data from the first dose | "Evaluable patients defined as those who have 28 days of data from initial dose" | Deck, slides 17 and 18 |
 
+## The big idea, decided 25 December 2026 before the rerun
+
+| Input | Before | Now | Why |
+|---|---|---|---|
+| The big idea | 1% odds, $4,500M of sales in 2040, worth $50.77 today | Left out | It must be worth clearly more than the bull case with the drug approved. That is worth $50.70, so the idea is the same size. It is also the same future: this drug, for hepatitis B, used widely |
+
+I looked in the dossier for a larger idea with a source behind it. There is none.
+
+- **Hepatitis B forecasts are not larger.** GSK hopes for over GBP 2bn a year from Hibsago. GlobalData sees a $3.2bn market in 2034. My bull case already peaks at $3.5bn of worldwide sales in 2037, or about $2.8bn in today's money.
+- **Gilead's hepatitis C cures are larger, but do not fit.** They sold $19.1bn in 2015. They cured nearly everyone, and sales fell 81% in three years. Nobody has yet stopped pills on Precision's drug, and my bull case cures 45%. I have no source for what share of Gilead's sales to use, so any figure would be my own choice.
+- **Other liver diseases** were in the old story with no sales figure and no source.
+
+I knew before the rerun that leaving it out lowers both ranges and could end Watch on price alone. That is not a reason to keep it. No other input changes.
+
 ## Second calculation
 
 `independent_check.py` works out the value in plain Python from `inputs.py`, without the workbook. It gives the same value in all three cases to within $0.002. The workbook tests this on its Checks tab.
