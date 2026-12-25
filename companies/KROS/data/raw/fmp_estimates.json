@@ -1,0 +1,71 @@
+{
+ "note": "FMP analyst endpoints, retrieved 2026-12-25; sales-expense and EBITDA fields left out because they are model-filled and implausible",
+ "financial_estimates": [
+  {
+   "date": "2030-12-31",
+   "revenueLow": 57889086,
+   "revenueHigh": 146800077,
+   "revenueAvg": 119519000,
+   "netIncomeAvg": -54819985,
+   "epsAvg": -1.448,
+   "epsHigh": -0.47734,
+   "epsLow": -1.87767,
+   "numAnalystsRevenue": 3,
+   "numAnalystsEps": 2
+  },
+  {
+   "date": "2029-12-31",
+   "revenueLow": 34369269,
+   "revenueHigh": 87156519,
+   "revenueAvg": 70959500,
+   "netIncomeAvg": -132506871,
+   "epsAvg": -3.5,
+   "epsHigh": -1.15379,
+   "epsLow": -4.53857,
+   "numAnalystsRevenue": 4,
+   "numAnalystsEps": 3
+  },
+  {
+   "date": "2028-12-31",
+   "revenueLow": 24504260,
+   "revenueHigh": 62139990,
+   "revenueAvg": 50592000,
+   "netIncomeAvg": -142533670,
+   "epsAvg": -4.275,
+   "epsHigh": -1.52,
+   "epsLow": -7.9,
+   "numAnalystsRevenue": 6,
+   "numAnalystsEps": 6
+  },
+  {
+   "date": "2027-12-31",
+   "revenueLow": 1552257,
+   "revenueHigh": 31045144,
+   "revenueAvg": 16298701,
+   "netIncomeAvg": -184814715,
+   "epsAvg": -5.27857,
+   "epsHigh": -3.01043,
+   "epsLow": -6.75286,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  },
+  {
+   "date": "2026-12-31",
+   "revenueLow": 18357160,
+   "revenueHigh": 46551650,
+   "revenueAvg": 37900571,
+   "netIncomeAvg": -138027864,
+   "epsAvg": -3.64041,
+   "epsHigh": -3.60791,
+   "epsLow": -3.68375,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  }
+ ],
+ "price_target_consensus": {
+  "targetHigh": 23,
+  "targetLow": 18,
+  "targetConsensus": 20.33,
+  "targetMedian": 20
+ }
+}

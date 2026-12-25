@@ -34,4 +34,6 @@ EV -$13M plus two years of cash use at $54M is $95M. Times 2.59 (10% a year) and
 2. How much cash goes back to holders? It plans to pay out [25% of Takeda money](https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm) received through 2028. I found no payment so far.
 3. Is the muscle drug worth its cost? First patient data are due in the first half of 2027. The [second-line trial](https://clinicaltrials.gov/study/NCT06499285) ends its main phase in September 2028.
 
+**Corrections after full research (25 December 2026).** Reblozyl is protected longer than stated above: at least 2031 in the US, with method patents to 2033. Holders have been paid: two $5M buybacks. See companies/KROS/data/research.md.
+
 **First impression: Maybe.** Cash covers the price and Takeda pays for the trials. But it is a second drug of its kind, with no sales before about 2029.

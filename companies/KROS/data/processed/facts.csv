@@ -1,0 +1,272 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,"Share price, close",11.19,USD,2026-12-24,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+2,"52-week low, close",9.17,USD,2026-11-09,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+3,"52-week high, close",21.36,USD,2025-12-24,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+4,Price before lung-drug halt,57.74,USD,2024-11-29,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+5,"Price, end 2024",15.83,USD,2024-12-31,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+6,"Price, mid 2025",13.35,USD,2025-06-30,reported,https://stockanalysis.com/stocks/kros/history/,secondary
+7,"Average value traded, 20 days",3020319,USD/day,2026-12-24,inference,https://stockanalysis.com/stocks/kros/history/,mean of close x volume
+8,Shares outstanding,19624374,shares,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+9,"Shares outstanding, balance sheet",19830671,shares,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+10,Market value,219600000,USD,2026-12-24,reported,https://stockanalysis.com/stocks/kros/statistics/,secondary
+11,Enterprise value incl. leases,-24760000,USD,2026-12-24,reported,https://stockanalysis.com/stocks/kros/statistics/,secondary; before the November $20m
+12,"Diluted share count, fair estimate",20500000,shares,2026-10-30,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,shares + awards + 0.33m cheap options
+13,"Weighted diluted shares, Q3 2026",20341140,shares,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+14,Options outstanding,4379499,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+15,Options average strike,33.9,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+16,Options exercisable,3200492,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+17,Options exercisable strike,36.92,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+18,Options intrinsic value,3700000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+19,2017 plan options (low strikes),325795,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+20,Stock awards outstanding,572263,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+21,of which performance awards,90500,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+22,"Options granted, 9M 2026",964123,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+23,Strike of 2026 grants,14.83,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+24,Shares reserved for plan grants,3169001,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+25,Shares reserved for staff purchase plan,1829327,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+26,Yearly plan growth,4,% of shares,each year,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+27,Cash and equivalents,259464000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+28,Cash incl. restricted,260913000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+29,Takeda receivable,20000000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+30,"Lease liabilities, total",15110000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+31,Total liabilities,28273000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+32,Total assets,307371000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+33,Equity,279098000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+34,Accumulated deficit,-520030000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+35,"Debt, loans",0,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+36,"Cash, end 2025",287415000,USD,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+37,Cash before the return of capital,693472000,USD,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+38,Cash per share,13.22,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,259.464 / 19.624
+39,Equity per share,14.22,USD,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,on 30 October shares
+40,"Year-end 2026 cash, low",250000000,USD,2026-12-31,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,rough
+41,"Year-end 2026 cash, high",260000000,USD,2026-12-31,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,rough
+42,Cash runway,2029,"year (""into"")",2026-11-16,guidance,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm,"was ""second half of 2028"" on 5 Nov 2026"
+43,At-the-market plan unused,100000000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+44,Shelf registration,350000000,USD,2026-09-16,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+45,Manufacturing purchase commitments,4600000,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+46,Revenue,151000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+47,Research and development,135300000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+48,General and administrative,34800000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+49,Net income (loss),-153000000,USD,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+50,Revenue,3550000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+51,Research and development,173629000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+52,General and administrative,40800000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+53,Net income (loss),-187353000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+54,Revenue,244061000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+55,Research and development,129643000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+56,General and administrative,46849000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+57,Net income (loss),87014000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+58,Revenue,367000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+59,Research and development,16097000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+60,General and administrative,10147000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+61,Net income (loss),-23708000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+62,Revenue,0,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+63,Research and development,22331000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+64,General and administrative,8606000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+65,Net income (loss),-28710000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+66,Revenue,40009000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+67,Research and development,20491000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+68,General and administrative,6700000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+69,Net income (loss),14153000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+70,Revenue,40376000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+71,Research and development,58919000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+72,General and administrative,25453000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+73,Net income (loss),-38265000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+74,Revenue,243676000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+75,Research and development,111731000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+76,General and administrative,35106000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+77,Net income (loss),110475000,USD,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+78,Cash from operations,-20560000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+79,Cash from operations,107505000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+80,Cash from operations,-160900000,USD,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+81,Share pay,15779000,USD,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+82,Share pay,28696000,USD,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+83,Share pay in research,6800000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+84,Share pay in general,9000000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R15.htm,
+85,Dividend income on cash,2220000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000065/exhibit991q32026.htm,
+86,Costs less share pay and depreciation,22600000,USD/quarter,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+87,Rinvatercept outside costs,11799000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+88,Rinvatercept outside costs,7081000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+89,Elritercept outside costs,13000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+90,Elritercept outside costs,38030000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+91,Cibotercept outside costs,-209000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+92,Cibotercept outside costs,12562000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+93,Early research and development fees,12504000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+94,Early research and development fees,6847000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+95,Research staff costs incl. share pay,23333000,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+96,Research staff costs incl. share pay,47647000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+97,Rinvatercept outside costs,5048000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+98,Federal tax losses,159100000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,no expiry; section 382 cap applies
+99,State tax losses,27900000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,expire from 2039
+100,State tax losses written off,169400000,USD,2025-11-21,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,ownership change after the tender
+101,Federal research credits written off,14000000,USD,2025-11-21,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,
+102,State research credits written off,5900000,USD,2025-11-21,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,
+103,"Capitalized research, tax asset",53477000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,
+104,Valuation allowance,97991000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R20.htm,
+105,Takeda upfront,200000000,USD,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+106,"Takeda milestone, RENEW",10000000,USD,2025-08,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+107,"Takeda milestone, ELRiSE MDS",20000000,USD,2026-09,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+108,"Takeda milestone, ELRiSE MF",20000000,USD,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm,
+109,Takeda total received,250000000,USD,2026-11-16,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm,sum
+110,Takeda trial milestones left,40000000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+111,Takeda approval and launch milestones left,280000000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+112,Takeda sales milestones left,740000000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+113,"Royalty rate, low tier",low double digits,%,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm,exact rate blacked out
+114,"Royalty rate, top tier",high teens,%,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm,exact rate blacked out
+115,Royalty term floor,10,years from first sale,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm,"longest of 10 years, patents, regulatory protection"
+116,Number of approval and launch events,18,events,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm,
+117,Number of sales thresholds,12,thresholds,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm,
+118,Share of Takeda net cash owed to holders,25,%,to 2028-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,
+119,Most the plan can still pay from trial milestones,10000000,USD,to 2028-12-31,inference,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,25% of $40m
+120,MGH share of sublicense income,low double digits,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,no payment on Takeda or Hansoh money is disclosed; may not apply
+121,MGH royalty,low to mid single digits,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,cut by up to 50% in some cases
+122,"MGH trial and approval milestones, maximum",8600000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+123,"MGH sales milestones, maximum",18000000,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+124,"Hansoh upfront, net",18000000,USD,2022-01,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+125,"Hansoh trial milestones, maximum",23500000,USD,2021-12-12,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+126,"Hansoh sales milestones, maximum",144000000,USD,2021-12-12,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+127,Hansoh milestone booked,3000000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R15.htm,
+128,"Elritercept patent expiry, first",2037,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+129,"Elritercept patent expiry, last",2045,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,before extensions
+130,"Rinvatercept patent expiry, first",2041,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+131,"Rinvatercept patent expiry, last",2046,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
+132,Buyout price of activists,17.75,USD,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1664710/000110465925099512/tm2528773d1_8k.htm,
+133,Shares bought from ADAR1,5389264,shares,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1664710/000110465925099512/tm2528773d1_8k.htm,
+134,Shares bought from Pontifax,4787331,shares,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1664710/000110465925099512/tm2528773d1_8k.htm,
+135,Cash paid to activists,180600000,USD,2025-10-15,reported,https://www.sec.gov/Archives/edgar/data/1664710/000110465925099512/tm2528773d1_8k.htm,
+136,Shares bought in tender,10950165,shares,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R17.htm,
+137,Cash paid in tender,194400000,USD,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1664710/000110465925100554/tm2528628d1_ex99-a1a.htm,
+138,Shares offered into tender,17712262,shares,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/R17.htm,
+139,Shares before,40642664,shares,2025-10,inference,https://www.sec.gov/Archives/edgar/data/1664710/000110465925100554/tm2528628d1_ex99-a1a.htm,"30,466,069 + 10,176,595"
+140,Shares after,19543706,shares,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json,
+141,"Buyback program, each",5000000,USD,2026-09 and 2026-11,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm,
+142,Shares bought in Q3 2026,146342,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R14.htm,
+143,Average buyback price,11.27,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/R14.htm,
+144,First program left,3400000,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm,to be used before 28 February 2027
+145,RENEW patients,225,patients,2026-12-25,reported,https://clinicaltrials.gov/study/NCT06499285,
+146,RENEW start,2025-05-06,date,2026-12-25,reported,https://clinicaltrials.gov/study/NCT06499285,
+147,RENEW main completion,2028-09-15,date,2026-12-25,guidance,https://clinicaltrials.gov/study/NCT06499285,
+148,RENEW sites,180,sites,2026-12-25,reported,https://clinicaltrials.gov/study/NCT06499285,
+149,ELRiSE MDS patients,300,patients,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07422480,
+150,ELRiSE MDS start,2026-05-21,date,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07422480,
+151,ELRiSE MDS main completion,2029-04-30,date,2026-12-25,guidance,https://clinicaltrials.gov/study/NCT07422480,
+152,ELRiSE MDS sites,165,sites,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07422480,
+153,ELRiSE MF patients,324,patients,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07623161,
+154,ELRiSE MF start,2026-09-10,date,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07623161,
+155,ELRiSE MF main completion,2029-12-07,date,2026-12-25,guidance,https://clinicaltrials.gov/study/NCT07623161,
+156,ELRiSE MF sites,214,sites,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07623161,
+157,Rinvatercept Duchenne trial patients,36,patients,2026-12-25,reported,https://clinicaltrials.gov/study/NCT07704099,slides say about 24
+158,Rinvatercept Duchenne trial main completion,2028-08-26,date,2026-12-25,guidance,https://clinicaltrials.gov/study/NCT07704099,
+159,First Duchenne data,2027-H1,date,2026-09-28,guidance,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000056/kros-20260928.htm,
+160,"Takeda filing target, second line",FY2028-FY2029,Takeda fiscal years,2026-12-11,guidance,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,
+161,"Takeda filing target, first line",FY2029-FY2030,Takeda fiscal years,2026-12-11,guidance,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,
+162,"Takeda filing target, MF",FY2029-FY2030,Takeda fiscal years,2026-12-11,guidance,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,
+163,"Takeda peak sales, upper bound",3000000000,USD,2026-12-11,guidance,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,"""<$3B"", not risk-adjusted"
+164,"Takeda peak sales, low, 2024",2000000000,USD,2024-12-13,guidance,https://www.sec.gov/Archives/edgar/data/1395064/000139506424000172/a2024-rd_day.htm,not risk-adjusted
+165,"Takeda peak sales, high, 2024",3000000000,USD,2024-12-13,guidance,https://www.sec.gov/Archives/edgar/data/1395064/000139506424000172/a2024-rd_day.htm,not risk-adjusted
+166,"New lower-risk MDS patients a year, addressable",22000,patients/year,2026-12-11,reported,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,"management claim; US, EU4, Japan"
+167,"MF patients, addressable",9000,patients,2026-12-11,reported,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,"management claim; US, EU4, Japan"
+168,"Elritercept TI 8 weeks, all",39.0,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+169,"Elritercept TI 8 weeks, RS",46.0,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+170,"Elritercept TI 8 weeks, non-RS",28.0,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+171,"Elritercept TI 8 weeks, high burden",29.3,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+172,"Elritercept TI 8 weeks, low EPO",54.0,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+173,Elritercept TI 24 weeks,31.8,%,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+174,Elritercept median time off transfusions,110.9,weeks,2026-04-03,reported,https://onlineprogram.hematology.org/paper-details.aspx?pid=694860,
+175,Elritercept stopped for side effects,17.7,%,2025-04,reported,https://www.bloodcancerstoday.com/post/elritercept-sustains-transfusion-independence-beyond-2-years-in-lower-risk-mds,secondary
+176,"Elritercept MF, TI 12 weeks in 36",43,%,2026-12-11,reported,https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf,management claim
+177,Reblozyl MEDALIST TI 8 weeks,37.9,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+178,Reblozyl MEDALIST placebo,13.2,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+179,Reblozyl MEDALIST 2-3 units,80.4,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+180,Reblozyl MEDALIST 4-5 units,36.6,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+181,Reblozyl MEDALIST 6+ units,9.1,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+182,Reblozyl low platelets in COMMANDS,6,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+183,Reblozyl high blood pressure,11.4,%,2026-10,reported,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS
+184,Reblozyl MEDALIST 4+ units,19.6,%,2026-10,inference,https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8,NOT KROS; 21 of 107
+185,Reblozyl COMMANDS main goal,60.4,%,2023-03-31,reported,https://clinicaltrials.gov/study/NCT03682536,NOT KROS
+186,Epoetin COMMANDS main goal,34.8,%,2023-03-31,reported,https://clinicaltrials.gov/study/NCT03682536,NOT KROS
+187,Reblozyl INDEPENDENCE (MF) main goal,23.08,%,2025-05-26,reported,https://clinicaltrials.gov/study/NCT04717414,"NOT KROS; missed, p 0.0674"
+188,Placebo INDEPENDENCE,13.33,%,2025-05-26,reported,https://clinicaltrials.gov/study/NCT04717414,NOT KROS
+189,"Reblozyl sales, US",358000000,USD,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000147/a2025q3ex991.htm,NOT KROS
+190,"Reblozyl sales, world",447000000,USD,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000147/a2025q3ex991.htm,NOT KROS
+191,"Reblozyl sales, US",445000000,USD,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000037/a2024ex991-filing.htm,NOT KROS
+192,"Reblozyl sales, world",547000000,USD,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000037/a2024ex991-filing.htm,NOT KROS
+193,"Reblozyl sales, US",390000000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000008/a2026q1ex991.htm,NOT KROS
+194,"Reblozyl sales, world",478000000,USD,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000008/a2026q1ex991.htm,NOT KROS
+195,"Reblozyl sales, US",453000000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm,NOT KROS
+196,"Reblozyl sales, world",568000000,USD,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm,NOT KROS
+197,"Reblozyl sales, US",494000000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000147/a2025q3ex991.htm,NOT KROS
+198,"Reblozyl sales, world",615000000,USD,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000147/a2025q3ex991.htm,NOT KROS
+199,"Reblozyl sales, US",552000000,USD,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+200,"Reblozyl sales, world",666000000,USD,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+201,"Reblozyl sales, US",440000000,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000008/a2026q1ex991.htm,NOT KROS
+202,"Reblozyl sales, world",555000000,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000008/a2026q1ex991.htm,NOT KROS
+203,"Reblozyl sales, US",593000000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm,NOT KROS
+204,"Reblozyl sales, world",735000000,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm,NOT KROS
+205,"Reblozyl sales, US",610000000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm,NOT KROS
+206,"Reblozyl sales, world",750000000,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm,NOT KROS
+207,"Reblozyl sales, US",804000000,USD,FY2023,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000037/a2024ex991-filing.htm,NOT KROS
+208,"Reblozyl sales, world",1008000000,USD,FY2023,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427225000037/a2024ex991-filing.htm,NOT KROS
+209,"Reblozyl sales, US",1444000000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+210,"Reblozyl sales, world",1773000000,USD,FY2024,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+211,"Reblozyl sales, US",1888000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+212,"Reblozyl sales, world",2327000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+213,Reblozyl US minimum protection,2031,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm,NOT KROS
+214,Reblozyl US method patents,2033,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm,NOT KROS
+215,Reblozyl EU minimum protection,2030,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm,NOT KROS
+216,Reblozyl EU patents extended,2034,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm,NOT KROS
+217,Reblozyl Japan minimum protection,2034,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm,NOT KROS
+218,"Sandoz copy target, US",2033,year,2026-09-30,guidance,https://sandoz-com.cms.sandoz.com/sites/default/files/Media%20Documents/9M%202026%20sales%20update%20presentation.pdf,NOT KROS
+219,"Sandoz copy target, EU",2034,year,2026-09-30,guidance,https://sandoz-com.cms.sandoz.com/sites/default/files/Media%20Documents/9M%202026%20sales%20update%20presentation.pdf,NOT KROS
+220,"BMS royalty to Merck on Reblozyl, low",20,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm,NOT KROS
+221,"BMS royalty to Merck on Reblozyl, high",24,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm,NOT KROS
+222,"FDA decision, Reblozyl in MF",2027-03-11,date,2026,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/a2026q2ex991-filing.htm,NOT KROS
+223,Reblozyl list price per 25 mg vial,3441,USD,2019-11,reported,https://www.biopharmadive.com/news/celgene-win-fda-approval-luspatercept-reblozyl-beta-thalassemia/566968/,NOT KROS; secondary
+224,Rytelo sales,60100000,USD,Q3 2026,reported,https://ir.geron.com/news-releases/news-release-details/geron-corporation-reports-third-quarter-2026-financial-results,NOT KROS; secondary
+225,Phase 3 MDS anemia trials that met main goal,8,of 9,2026-12-25,inference,https://clinicaltrials.gov/study/NCT02631070,NOT KROS; rule in section I
+226,Phase 3 MF anemia-goal trials that met it,0,of 2,2026-12-25,inference,https://clinicaltrials.gov/study/NCT04717414,NOT KROS; rule in section I
+227,"Blood drugs, Phase 3 to filing",76.8,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,NOT KROS; n 82
+228,"Blood drugs, filing to approval",93.1,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,NOT KROS; n 72
+229,"Blood drugs, Phase 3 to approval",71.5,%,2011-2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,NOT KROS
+230,Myostatin-type drugs that worked in muscle disease,1,of 6,2026-12-25,inference,https://www.sec.gov/Archives/edgar/data/0001727196/000119312526454434/srrk-20260930.htm,NOT KROS; none of 3 in Duchenne
+231,Royalty sale: Cliramitug fixed payments,250000000,USD,see dossier,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT KROS; for 3% to 4%
+232,Royalty sale: Cliramitug contingent,175000000,USD,see dossier,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT KROS
+233,Royalty sale: Rusfertide price,100000000,USD,see dossier,reported,https://www.royaltypharma.com/news/royalty-pharma-and-zealand-pharma-enter-into-rusfertide-funding-agreement-for-100-million/,NOT KROS; for 1% and milestones
+234,Royalty sale: Frexalimab price,525000000,USD,see dossier,reported,https://www.royaltypharma.com/news/royalty-pharma-to-acquire-royalty-interest-in-sanofis-frexalimab/,NOT KROS; high single to low double digits
+235,Royalty sale: KarXT upfront,100000000,USD,see dossier,reported,https://www.sec.gov/Archives/edgar/data/1802768/000119312524227407/d889954d8k.htm,"NOT KROS; 3% to $2bn, then 1%; secondary"
+236,Royalty sale: Pelacarsen value ascribed,150000000,USD,see dossier,reported,https://www.royaltypharma.com/news/royalty-pharma-announces-update-on-novartis-phase-3-topline-results-for-pelacarsen/,NOT KROS; failed September 2026
+237,Royalty sale: Olpasiran upfront,250000000,USD,see dossier,reported,https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-sells-royalty-interest-olpasiran-royalty-pharma-250,NOT KROS; up to low double digits; secondary
+238,"Elritercept royalty, possible sale value, low",110000000,USD,2026-12-25,inference,https://www.royaltypharma.com/wp-content/uploads/2026/08/RPRX-Corporate-Presentation-August-2026-vFinal-1.pdf,6.25m x 12 points x $1.5bn peak
+239,"Elritercept royalty, possible sale value, high",540000000,USD,2026-12-25,inference,https://www.royaltypharma.com/wp-content/uploads/2026/08/RPRX-Corporate-Presentation-August-2026-vFinal-1.pdf,17.9m x 12 points x $2.5bn peak
+240,2025 sales: Imbruvica (J&J part),2823000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm,NOT KROS; secondary
+241,2025 sales: Brukinsa,3900000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1651308/000162828026011941/exhibit991-q42025earningsr.htm,NOT KROS; secondary
+242,2025 sales: Calquence,3518000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex15d1.htm,NOT KROS; secondary
+243,2025 sales: Abecma,427000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+244,2025 sales: Carvykti,1887000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm,NOT KROS; secondary
+245,2025 sales: Yescarta,1500000000,USD,FY2025,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results,NOT KROS
+246,2025 sales: Breyanzi,1358000000,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm,NOT KROS
+247,2025 sales: Jakafi,3093000000,USD,FY2025,reported,https://investor.incyte.com/static-files/9f9c55db-154c-4d4a-b532-7ff5493de577,NOT KROS; secondary
+248,2025 sales: Darzalex,14351000000,USD,FY2025,reported,https://ir.genmab.com/news-releases/news-release-details/genmab-announces-net-sales-darzalexr-daratumumab-2025,NOT KROS; secondary
+249,2025 sales: Sarclisa,588000000,EUR,FY2025,reported,https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex15d1.htm,NOT KROS; secondary
+250,2025 sales: Ojjaara,554000000,GBP,FY2025,reported,https://www.pharmaceutical-technology.com/news/gsk-fy2025-financial-results-hiv-oncology/,NOT KROS; secondary
+251,Consensus revenue,37900571,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,5 analysts; secondary
+252,Consensus EPS,-3.64041,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,secondary
+253,Consensus revenue,16298701,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,5 analysts; secondary
+254,Consensus EPS,-5.27857,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,secondary
+255,Consensus revenue,50592000,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,6 analysts; secondary
+256,Consensus EPS,-4.275,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,secondary
+257,Consensus revenue,70959500,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,4 analysts; secondary
+258,Consensus EPS,-3.5,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,secondary; 3 analysts
+259,Consensus revenue,119519000,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,3 analysts; secondary
+260,Consensus EPS,-1.448,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KROS&period=annual,secondary; 2 analysts
+261,"Consensus revenue, S&P",41030000,USD,FY2026,consensus,https://stockanalysis.com/stocks/kros/forecast/,secondary
+262,"Consensus revenue, S&P",4670000,USD,FY2027,consensus,https://stockanalysis.com/stocks/kros/forecast/,secondary
+263,"Consensus EPS, S&P",-3.38,USD,FY2026,consensus,https://stockanalysis.com/stocks/kros/forecast/,secondary
+264,"Consensus EPS, S&P",-5.73,USD,FY2027,consensus,https://stockanalysis.com/stocks/kros/forecast/,secondary
+265,Average price target,20,USD,2026-11-16,consensus,https://stockanalysis.com/stocks/kros/forecast/,"7 analysts, range 16 to 25; secondary"
+266,Short interest,941879,shares,2026-12-25,reported,https://stockanalysis.com/stocks/kros/statistics/,secondary
+267,"Chair purchases, 2026",7000,shares,2026-03 to 2026-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KROS,Form 4 data through FMP
+268,"Insider sales, 2026",40325,shares,2026-02 to 2026-11,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KROS,Form 4 data through FMP; partly automatic tax sales
+269,BlackRock holding,9.1,%,2026-10-27,reported,https://financialmodelingprep.com/stable/acquisition-of-beneficial-ownership?symbol=KROS,secondary
+270,Nantahala holding,6.9,%,2026-05-15,reported,https://financialmodelingprep.com/stable/acquisition-of-beneficial-ownership?symbol=KROS,secondary
+271,Staff,78,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm,
