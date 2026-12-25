@@ -1,6 +1,45 @@
 # Skeptic review of RNAC and what changed
 
-A fresh reader attacked the model. Full text: `data/skeptic_raw.md`. They reran the second calculation and every published number came back. They raised 15 points about the assumptions and would not sign Start buying. They would sign Watch, on one dated event. I checked their points at source and accepted most of them. **The word goes from Start buying to Avoid.** That is one step further than the reader went.
+## Third round: failure, new shares and a buyer, checked against real companies
+
+The question was whether two inputs made the range too low. I wrote the rules first, counted, wrote the inputs with their reasons in `data/spot_check.md`, part 7, and ran once. **The word stays Avoid.** One input was too low, one brought a better price but no higher value, and a third, which I looked for in the other direction, was too high.
+
+| US$ per share | Before | After |
+|---|---|---|
+| Bear / base / bull value | 2.41 / 2.46 / 2.55 | 1.40 / 1.59 / 3.72 |
+| Weighted value | 2.46 | 1.93 |
+| Weighted value, with the big idea | 2.98 | 2.45 |
+| Start buying | 2.35 to 3.14 | 1.91 to 2.68 |
+| Buy more | 1.81 to 2.35 | 1.43 to 1.91 |
+| Value today if AURORA wins | 4.48 | 3.17 |
+| Value today if it fails | 0.25 | 0.56 |
+| Start range after a win, with the big idea | 4.38 to 5.84 | 3.24 to 4.68 |
+| The same, without it | 3.48 to 4.65 | 2.21 to 3.47 |
+| After a failure, on the day | 0.15 to 0.45 | 0.43 to 0.58 |
+| Strict start range | 1.51 to 2.07 | 1.35 to 1.80 |
+| Chance the shares prove worth less than $1 / more than the price | 64% / 11% | 70% / 7% |
+| Return a year, weighted, 5 / 10 years | -9% / -1% | -12% / -3% |
+
+| Point | What the record says | What I did | Alone, weighted value with the idea |
+|---|---|---|---|
+| After a failure | 48 companies: 1.17 times net cash three to six months later, 0.79 times net cash before the news. 13 more with heavy loans or no cash: middle value $20.9M | 0.79 times Cartesian's cash less loan: $20.5M, or $0.58 on the day. Not a closing | 2.98 to 3.13 |
+| New shares after a win | 25 of 51 sold within 30 days, at 1.18 times the last price before, for 48% of their market value. 3 of 51 stopped or sold cheaply within a year | $92M at that price less fees in 49 of 100 wins. The board then goes on, with 6% odds of a stop. Otherwise as before | 2.98 to 2.86 |
+| The other direction: an early buyer | 1 of the 51 was bought at a good price within a year. My 20% was two of ten cell therapy companies | 3 of 59, 5% | 2.98 to 2.44 |
+
+**Why does a better price for new shares not raise the value?** Before, my board stopped on the day of a win, because going on was worth $0.40 a share and selling the company $3.10. With new money real boards go on. Then today's holders get about $2.50, more than $0.40 but less than $3.10. If the board took the money and sold the company anyway, the value would be 2.10 instead of 1.93, without the big idea.
+
+**Where I left my own rule.** I had written that I would use net cash after the failure, less every bill and closing cost. For Cartesian that is almost nothing, and my rule also says that a ratio then means nothing. So I measured the same companies on their last balance sheet before the news. I added that second measure after the rule. To the letter the value would be 1.68 instead of 1.93. The word is the same.
+
+**What still leans low.** Companies that did not sell at once often sold later. My model gives Cartesian no such second chance, because the loan floor comes within months. The average of the 13 with heavy loans would give $0.99 after a failure.
+
+**What still leans high.** Companies of this size got a weaker price: 10 of 22 sold, at 0.95. Two of the 25 sales came with warrants, which flatters the price. The price of the sale follows the market price, so a higher price today lifts my value a little. The two lists may lack names I did not find. Winners are easier to find than losers.
+
+**A share sale before the result** is unlikely to be large. **Nothing new** on cash, the trial date or the loan since 5 November.
+
+## Second round: the review
+
+
+A fresh reader attacked the model. Full text: `data/skeptic_raw.md`. They reran the second calculation and every published number came back. They raised 15 points about the assumptions and would not sign Start buying. They would sign Watch, on one dated event. I checked their points at source and accepted most of them. **The word went from Start buying to Avoid.** That is one step further than the reader went.
 
 | US$ per share | Before | After |
 |---|---|---|

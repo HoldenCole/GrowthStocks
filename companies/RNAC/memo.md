@@ -1,8 +1,14 @@
 # Cartesian (RNAC): even a trial win is worth less than today's price
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The result of AURORA, the deciding trial, is due in the first quarter of 2027. I give a win {{R('z_p1_w','Base','FY26'):p}}. After a win my range is {{R('z_anl','Base','FY26'):px2}} to {{R('z_ant','Base','FY26'):px2}}, still under today's price. **A failure would take about {{R('z_dayl','Base','FY26'):p}} of the money in one day.** Confidence: low, because a different weighing of my list or one keen buyer changes the word. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The result of AURORA, the deciding trial, is due in the first quarter of 2027. I give a win {{R('z_p1_w','Base','FY26'):p}}. After a win my range is {{R('z_anl','Base','FY26'):px2}} to {{R('z_ant','Base','FY26'):px2}}, far under today's price. **A failure would take about {{R('z_dayl','Base','FY26'):p}} of the money in one day.** Confidence: low, because a different weighing of my list or one keen buyer changes the word. Prices as of {{date:d}}.
 
-**The word has changed twice.** My first run said Buy more. A correction I made after seeing that value turned it into Start buying. Then a fresh reader attacked the model. I wrote down every new input before I ran it again. The weighted value, with the big idea, fell from $6.36 to {{FR('vme'):px2}}. Most of the fall comes from one error: my first model let the board know in June 2027 how well the drug would sell. The word itself follows the house rule: the price is more than a quarter above the top of my start range.
+**What changed in this version.** The word stays Avoid. I counted what really happened to small companies with one main drug, and three inputs moved. The weighted value, with the big idea, goes from $2.98 to {{FR('vme'):px2}}, and the start range from $2.35 to $3.14 down to {{ZN('start')}}.
+
+- **After a failure: up.** I had closed the company and left holders $0.15 to $0.45 a share. {{R('z_rc_n','Base','FY26'):n}} companies that failed were still worth {{R('z_rc_bef','Base','FY26'):n2}} times their net cash of the day, three to six months later. For Cartesian that is {{R('z_ls1','Base','FY26'):px2}}.
+- **New shares after a win: a better price, but no higher value.** 25 of 51 winners sold shares within 30 days, on average at {{R('z_rc_r','Base','FY26'):n2}} times the price before the news. I had sold only below my own value. But a board with new money goes on, and on my numbers going on is worth less than selling the company.
+- **A buyer after a win: down.** I had given it one chance in five. Of the 51 winners one was bought at a good price within a year. I now use one in twenty. This is the largest of the three changes.
+
+**The word before that.** My first run said Buy more, then Start buying. A fresh reader found that my model let the board know in June 2027 how well the drug would sell. Without that error the word became Avoid. It follows the house rule: the price is more than a quarter above the top of my start range.
 
 **What is it?** Cartesian changes a patient's own immune cells for a few days, so that they attack the cells behind myasthenia gravis, a muscle-weakening disease. The whole company costs {{mktcap:m}}, with share awards. It has $125M of cash, owes a $50M loan and spends about $24M a quarter. Nothing is on sale.
 
@@ -17,18 +23,18 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**Why are the three cases worth nearly the same?** The cases differ in how well the drug sells. Nobody will know that in 2027. The board, the buyers of new shares and a bidder see only the average. So on the day of a win every case has one value. The row "if people knew" shows how much that matters: a sure bull would be worth {{R('z_kn_bu','Base','FY26'):px}}.
+**Why are bear and base so close?** The cases differ in how well the drug sells. Nobody will know that in 2027. The board, the buyers of new shares and a bidder see only the average. The cases part only where the company raises money at once and goes on. The row "if people knew" shows how much that matters: after a win a sure bull would be worth {{R('z_kn_bu','Base','FY26'):px}}.
 
 The big idea adds {{FR('vme')-V('val','W'):px2}} to the weighted value. Without it the start range is {{R('z_nil','Base','FY26'):px2}} to {{R('z_nit','Base','FY26'):px2}}.
 
 {{BUYZONE}}
 
-**One rule needs a judgment.** With the big idea, my range after a win would be {{R('z_awl','Base','FY26'):px2}} to {{R('z_awt','Base','FY26'):px2}}. That just reaches today's price, and the house rule would then say Watch on one dated event. The house rules also say the big idea must not decide the word. Without it the range stops at {{R('z_ant','Base','FY26'):px2}}. So the word is Avoid.
+With the big idea, my range after a win would be {{R('z_awl','Base','FY26'):px2}} to {{R('z_awt','Base','FY26'):px2}}. In the last version that range just reached the price, and two house rules pulled apart. Now it stops below the price with or without the big idea, so the word is Avoid either way.
 
 ## The case in five points
 
 1. **A win is not enough.** Today's price would need a {{R('z_o_need_w','Base','FY26'):p}} chance of a win, which cannot be. Even a sure win is worth {{R('z_win_w','Base','FY26'):px2}} today, or {{R('z_wni','Base','FY26'):px2}} with the big idea.
-2. **After a win comes about two years of blind spending.** Approval, launch and one year of sales cost holders about as much as the average drug brings. Going on is worth {{R('z_alone','Base','FY26'):px2}} a share to today's holders. A cheap sale or a closing averages {{R('z_weak','Base','FY26'):px2}}.
+2. **After a win comes about two years of blind spending.** Approval, launch and one year of sales cost holders about as much as the average drug brings. If new shares sell only at my value, going on is worth {{R('z_alone','Base','FY26'):px2}} a share to today's holders. If part of them sells near the market price, it is {{R('z_xs','Base','FY26'):px2}}. A cheap sale or a closing averages {{R('z_weak','Base','FY26'):px2}}.
 3. **The proof is small.** In the mid-stage trial 10 of 15 patients reached the goal, against 3 of 11 on placebo. An exact test says such a gap comes by chance 11 times in 100.
 4. **Repeat courses carry most of the value.** Only five people have had a second one. If nobody came back, my value would be {{R('z_t_rep0','Base','FY26'):px2}}.
 5. **The bull is real, but rare.** If one in 13 new patients chooses the drug, sales reach about {{R('z_az2036_bu','Base','FY26'):m}} in 2036. One small company in five got that far.
@@ -116,7 +122,7 @@ No insurer has said it would pay $300,000. US insurers pay $327,000 to $409,000 
 | **My odds** | **{{R('z_l_be','Base','FY26'):p}}** | **{{R('z_l_ba','Base','FY26'):p}}** | **{{R('z_l_bu','Base','FY26'):p}}** |
 | Check: 16 made for each patient, any owner | {{R('z_n3_be','Base','FY26'):n}} | {{R('z_n3','Base','FY26'):n}} | {{R('z_n3_bu','Base','FY26'):n}} |
 
-**The weighing matters.** With the drug list alone the value is {{R('z_t_ld','Base','FY26'):px2}} and the word would be Start buying, or Watch without the big idea. With the cell and gene list alone it is {{R('z_t_lc','Base','FY26'):px2}}. The three winners made for each patient all treat blood cancer. Outside cancer it is none of six. Eight of the 41 sales figures are from the press or data sites, and for five products I found no figure and took bear.
+**The weighing matters.** With the drug list alone the value is {{R('z_t_ld','Base','FY26'):px2}} and the word would be Watch. With the cell and gene list alone it is {{R('z_t_lc','Base','FY26'):px2}}. The three winners made for each patient all treat blood cancer. Outside cancer it is none of six. Eight of the 41 sales figures are from the press or data sites, and for five products I found no figure and took bear.
 
 ![Descartes-08 if approved, against real cell therapies](charts/launches.png){5.4}
 
@@ -131,17 +137,25 @@ No insurer has said it would pay $300,000. US insurers pay $327,000 to $409,000 
 | Kyverna, December 2025 | +23% | {{R('z_m3','Base','FY26'):px2}} | {{(R('z_p1_w','Base','FY26')*R('z_m3','Base','FY26')+(1-R('z_p1_w','Base','FY26'))*R('z_afw','Base','FY26'))/1.028:px2}} |
 | Cartesian, July 2024 | -35% | {{R('z_m4','Base','FY26'):px2}} | {{(R('z_p1_w','Base','FY26')*R('z_m4','Base','FY26')+(1-R('z_p1_w','Base','FY26'))*R('z_afw','Base','FY26'))/1.028:px2}} |
 
-Today's price needs {{R('z_dayx','Base','FY26'):px2}} after a win, a jump of {{R('z_dayx','Base','FY26')/price-1:p}}. None of the five wins I checked did that. Valued like Kyverna today, without cash, the shares would be near {{R('z_b_kyv','Base','FY26'):px2}}. Valued like Autolus they would be near {{R('z_b_aut','Base','FY26'):px}}, and like Iovance near {{R('z_b_iov','Base','FY26'):px}}.
+Today's price needs {{R('z_dayx','Base','FY26'):px2}} after a win, a jump of {{R('z_dayx','Base','FY26')/price-1:p}}. None of these did that. It does happen: six of the 51 winners on the Record tab sold new shares at such a gain or more. Valued like Kyverna today, without cash, the shares would be near {{R('z_b_kyv','Base','FY26'):px2}}. Valued like Autolus they would be near {{R('z_b_aut','Base','FY26'):px}}, and like Iovance near {{R('z_b_iov','Base','FY26'):px}}.
 
-**What I assume then.** The company sells $150M of shares at once, at 20% below their worth with fees, and $200M before approval. All cases spend the same budget until a year of sales is in. Real boards cut costs three months to three years after an approval. On my numbers going on is worth almost nothing, so the board does better to sell. One time in five a buyer pays full worth, {{R('z_bp','Base','FY26'):m}}. Otherwise a buyer pays half, or none comes and holders get nothing, which is a third of the wins. That last part is harsh. If the board carried on there instead, the value would be {{R('z_t_carry','Base','FY26'):px2}}. If the board went on regardless, the value would be {{R('z_t_go','Base','FY26'):px2}}.
+**What I assume then.** The company needs $150M at once and $200M before approval. All cases spend the same budget until a year of sales is in.
 
-**A failure.** Cash is about {{R('z_c1','Base','FY26'):m}} in March 2027. The lender takes about {{R('z_owe','Base','FY26'):m}}. The loan lets it ask for the money if the outlook gets much worse, and the cash floor starts on 1 April. Unpaid bills of about $12M and {{K('wu_c'):m}} of closing costs follow. Holders then have {{R('z_ls0','Base','FY26'):px2}} to {{R('z_ls2','Base','FY26'):px2}} a share. Before closing costs and bills it is {{(R('z_c1','Base','FY26')-R('z_owe','Base','FY26'))/R('z_n0','Base','FY26'):px2}}, which is still a loss of {{1-(R('z_c1','Base','FY26')-R('z_owe','Base','FY26'))/R('z_n0','Base','FY26')/price:p}}.
+| After a win | Chance | What happens | Worth today, a share |
+|---|---|---|---|
+| A buyer comes early | {{K('q_to'):p}} | It pays full worth, {{R('z_bp','Base','FY26'):m}}. 3 of 59 found one | {{R('z_sale','Base','FY26'):px2}} |
+| A quick sale of shares | {{(1-K('q_to'))*K('near_q'):p}} | $92M sells at {{K('near_r')*(1-K('near_f'))*price:px2}} after fees. The rest goes at my value less 20%. The board goes on. 3 of 51 still stopped within a year | {{R('z_near_w','Base','FY26'):px2}} |
+| No quick sale | {{(1-K('q_to'))*(1-K('near_q')):p}} | Cash only covers the loan. The board finds a buyer at half the worth, or closes and holders get nothing | {{R('z_weak','Base','FY26'):px2}} |
+
+A price of {{K('near_r')*(1-K('near_f'))*price:px2}} is more than my average worth, so only the bull supports it. That is why it holds for one sale in about half the wins, and not for every future. If it always held, the value would be {{R('z_t_near1','Base','FY26'):px2}}, if it never held {{R('z_t_near0','Base','FY26'):px2}}. If the board went on in every future, the value would be {{R('z_t_go','Base','FY26'):px2}}. The record of companies this size is weaker: 10 of 22 sold, at 0.95 times the price. With that the value is {{R('z_t_n95','Base','FY26'):px2}}.
+
+**A failure.** Cash is about {{R('z_c1','Base','FY26'):m}} in March 2027. The lender can take about {{R('z_owe','Base','FY26'):m}}. The loan lets it ask for the money if the outlook gets much worse. {{R('z_rc_n','Base','FY26'):n}} companies whose final trial failed from 2021 to 2026 were worth on average {{R('z_rc_bef','Base','FY26'):n2}} times cash less loans on the day, three to six months later. That gives {{R('z_ls1','Base','FY26'):px2}} a share. {{R('z_rc_apn','Base','FY26'):n}} more had heavy loans or almost no cash, as Cartesian will. Half of them were worth more than about {{R('z_rc_ap','Base','FY26'):m}}, half less, and one went bankrupt. My value is {{R('z_rc_us','Base','FY26'):m}}. If I take off every bill and closing cost first, it is {{R('z_ls0','Base','FY26'):px2}}. The average of the {{R('z_rc_apn','Base','FY26'):n}} would give {{R('z_ls2','Base','FY26'):px2}}. The word is the same in all of them.
 
 ![Cash by quarter in the base case](charts/cash.png){5.4}
 
 **Counted once.** The $346M owed to old Selecta shareholders is paid only from Sobi money, and the FDA refused Sobi's drug in June 2026. I count neither.
 
-**Would a buyer come?** UCB paid $2,100M for Ra Pharma and J&J $6,500M for Momenta, for ready-made drugs in this disease. None of the large buyers of immune drugs took cells made for each patient. Of ten cell therapy companies with a late win, two sold at a high price. Tecelra went for $55M.
+**Would a buyer come?** UCB paid $2,100M for Ra Pharma and J&J $6,500M for Momenta, for ready-made drugs in this disease. None of the large buyers of immune drugs took cells made for each patient. Of ten cell therapy companies with a late win, two sold at a high price, both in blood cancer. Tecelra went for $55M. For Kyverna I use 24%, because that is the day of an FDA approval, not of a trial win, and its list counts buyers at any date. The same odds here would still say Avoid.
 
 ## Growth
 
@@ -176,6 +190,8 @@ I think the truth is nearer my method. A drug that works well tends to get patie
 | Costs after a win 20% lower, or higher | {{R('z_t_cst','Base','FY26'):px2}} or {{R('z_t_csth','Base','FY26'):px2}} | {{R('z_tt_cst','Base','FY26'):px2}} or {{R('z_tt_csth','Base','FY26'):px2}} |
 | Case known at approval, or two years after launch | {{R('z_t_k0','Base','FY26'):px2}} or {{R('z_t_k8','Base','FY26'):px2}} | {{R('z_tt_k0','Base','FY26'):px2}} or {{R('z_tt_k8','Base','FY26'):px2}} |
 | A buyer always comes and pays the average worth | {{R('z_t_buy','Base','FY26'):px2}} | {{R('z_tt_buy','Base','FY26'):px2}} |
+| An early buyer in one win of five, as before | {{R('z_t_q20','Base','FY26'):px2}} | {{R('z_tt_q20','Base','FY26'):px2}} |
+| Failure as before, a closing | {{R('z_t_fcl','Base','FY26'):px2}} | {{R('z_tt_fcl','Base','FY26'):px2}} |
 | A buyer always comes and pays $2,000M | {{R('z_t_b20','Base','FY26'):px}} | {{R('z_tt_b20','Base','FY26'):px}} |
 | Discount rate 9%, or 13% | {{R('z_t_r9','Base','FY26'):px2}} or {{R('z_t_r13','Base','FY26'):px2}} | {{R('z_tt_r9','Base','FY26'):px2}} or {{R('z_tt_r13','Base','FY26'):px2}} |
 
@@ -183,7 +199,7 @@ I think the truth is nearer my method. A drug that works well tends to get patie
 
 | | Mine | Watch from | Start buying from | Buy more from |
 |---|---|---|---|---|
-| Chance of a win | {{R('z_p1_w','Base','FY26'):p}} | {{R('z_f_P1','Base','FY26'):p}} | never | never |
+| Chance of a win | {{R('z_p1_w','Base','FY26'):p}} | never | never | never |
 | Weight of the bull case | {{V('prob','Bull'):p}} | {{R('z_f_bull1','Base','FY26'):p}} | {{R('z_f_bull2','Base','FY26'):p}} | {{R('z_f_bull3','Base','FY26'):p}} |
 | Repeats in base (others in line) | {{K('rep'):p}} | {{K('rep')*R('z_f_rep1','Base','FY26'):p}} | {{K('rep')*R('z_f_rep2','Base','FY26'):p}} | {{K('rep')*R('z_f_rep3','Base','FY26'):p}} |
 | Patients, against mine | 0% | {{-1+R('z_f_peak1','Base','FY26'):pp}} | {{-1+R('z_f_peak2','Base','FY26'):pp}} | {{-1+R('z_f_peak3','Base','FY26'):pp}} |
@@ -207,6 +223,7 @@ I think the truth is nearer my method. A drug that works well tends to get patie
 - The price, cost and repeat rate of a course, and the yearly capacity of the plant.
 - The charge for repaying the loan early. It is in a letter that was not published.
 - Why the shares fell 15% and 13% on 7 and 8 December.
+- Whether my list of failures and wins is complete. I found nine names only on a second look.
 - US sales for some products on the list. The Launches tab marks which.
 
-**Sources.** Links are in data/research.md, data/spot_check.md and the Odds, Deals, Launches and Sources tabs. This is research, not personal advice.
+**Sources.** Links are in data/research.md, data/spot_check.md and the Odds, Record, Deals, Launches and Sources tabs. This is research, not personal advice.

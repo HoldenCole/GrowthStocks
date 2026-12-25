@@ -89,7 +89,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 |---|---|---|---|---|---|
 | [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model done, two reviews: Watch at $0.747, one cent above my range of $0.55 to $0.74. One trial decides, and the cash may not last until its result |
 | [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Model and review done: Watch at $9.48, for one trial result only (second quarter of 2027). On price alone it is too dear: my range is $4.78 to $6.37 |
-| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model and review done: Avoid at $5.62, my range is $2.35 to $3.14. The deciding trial reports in early 2027, and even a win leaves my range under the price |
+| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model and review done: Avoid at $5.62, my range is $1.91 to $2.68. The deciding trial reports in early 2027, and even a win leaves my range under the price |
 | [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model and review done: Watch at $98.80, 16% above my range of $62 to $83. The first 2027 sales guide in late February decides |
 | [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
 

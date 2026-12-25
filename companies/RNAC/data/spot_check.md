@@ -192,3 +192,212 @@ In the matched strict test the patient odds become 35% / 35% / 31%, and fifth-ye
 | All lines but the first together | 4.78 |
 
 The first two lines overlap, and the effects depend on each other, so the lines do not add up.
+
+## 7. Third round: what really happened to comparable companies (25 December 2026)
+
+### The rules, written before I collected anything
+
+**Who is in, both lists.** Companies on a US exchange with one main drug and nothing on sale that earned more than $50M in the year before. Market value from $30M to $1B on the last close before the news. Any disease. The trial is called phase 3, phase 2/3, pivotal or registrational by the company. The first public word counts as the day. I search the news year by year and check each name. Names that I find and drop are listed with the reason. A company that fits stays in, whatever its number.
+
+**A. Failures.** The trial missed its main goal, or was stopped because it could not reach it, between 1 January 2021 and 24 September 2026, so that three months have passed.
+- Top of the ratio: average market value from day 90 to day 180 after the news (up to 24 December 2026 for the latest). Last price or deal value for a company bought or closed earlier. Zero for a bankruptcy that left nothing.
+- Bottom: cash and securities less loans, at the quarter end nearest to day 135.
+- The simple average is the result. Where loans take more than two thirds of cash, or cash less loans is below $10M, a ratio means nothing. I list those apart, with their market value against cash before loans, and check the average with the pooled ratio: all market values added, over all cash less loans added, everyone in.
+- For Cartesian I subtract the loan with its fees, the unpaid bills and the closing promises, because the lists show cash after such bills had mostly been paid.
+
+**B. Wins.** The trial met its main goal between 1 January 2021 and 24 November 2026.
+- Counted as a sale: a priced sale of new shares within 30 days, with its price before fees. Small sales at the market through a broker do not count. Companies that did not sell stay in the count.
+- Ratio: sale price over the last close before the news. Fees come off after that.
+- What today's holders lose depends on the number of new shares, which is money over price. So the average that counts is the average number of shares for a dollar, not the average price. I show both.
+- The price holds for the first sale only. The later sale keeps the pooled worth less 12%.
+
+### List A. After a failed final trial
+
+I began with 41 names in the main group. Going through the years a second time I found nine more, and added them all before I looked at an average: Atea, AN2, NRx, Kazia, InflaRx (twice), TYME, Orphazyme, IO Biotech. Prices are from stockanalysis.com and FMP, balance sheets from data.sec.gov, stockanalysis.com and FMP. Foreign figures are in US$ at the rate of the day. $M, except the last three columns.
+
+| Company | Failed | Market value before | Market value day 90 to 180 | Cash then | Loans then | Cash before | Loans before | Price against the day before | Market value over net cash then | Over net cash before |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **main list** | | | | | | | | | | |
+| Otonomy | 2021-02-22 | 260 | 113.2 | 97.9 | 15.9 | 86.3 | 15.2 | 0.37 | 1.38 | 1.59 |
+| Idera | 2021-03-19 | 224 | 58.0 | 40.6 | 0 | 37.7 | 0 | 0.21 | 1.43 | 1.54 |
+| Orphazyme | 2021-03-29 | 433 | 187.0 | 53.5 | 7.5 | 119.2 | 9.4 | 0.43 | 4.07 | 1.70 |
+| Corbus | 2021-06-24 | 249 | 118.8 | 106.9 | 18.6 | 124.0 | 18.6 | 0.48 | 1.35 | 1.13 |
+| Angion | 2021-10-27 | 260 | 62.9 | 73 | 0 | 102.7 | 0 | 0.24 | 0.86 | 0.61 |
+| Summit | 2021-12-20 | 487 | 162.9 | 77.5 | 25.1 | 80.2 | 0 | 0.33 | 3.11 | 2.03 |
+| TYME | 2022-01-26 | 91 | 47.7 | 78.2 | 0 | 91.5 | 0 | 0.52 | 0.61 | 0.52 |
+| ProQR | 2022-02-11 | 402 | 54.6 | 164.9 | 47.2 | 197.6 | 46.3 | 0.14 | 0.46 | 0.36 |
+| InflaRx 2022 | 2022-03-30 | 102 | 97.1 | 96.4 | 0 | 110.2 | 0 | 0.95 | 1.01 | 0.88 |
+| Athersys | 2022-05-20 | 191 | 28.1 | 13.8 | 0 | 21.8 | 0 | 0.12 | 2.04 | 1.29 |
+| NRx | 2022-05-25 | 94 | 53.2 | 18.2 | 0 | 40.2 | 0.5 | 0.56 | 2.92 | 1.34 |
+| Praxis | 2022-06-06 | 390 | 105.5 | 123.7 | 0 | 222.5 | 0 | 0.26 | 0.85 | 0.47 |
+| 9 Meters | 2022-06-21 | 133 | 36.0 | 39.4 | 22.1 | 37.2 | 0 | 0.27 | 2.08 | 0.97 |
+| Humanigen | 2022-07-13 | 310 | 16.9 | 10.2 | 0 | 47.0 | 25.4 | 0.05 | 1.66 | 0.78 |
+| ContraFect | 2022-07-14 | 112 | 5.4 | 13.7 | 0 | 27.3 | 0 | 0.05 | 0.39 | 0.20 |
+| VBL | 2022-07-20 | 142 | 9.3 | 21.1 | 0 | 34.5 | 0 | 0.07 | 0.44 | 0.27 |
+| Vistagen 2022 | 2022-07-22 | 221 | 28.4 | 25.0 | 0.4 | 52.0 | 1.0 | 0.12 | 1.15 | 0.56 |
+| Relmada 2022 | 2022-10-13 | 953 | 100.6 | 132.4 | 0 | 184.2 | 0 | 0.11 | 0.76 | 0.55 |
+| Satsuma | 2022-11-14 | 134 | 30.6 | 41.4 | 0 | 64.4 | 0 | 0.23 | 0.74 | 0.48 |
+| Oramed | 2023-01-12 | 422 | 134.3 | 153.7 | 0 | 158.4 | 0 | 0.31 | 0.87 | 0.85 |
+| G1 | 2023-02-13 | 368 | 130.9 | 104.2 | 50.9 | 145.1 | 77.0 | 0.35 | 2.46 | 1.92 |
+| Rain | 2023-05-22 | 361 | 36.0 | 77.3 | 0 | 109.8 | 0 | 0.10 | 0.47 | 0.33 |
+| Kodiak | 2023-07-24 | 380 | 133.5 | 285.5 | 0 | 378.7 | 0 | 0.35 | 0.47 | 0.35 |
+| Mersana | 2023-07-27 | 448 | 235.9 | 209.1 | 25.2 | 286.6 | 25.1 | 0.50 | 1.28 | 0.90 |
+| BioVie | 2023-11-29 | 190 | 36.9 | 30.4 | 8.0 | 21.2 | 12.3 | 0.12 | 1.65 | 4.15 |
+| Reneo | 2023-12-14 | 258 | 56.8 | 81.7 | 0 | 125.6 | 0 | 0.22 | 0.70 | 0.45 |
+| AlloVir | 2023-12-22 | 258 | 87.1 | 140.5 | 0 | 213.3 | 0 | 0.33 | 0.62 | 0.41 |
+| Synlogic | 2024-02-09 | 32 | 18.7 | 20.0 | 0 | 47.8 | 0.0 | 0.46 | 0.93 | 0.39 |
+| AN2 | 2024-02-12 | 595 | 69.0 | 104.5 | 0 | 134.5 | 0 | 0.12 | 0.66 | 0.51 |
+| Lyra | 2024-05-06 | 240 | 18.0 | 51.6 | 0 | 87.1 | 0 | 0.07 | 0.35 | 0.21 |
+| GlycoMimetics | 2024-05-06 | 118 | 11.9 | 14.4 | 0 | 31.3 | 0 | 0.10 | 0.83 | 0.38 |
+| Aerovate | 2024-06-17 | 709 | 68.0 | 88.7 | 0 | 99.3 | 0 | 0.10 | 0.77 | 0.68 |
+| Athira | 2024-09-04 | 109 | 20.5 | 51.3 | 0.0 | 91.8 | 0 | 0.19 | 0.40 | 0.22 |
+| Fulcrum | 2024-09-12 | 552 | 215.7 | 241.0 | 0 | 273.8 | 0 | 0.45 | 0.90 | 0.79 |
+| Atea | 2024-09-13 | 310 | 268.3 | 454.7 | 0 | 502.2 | 0 | 0.85 | 0.59 | 0.53 |
+| Relmada 2024 | 2024-12-04 | 84 | 12.8 | 27.1 | 0 | 54.1 | 0 | 0.14 | 0.47 | 0.24 |
+| Mural | 2025-03-25 | 66 | 37.9 | 77.1 | 0 | 144.4 | 0 | 0.57 | 0.49 | 0.26 |
+| InflaRx 2025 | 2025-05-28 | 123 | 92.0 | 52.5 | 0.0 | 77.3 | 0.0 | 0.75 | 1.75 | 1.19 |
+| aTyr | 2025-09-15 | 591 | 81.3 | 78.7 | 0 | 80.3 | 0 | 0.14 | 1.03 | 1.01 |
+| Neuphoria | 2025-10-21 | 36 | 23.4 | 19.4 | 0.0 | 13.7 | 0.0 | 0.28 | 1.21 | 1.71 |
+| Alector | 2025-10-22 | 325 | 238.3 | 206.5 | 9.8 | 291.1 | 9.6 | 0.67 | 1.21 | 0.85 |
+| Vistagen 2025 | 2025-12-17 | 172 | 24.6 | 45.4 | 0.1 | 77.2 | 0.7 | 0.14 | 0.54 | 0.32 |
+| Mereo | 2025-12-29 | 368 | 47.9 | 36.2 | 0 | 48.7 | 0 | 0.13 | 1.32 | 0.98 |
+| Gossamer | 2026-02-23 | 499 | 84.1 | 57.0 | 36.1 | 136.9 | 198.5 | 0.08 | 4.02 | -1.37 |
+| Immutep | 2026-03-13 | 407 | 57.9 | 48.2 | 0.0 | 69.4 | 0.0 | 0.14 | 1.20 | 0.83 |
+| Lipocine | 2026-04-02 | 68 | 18.2 | 23.3 | 0 | 24.7 | 0 | 0.24 | 0.78 | 0.74 |
+| Vistagen 2026 | 2026-06-30 | 31 | 8.8 | 20.0 | 0 | 45.4 | 0.1 | 0.25 | 0.44 | 0.19 |
+| Tenax | 2026-08-10 | 770 | 69.5 | 113.7 | 0 | 118.0 | 0 | 0.10 | 0.61 | 0.59 |
+| **listed apart** | | | | | | | | | | |
+| Kazia | 2022-08-01 | 47 | 11.7 | 3.0 | 0.4 | 5.0 | 1.3 | 0.20 | no meaning | no meaning |
+| Clene | 2022-10-03 | 178 | 101.7 | 18.4 | 26.4 | 16.2 | 20.5 | 0.46 | no meaning | no meaning |
+| Tricida | 2022-10-24 | 631 | 0 | 80.2 | 195.3 | 98.7 | 195.1 | 0.00 | no meaning | no meaning |
+| Bellerophon | 2023-06-05 | 86 | 2.5 | 4.4 | 0 | 15.2 | 0 | 0.03 | no meaning | no meaning |
+| Aravive | 2023-08-03 | 93 | 8.7 | 8.5 | 0 | 18.4 | 0 | 0.09 | no meaning | no meaning |
+| Marinus Apr 2024 | 2024-04-15 | 103 | 80.8 | 42.2 | 55.2 | 113.3 | 73.5 | 0.78 | no meaning | no meaning |
+| Cara | 2024-06-13 | 37 | 15.7 | 42.0 | 40.6 | 69.8 | 38.4 | 0.42 | no meaning | no meaning |
+| Marinus Oct 2024 | 2024-10-24 | 93 | 30.1 | 42.2 | 55.2 | 42.2 | 55.2 | 0.32 | no meaning | no meaning |
+| Syros | 2024-11-13 | 73 | 2.0 | 58.3 | 41.1 | 58.3 | 41.1 | 0.03 | no meaning | no meaning |
+| Outlook | 2024-11-27 | 122 | 49.4 | 8.2 | 33.0 | 15.6 | 29.4 | 0.30 | no meaning | no meaning |
+| Galectin | 2024-12-20 | 126 | 89.1 | 7.4 | 108.4 | 27.1 | 107.1 | 0.70 | no meaning | no meaning |
+| IO Biotech | 2025-08-11 | 119 | 46.0 | 30.7 | 20.8 | 28.1 | 7.5 | 0.35 | no meaning | no meaning |
+| Quince | 2026-01-29 | 178 | 20.9 | 18.2 | 16.4 | 17.8 | 16.4 | 0.03 | no meaning | no meaning |
+
+| | Average | Middle | All added up |
+|---|---|---|---|
+| Main list, 48: market value over net cash then | 1.17 | 0.87 | 0.94 |
+| Main list, 48: over net cash on the last balance sheet before the news | 0.79 | 0.60 | 0.71 |
+| Listed apart, 13: market value, $M | 35.3 | 20.9 | |
+| All 61: price against the day before | 0.29 | 0.24 | |
+
+Tricida went bankrupt and left nothing, and counts as zero. IO Biotech was near nothing later.
+
+**Dropped, with the reason.** Over $1B: CEL-SCI, Cassava, Amylyx, Cortexyme, Neumora, Acelyrin, Rezolute. Under $30M: Kintara, Eyenovia, CNS, Equillium, Tracon, Seelos, Aridis. Trading halted: Opthea. Stopped for safety: Pliant. Several drugs: Prothena, Palatin, Inovio. Sales over $50M: Theravance, ADC, Novocure, FibroGen. A refusal, not a trial: Aldeyra, Applied, Outlook in 2026. After 24 September 2026: EyePoint, Immunic, Aardvark, Annovis, Annexon, ArriVent. No usable data: Ampio, Compass Therapeutics, Pluri, Rafael. Corrected to a win: Galera.
+
+### List B. After a won final trial
+
+Prices of the sales are from the prospectuses and company releases, closes from stockanalysis.com. "Ratio" is the sale price over the last close before the news, before fees.
+
+| Company | Won | Last close before | Market value before, $M | Sale price | Sold, $M | Ratio | If no sale in 30 days |
+|---|---|---|---|---|---|---|---|
+| Ocuphire | 2021-03-15 | 7.95 | 96 | none |  |  | None in 30 days. 7.7 in the next three quarters |
+| Humanigen | 2021-03-29 | 13.99 | 748 | 18.5 | 92.5 | 1.32 |  |
+| BioLineRx | 2021-05-04 | 3.19 | not found | none |  |  | None |
+| Eyenovia | 2021-05-25 | 4.67 | 117 | none |  |  | None in 30 days. About 13 by December |
+| Novan | 2021-06-11 | 9.04 | 137 | 11 | 40 | 1.22 |  |
+| Outlook | 2021-08-03 | 2.26 | not found | none |  |  | None in 30 days. 58 in the fourth quarter |
+| BeyondSpring | 2021-08-04 | 9.63 | 376 | none |  |  | None |
+| Entasis | 2021-10-05 | 3.21 | not found | none |  |  | None. Its main owner Innoviva bought it seven and a half months later at $2.20, below the price before the win |
+| Brickell | 2021-10-07 | 0.66 | not found | 0.38 | 10 | 0.58 |  |
+| Krystal | 2021-11-29 | 39.81 | 885 | 75 | 200 | 1.88 |  |
+| Aeglea | 2021-12-06 | 6 | not found | none |  |  | None in 30 days. 43 in the second quarter of 2022 |
+| Cidara | 2021-12-14 | 1.63 | 109 | none |  |  | No priced sale in 30 days. 38 in the same quarter |
+| Galera | 2021-12-14 | 1.38 | 37 | none |  |  | None. A corrected result: first called a failure |
+| Checkpoint | 2022-01-25 | 2.19 | 184 | none |  |  | None in 30 days. Small sales, 8 in the quarter |
+| Veru | 2022-04-11 | 4.35 | 348 | none |  |  | None. It had 112 of cash |
+| Tarsus | 2022-05-02 | 18.31 | 379 | 13.5 | 75.6 | 0.74 |  |
+| DBV | 2022-06-07 | 3.12 | 171 | 3.22 | 194 | 1.03 |  |
+| Verona | 2022-08-09 | 6.95 | 420 | 10.5 | 130.2 | 1.51 |  |
+| Albireo | 2022-10-11 | 20.47 | 424 | none |  |  | None. Ipsen bought it for $42 a share in cash, announced after three months |
+| Milestone | 2022-10-17 | 8.49 | 359 | none |  |  | None. It had 77 of cash |
+| Actinium | 2022-10-31 | 9.73 | 245 | none |  |  | None. It had 112 of cash |
+| X4 | 2022-11-29 | 1.76 | 122 | 1.1 | 65 | 0.62 |  |
+| Eiger | 2022-12-08 | 3.84 | 170 | none |  |  | None. Gave up the drug for this disease after six and a half months, when the FDA asked for a new trial |
+| Autolus | 2022-12-08 | 3.0 | 273 | 2.0 | 150 | 0.67 |  |
+| Oculis | 2023-05-22 | 12.06 | 350 | 11.5 | 40.3 | 0.95 |  |
+| Aldeyra | 2023-06-15 | 10.46 | 612 | none |  |  | None |
+| Humacyte | 2023-09-12 | 3.7 | 383 | none |  |  | None in 30 days. 43 to 53 within two quarters |
+| Soleno | 2023-09-26 | 4.43 | 44 | 20 | 120 | 4.51 |  |
+| Reviva | 2023-10-30 | 3.75 | 88 | 5.125 | 30 | 1.37 |  |
+| KalVista | 2024-02-13 | 16.04 | 554 | 15.25 | 160.1 | 0.95 |  |
+| Lenz | 2024-04-03 | 21.01 | 536 | none |  |  | None in 30 days. 30 in the third quarter |
+| Citius | 2024-05-21 | 0.66 | 119 | none |  |  | None in 30 days. 14 in the same quarter |
+| Annexon | 2024-06-04 | 4.58 | 423 | 6.25 | 125 | 1.36 |  |
+| Savara | 2024-06-26 | 3.8 | 694 | 3.81 | 100 | 1.00 |  |
+| Humacyte | 2024-07-30 | 7.85 | 935 | none |  |  | None in 30 days. 43 to 53 within two quarters |
+| Aldeyra | 2024-08-08 | 3.26 | 194 | none |  |  | None |
+| Scholar Rock | 2024-10-07 | 7.42 | 594 | 28.25 | 300 | 3.81 |  |
+| Candel | 2024-12-11 | 4.61 | 150 | 6.0 | 80 | 1.30 |  |
+| Grace | 2025-02-10 | 3.24 | 33 | 3.395 | 15 | 1.05 |  |
+| Mineralys | 2025-03-10 | 10.52 | 524 | 13.5 | 175 | 1.28 |  |
+| Aldeyra | 2025-05-05 | 2.81 | 169 | none |  |  | None |
+| Spero | 2025-05-28 | 0.682 | 38 | none |  |  | None |
+| PolyPid | 2025-06-09 | 3.27 | 33 | none |  |  | None. Warrants brought 27 |
+| Compass | 2025-06-23 | 4.63 | 433 | none |  |  | None in 30 days |
+| Abivax | 2025-07-22 | 10.14 | 643 | 64 | 650 | 6.31 |  |
+| Celcuity | 2025-07-28 | 13.77 | 521 | 38 | 85 | 2.76 |  |
+| BioXcel | 2025-08-27 | 5.24 | 76 | none |  |  | None at a set price. 38 through a broker in the same quarter |
+| Capricor | 2025-12-03 | 6.36 | 291 | 25 | 150 | 3.93 |  |
+| Kyverna | 2025-12-15 | 8.78 | 385 | 7.5 | 100 | 0.85 |  |
+| Compass | 2026-02-17 | 5.81 | 749 | 8 | 150 | 1.38 |  |
+| Rezolute | 2026-11-13 | 3.87 | 374 | 3.87 | 100 | 1.00 |  |
+
+| | |
+|---|---|
+| Sold within 30 days | 25 of 51 |
+| Ratio, by shares sold for a dollar (this one counts) | 1.18 |
+| Ratio, plain average / middle | 1.74 / 1.28 |
+| Size against the market value before, average / middle | 48% / 30% |
+| The same for the 22 worth $100M to $400M before: sold / ratio / size | 10 / 0.95 / 44% |
+| Bought at a good price within a year | 1: Albireo |
+| Sold cheaply, or gave the drug up, within a year | 3: Brickell (seven months), Entasis (seven and a half), Eiger (six and a half) |
+
+X4 and Reviva sold shares with warrants, so their price is flattered. Rezolute's win is a preliminary result of 13 November 2026.
+
+**Dropped.** Over $1B: Madrigal, Geron, Cogent, Praxis, Phathom, Amylyx in 2026, Definium, Pharvaris, Zenas, Xenon, Disc, Viridian. Sales over $50M: UroGen. Under $30M: Vistagen in 2023 (sold at 3.2 times), Abeona (1.03 times), Tonix, Iterum. After 24 November 2026: Sol-Gel. Not a final trial: Cartesian in 2024.
+
+### Two short checks
+
+**A sale of shares before the result?** A large one is unlikely. The last main visit is on 30 December, the result comes within the quarter, cash lasts more than a year on the plan, and leaders who sell just before a result take a legal risk. Small sales through the broker go on: $22.8M in nine months of 2026, $15M, $4.7M and $3.5M by quarter, at $6.42 to $9.08. About $75M is left on that program. I count none. $4M more at today's price would change the value by about 7 cents.
+
+**News since my last version.** None on cash, the trial date, share sales or the loan. The last report is from 5 November. The trust sale (1 December) and the Form 4/A on it (15 December) were already in. On 4 December new staff got 70,500 options at $7.27.
+
+### The inputs, written before the run
+
+I had rough sums by hand while I chose these. They showed a higher value after a failure and a lower one after a win. No input was chosen for that.
+
+| Input | Before | Now | Reason |
+|---|---|---|---|
+| After a failure | Closing: $0.15 to $0.45 | 0.79 x (cash less the loan with its fees on 31 March 2027), reached by mid-August | See below |
+| Early buyer at a good price (`q_to`) | 20% | 5% | **The error in the other direction.** 20% was two of ten cell therapy companies, both in blood cancer and far larger. My new list of 51 has one. Together, without double names, 3 of 59 |
+| Quick sale near the market (`near_q`, `near_r`, `near_s`) | none | 49%, at 1.18 times the last close less 6% fees, 48% of the market value: about $92M | List B, whole list, as the rule says. The first sale only. The other $58M of the plan and the $200M before approval stay at the pooled worth less 20% and 12% |
+| Board after a quick sale | It would stop and sell | It goes on. 6% stop within a year, half a year after the win on average | 3 of 51 did. A model that stops with the new buyers' money in hand matches nobody on the list |
+| No quick sale, 51% | Pooled worth less 20%, or stop if that pays more | The same | See below |
+
+**Why not 1.17 for the failure?** My rule says that the ratio means nothing where loans take more than two thirds of cash or less than $10M is left. Cartesian owes 68% of its cash, and by mid-August it has about $6M after its bills. So it belongs to the 13 listed apart. Half of those were worth more than $20.9M and half less. To use the average of the 48 as well, I measured them on the last balance sheet before the news, when neither they nor Cartesian have paid for the end of the trial. That gives 0.79 x $25.9M = $20.5M, the same answer. I added this second way of measuring after I had written the rule. The rule taken to the letter, 1.17 times what is left after the loan, every bill and every closing cost, gives about 5 cents. The average of the 13 gives $1.03, but that rests on three of them: Clene, Galectin and Marinus. Both are tests in the workbook.
+
+**Why does the board still stop without a quick sale?** Then it has $55M of cash against $54M owed, and the lender's floor of $43M is broken by the autumn. New buyers who pay only the pooled worth would take over 90% of the company. No board on the list faced that: most of those that did not sell at once had more than a year of cash, or sold smaller lots later. So the list cannot give odds here, and I keep the rule that the board does what pays holders more. Tests: "the board goes on after a win in every future", and "it always sells near the market price".
+
+**What I looked at and left.** The quick sale uses the whole list although companies of this size did worse (0.95). The rule says the whole list. The choice helps the value a little and is a test.
+
+### The run
+
+One run after the inputs were written. The first start stopped on an error in the list of endings, before any value was shown. I repaired the list and changed no input. With the three changes switched off, the new code gives the old numbers to the cent. The workbook and the plain Python agree.
+
+| Alone, on the version before | Weighted | With the big idea | Start range | If it wins | If it fails |
+|---|---|---|---|---|---|
+| Before | 2.46 | 2.98 | 2.35 to 3.14 | 4.48 | 0.25 |
+| After a failure | 2.61 | 3.13 | 2.46 to 3.29 | 4.48 | 0.56 |
+| Quick sale, then the board goes on | 2.34 | 2.86 | 2.21 to 3.09 | 4.25 | 0.25 |
+| Early buyer 5% | 1.92 | 2.44 | 1.94 to 2.59 | 3.45 | 0.25 |
+| **All three** | **1.93** | **2.45** | **1.91 to 2.68** | **3.17** | **0.56** |
+
+Tests, weighted value without the big idea, all Avoid: failure to the letter of my rule 1.68, average of the 13 2.12, closing as before 1.78. Never a quick sale 2.07, always 1.78, at 0.95 of the price 1.88, all $150M near the market 2.10. Board stops even with new money 2.10, goes on in every future 1.23. Early buyer 20% 2.49.
