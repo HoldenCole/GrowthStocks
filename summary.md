@@ -32,19 +32,20 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 24 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.68 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -5% |
 | 25 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $40.21 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
 | 26 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
-| 27 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $64.02 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -19% |
-| 28 | [Immatics (IMTX)](companies/IMTX/writeup.docx) | $6.44 | Too dear | $2.66 to $3.54 | $2.07 to $2.66 |  | -5% |
-| 29 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
-| 30 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
-| 31 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
-| 32 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
-| 33 | [Cartesian Therapeutics (RNAC)](companies/RNAC/writeup.docx) | $5.62 | Too dear | $2.35 to $3.14 | $1.81 to $2.35 |  | -5% |
-| 34 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
-| 35 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
-| 36 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
-| 37 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
-| 38 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
-| 39 | [Clarity Pharmaceuticals (CU6)](companies/CU6/writeup.docx) | A$2.10 | Too dear | A$0.62 to A$0.83 | A$0.49 to A$0.62 |  | -13% |
+| 27 | [Amprius Technologies (AMPX)](companies/AMPX/writeup.docx) | $8.23 | Too dear | $1.31 to $1.79 | $0.98 to $1.31 |  | -17% |
+| 28 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $64.02 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -19% |
+| 29 | [Immatics (IMTX)](companies/IMTX/writeup.docx) | $6.44 | Too dear | $2.66 to $3.54 | $2.07 to $2.66 |  | -5% |
+| 30 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
+| 31 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
+| 32 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
+| 33 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
+| 34 | [Cartesian Therapeutics (RNAC)](companies/RNAC/writeup.docx) | $5.62 | Too dear | $2.35 to $3.14 | $1.81 to $2.35 |  | -5% |
+| 35 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
+| 36 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
+| 37 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
+| 38 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
+| 39 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
+| 40 | [Clarity Pharmaceuticals (CU6)](companies/CU6/writeup.docx) | A$2.10 | Too dear | A$0.62 to A$0.83 | A$0.49 to A$0.62 |  | -13% |
 
 The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
 
@@ -80,6 +81,7 @@ The return is what today's price earns if my average five-year price forecast is
 | Standard Nuclear | 2 | 4 | 4 | 1 |
 | CRISPR Therapeutics AG | 2 | 3 | 4 | 1 |
 | Silex Systems | 2 | 4 | 2 | 1 |
+| Amprius Technologies | 3 | 4 | 3 | 1 |
 | Quantinuum | 2 | 4 | 4 | 1 |
 | Immatics | 2 | 3 | 3 | 1 |
 | AST SpaceMobile | 2 | 5 | 2 | 1 |
@@ -107,12 +109,12 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | Gene editing safety and the FDA | **NTLA**, **BEAM**, **CRSP**, **DTIL** | All four edit genes in the liver. One serious liver event or one tougher FDA rule hits all of them on the same day. Weekly moves were about 0.7 linked. |
 | Insurers and Medicare push back on price | **CAI**, **NTLA**, **ONWD**, **MOBI**, **FDMT**, KURN, BEAM, CRSP, CU6, TMDX, RNAC | Caris depends on one very high test price. Intellia's signal turns on a net price near $2M per patient. Medicare has proposed about $543 for a rival of ONWARD's device, which lists at $29,000. Mobia's Medicare rate is temporary, and three large insurers refuse its implant. |
 | New shares sold at low prices | **ASTS**, **VOYG**, **NTLA**, **BEAM**, **SLX**, **ONWD**, **DTIL**, **IMTX**, **475040**, **304360**, **AIRO**, **CU6**, **FDMT**, **ALLO**, **RNAC**, 504A, OCS, MOBI, FLY, LUNR, CRSP, QNT, INFQ, FRVO, EOS | They need outside money before they earn it. In my base cases the share count grows by half or more by 2031 at the first four, and by three quarters in ten years at Silex. ONWARD needs about 40% more shares by the end of 2027. A weak market makes the same cash cost more shares. |
-| Investors stop paying for the future | **INFQ**, **LUNR**, **ASTS**, **LPTH**, **FLY**, **LASR**, **VOYG**, **FRVO**, **QNT**, TWST, PL, NTLA, MP, BEAM, CRSP, CAI, STDN | Measured, not judged. Bold: the stock moved more than 2.5 times as much as US small caps. Plain: more than 1.5 times. In a sell-off these fall together, whatever the story. The Australian pair cannot be measured this way. |
+| Investors stop paying for the future | **AMPX**, **INFQ**, **LUNR**, **ASTS**, **LPTH**, **FLY**, **LASR**, **VOYG**, **FRVO**, **QNT**, TWST, PL, NTLA, MP, BEAM, CRSP, CAI, STDN | Measured, not judged. Bold: the stock moved more than 2.5 times as much as US small caps. Plain: more than 1.5 times. In a sell-off these fall together, whatever the story. The Australian pair cannot be measured this way. |
 | Small reactors arrive late | **STDN**, **SLX** | Standard Nuclear sells fuel to reactors that are not running yet. Silex needs buyers for enriched uranium in the 2030s. |
 | Quantum stays a laboratory product | **QNT**, **INFQ** | Both need error-corrected machines by about 2030. Only a few winners are likely, so owning both is a bet on the field, not two chances to win. Weekly moves were about 0.7 linked. |
 | Laser and anti-drone weapons stay prototypes | **LASR**, **EOS**, LPTH | Governments keep testing and do not order in volume. LightPath makes the camera lenses for part of the same demand. |
-| Aid for Ukraine ends | **PRIUA**, **AIRO**, PL | 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. Most of AIRO's drones are bought by European states and given to Ukraine. |
-| China sets the price or closes the tap | **MP**, LASR, LPTH, NB | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. NioCorp counts on high prices for two magnet metals that China controls. |
+| Aid for Ukraine ends | **PRIUA**, **AIRO**, **AMPX**, PL | Customers based in Ukraine were 45% of Amprius sales in 2025. 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. Most of AIRO's drones are bought by European states and given to Ukraine. |
+| China sets the price or closes the tap | **MP**, AMPX, LASR, LPTH, NB | Amprius buys most of its silicon and part of its cells from China. China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. NioCorp counts on high prices for two magnet metals that China controls. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
 | One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, **AMBQ**, **464A**, **AIRO**, **XVIVO**, KURN, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. Two buyers made 79% of AIRO's sales in 2025. XVIVO's largest customer, 16% of sales, now has its own lung machine. |
 | Fewer donated organs | **TMDX**, **XVIVO** | Both sell machines and fluids for donor organs, so both shrink if donations keep falling. US donors fell 2.5% in 2025. They also fight for the same hearts and lungs: my two good cases cannot both come true. |
