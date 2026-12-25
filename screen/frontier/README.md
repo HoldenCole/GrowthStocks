@@ -128,7 +128,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.19 to $1.59 |
 | BioAge | Done, then left off the list: one inflammation pill and cash, not a frontier company yet. By price it would be Watch at $5.21, by a small margin. Start buying at $3.27 to $4.36 |
 | PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Done, then left off the list: a one-operation device, not a frontier company. Avoid at $31.00 after a review. Start buying at $14.80 to $19.70 |
-| Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Being researched |
+| Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Research done, model being built |
 
 ## Sixth search: larger companies that fell, and fields nobody had searched
 
@@ -137,6 +137,28 @@ After these two searches I also took three near misses from earlier pages for fu
 | Company | The product | Price | Return a year on my middle guess | State |
 |---|---|---|---|---|
 | [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Done, then left off the list: a maturing device maker, and even my bull case grows just under 15% a year. Watch at $143.90 after a review; do not buy before the February guide. Start buying at $105 to $139 |
-| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Modelled, being reviewed |
+| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Reviewed (the reviewer says Watch), being revised |
 | [IBA](../ideas/IBAB.md) (IBAB, Brussels) | Proton machines against cancer | €15.02 | 12.6% | Maybe: sales grow only about 6% a year, and the sum trusts a margin goal it has not reached |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | 8.8% | Best near miss, no page |
+
+## Seventh search: companies new to the market since 2024
+
+25 December 2026. The search started from about 2,000 new listings, spin-offs and shell mergers in the US, Europe, Australia, Japan and South Korea. It read 517 as one line each and pulled figures for 165. **One good company is fairly priced, but it is unlikely to become far bigger. No young "sci-fi" name is both good and fairly priced.** Full table on the [page](recent_listings.md).
+
+| Company | The product | Price | Return a year on my middle guess | State |
+|---|---|---|---|---|
+| [Tekscend](../ideas/429A.md) (429A, Tokyo) | Pattern plates used to print chips | ¥2,711 | 18%, or 15% if factories take most of the profit | Passed over: I expect only 7% growth a year, so it cannot pass the list's 15% growth test. It may still be a decent stock |
+| [Omada Health](../ideas/OMDA.md) (OMDA, Nasdaq) | App and coaches for obesity and diabetes | $11.25 | 12% to 15% | Waiting for its first 2027 forecast, likely in late February or March. A health coaching service is a weak fit for this list, and two Cigna units are 63% of sales |
+| Kitazato (368A, Tokyo) | Tools that freeze human eggs | ¥1,365 | 19% | Best near miss, no page: sales grew only 9% |
+| CMTX (388210, KOSDAQ) | Silicon parts used up in chip machines | ₩38,650 | 16% | Near miss, no page: not frontier, and one customer is 75% of sales |
+| Freenome (FRNM, Nasdaq) | Blood tests that find cancer | $10.33 | Not summed: real sales are tiny | Watch: data on its test for many cancers due mid-2027 |
+
+**One lesson.** A big fall since the first day is not a sign of value. Artiva, BridgeBio Oncology and Eikon sell below their cash, and Artiva is closing its only drug program.
+
+The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), light-based motion sensors for drones and missiles; Hyliion (HYLN, NYSE American), printed generators that make power from heat; and IperionX (IPX, Nasdaq and Sydney), a cheaper way to make titanium parts.
+
+| Company | State |
+|---|---|
+| Fiberpro | Being researched |
+| Hyliion | Being researched |
+| IperionX | Being researched |

@@ -70,6 +70,10 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  # sixth search: larger companies that fell
  'PODD':('Insulet', 1145197, 's/PODD', 'USD', 'XBI'),
  'NVCR':('Novocure', 1645113, 's/NVCR', 'USD', 'XBI'),
+ # best left on earlier pages
+ 'HYLN':('Hyliion', 1759631, 's/HYLN', 'USD', 'SPY'),
+ 'IPX': ('IperionX', 1898601, 's/IPX', 'USD', 'XME'),
+ '368770':('Fiberpro', None, 'a/KOSDAQ-368770', 'KRW', 'ITA'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
