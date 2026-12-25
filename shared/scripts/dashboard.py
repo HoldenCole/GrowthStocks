@@ -111,7 +111,7 @@ def broken(d,theme,was_off):
     if d['about']['country'] not in RULES['countries']['allowed']: o.append(f"Based in {d['about']['country']}, outside the countries you chose")
     nf=RULES['not_frontier'].get(d['t'])
     if nf: o.append(nf)
-    elif not d['fr'] and not d['inBull']: o.append('No big idea: it is a mature company')
+    elif not d['fr'] and not d['inBull']: o.append('I found no sourced case for something much bigger than my bull case')
     if cap>lim: o.append(f'Too large at ${cap/1000:.0f}B, over the ${lim/1000:.0f}B limit')
     if d['growth']['Bull'] is not None and d['growth']['Bull']<L['min_bull_growth']: o.append(f"Too slow: {d['growth']['Bull']:.0%} a year even in my bull case, under the {L['min_bull_growth']:.0%} floor")
     if (dt.date.today()-dt.date.fromisoformat(d['pxDate'])).days>L['max_price_age_days']: o.append(f"No price since {d['pxDate']}: it may be delisted or bought")
