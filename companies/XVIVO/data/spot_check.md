@@ -107,3 +107,35 @@ A second fresh reader raised 14 points (`data/skeptic_raw_2.md`). I wrote these 
 - **The odds row holds two effects.** The dropouts alone would add about 3. The cuts moved down with my lower sales, and that adds about 7, because more companies then count as bull. The rule asks for that, but it means lower sales in my cases partly pay for themselves.
 - **The word does not depend on the correction to rule 1.** At 1.3% the top is 188.7, still Watch. It takes 1.8%.
 - Every old input put back into the new workbook gives the old 156.1 again.
+
+# Third revision, 25 December 2026: one donor path with the TransMedics file
+
+The TransMedics file (`companies/TMDX`) starts US organs from donors. Mine grew 2% a year from too high a start. This is not a review of XVIVO's own products. I settled every row below before the run.
+
+**Source checks.** The US network (UNOS) release says 16,550 deceased donors in 2025, down 2.5%; 12,344 livers, 709 of them from living donors. I opened it. "Down 6% in the third quarter" is from two company calls, read in transcripts.
+
+| # | Input | Old, base 2027 / 2031 / 2036 | New | Evidence and reason |
+|---|---|---|---|---|
+| 1 | US deceased donors | No path | **15,750 / 16,227 / 17,055.** Bear 15,500 falling to 14,850. Bull 16,050 rising 2% a year to 19,181 | Taken from the TransMedics file, case by case. Its source is better: a national count, then the 2026 fall |
+| 2 | US hearts | 4,720 / 5,109 / 5,641 | **4,520 / 4,722 / 5,048.** Bear 4,418 / 4,232 / 4,232. Bull 4,622 / 5,212 / 5,946 | Donors times hearts per donor (0.287 to 0.296 in base). 4,646 hearts in 2025 is 0.281. That count is from a company call; mine was a search summary |
+| 3 | US livers | 12,900 / 14,239 / 16,110 in all cases | **12,680 / 13,560 / 14,690.** Bear 12,260 / 11,880 / 11,990. Bull 13,040 / 14,950 / 17,240 | Donors times livers per donor, plus 709 from living donors, held flat. My share is a share of all livers, so living donors belong in the count. The bull goes up: the same donors rule cuts both ways |
+| 4 | World lungs | 8,940 / 10,460 / 12,720 | **8,474 / 9,511 / 11,183.** Bear 8,312 / 8,601 / 9,179. Bull 8,616 / 10,296 / 12,913 | My path did lean on the US: 41% of the world's lungs in 2024 (3,404 of 8,236). That part now follows donors (0.205 to 0.218 lungs each in base). The other 59% keeps my old path |
+| 5 | Lung testing outside the largest customer, share | 7.0 / 8.5 / 10.2% | **7.4 / 9.0 / 10.8%.** Bear and bull move by 5.3% and 5.0% too | 2027 is set by rule from real sales in four quarters (219M, second revision), and those quarters already had fewer donors. So the 2027 sales stay and the share is restated on fewer lungs. After 2027 the share grows as before and the lungs grow slower. This counts the donor change once |
+| 6 | Sales per cold lung, from 2027 | SEK 29,700 in 2027 | **30,830.** Bear and bull up 3.7% too | This figure is defined as 2026 sales over 2026 lungs. The sales are known. The lungs were about 8,285, not 8,596. Growth from there is unchanged. This also counts the change once |
+| 7 | Case odds | 40.1 / 35.9 / 24.0% | **39.0 / 36.3 / 24.7%** | Standing rule: the cuts lie halfway between my cases and are recounted when they move by half a point. They move from 6.1% and 19.4% to 5.5% and 18.9%. 104, 97 and 66 of 267 companies. This helps the value, and only because my own sales are lower. The review shows the value without it |
+| 8 | Selling cost, bear development | | Selling cost moves by 17 kronor for each 100 of changed sales. Bear development keeps base's share of sales from 2029 | Standing rules |
+| 9 | TransMedics' heart price in the table | US$65,000, newspaper | US$69,200 for the set, about 120,000 with flights and surgeons | Its filed product sales over its cases. My own US$40,000 stays: it is XVIVO's price, not TransMedics' |
+| 10 | US livers on a machine, 2023 | 15.5%, all machines | 17% on TransMedics alone | The company's figure. A study that finds 15.5% for all machines must miss some. Text only |
+
+**Kept.** US share of hearts and livers in each case: the shares do not depend on how many there are. The fourth quarter of 2026: my lungs and hearts were already within 3% of the donor count. Hearts and livers abroad: other donors. World kidneys: not in the table, and US deceased donors gave 19% of them (21,052 of 110,467); I leave the path and say so.
+
+**Both good cases cannot come true.** In 2036 TransMedics' bull has 56% of US hearts if its trial wins, mine has 27%, and Paragonix has 27% today. That is 110%.
+
+**Follows by rule:** share price path, exit multiples, long-run margin, as before.
+
+## What happened when it ran, third revision
+
+- **First run of all rows: weighted value 152.6, start buying 134.7 to 179.7, Watch.**
+- **Follow-by-rule items brought up to date: 149.5, and 132.3 to 176.3, Watch.** Exit multiples: base 11.8 to 11.5 in 2031 and 11.3 to 11.0 in 2036, bull 17.1 to 17.0 and 14.5 to 14.4. Long-run margin: 7.5 / 20.1 / 30% to 5.5 / 18.8 / 30%. Share price path redrawn.
+- **No input was changed after that.** One edit to the stricter test: US livers now differ by case, so they joined the liver group. The test refuses to run without it.
+- Every old input put back gives the old 154.2 again.

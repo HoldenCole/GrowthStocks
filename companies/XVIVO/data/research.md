@@ -557,6 +557,8 @@ Company dates: [Q3 report][q3]. Others: sections B and I.
 - **Heart box sales** were "limited" in both the first and second quarter, and customers hold "a few kits as safety stock". [G] [Q2 call][c2]
 - **Lung testing by quarter,** my split of Thoracic sales: 72.6, 86.3, 80.8, 86.0 from Q4 2025 to Q3 2026. Without the lease entry and stock build the last is 67.5. [I] Organic tab
 - **How companies like this grew.** 289 US companies, 267 with a later report, 70 of those dropped out within five years. For ten years: 258 companies, 7 grew sales 25.5% a year, 1 grew sales per share 24.6% a year. [R] SEC frames and company data. Names: `processed/base_rate_companies.csv` and `processed/base_rate_ten_years.csv`
+- **US donors, one path with the TransMedics file.** 16,550 deceased donors in 2025, down 2.5%. 12,344 livers, 709 from living donors. 21,052 kidneys from deceased donors. [R] [UNOS][unos] 4,646 US hearts in 2025. [G] [TransMedics Q1 2026 call](https://stockanalysis.com/stocks/tmdx/transcripts/566833-q1-2026/) Paths and organs per donor: `companies/TMDX/model.py`, and the Donors tab here.
+- **TransMedics in US livers and hearts.** 17% of US livers in 2023 by its own count, against a study that finds 15.5% for all machines. US$69,200 of product sales a case. [G], [I] `companies/TMDX/data/research.md`
 
 [oxacc]: https://find-and-update.company-information.service.gov.uk/company/06557113/filing-history
 [anz]: https://anzdata.syd1.digitaloceanspaces.com/assets/common/ANZOD_AR-2025-Section-7_F.pdf

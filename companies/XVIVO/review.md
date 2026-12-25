@@ -1,6 +1,43 @@
 # Skeptic reviews of XVIVO and what changed
 
-**Where it stands after two reviews: Watch.** The price of 191.20 is 5% above the top of my start-buying range. The second review is first. The first review follows below, as it was written then.
+**Where it stands: Watch.** The price of 191.20 is 8% above the top of my start-buying range. The newest change is first. Older sections stand as they were written then.
+
+# One donor path with the TransMedics file, 25 December 2026
+
+The review of `companies/TMDX` lists where the two files disagree. TransMedics' file starts US organs from donors, who are falling. Mine grew 2% a year from too high a start. **The change takes 4.7 off my weighted value and 5.4 off the top of the range. The signal stays Watch.**
+
+| SEK per share, price 191.20 | Before | After |
+|---|---|---|
+| Bear / base / bull value | 32 / 140 / 380 | 29 / 129 / 369 |
+| Case odds | 40.1 / 35.9 / 24.0% | 39.0 / 36.3 / 24.7% |
+| Weighted value / with the idea | 154 / 155 | 149 / 150 |
+| Start buying / buy more | 136 to 182 / 106 to 136 | 132 to 176 / 103 to 132 |
+| Stricter test: weighted value | 142 | 136 |
+| Stricter test: start buying / buy more | 119 to 159 / 98 to 119 | 115 to 154 / 94 to 115 |
+| US heart approved / refused (stricter test) | 150 / 104 | 144 / 100 |
+
+| Top of the start range | With my odds of the idea | Without it |
+|---|---|---|
+| Three whole cases (published) | 176: Watch | 176: Watch |
+| Stricter test | 154: Watch, 0.5% short of Avoid | 153: Watch, on the line with Avoid |
+
+| Row in their table | Better source | What I did | Effect on value |
+|---|---|---|---|
+| US donors | Theirs: a national count, then the 2026 fall | Taken, case by case. New Donors tab, with a check | In the rows below |
+| US hearts, 2025 and later | Theirs | 4,520 / 4,722 / 5,048 in 2027 / 2031 / 2036, not 4,720 / 5,109 / 5,641 | -1.9 |
+| US livers | Theirs, plus 709 living donors | 14,690 in 2036, not 16,110. Now differs by case, and bull goes up | +0.1 |
+| US lungs | Mine for the 2026 fall, theirs for the link | 41% of the world path is US and now follows donors: 11.2 thousand in 2036, not 12.7. The rest is unchanged | -5.1 |
+| US livers on a machine, 2023 | Theirs | Text only | None |
+| US heart price | Theirs for their own machine | US$69,200, or about 120,000 with service. My US$40,000 stays: it is XVIVO's price | None |
+| Share of US hearts, both bulls | Neither | The memo says that both cannot come true: 56% + 27% + 27% is 110% | None |
+
+**How it counts once.** My lung sales in 2026 and 2027 come from real quarters, which already had fewer donors. So I kept those sales and restated share and sales per lung on fewer lungs. Growth after that is slower. Taken off those years too, the value would be 145 and the top 171.
+
+**The rest of the change.** Case odds gave 2.8 back: the cuts follow my own sales, which are lower. At the old odds the value is 147 and the top 173. Exit multiples and long-run margin, by rule, took 2.0. Selling and development costs, by rule, gave 1.5.
+
+**Left alone.** World kidneys: not in their table, and US deceased donors give 19% of them. Hearts and livers abroad have other donors. The stricter test still draws lungs, hearts and livers apart, though US donors now link them; tied in pairs, its top is 160 to 164, still Watch.
+
+**Run.** Inputs were written in `data/spot_check.md` first. The first run gave 152.6 and a top of 180. Items that follow by rule made it 149.5 and 176. No input changed after.
 
 # Second review, 25 December 2026
 
