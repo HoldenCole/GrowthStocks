@@ -128,7 +128,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.19 to $1.59 |
 | BioAge | Done, then left off the list: one inflammation pill and cash, not a frontier company yet. By price it would be Watch at $5.21, by a small margin. Start buying at $3.27 to $4.36 |
 | PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Done, then left off the list: a one-operation device, not a frontier company. Avoid at $31.00 after a review. Start buying at $14.80 to $19.70 |
-| Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Research done, model being built |
+| Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Reviewed (Avoid), range being checked once more |
 
 ## Sixth search: larger companies that fell, and fields nobody had searched
 
@@ -159,6 +159,6 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Company | State |
 |---|---|
-| Fiberpro | Being researched |
-| Hyliion | Being researched |
-| IperionX | Being researched |
+| Fiberpro | Research done, model being built |
+| Hyliion | Done: Avoid at $2.06 after a review, start buying at $0.32 to $0.42. No commercial sale yet |
+| IperionX | Reviewed (Avoid), being revised |

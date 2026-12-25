@@ -11,7 +11,7 @@ Words used: **KARNO** = the product, a generator that burns fuel outside sealed 
 ## Where it is run from, and China
 
 - **Run from Cedar Park, near Austin, Texas.** Research is near Cincinnati, Ohio. It is a Delaware company with about 113 staff at the end of 2025, all in the US. [R] [10-K][k25]
-- **The China tie is magnets.** The 10-K says the strong rare-earth magnets came from China and that imports are "currently restricted". [R] [10-K][k25] In November 2025 management had stock for the "next couple of quarters". [G] [Q3 25 call][c325] In May 2026 it reported "progress with alternate sourcing". [G] [Q1 26 call][c1] No new supplier is named, and no share of supply is given.
+- **The China tie is magnets.** The 10-K says the strong rare-earth magnets came from China and "we are currently experiencing limitations on the importation" of them. [R] [10-K][k25] In November 2025 management had stock for the "next couple of quarters". [G] [Q3 25 call][c325] In May 2026 it reported "progress with alternate sourcing". [G] [Q1 26 call][c1] No new supplier is named, and no share of supply is given.
 - **A law tightens in a week.** From 1 January 2027, the rule on magnets in US defence goods covers the whole chain from the mine, not just melting onward. [R] [Defence rule][dfars] All of Hyliion's sales are to the Navy. Whether these contracts are caught, or have a waiver, is not disclosed. The Navy contract pays partly to cut magnet supply risk. [R] [8-K][navy]
 - **Other Chinese parts.** The tariff risk text names research and production parts from China. Some battery cells also come from abroad. [R] [10-K][k25] The minerals report lists 337 smelters, some with Chinese names; it gives no count by country. [R] [Report][sd]
 - **Partners and holders.** The printers are German-made, by GE's Colibrium. [R] [10-K][k25] I found no Chinese holder, director or partner. The founder and BlackRock are the largest holders. [R] [Proxy][proxy], [BlackRock][blk]
@@ -25,7 +25,7 @@ Words used: **KARNO** = the product, a generator that burns fuel outside sealed 
 5. **Nobody has published a measured efficiency.** The company says "up to 50%". Its own 10-K expects about **45%** at first. [G] [10-K][k25] No test figure, no running hours and no outside test were found in 20 transcripts and all releases.
 6. **That is no better than a big gas engine.** Caterpillar lists up to 46.0% at 2.5 MW. [R] [Caterpillar][g35] Mainspring lists 46%. [R] [Mainspring][ms] The edge has to come from emissions, size, noise, fuel choice and upkeep, which are not yet proven in the field. [I]
 7. **It costs more.** About $2,500 per kW for the unit. [G] [January talk][need] A gas-engine site costs $1,400 to $1,500 per kW with all site works. [S] [ProPetro][pump]
-8. **A direct rival is years ahead.** In October AEP agreed to buy up to 1,600 MW from Mainspring, 190 MW of it firm. [S] [Utility Dive][ud] The firm part alone is larger than every Hyliion letter added up. [I]
+8. **A direct rival is years ahead.** In October AEP agreed to buy up to 1,600 MW from Mainspring, 190 MW of it as a first purchase. [S] [Utility Dive][ud] The first part alone is larger than every Hyliion letter added up. [I]
 9. **Output is tiny.** Today's printers can make 5 to 10 MW a year, or 15 MW with planned speed gains. [G] [Q3 call][c3] At 15 MW the letters would take 10 years. [I]
 10. **It has time but not enough for scale.** Cash and investments are $121.4M, one third of the market value. LTM burn was $46M: about 2.6 years. [R]/[I] [Q3 release][r3] Filling the Austin site for 250 MW a year would cost about $375M. [I] on [Q2 release][r2]
 
@@ -101,7 +101,7 @@ One segment. [R] [10-Q][q3], [accounts][xb]
 | Several units as one plant | Done in Q2 2026 | 800 kW set for a Navy ship, early 2027 | The company. [R] [Q2][r2], [Q3][r3] |
 | Safety listing | One-off tests on motor, battery and module passed; each unit still needs a final run | Listing at site level in 2027 | UL. [G] [Q2][c2], [Q3 calls][c3] |
 
-- **How power is counted.** Hyliion quotes power and efficiency at the DC bus, "as with fuel cells". [G] [Q3 call][c3] Rivals quote net grid power. Pumps, fans and conversion must still come off. [I]
+- **How power is counted.** Hyliion quotes power and efficiency at the DC bus, as fuel-cell makers do. [G] [Q3 call][c3] Rivals quote net grid power. Pumps, fans and conversion must still come off. [I]
 - **First listing is for 150 kW,** not 200. [R] [10-K][k25]
 - **Regulators help.** In September 2025 the EPA ruled that KARNO is an external combustion engine, so the federal engine rules do not apply. [R] [EPA letter][epa] Local air permits still do. [I] Buyers can claim a 30% tax credit on projects starting in 2026 or later. [G] [Release][itc]
 - **Faults so far.** 2025: powder stuck in the regenerator, weak output, and a motor supplier that failed, so motors were brought in-house. Second half of 2026: the regenerator cracked from repeated heating. The company went back to an older part and is printing a new design. [R]/[G] [Q3 26][r3], [Q3 25 call][c325]
@@ -269,7 +269,7 @@ These need the $1.5M per MW goal to hold. The company says it applies "once full
 **Holders.** All directors and officers 21.4%. BlackRock 5.7% (June 2026). [R] [Proxy][proxy], [BlackRock][blk] Colle Capital 5.4%, from a 2022 filing. State Street cut its stake by 49% in Q3, to 2.9M shares. [S] [Press][ssga] **Short interest** 15.8M shares, 12.6% of the free float, 7.5 days to cover. [S] [Statistics][st]
 
 **Legal, in the company's words.** [R] [10-Q][q3]
-- Two class actions were filed on 28 August 2026 in west Texas, over statements on the VFG letter between 12 May and 23 June 2026. One was withdrawn on 11 September. The company "believes the claims lack merit".
+- Two class actions were filed on 28 August 2026 in west Texas, over statements on the VFG letter between 12 May and 23 June 2026. One was withdrawn on 11 September. The company "believes the claims are without merit".
 - A holder's suit on the company's behalf followed on 7 October. There is also a demand to inspect records.
 - Motions to lead the class action were filed by 27 October and are undecided.
 
