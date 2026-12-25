@@ -1,0 +1,628 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,143.90,USD,2026-12-24,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_prev,Share price close,141.85,USD,2026-12-23,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_max_close,Highest close on record,352.82,USD,2025-09-09,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_max_intraday,Highest intraday price,354.88,USD,2025-11-20,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_drop_from_max,Change from highest close to 24 Dec 2026,-59.2,%,2025-09-09 to 2026-12-24,inference,https://stockanalysis.com/stocks/podd/history/,143.90/352.82-1
+px_52w_high,"52-week high, intraday",299.80,USD,to 2026-12-24,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_52w_low,"52-week low, intraday",126.40,USD,to 2026-12-24,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+px_low_close,Lowest close in 52 weeks,130.47,USD,2026-09-30,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+mktcap,Market value,9982,USD M,2026-12-24,inference,https://stockanalysis.com/stocks/podd/history/,143.90 x 69.371M shares
+ev_sa,Enterprise value,10440,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary; counts leases as debt
+pe_fwd,Forward price to earnings,19.17,x,2026-12-24,consensus,https://stockanalysis.com/stocks/podd/statistics/,secondary
+pe_ttm,"Price to earnings, last 12 months",23.48,x,2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+ev_sales,"EV to sales, last 12 months",3.27,x,2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+ev_ebitda,"EV to EBITDA, last 12 months",15.05,x,2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+fcf_ttm,"Free cash flow, last 12 months",260,USD M,to 2026-09-30,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+short_shares,Shares sold short,6930000,shares,latest shown 2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary; settlement date not shown
+short_pct,"Short interest, share of all shares",9.99,%,latest shown 2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+beta,Beta,1.06,x,2026-12-24,reported,https://stockanalysis.com/stocks/podd/statistics/,secondary
+move_0805,Share price change on Q2 2026 results day,-20.1,%,2026-08-05,reported,https://stockanalysis.com/stocks/podd/history/,166.82 to 133.26; US guide cut
+move_0429,Share price change on FDA recall page day,-12.5,%,2026-04-29,reported,https://stockanalysis.com/stocks/podd/history/,182.87 to 160.02; FDA page wrongly said 476 serious injuries
+move_0506,Share price change on Q1 2026 results day,-9.7,%,2026-05-06,reported,https://stockanalysis.com/stocks/podd/history/,167.53 to 151.28
+move_1120,Share price change on Investor Day,-9.7,%,2025-11-20,reported,https://stockanalysis.com/stocks/podd/history/,346.36 to 312.89
+move_0313,Share price change after first pod correction,-6.9,%,2026-03-13,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+move_0527,Share price change after second pod correction,-5.1,%,2026-05-27,reported,https://stockanalysis.com/stocks/podd/history/,secondary
+move_1104,Share price change on Q3 2026 results day,6.6,%,2026-11-04,reported,https://stockanalysis.com/stocks/podd/history/,then -5.4 and -6.2 on the next two days
+rev_us_q4_22,US Omnipod revenue,276.2,USD M,Q4 2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_intl_q4_22,International Omnipod revenue,90.2,USD M,Q4 2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_dd_q4_22,Drug Delivery revenue,3.3,USD M,Q4 2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_tot_q4_22,Total revenue,369.7,USD M,Q4 2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_us_q1_23,US Omnipod revenue,259.0,USD M,Q1 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+rev_intl_q1_23,International Omnipod revenue,98.6,USD M,Q1 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+rev_dd_q1_23,Drug Delivery revenue,0.5,USD M,Q1 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+rev_tot_q1_23,Total revenue,358.1,USD M,Q1 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+rev_us_q2_23,US Omnipod revenue,276.8,USD M,Q2 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+rev_intl_q2_23,International Omnipod revenue,103.7,USD M,Q2 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+rev_dd_q2_23,Drug Delivery revenue,16.0,USD M,Q2 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+rev_tot_q2_23,Total revenue,396.5,USD M,Q2 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+rev_us_q3_23,US Omnipod revenue,320.6,USD M,Q3 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+rev_intl_q3_23,International Omnipod revenue,101.4,USD M,Q3 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+rev_dd_q3_23,Drug Delivery revenue,10.7,USD M,Q3 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+rev_tot_q3_23,Total revenue,432.7,USD M,Q3 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+rev_us_q4_23,US Omnipod revenue,394.6,USD M,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+g_us_q4_23,US Omnipod revenue growth on year before,42.9,%,Q4 2023,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q4_23,International Omnipod revenue,106.4,USD M,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+g_intl_q4_23,International Omnipod revenue growth on year before,18.0,%,Q4 2023,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q4_23,Drug Delivery revenue,8.8,USD M,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_tot_q4_23,Total revenue,509.8,USD M,Q4 2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+g_tot_q4_23,Total revenue growth on year before,37.9,%,Q4 2023,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q1_24,US Omnipod revenue,317.7,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+g_us_q1_24,US Omnipod revenue growth on year before,22.7,%,Q1 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q1_24,International Omnipod revenue,115.3,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+g_intl_q1_24,International Omnipod revenue growth on year before,16.9,%,Q1 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q1_24,Drug Delivery revenue,8.7,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+rev_tot_q1_24,Total revenue,441.7,USD M,Q1 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,
+g_tot_q1_24,Total revenue growth on year before,23.3,%,Q1 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000021/podd2024-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q2_24,US Omnipod revenue,352.3,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+g_us_q2_24,US Omnipod revenue growth on year before,27.3,%,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q2_24,International Omnipod revenue,128.2,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+g_intl_q2_24,International Omnipod revenue growth on year before,23.6,%,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q2_24,Drug Delivery revenue,8.1,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+rev_tot_q2_24,Total revenue,488.5,USD M,Q2 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,
+g_tot_q2_24,Total revenue growth on year before,23.2,%,Q2 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000037/podd2024-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q3_24,US Omnipod revenue,395.6,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+g_us_q3_24,US Omnipod revenue growth on year before,23.4,%,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q3_24,International Omnipod revenue,137.9,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+g_intl_q3_24,International Omnipod revenue growth on year before,36.0,%,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q3_24,Drug Delivery revenue,10.3,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+rev_tot_q3_24,Total revenue,543.9,USD M,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,
+g_tot_q3_24,Total revenue growth on year before,25.7,%,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000043/podd2024-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q4_24,US Omnipod revenue,443.6,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_us_q4_24,US Omnipod revenue growth on year before,12.4,%,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q4_24,International Omnipod revenue,142.1,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_intl_q4_24,International Omnipod revenue growth on year before,33.6,%,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q4_24,Drug Delivery revenue,11.8,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_tot_q4_24,Total revenue,597.5,USD M,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_tot_q4_24,Total revenue growth on year before,17.2,%,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q1_25,US Omnipod revenue,401.7,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,
+g_us_q1_25,US Omnipod revenue growth on year before,26.4,%,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q1_25,International Omnipod revenue,152.3,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,
+g_intl_q1_25,International Omnipod revenue growth on year before,32.1,%,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q1_25,Drug Delivery revenue,14.9,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,
+rev_tot_q1_25,Total revenue,569.0,USD M,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,
+g_tot_q1_25,Total revenue growth on year before,28.8,%,Q1 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000021/podd2025-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q2_25,US Omnipod revenue,453.2,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,
+g_us_q2_25,US Omnipod revenue growth on year before,28.6,%,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q2_25,International Omnipod revenue,185.8,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,
+g_intl_q2_25,International Omnipod revenue growth on year before,44.9,%,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q2_25,Drug Delivery revenue,10.2,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,
+rev_tot_q2_25,Total revenue,649.1,USD M,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,
+g_tot_q2_25,Total revenue growth on year before,32.9,%,Q2 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q3_25,US Omnipod revenue,497.1,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,
+g_us_q3_25,US Omnipod revenue growth on year before,25.7,%,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q3_25,International Omnipod revenue,202.1,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,
+g_intl_q3_25,International Omnipod revenue growth on year before,46.6,%,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q3_25,Drug Delivery revenue,7.1,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,
+rev_tot_q3_25,Total revenue,706.3,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,
+g_tot_q3_25,Total revenue growth on year before,29.9,%,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519725000067/podd2025-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q4_25,US Omnipod revenue,567.8,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_us_q4_25,US Omnipod revenue growth on year before,28.0,%,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q4_25,International Omnipod revenue,214.0,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_intl_q4_25,International Omnipod revenue growth on year before,50.6,%,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q4_25,Drug Delivery revenue,2.0,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_tot_q4_25,Total revenue,783.8,USD M,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+g_tot_q4_25,Total revenue growth on year before,31.2,%,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q1_26,US Omnipod revenue,515.6,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+g_us_q1_26,US Omnipod revenue growth on year before,28.4,%,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q1_26,International Omnipod revenue,242.9,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+g_intl_q1_26,International Omnipod revenue growth on year before,59.5,%,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q1_26,Drug Delivery revenue,3.3,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+rev_tot_q1_26,Total revenue,761.7,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+g_tot_q1_26,Total revenue growth on year before,33.9,%,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q2_26,US Omnipod revenue,544.1,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+g_us_q2_26,US Omnipod revenue growth on year before,20.1,%,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q2_26,International Omnipod revenue,251.8,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+g_intl_q2_26,International Omnipod revenue growth on year before,35.5,%,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q2_26,Drug Delivery revenue,5.8,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+rev_tot_q2_26,Total revenue,801.7,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+g_tot_q2_26,Total revenue growth on year before,23.5,%,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_q3_26,US Omnipod revenue,570.4,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+g_us_q3_26,US Omnipod revenue growth on year before,14.7,%,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_intl_q3_26,International Omnipod revenue,266.2,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+g_intl_q3_26,International Omnipod revenue growth on year before,31.7,%,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_dd_q3_26,Drug Delivery revenue,5.5,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+rev_tot_q3_26,Total revenue,842.0,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+g_tot_q3_26,Total revenue growth on year before,19.2,%,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,my sum from reported figures; within rounding of company figure
+rev_us_fy2022,US Omnipod revenue,884.8,USD M,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_intl_fy2022,International Omnipod revenue,363.0,USD M,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_dd_fy2022,Drug Delivery revenue,57.5,USD M,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_tot_fy2022,Total revenue,1305.3,USD M,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_us_fy2023,US Omnipod revenue,1251.0,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_intl_fy2023,International Omnipod revenue,410.1,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_dd_fy2023,Drug Delivery revenue,36.0,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_tot_fy2023,Total revenue,1697.1,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rev_us_fy2024,US Omnipod revenue,1509.3,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_intl_fy2024,International Omnipod revenue,523.4,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_dd_fy2024,Drug Delivery revenue,38.9,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_tot_fy2024,Total revenue,2071.6,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_us_fy2025,US Omnipod revenue,1919.8,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_intl_fy2025,International Omnipod revenue,754.3,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_dd_fy2025,Drug Delivery revenue,34.1,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rev_tot_fy2025,Total revenue,2708.1,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gcc_intl_q4_25,"International growth, constant currency",41.7,%,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gcc_tot_q1_26,"Total growth, constant currency",30.1,%,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+gcc_intl_q1_26,"International growth, constant currency",45.2,%,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+gcc_tot_q2_26,"Total growth, constant currency",22.7,%,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gcc_intl_q2_26,"International growth, constant currency",32.9,%,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gcc_tot_q3_26,"Total growth, constant currency",19.6,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+gcc_intl_q3_26,"International growth, constant currency",33.0,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+rev_9m26,Revenue,2405.4,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+rev_us_9m26,US Omnipod revenue,1630.1,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+rev_intl_9m26,International Omnipod revenue,760.8,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+gm_fy25,Gross margin,71.6,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gm_fy23_adj,Adjusted gross margin,67.7,%,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+gm_q425,Gross margin,72.5,%,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gm_q126,Gross margin,69.5,%,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+gm_q126a,Adjusted gross margin,71.0,%,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+gm_q226,Gross margin,70.2,%,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gm_q226a,Adjusted gross margin,72.9,%,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gm_q326,Gross margin,75.1,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,helped by release of part of the recall reserve
+gm_q326a,Adjusted gross margin,74.2,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+opm_fy22a,Adjusted operating margin,9.5,%,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+opm_fy23a,Adjusted operating margin,12.3,%,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+opm_fy25a,Adjusted operating margin,17.6,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+opi_fy25a,Adjusted operating income,476.1,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+opm_q425a,Adjusted operating margin,18.7,%,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+opm_q126a,Adjusted operating margin,17.5,%,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+opm_q226a,Adjusted operating margin,19.3,%,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+opm_q326a,Adjusted operating margin,22.0,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,also helped by lower bonus accruals (Q3 call)
+opm_q326,Operating margin,22.5,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+opi_q326,Operating income,189.8,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+opi_fy21,Operating income,126.0,USD M,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+opi_fy22,Operating income,37.6,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+opi_fy23,Operating income,220.1,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+opi_fy24,Operating income,308.9,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+opi_fy25,Operating income,473.8,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+ni_fy24,Net income,418.3,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,includes a one-time tax benefit
+ni_fy25,Net income,247.1,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,after 123.9M loss on retiring convertible notes
+ni_q326,Net income,141.1,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+eps_fy23a,Adjusted EPS,2.75,USD,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+eps_fy25a,Adjusted EPS,4.97,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+eps_q126a,Adjusted EPS,1.42,USD,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+eps_q226a,Adjusted EPS,1.66,USD,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+eps_q326a,Adjusted EPS,1.99,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+ebitda_fy25a,Adjusted EBITDA,645.5,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+ebitda_q326a,Adjusted EBITDA,233.7,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+cfo_fy23,Operating cash flow,145.7,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+cfo_fy24,Operating cash flow,430.2,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+cfo_fy25,Operating cash flow,569.3,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+cfo_9m26,Operating cash flow,325.7,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+capex_fy24,Capital spending,124.9,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+capex_fy25,Capital spending,191.6,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+capex_9m26,Capital spending,113.9,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+fcf_fy24,Free cash flow,305.3,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+fcf_fy25,Free cash flow,377.7,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+fcf_9m26,Free cash flow,211.7,USD M,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,325.7 less 113.9
+rd_fy24,Research and development,219.6,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+rd_fy25,Research and development,301.1,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+rd_9m26,Research and development,269.4,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,up 28.2%
+rd_q326,Research and development,91.6,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+sga_fy24,"Selling, general and administrative",917.2,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+sga_fy25,"Selling, general and administrative",1165.0,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json,
+sga_9m26,"Selling, general and administrative",1012.8,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+sga_q326,"Selling, general and administrative",350.7,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+adv_fy25,Advertising cost,121.3,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+sbc_fy23,Stock pay,48.4,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+sbc_fy24,Stock pay,69.3,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+sbc_fy25,Stock pay,62.6,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+sbc_9m26,Stock pay,61.5,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+da_9m26,Depreciation and amortisation,81.1,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+mdc_q1,Recall charge,11.7,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000100/podd2026-03x31ex991.htm,
+mdc_q2,Recall charge,25.0,USD M,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+mdc_9m,"Recall charge, net",38.5,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+mdc_total_est,Estimated total cost of both corrections,50,USD M,at 2026-11-04,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,first estimates were up to 40 and up to 50
+warr_res,Warranty reserve,22.8,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+gd_us_26,"US Omnipod growth guide, midpoint",18.0,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,17.5 to 18.5
+gd_intl_26,"International growth guide, constant currency, midpoint",32.5,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,32 to 33
+gd_omni_26,"Total Omnipod growth guide, midpoint",22.0,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,"21.5 to 22.5, constant currency"
+gd_tot_26_lo,"Total growth guide, constant currency, low",21,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+gd_tot_26_hi,"Total growth guide, constant currency, high",22,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,22 to 23 reported
+gd_dd_26,Drug Delivery growth guide,-40,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+gd_opm_26,Adjusted operating margin rise,150,bps,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,about; implies about 19.1%
+gd_eps_26,"Adjusted EPS growth, at least",30,%,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,above this figure
+gd_fcf_26,Free cash flow guide,275,USD M,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,about; down from 377.7; secondary (transcript text)
+gd_fcf_26_may,"First free cash flow guide, flat on 2025",377.7,USD M,FY2026 as of 2026-05-06,guidance,https://stockanalysis.com/stocks/podd/transcripts/559136-q1-2026/,about flat; secondary (transcript text)
+gd_int_26_lo,"Interest and other cost guide, low",40,USD M,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_int_26_hi,"Interest and other cost guide, high",45,USD M,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_tax_26_lo,"Tax rate guide, low",20,%,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_tax_26_hi,"Tax rate guide, high",20.5,%,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_sh_26,Diluted shares guide,70,M shares,FY2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_q4_us_lo,"US growth implied for Q4, low",10,%,Q4 2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_q4_us_hi,"US growth implied for Q4, high",13.5,%,Q4 2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,analyst on the call said 10 to 13; secondary (transcript text)
+gd_q4_intl_lo,"International growth implied for Q4, low",21,%,Q4 2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_q4_intl_hi,"International growth implied for Q4, high",24,%,Q4 2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+gd_us_26_feb_lo,"First US growth guide, low",20,%,FY2026 as of 2026-02-18,guidance,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gd_us_26_feb_hi,"First US growth guide, high",22,%,FY2026 as of 2026-02-18,guidance,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gd_us_26_aug_lo,"US growth guide after cut, low",17,%,FY2026 as of 2026-08-05,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gd_us_26_aug_hi,"US growth guide after cut, high",19,%,FY2026 as of 2026-08-05,guidance,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000167/podd2026-06x30ex991.htm,
+gd_intl_26_feb_lo,"First international guide, low",24,%,FY2026 as of 2026-02-18,guidance,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gd_intl_26_feb_hi,"First international guide, high",26,%,FY2026 as of 2026-02-18,guidance,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+gd_us_27_lo,"US growth view for 2027, low",9,%,FY2027 as of 2026-09-09,guidance,https://stockanalysis.com/stocks/podd/transcripts/740218-wells-fargo-21st-annual-healthcare-conference/,told in Nov to expect the lower end; secondary (transcript text)
+gd_us_27_hi,"US growth view for 2027, high",14,%,FY2027 as of 2026-09-09,guidance,https://stockanalysis.com/stocks/podd/transcripts/740218-wells-fargo-21st-annual-healthcare-conference/,secondary (transcript text)
+gd_tot_27,"Total growth view for 2027, ceiling",15,%,FY2027 as of 2026-11-04,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,"""modestly below the mid-teens""; 15 is my number for mid-teens; secondary (transcript text)"
+gd_opm_yr,Adjusted operating margin rise per year,100,bps,2026-2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+lrp_cagr,Revenue growth target per year,20,%,2025-2028,guidance,https://www.businesswire.com/news/home/20251120914903/en/,about; now out of reach on 2027 view
+lrp_eps,"Adjusted EPS growth target per year, at least",25,%,2025-2028,guidance,https://www.businesswire.com/news/home/20251120914903/en/,"repeated ""over our horizon"" in Nov 2026"
+lrp_users,"Users target, at least",1000000,people,2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,from about 600000; secondary (transcript text)
+lrp_rd,"Research spend over three years, at least",1000,USD M,2026-2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+q4_buyback,Planned share buyback,400,USD M,Q4 2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+bb_auth,New buyback authorisation,1000,USD M,to 2028-12-31,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,on top of 115.4 left
+bb_left,Old buyback authorisation left,115.4,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+bb_asr,Accelerated buyback,300,USD M,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,"1.25M shares, about 240 each"
+bb_2025,Buyback,59.6,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,184000 shares
+u_0222,"Active users, about",300000,people,Feb 2022,reported,https://stockanalysis.com/stocks/podd/transcripts/15197-q4-2021/,secondary (transcript text)
+u_0223,"Active users, about",360000,people,Feb 2023,reported,https://stockanalysis.com/stocks/podd/transcripts/43761-q4-2022/,secondary (transcript text)
+u_0224,"Active users, about",425000,people,Feb 2024,reported,https://stockanalysis.com/stocks/podd/transcripts/128302-q4-2023/,secondary (transcript text)
+u_0225,"Active users, about",500000,people,Feb 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/242387-q4-2024/,secondary (transcript text)
+u_ye25,"Active users, more than",600000,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,"""estimated active users"""
+u_us_ye25,"US active users, more than",385000,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+u_intl_ye25,"International active users, more than",220000,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+u_o5_0224,"Omnipod 5 users, almost",250000,people,Feb 2024,reported,https://stockanalysis.com/stocks/podd/transcripts/128302-q4-2023/,secondary (transcript text)
+u_o5_0225,Omnipod 5 users,365000,people,Feb 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/242387-q4-2024/,secondary (transcript text)
+u_g_q126,"User base growth, nearly",25,%,Q1 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/559136-q1-2026/,secondary (transcript text)
+u_g_q226,User base growth,23,%,Q2 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/661305-q2-2026/,secondary (transcript text)
+u_g_q326,"User base growth, over",20,%,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+u_g_us_q326,"US user base growth, ""high teens""",18,%,Q3 2026,inference,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,18 is my midpoint; secondary (transcript text)
+rpu_gap_us,US revenue growth less user growth,-3,points,Q3 2026,inference,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,"14.7 less about 18; price only ""slightly down"", management says use tracks users; gap unexplained; secondary (transcript text)"
+ncs_t2_q325,"Type 2 share of US new users, over",35,%,Q3 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/371940-q3-2025/,secondary (transcript text)
+ncs_t2_q425,"Type 2 share of US new users, over",40,%,Q4 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/395522-q4-2025/,secondary (transcript text)
+ncs_t2_q126,"Type 2 share of US new users, about",40,%,Q1 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/559136-q1-2026/,secondary (transcript text)
+ncs_t2_q326,"Type 2 share of US new users, over",40,%,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+ncs_mdi,"New users coming from injections, over",85,%,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,said of all Omnipod starts; earlier calls said US; secondary (transcript text)
+ncs_g_us_q326,US new users growth,0,%,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,"""flat""; secondary (transcript text)"
+ncs_g_us_q126,"US new users growth, ""high single digits""",8,%,Q1 2026,inference,https://stockanalysis.com/stocks/podd/transcripts/657074-bank-of-america-global-healthcare-conference-2026/,"8 is my midpoint; type 1 ""flattish to down""; secondary (transcript text)"
+ncs_add_25,"Users added in 2025, over",100000,people,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/757002-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/,net figure on my reading; secondary (transcript text)
+ncs_add_26,"Users expected to be added in 2026, over",100000,people,2026,guidance,https://stockanalysis.com/stocks/podd/transcripts/757002-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/,secondary (transcript text)
+att_t1,"Type 1 yearly attrition, about",10,%,2026,reported,https://stockanalysis.com/stocks/podd/transcripts/740218-wells-fargo-21st-annual-healthcare-conference/,"analyst figure, confirmed as consistent in Q3 call; secondary (transcript text)"
+att_tot,"Yearly retention, all users, about",90,%,May 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/559136-q1-2026/,secondary (transcript text)
+att_t2_lo,"Type 2 yearly attrition, low",20,%,2026,inference,https://stockanalysis.com/stocks/podd/transcripts/757002-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/,"analyst range 20 to 40; company: ""more than double"" type 1, ""not as high as 40%""; secondary (transcript text)"
+att_t2_hi,"Type 2 yearly attrition, high",40,%,2026,inference,https://stockanalysis.com/stocks/podd/transcripts/757002-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/,company says too high; secondary (transcript text)
+att_t2_baird,"Type 2 yearly attrition, analyst estimate, midpoint",27.5,%,Q3 2026,consensus,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,Baird 25 to 30; company did not confirm; secondary (transcript text)
+net_2022,Net users added,60000,people,2022,inference,https://stockanalysis.com/stocks/podd/transcripts/43761-q4-2022/,360000 less 300000; secondary (transcript text)
+net_2023,Net users added,65000,people,2023,inference,https://stockanalysis.com/stocks/podd/transcripts/128302-q4-2023/,secondary (transcript text)
+net_2024,Net users added,75000,people,2024,inference,https://stockanalysis.com/stocks/podd/transcripts/242387-q4-2024/,secondary (transcript text)
+net_2025,"Net users added, about",105000,people,2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,from floor figures
+leave_2025_10,People who left at 10% attrition,50000,people,2025,inference,https://stockanalysis.com/stocks/podd/transcripts/242387-q4-2024/,10% of 500000; secondary (transcript text)
+gross_2025_10,New users implied at 10% attrition,155000,people,2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,105000 plus 50000
+gross_2025_12,New users implied at 12% attrition,165000,people,2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+gross_2025_15,New users implied at 15% attrition,180000,people,2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rpu_2022,Omnipod revenue per average user,3781,USD,2022,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,average of opening and closing users
+rpu_2023,Omnipod revenue per average user,4232,USD,2023,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519724000010/podd202312-31ex991.htm,
+rpu_2024,Omnipod revenue per average user,4395,USD,2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rpu_2025,Omnipod revenue per average user,4840,USD,2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000026/podd202512-31ex991.htm,
+rpu_us,"US revenue per average user, about",5000,USD per year,9M 2026 annualised,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,assumes about 435000 average users
+rpu_us_m,"US revenue per user per month, about",416,USD per month,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,compare rivals 400 to 420
+rpu_intl,"International revenue per average user, about",3950,USD per year,9M 2026 annualised,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,assumes about 257000 average users
+pods_user,Pods per user per year at one every three days,121.7,pods,label use,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,365/3
+pods_made,"Pods made per year, about",100000000,pods,2026,reported,https://stockanalysis.com/stocks/podd/transcripts/792986-jefferies-global-healthcare-conference/,management claim; secondary (transcript text)
+pods_o5_recall,Omnipod 5 output implied by recall notice,82700000,pods,12 months to Mar 2026,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000081/podd-20260312.htm,1240115 divided by about 1.5%
+prescribers_q226,US prescribers,32000,people,Q2 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/661305-q2-2026/,secondary (transcript text)
+prescribers_q326,"US prescribers, nearly",34000,people,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,up more than 20%; secondary (transcript text)
+cgm_prescribers,"US clinicians who prescribe sensors, over",100000,people,2026,reported,https://stockanalysis.com/stocks/podd/transcripts/757002-bernstein-insights-healthcare-leaders-and-disruptors-3rd-annual-healthcare-forum/,secondary (transcript text)
+ind_users,Omnipod 5 users in a published dataset,195529,people,Jan-Mar 2025,reported,https://pubmed.ncbi.nlm.nih.gov/42468608/,"US, UK, France, Germany; read as abstract"
+ind_t1,Type 1 share in that dataset,92,%,Jan-Mar 2025,reported,https://pubmed.ncbi.nlm.nih.gov/42468608/,
+rebate_23,US pharmacy rebates,367.3,USD M,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rebate_24,US pharmacy rebates,452.7,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rebate_25,US pharmacy rebates,654.7,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rebate_sh_23,Rebates as share of US gross sales,22.7,%,FY2023,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,367.3/(1251.0+367.3)
+rebate_sh_24,Rebates as share of US gross sales,23.1,%,FY2024,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rebate_sh_25,Rebates as share of US gross sales,25.4,%,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,654.7/(1919.8+654.7)
+rebate_acc_25,Accrued rebates,205.5,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+rebate_acc_24,Accrued rebates,148.3,USD M,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+ph_q421,"US volume through pharmacies, about",55,%,Q4 2021,reported,https://stockanalysis.com/stocks/podd/transcripts/15197-q4-2021/,secondary (transcript text)
+ph_q322,"US volume through pharmacies, almost",75,%,Q3 2022,reported,https://stockanalysis.com/stocks/podd/transcripts/35575-q3-2022/,secondary (transcript text)
+ph_q422,US volume through pharmacies,80,%,Q4 2022,reported,https://stockanalysis.com/stocks/podd/transcripts/43761-q4-2022/,secondary (transcript text)
+ph_2025,"US volume through pharmacies, near",100,%,Aug 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/344411-q2-2025/,secondary (transcript text)
+ph_n,"Pharmacies carrying Omnipod, over",47000,stores,Nov 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+cov_lives,"US people covered, over",300,M people,Nov 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+copay_med,"Medicare patient payment per month, about",11,USD,Sep 2024,reported,https://stockanalysis.com/stocks/podd/transcripts/226231-morgan-stanley-22nd-annual-global-healthcare-conference/,secondary (transcript text)
+copay_maj,"Payment per month for most users, at most",30,USD,Feb 2025,reported,https://stockanalysis.com/stocks/podd/transcripts/242387-q4-2024/,secondary (transcript text)
+t2_public,"Type 2 users on Medicare or Medicaid, about",60,%,2026,reported,https://stockanalysis.com/stocks/podd/transcripts/661305-q2-2026/,secondary (transcript text)
+t1_comm,"Type 1 users with commercial cover, about",60,%,2026,reported,https://stockanalysis.com/stocks/podd/transcripts/661305-q2-2026/,secondary (transcript text)
+cash_10,"Cash price, 10 Omnipod 5 pods",876.58,USD,2026-12-25,reported,https://www.singlecare.com/prescription/omnipod-5-dexg7g6-pods-gen-5,secondary; proxy for list price
+cash_10_card,"Discount card price, 10 pods",631.06,USD,2026-12-25,reported,https://www.singlecare.com/prescription/omnipod-5-dexg7g6-pods-gen-5,secondary
+cash_pod,Cash price per pod,87.66,USD,2026-12-25,inference,https://www.singlecare.com/prescription/omnipod-5-dexg7g6-pods-gen-5,876.58/10
+cb_pump,"Medicare bid limit example, pump rental plus supplies",226.22,USD per month,2025,reported,https://www.govinfo.gov/content/pkg/FR-2025-12-02/html/2025-21767.htm,tubed pumps under Part B
+cb_cgm,"Medicare bid limit example, sensors",272.69,USD per month,2025,reported,https://www.govinfo.gov/content/pkg/FR-2025-12-02/html/2025-21767.htm,
+cb_cgm26,Bid limit for lead item A4239,273.28,USD per month,2026-12-22,reported,https://dmeposcompetitivebid.cms.gov/node/729,
+cb_pump_13,Medicare payment for pump over 13 months,5702.34,USD,2025,reported,https://www.govinfo.gov/content/pkg/FR-2025-12-02/html/2025-21767.htm,
+cb_sup_90,Medicare payment for tubed supplies,403.68,USD per 90 days,2025,reported,https://www.govinfo.gov/content/pkg/FR-2025-12-02/html/2025-21767.htm,
+cb_cgm_spend,Medicare sensor spending,1989,USD M,2024,reported,https://www.govinfo.gov/content/pkg/FR-2025-12-02/html/2025-21767.htm,
+tn_ph,"Tandem net supply price in pharmacy, about",400,USD per month,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/726718-q3-2026/,starting level 350; secondary (transcript text)
+tn_dme,"Tandem net supply price outside pharmacy, about",80,USD per month,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/790067-piper-sandler-38th-annual-healthcare-conference/,secondary (transcript text)
+bb_dme,"Beta Bionics supply income outside pharmacy, about",70,USD per month,Q3 2026,reported,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,secondary (transcript text)
+bb_mint,"Beta Bionics Mint income, about",420,USD per month,2027,inference,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,"""six times"" 70; secondary (transcript text)"
+stk_q421,"Stock effect, international",-5,USD M,Q4 2021,reported,https://stockanalysis.com/stocks/podd/transcripts/15197-q4-2021/,secondary (transcript text)
+stk_q222,Stock effect,7,USD M,Q2 2022,reported,https://stockanalysis.com/stocks/podd/transcripts/30903-q2-2022/,secondary (transcript text)
+stk_q322,Stock effect,16,USD M,Q3 2022,reported,https://stockanalysis.com/stocks/podd/transcripts/35575-q3-2022/,secondary (transcript text)
+stk_q123,Two-script benefit,14,USD M,Q1 2023,reported,https://stockanalysis.com/stocks/podd/transcripts/56271-q1-2023/,net effect on growth -2; secondary (transcript text)
+stk_q223,Stock effect,16,USD M,Q2 2023,reported,https://stockanalysis.com/stocks/podd/transcripts/67173-q2-2023/,secondary (transcript text)
+stk_q423,"Stock effect, midpoint",35,USD M,Q4 2023,reported,https://stockanalysis.com/stocks/podd/transcripts/128302-q4-2023/,30 to 40; about 12 points of growth; secondary (transcript text)
+stk_q224,"Stock effect, about",-10,USD M,Q2 2024,reported,https://stockanalysis.com/stocks/podd/transcripts/193524-q2-2024/,secondary (transcript text)
+stk_q126,"Timing gain, reversed in Q2",10,USD M,Q1 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/559136-q1-2026/,secondary (transcript text)
+stk_q326,International reserve gain to growth,250,bps,Q3 2026,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,secondary (transcript text)
+sh_out,Common shares outstanding,69371043,shares,2026-10-27,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+sh_dil_q3,Diluted average shares,69.492,M shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm,
+sh_dil_9m,Diluted average shares,69.699,M shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+sh_tsy,Treasury shares,1447918,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+sh_auth,Shares authorised,100000000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+opt_n,Options outstanding,292421,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+opt_k,Average strike,207.66,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+opt_v,Options vested,108507,options,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,strike 153.21
+rsu_n,Stock units outstanding,392874,units,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,average 235.78
+psu_n,Performance units outstanding,206850,units,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,average 241.67; 2023 awards paid 200%
+cash,Cash and equivalents,584.4,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+debt,"Debt, net of costs",962.2,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+netdebt,Net debt without leases,377.8,USD M,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,962.2 less 584.4
+tlb,Term loan B,473.8,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,"SOFR+1.75%, due 2031"
+notes,Senior notes,450,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,due April 2033
+notes_c,Senior notes coupon,6.5,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+eqf,Equipment loans,24.9,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,due 2028
+crf,Costa Rica plant financing,25.1,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,due 2028
+crg,"Costa Rica guarantee, maximum",97,USD M,2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+rcf,Undrawn credit line,750,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000119312526396779/d71204d8k.htm,to 2030
+swap,Debt fixed by swaps,460,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,at 3.47%
+conv,Convertible notes left,0,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,retired in 2025 for 1052.2 cash
+conv_loss,Loss on retiring convertible notes,123.9,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+lease,"Lease payments, undiscounted",82.3,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,present value 51.9
+inv,Inventory,552.1,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,"raw 252.1, in process 52.7, finished 247.3"
+ar,Receivables,689.0,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+ppe,"Plant and equipment, net",918.6,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+ppe_us,Plant and equipment in US,472.5,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+ppe_my,Plant and equipment in Malaysia,220.0,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+ppe_cn,Plant and equipment in China,74.1,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+equity,Shareholders' equity,1579.1,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+nol_f,Federal tax losses,40.2,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,expire 2032-2037
+nol_s,State tax losses,196.4,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+cred_f,Federal tax credits,54.1,USD M,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+etr_9m,Tax rate,20.0,%,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,
+etr_25,Tax rate,27.2,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+cust_a,"Largest distributor, share of sales",27,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+cust_b,"Second distributor, share of sales",26,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+cust_c,"Third distributor, share of sales",25,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+interm,Product sales through middlemen,86,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+emp,"Employees, about",5400,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,up 38%
+patents,"Patents held, more than",1000,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,expire 2026 to 2047
+h_blk,BlackRock holding,7.7,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000201238326003799/xslSCHEDULE_13G_X02/primary_doc.xml,5337778 shares
+h_aqr,AQR holding,6.85,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000116755726000278/xslSCHEDULE_13G_X02/primary_doc.xml,4748776 shares; new
+h_sessa,Sessa Capital holding,6.8,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000139834426020191/xslSCHEDULE_13G_X02/primary_doc.xml,4689185 shares; new
+h_vcm,Vanguard Capital Management holding,7.49,%,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000210011926000673/xslSCHEDULE_13G_X02/primary_doc.xml,5277842 shares
+h_cap,Capital Research Global Investors holding,2.4,%,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1145197/000142284826000059/xslSCHEDULE_13G_X02/primary_doc.xml,1669556 shares; the proxy showed 11.1%
+h_cap_px,Capital Research Global Investors holding in proxy,11.1,%,2026-03-23,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny20060552x1_def14a.htm,7772404 shares
+h_fmr,FMR holding,1.4,%,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1145197/000031506626002057/xslSCHEDULE_13G_X02/primary_doc.xml,964297 shares
+h_fmr_px,FMR holding in proxy,9.0,%,2026-03-23,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny20060552x1_def14a.htm,6306854 shares
+ins_own,Directors and officers holding,250199,shares,2026-03-23,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny20060552x1_def14a.htm,under 1%
+ceo_pay,CEO 2025 pay used for pay ratio,20.18,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny20060552x1_def14a.htm,213 times the median employee
+buy_ceo2,CEO open-market purchase,1100,shares,2026-08-21,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000172/0001145197-26-000172-index.htm,at 147.47
+buy_ceo1,CEO open-market purchase,4300,shares,2026-02-20,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000031/0001145197-26-000031-index.htm,at 239.35
+rc1_pods,Pods in first correction,1240115,pods,2026-03-12,reported,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=219130,49 lots of Omnipod 5; about 1.5% of yearly output
+rc1_inj,Serious events in first correction,29,events,2026-04-29,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000095/podd-20260429.htm,18 at first; no deaths; FDA page showed 476 for a day in error
+rc2_pods,Pods in second correction,7015889,pods,2026-05-26,inference,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=220614,"sum of 4936056 Omnipod 5, 1790784 DASH, 289046 Eros"
+rc2_o5,Omnipod 5 pods in second correction,4936056,pods,2026-05-26,reported,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=220614,
+rc2_inj,Serious injuries in second correction,24,events,2026-05-20,reported,https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-insulet-removes-omnipod-pods,no deaths
+rc2_used,"Second correction pods already used or expired, about",60,%,2026-05-26,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000132/podd-20260526.htm,
+rc1_cost,"First cost estimate, up to",40,USD M,2026-03-12,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000081/podd-20260312.htm,
+rc2_cost,"Second cost estimate, up to",50,USD M,2026-05-26,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000132/podd-20260526.htm,
+mdr_podd_death_2021,FDA death reports naming Insulet,11,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2021,FDA injury reports naming Insulet,2276,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_death_2022,FDA death reports naming Insulet,20,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2022,FDA injury reports naming Insulet,2636,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_death_2023,FDA death reports naming Insulet,26,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2023,FDA injury reports naming Insulet,3992,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_death_2024,FDA death reports naming Insulet,17,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2024,FDA injury reports naming Insulet,4679,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_death_2025,FDA death reports naming Insulet,30,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2025,FDA injury reports naming Insulet,5867,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_death_2026,FDA death reports naming Insulet,122,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_podd_injur_2026,FDA injury reports naming Insulet,10250,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2021,FDA death reports naming Tandem,13,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2021,FDA injury reports naming Tandem,12309,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2022,FDA death reports naming Tandem,31,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2022,FDA injury reports naming Tandem,11841,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2023,FDA death reports naming Tandem,30,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2023,FDA injury reports naming Tandem,14260,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2024,FDA death reports naming Tandem,30,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2024,FDA injury reports naming Tandem,24032,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2025,FDA death reports naming Tandem,34,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2025,FDA injury reports naming Tandem,28259,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_death_2026,FDA death reports naming Tandem,37,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_tndm_injur_2026,FDA injury reports naming Tandem,23855,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2021,FDA death reports naming Medtronic MiniMed,20,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2021,FDA injury reports naming Medtronic MiniMed,1079,reports,2021,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2022,FDA death reports naming Medtronic MiniMed,30,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2022,FDA injury reports naming Medtronic MiniMed,809,reports,2022,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2023,FDA death reports naming Medtronic MiniMed,36,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2023,FDA injury reports naming Medtronic MiniMed,990,reports,2023,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2024,FDA death reports naming Medtronic MiniMed,19,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2024,FDA injury reports naming Medtronic MiniMed,952,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2025,FDA death reports naming Medtronic MiniMed,28,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2025,FDA injury reports naming Medtronic MiniMed,1612,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_death_2026,FDA death reports naming Medtronic MiniMed,9,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_mmed_injur_2026,FDA injury reports naming Medtronic MiniMed,1807,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_death_2024,FDA death reports naming Beta Bionics,6,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_injur_2024,FDA injury reports naming Beta Bionics,707,reports,2024,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_death_2025,FDA death reports naming Beta Bionics,10,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_injur_2025,FDA injury reports naming Beta Bionics,4807,reports,2025,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_death_2026,FDA death reports naming Beta Bionics,38,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+mdr_bbnx_injur_2026,FDA injury reports naming Beta Bionics,13056,reports,2026 to 2026-12-09,reported,https://api.fda.gov/device/event.json,unverified; cause not shown
+tr_evolve_n,"EVOLVE pivotal trial size, type 2 closed loop",350,people,est.,reported,https://clinicaltrials.gov/study/NCT07521475,primary completion 2027-03-05; HbA1c at 15 and 26 weeks
+tr_strive2_n,"STRIVE 2 size, Omnipod 6 against Omnipod 5",200,people,est.,reported,https://clinicaltrials.gov/study/NCT07579702,primary completion 2027-02-22
+tr_strive_n,STRIVE size,132,people,2025,reported,https://clinicaltrials.gov/study/NCT06865989,completed 2025-11-10
+tr_evo_t1,"Next algorithm in type 1, size",80,people,est.,reported,https://clinicaltrials.gov/study/NCT07593625,primary completion 2026-12-31
+tr_secure,SECURE-T2D size,343,people,2023-24,reported,https://clinicaltrials.gov/study/NCT05815342,"single arm, results posted"
+tr_radiant,RADIANT size,189,people,done,reported,https://clinicaltrials.gov/study/NCT05923827,randomised against injections
+tr_viv,MiniMed Vivera closed loop pivotal size,389,people,actual,reported,https://clinicaltrials.gov/study/NCT07228117,completion Jan 2027
+tr_bb,Beta Bionics closed loop trial size,400,people,est.,reported,https://clinicaltrials.gov/study/NCT07911566,Nov 2026 to Jul 2027
+o6_tir,"Omnipod 6 time in range, type 1",76,%,STRIVE,reported,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,40% fewer boluses; secondary (transcript text)
+fcl_tir,Type 2 closed loop time in range,68,%,EVOLUTION 2,reported,https://stockanalysis.com/stocks/podd/transcripts/657074-bank-of-america-global-healthcare-conference-2026/,up 24 points from injections; small feasibility trial; secondary (transcript text)
+fcl_launch,Type 2 closed loop launch year,2028,year,as of 2026-11-04,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,submission 2027; secondary (transcript text)
+o6_launch,Omnipod 6 launch year,2027,year,as of 2026-11-04,guidance,https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/,second and last 510(k) submitted; secondary (transcript text)
+mk_us_t1_co,"US type 1 people using pumps, company",40,%,2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,company claim
+mk_us_t2_co,"US insulin-heavy type 2 using automated pumps, company, under",5,%,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,company claim; secondary (transcript text)
+mk_intl_t1_co,"International type 1 using pumps, company",25,%,2025,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,company claim
+mk_us_t1_sg,"US type 1 people using pumps, Seagrove",45,%,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,about 1.0M of 2.2M; cited in MiniMed 10-K
+mk_us_t1_pop,"US type 1 people, Seagrove",2.2,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,
+mk_us_t2_sg,"US insulin-heavy type 2 using pumps, Seagrove, under",15,%,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,about 270000 of 1.9M; three times the Insulet claim
+mk_us_t2_pop,"US insulin-heavy type 2 people, Seagrove",1.9,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,Insulet says 2.5M; Tandem 2.3M
+mk_dev_t1_pop,"Type 1 people, other rich countries, Seagrove",3.2,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,
+mk_dev_t1_sh,"Type 1 pump share, other rich countries, Seagrove, over",25,%,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,about 900000
+mk_dev_t2_pop,"Insulin-heavy type 2 people, other rich countries, Seagrove",3.1,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,over 5% on pumps
+mk_em_t1_pop,"Type 1 people, developing countries, Seagrove",13.0,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,about 300000 on pumps
+mk_em_t2_pop,"Insulin-heavy type 2 people, developing countries, Seagrove",14.0,M people,Mar 2026,reported,https://www.sec.gov/Archives/edgar/data/0002062583/000162828026045915/mdt-20260424.htm,about 170000 on pumps
+mk_basal_us_co,"US people with type 2 on basal insulin only, company",3,M people,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+mk_us_t2_ibb,"US type 2 people on basal and meal insulin, company",2.5,M people,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,secondary (transcript text)
+mk_t1_cdc,"US diagnosed type 1, CDC",2.1,M people,2026-09-16,reported,https://www.cdc.gov/diabetes/php/data-research/index.html,"1.8M adults, 314000 under 20"
+mk_t1_idx,"US type 1, T1D Index",1.5,M people,2025,reported,https://www.breakthrought1d.org/wp-content/uploads/2025/11/State-of-T1D-2025.pdf,30% below CDC and Seagrove
+mk_t1_world,"World type 1, T1D Index",9.5,M people,2025,reported,https://www.eurekalert.org/news-releases/1098733,14.7M by 2040
+mk_ad_pump,"US adults with type 1 on pumps, clinic registry",29,%,2021-23,reported,https://www.breakthrought1d.org/wp-content/uploads/2025/11/State-of-T1D-2025.pdf,11% in 2009-11
+mk_ch_pump,"US children with type 1 on pumps, clinic registry",50,%,2021-23,reported,https://www.breakthrought1d.org/wp-content/uploads/2025/11/State-of-T1D-2025.pdf,16% in 2009-11
+mk_uk_ch,UK children with type 1 on pumps,69,%,2024/25,reported,https://www.rcpch.ac.uk/sites/default/files/2026-03/npda_2024-25_results_at_a_glance.pdf,55% a year earlier
+mk_uk_ch_hcl,UK children on closed loop systems,62,%,2024/25,reported,https://www.rcpch.ac.uk/sites/default/files/2026-03/npda_2024-25_results_at_a_glance.pdf,36% a year earlier
+mk_de_ch,German children with type 1 on pumps,63.7,%,2022,reported,https://diabsurv.rki.de/Webs/Diabsurv/EN/diabetes-in-germany/child/2-16_Insulin_pump_therapy.html,
+mk_aid_glob,"People on automated pumps worldwide, over",1.5,M people,Q3 2025,reported,https://cckb.closeconcerns.com/r/a4e12a47,secondary
+mk_tam_co,"Reachable market now, company",30,USD B,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,8M people; secondary (transcript text)
+mk_tam_ppl,"Reachable people later, company",17,M people,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,adds 9M; secondary (transcript text)
+mk_global_sh,"Insulet share of world automated pump revenue, about",50,%,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/532541-44th-annual-j-p-morgan-healthcare-conference/,under 30% in 2020; company claim; secondary (transcript text)
+mk_us_ncs_sh,"Insulet share of US new pump users, over",65,%,2025,reported,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,company claim; secondary (transcript text)
+mk_pen_t1_28,"US type 1 pump share expected in 2028, midpoint",52.5,%,2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,50 to 55; secondary (transcript text)
+mk_pen_t2_28,"US type 2 pump share expected in 2028, midpoint",12.5,%,2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,10 to 15; secondary (transcript text)
+mk_pen_i_28,"International type 1 pump share expected in 2028, midpoint",32.5,%,2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,30 to 35; secondary (transcript text)
+mk_mkt28,"Automated pump market in 2028, company",9,USD B,2028,guidance,https://stockanalysis.com/stocks/podd/transcripts/397427-investor-day-2025/,from 6; secondary (transcript text)
+rv_mint_launch,"Mint full US launch, quarter",1,quarter of 2027,as of 2026-11,guidance,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,cleared 2026-09-11; secondary (transcript text)
+rv_mint_made,"Mint disposables planned, at least",1.5,M pods,2027,guidance,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,yearly rate above 3M by end 2027; secondary (transcript text)
+rv_mint_pat,"Mint patients planned by end 2027, more than",20000,people,end 2027,guidance,https://stockanalysis.com/stocks/bbnx/transcripts/795746-stifel-2026-healthcare-conference-2026/,about one third would be old iLet users; secondary (transcript text)
+rv_mint_cov,"Mint pharmacy cover at launch, about",40,%,Q1 2027,guidance,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,about 50% during 2027; secondary (transcript text)
+rv_mint_ml,Mint insulin capacity,200,units,cleared 2026-09,reported,https://www.medtechdive.com/news/beta-bionics-insulin-patch-pump-gets-fda-nod/830332/,3-day wear
+rv_fit_ml,MiniMed Fit insulin capacity,300,units,cleared 2026-11,reported,https://www.medtechdive.com/news/minimed-gets-fda-nod-for-tubeless-insulin-pump/874766/,up to 7 days; ages 7 and up; type 1 and type 2
+rv_fit_cap,"MiniMed Fit first-year capacity, about",20000,people,FY2028,guidance,https://stockanalysis.com/stocks/mmed/transcripts/742186-q2-2027/,spring 2027 launch; secondary (transcript text)
+rv_mobi_wear,"Tandem Mobi tubeless wear, up to",7,days,cleared 2026-11,reported,https://www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeless-automated-insulin-delivery-system/874718/,pharmacy only; full launch H1 2027
+rv_mobi_cov,"Tandem Mobi pharmacy cover, about",50,%,Nov 2026,reported,https://www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeless-automated-insulin-delivery-system/874718/,
+rv_mobi_rc,Mobi recall serious injuries,1248,events,2026-10-28,reported,https://www.medtechdive.com/news/tandem-mobi-recall-now-associated-with-more-than-1200-injuries/875919/,secondary; no deaths; over 80000 pumps
+rv_bb_rev,Beta Bionics revenue,35.5,USD M,Q3 2026,reported,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,up 30%; gross margin 57.3%; secondary (transcript text)
+rv_bb_t2,"Beta Bionics type 2 share of new users, over",30,%,Q3 2026,reported,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,secondary (transcript text)
+rv_bb_users,"Beta Bionics users, over",35000,people,2025-12-31,reported,https://stockanalysis.com/stocks/bbnx/transcripts/397471-q4-2025/,secondary (transcript text)
+rv_bb_cash,"Beta Bionics cash, about",374,USD M,2026-09-30,reported,https://stockanalysis.com/stocks/bbnx/transcripts/718648-q3-2026/,raised 161 in Sept; secondary (transcript text)
+rv_tn_rev,Tandem revenue,284,USD M,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/726718-q3-2026/,up 14%; secondary (transcript text)
+rv_tn_us,Tandem US revenue,191,USD M,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/726718-q3-2026/,up 9%; secondary (transcript text)
+rv_tn_base,"Tandem US users, nearly",330000,people,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/726718-q3-2026/,secondary (transcript text)
+rv_tn_ship,"Tandem US pump shipments, nearly",23000,pumps,Q3 2026,reported,https://stockanalysis.com/stocks/tndm/transcripts/726718-q3-2026/,secondary (transcript text)
+rv_mm_users,MiniMed users,659000,people,FY2026 (Apr 2026),reported,https://stockanalysis.com/stocks/mmed/transcripts/649446-q4-2026/,up 4%; secondary (transcript text)
+rv_mm_new,MiniMed new pumps sold,145000,pumps,FY2026,reported,https://stockanalysis.com/stocks/mmed/transcripts/649446-q4-2026/,secondary (transcript text)
+rv_mm_rev,MiniMed net sales,3102,USD M,FY2026,reported,https://stockanalysis.com/stocks/mmed/transcripts/649446-q4-2026/,secondary (transcript text)
+rv_mm_patch,"People on patch pumps worldwide, MiniMed view, about",0.5,M people,Jun 2026,reported,https://stockanalysis.com/stocks/mmed/transcripts/681259-goldman-sachs-47th-annual-global-healthcare-conference-2026/,against 1.5M on tubed pumps; secondary (transcript text)
+rv_mm_patch2,"People on patch pumps worldwide, MiniMed view, about",600000,people,Dec 2026,reported,https://stockanalysis.com/stocks/mmed/transcripts/796230-piper-sandler-38th-annual-healthcare-conference/,against 1.5M on tubed pumps; secondary (transcript text)
+rv_mm_q2,MiniMed new pump growth,18,%,Q2 FY2027,reported,https://stockanalysis.com/stocks/mmed/transcripts/742186-q2-2027/,US over 30%; secondary (transcript text)
+cs_tndm_2018,Tandem revenue,184,USD M,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2019,Tandem revenue,362,USD M,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2020,Tandem revenue,499,USD M,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2021,Tandem revenue,703,USD M,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2022,Tandem revenue,801,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2023,Tandem revenue,748,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,2023 fell 7% in the year after Omnipod 5 launched
+cs_tndm_2024,Tandem revenue,940,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_tndm_2025,Tandem revenue,1015,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001438133.json,
+cs_algn_2016,Align revenue,1080,USD M,FY2016,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2017,Align revenue,1473,USD M,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2018,Align revenue,1966,USD M,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2019,Align revenue,2407,USD M,FY2019,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2020,Align revenue,2472,USD M,FY2020,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2021,Align revenue,3953,USD M,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2022,Align revenue,3735,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_2025,Align revenue,4035,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_algn_m17,Align operating margin,24.0,%,FY2017,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,first patents ended in 2017
+cs_algn_m25,Align operating margin,13.5,%,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001097149.json,
+cs_dxcm_2018,Dexcom revenue,1032,USD M,FY2018,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json,
+cs_dxcm_2022,Dexcom revenue,2910,USD M,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json,
+cs_dxcm_2023,Dexcom revenue,3622,USD M,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json,
+cs_dxcm_2024,Dexcom revenue,4033,USD M,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json,
+cs_dxcm_2025,Dexcom revenue,4662,USD M,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json,
+cs_mdt_22,"Medtronic diabetes sales, four-year low",2340,USD M,FY2022,reported,https://www.medtechdive.com/news/medtronic-diabetes-market-share-warning-letter-MDT/649222/,secondary
+cs_animas,"Animas users left behind at closure, about",90000,people,2017-10-05,reported,https://www.jnj.com/media-center/press-releases/animas-corporation-to-close-operations-and-exit-insulin-pump-market,
+dl_eoflow,"Medtronic offer for EOFlow, cancelled",738,USD M,May-Dec 2023,reported,https://www.statnews.com/2023/12/07/medtronic-cancels-738-million-acquisition-of-diabetes-tech-company-eoflow/,secondary
+dl_yps,"Ypsomed pump business price, up to",420,CHF M,2025-04-22,reported,https://www.ypsomed.com/en/investors/ad-hoc-announcements/ad-hoc-detail-page/ypsomed-sells-its-diabetes-care-business-to-tecmed-ag-to-become-a-pure-play-self-injection-specialist,includes earn-out
+dl_sigi,Tandem price for AMF Medical at closing,62.4,CHF M,Jan 2023,reported,https://www.sec.gov/Archives/edgar/data/1438133/000143813322000257/exhibit991-projectspressre.htm,plus up to 129.6 later
+dl_sigi2,"Tandem later payments for AMF Medical, up to",129.6,CHF M,2023-2025,reported,https://www.sec.gov/Archives/edgar/data/1438133/000143813322000257/exhibit991-projectspressre.htm,
+dl_mm01,Medtronic price for MiniMed and MRG,3700,USD M,2001,reported,https://www.industryweek.com/archive/article/21945656/medtronic-to-spend-37-billion-on-developers-of-artificial-pancreas,"secondary; from search extract, page text did not load"
+dl_mmipo,MiniMed value at listing,5600,USD M,2026-03-05,reported,https://www.renaissancecapital.com/IPO-Center/News/117469/medtronic-diabetes-business-carve-out-minimed-prices-ipo-at-20-below,"20 a share, range was 25 to 28"
+dl_emb,"embecta cost of dropping its patch pump, midpoint",40,USD M,2024-11-26,reported,https://www.medtechdive.com/news/embecta-discontinue-patch-pump/734059/,35 to 45; saves 60 to 65 a year
+lit_verdict,EOFlow jury award,452,USD M,2024-12-03,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,
+lit_judg,EOFlow final judgment,59.4,USD M,2025-04-24,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm,reversed 2026-05-28; rehearing denied 2026-10-19 (10-Q)
+lit_now,EOFlow award standing now,0,USD M,2026-11-04,reported,https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm,never booked
+wk_t1_ic,"Weekly insulin icodec, low-sugar events in type 1",19.93,events per patient-year,ONWARDS 6,reported,https://www.healio.com/news/endocrinology/20261214/its-a-huge-deal-weekly-insulin-poised-to-shift-type-2-diabetes-care,10.37 on daily insulin; FDA rejected for type 1 in 2024
+sana_n,"Sana cell therapy first trial size, about",12,people,2027,reported,https://www.biopharminternational.com/view/fda-clears-ind-for-sana-s-sc451-islet-cell-therapy-in-type-1-diabetes,IND cleared 2026-12-21
+peer_dxcm_ev,DXCM enterprise value,30020,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_pe,DXCM forward price to earnings,27.58,x,2026-12-24,consensus,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_evs,DXCM ev to sales,5.88,x,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_eve,DXCM ev to ebitda,20.03,x,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_gm,DXCM gross margin,63.42,%,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_om,DXCM operating margin,23.98,%,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_dxcm_rev,"DXCM revenue, 12 months",5100,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/dxcm/statistics/,secondary
+peer_tndm_ev,TNDM enterprise value,1490,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/tndm/statistics/,secondary
+peer_tndm_evs,TNDM ev to sales,1.38,x,2026-12-24,reported,https://stockanalysis.com/stocks/tndm/statistics/,secondary
+peer_tndm_gm,TNDM gross margin,56.65,%,2026-12-24,reported,https://stockanalysis.com/stocks/tndm/statistics/,secondary
+peer_tndm_om,TNDM operating margin,-2.35,%,2026-12-24,reported,https://stockanalysis.com/stocks/tndm/statistics/,secondary
+peer_tndm_rev,"TNDM revenue, 12 months",1080,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/tndm/statistics/,secondary
+peer_bbnx_ev,BBNX enterprise value,1190,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+peer_bbnx_evs,BBNX ev to sales,9.37,x,2026-12-24,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+peer_bbnx_gm,BBNX gross margin,58.63,%,2026-12-24,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+peer_bbnx_om,BBNX operating margin,-72.75,%,2026-12-24,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+peer_bbnx_rev,"BBNX revenue, 12 months",127,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+peer_mmed_ev,MMED enterprise value,5620,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_pe,MMED forward price to earnings,48.46,x,2026-12-24,consensus,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_evs,MMED ev to sales,1.71,x,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_eve,MMED ev to ebitda,15.20,x,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_gm,MMED gross margin,56.99,%,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_om,MMED operating margin,6.32,%,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_mmed_rev,"MMED revenue, 12 months",3290,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/mmed/statistics/,secondary
+peer_abt_ev,ABT enterprise value,214240,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/abt/statistics/,secondary
+peer_abt_pe,ABT forward price to earnings,18.52,x,2026-12-24,consensus,https://stockanalysis.com/stocks/abt/statistics/,secondary
+peer_abt_evs,ABT ev to sales,4.44,x,2026-12-24,reported,https://stockanalysis.com/stocks/abt/statistics/,secondary
+peer_abt_eve,ABT ev to ebitda,18.70,x,2026-12-24,reported,https://stockanalysis.com/stocks/abt/statistics/,secondary
+peer_isrg_ev,ISRG enterprise value,147880,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_isrg_pe,ISRG forward price to earnings,36.27,x,2026-12-24,consensus,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_isrg_evs,ISRG ev to sales,12.77,x,2026-12-24,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_isrg_eve,ISRG ev to ebitda,33.08,x,2026-12-24,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_isrg_gm,ISRG gross margin,66.64,%,2026-12-24,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_isrg_om,ISRG operating margin,31.70,%,2026-12-24,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+peer_algn_ev,ALGN enterprise value,9380,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_pe,ALGN forward price to earnings,12.43,x,2026-12-24,consensus,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_evs,ALGN ev to sales,2.26,x,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_eve,ALGN ev to ebitda,9.75,x,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_gm,ALGN gross margin,71.53,%,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_om,ALGN operating margin,19.64,%,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_algn_rev,"ALGN revenue, 12 months",4160,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/algn/statistics/,secondary
+peer_embc_ev,EMBC enterprise value,1700,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/embc/statistics/,secondary
+peer_embc_pe,EMBC forward price to earnings,4.30,x,2026-12-24,consensus,https://stockanalysis.com/stocks/embc/statistics/,secondary
+peer_embc_evs,EMBC ev to sales,1.62,x,2026-12-24,reported,https://stockanalysis.com/stocks/embc/statistics/,secondary
+peer_embc_eve,EMBC ev to ebitda,5.92,x,2026-12-24,reported,https://stockanalysis.com/stocks/embc/statistics/,secondary
+peer_sens_ev,SENS enterprise value,556,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/sens/statistics/,secondary
+peer_sens_evs,SENS ev to sales,9.27,x,2026-12-24,reported,https://stockanalysis.com/stocks/sens/statistics/,secondary
+peer_rmd_ev,RMD enterprise value,33650,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_rmd_pe,RMD forward price to earnings,19.72,x,2026-12-24,consensus,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_rmd_evs,RMD ev to sales,5.87,x,2026-12-24,reported,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_rmd_eve,RMD ev to ebitda,15.80,x,2026-12-24,reported,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_rmd_gm,RMD gross margin,61.77,%,2026-12-24,reported,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_rmd_om,RMD operating margin,34.07,%,2026-12-24,reported,https://stockanalysis.com/stocks/rmd/statistics/,secondary
+peer_mdt_ev,MDT enterprise value,135070,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/mdt/statistics/,secondary
+peer_mdt_pe,MDT forward price to earnings,15.43,x,2026-12-24,consensus,https://stockanalysis.com/stocks/mdt/statistics/,secondary
+peer_mdt_evs,MDT ev to sales,3.56,x,2026-12-24,reported,https://stockanalysis.com/stocks/mdt/statistics/,secondary
+peer_mdt_eve,MDT ev to ebitda,13.14,x,2026-12-24,reported,https://stockanalysis.com/stocks/mdt/statistics/,secondary
+pt_mean,"Price target, mean of 28",167.36,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/podd/forecast/,secondary
+pt_low,"Price target, lowest",110,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/podd/forecast/,Mizuho 2026-12-22
+pt_high,"Price target, highest",200,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/podd/forecast/,secondary
+c_fcf26,"Free cash flow, analysts",334.95,USD M,FY2026,consensus,https://stockanalysis.com/stocks/podd/forecast/,company says about 275
+c_rev_2026,Analyst revenue,3305.7,USD M,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,21 analysts; FMP
+c_eps_2026,Analyst EPS,6.81,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_ebit_2026,Analyst EBIT,668,USD M,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_rev_2027,Analyst revenue,3692.7,USD M,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,21 analysts; FMP
+c_eps_2027,Analyst EPS,8.0,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_ebit_2027,Analyst EBIT,776,USD M,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_rev_2028,Analyst revenue,4114.0,USD M,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,23 analysts; FMP
+c_eps_2028,Analyst EPS,9.47,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_ebit_2028,Analyst EBIT,846,USD M,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_rev_2029,Analyst revenue,4547.9,USD M,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,11 analysts; FMP
+c_eps_2029,Analyst EPS,10.62,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_ebit_2029,Analyst EBIT,1012,USD M,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
+c_rev_2030,Analyst revenue,4882.5,USD M,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,11 analysts; FMP
+c_eps_2030,Analyst EPS,12.09,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,5 analysts; FMP
+c_ebit_2030,Analyst EBIT,1145,USD M,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=PODD&period=annual,FMP
