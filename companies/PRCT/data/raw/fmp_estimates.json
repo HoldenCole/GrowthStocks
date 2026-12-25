@@ -1,0 +1,60 @@
+{
+ "source": "FMP analyst/financial-estimates, symbol PRCT, annual, fetched 2026-12-25; fields trimmed; EBITDA and SG&A omitted because the vendor scales them from history",
+ "data": [
+  {
+   "date": "2026-12-31",
+   "revenueLow": 391759496,
+   "revenueHigh": 397446036,
+   "revenueAvg": 394788306,
+   "ebitAvg": -91621789,
+   "netIncomeAvg": -95543456,
+   "epsAvg": -1.72014,
+   "numAnalystsRevenue": 10,
+   "numAnalystsEps": 9
+  },
+  {
+   "date": "2027-12-31",
+   "revenueLow": 461604083,
+   "revenueHigh": 480034407,
+   "revenueAvg": 473075198,
+   "ebitAvg": -66673553,
+   "netIncomeAvg": -70595220,
+   "epsAvg": -1.24416,
+   "numAnalystsRevenue": 10,
+   "numAnalystsEps": 9
+  },
+  {
+   "date": "2028-12-31",
+   "revenueLow": 508993938,
+   "revenueHigh": 583331906,
+   "revenueAvg": 551446329,
+   "ebitAvg": -44819513,
+   "netIncomeAvg": -48741180,
+   "epsAvg": -0.89361,
+   "numAnalystsRevenue": 11,
+   "numAnalystsEps": 8
+  },
+  {
+   "date": "2029-12-31",
+   "revenueLow": 598450340,
+   "revenueHigh": 632937033,
+   "revenueAvg": 619795114,
+   "ebitAvg": -20045569,
+   "netIncomeAvg": -23967236,
+   "epsAvg": -0.4315,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  },
+  {
+   "date": "2030-12-31",
+   "revenueLow": 681589908,
+   "revenueHigh": 720867657,
+   "revenueAvg": 705900000,
+   "ebitAvg": 48919337,
+   "netIncomeAvg": 35548160,
+   "epsAvg": 0.64,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  }
+ ]
+}

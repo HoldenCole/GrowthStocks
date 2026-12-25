@@ -1,0 +1,476 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_ref,Share price close,31.06,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; valuation date
+px_last,Share price close,31.0,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary
+px_ath,All-time high,103.81,USD,2024-11-11,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary
+px_52w_low,52-week low,16.67,USD,to 2026-12-24,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high,35.4,USD,to 2026-12-24,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary
+px_move_20230427,One-day share price move,-25.3,percent,2023-04-27,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,"secondary; after Q1'23: 25 robots sold, wider loss"
+px_move_20240821,One-day share price move,28.4,percent,2024-08-21,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; HYDROS clearance
+px_move_20241028,One-day share price move,32.3,percent,2024-10-28,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; Q3'24 results
+px_move_20250807,One-day share price move,-13.4,percent,2025-08-07,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,"secondary; day after Q2'25 results, CEO change announced 2 weeks earlier"
+px_move_20251105,One-day share price move,-9.7,percent,2025-11-05,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; first 2026 sales guide
+px_move_20251203,One-day share price move,12.4,percent,2025-12-03,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; cause not proven
+px_move_20260226,One-day share price move,-15.1,percent,2026-02-26,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,"secondary; 2026 guide cut, destocking, downgrades"
+px_move_20260430,One-day share price move,10.7,percent,2026-04-30,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; Q1'26 results
+px_move_20260612,One-day share price move,-7.2,percent,2026-06-12,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; day after Leerink downgrade
+px_move_20260702,One-day share price move,-10.4,percent,2026-07-02,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; cause not found
+px_move_20261211,One-day share price move,9.4,percent,2026-12-11,reported,https://stockanalysis.com/api/symbol/s/prct/history?range=1Y&period=Daily,secondary; day after HYDROS PRO clearance; link is inference
+rev_us_sys_q1_25,US robot (system) revenue,18687,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q2_25,US robot (system) revenue,22082,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q3_25,US robot (system) revenue,24747,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q4_25,US robot (system) revenue,27600,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q1_26,US robot (system) revenue,23386,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q2_26,US robot (system) revenue,29066,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_sys_q3_26,US robot (system) revenue,24689,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,earlier quarters in accounts.csv
+rev_us_hp_q1_25,US handpiece and other consumable revenue,38011,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+rev_us_hp_q2_25,US handpiece and other consumable revenue,43130,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+rev_us_hp_q3_25,US handpiece and other consumable revenue,44411,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+rev_us_hp_q4_25,US handpiece and other consumable revenue,34001,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+rev_us_hp_q1_26,US handpiece and other consumable revenue,43018,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+rev_us_hp_q2_26,US handpiece and other consumable revenue,48368,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+rev_us_hp_q3_26,US handpiece and other consumable revenue,53861,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+rev_us_svc_q1_25,US service revenue,3596,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+rev_us_svc_q2_25,US service revenue,4373,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+rev_us_svc_q3_25,US service revenue,4754,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+rev_us_svc_q4_25,US service revenue,4986,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+rev_us_svc_q1_26,US service revenue,5614,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+rev_us_svc_q2_26,US service revenue,5986,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+rev_us_svc_q3_26,US service revenue,7275,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+rev_ous_q1_25,Revenue outside the US,8868,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+rev_ous_q2_25,Revenue outside the US,9597,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+rev_ous_q3_25,Revenue outside the US,9415,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+rev_ous_q4_25,Revenue outside the US,9796,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+rev_ous_q1_26,Revenue outside the US,11114,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+rev_ous_q2_26,Revenue outside the US,11078,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+rev_ous_q3_26,Revenue outside the US,12466,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+rev_total_q1_25,Total revenue,69162,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+rev_total_q2_25,Total revenue,79182,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+rev_total_q3_25,Total revenue,83327,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+rev_total_q4_25,Total revenue,76383,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+rev_total_q1_26,Total revenue,83132,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+rev_total_q2_26,Total revenue,94498,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+rev_total_q3_26,Total revenue,98291,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+rev_us_sys_fy21,US robot revenue,19375,USDk,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_sys_fy22,US robot revenue,36527,USDk,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_sys_fy23,US robot revenue,53626,USDk,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897824000004/prct_q42023earningsrelease.htm,
+rev_us_sys_fy24,US robot revenue,78614,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000004/prct_q42024earningsrelease.htm,
+rev_us_sys_fy25,US robot revenue,93000,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+rev_us_sys_9m26,US robot revenue,77141,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+rev_us_hp_fy21,US handpiece and consumable revenue,8893,USDk,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_hp_fy22,US handpiece and consumable revenue,28543,USDk,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_hp_fy23,US handpiece and consumable revenue,64051,USDk,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897824000004/prct_q42023earningsrelease.htm,
+rev_us_hp_fy24,US handpiece and consumable revenue,110542,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000004/prct_q42024earningsrelease.htm,
+rev_us_hp_fy25,US handpiece and consumable revenue,159669,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+rev_us_hp_9m26,US handpiece and consumable revenue,145247,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+rev_us_svc_fy21,US service revenue,680,USDk,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_svc_fy22,US service revenue,2698,USDk,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_us_svc_fy23,US service revenue,6620,USDk,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897824000004/prct_q42023earningsrelease.htm,
+rev_us_svc_fy24,US service revenue,11316,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000004/prct_q42024earningsrelease.htm,
+rev_us_svc_fy25,US service revenue,17709,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+rev_us_svc_9m26,US service revenue,18875,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+rev_ous_fy21,Revenue outside the US,5525,USDk,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_ous_fy22,Revenue outside the US,7246,USDk,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_ous_fy23,Revenue outside the US,11894,USDk,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897824000004/prct_q42023earningsrelease.htm,
+rev_ous_fy24,Revenue outside the US,24026,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000004/prct_q42024earningsrelease.htm,
+rev_ous_fy25,Revenue outside the US,37676,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+rev_ous_9m26,Revenue outside the US,34659,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+rev_total_fy21,Total revenue,34473,USDk,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_total_fy22,Total revenue,75014,USDk,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897823000008/prct_q42022earningsrelease.htm,
+rev_total_fy23,Total revenue,136191,USDk,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897824000004/prct_q42023earningsrelease.htm,
+rev_total_fy24,Total revenue,224498,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000004/prct_q42024earningsrelease.htm,
+rev_total_fy25,Total revenue,308054,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+rev_total_9m26,Total revenue,275922,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+gross_profit_q1_25,Gross profit,44.2,USDm,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+gross_profit_q2_25,Gross profit,51.7,USDm,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+gross_profit_q3_25,Gross profit,54.0,USDm,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+gross_profit_q4_25,Gross profit,46.3,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+gross_profit_q1_26,Gross profit,53.9,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+gross_profit_q2_26,Gross profit,62.4,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+gross_profit_q3_26,Gross profit,65.1,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+rnd_q1_25,Research and development,16.4,USDm,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+rnd_q2_25,Research and development,17.6,USDm,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+rnd_q3_25,Research and development,18.2,USDm,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+rnd_q4_25,Research and development,19.1,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+rnd_q1_26,Research and development,21.5,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+rnd_q2_26,Research and development,20.1,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+rnd_q3_26,Research and development,20.0,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+sga_q1_25,"Selling, general and administrative",55.2,USDm,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+sga_q2_25,"Selling, general and administrative",56.3,USDm,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+sga_q3_25,"Selling, general and administrative",59.0,USDm,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+sga_q4_25,"Selling, general and administrative",58.3,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+sga_q1_26,"Selling, general and administrative",65.1,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+sga_q2_26,"Selling, general and administrative",69.7,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+sga_q3_26,"Selling, general and administrative",72.5,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+net_loss_q1_25,Net loss,-24.7,USDm,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+net_loss_q2_25,Net loss,-19.6,USDm,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+net_loss_q3_25,Net loss,-21.4,USDm,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+net_loss_q4_25,Net loss,-29.8,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+net_loss_q1_26,Net loss,-31.6,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+net_loss_q2_26,Net loss,-26.9,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+net_loss_q3_26,Net loss,-26.5,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+adj_ebitda_q1_25,Adjusted EBITDA,-15808,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+adj_ebitda_q2_25,Adjusted EBITDA,-7994,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+adj_ebitda_q3_25,Adjusted EBITDA,-7395,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+adj_ebitda_q4_25,Adjusted EBITDA,-19013,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+adj_ebitda_q1_26,Adjusted EBITDA,-18122,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+adj_ebitda_q2_26,Adjusted EBITDA,-11330,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+adj_ebitda_q3_26,Adjusted EBITDA,-9822,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+cfo_q1_25,Cash from operations,-17.0,USDm,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q2_25,Cash from operations,-15.0,USDm,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q3_25,Cash from operations,-6.6,USDm,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q4_25,Cash from operations,-10.3,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q1_26,Cash from operations,-38.1,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q2_26,Cash from operations,-19.3,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,quarters derived from year-to-date figures
+cfo_q3_26,Cash from operations,-9.0,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,quarters derived from year-to-date figures
+dna_q1_25,Depreciation and amortisation,1475,USDk,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000022/prct_q12025earningsrelease.htm,
+dna_q2_25,Depreciation and amortisation,1588,USDk,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000041/prct_q22025earningsrelease.htm,
+dna_q3_25,Depreciation and amortisation,1619,USDk,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897825000049/prct_q32025earningsrelease.htm,
+dna_q4_25,Depreciation and amortisation,1709,USDk,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+dna_q1_26,Depreciation and amortisation,1735,USDk,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+dna_q2_26,Depreciation and amortisation,1989,USDk,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+dna_q3_26,Depreciation and amortisation,2539,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+capex_fy21,Capital spending,0.6,USDm,FY21,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,FY23 is the San Jose fit-out
+capex_fy22,Capital spending,2.7,USDm,FY22,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,FY23 is the San Jose fit-out
+capex_fy23,Capital spending,25.2,USDm,FY23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,FY23 is the San Jose fit-out
+capex_fy24,Capital spending,4.4,USDm,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,FY23 is the San Jose fit-out
+capex_fy25,Capital spending,9.4,USDm,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,FY23 is the San Jose fit-out
+capex_q1_26,Capital spending,2.9,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,FY23 is the San Jose fit-out
+capex_q2_26,Capital spending,3.0,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,FY23 is the San Jose fit-out
+capex_q3_26,Capital spending,0.7,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,FY23 is the San Jose fit-out
+sbc_fy24,Stock pay expense,31840,USDk,FY24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+sbc_fy25,Stock pay expense,47603,USDk,FY25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+sbc_9m26,Stock pay expense,42686,USDk,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+sbc_q326_cogs,Stock pay by line: cogs,3087,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+sbc_q326_rnd,Stock pay by line: rnd,3605,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+sbc_q326_sga,Stock pay by line: sga,10027,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+sbc_q326_capitalised,Stock pay by line: capitalised,-1639,USDk,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+cash_2021,"Cash and equivalents, period end",304.3,USDm,2021,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,excludes 3.0 restricted at Q3 26
+cash_2022,"Cash and equivalents, period end",221.9,USDm,2022,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,excludes 3.0 restricted at Q3 26
+cash_2023,"Cash and equivalents, period end",257.2,USDm,2023,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,excludes 3.0 restricted at Q3 26
+cash_2024,"Cash and equivalents, period end",333.7,USDm,2024,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,excludes 3.0 restricted at Q3 26
+cash_2025,"Cash and equivalents, period end",286.5,USDm,2025,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,excludes 3.0 restricted at Q3 26
+cash_q1_26,"Cash and equivalents, period end",245.6,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,excludes 3.0 restricted at Q3 26
+cash_q2_26,"Cash and equivalents, period end",227.9,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,excludes 3.0 restricted at Q3 26
+cash_q3_26,"Cash and equivalents, period end",218.4,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,excludes 3.0 restricted at Q3 26
+receivables_q4_25,"Trade receivables, net",83.5,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+receivables_q1_26,"Trade receivables, net",96.4,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+receivables_q2_26,"Trade receivables, net",107.6,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+receivables_q3_26,"Trade receivables, net",105.0,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+inventory_q4_25,Inventory,70.7,USDm,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+inventory_q1_26,Inventory,77.5,USDm,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000020/prct_q12026earningsrelease.htm,
+inventory_q2_26,Inventory,77.1,USDm,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000028/prct_q22026earningsrelease.htm,
+inventory_q3_26,Inventory,81.4,USDm,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+allowance,Allowance for doubtful accounts,2215,USDk,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,"1,059 at end 2025"
+deferred_rev,Deferred revenue,15.6,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,13.0 at end 2025
+lease_liab,Lease liability,25.2,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+sales_lease_rec,"Sales-type lease receivable, net",6.2,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+loan,"Term loan principal, CIBC",52,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,matures 1 Oct 2028
+loan_rate,Term loan interest rate,6.1,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,SOFR (floor 1.5%) + 2.25%
+loan_trigger,Available cash below which covenants apply,100,USDm,2026-09,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000034/prct-20260923.htm,third amendment
+dso,Days of sales in receivables,98,days,Q3'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,105.0/98.291*92
+shares_out_2021,"Shares outstanding, period end",43.7,millions,2021,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+shares_out_2022,"Shares outstanding, period end",44.8,millions,2022,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+shares_out_2023,"Shares outstanding, period end",50.8,millions,2023,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+shares_out_2024,"Shares outstanding, period end",54.7,millions,2024,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+shares_out_2025,"Shares outstanding, period end",56.3,millions,2025,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+shares_out_q1_26,"Shares outstanding, period end",56.9,millions,Q1'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+shares_out_q2_26,"Shares outstanding, period end",57.2,millions,Q2'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+shares_out_q3_26,"Shares outstanding, period end",57.4,millions,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+shares_cover,"Shares outstanding, 10-Q cover",57.536121,millions,2026-10-29,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+options_out,Options outstanding,3.934,millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+options_strike,Average option strike,18.55,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+options_ex,Options exercisable,2.912,millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,average strike 13.97
+rsu,Unvested restricted stock units,4.736,millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,average grant value 31.10
+rsu_granted,Restricted stock units awarded,3.709,millions,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,average grant value 24.38
+psu,Performance stock units,0.336,millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+rsu_unrec,Unrecognised cost of restricted units,125.6,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+opt_unrec,Unrecognised cost of options,17.7,USDm,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+antidil,Shares left out of loss per share,9.544,millions,Q3'26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+diluted_tsm,"Diluted shares, treasury method",64.19,millions,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,57.536 + options net 1.58 + RSU 4.736 + PSU 0.336; screen uses 67.1
+mcap_dil,Diluted market value,1994,USDm,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+ev_dil,Diluted enterprise value,1827,USDm,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,"cash 218.4, loan 52, leases left out"
+evergreen,"Yearly pool increase, stock plan",5,percent of shares,to 2031,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,plus 1% for the employee purchase plan; board can choose less
+pool,Shares left in stock plan,5.21,millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,plus 1.80 in purchase plan
+raise_ipo_px,IPO price,25,USD,2021-09,reported,https://www.sec.gov/Archives/edgar/data/1588978/000162828021018770/proceptbiorobotics424b4.htm,
+raise_2023_sh,"Shares sold, Aug 2023",4.422,millions,2023-08,reported,https://www.sec.gov/Archives/edgar/data/1588978/000162828023027186/procept-finalprospectussup.htm,"at 33.92, net about 140.2 before option"
+raise_2024_sh,"Shares sold, Oct 2024",1.923,millions,2024-10,reported,https://www.sec.gov/Archives/edgar/data/1588978/000162828024044305/proceptbiorobotics-424b5x1.htm,"at 91.00, net 163.8"
+nol_fed,US federal tax losses carried forward,446.9,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+nol_state,State tax losses carried forward,281.5,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+val_allow,Valuation allowance,183.0,USDm,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,full
+employees,Employees,888,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+us_base_q1_22,"US robots installed, period end",93,systems,Q1'22,reported,https://stockanalysis.com/stocks/prct/transcripts/538875-q1-2022/,call or release
+us_base_q2_22,"US robots installed, period end",114,systems,Q2'22,reported,https://stockanalysis.com/stocks/prct/transcripts/31423-q2-2022/,call or release
+us_base_q3_22,"US robots installed, period end",139,systems,Q3'22,reported,https://stockanalysis.com/stocks/prct/transcripts/40234-q3-2022/,call or release
+us_base_q4_22,"US robots installed, period end",167,systems,Q4'22,reported,https://stockanalysis.com/stocks/prct/transcripts/42406-q4-2022/,call or release
+us_base_q1_23,"US robots installed, period end",192,systems,Q1'23,reported,https://stockanalysis.com/stocks/prct/transcripts/57111-q1-2023/,call or release
+us_base_q2_23,"US robots installed, period end",233,systems,Q2'23,reported,https://stockanalysis.com/stocks/prct/transcripts/65577-q2-2023/,call or release
+us_base_q3_23,"US robots installed, period end",271,systems,Q3'23,reported,https://stockanalysis.com/stocks/prct/transcripts/85429-q3-2023/,call or release
+us_base_q4_23,"US robots installed, period end",315,systems,Q4'23,reported,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,call or release
+us_base_q1_24,"US robots installed, period end",354,systems,Q1'24,reported,https://stockanalysis.com/stocks/prct/transcripts/171445-q1-2024/,call or release
+us_base_q2_24,"US robots installed, period end",400,systems,Q2'24,reported,https://stockanalysis.com/stocks/prct/transcripts/180982-q2-2024/,call or release
+us_base_q3_24,"US robots installed, period end",445,systems,Q3'24,reported,https://stockanalysis.com/stocks/prct/transcripts/218050-q3-2024/,call or release
+us_base_q4_24,"US robots installed, period end",505,systems,Q4'24,reported,https://stockanalysis.com/stocks/prct/transcripts/240963-q4-2024/,call or release
+us_base_q1_25,"US robots installed, period end",547,systems,Q1'25,reported,https://stockanalysis.com/stocks/prct/transcripts/319893-q1-2025/,call or release
+us_base_q2_25,"US robots installed, period end",595,systems,Q2'25,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,call or release
+us_base_q3_25,"US robots installed, period end",653,systems,Q3'25,reported,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,call or release
+us_base_q4_25,"US robots installed, period end",718,systems,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,call or release
+us_base_q1_26,"US robots installed, period end",765,systems,Q1'26,reported,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,call or release
+us_base_q2_26,"US robots installed, period end",816,systems,Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,call or release
+us_base_q3_26,"US robots installed, period end",858,systems,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,call or release
+us_proc_q1_23,US procedures,3.0,thousands,Q1'23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q2_23,US procedures,3.6,thousands,Q2'23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q3_23,US procedures,4.3,thousands,Q3'23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q4_23,US procedures,5.6,thousands,Q4'23,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q1_24,US procedures,6.1,thousands,Q1'24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q2_24,US procedures,7.0,thousands,Q2'24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q3_24,US procedures,7.4,thousands,Q3'24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q4_24,US procedures,7.2,thousands,Q4'24,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q1_25,US procedures,9.3,thousands,Q1'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q2_25,US procedures,10.8,thousands,Q2'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q3_25,US procedures,11.0,thousands,Q3'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q4_25,US procedures,12.2,thousands,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,first disclosed Feb 2026
+us_proc_q1_26,US procedures,12.2,thousands,Q1'26,reported,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,first disclosed Feb 2026
+us_proc_q2_26,US procedures,13.1,thousands,Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,first disclosed Feb 2026
+us_proc_q3_26,US procedures,13.4,thousands,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,first disclosed Feb 2026
+proc_robot_month_q1_23,US procedures per robot per month,5.57,procedures,Q1'23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q2_23,US procedures per robot per month,5.65,procedures,Q2'23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q3_23,US procedures per robot per month,5.69,procedures,Q3'23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q4_23,US procedures per robot per month,6.37,procedures,Q4'23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q1_24,US procedures per robot per month,6.08,procedures,Q1'24,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q2_24,US procedures per robot per month,6.19,procedures,Q2'24,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q3_24,US procedures per robot per month,5.84,procedures,Q3'24,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q4_24,US procedures per robot per month,5.05,procedures,Q4'24,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q1_25,US procedures per robot per month,5.89,procedures,Q1'25,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q2_25,US procedures per robot per month,6.3,procedures,Q2'25,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q3_25,US procedures per robot per month,5.88,procedures,Q3'25,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q4_25,US procedures per robot per month,5.93,procedures,Q4'25,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q1_26,US procedures per robot per month,5.48,procedures,Q1'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q2_26,US procedures per robot per month,5.52,procedures,Q2'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+proc_robot_month_q3_26,US procedures per robot per month,5.34,procedures,Q3'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,procedures / average of opening and closing base / 3
+hp_units_q1_22,US handpieces sold,1400,units,Q1'22,reported,https://stockanalysis.com/stocks/prct/transcripts/538875-q1-2022/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q2_22,US handpieces sold,1740,units,Q2'22,reported,https://stockanalysis.com/stocks/prct/transcripts/31423-q2-2022/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q3_22,US handpieces sold,2300,units,Q3'22,reported,https://stockanalysis.com/stocks/prct/transcripts/40234-q3-2022/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q4_22,US handpieces sold,2960,units,Q4'22,reported,https://stockanalysis.com/stocks/prct/transcripts/42406-q4-2022/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q1_23,US handpieces sold,3400,units,Q1'23,reported,https://stockanalysis.com/stocks/prct/transcripts/57111-q1-2023/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q2_23,US handpieces sold,3904,units,Q2'23,reported,https://stockanalysis.com/stocks/prct/transcripts/65577-q2-2023/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q3_23,US handpieces sold,4873,units,Q3'23,reported,https://stockanalysis.com/stocks/prct/transcripts/85429-q3-2023/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q4_23,US handpieces sold,6400,units,Q4'23,reported,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q1_24,US handpieces sold,6811,units,Q1'24,reported,https://stockanalysis.com/stocks/prct/transcripts/171445-q1-2024/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q3_24,US handpieces sold,8740,units,Q3'24,reported,https://stockanalysis.com/stocks/prct/transcripts/218050-q3-2024/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q4_24,US handpieces sold,8750,units,Q4'24,reported,https://stockanalysis.com/stocks/prct/transcripts/240963-q4-2024/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q1_25,US handpieces sold,11235,units,Q1'25,reported,https://stockanalysis.com/stocks/prct/transcripts/319893-q1-2025/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q2_25,US handpieces sold,12750,units,Q2'25,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q3_25,US handpieces sold,13225,units,Q3'25,reported,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q4_25,US handpieces sold,9400,units,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,some rounded or backed out of revenue / price; Q2'24 not disclosed
+hp_units_q1_26,"US handpieces sold, implied",11590,units,Q1'26,inference,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,"procedures x stated handpiece-to-procedure ratio (95%, 98%, 106%)"
+hp_units_q2_26,"US handpieces sold, implied",12840,units,Q2'26,inference,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,"procedures x stated handpiece-to-procedure ratio (95%, 98%, 106%)"
+hp_units_q3_26,"US handpieces sold, implied",14200,units,Q3'26,inference,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,"procedures x stated handpiece-to-procedure ratio (95%, 98%, 106%)"
+hp_price_q1_22,US handpiece price,3000,USD,Q1'22,reported,https://stockanalysis.com/stocks/prct/transcripts/538875-q1-2022/,approximate
+hp_price_q3_22,US handpiece price,3100,USD,Q3'22,reported,https://stockanalysis.com/stocks/prct/transcripts/40234-q3-2022/,approximate
+hp_price_q1_23,US handpiece price,3140,USD,Q1'23,reported,https://stockanalysis.com/stocks/prct/transcripts/57111-q1-2023/,approximate
+hp_price_q2_23,US handpiece price,3110,USD,Q2'23,reported,https://stockanalysis.com/stocks/prct/transcripts/65577-q2-2023/,approximate
+hp_price_q3_23,US handpiece price,3140,USD,Q3'23,reported,https://stockanalysis.com/stocks/prct/transcripts/85429-q3-2023/,approximate
+hp_price_q1_24,US handpiece price,3200,USD,Q1'24,reported,https://stockanalysis.com/stocks/prct/transcripts/171445-q1-2024/,approximate
+hp_price_q4_24,US handpiece price,3200,USD,Q4'24,reported,https://stockanalysis.com/stocks/prct/transcripts/240963-q4-2024/,approximate
+hp_price_q1_25,US handpiece price,3200,USD,Q1'25,reported,https://stockanalysis.com/stocks/prct/transcripts/319893-q1-2025/,approximate
+hp_price_q4_25,US handpiece price,3340,USD,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,approximate
+hp_price_q1_26,US handpiece price,3500,USD,Q1'26,reported,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,approximate
+hp_price_q2_26,US handpiece price,3550,USD,Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,approximate
+hp_price_q3_26,US handpiece price,3570,USD,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,approximate
+sys_sold_q1_22,US robots sold,22,systems,Q1'22,reported,https://stockanalysis.com/stocks/prct/transcripts/538875-q1-2022/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q2_22,US robots sold,23,systems,Q2'22,reported,https://stockanalysis.com/stocks/prct/transcripts/31423-q2-2022/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q3_22,US robots sold,26,systems,Q3'22,reported,https://stockanalysis.com/stocks/prct/transcripts/40234-q3-2022/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q4_22,US robots sold,28,systems,Q4'22,reported,https://stockanalysis.com/stocks/prct/transcripts/42406-q4-2022/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q1_23,US robots sold,25,systems,Q1'23,reported,https://stockanalysis.com/stocks/prct/transcripts/57111-q1-2023/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q2_23,US robots sold,40,systems,Q2'23,reported,https://stockanalysis.com/stocks/prct/transcripts/65577-q2-2023/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q3_23,US robots sold,38,systems,Q3'23,reported,https://stockanalysis.com/stocks/prct/transcripts/85429-q3-2023/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q4_23,US robots sold,44,systems,Q4'23,reported,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q1_24,US robots sold,38,systems,Q1'24,reported,https://stockanalysis.com/stocks/prct/transcripts/171445-q1-2024/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q2_24,US robots sold,47,systems,Q2'24,reported,https://stockanalysis.com/stocks/prct/transcripts/180982-q2-2024/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q3_24,US robots sold,45,systems,Q3'24,reported,https://stockanalysis.com/stocks/prct/transcripts/218050-q3-2024/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q4_24,US robots sold,60,systems,Q4'24,reported,https://stockanalysis.com/stocks/prct/transcripts/240963-q4-2024/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q1_25,US robots sold,43,systems,Q1'25,reported,https://stockanalysis.com/stocks/prct/transcripts/319893-q1-2025/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q2_25,US robots sold,51,systems,Q2'25,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q3_25,US robots sold,57,systems,Q3'25,reported,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q4_25,US robots sold,65,systems,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q1_26,US robots sold,49,systems,Q1'26,reported,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q2_26,US robots sold,65,systems,Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_sold_q3_26,US robots sold,62,systems,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,"Q2'25 has 3 replacements, Q1'26 2, Q2'26 14, Q3'26 20 (3 more not yet revenue)"
+sys_price_q1_23,US robot price,350,USDk,Q1'23,reported,https://stockanalysis.com/stocks/prct/transcripts/57111-q1-2023/,new-account price from Q2 25
+sys_price_q2_23,US robot price,370,USDk,Q2'23,reported,https://stockanalysis.com/stocks/prct/transcripts/65577-q2-2023/,new-account price from Q2 25
+sys_price_q3_23,US robot price,353,USDk,Q3'23,reported,https://stockanalysis.com/stocks/prct/transcripts/85429-q3-2023/,new-account price from Q2 25
+sys_price_q4_23,US robot price,376,USDk,Q4'23,reported,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,new-account price from Q2 25
+sys_price_q1_24,US robot price,373,USDk,Q1'24,reported,https://stockanalysis.com/stocks/prct/transcripts/171445-q1-2024/,new-account price from Q2 25
+sys_price_q2_24,US robot price,378,USDk,Q2'24,reported,https://stockanalysis.com/stocks/prct/transcripts/180982-q2-2024/,new-account price from Q2 25
+sys_price_q3_24,US robot price,432,USDk,Q3'24,reported,https://stockanalysis.com/stocks/prct/transcripts/218050-q3-2024/,new-account price from Q2 25
+sys_price_q4_24,US robot price,460,USDk,Q4'24,reported,https://stockanalysis.com/stocks/prct/transcripts/240963-q4-2024/,new-account price from Q2 25
+sys_price_q1_25,US robot price,435,USDk,Q1'25,reported,https://stockanalysis.com/stocks/prct/transcripts/319893-q1-2025/,new-account price from Q2 25
+sys_price_q2_25,US robot price,455,USDk,Q2'25,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,new-account price from Q2 25
+sys_price_q3_25,US robot price,435,USDk,Q3'25,reported,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,new-account price from Q2 25
+sys_price_q4_25,US robot price,425,USDk,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,new-account price from Q2 25
+sys_price_q1_26,US robot price,485,USDk,Q1'26,reported,https://stockanalysis.com/stocks/prct/transcripts/568920-q1-2026/,new-account price from Q2 25
+sys_price_q2_26,US robot price,495,USDk,Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,new-account price from Q2 25
+sys_price_q3_26,US robot price,495,USDk,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,new-account price from Q2 25
+replace_price,Price of a replacement robot after trade-in,315,USDk,Q3'26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,about 275 in Q1'26
+hp_excess_fy23,Handpieces sold above procedures done,12.6,percent,FY23,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,"units from calls; 2024 uses about 8,000 for Q2'24"
+hp_excess_fy24,Handpieces sold above procedures done,16.6,percent,FY24,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,"units from calls; 2024 uses about 8,000 for Q2'24"
+hp_excess_fy25,Handpieces sold above procedures done,7.6,percent,FY25,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,"units from calls; 2024 uses about 8,000 for Q2'24"
+hydros_uplift,More procedures at HYDROS accounts than AquaBeam accounts,35,percent,2026,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,not adjusted for account mix
+aqua_left,AquaBeam robots left in US at year end,350,systems,end 2026,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,range 340-360
+replace_ytd,US replacements shipped,36,systems,9M26,reported,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,plan was 5-10; now 50-60 for the year
+global_base,Robots installed worldwide,912,systems,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+surgeons,US surgeons doing the procedure,1300,surgeons,2026-03,consensus,https://stockanalysis.com/stocks/prct/transcripts/552969-td-cowen-46th-annual-health-care-conference/,said by the analyst
+aware,BPH patients who had heard of Aquablation,1.5,percent,2026-03,guidance,https://stockanalysis.com/stocks/prct/transcripts/552969-td-cowen-46th-annual-health-care-conference/,"company survey, 1-2%"
+g_rev26_first_lo,"2026 revenue, first guide low",410,USDm,2025-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,
+g_rev26_first_hi,"2026 revenue, first guide high",430,USDm,2025-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,
+g_rev26_lo,2026 revenue low,390,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,since 25 Feb 2026
+g_rev26_hi,2026 revenue high,410,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+g_proc26,2026 US procedures,54000,procedures,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,"was 60,000-64,000 in Feb, 54,000-56,000 in Aug"
+g_ebitda26_lo,2026 adjusted EBITDA low,-35,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,was -30
+g_ebitda26_hi,2026 adjusted EBITDA high,-30,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,was -17
+g_gm26,2026 gross margin,65,percent,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,about
+g_opex26_lo,2026 operating costs low,359,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,first guide 350
+g_opex26_hi,2026 operating costs high,363,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+g_ous26_lo,2026 revenue outside US low,50,USDm,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,
+g_ous26_hi,2026 revenue outside US high,51,USDm,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,
+g_green26_lo,2026 US new-account robots low,210,systems,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,
+g_green26_hi,2026 US new-account robots high,220,systems,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,
+g_sbc26,2026 stock pay,58.2,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+g_dna26,2026 depreciation,8.8,USDm,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,
+g_growth27_old,"2027 revenue growth, Feb target low",25,percent,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,range 25-30
+g_growth27_new,"2027 revenue growth, latest",20,percent,2026-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,approximately; base case
+g_ebitda27_lo,"2027 adjusted EBITDA, Feb target low",25,USDm,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,not repeated with the 20% growth figure
+g_ebitda27_hi,"2027 adjusted EBITDA, Feb target high",30,USDm,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,
+g_gm27_old,"2027 gross margin, Feb target low",68,percent,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,range 68-70
+g_gm27_lo,2027 gross margin low,66,percent,2026-12-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/805827-piper-sandler-38th-annual-healthcare-conference/,
+g_gm27_hi,2027 gross margin high,67,percent,2026-12-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/805827-piper-sandler-38th-annual-healthcare-conference/,
+g_gm_lt,Gross margin in 2-3 years,70,percent,2026-12-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/805827-piper-sandler-38th-annual-healthcare-conference/,
+g_ous27_lo,2027 revenue outside US low,60,USDm,2026-12-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/805827-piper-sandler-38th-annual-healthcare-conference/,
+g_ous27_hi,2027 revenue outside US high,65,USDm,2026-12-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/805827-piper-sandler-38th-annual-healthcare-conference/,
+g_cash_floor,Cash never below,175,USDm,2026-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,
+g_rev25_guide,"2025 revenue guide, highest",325.5,USDm,2025-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,actual 308.1
+g_hp25_guide,2025 US handpieces guide,52000,units,2025-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,"actual about 46,600"
+g_ebitda25_guide,2025 adjusted EBITDA guide,-35,USDm,2025-11-04,guidance,https://stockanalysis.com/stocks/prct/transcripts/371468-q3-2025/,actual -50.2
+g_rev24_first,"2024 revenue, first guide",210,USDm,2024-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,actual 224.5
+g_rev23_first,"2023 revenue, first guide",125,USDm,2023-02,guidance,https://stockanalysis.com/stocks/prct/transcripts/42406-q4-2022/,actual 136.2
+q426_implied_lo,"Q4 26 revenue implied by guide, low",114.1,USDm,Q4'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,390 less 275.9
+q426_implied_hi,"Q4 26 revenue implied by guide, high",134.1,USDm,Q4'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,410 less 275.9
+q426_implied_proc,Q4 26 US procedures implied,15300,procedures,Q4'26,inference,https://stockanalysis.com/stocks/prct/transcripts/723929-q3-2026/,"54,000 less 38,700; +25% y/y"
+q426_implied_ebitda_lo,"Q4 26 adjusted EBITDA implied, low",4.3,USDm,Q4'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,-35 less -39.3
+q426_implied_ebitda_hi,"Q4 26 adjusted EBITDA implied, high",9.3,USDm,Q4'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000036/prct_q32026earningsrelease.htm,-30 less -39.3
+cons_rev_2026,"Revenue, analyst average",394.79,USDm,2026,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 391.76, high 397.45; 10 analysts"
+cons_eps_2026,"Earnings per share, analyst average",-1.72,USD,2026,consensus,FMP connector (see raw/fmp_estimates.json),secondary
+cons_rev_2027,"Revenue, analyst average",473.08,USDm,2027,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 461.6, high 480.03; 10 analysts"
+cons_eps_2027,"Earnings per share, analyst average",-1.24,USD,2027,consensus,FMP connector (see raw/fmp_estimates.json),secondary
+cons_rev_2028,"Revenue, analyst average",551.45,USDm,2028,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 508.99, high 583.33; 11 analysts"
+cons_eps_2028,"Earnings per share, analyst average",-0.89,USD,2028,consensus,FMP connector (see raw/fmp_estimates.json),secondary
+cons_rev_2029,"Revenue, analyst average",619.8,USDm,2029,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 598.45, high 632.94; 5 analysts"
+cons_eps_2029,"Earnings per share, analyst average",-0.43,USD,2029,consensus,FMP connector (see raw/fmp_estimates.json),secondary
+cons_rev_2030,"Revenue, analyst average",705.9,USDm,2030,consensus,FMP connector (see raw/fmp_estimates.json),"secondary; low 681.59, high 720.87; 5 analysts"
+cons_eps_2030,"Earnings per share, analyst average",0.64,USD,2030,consensus,FMP connector (see raw/fmp_estimates.json),secondary
+cons_q426,Q4 26 revenue implied by consensus,118.9,USDm,Q4'26,inference,FMP connector (see raw/fmp_estimates.json),394.8 less 275.9
+pt_avg,Average price target,25.42,USD,2026-12-25,consensus,https://stockanalysis.com/stocks/prct/forecast/,"secondary; 15 analysts, range 16-36, Hold"
+short_int,Shares sold short,8.37,millions,2026-12,reported,https://stockanalysis.com/stocks/prct/statistics/,secondary; about 14.5% of shares
+tariff25,Tariff cost,1.3,USDm,2025,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+tariff26_lo,Tariff cost guide low,5,USDm,2026,guidance,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,high 6
+tariff_refund,Tariff refunds booked,3.2,USDm,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,call gives 2.9 in Q2'26
+gm_q226_ex,Gross margin without the refund,63.0,percent,Q2'26,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,(62.4-2.9)/94.5; reported 66.0
+field_action,Field action cost,1.5,USDm,Q4'25,reported,https://stockanalysis.com/stocks/prct/transcripts/410011-q4-2025/,
+gm_q425,Gross margin,60.6,percent,Q4'25,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000002/prct_q42025earningsrelease.htm,
+us_share,US share of revenue,87,percent,9M26,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000039/prct-20260930.htm,
+apc5376_23,"Hospital payment, Aquablation",8558,USD,2023,reported,https://stockanalysis.com/stocks/prct/transcripts/42406-q4-2022/,secondary; company on call
+apc5376_24,"Hospital payment, Aquablation",8800,USD,2024,reported,https://stockanalysis.com/stocks/prct/transcripts/123823-q4-2023/,secondary; approximate
+apc5376_25,"Hospital payment, Aquablation",9247,USD,2025,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,secondary; company on call
+apc5376_26,"Hospital payment, level 6 urology group",9672,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/holmium-laser-coding-and-payment-guide.pdf,secondary; listed for other codes in the same group
+apc5376_27p,"Hospital payment, level 6 urology group",10797,USD,2027 proposed,reported,https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22739.htm,approximate; quoted for code 52443 in the same group; final rate not found
+apc5375_26,"Hospital payment, laser and HoLEP",5478,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/Prostate_Health_Coding_and_Payment_Guide.pdf,secondary; company says TURP is in the same group
+apc5374_26,"Hospital payment, level 4 urology group (Rezum)",3601.33,USD,2026,reported,https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22739.htm,group rate in Federal Register; Rezum placed there per Boston Scientific guide
+asc_laser_26,"Surgery-centre payment, laser and HoLEP",2730,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/Prostate_Health_Coding_and_Payment_Guide.pdf,secondary
+asc_aqua_25p,"Surgery-centre payment, Aquablation",6666,USD,2025 proposed,reported,https://stockanalysis.com/stocks/prct/transcripts/180982-q2-2024/,secondary; latest found
+apc5193_25,"Hospital payment, artery embolisation",11341,USD,2025,reported,https://www.terumois.com/en-us/procedural/embolization/EMBO-Reimbursement-Guide.pdf,secondary; from search extract; link gave 404 on recheck
+cost_aqua_26,"Average hospital cost of an Aquablation case, per Medicare claims",10342,USD,2026 rule,reported,https://www.govinfo.gov/content/pkg/FR-2025-11-25/html/2025-20907.htm,"7,557 claims; group average 9,746"
+cost_gap_26,Medicare payment less average cost,-670,USD,2026,inference,https://www.govinfo.gov/content/pkg/FR-2025-11-25/html/2025-20907.htm,"9,672 less 10,342"
+rvu_aqua_26p,"Total payment units, Aquablation surgeon",16.14,RVU,2026 proposed,reported,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,secondary; company on call
+pfs_aqua_26p,"Surgeon fee, Aquablation",539.09,USD,2026 proposed units,inference,https://stockanalysis.com/stocks/prct/transcripts/338172-q2-2025/,16.14 x 33.4009; final fee not found
+pfs_laser_26,"Surgeon fee, laser",528,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/Prostate_Health_Coding_and_Payment_Guide.pdf,secondary
+pfs_holep_26,"Surgeon fee, HoLEP",657,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/Prostate_Health_Coding_and_Payment_Guide.pdf,secondary
+pfs_rezum_off_26,"Office payment, Rezum",3398,USD,2026,reported,https://www.bostonscientific.com/content/dam/bostonscientific/Reimbursement/Urology/pdf/Prostate_Health_Coding_and_Payment_Guide.pdf,secondary
+wrvu,"Work value, Aquablation",10.25,RVU,2026,reported,https://www.govinfo.gov/content/pkg/FR-2025-11-05/html/2025-19787.htm,"TURP 10.00, laser 10.05, HoLEP 13.00; clinicians asked 13-14; review again in 3 years"
+cf_27,"Doctor fee conversion factor, most doctors",32.6286,USD,2027 final,reported,https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22743.htm,33.4009 in 2026; -2.31 percent
+opps_up_27,Overall hospital outpatient rate increase,2.3,percent,2027 final,reported,https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22739.htm,
+cms_0421t_23,"Medicare patients, Aquablation",5541,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_0421t_24,"Medicare patients, Aquablation",8772,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_52601_23,"Medicare patients, TURP",38742,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_52601_24,"Medicare patients, TURP",36817,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_52648_23,"Medicare patients, Laser vaporisation",13686,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_52648_24,"Medicare patients, Laser vaporisation",12483,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_52649_23,"Medicare patients, HoLEP",8696,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_52649_24,"Medicare patients, HoLEP",9868,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_52441_23,"Medicare patients, UroLift",19313,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_52441_24,"Medicare patients, UroLift",14201,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_53854_23,"Medicare patients, Rezum",5890,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_53854_24,"Medicare patients, Rezum",4724,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_37243off_23,"Medicare patients, Artery embolisation in office (all organs)",3300,patients,2023,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; see raw CSV
+cms_37243off_24,"Medicare patients, Artery embolisation in office (all organs)",5656,patients,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,fee-for-service only; sum of doctor-level place groups
+cms_aqua_docs_24,Doctors billing Aquablation to Medicare,1091,doctors,2024,reported,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,700 in 2023
+cms_share_24,"Aquablation share of resective operations, Medicare",12.9,percent,2024,inference,https://data.cms.gov/data-api/v1/dataset/6fea9d79-0129-4e4c-b1b8-23cd86a4f435/data,"8,772 of about 67,940"
+mkt_ops,US BPH operations a year,400000,procedures,2024,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+mkt_resect,US resective BPH operations a year,300000,procedures,2024,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,
+mkt_hosp,US hospitals doing them,2700,hospitals,2025,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,"investor day says 2,800"
+mkt_share25,"Share of 400,000",10.8,percent,2025,inference,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,"43,300 / 400,000"
+mkt_drop,"Men who stop BPH drugs each year, US",1100000,men,2026,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,
+idn,Large hospital groups with a relationship,17,groups,2026,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,
+retreat_turp3,"Second operation within 3 years, through-the-urethra surgery",4.4,percent,2025 report,reported,https://www.niddk.nih.gov/-/media/Files/Strategic-Plans/urologic/2025/UDA-ADR-BPHLUTS-2025_508.pdf,office methods 12.8
+water_n,WATER patients treated,181,patients,5 years,reported,https://pubmed.ncbi.nlm.nih.gov/35150215/,randomised v TURP; registry 184
+water_safety_a,"WATER safety events, Aquablation",26,percent,3 months,reported,https://pubmed.ncbi.nlm.nih.gov/35150215/,TURP 42
+water_ejac_a,"WATER ejaculation loss, Aquablation",7,percent,,reported,https://pubmed.ncbi.nlm.nih.gov/35150215/,TURP 25
+water_retreat5,WATER second operation within 5 years,5.2,percent,5 years,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,WATER II 3.0
+water2_transf,WATER II transfusion in hospital,5.9,percent,,reported,https://pubmed.ncbi.nlm.nih.gov/37115632/,"101 men, 80-150 mL, no control group"
+open_transf,OPEN WATER transfusion,2.7,percent,,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12734733/,178 men; 7.9% returned to theatre
+real_transf_co,"Transfusion or return for bleeding, company count",0.2,percent,"70,270 procedures",reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12907779/,"numerator is voluntary FDA reports, so probably too low"
+readmit_rr30,"30-day readmission, Aquablation v HoLEP, ratio",4.84,ratio,"2,104 matched men",reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13635371/,95% range 3.32-7.06; vanishes when 2023 cases left out
+w3_n,WATER III patients operated,186,patients,3 months,reported,https://pubmed.ncbi.nlm.nih.gov/41638951/,only 66 randomised and measurable
+w3_comp_a,"WATER III complications, Aquablation",40.8,percent,3 months,reported,https://pubmed.ncbi.nlm.nih.gov/41638951/,laser 56.8
+w3_ejac_a,"WATER III ejaculation loss, Aquablation",14.8,percent,,reported,https://pubmed.ncbi.nlm.nih.gov/41638951/,laser 77.1
+ma_flow,"Flow rate gap, Aquablation less laser",-5.66,mL/s,6 studies,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13635371/,residual urine +23.4 mL
+incid_cancer_a,"Hidden cancer found in tissue, Aquablation",0.3,percent,,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449194/,HoLEP 6.0
+maude_deaths,FDA device reports coded death,38,reports,2017 to Nov 2026,reported,"https://api.fda.gov/device/event.json?search=device.manufacturer_d_name:""procept""","11 in 2024, 4 in 2025, 10 in 2026 to date; reports do not prove cause and may repeat"
+maude_inj,FDA device reports coded injury,776,reports,2017 to Nov 2026,reported,"https://api.fda.gov/device/event.json?search=device.manufacturer_d_name:""procept""",
+maude_malf,FDA device reports coded malfunction,689,reports,2017 to Nov 2026,reported,"https://api.fda.gov/device/event.json?search=device.manufacturer_d_name:""procept""",
+w4_n,WATER IV patients,280,patients,enrolled by Q2'26,reported,https://stockanalysis.com/stocks/prct/transcripts/657325-q2-2026/,"210 v 70, against prostate removal"
+w4_pcd,WATER IV registry primary completion,202707,yyyymm,registry,reported,https://clinicaltrials.gov/study/NCT06651632,"company says 6-month data at AUA, May 2027"
+w4as_n,WATER IV watch-and-wait study size,333,patients,started 2026-09-11,reported,https://clinicaltrials.gov/study/NCT07650448,primary completion Dec 2028
+pc_early_n,Early cancer study patients at 12 months,37,patients,2026,guidance,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000007/investordaypresentationf.htm,about 7% needed more treatment at 1 year; 124 treated
+cap_n,CAPTAIN trial patients (Profound),211,patients,2026-12-07,reported,https://www.urologytimes.com/view/tulsa-shows-functional-benefits-over-prostatectomy-in-captain-trial,secondary
+cap_both_t,"CAPTAIN: kept continence and erections, TULSA",60,percent,2026-12-07,reported,https://www.urologytimes.com/view/tulsa-shows-functional-benefits-over-prostatectomy-in-captain-trial,secondary; surgery 32
+protect_death,"ProtecT: 15-year prostate cancer deaths, watch and wait",3.1,percent,15 years,reported,https://pubmed.ncbi.nlm.nih.gov/36912538/,"surgery 2.2, radiation 2.9"
+pat_first,First US patent expiry year,2028,year,,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000009/prct-20251231.htm,"73 US patents, 2028-2042"
+blk,BlackRock holding,8.2,percent,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000201238326002861/xslSCHEDULE_13G_X02/primary_doc.xml,4.65M shares; 5.9% in April proxy
+ab,AllianceBernstein holding,0.3,percent,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1588978/000110944826000179/xslSCHEDULE_13G_X02/primary_doc.xml,"proxy still shows 3.42M, 6.0%"
+vang,Vanguard Capital Management holding,4.96,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1588978/000210011926001659/xslSCHEDULE_13G_X02/primary_doc.xml,2.85M shares
+zadno,Former CEO Zadno holding,2.9,percent,2026-04-10,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000017/prct-20260422.htm,1.68M shares
+dno,Officers and directors,4.0,percent,2026-04-10,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000017/prct-20260422.htm,
+ceo_pay,CEO Wood total pay,16.78,USDm,2025,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000017/prct-20260422.htm,mostly one-off joining awards
+desai_buy,Director Desai open-market buys,426262,shares,2026-03-05 to 09,reported,FMP connector (see raw/fmp_insider_trades.json),secondary; about 10.5M USD at 23.33-26.41
+wood_buy,CEO Wood open-market buy,23900,shares,2026-08-07,reported,FMP connector (see raw/fmp_insider_trades.json),secondary; at 20.85
+bonus25,2025 bonus paid against target,80,percent,2025,reported,https://www.sec.gov/Archives/edgar/data/1588978/000158897826000017/prct-20260422.htm,revenue missed the plan minimum; board used discretion
+evs_prct,"Enterprise value / last-12-month sales, PRCT",4.66,times,2026-12-25,reported,https://stockanalysis.com/stocks/prct/statistics/,secondary
+evs_isrg,"Enterprise value / last-12-month sales, ISRG",12.77,times,2026-12-25,reported,https://stockanalysis.com/stocks/isrg/statistics/,secondary
+evs_gkos,"Enterprise value / last-12-month sales, GKOS",23.6,times,2026-12-25,reported,https://stockanalysis.com/stocks/gkos/statistics/,secondary
+evs_prof,"Enterprise value / last-12-month sales, PROF",8.97,times,2026-12-25,reported,https://stockanalysis.com/stocks/prof/statistics/,secondary
+evs_bbnx,"Enterprise value / last-12-month sales, BBNX",9.37,times,2026-12-25,reported,https://stockanalysis.com/stocks/bbnx/statistics/,secondary
+evs_tmdx,"Enterprise value / last-12-month sales, TMDX",5.23,times,2026-12-25,reported,https://stockanalysis.com/stocks/tmdx/statistics/,secondary
+evs_irtc,"Enterprise value / last-12-month sales, IRTC",5.04,times,2026-12-25,reported,https://stockanalysis.com/stocks/irtc/statistics/,secondary
+evs_sibn,"Enterprise value / last-12-month sales, SIBN",4.7,times,2026-12-25,reported,https://stockanalysis.com/stocks/sibn/statistics/,secondary
+evs_stxs,"Enterprise value / last-12-month sales, STXS",2.76,times,2026-12-25,reported,https://stockanalysis.com/stocks/stxs/statistics/,secondary
+evs_focl,"Enterprise value / last-12-month sales, FOCL",1.48,times,2026-12-25,reported,https://stockanalysis.com/stocks/focl/statistics/,secondary
+evs_insp,"Enterprise value / last-12-month sales, INSP",1.44,times,2026-12-25,reported,https://stockanalysis.com/stocks/insp/statistics/,secondary
+evs_inmd,"Enterprise value / last-12-month sales, INMD",0.52,times,2026-12-25,reported,https://stockanalysis.com/stocks/inmd/statistics/,secondary
+deal_neotract,"NeoTract (UroLift) to Teleflex, upfront",725,USDm,2017,reported,https://investors.teleflex.com/news/news-details/2017/Teleflex-Incorporated-to-Acquire-NeoTract/default.aspx,plus up to 375
+deal_teleflex_sale,Teleflex sells acute care and UroLift units,530,USDm,2025-12,reported,https://investors.teleflex.com/news/news-details/2025/Teleflex-Announces-Sale-of-Acute-Care-Interventional-Urology-and-OEM-Businesses-for-2-03-Billion/default.aspx,two units together
+deal_nxthera,"NxThera (Rezum) to Boston Scientific, upfront",306,USDm,2018-03,reported,https://www.sec.gov/Archives/edgar/data/0000885725/000088572518000017/form8-knxtheradefinitiveag.htm,secondary; plus up to 100; from search extract
+deal_inari,Inari to Stryker,4900,USDm,2025-01,reported,https://investors.stryker.com/press-releases/news-details/2025/Stryker-announces-definitive-agreement-to-acquire-Inari-Medical-Inc.-providing-entry-into-high-growth-peripheral-vascular-segment/default.aspx,secondary; about 8 times 2024 sales of about 603; from search extract
+deal_shockwave,"Shockwave to J&J, enterprise value",13100,USDm,2024-04,reported,https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-shockwave-medical,secondary; about 14 times 2024 sales guide of 910-930; from search extract
+deal_axonics,"Axonics to Boston Scientific, enterprise value",3300,USDm,2024,reported,"https://news.bostonscientific.com/2024-01-08-Boston-Scientific-announces-agreement-to-acquire-Axonics,-Inc",secondary; about 9-10 times sales
+deal_asensus,Asensus to Karl Storz,95,USDm,2024-08,reported,https://www.sec.gov/Archives/edgar/data/876378/000143774924027539/ex_717520.htm,secondary; 0.35 a share; about
+teleflex_uro,Teleflex interventional urology sales,71.8,USDm,Q3'25,reported,https://finviz.com/news/220554/teleflex-reports-third-quarter-financial-results-and-full-year-2025-outlook,secondary; -13.9% y/y; goodwill of 403.9 written off
