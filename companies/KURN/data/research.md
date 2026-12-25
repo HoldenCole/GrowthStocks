@@ -36,7 +36,7 @@ Words used: **MagnetOs** = Kuros's synthetic bone graft, a calcium phosphate wit
 | Cause of the +9.9M cash in Q3 2026 | Release, wires, German and English press. Could be stock or receivables release, a tariff refund, the bridge loan or option money. Not disclosed |
 | Tariff refund size | Not booked at 30 June 2026; no later statement found |
 | PARTNER trial result (30 patients, finished 2023) | ClinicalTrials.gov, PubMed, web search. No publication found, and no results posted in the registry |
-| Outcome of the inquiry into ex-director Arp | Company releases, Swiss press, 2025 report. Nothing after 18 Sept 2025 |
+| Outcome of the inquiry about a former director | Company releases, Swiss press, 2025 report. Nothing after 18 Sept 2025 |
 | Payments to US surgeons | The federal Open Payments site refused my tool (403) |
 | Named group-buying contracts | Only "national agreement(s)" of Dec 2025; no partner named |
 | Cerapedics sales | Private. Database guesses run from 5M to 250M; iData's 130M is used |
@@ -179,7 +179,7 @@ The top three customers were 3.8%, 3.4% and 2.3% of 2025 sales, against 24.7%, 1
 - CEO pay: CHF 1.12M in 2025, CHF 3.91M in 2024. Bonus is half sales, half adjusted EBITDA (tariffs and share pay left out); paid at 115%. [R] [2025 report][ar25]
 - **Insiders sold about 1.53M shares for CHF 22.5M in 2024, at CHF 8 to 20.90, and 0.62M for CHF 17.0M in 2025, at up to CHF 32.06.** They bought about 0.14M, mostly in one re-filed set of notices. [I] [SIX][sixi], `raw/insider_trades_six_2026-12-25.csv`
 - An executive bought 1,800 shares at CHF 17.00 on 22 Sept 2026, near the low.
-- **Audit chair Albert Arp left at once on 4 Sept 2025** "for personal and professional reasons". [R] [release][arp1] On 18 Sept Kuros said a newspaper alleged he left over passing on price-sensitive information. It opened an inquiry. [R] [release][arp] This is an allegation; no finding was found.
+- **The audit chair left the board at once on 4 Sept 2025** "for personal and professional reasons". [R] [release][arp1] On 18 Sept Kuros said a media outlet had asked about an allegation concerning the resignation. It was running an internal investigation, called the matter personal to the former director, and saw no effect on strategy, results or operations. [R] [release][arp] No finding was reported.
 
 ## I. Industry
 
