@@ -1,0 +1,5 @@
+**Trend: down, hard.** The price of $0.747 is 18% below a falling 50-day average ($0.91) and 57% below the 200-day average ($1.75). It lost 55% in three months and is 83% below its April high. It rose 12% in the last month from a low of $0.58 on 8 December. That is a bounce, not a new trend.
+
+**What matters for entry.** Support is near $0.63 and $0.60, inside my start range of $0.55 to $0.74. The price is one cent above that range. The middle, $0.67, is a better first price than today's. My buy-more range starts at $0.55, below the December low of $0.58. Sellers may appear at $1.05, $1.31 and $1.45. The stock has closed under $1 since 10 November, so a Nasdaq warning is likely, and a reverse split may follow. In four biotech splits I checked, the middle fall was 42% from a month before to three months after. There is no need to hurry.
+
+**Risk sizing.** The stock moves about 10% on an average day. The early look in 2027 and the main result in 2028 can take it to nearly nothing overnight, or lift it several times over. A stop order does not protect against that. Hold only what can be lost in full.

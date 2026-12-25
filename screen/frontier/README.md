@@ -87,7 +87,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model reviewed, being corrected |
+| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model done, two reviews: Watch at $0.747, one cent above my range of $0.55 to $0.74. One trial decides, and the cash may not last until its result |
 | [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Model and review done: Watch at $9.48, for one trial result only (second quarter of 2027). On price alone it is too dear: my range is $4.78 to $6.37 |
 | [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model done, in review. Final trial due in the first quarter of 2027 |
 | [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model and review done: Watch at $98.80, 16% above my range of $62 to $83. The first 2027 sales guide in late February decides |
