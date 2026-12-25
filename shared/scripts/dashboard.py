@@ -87,8 +87,8 @@ def company(t):
     sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(k if J['usd'] else 1) if J else 0)
     yr=10 if t in RULES['no_product_yet']['tickers'] else 5
     g=lambda n:(sales(n,fy[yr])/sales(n,fy[0]))**(1/yr)-1 if sales(n,fy[0])>0 else None
-    fr=R.get('frontier')
-    return dict(t=t,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
+    inb=t in RULES['idea_in_bull']['tickers']; fr=None if inb else R.get('frontier')
+    return dict(t=t,inBull=inb,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=z['px5'][1],x10=z['px10'][1],y5=z['yrs'][1],zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap','px5','px10','yrs')},znote=R.get('zone_note'),
         val={a:{b:sig(V[a][b]) for b in V[a]} for a in ('prob','val','p5','irr5','irr10','dcf','pvexit') if a in V},rev=R['reverse'],comps=R['comps'],fr=dict(title=R.get('frontier_title'),**{a:sig(fr[a]) for a in fr}) if fr else None,
         growth={n:sig(g(n)) for n in ('Bear','Base','Bull')},checks=[R['checks_n'],R['checks_pass']],tech={a:T[a] for a in ('support','resistance','maxdd','vol60','vol252','atr_pct','adv20','beta_iwm')},technote=md(note.read_text()) if note.exists() else '',
@@ -108,7 +108,7 @@ def broken(d,theme,was_off):
     L=RULES['limits']; o=[]; cap=d['px']*d['shares']*d['fx']; lim=L['max_cap_usd_m'] if was_off else L['remove_cap_usd_m']
     if not theme: o.append('It fits none of the frontier themes')
     if d['about']['country'] not in RULES['countries']['allowed']: o.append(f"Based in {d['about']['country']}, outside the countries you chose")
-    if not d['fr']: o.append('No big idea: it is a mature company')
+    if not d['fr'] and not d['inBull']: o.append('No big idea: it is a mature company')
     if cap>lim: o.append(f'Too large at ${cap/1000:.0f}B, over the ${lim/1000:.0f}B limit')
     if d['growth']['Bull'] is not None and d['growth']['Bull']<L['min_bull_growth']: o.append(f"Too slow: {d['growth']['Bull']:.0%} a year even in my bull case, under the {L['min_bull_growth']:.0%} floor")
     if (dt.date.today()-dt.date.fromisoformat(d['pxDate'])).days>L['max_price_age_days']: o.append(f"No price since {d['pxDate']}: it may be delisted or bought")

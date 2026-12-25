@@ -1,5 +1,5 @@
 id,description,value,unit,period_or_asof,type,source_url,note
-px_last,"Share price, Nasdaq close",8.42,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
+px_last,"Share price, Nasdaq close",8.34,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
 px_52w_high,52-week high,34.475,USD,2026-05-11,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
 px_52w_low,52-week low,6.78,USD,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,secondary
 px_adv_60d,"Average value traded a day, 60 days",3720000,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/ocs/history?range=1Y&period=Daily,own sum from daily data
@@ -331,8 +331,8 @@ ms_us,"People with MS, US",744781,people,study,reported,https://pubmed.ncbi.nlm.
 ded_us,US adults with a dry eye diagnosis,16.4,m people,2013,reported,https://pubmed.ncbi.nlm.nih.gov/28705660/,
 ded_cc_lo,"US moderate to severe dry eye with gene type, low",1.3,m people,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,company claim
 ded_cc_hi,"US moderate to severe dry eye with gene type, high",1.9,m people,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,company claim
-price_assumed,"Company example price, optic neuritis",100000,USD a patient,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
-on_market_claim,"US optic neuritis market, company",3.5,USD bn,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,
+price_assumed,"Company example price, optic neuritis, low end",100000,USD a patient,2026-12,guidance,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,slides 75 and 78: 100k to 400k a treatment
+on_market_claim,"US optic neuritis market, company",3.0,USD bn,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/ocs-ex99_1.htm,"corrected 2026-12-24: slides give over 7bn for both diseases and over 4bn for NAION, no figure for optic neuritis alone"
 on_market_mine,"US optic neuritis market at 13,260 cases, 18.2% treated, 100,000 USD",241.3,USD m,2024,inference,https://pubmed.ncbi.nlm.nih.gov/32707199/,
 pop_us,"Population, US",340.0,m people,2024,reported,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,
 on_cases_us_lo,"Optic neuritis cases a year, US, at 3.28 per 100,000",11152,cases a year,2024,inference,https://api.worldbank.org/v2/country/USA;GBR;DEU;FRA;ITA;ESP;JPN;CHE/indicator/SP.POP.TOTL?format=json&date=2024&per_page=100,rate times population
@@ -395,7 +395,7 @@ comp_act26_9m,Acthar Gel sales,600.7,USD m,9M 2026,reported,https://www.biospace
 comp_tyr_wd,Tyrvaya write-down by Viatris,177.8,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/0001792044/000179204426000057/vtrs-20260930.htm,
 price_tep_vial,Tepezza list price a vial,14900,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
 price_tep_course,Tepezza list price a course,343000,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
-price_tep_net,Tepezza net price a patient a year,200000,USD,2020,reported,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,
+price_tep_net,Tepezza net price a patient a year: company forecast on approval day,200000,USD,2020,guidance,https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease,"before the first sale, not a record"
 price_acthar,"Acthar Gel list price, 5 mL vial",45600,USD,2026,reported,https://www.medfinder.com/blog/how-to-save-money-on-acthar-coupons-discounts-patient-assistance,secondary
 price_oxervate_ca,"Oxervate course, Canada",118230,CAD,2022,reported,https://cadth.ca/sites/default/files/DRR/2022/SR0704-Oxervate%20combined.pdf,eight weeks
 price_miebo,Miebo list price a month,771,USD,2023,reported,https://www.managedhealthcareexecutive.com/view/bausch-lomb-launches-miebo-for-dry-eye-disease,secondary
@@ -444,3 +444,19 @@ ins_ack_buy,Shares bought by Christina Ackermann,3708,shares,2026-03-13,reported
 ins_sherif_buy,Shares bought by Riad Sherif,4668,shares,2026-06-09,reported,https://ml-eu.globenewswire.com/Resource/Download/64a2593e-af9f-4fe7-8de6-97df74939e7e,average price 10.97 USD
 ins_cheung_buy,Shares bought by Sylvia Cheung,5200,shares,2026-06-10,reported,https://ml-eu.globenewswire.com/Resource/Download/09e4b41b-2aed-4338-b98f-ad52014a5d6f,average price 11.45 USD
 ins_carnot_buy,Shares bought by Lionel Carnot,6875,shares,2026-09-14,reported,https://ml-eu.globenewswire.com/Resource/Download/90c3a7b4-3f5e-47f5-9bc2-40f1767347f8,average price 10.6301 USD
+acthar_dose,"Acthar Gel label, MS attacks: 80 to 120 units a day for 2 to 3 weeks. 5 mL vial at 80 units a mL",400,units a vial,label 2021,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/008372s071lbl.pdf,2.8 to 6.3 vials a course
+claims_on,"US people with optic neuritis in insurance claims, 2025, by the company count",90000,people,2025,company claim,https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/,"""around 90,000 patients"". Also: ""we don't have a precise number"""
+fda_two,"Chief executive, 9 Nov 2026: 300 people must get the drug, one study gives 140, so two studies. ""This is what is aligned with FDA""",2,studies,2026-11-09,company claim,https://stockanalysis.com/stocks/ocs/transcripts/788421-3rd-annual-guggenheim-healthcare-innovation-conference/,No FDA document seen
+fda_one,FDA leaders: one pivotal trial plus other evidence is the default. Two may still be asked for,1,trials,2026-02-19,reported,https://www.biopharmadive.com/news/fda-makary-prasad0one-pivotal-trial-nejm/812557,press report of a journal article
+acthar_claim,"Acthar: Medicare Part D spending per filled prescription, before rebates",73093,USD,2024,reported,https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data,"$360.1M, 4,926 prescriptions"
+acthar_bene,Acthar: Medicare Part D spending per person,430690,USD a year,2024,reported,https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data,836 people
+price_ceo,"Chief executive's price for optic neuritis: ""the lowest price tag, which is $100,000 ... the current price for an orphan indication in the U.S.""",100000,USD a patient,2026-12-08,company claim,https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/,read as a list price
+rare_gap,"Rare-disease drugs: list price less net price, middle of 16 drugs",0.2,share of list,2022,reported,https://www.ajmc.com/view/us-spending-on-high-revenue-rare-disease-drugs-in-2022,range 10% to 32%
+payer_uhc,"UnitedHealthcare Community Plan: Acthar ""not medically necessary"" for MS attacks; optic neuritis on the unproven list",0,covered,2026-07-01,reported,https://www.uhcprovider.com/content/dam/provider/docs/public/policies/medicaid-comm-plan/repository-corticotropin-injection-hp-acthar-gel-cs.pdf,CS2026D0037AB
+payer_cigna,Cigna IP0178: Acthar covered for infantile spasms only,0,covered,2026-06-01,reported,https://v.static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0178_coveragepositioncriteria_repository_corticotropin.pdf,"""Only limited data"" in eye conditions"
+payer_premera,"Premera 5.01.561: Acthar ""NOT medically necessary"" where steroids work, naming MS and optic neuritis",0,covered,2026-07-01,reported,https://www.premera.com/medicalpolicies/5.01.561.pdf,
+zs_big,"Share of 265 US launches, 2017 to 2022, with expected peak sales above $1B",0.23,share,2017-2022,secondary,https://www.zs.com/insights/launch-sizes-and-blockbuster-potential,"expected, not reached"
+slip_p3,Company-run phase 3 trials that ended within one month of the first plan,0.667,"share of 1,787",2008-2013,reported,https://www.appliedclinicaltrialsonline.com/view/are-phase-iii-clinical-trials-really-consistently-behind-schedule,"""Two thirds"""
+slip_enr,Phase 2 and 3 trials that filled within the planned time,0.47,share of 151,2008-2010,reported,https://www.appliedclinicaltrialsonline.com/view/enrollment-performance-weighing-facts,one in six took more than twice as long
+fda_miss,Approvals 2018 to 2021 with a missed main measure in a pivotal trial,21,of 210,2018-2021,reported,https://www.raps.org/resource/study-10-of-fda-approved-drugs-since-2018-had-pivo.html,13 of them: FDA cited another trial that won
+fda_syf,Syfovre: approved February 2023 after one win (OAKS) and one miss (DERBY),1,example,2023-02,reported,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217171Orig1s000SumR.pdf,DERBY p=0.0609 and 0.0853

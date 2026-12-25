@@ -104,7 +104,7 @@ Sources: [registry][ncta], [R&D slides][rdslides]
 
 | Trial | Who | Size | Main measure | Timing |
 |---|---|---|---|---|
-| PIONEER-1 | First attack, age 18 to 50, within 12 days | 210, two on drug for each on placebo | Share gaining 15 or more pale-chart letters at month 3 | First patient treated 24 August 2026. Result around year-end 2027 |
+| PIONEER-1 | First attack, age 18 to 50, within 12 days | 210, two on drug for each on placebo | Share gaining 15 or more pale-chart letters at month 3 | First patient treated 24 August 2026. Last patient in before the end of 2027. Chief executive: result "around year-end 2027" |
 | PIONEER-2 | Attack linked to multiple sclerosis (MS) | 210, two to one | Average pale-chart letters at month 3 | First site Q2 2027, slipped from Q4 2026 |
 | PIONEER-3 | Sudden MS relapse | Phase 2/3 | Walking tests | First site Q4 2027. FDA cleared it 16 November 2026 |
 | PIONEER-4 | NAION, a stroke of the eye nerve | Not set | Not set | No date |
@@ -218,7 +218,7 @@ Rates: [Denmark 3.28][on_dk], [UK 3.7][on_uk], [Olmsted County 3.9][on_us], [US 
 **The funnel is narrower still**
 - **Wrong first diagnosis:** 59.8% of 122 people sent in with optic neuritis had something else. [PubMed][on_mis]
 - **Few get a steroid drip:** 18.2% within 30 days (2000 to 2016). A 2016 to 2024 study found 2.9% to 4.6% of visits led to one within 7 days; that counts visits, not patients. [2000 to 2016][on_ster], [2016 to 2024][on_ster2]
-- **What the claim implies:** Oculis sizes US optic neuritis at $3.5B. That is 35,000 patients at $100,000, with every one treated. At 13,300 cases and the 18.2% drip rate it is $242M (inference). [R&D slides][rdslides]
+- **What the claim implies:** Oculis gives over $7B for optic neuritis and NAION together and over $4B for NAION, so about $3B for optic neuritis (inference). That is 30,000 patients at $100,000, with every one treated. Its price examples run from $100,000 to $400,000. _(Corrected 24 December 2026. This said $3.5B, which I could not find in the slides.)_ At 13,300 cases and the 18.2% drip rate it is $242M (inference). [R&D slides][rdslides]
 
 **NAION, new cases a year**
 
@@ -242,7 +242,7 @@ Rates: [Denmark 3.28][on_dk], [UK 3.7][on_uk], [Olmsted County 3.9][on_us], [US 
 | PREDICT-1 result | Early January 2027 | [R&D release][rdrel] |
 | PIONEER-1 result | Around year-end 2027 | [R&D day][rdcall] |
 | Cash lasts | Second half of 2029, then into 2030 after the December raise | [Q3 release][q3], [December raise][atm] |
-| Peak US market, optic neuritis | $3.5B at $100,000 a patient | [R&D slides][rdslides] |
+| Peak US market, optic neuritis | About $3B at $100,000 a patient (inference, corrected) | [R&D slides][rdslides] |
 | With NAION | Over $7B | [R&D slides][rdslides] |
 | Launch plan | Alone in the US, partner elsewhere | [R&D day][rdcall] |
 
@@ -617,3 +617,33 @@ None yet. For a model:
 [perf]: https://finance.yahoo.com/sectors/healthcare/articles/bayer-buy-perfuse-2-45b-120200187.html
 [alk]: https://www.biospace.com/press-releases/tarsus-pharmaceuticals-to-acquire-alkeus-pharmaceuticals-and-advance-eye-care-leadership-position
 [law]: https://www.barchart.com/story/news/2281962/ocs-investor-alert-levi-korsinsky-investigates-oculis-holding-ag-ocs-for-potential-securities-fraud
+
+## Added after the skeptic review, 24 December 2026
+
+| Fact | Source |
+|---|---|
+| One trial or two. Chief executive, 9 November 2026: 300 people must get the drug, one study gives about 140, "therefore we will need two studies". "This is what is aligned with FDA." No FDA document seen | https://stockanalysis.com/stocks/ocs/transcripts/788421-3rd-annual-guggenheim-healthcare-innovation-conference/ |
+| Chief executive, R&D day: "The filing for optic neuritis is PIONEER-1 and 2" | https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/ |
+| FDA leaders, article reported on 19 February 2026: the agency "will generally only require one pivotal trial". It "may at times still require two studies" | https://www.biopharmadive.com/news/fda-makary-prasad0one-pivotal-trial-nejm/812557 |
+| Claims: "around 90,000 patients who had optic neuritis in 2025". Later: "we don't have a precise number" | R&D day call, above |
+| Acthar label, MS attacks: "80-120 units for 2-3 weeks". Vial: 5 mL at 80 units a mL, so 400 units. A course is 2.8 to 6.3 vials, or $128,000 to $287,000 at $45,600 a vial | https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/008372s071lbl.pdf |
+| Options granted: 1,811,122 in 2024 and 1,227,131 in 2025. Average shares: 40,406,551 and 52,243,100. Stock pay: CHF 9.782M and 16.044M | https://data.sec.gov/api/xbrl/companyfacts/CIK0001953530.json |
+| Stock pay in 2025 at Krystal $54.5M, Harmony $45.0M, Tarsus $41.7M, Catalyst $24.8M | data.sec.gov company facts, CIK 0001711279, 0001802665, 0001819790, 0001369568 |
+
+## Added after the second skeptic review, 25 December 2026
+
+| Fact | Source |
+|---|---|
+| Medicare Part D, Acthar, 2024, before rebates: $73,093 a filled prescription, $8,769 a mL, $430,690 a person a year. 4,926 prescriptions, 836 people | https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data |
+| UnitedHealthcare Community Plan, 1 July 2026: Acthar is "not medically necessary for treatment of acute exacerbations of multiple sclerosis". Optic neuritis is on its unproven list | https://www.uhcprovider.com/content/dam/provider/docs/public/policies/medicaid-comm-plan/repository-corticotropin-injection-hp-acthar-gel-cs.pdf |
+| Cigna IP0178, 1 June 2026: covers infantile spasms. "Only limited data" in eye conditions, optic neuritis named | https://v.static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0178_coveragepositioncriteria_repository_corticotropin.pdf |
+| Premera 5.01.561, 1 July 2026: "NOT medically necessary" where steroids work, MS attacks and optic neuritis named | https://www.premera.com/medicalpolicies/5.01.561.pdf |
+| Tepezza: "an annual net realized price of $200,000" was a company statement on approval day, January 2020 | https://www.ajmc.com/view/fda-approves-biologic-teprotumumab-first-drug-for-thyroid-eye-disease |
+| Chief executive: "the lowest price tag, which is $100,000", "the current price for an orphan indication in the U.S." On MS attacks: "a multi-billion dollar product" at the same price | https://stockanalysis.com/stocks/ocs/transcripts/793618-r-d-day/ |
+| Rare-disease drugs, 2022: list to net gap 10% to 32%, middle 20%, 16 drugs | https://www.ajmc.com/view/us-spending-on-high-revenue-rare-disease-drugs-in-2022 |
+| 23% of 265 US launches from 2017 to 2022 had expected peak sales above $1 billion | https://www.zs.com/insights/launch-sizes-and-blockbuster-potential |
+| Two thirds of 1,787 company phase 3 trials ended within one month of the first plan (starts from 2008, ended by 2013) | https://www.appliedclinicaltrialsonline.com/view/are-phase-iii-clinical-trials-really-consistently-behind-schedule |
+| 47% of 151 phase 2 and 3 trials filled on time. One in six took more than twice as long | https://www.appliedclinicaltrialsonline.com/view/enrollment-performance-weighing-facts |
+| 21 of 210 approvals from 2018 to 2021 had a missed main measure. For 13 the FDA cited another trial that won | https://www.raps.org/resource/study-10-of-fda-approved-drugs-since-2018-had-pivo.html |
+| Syfovre, approved February 2023: one final trial won, the other "failed to meet its primary endpoint for both groups" | https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217171Orig1s000SumR.pdf |
+| Stock pay over public float, six developers before sales and four sellers: Parts tab of the workbook | data.sec.gov company facts |

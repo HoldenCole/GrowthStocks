@@ -1,0 +1,5 @@
+**Trend: down, and steadier since November.** The price is a little above its falling 50-day average ($7.94) and far below its falling 200-day average ($15.03). It has lost 31% in six months and 59% in a year. Most of that came in three days, from $29.65 to $12.29, when the diabetic eye drop failed. The low was $6.78 on 5 November.
+
+**What matters for entry.** The TCGX fund paid $9.25 on 7 December, and the shares have closed below that since. Sellers may appear at $9.04 and $10.78. Support is at $7.02. My start-buying range ends at $3.64. That is far below the support and below the November low, so I expect no entry before PIONEER-1. After a win my range would be $7.24 to $9.66, but the shares would have jumped by then.
+
+**Risk sizing.** The stock moves about 10% on an average day, and about $6M trades. The dry eye result in early January and PIONEER-1 in the first half of 2028 can move it far more overnight. A stop order does not protect against that. Size any position so that a fall to about $1.10 is bearable.

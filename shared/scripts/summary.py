@@ -55,7 +55,7 @@ def main():
     fr=[]
     for t,o in D.items():
         F=o['r'].get('frontier')
-        if F: fr.append([U[t][0],t,o['r'].get('frontier_title',''),o['r']['price'],F['px'],F['x'],F['ret'],F['gr'],F['odds'],F.get('me'),F['w'],F.get('vme')])
+        if F and t not in json.loads((ROOT/'shared/dashboard_rules.json').read_text())['idea_in_bull']['tickers']: fr.append([U[t][0],t,o['r'].get('frontier_title',''),o['r']['price'],F['px'],F['x'],F['ret'],F['gr'],F['odds'],F.get('me'),F['w'],F.get('vme')])
     if fr: sheet('If the future arrives',['Company','Ticker','The big idea','Price','Share price if it works','Times your money','Return a year','Revenue growth a year it needs','Odds the price needs','My odds','Value without it','Fair value with my odds'],fr,[None]*3+[d,d,x,p,p,p,p,d,d],[26,8,44]+[12]*9,'The big idea fully working, usually ten years out. It is outside the main weighted value. Odds near or above 100% mean even this outcome does not justify the price.')
     sheet('Rankings',['Company','Ticker','Business quality (1-5)','Why','Growth runway (1-5)','Why','Balance sheet safety (1-5)','Why','Valuation (1-5)','Why'],rk,[None]*10,[26,8,11,46,11,46,11,46,11,46],'5 = best. Four separate judgments, not added into one score.')
     sheet('Technicals',['Company','Ticker','Date','Price','Trend','vs 50-day','vs 200-day','From 52-week high','RSI','1y volatility','3m vs US small caps','12m vs US small caps','Nearest support','Nearest resistance'],tl,[None,None,None,d,None,p,p,p,'0',p,p,p,d,d],[26,8,12,10,14]+[11]*9,'Entry timing only.')
