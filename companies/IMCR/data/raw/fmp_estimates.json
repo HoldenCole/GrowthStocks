@@ -1,0 +1,100 @@
+{
+ "source": "Financial Modeling Prep, analyst/financial-estimates IMCR annual limit 8 and price-target-consensus, called 2026-12-25",
+ "note": "US dollars. Vendor columns for ebit, ebitda, net income and sga are scaled by formula and left out. The 2027 EPS high and low are vendor errors.",
+ "estimates": [
+  {
+   "date": "2030-12-31",
+   "revenueLow": 783498018,
+   "revenueHigh": 1053609970,
+   "revenueAvg": 897380000,
+   "epsAvg": 4.214,
+   "epsHigh": 5.16773,
+   "epsLow": 3.51879,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  },
+  {
+   "date": "2029-12-31",
+   "revenueLow": 638878557,
+   "revenueHigh": 859132764,
+   "revenueAvg": 731740000,
+   "epsAvg": 2.266,
+   "epsHigh": 2.77885,
+   "epsLow": 1.89216,
+   "numAnalystsRevenue": 5,
+   "numAnalystsEps": 5
+  },
+  {
+   "date": "2028-12-31",
+   "revenueLow": 280243999,
+   "revenueHigh": 794999998,
+   "revenueAvg": 533618139,
+   "epsAvg": -0.26332,
+   "epsHigh": 1.69353,
+   "epsLow": -3.26126,
+   "numAnalystsRevenue": 10,
+   "numAnalystsEps": 8
+  },
+  {
+   "date": "2027-12-31",
+   "revenueLow": 445763582,
+   "revenueHigh": 537876203,
+   "revenueAvg": 479052901,
+   "epsAvg": -0.45714,
+   "epsHigh": 30.62838,
+   "epsLow": -21.25701,
+   "numAnalystsRevenue": 9,
+   "numAnalystsEps": 8
+  },
+  {
+   "date": "2026-12-31",
+   "revenueLow": 434287121,
+   "revenueHigh": 443193380,
+   "revenueAvg": 436914219,
+   "epsAvg": -0.23356,
+   "epsHigh": -0.05839,
+   "epsLow": -0.42041,
+   "numAnalystsRevenue": 9,
+   "numAnalystsEps": 8
+  },
+  {
+   "date": "2025-12-31",
+   "revenueLow": 400574035,
+   "revenueHigh": 404989560,
+   "revenueAvg": 402941636,
+   "epsAvg": -0.32306,
+   "epsHigh": -0.10769,
+   "epsLow": -0.72896,
+   "numAnalystsRevenue": 9,
+   "numAnalystsEps": 9
+  },
+  {
+   "date": "2024-12-31",
+   "revenueLow": 297414096,
+   "revenueHigh": 385338696,
+   "revenueAvg": 310050768,
+   "epsAvg": -0.76419,
+   "epsHigh": -0.63812,
+   "epsLow": -0.93714,
+   "numAnalystsRevenue": 15,
+   "numAnalystsEps": 13
+  },
+  {
+   "date": "2023-12-31",
+   "revenueLow": 219555932,
+   "revenueHigh": 266940238,
+   "revenueAvg": 247633599,
+   "epsAvg": -0.9848,
+   "epsHigh": -0.73129,
+   "epsLow": -1.18956,
+   "numAnalystsRevenue": 11,
+   "numAnalystsEps": 10
+  }
+ ],
+ "price_target_consensus": {
+  "targetHigh": 43,
+  "targetLow": 35,
+  "targetConsensus": 39,
+  "targetMedian": 39
+ }
+}

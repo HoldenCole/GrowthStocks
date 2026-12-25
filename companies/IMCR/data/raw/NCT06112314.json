@@ -1,0 +1,329 @@
+{
+"source": "https://clinicaltrials.gov/api/v2/studies/NCT06112314",
+"downloaded": "2026-12-25",
+"study": {
+"protocolSection": {
+"identificationModule": {
+"nctId": "NCT06112314",
+"orgStudyIdInfo": {
+"id": "IMC-F106C-301"
+},
+"secondaryIdInfos": [
+{
+"id": "2023-505306-42",
+"type": "OTHER",
+"domain": "EU CT Number"
+}
+],
+"organization": {
+"fullName": "Immunocore Ltd",
+"class": "INDUSTRY"
+},
+"briefTitle": "IMC-F106C Regimen Versus Nivolumab Regimens in Previously Untreated Advanced Melanoma (PRISM-MEL-301)",
+"officialTitle": "A Phase 3 Randomized, Controlled Study of IMC-F106C Plus Nivolumab Versus Nivolumab Regimens in HLA-A*02:01-Positive Participants With Previously Untreated Advanced Melanoma (PRISM-MEL-301",
+"acronym": "PRISM-MEL-301"
+},
+"statusModule": {
+"statusVerifiedDate": "2026-02",
+"overallStatus": "RECRUITING",
+"expandedAccessInfo": {
+"hasExpandedAccess": false
+},
+"startDateStruct": {
+"date": "2024-06-05",
+"type": "ACTUAL"
+},
+"primaryCompletionDateStruct": {
+"date": "2027-10-16",
+"type": "ESTIMATED"
+},
+"completionDateStruct": {
+"date": "2027-10-16",
+"type": "ESTIMATED"
+},
+"studyFirstSubmitDate": "2023-10-19",
+"studyFirstSubmitQcDate": "2023-10-31",
+"studyFirstPostDateStruct": {
+"date": "2023-11-01",
+"type": "ACTUAL"
+},
+"lastUpdateSubmitDate": "2026-02-23",
+"lastUpdatePostDateStruct": {
+"date": "2026-02-25",
+"type": "ACTUAL"
+}
+},
+"sponsorCollaboratorsModule": {
+"responsibleParty": {
+"type": "SPONSOR"
+},
+"leadSponsor": {
+"name": "Immunocore Ltd",
+"class": "INDUSTRY"
+}
+},
+"oversightModule": {
+"oversightHasDmc": true,
+"isFdaRegulatedDrug": true,
+"isFdaRegulatedDevice": false,
+"isUsExport": false
+},
+"descriptionModule": {
+"briefSummary": "This is a phase 3, randomized, controlled study of brenetafusp (IMC-F106C) plus nivolumab compared to standard nivolumab regimens in HLA-A\\*02:01-positive participants with previously untreated advanced melanoma."
+},
+"conditionsModule": {
+"conditions": [
+"Advanced Melanoma"
+]
+},
+"designModule": {
+"studyType": "INTERVENTIONAL",
+"phases": [
+"PHASE3"
+],
+"designInfo": {
+"allocation": "RANDOMIZED",
+"interventionModel": "PARALLEL",
+"primaryPurpose": "TREATMENT",
+"maskingInfo": {
+"masking": "NONE"
+}
+},
+"enrollmentInfo": {
+"count": 680,
+"type": "ESTIMATED"
+}
+},
+"armsInterventionsModule": {
+"armGroups": [
+{
+"label": "Arm A: Brenetafusp Low Dose + Nivolumab",
+"type": "EXPERIMENTAL",
+"description": "Participants receive brenetafusp Low Dose once weekly (QW) for the first 13 weeks, then every 2 weeks (Q2W) through Week 51, and then every 4 weeks (Q4W). Nivolumab is given Q4W.\n\nClosed to randomization after dose recommendation by the IDMC in November 2025.",
+"interventionNames": [
+"Drug: Brenetafusp",
+"Drug: Nivolumab"
+]
+},
+{
+"label": "Arm B: Brenetafusp High Dose + Nivolumab",
+"type": "EXPERIMENTAL",
+"description": "Participants receive brenetafusp High Dose once weekly (QW) for the first 13 weeks, then every 2 weeks (Q2W) through Week 51, and then every 4 weeks (Q4W). Nivolumab is given Q4W.\n\nSelected as go-forward experimental arm after dose recommendation by the IDMC in November 2025",
+"interventionNames": [
+"Drug: Brenetafusp",
+"Drug: Nivolumab"
+]
+},
+{
+"label": "Arm C: Nivolumab OR Nivolumab + Relatlimab",
+"type": "ACTIVE_COMPARATOR",
+"description": "Participants receive nivolumab 480 mg monotherapy, or nivolumab 480 mg + relatlimab 160 mg, Q4W.",
+"interventionNames": [
+"Drug: Nivolumab",
+"Drug: Nivolumab + Relatlimab"
+]
+}
+],
+"interventions": [
+{
+"type": "DRUG",
+"name": "Brenetafusp",
+"description": "Soluble PRAME-specific T cell receptor with anti-CD3 scFV concentrate for solution for intravenous (IV) infusion at a unit dose of 0.2 mg/mL.",
+"armGroupLabels": [
+"Arm A: Brenetafusp Low Dose + Nivolumab",
+"Arm B: Brenetafusp High Dose + Nivolumab"
+],
+"otherNames": [
+"IMC-F106C"
+]
+},
+{
+"type": "DRUG",
+"name": "Nivolumab",
+"description": "Concentrate for solution for infusion at a unit dose of 10 mg/mL.",
+"armGroupLabels": [
+"Arm A: Brenetafusp Low Dose + Nivolumab",
+"Arm B: Brenetafusp High Dose + Nivolumab",
+"Arm C: Nivolumab OR Nivolumab + Relatlimab"
+],
+"otherNames": [
+"OPDIVO"
+]
+},
+{
+"type": "DRUG",
+"name": "Nivolumab + Relatlimab",
+"description": "Concentrate for solution for infusion at a unit dose of 16 mg/mL.",
+"armGroupLabels": [
+"Arm C: Nivolumab OR Nivolumab + Relatlimab"
+],
+"otherNames": [
+"OPDUALAG"
+]
+}
+]
+},
+"outcomesModule": {
+"primaryOutcomes": [
+{
+"measure": "Progression-Free Survival (PFS)",
+"description": "PFS as assessed by blinded independent central review (BICR) according to Response Evaluation Criteria in Solid Tumours (RECIST 1.1).",
+"timeFrame": "Up to ~45 months"
+}
+],
+"secondaryOutcomes": [
+{
+"measure": "Overall Survival (OS)",
+"description": "OS is the time from randomization to time of death from any cause.",
+"timeFrame": "Up to ~57 months"
+},
+{
+"measure": "Overall Response Rate (ORR)",
+"description": "ORR as assessed by BICR according to RECIST 1.1.",
+"timeFrame": "Up to ~45 months"
+},
+{
+"measure": "Number of Participants Experiencing \u22651 Adverse Event (AE)",
+"description": "An AE is defined as the appearance of (or worsening of any pre-existing) undesirable sign, symptom, or medical condition that occur in the study.",
+"timeFrame": "Up to ~57 months"
+},
+{
+"measure": "Number of Participants Experiencing \u22651 Serious Adverse Event (SAE)",
+"description": "An SAE is any untoward medical consequence that results in death; requires inpatient hospitalization or prolongs existing hospitalization; results in persistent or significant disability/incapacity; is a congenital anomaly/birth defect; or any other important medical event in the opinion of the Investigator.",
+"timeFrame": "Up to ~57 months"
+},
+{
+"measure": "Number of Participants Experiencing a Dose Interruption, Reduction, or Discontinuation",
+"description": "The number of participants with a dose interruption, reduction, or discontinuation due to AE will be reported.",
+"timeFrame": "Up to ~45 months"
+},
+{
+"measure": "Maximum Plasma Concentration (Cmax) of IMC-F106C",
+"description": "The Cmax of IMC-F106C will be reported.",
+"timeFrame": "Day 1 of Weeks 1, 2, and 3: Predose and 0.5 and 4 hours postdose"
+},
+{
+"measure": "Incidence of anti-IMC-F106C Antibodies",
+"description": "The incidence of anti-IMC-F106C antibodies, including neutralizing antibodies, will be reported.",
+"timeFrame": "Up to ~45 months"
+},
+{
+"measure": "Association between PFS and Intra-Tumor Immune Cells",
+"description": "The potential association between the effect of IMC-F106C on efficacy and intra-tumor environment will be explored. Intra-tumor environment is estimated as the ratio of CD3+ to CD163+ cells and the correlation with PFS will be estimated by the hazard ratio (+/- 95% CI) from a Cox model. This analysis will be restricted to subjects randomized to receive IMC-F106C.",
+"timeFrame": "Up to ~45 months"
+},
+{
+"measure": "Health-Related Quality of Life",
+"description": "The change from baseline over time and between treatments of health-related quality of life will be reported.",
+"timeFrame": "Up to ~45 months"
+}
+]
+},
+"eligibilityModule": {
+"eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must be HLA-A\\*02:01-positive\n* Participants must have histologically confirmed Stage IV or unresectable Stage III melanoma\n* Archived or fresh tumor tissue sample that must be confirmed as adequate\n* Participants must have measurable disease per RECIST 1.1\n* Participant must have BRAF V600 mutation status determined\n* Participants must have an Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1\n* Male and female participants of childbearing potential who are sexually active with a non-sterilized partner must agree to use highly effective methods of birth control from the study screening date until 5 months after the final dose of study intervention\n\nExclusion Criteria:\n\n* Participants with a history of a malignant disease other than those being treated in this study\n* Participants with untreated, active, or symptomatic central nervous system (CNS) metastases or carcinomatous meningitis\n* Hypersensitivity to IMC-F106C, nivolumab, relatlimab, or any associated excipients\n* Participants with clinically significant pulmonary disease or impaired lung function\n* Participants with clinically significant cardiac disease or impaired cardiac function\n* Participants with active autoimmune disease requiring immunosuppressive treatment\n* Participants with any medical condition that is poorly controlled or that would, in the Investigator's or Sponsor's judgment, adversely impact the participant's participation in the clinical study due to safety concerns, compliance with clinical study procedures, or interpretation of study results\n* Participants who received prior systemic anticancer therapy for unresectable or metastatic melanoma\n* Participants with a history of a life-threatening AE related to prior anti-PD-(L)1 or anti-LAG-3",
+"healthyVolunteers": false,
+"sex": "ALL",
+"minimumAge": "18 Years",
+"stdAges": [
+"ADULT",
+"OLDER_ADULT"
+]
+},
+"contactsLocationsModule": {
+"removed": "contacts, officials and site names removed",
+"sites_by_country": {
+"United States": 37,
+"Argentina": 6,
+"Australia": 8,
+"Austria": 4,
+"Belgium": 5,
+"Brazil": 14,
+"Bulgaria": 4,
+"Canada": 2,
+"Czechia": 3,
+"Denmark": 1,
+"Finland": 3,
+"France": 13,
+"Germany": 20,
+"Hungary": 5,
+"Italy": 15,
+"Lithuania": 2,
+"Mexico": 2,
+"Norway": 2,
+"Poland": 4,
+"Portugal": 3,
+"Romania": 3,
+"Spain": 26,
+"Sweden": 5,
+"Switzerland": 1,
+"Turkey (T\u00fcrkiye)": 15,
+"United Kingdom": 8
+}
+}
+},
+"derivedSection": {
+"miscInfoModule": {
+"versionHolder": "2026-12-22"
+},
+"interventionBrowseModule": {
+"meshes": [
+{
+"id": "D000077594",
+"term": "Nivolumab"
+},
+{
+"id": "C000721227",
+"term": "relatlimab"
+},
+{
+"id": "C000729737",
+"term": "Opdualag"
+}
+],
+"ancestors": [
+{
+"id": "D061067",
+"term": "Antibodies, Monoclonal, Humanized"
+},
+{
+"id": "D000911",
+"term": "Antibodies, Monoclonal"
+},
+{
+"id": "D000906",
+"term": "Antibodies"
+},
+{
+"id": "D007136",
+"term": "Immunoglobulins"
+},
+{
+"id": "D007162",
+"term": "Immunoproteins"
+},
+{
+"id": "D001798",
+"term": "Blood Proteins"
+},
+{
+"id": "D011506",
+"term": "Proteins"
+},
+{
+"id": "D000602",
+"term": "Amino Acids, Peptides, and Proteins"
+},
+{
+"id": "D012712",
+"term": "Serum Globulins"
+},
+{
+"id": "D005916",
+"term": "Globulins"
+}
+]
+}
+},
+"hasResults": false
+}
+}

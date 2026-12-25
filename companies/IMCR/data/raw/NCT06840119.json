@@ -1,0 +1,410 @@
+{
+"source": "https://clinicaltrials.gov/api/v2/studies/NCT06840119",
+"downloaded": "2026-12-25",
+"study": {
+"protocolSection": {
+"identificationModule": {
+"nctId": "NCT06840119",
+"orgStudyIdInfo": {
+"id": "IMC-R117C-1004"
+},
+"secondaryIdInfos": [
+{
+"id": "2023-508090-87-00",
+"type": "OTHER",
+"domain": "EU CTR"
+}
+],
+"organization": {
+"fullName": "Immunocore Ltd",
+"class": "INDUSTRY"
+},
+"briefTitle": "Phase 1/2 Study of IMC-R117C in Selected Advanced Cancers",
+"officialTitle": "A Phase 1/2 First-in-Human Study of the Safety and Efficacy of IMC-R117C (PIWIL1 \u00d7 CD3 ImmTAC\u00ae Bispecific Protein) as a Single Agent and in Combination in HLA-A*02:01-Positive Participants With Selected Advanced PIWIL1-Positive Cancers"
+},
+"statusModule": {
+"statusVerifiedDate": "2026-01",
+"overallStatus": "RECRUITING",
+"expandedAccessInfo": {
+"hasExpandedAccess": false
+},
+"startDateStruct": {
+"date": "2024-01-10",
+"type": "ACTUAL"
+},
+"primaryCompletionDateStruct": {
+"date": "2026-11-30",
+"type": "ESTIMATED"
+},
+"completionDateStruct": {
+"date": "2027-11-30",
+"type": "ESTIMATED"
+},
+"studyFirstSubmitDate": "2025-02-05",
+"studyFirstSubmitQcDate": "2025-02-17",
+"studyFirstPostDateStruct": {
+"date": "2025-02-21",
+"type": "ACTUAL"
+},
+"lastUpdateSubmitDate": "2026-01-26",
+"lastUpdatePostDateStruct": {
+"date": "2026-01-28",
+"type": "ACTUAL"
+}
+},
+"sponsorCollaboratorsModule": {
+"responsibleParty": {
+"type": "SPONSOR"
+},
+"leadSponsor": {
+"name": "Immunocore Ltd",
+"class": "INDUSTRY"
+}
+},
+"oversightModule": {
+"oversightHasDmc": true,
+"isFdaRegulatedDrug": false,
+"isFdaRegulatedDevice": false
+},
+"descriptionModule": {
+"briefSummary": "This phase 1/2 first-in-human study is designed to test the safety and efficacy of IMC-R117C (PIWIL1 \u00d7 CD3 ImmTAC\u00ae Bispecific Protein) as a single agent and in combination with other therapies in HLA-A\\*02:01-positive participants with selected advanced PIWIL1-Positive cancers."
+},
+"conditionsModule": {
+"conditions": [
+"Cancer",
+"HLA-A*02:01-positive"
+]
+},
+"designModule": {
+"studyType": "INTERVENTIONAL",
+"phases": [
+"PHASE1",
+"PHASE2"
+],
+"designInfo": {
+"allocation": "NON_RANDOMIZED",
+"interventionModel": "SEQUENTIAL",
+"interventionModelDescription": "The study will include sequential assignment for non-randomized and randomized arms.",
+"primaryPurpose": "TREATMENT",
+"maskingInfo": {
+"masking": "NONE"
+}
+},
+"enrollmentInfo": {
+"count": 600,
+"type": "ESTIMATED"
+}
+},
+"armsInterventionsModule": {
+"armGroups": [
+{
+"label": "Arm A: IMC-R117C Monotherapy Dose-Escalation",
+"type": "EXPERIMENTAL",
+"description": "Participants receive IMC-R117C intravenous (IV) infusion.",
+"interventionNames": [
+"Drug: IMC-R117C"
+]
+},
+{
+"label": "Arm B: IMC-R117C Combination Dose-Escalation",
+"type": "EXPERIMENTAL",
+"description": "Participants receive IMC-R117C IV infusion in combination with standard of care chemotherapy and antiangiogenic agent",
+"interventionNames": [
+"Drug: IMC-R117C",
+"Drug: Chemotherapy drug",
+"Drug: Antiangiogenic Agent"
+]
+},
+{
+"label": "Arm C: IMC-R117C Combination Dose-Escalation",
+"type": "EXPERIMENTAL",
+"description": "Participants receive IMC-R117C IV infusion with targeted therapies",
+"interventionNames": [
+"Drug: IMC-R117C",
+"Drug: Kinase inhibitor",
+"Drug: Monoclonal antibody"
+]
+},
+{
+"label": "Arm D: Control Arm",
+"type": "ACTIVE_COMPARATOR",
+"description": "Participants receive standard of care chemotherapy and antiangiogenic agent",
+"interventionNames": [
+"Drug: Chemotherapy drug",
+"Drug: Antiangiogenic Agent"
+]
+}
+],
+"interventions": [
+{
+"type": "DRUG",
+"name": "IMC-R117C",
+"description": "IV infusion",
+"armGroupLabels": [
+"Arm A: IMC-R117C Monotherapy Dose-Escalation",
+"Arm B: IMC-R117C Combination Dose-Escalation",
+"Arm C: IMC-R117C Combination Dose-Escalation"
+]
+},
+{
+"type": "DRUG",
+"name": "Chemotherapy drug",
+"description": "IV infusion",
+"armGroupLabels": [
+"Arm B: IMC-R117C Combination Dose-Escalation",
+"Arm D: Control Arm"
+]
+},
+{
+"type": "DRUG",
+"name": "Chemotherapy drug",
+"description": "oral",
+"armGroupLabels": [
+"Arm B: IMC-R117C Combination Dose-Escalation"
+]
+},
+{
+"type": "DRUG",
+"name": "Kinase inhibitor",
+"description": "oral",
+"armGroupLabels": [
+"Arm C: IMC-R117C Combination Dose-Escalation"
+]
+},
+{
+"type": "DRUG",
+"name": "Antiangiogenic Agent",
+"description": "IV infusion",
+"armGroupLabels": [
+"Arm B: IMC-R117C Combination Dose-Escalation",
+"Arm D: Control Arm"
+]
+},
+{
+"type": "DRUG",
+"name": "Monoclonal antibody",
+"description": "IV infusion",
+"armGroupLabels": [
+"Arm C: IMC-R117C Combination Dose-Escalation"
+]
+}
+]
+},
+"outcomesModule": {
+"primaryOutcomes": [
+{
+"measure": "Dose Escalation: Percentage of participants with \u22651 dose-limiting toxicity (DLT)",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with \u22651 adverse event (AE)",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with \u22651 serious adverse event (SAE)",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with significant changes in electrocardiogram (ECG) recordings",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with significant changes in vital signs",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with significant changes in laboratory results",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Dose Escalation: Percentage of participants with a dose interruption, reduction, or discontinuation",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Best Overall Response (BOR) as Determined by RECIST v1.1",
+"timeFrame": "Up to ~24 months"
+}
+],
+"secondaryOutcomes": [
+{
+"measure": "Dose Escalation: Best Overall Response (BOR) as Determined by RECIST v1.1 with IMC-R117C Monotherapy and in Combination",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Dose Escalation: Duration of Response (DOR) as Determined by RECIST v1.1 with IMC-R117C Monotherapy and in Combination",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Dose Escalation: Progression-free survival (PFS) as Determined by RECIST v1.1 with IMC-R117C Monotherapy and in Combination",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Dose Escalation: Overall Survival (OS) with IMC-R117C Monotherapy and in Combination",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Expansion: Duration of Response (DOR) as Determined by RECIST v1.1 with IMC-R117C Monotherapy",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Expansion: Progression-free survival (PFS) as Determined by RECIST v1.1 with IMC-R117C Monotherapy",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Expansion: Overall Survival (OS) with IMC-R117C Monotherapy",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "Expansion: Percentage of participants with \u22651 Adverse Events (AE)",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Percentage of participants with \u22651 Serious Adverse Events (SAE)",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Percentage of participants with significant changes in electrocardiogram (ECG) recordings",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Percentage of participants with significant changes in vital signs",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Percentage of participants with significant changes in laboratory findings",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "Expansion: Percentage of participants with dose interruptions, reductions, or discontinuation",
+"timeFrame": "Up to ~24 months"
+},
+{
+"measure": "All Study: Plasma Concentration of IMC-R117C",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "All Study: Incidence of anti-IMC-R117C Antibody Formation",
+"timeFrame": "Up to ~36 months"
+},
+{
+"measure": "All Study: Incidence of tumor expression and localization of PIWIL1",
+"timeFrame": "Up to ~36 months"
+}
+]
+},
+"eligibilityModule": {
+"eligibilityCriteria": "Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1\n* HLA-A\\*02:01-positive\n* Histologically confirmed advanced colorectal, esophageal, gastric, or ovarian carcinoma\n* Archived or fresh tumor tissue sample that must be confirmed as adequate\n* Evaluable/Measurable disease per RECIST 1.1\n* Previously received applicable standard treatments\n* Male and female participants of childbearing potential who are sexually active with a non-sterilized partner must agree to use highly effective methods of birth control\n\nExclusion Criteria:\n\n* Symptomatic or untreated central nervous system metastasis\n* Recent bowel obstruction\n* Ongoing ascites or effusion requiring recent drainages\n* Significant ongoing toxicity from prior anticancer treatment\n* Out-of-range laboratory values\n* Clinically significant lung, heart, or autoimmune disease\n* Ongoing requirement for immunosuppressive treatment\n* Significant secondary malignancy\n* Hypersensitivity to study drug or excipients\n* Pregnant or lactating",
+"healthyVolunteers": false,
+"sex": "ALL",
+"minimumAge": "18 Years",
+"stdAges": [
+"ADULT",
+"OLDER_ADULT"
+]
+},
+"contactsLocationsModule": {
+"removed": "contacts, officials and site names removed",
+"sites_by_country": {
+"Australia": 2,
+"Belgium": 3,
+"Germany": 1,
+"Italy": 2,
+"Netherlands": 1,
+"Spain": 4
+}
+}
+},
+"derivedSection": {
+"miscInfoModule": {
+"versionHolder": "2026-12-22"
+},
+"conditionBrowseModule": {
+"meshes": [
+{
+"id": "D009369",
+"term": "Neoplasms"
+}
+]
+},
+"interventionBrowseModule": {
+"meshes": [
+{
+"id": "D020533",
+"term": "Angiogenesis Inhibitors"
+},
+{
+"id": "D000911",
+"term": "Antibodies, Monoclonal"
+}
+],
+"ancestors": [
+{
+"id": "D043924",
+"term": "Angiogenesis Modulating Agents"
+},
+{
+"id": "D006133",
+"term": "Growth Substances"
+},
+{
+"id": "D045505",
+"term": "Physiological Effects of Drugs"
+},
+{
+"id": "D020228",
+"term": "Pharmacologic Actions"
+},
+{
+"id": "D020164",
+"term": "Chemical Actions and Uses"
+},
+{
+"id": "D006131",
+"term": "Growth Inhibitors"
+},
+{
+"id": "D000970",
+"term": "Antineoplastic Agents"
+},
+{
+"id": "D045506",
+"term": "Therapeutic Uses"
+},
+{
+"id": "D000906",
+"term": "Antibodies"
+},
+{
+"id": "D007136",
+"term": "Immunoglobulins"
+},
+{
+"id": "D007162",
+"term": "Immunoproteins"
+},
+{
+"id": "D001798",
+"term": "Blood Proteins"
+},
+{
+"id": "D011506",
+"term": "Proteins"
+},
+{
+"id": "D000602",
+"term": "Amino Acids, Peptides, and Proteins"
+},
+{
+"id": "D012712",
+"term": "Serum Globulins"
+},
+{
+"id": "D005916",
+"term": "Globulins"
+}
+]
+}
+},
+"hasResults": false
+}
+}

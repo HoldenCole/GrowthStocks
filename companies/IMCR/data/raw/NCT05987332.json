@@ -1,0 +1,492 @@
+{
+"source": "https://clinicaltrials.gov/api/v2/studies/NCT05987332",
+"downloaded": "2026-12-25",
+"study": {
+"protocolSection": {
+"identificationModule": {
+"nctId": "NCT05987332",
+"orgStudyIdInfo": {
+"id": "IDE196-002"
+},
+"organization": {
+"fullName": "IDEAYA Biosciences",
+"class": "INDUSTRY"
+},
+"briefTitle": "IDE196 (Darovasertib) in Combination With Crizotinib as First-line Therapy in Metastatic Uveal Melanoma",
+"officialTitle": "IDE196 (Darovasertib) in Combination With Crizotinib Versus Investigator's Choice of Treatment as First-line Therapy in HLA-A2 Negative Metastatic Uveal Melanoma (DAR-UM-2)"
+},
+"statusModule": {
+"statusVerifiedDate": "2026-11",
+"overallStatus": "ACTIVE_NOT_RECRUITING",
+"expandedAccessInfo": {
+"hasExpandedAccess": false
+},
+"startDateStruct": {
+"date": "2023-10-31",
+"type": "ACTUAL"
+},
+"primaryCompletionDateStruct": {
+"date": "2027-01-15",
+"type": "ESTIMATED"
+},
+"completionDateStruct": {
+"date": "2028-01-15",
+"type": "ESTIMATED"
+},
+"studyFirstSubmitDate": "2023-07-12",
+"studyFirstSubmitQcDate": "2023-08-03",
+"studyFirstPostDateStruct": {
+"date": "2023-08-14",
+"type": "ACTUAL"
+},
+"lastUpdateSubmitDate": "2026-11-20",
+"lastUpdatePostDateStruct": {
+"date": "2026-11-25",
+"type": "ACTUAL"
+}
+},
+"sponsorCollaboratorsModule": {
+"responsibleParty": {
+"type": "SPONSOR"
+},
+"leadSponsor": {
+"name": "IDEAYA Biosciences",
+"class": "INDUSTRY"
+}
+},
+"oversightModule": {
+"oversightHasDmc": true,
+"isFdaRegulatedDrug": true,
+"isFdaRegulatedDevice": false
+},
+"descriptionModule": {
+"briefSummary": "This is a Phase 2/3, multi-arm, multi-stage, open-label study of human leukocyte antigen (HLA)-A\\*02:01 negative participants with metastatic uveal melanoma (MUM) who will be randomized to receive either IDE196 + crizotinib or investigator's choice of treatment (pembrolizumab, ipilimumab + nivolumab, or dacarbazine).",
+"detailedDescription": "This study is designed as a multi-stage Phase 2 study within a Phase 3 study to evaluate the safety, tolerability, pharmacokinetics, dose-exposure relationship, and anti-tumor activity of IDE196 in combination with crizotinib compared to the comparator arm of investigator's choice of treatment (pembrolizumab, ipilimumab + nivolumab, or dacarbazine).\n\nThe Phase 2a dose optimization stage will evaluate two doses of IDE196 in combination with crizotinib compared to the comparator arm. Participants will be randomized to the three treatment arms. At the point of optimal IDE196 + crizotinib dose selection, the other dose arm will be dropped with discontinuation of enrollment to that arm. Participants receiving the IDE196 dose (in combination with crizotinib) that is not selected, will be offered the choice to remain on the same dose or change to the chosen optimal dose.\n\nThe optimal dose will be chosen to complete the Phase 2b portion. The Phase 2b part of the study will continue to enroll the chosen combination dose of IDE196 + crizotinib compared with the comparator arm. Participants will be randomized to the two treatment arms.\n\nThe Phase 3 part of the study will continue to enroll the chosen combination dose of IDE196 + crizotinib compared with the comparator arm. Participants will be randomized to the two treatment arms to evaluate the primary endpoint of overall survival (OS)."
+},
+"conditionsModule": {
+"conditions": [
+"Metastatic Uveal Melanoma"
+],
+"keywords": [
+"IDE196",
+"Darovasertib",
+"Protein Kinase C",
+"Metastatic Uveal Melanoma",
+"Melanoma",
+"Ocular Oncology",
+"Ophthalmology",
+"Crizotinib",
+"Ocular melanoma"
+]
+},
+"designModule": {
+"studyType": "INTERVENTIONAL",
+"phases": [
+"PHASE2",
+"PHASE3"
+],
+"designInfo": {
+"allocation": "RANDOMIZED",
+"interventionModel": "SEQUENTIAL",
+"primaryPurpose": "TREATMENT",
+"maskingInfo": {
+"masking": "NONE"
+}
+},
+"enrollmentInfo": {
+"count": 420,
+"type": "ESTIMATED"
+}
+},
+"armsInterventionsModule": {
+"armGroups": [
+{
+"label": "Phase 2a Dose Optimization of IDE196 + crizotinib",
+"type": "EXPERIMENTAL",
+"description": "Multiple doses of IDE196 will be tested in combination with fixed dose of crizotinib to identify the optimal combination dose.",
+"interventionNames": [
+"Drug: IDE196",
+"Drug: Crizotinib"
+]
+},
+{
+"label": "Phase 2b / 3 Chosen Combination dose of IDE196 + crizotinib",
+"type": "EXPERIMENTAL",
+"description": "Chosen combination dose of IDE196 + crizotinib will be tested in additional participants.",
+"interventionNames": [
+"Drug: IDE196",
+"Drug: Crizotinib"
+]
+},
+{
+"label": "Phase 2a / 2b / 3 Comparator Arm",
+"type": "ACTIVE_COMPARATOR",
+"description": "Participants will receive investigator's choice of Pembrolizumab, Ipilimumab + Nivolumab, or Dacarbazine.",
+"interventionNames": [
+"Drug: Pembrolizumab",
+"Drug: Ipilimumab",
+"Drug: Nivolumab",
+"Drug: Dacarbazine"
+]
+}
+],
+"interventions": [
+{
+"type": "DRUG",
+"name": "IDE196",
+"description": "Dosed orally, twice daily",
+"armGroupLabels": [
+"Phase 2a Dose Optimization of IDE196 + crizotinib",
+"Phase 2b / 3 Chosen Combination dose of IDE196 + crizotinib"
+],
+"otherNames": [
+"Darovasertib"
+]
+},
+{
+"type": "DRUG",
+"name": "Crizotinib",
+"description": "Dosed orally, twice daily",
+"armGroupLabels": [
+"Phase 2a Dose Optimization of IDE196 + crizotinib",
+"Phase 2b / 3 Chosen Combination dose of IDE196 + crizotinib"
+],
+"otherNames": [
+"XALKORI"
+]
+},
+{
+"type": "DRUG",
+"name": "Pembrolizumab",
+"description": "IV administration every 3 weeks",
+"armGroupLabels": [
+"Phase 2a / 2b / 3 Comparator Arm"
+],
+"otherNames": [
+"Keytruda"
+]
+},
+{
+"type": "DRUG",
+"name": "Ipilimumab",
+"description": "IV administration every 3 weeks for 4 Cycles",
+"armGroupLabels": [
+"Phase 2a / 2b / 3 Comparator Arm"
+],
+"otherNames": [
+"Yervoy"
+]
+},
+{
+"type": "DRUG",
+"name": "Nivolumab",
+"description": "IV administration every 3 Weeks for 4 Cycles, thereafter every 4 Weeks maintenance",
+"armGroupLabels": [
+"Phase 2a / 2b / 3 Comparator Arm"
+],
+"otherNames": [
+"Opdivo"
+]
+},
+{
+"type": "DRUG",
+"name": "Dacarbazine",
+"description": "IV administration every 3 Weeks",
+"armGroupLabels": [
+"Phase 2a / 2b / 3 Comparator Arm"
+],
+"otherNames": [
+"DTIC-Dome"
+]
+}
+]
+},
+"outcomesModule": {
+"primaryOutcomes": [
+{
+"measure": "Phase 2a: To determine the optimal dose of IDE196 + Crizotinib combination for Phase 2B and Phase 3 by evaluating the following:",
+"description": "dose exposure response (safety and efficacy) relationship, plasma concentration profiles and pharmacokinetic (PK) parameters, treatment-emergent Adverse Events (TEAEs), laboratory abnormalities, electrocardiogram (ECG), and vital sign changes and study treatment discontinuation due to AEs.",
+"timeFrame": "Approximately 5 months"
+},
+{
+"measure": "Phase 2 Progression-Free Survival (PFS)",
+"description": "by blinded independent central review (BICR) of IDE196 + Crizotinib compared to investigator's choice of treatment per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Phase 3 Overall Survival (OS) of IDE196 + Crizotinib compared to investigator's choice of treatment.",
+"description": "OS from randomization to date of death due to any cause",
+"timeFrame": "Approximately 4 years"
+}
+],
+"secondaryOutcomes": [
+{
+"measure": "Safety of IDE196 + Crizotinib: Incidence of Adverse Events",
+"description": "Treatment emergent adverse events will be summarized by all AEs, including by Grade \u22653, all treatment related AEs, all AEs leading to study drug modifications or discontinuations, all SAEs as measured by CTCAE v5.0.",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Phase 2a: Dose-exposure-response of IDE196 as measured by correlating the concentration of IDE196 in plasma with safety and efficacy.",
+"description": "Dose exposure response of IDE196.",
+"timeFrame": "Approximately 5 months"
+},
+{
+"measure": "Phase 2a: Dose-exposure-response of Crizotinib measured by correlating the concentration of Crizotinib in plasma with safety and efficacy.",
+"description": "Dose exposure response of Crizotinib",
+"timeFrame": "Approximately 5 months"
+},
+{
+"measure": "Phase 2b + 3: Progression-Free Survival (PFS) per Investigator Assessment of IDE196 + Crizotinib compared to investigator's choice of treatment .",
+"description": "PFS per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Objective Response Rate (ORR) per BICR and Investigator assessment of IDE196 + Crizotinib compared to investigator's choice of treatment",
+"description": "ORR per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Duration of Response (DOR) per BICR and Investigator assessment of IDE196 + Crizotinib compared to investigator's choice of treatment",
+"description": "DOR per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Change from baseline over time and between treatment arms in Global health status and quality of life will be assessed using the EORTC QLQ-C30 questionnaire.",
+"description": "The score range for the EORTC QLQ-C30 is from 0 to 100, with higher scores indicating better functioning and better global health status and health-related in EORTC QLQ-C30 scores",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Change from baseline over time and between treatment arms in",
+"description": "EuroQoL (EQ)-5D-5L scores",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Best Objective Response (BOR) per BICR and Investigator Assessment of IDE196 + Crizotinib compared to Investigator's choice of treatment",
+"description": "Best Objective Response (BOR) per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Disease Control Rate (DCR) per BICR and Investigator Assessment of IDE196 + Crizotinib compared to investigator's choice of treatment.",
+"description": "Disease Control Rate (DCR) per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+},
+{
+"measure": "Time to response as assessed by Investigator and BICR",
+"description": "Time to response per RECIST v1.1",
+"timeFrame": "Approximately 2 years"
+}
+]
+},
+"eligibilityModule": {
+"eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological confirmed Metastatic Uveal Melanoma\n* HLA-A\\*02:01 negative\n* No prior systemic therapy in the metastatic or advanced setting regional or liver-directed therapy. Ablations or surgical resection of oligometastatic disease, and neoadjuvant or adjuvant therapy is allowed\n* Measurable disease per RECIST 1.1\n* Able to be safely administered and absorb study therapy\n* ECOG performance status 0 or 1\n* Life expectancy of \u22653 months\n* Adequate organ function\n\nExclusion Criteria:\n\n* Previous treatment with a PKC inhibitor (including prior treatment with IDE196), an inhibitor directly targeting MET, or an inhibitor directly targeting GNAQ/11\n* Concurrent malignant disease\n* AEs from prior anti-cancer therapy that have not resolved to Grade \u22641\n* Symptomatic or untreated central nervous system (CNS) metastases, or CNS metastases that require corticosteroids\n* High risk of syncope or falls\n* Known AIDS related illness\n* Active adrenal insufficiency, active colitis, or active inflammatory bowel disease\n* History of interstitial lung disease, active pneumonitis, or history of pneumonitis requiring steroids\n* Active infection requiring systemic antibiotic therapy or active Hepatitis B/C\n* Major surgery, radiotherapy, or use of hematopoietic colony-stimulating factors (CSF) within 2 weeks prior to start of study drug\n* Females who are pregnant or breastfeeding\n* History of severe hypersensitivity reactions (eg, anaphylaxis) to other biologic drugs or monoclonal antibodies\n* Contraindication for treatment with investigator's choice therapies as per applicable labelling\n* History of stroke within the last 6 months of the first dose of study drug\n* Impaired Cardiac function or clinically significant cardiac diseases, including angina pectoris or acute myocardial infarction \\<= 6 months prior to start of study treatment\n* Has any other condition that may increase the risk associated with study participation or may interfere with the interpretation of study results and, in the opinion of the investigator, would make the participant inappropriate for entry into the study, including institutionalization on the basis of an official or court order",
+"healthyVolunteers": false,
+"sex": "ALL",
+"minimumAge": "18 Years",
+"stdAges": [
+"ADULT",
+"OLDER_ADULT"
+]
+},
+"contactsLocationsModule": {
+"removed": "contacts, officials and site names removed",
+"sites_by_country": {
+"United States": 31,
+"Australia": 6,
+"Belgium": 2,
+"Canada": 4,
+"France": 2,
+"Germany": 5,
+"Israel": 2,
+"Italy": 4,
+"Netherlands": 1,
+"Poland": 2,
+"Spain": 5,
+"Switzerland": 1,
+"United Kingdom": 3
+}
+}
+},
+"derivedSection": {
+"miscInfoModule": {
+"versionHolder": "2026-12-22"
+},
+"conditionBrowseModule": {
+"meshes": [
+{
+"id": "D000098943",
+"term": "Uveal Melanoma"
+},
+{
+"id": "D008545",
+"term": "Melanoma"
+}
+],
+"ancestors": [
+{
+"id": "D018358",
+"term": "Neuroendocrine Tumors"
+},
+{
+"id": "D017599",
+"term": "Neuroectodermal Tumors"
+},
+{
+"id": "D009373",
+"term": "Neoplasms, Germ Cell and Embryonal"
+},
+{
+"id": "D009370",
+"term": "Neoplasms by Histologic Type"
+},
+{
+"id": "D009369",
+"term": "Neoplasms"
+},
+{
+"id": "D009380",
+"term": "Neoplasms, Nerve Tissue"
+},
+{
+"id": "D018326",
+"term": "Nevi and Melanomas"
+},
+{
+"id": "D014604",
+"term": "Uveal Neoplasms"
+},
+{
+"id": "D005134",
+"term": "Eye Neoplasms"
+},
+{
+"id": "D009371",
+"term": "Neoplasms by Site"
+},
+{
+"id": "D005128",
+"term": "Eye Diseases"
+},
+{
+"id": "D014603",
+"term": "Uveal Diseases"
+},
+{
+"id": "D012878",
+"term": "Skin Neoplasms"
+},
+{
+"id": "D012871",
+"term": "Skin Diseases"
+},
+{
+"id": "D017437",
+"term": "Skin and Connective Tissue Diseases"
+}
+]
+},
+"interventionBrowseModule": {
+"meshes": [
+{
+"id": "D000077547",
+"term": "Crizotinib"
+},
+{
+"id": "C582435",
+"term": "pembrolizumab"
+},
+{
+"id": "D000074324",
+"term": "Ipilimumab"
+},
+{
+"id": "D000077594",
+"term": "Nivolumab"
+},
+{
+"id": "D003606",
+"term": "Dacarbazine"
+}
+],
+"ancestors": [
+{
+"id": "D010880",
+"term": "Piperidines"
+},
+{
+"id": "D006573",
+"term": "Heterocyclic Compounds, 1-Ring"
+},
+{
+"id": "D006571",
+"term": "Heterocyclic Compounds"
+},
+{
+"id": "D000631",
+"term": "Aminopyridines"
+},
+{
+"id": "D011725",
+"term": "Pyridines"
+},
+{
+"id": "D061067",
+"term": "Antibodies, Monoclonal, Humanized"
+},
+{
+"id": "D000911",
+"term": "Antibodies, Monoclonal"
+},
+{
+"id": "D000906",
+"term": "Antibodies"
+},
+{
+"id": "D007136",
+"term": "Immunoglobulins"
+},
+{
+"id": "D007162",
+"term": "Immunoproteins"
+},
+{
+"id": "D001798",
+"term": "Blood Proteins"
+},
+{
+"id": "D011506",
+"term": "Proteins"
+},
+{
+"id": "D000602",
+"term": "Amino Acids, Peptides, and Proteins"
+},
+{
+"id": "D012712",
+"term": "Serum Globulins"
+},
+{
+"id": "D005916",
+"term": "Globulins"
+},
+{
+"id": "D014226",
+"term": "Triazenes"
+},
+{
+"id": "D009930",
+"term": "Organic Chemicals"
+},
+{
+"id": "D007093",
+"term": "Imidazoles"
+},
+{
+"id": "D001393",
+"term": "Azoles"
+}
+]
+}
+},
+"hasResults": false
+}
+}

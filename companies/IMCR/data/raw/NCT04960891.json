@@ -1,0 +1,194 @@
+{
+"source": "https://clinicaltrials.gov/api/v2/studies/NCT04960891",
+"downloaded": "2026-12-25",
+"study": {
+"protocolSection": {
+"identificationModule": {
+"nctId": "NCT04960891",
+"orgStudyIdInfo": {
+"id": "IMCgp100-402 EA"
+},
+"organization": {
+"fullName": "Immunocore Ltd",
+"class": "INDUSTRY"
+},
+"briefTitle": "A Cohort IND Expanded Access Program for Supporting Patient Access to Tebentafusp",
+"officialTitle": "A Cohort IND Expanded Access Program (EAP) for Tebentafusp for Treatment of HLA-A*02:01 Positive Patients With Metastatic Uveal Melanoma",
+"acronym": "Non Applicable"
+},
+"statusModule": {
+"statusVerifiedDate": "2022-01",
+"overallStatus": "AVAILABLE",
+"expandedAccessInfo": {
+"hasExpandedAccess": false
+},
+"studyFirstSubmitDate": "2021-07-02",
+"studyFirstSubmitQcDate": "2021-07-02",
+"studyFirstPostDateStruct": {
+"date": "2021-07-14",
+"type": "ACTUAL"
+},
+"lastUpdateSubmitDate": "2022-01-05",
+"lastUpdatePostDateStruct": {
+"date": "2022-01-21",
+"type": "ACTUAL"
+}
+},
+"sponsorCollaboratorsModule": {
+"responsibleParty": {
+"type": "SPONSOR"
+},
+"leadSponsor": {
+"name": "Immunocore Ltd",
+"class": "INDUSTRY"
+},
+"collaborators": [
+{
+"name": "Clinigen, Inc.",
+"class": "INDUSTRY"
+}
+]
+},
+"descriptionModule": {
+"briefSummary": "This Expanded Access Program aims to:\n\n1. Provide access to tebentafusp for mUM patients.\n2. Provide access to tebentafusp for patients, who were on the control arm of the randomized controlled Phase II trial (IMCgp100-202) and were unable to crossover during the specified window.\n3. Ensure that patients, who are benefiting from tebentafusp treatment while participating in an ongoing Immunocore sponsored clinical study (e.g., IMCgp100-102 or IMCgp100-201), may continue tebentafusp treatment on this Programme once the ongoing trial has met all of its key primary and secondary objectives."
+},
+"conditionsModule": {
+"conditions": [
+"Uveal Melanoma"
+],
+"keywords": [
+"Melanoma",
+"Uveal Cancer",
+"IMCgp100",
+"Immunotherapy",
+"Tebentafusp",
+"Ocular Melanoma",
+"Eye Melanoma",
+"Uveal Melanoma",
+"Gp100",
+"TCR",
+"Bispecific T cell receptor fusion protein",
+"ImmTAC",
+"Immune mobilizing monoclonal T cell receptor against cancer"
+]
+},
+"designModule": {
+"studyType": "EXPANDED_ACCESS",
+"nPtrsToThisExpAccNctId": 1,
+"expandedAccessTypes": {
+"treatment": true
+}
+},
+"armsInterventionsModule": {
+"interventions": [
+{
+"type": "DRUG",
+"name": "Tebentafusp",
+"description": "Concentrate solution for intravenous infusion"
+}
+]
+},
+"eligibilityModule": {
+"eligibilityCriteria": "Inclusion Criteria:\n\nAge\n\n1. Male or female patients age \u2265 18 years of age at the time of first dose\n\n   Type of Participant and Disease Characteristics\n2. Histologically or cytologically confirmed metastatic UM or unresectable UM patients\n3. HLA-A\\*02:01 positive\n4. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n\n   Informed Consent\n5. Ability to provide and understand informed consent prior to procedures \\[if required\\]\n\n   Contraception\n6. Male and female participants of childbearing potential who are sexually active with a non-sterilized partner must agree to use highly effective methods of birth control from the trial screening date until 1 week after the final dose of the program intervention; cessation of birth control after this point shall be discussed with a responsible physician.\n\n   1. Pregnant or lactating women are prohibited from enrolling on this program.\n   2. Male participants are not allowed to donate sperm from the time of enrolment until 3 months post- administration of program interventions.\n\nExclusion Criteria:\n\nDisease Under Study and Prior Anticancer Therapy\n\n1. Presence of untreated or symptomatic central nervous system (CNS) metastases, leptomeningeal disease, or cord compression. NOTE: Participants with treated CNS lesions may enroll provided all of the following apply:\n\n   1. Treated CNS lesions must be radiographically stable for \u2265 2 weeks after intervention (surgery and/or radiation).\n   2. Participants must be neurologically stable off systemic corticosteroids for at least 2 weeks prior to first planned administration of tebentafusp.\n2. Receipt of anticancer therapy for the disease under study within the following times prior to the first planned dose of program intervention:\n\n   1. Cellular therapies (e.g., T-cell therapies): 90 days.\n   2. Cytotoxic T-lymphocyte-associated protein 4 (CTLA-4)- targeted immunotherapies (e.g., ipilimumab): 28 days\n   3. All other immunotherapies, including PD-(L)1-targeted immunotherapies (e.g., atezolizumab, pembrolizumab): 21 days\n   4. All other systemic therapies: 14 days\n   5. Radiotherapy: 14 days (excepting palliative radiotherapy to a limited field \\[e.g., for a focally painful tumor mass\\], which may be administered within 14 days provided there are no ongoing related Grade 2 or higher toxicities)\n\n   Medical Conditions and Concomitant Medications\n3. Systemic treatment with steroids or any other immunosuppressive drug use within 2 weeks of the planned first dose of program intervention, with the following exceptions:\n\n   1. Treatment for well-controlled and asymptomatic adrenal insufficiency is permitted, but replacement dosing is limited to prednisone \u2264 12 mg daily or the equivalent.\n   2. Local steroid therapies (e.g., optic, ophthalmic, intra- articular, or inhaled medications) are acceptable.\n   3. Premedication for allergy to contrast reagent.\n   4. Steroids for management of CNS metastases \\> 2 weeks prior to the planned first dose of program intervention.\n4. Any relevant medical condition, which in the opinion of the treating physician, would prevent the participant enrolling into the Program due to concerns related to safety, compliance with procedures, or interpretation of program results.\n5. Chronic viral infections as indicated below. NOTE: Testing for hepatitis C virus (HCV) status prior to enrollment is not necessary unless clinically indicated.\n\n   1. Known history of human immunodeficiency virus (HIV) infection.\n   2. Known HBV infection, unless on stable anti-viral therapy for \\> 4 weeks prior to the planned first dose of program intervention and viral load confirmed as undetectable during Screening.\n   3. Known HCV infection, unless the participant has received curative treatment and viral load was confirmed as undetectable during Screening.\n\n   Diagnostic Assessments\n6. Participant with an out-of-range Screening laboratory values defined as shown below. NOTE: Hematology evaluations must be performed \u2265 7 days from any blood or blood product transfusion and \u2265 14 days from any dose of hematologic growth factor.\n\n   1. Creatinine clearance (calculated using Cockcroft-Gault formula, or measured) \\< 30 mL/minute\n   2. Total bilirubin \\> 1.5 \u00d7 ULN, except for patients with Gilbert's syndrome who are excluded if total bilirubin \\> 3.0 \u00d7 ULN or direct bilirubin \\> 1.5 \u00d7 ULN\n   3. Alanine aminotransferase \\> 5 \u00d7 ULN\n   4. Aspartate aminotransferase \\> 5 \u00d7 ULN\n   5. Platelet count \\< 50 \u00d7 109/L\n   6. Hemoglobin \\< 8 g/dL\n7. Clinically significant cardiac disease or impaired cardiac function, including any of the following:\n\n   1. Congestive heart failure (New York Heart Association Class \u2265 3)\n   2. Uncontrolled hypertension defined as systolic blood pressure \\[BP\\] \\> 160 mmHg or diastolic BP \\> 110 mmHg with the following requirements:\n\n   <!-- -->\n\n   1. If initial measurement is elevated, additional assessments should be taken where each assessment is the mean value of 3 measurements taken at least 5 minutes apart.\n   2. Eligibility is based on the average of at least 2 assessments taken at least 1 hour apart.\n   3. Acute myocardial infarction or unstable angina pectoris \\< 6 months prior to the planned first dose of program intervention",
+"sex": "ALL",
+"minimumAge": "18 Years",
+"stdAges": [
+"ADULT",
+"OLDER_ADULT"
+]
+},
+"contactsLocationsModule": {
+"removed": "contacts, officials and site names removed",
+"sites_by_country": {}
+}
+},
+"derivedSection": {
+"miscInfoModule": {
+"versionHolder": "2026-12-22"
+},
+"conditionBrowseModule": {
+"meshes": [
+{
+"id": "D000098943",
+"term": "Uveal Melanoma"
+},
+{
+"id": "D008545",
+"term": "Melanoma"
+}
+],
+"ancestors": [
+{
+"id": "D018358",
+"term": "Neuroendocrine Tumors"
+},
+{
+"id": "D017599",
+"term": "Neuroectodermal Tumors"
+},
+{
+"id": "D009373",
+"term": "Neoplasms, Germ Cell and Embryonal"
+},
+{
+"id": "D009370",
+"term": "Neoplasms by Histologic Type"
+},
+{
+"id": "D009369",
+"term": "Neoplasms"
+},
+{
+"id": "D009380",
+"term": "Neoplasms, Nerve Tissue"
+},
+{
+"id": "D018326",
+"term": "Nevi and Melanomas"
+},
+{
+"id": "D014604",
+"term": "Uveal Neoplasms"
+},
+{
+"id": "D005134",
+"term": "Eye Neoplasms"
+},
+{
+"id": "D009371",
+"term": "Neoplasms by Site"
+},
+{
+"id": "D005128",
+"term": "Eye Diseases"
+},
+{
+"id": "D014603",
+"term": "Uveal Diseases"
+},
+{
+"id": "D012878",
+"term": "Skin Neoplasms"
+},
+{
+"id": "D012871",
+"term": "Skin Diseases"
+},
+{
+"id": "D017437",
+"term": "Skin and Connective Tissue Diseases"
+}
+]
+},
+"interventionBrowseModule": {
+"meshes": [
+{
+"id": "C000719808",
+"term": "tebentafusp"
+}
+]
+}
+},
+"hasResults": false
+}
+}

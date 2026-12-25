@@ -1,0 +1,371 @@
+{
+"source": "https://clinicaltrials.gov/api/v2/studies/NCT05867056",
+"downloaded": "2026-12-25",
+"study": {
+"protocolSection": {
+"identificationModule": {
+"nctId": "NCT05867056",
+"orgStudyIdInfo": {
+"id": "IMC-I109V-101"
+},
+"secondaryIdInfos": [
+{
+"id": "2019-004212-64",
+"type": "EUDRACT_NUMBER"
+}
+],
+"organization": {
+"fullName": "Immunocore Ltd",
+"class": "INDUSTRY"
+},
+"briefTitle": "Study of IMC-I109V in Non-cirrhotic HBeAg-negative Chronic HBV Infection",
+"officialTitle": "An Open-label Study Evaluating the Safety, Antiviral Activity, and Pharmacokinetics of IMC-I109V in HLA-A*02:01 Positive Participants With Chronic HBV Infection Who Are Non-Cirrhotic, Hepatitis B e Antigen-negative, and Virally Suppressed"
+},
+"statusModule": {
+"statusVerifiedDate": "2024-10",
+"overallStatus": "WITHDRAWN",
+"whyStopped": "Enrollment into the phase 2 portion was never initiated.",
+"expandedAccessInfo": {
+"hasExpandedAccess": false
+},
+"startDateStruct": {
+"date": "2020-08-12",
+"type": "ACTUAL"
+},
+"primaryCompletionDateStruct": {
+"date": "2024-09-10",
+"type": "ESTIMATED"
+},
+"completionDateStruct": {
+"date": "2024-12-15",
+"type": "ESTIMATED"
+},
+"studyFirstSubmitDate": "2023-04-12",
+"studyFirstSubmitQcDate": "2023-05-10",
+"studyFirstPostDateStruct": {
+"date": "2023-05-19",
+"type": "ACTUAL"
+},
+"lastUpdateSubmitDate": "2024-10-09",
+"lastUpdatePostDateStruct": {
+"date": "2024-10-15",
+"type": "ACTUAL"
+}
+},
+"sponsorCollaboratorsModule": {
+"responsibleParty": {
+"type": "SPONSOR"
+},
+"leadSponsor": {
+"name": "Immunocore Ltd",
+"class": "INDUSTRY"
+}
+},
+"oversightModule": {
+"oversightHasDmc": true,
+"isFdaRegulatedDrug": true,
+"isFdaRegulatedDevice": false
+},
+"descriptionModule": {
+"briefSummary": "IMC-I109V is an immune-mobilizing monoclonal T cell receptor (TCR) against viruses (ImmTAV\u00ae), a new class of bispecific protein therapeutics designed for the treatment of chronic hepatitis B virus (HBV) infection (CHB). This is the first in-human study of IMC-I109V in persons with CHB.",
+"detailedDescription": "IMC-I109V-101 is a first-in-human (FIH) study designed to assess the safety, tolerability, and pharmacokinetic (PK) profile of IMC-I109V in single and multiple dose regimens and to provide a preliminary assessment of antiviral activity, when administered to virally suppressed hepatitis B e-antigen (HBeAg)-negative participants receiving long-term NA therapy. The aim of this study is to identify safe, tolerable, and clinically active dose (CAD) regimens of IMC-I109V for further clinical development. The IMC-I109V study is divided into 3 main parts: Part 1 - Single Ascending Dose (SAD); Part 2 - Multiple Ascending Dose (MAD), in HBeAg-negative CHB; Part 3 will evaluate safety, tolerability, antiviral activity, PK and anti-tumor efficacy of Multiple Ascending Doses of IMC-I109V in participants with HBV-associated hepatocellular carcinoma (HBV HCC) who are virally suppressed on NA therapy."
+},
+"conditionsModule": {
+"conditions": [
+"Hepatitis B, Chronic"
+],
+"keywords": [
+"HBeAg negative",
+"HLA-A*02;01 Positive",
+"T Cell Receptor (TCR)"
+]
+},
+"designModule": {
+"studyType": "INTERVENTIONAL",
+"phases": [
+"PHASE1"
+],
+"designInfo": {
+"allocation": "NON_RANDOMIZED",
+"interventionModel": "SINGLE_GROUP",
+"interventionModelDescription": "Participants will receive a single dose of IMC-I109V-101 in Part 1 (SAD) and 24 weekly doses in Part 2 (MAD). Participants in Part 3 will receive weekly doses of IMC-I109V until disease progression, unacceptable toxicity, or other reason for treatment discontinuation occurs.",
+"primaryPurpose": "TREATMENT",
+"maskingInfo": {
+"masking": "NONE"
+}
+},
+"enrollmentInfo": {
+"count": 0,
+"type": "ACTUAL"
+}
+},
+"armsInterventionsModule": {
+"armGroups": [
+{
+"label": "Part 1: Single Ascending Dose (SAD)",
+"type": "EXPERIMENTAL",
+"description": "SAD will be approximately 10 weeks for each participant, comprising a maximum 42-day screening period, a 1-day treatment period involving a single administration of IMC-I109V and a 28-day follow-up period, for a total of 8 visits. Visits will take place on Day -1 and Days 1, 2, 3, 8, 15, 22, and 29. Follow-up may be extended in participants who achieve a decrease in HBsAg of \\> 0.5 log10 IU/mL at Day 29.",
+"interventionNames": [
+"Drug: IMC-I109V Single Ascending Dose"
+]
+},
+{
+"label": "Part 2: Multiple Ascending Doses (MAD)",
+"type": "EXPERIMENTAL",
+"description": "MAD will be approximately 54 weeks for each participant, comprising a maximum 42-day screening period, a 24-week treatment period involving weekly administration of IMC-I109V, and a 24-week follow-up period, with a total of 29 visits. Visits will take place on Day -1 and Days 1, 3 and 8, Weeks 3 (Day 15) through 24, Weeks 28, 36, 48 and 49. Participants who have achieved HBsAg \\<100 IU/mL at end of Week 24 may be considered for further study treatments of up to Week 48 and follow-up visits every 12 weeks to Week 72. Treatment will be discontinued at Week 16 in participants who have not shown evidence of a response to IMC-I109V, in order to minimize unnecessary drug exposure in participants who are unlikely to achieve reductions in viral biomarkers with further doses.",
+"interventionNames": [
+"Drug: IMC-I109V Multiple Ascending Doses"
+]
+},
+{
+"label": "Part 3: HBV HCC Module MAD",
+"type": "EXPERIMENTAL",
+"description": "Enrollment into Part 3 may begin at the discretion of the Sponsor and will involve a maximum 42-day screening period, a treatment period comprising weekly administration of the target dose until the criteria for treatment discontinuation are met. Visits will take place on Day 1-2 and Day 8, Week 3 (Day 15), with this cycle being repeated until treatment stops, then 30 and 90 days post-last dose, then every 3 months after last dose, after which there will be a safety follow-up period of 30 days.",
+"interventionNames": [
+"Drug: HBV HCC Module MAD"
+]
+}
+],
+"interventions": [
+{
+"type": "DRUG",
+"name": "IMC-I109V Single Ascending Dose",
+"description": "Single dose administration of IMC-I109V",
+"armGroupLabels": [
+"Part 1: Single Ascending Dose (SAD)"
+],
+"otherNames": [
+"SAD"
+]
+},
+{
+"type": "DRUG",
+"name": "IMC-I109V Multiple Ascending Doses",
+"description": "Multidose administration of IMC-I109V",
+"armGroupLabels": [
+"Part 2: Multiple Ascending Doses (MAD)"
+],
+"otherNames": [
+"MAD"
+]
+},
+{
+"type": "DRUG",
+"name": "HBV HCC Module MAD",
+"description": "Multidose administration of IMC-I109V",
+"armGroupLabels": [
+"Part 3: HBV HCC Module MAD"
+]
+}
+]
+},
+"outcomesModule": {
+"primaryOutcomes": [
+{
+"measure": "Parts 1, 2, and 3: Incidence and treatment-emergent adverse events (TEAEs)",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Incidence of serious adverse events (SAEs)",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Incidence of adverse events (AEs) leading to treatment discontinuation",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Incidence of dose-limiting toxicities (DLTs)",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Changes in Vital Signs",
+"description": "Number of participants with, and rate of, Grade 1, Grade 2, Grade 3, and Grade 4 (as applicable per NCI CTCAE v5.0) vital sign abnormalities.",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Changes in electrocardiogram",
+"description": "QTcF interval absolute values and changes from baseline.",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+},
+{
+"measure": "Parts 1, 2, and 3: Change in safety laboratory parameters",
+"description": "Number of participants with, and rate of, Grade 1, Grade 2, Grade 3, and Grade 4 (as applicable per NCI CTCAE v5.0) laboratory abnormalities.",
+"timeFrame": "Up to 30 days after the last infusion of study treatment"
+}
+],
+"secondaryOutcomes": [
+{
+"measure": "Parts 1, 2, and 3: Maximum drug concentration (Cmax)",
+"timeFrame": "At designated timepoints up to 162 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Area under the plasma concentration versus time curve (AUC)",
+"timeFrame": "At designated timepoints up to 162 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: The time to reach maximum drug concentration (Tmax)",
+"timeFrame": "At designated timepoints up to 162 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: The elimination half-life (t1/2)",
+"timeFrame": "At designated timepoints up to 162 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Incidence of anti-IMC-109V antibody formations",
+"timeFrame": "At designated timepoints up to 162 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Antiviral Effects: HBsAg change from baseline",
+"timeFrame": "Up to 280 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Antiviral Effects: HBcrAg change from baseline",
+"timeFrame": "Up to 280 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Antiviral Effects: HBV RNA change from baseline",
+"timeFrame": "Up to 280 days post-dose"
+},
+{
+"measure": "Parts 1, 2, and 3: Antiviral Effects: HBsAb change from baseline",
+"timeFrame": "Up to 280 days post-dose"
+},
+{
+"measure": "Part 3 only: Objective response rate (ORR) as determined by RECIST v1.1 as assessed by the Investigator",
+"timeFrame": "Up to ~52 months"
+},
+{
+"measure": "Part 3 only: Overall survival (OS) as determined by RECIST v1.1 as assessed by the Investigator",
+"timeFrame": "Up to ~52 months"
+},
+{
+"measure": "Part 3 only: Progression-free survival (PFS) as determined by RECIST v1.1 as assessed by the Investigator",
+"timeFrame": "Up to ~52 months"
+},
+{
+"measure": "Part 3 only: Duration of response (DOR) as determined by RECIST v1.1 as assessed by the Investigator",
+"timeFrame": "Up to ~52 months"
+}
+]
+},
+"eligibilityModule": {
+"eligibilityCriteria": "Inclusion Criteria\n\nParts 1 and 2:\n\n* \u226518 to 65 years old at time of informed consent\n* HLA-A\\*02:01 positive\n* Documented evidence of CHB based on one of the following: a. Positive HBsAg and HBV DNA at least 6 months prior to the Screening visit; OR b. Historical liver biopsy consistent with CHB infection.\n* Have been receiving entecavir and/or tenofovir (including tenofovir alafenamide) for \u226512months prior to screening and are willing to continue.\n* HBV DNA negative at screening\n* No history of liver cirrhosis AND prior assessment of fibrosis demonstrating non-cirrhotic status at screening\n* Participants of childbearing potential who are sexually active with a non-sterilized partner must agree to use highly effective methods of birth control from the trial screening date until 3 months after the final dose of the study intervention or longer if required by local regulations\n\nPart 3:\n\n* \u226518 years old at time of informed consent\n* HLA-A\\*02:01 positive\n* ECOG \u22641\n* Locally advanced or metastatic and/or unresectable HCC with diagnosis confirmed by histology / cytology, or clinically by American Association for the Study of Liver Diseases criteria\n* Failed or intolerant of \u22651 systemic therapy\n* At least one measurable lesion (per RECIST 1.1) which is either not previously treated or, if treated, has clearly progressed prior to enrollment\n* Documented evidence of CHB based on one of the following: a. Positive HBsAg and HBV DNA at least 6 months prior to the Screening visit; OR b. Historical liver biopsy consistent with CHB infection\n* Life expectancy \\>3 months from time of enrolment\n* Have compensated cirrhosis with a Child-Pugh score \u2264 7 (A or B7)\n* On entecavir and/or tenofovir (disoproxil fumarate or alafenamide) with HBV DNA \\<100IU/ml at screening; willingness to continue for at least 6 months after the last dose of study drug\n* Quantitative HBV surface antigen \u2264 5,000 IU/mL at screening\n* Participants of childbearing potential who are sexually active with a non-sterilized partner must agree to use highly effective methods of birth control from the trial screening date until 3 months after the final dose of the study intervention or longer if required by local regulations\n\nExclusion Criteria:\n\nParts 1 and 2:\n\n* Pregnant or lactating persons\n* Known co-infection with any of the following: HIV, Hepatitis C virus, OR Hepatitis D virus\n* Changes in HBeAg status within 3 months prior to the screening visit\n* Known HBV genotype A\n* Gilbert's syndrome\n* Any known pre-existing medical or psychiatric condition that could interfere with the participant's ability to provide informed consent or participate in study conduct, or that may confound study findings including, but not limited to: Immunologically-mediated disease, e.g. inflammatory bowel disease (Crohn's disease, ulcerative colitis), rheumatoid arthritis, idiopathic thrombocytopenic purpura, systemic lupus erythematosus, scleroderma, or sarcoidosis within 5 years of the screening visit.\n* Current or history of any clinically significant cardiac abnormalities/dysfunction, e.g. congestive heart failure, myocardial infarction \u22646 months prior to the screening visit, pulmonary hypertension, complex congenital heart disease, significant arrhythmia, or active cardiac ischemia.\n* Evidence of decompensated liver disease including, but not limited to, a history or presence of clinical ascites, bleeding esophageal varices, hepatorenal syndrome, or hepatic encephalopathy.\n* Significant immunosuppression from, but not limited to immunodeficiency conditions such as common variable hypogammaglobulinemia\n* Evidence of active or suspected malignancy, or a history of malignancy \u22643 years prior to the screening visit (except adequately treated carcinoma in situ, basal cell carcinoma of the skin, or stage 0 HCC that has been treated). NOTE: Participants under evaluation for malignancy are not eligible\n* Receiving or planning to receive systemic immunosuppressive medications during the study or \u2264 2 months prior to Day1, including but not limited to prednisone \\>10 mg/day (or equivalent), methotrexate, cyclosporine, or interferon. NOTE: Local steroid therapy is allowed (eg, inhaled, otic, ophthalmic, or intra-articular medications)\n* Use of any live vaccines against infectious diseases within 4 weeks of the first planned administration of study intervention or use of any non-live vaccines against infectious diseases within 2 weeks of the first planned administration of study intervention.\n* Treatment with any investigational drug or enrollment in any other clinical study \u2264 3 months prior to Day1, or at any time during participation in the study.\n* Clinical diagnosis of substance abuse with alcohol, narcotics, or cocaine \u226412 months prior to the screening visit, except for those participants monitored in an opioid substitution maintenance program.\n\nPart 3:\n\n* Pregnant or lactating persons\n* Untreated or symptomatic CNS metastases\n* Significant ongoing toxicity from prior anticancer treatment -\n* Ascites requiring recurrent paracentesis\n* Inadequate washout from prior anticancer therapy\n* Prior cellular therapy for HBV-associated HCC\n* Known HBV genotype A\n* Decompensated liver disease\n* Surgical intervention or local / loco-regional therapy for HBV HCC within 28 days of planned first dose of study treatment\n* Active hepatitis C virus (HCV) infection\n* Untreated HIV infection\n* Significant secondary malignancy\n* Clinically significant lung, heart, or autoimmune disease\n* Ongoing requirement for immunosuppressive treatment\n* Prior solid organ or bone marrow transplant\n* Hypersensitivity to study drug or excipients, or pre-medications\n* Systemic antibiotics, vaccines or major surgery within 2-4 weeks prior to the first dose of study intervention\n* Out-of-range laboratory values, including ALT or AST \\> 3x upper limit of normal (ULN), total bilirubin and direct bilirubin \\> 1.5x ULN, Albumin \u2264 28 g/L, International normalized ratio (INR) \\> 1.3",
+"healthyVolunteers": false,
+"sex": "ALL",
+"minimumAge": "18 Years",
+"maximumAge": "65 Years",
+"stdAges": [
+"ADULT",
+"OLDER_ADULT"
+]
+},
+"contactsLocationsModule": {
+"removed": "contacts, officials and site names removed",
+"sites_by_country": {
+"United States": 2,
+"Australia": 2,
+"Denmark": 1,
+"Hong Kong": 1,
+"Romania": 1,
+"South Korea": 1,
+"Spain": 2,
+"Taiwan": 2,
+"United Kingdom": 3
+}
+}
+},
+"derivedSection": {
+"miscInfoModule": {
+"versionHolder": "2026-12-22",
+"removedCountries": [
+"Belgium",
+"New Zealand",
+"Poland"
+]
+},
+"conditionBrowseModule": {
+"meshes": [
+{
+"id": "D019694",
+"term": "Hepatitis B, Chronic"
+}
+],
+"ancestors": [
+{
+"id": "D006509",
+"term": "Hepatitis B"
+},
+{
+"id": "D000086982",
+"term": "Blood-Borne Infections"
+},
+{
+"id": "D003141",
+"term": "Communicable Diseases"
+},
+{
+"id": "D007239",
+"term": "Infections"
+},
+{
+"id": "D018347",
+"term": "Hepadnaviridae Infections"
+},
+{
+"id": "D004266",
+"term": "DNA Virus Infections"
+},
+{
+"id": "D014777",
+"term": "Virus Diseases"
+},
+{
+"id": "D006525",
+"term": "Hepatitis, Viral, Human"
+},
+{
+"id": "D006521",
+"term": "Hepatitis, Chronic"
+},
+{
+"id": "D006505",
+"term": "Hepatitis"
+},
+{
+"id": "D008107",
+"term": "Liver Diseases"
+},
+{
+"id": "D004066",
+"term": "Digestive System Diseases"
+},
+{
+"id": "D002908",
+"term": "Chronic Disease"
+},
+{
+"id": "D020969",
+"term": "Disease Attributes"
+},
+{
+"id": "D010335",
+"term": "Pathologic Processes"
+},
+{
+"id": "D013568",
+"term": "Pathological Conditions, Signs and Symptoms"
+}
+]
+},
+"interventionBrowseModule": {
+"meshes": [
+{
+"id": "C110804",
+"term": "mycophenolic adenine dinucleotide"
+}
+]
+}
+},
+"hasResults": false
+}
+}
