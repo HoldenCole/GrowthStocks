@@ -12,15 +12,15 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 4 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $21.11 to $28.15 | $16.54 to $21.11 |  | 2% |
 | 5 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.13 | Watch | $4.54 to $6.05 | $3.46 to $4.54 | $4.06 to $5.41 | 8% |
 | 6 | [TransMedics (TMDX)](companies/TMDX/writeup.docx) | $98.80 | Watch | $62.35 to $83.13 | $46.84 to $62.35 | $51.29 to $68.54 | 4% |
-| 7 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.08 | Watch | $16.28 to $21.70 | $12.27 to $16.28 | $10.34 to $13.79 | 5% |
-| 8 | [Kuros Biosciences (KURN)](companies/KURN/writeup.docx) | CHF 18.77 | Watch | CHF 13.73 to CHF 18.31 | CHF 11.75 to CHF 13.73 | CHF 11.86 to CHF 15.81 | 6% |
-| 9 | [Mobia Medical (MOBI)](companies/MOBI/writeup.docx) | $18.66 | Too dear | $8.80 to $14.53 | $6.60 to $8.80 |  | 2% |
-| 10 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
-| 11 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $122.13 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
-| 12 | [Allogene Therapeutics (ALLO)](companies/ALLO/writeup.docx) | $0.75 | Watch | $0.55 to $0.74 | $0.42 to $0.55 | $0.50 to $0.66 | 7% |
-| 13 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.57 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
-| 14 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
-| 15 | [Ambiq Micro (AMBQ)](companies/AMBQ/writeup.docx) | $49.21 | Too dear | $20.41 to $27.21 | $18.02 to $20.41 |  | -5% |
+| 7 | [Kuros Biosciences (KURN)](companies/KURN/writeup.docx) | CHF 18.77 | Watch | CHF 13.73 to CHF 18.31 | CHF 11.75 to CHF 13.73 | CHF 11.86 to CHF 15.81 | 6% |
+| 8 | [Mobia Medical (MOBI)](companies/MOBI/writeup.docx) | $18.66 | Too dear | $8.80 to $14.53 | $6.60 to $8.80 |  | 2% |
+| 9 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
+| 10 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $122.13 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
+| 11 | [Allogene Therapeutics (ALLO)](companies/ALLO/writeup.docx) | $0.75 | Watch | $0.55 to $0.74 | $0.42 to $0.55 | $0.50 to $0.66 | 7% |
+| 12 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.57 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
+| 13 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
+| 14 | [Ambiq Micro (AMBQ)](companies/AMBQ/writeup.docx) | $49.21 | Too dear | $20.41 to $27.21 | $18.02 to $20.41 |  | -5% |
+| 15 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.08 | Too dear | $11.74 to $15.65 | $9.32 to $11.74 |  | -2% |
 | 16 | [4D Molecular Therapeutics (FDMT)](companies/FDMT/writeup.docx) | $9.48 | Watch | $4.78 to $6.37 | $3.73 to $4.78 | $1.38 to $1.84 | -1% |
 | 17 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
 | 18 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
@@ -63,7 +63,6 @@ The return is what today's price earns if my average five-year price forecast is
 | nLIGHT | 3 | 4 | 5 | 1 |
 | LightPath Technologies | 2 | 4 | 4 | 2 |
 | TransMedics | 4 | 3 | 3 | 2 |
-| Beam Therapeutics | 4 | 3 | 3 | 2 |
 | Kuros Biosciences | 3 | 3 | 3 | 3 |
 | Mobia Medical | 3 | 4 | 3 | 2 |
 | Electro Optic Systems | 3 | 4 | 2 | 1 |
@@ -72,6 +71,7 @@ The return is what today's price earns if my average five-year price forecast is
 | Planet Labs PBC | 3 | 4 | 4 | 1 |
 | Primoco UAV | 3 | 3 | 3 | 1 |
 | Ambiq Micro | 3 | 3 | 5 | 1 |
+| Beam Therapeutics | 4 | 3 | 3 | 1 |
 | 4D Molecular Therapeutics | 2 | 4 | 3 | 1 |
 | Intellia Therapeutics | 2 | 3 | 2 | 2 |
 | Fervo Energy | 2 | 5 | 3 | 1 |
@@ -137,3 +137,4 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 - **Smart Eye (SEYE):** Useful car software, but I found no sourced case for something much bigger than my good case. That good case is already in the value.
 - **Basler (BSL):** A good camera maker at the top of its cycle, not a frontier company. It shows no robot sales, and my bull case grows about 10% a year. The model has not had an independent review. Too slow: 10% a year even in my bull case, under the 15% floor.
 - **BioAge Labs (BIOA):** One inflammation pill and a pile of cash, not a frontier company yet. Its first idea, drugs that slow aging, has no trial behind it and no sourced size. The page stays, because the buying range is still useful if the price falls.
+- **PROCEPT BioRobotics (PRCT):** A good robot for one common operation, not a frontier company. No trial goes beyond the prostate, and I found no source for something much bigger than my bull case.
