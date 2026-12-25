@@ -65,6 +65,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'LYNX':('Lyntris', 2132582, 's/LYNX', 'USD', 'ITA'),
  'BIOA':('BioAge Labs', 1709941, 's/BIOA', 'USD', 'XBI'),
  'WVE': ('Wave Life Sciences', 1631574, 's/WVE', 'USD', 'XBI'),
+ 'KYTX':('Kyverna Therapeutics', 1994702, 's/KYTX', 'USD', 'XBI'),
  'PRCT':('PROCEPT BioRobotics', 1588978, 's/PRCT', 'USD', 'XBI'),
  # sixth search: larger companies that fell
  'PODD':('Insulet', 1145197, 's/PODD', 'USD', 'XBI'),

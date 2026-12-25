@@ -128,6 +128,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.19 to $1.59 |
 | BioAge | Done, then left off the list: one inflammation pill and cash, not a frontier company yet. By price it would be Watch at $5.21, by a small margin. Start buying at $3.27 to $4.36 |
 | PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Reviewed (Avoid), being revised |
+| Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Being researched |
 
 ## Sixth search: larger companies that fell, and fields nobody had searched
 
