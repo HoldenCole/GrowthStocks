@@ -1,0 +1,311 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,42.58,SEK,2026-12-23,reported,https://stockanalysis.com/quote/sto/SEYE/history/,secondary
+px_52w_high,"52-week high, intraday",101.7,SEK,2026-08-18,reported,https://stockanalysis.com/quote/sto/SEYE/history/,secondary
+px_52w_low,"52-week low, intraday",41.96,SEK,2026-11-17,reported,https://stockanalysis.com/quote/sto/SEYE/history/,secondary; set on the Q3 report day
+px_fall_aug26,One-day fall on the Q2 report,-32.69,%,2026-08-26,reported,https://stockanalysis.com/quote/sto/SEYE/history/,93.90 to 63.20 on 6.08 million shares
+px_fall_feb26,One-day fall on the Q4 report,-19.1,%,2026-02-17,reported,https://stockanalysis.com/quote/sto/SEYE/history/,72.00 to 58.25
+px_fall_dec22,One-day fall on the rights issue plan,-38.9,%,2022-12-06,reported,https://stockanalysis.com/quote/sto/SEYE/history/,65.40 to 39.96
+adv_shares_20,"Average daily volume, 20 days",140298,shares,2026-12-23,reported,https://stockanalysis.com/quote/sto/SEYE/statistics/,secondary
+adv_value_20,"Average daily value, 20 days",6.25,SEK million,2026-12-23,inference,https://stockanalysis.com/quote/sto/SEYE/history/,close times volume
+adv_value_60,"Average daily value, 60 days",9.53,SEK million,2026-12-23,inference,https://stockanalysis.com/quote/sto/SEYE/history/,
+adv_value_250,"Average daily value, 250 days",18.16,SEK million,2026-12-23,inference,https://stockanalysis.com/quote/sto/SEYE/history/,
+beta,Beta,1.49,ratio,2026-12-23,reported,https://stockanalysis.com/quote/sto/SEYE/statistics/,secondary
+short_total,"Short positions above 0.1%, total",3.6,% of shares,2026-12-22,reported,https://www.fi.se/sv/vara-register/blankningsregistret/,Swedish regulator
+shares_basic,Shares outstanding,39.198762,million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+shares_diluted,Shares after full dilution as reported,39.333095,million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+sbc_max_shares,"Staff programmes 2024, 2025 and 2026, maximum shares",1.9688,million,2026-06-29,reported,https://storage.mfn.se/b8340900-5dd2-4f34-87c6-8f4bf57ad1d4/notice-to-attend-extraordinary-general-meeting-in-smart-eye-aktiebolag-publ.pdf,"636,400 + 652,000 + 680,000; 5.0%"
+mcap,Market value,1669.1,SEK million,2026-12-23,inference,https://stockanalysis.com/quote/sto/SEYE/history/,39.198762m x 42.58
+ev,"Enterprise value incl. leases, iris licence and earn-out",2037.4,SEK million,2026-12-23,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,"mcap + bond 294.9 + leases 73.4 + other long debt 64.0 - cash 64.0, all 30 Sep 2026"
+ltm_sales,"Sales, last twelve months",524.465,SEK million,2026-09-30,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,403.672 + 402.121 - 281.328
+ev_sales_ltm,EV to sales,3.88,ratio,2026-12-23,inference,https://stockanalysis.com/quote/sto/SEYE/statistics/,stockanalysis shows 3.88 too
+sales_2017,Net sales 2017,43.199,SEK million,FY2017,reported,https://storage.mfn.se/664557c9-8299-4d00-a6aa-5d2ab4325094/q4-2020-eng-final.pdf,2017-2018 from the five-year table
+sales_2018,Net sales 2018,50.778,SEK million,FY2018,reported,https://storage.mfn.se/664557c9-8299-4d00-a6aa-5d2ab4325094/q4-2020-eng-final.pdf,2017-2018 from the five-year table
+sales_2019,Net sales 2019,49.817,SEK million,FY2019,reported,https://storage.mfn.se/664557c9-8299-4d00-a6aa-5d2ab4325094/q4-2020-eng-final.pdf,K3
+sales_2020,Net sales 2020,65.097,SEK million,FY2020,reported,https://storage.mfn.se/ad6d2f42-0a33-4242-99f3-26cb1abc9639/smart-eye-annual-report-2021.pdf,K3
+sales_2021,Net sales 2021,109.679,SEK million,FY2021,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,K3
+sales_2022,Net sales 2022,219.539,SEK million,FY2022,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,K3
+sales_2023,Net sales 2023,302.233,SEK million,FY2023,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,K3
+sales_2024,Net sales 2024,355.049,SEK million,FY2024,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,K3
+sales_2025,Net sales 2025,403.672,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,K3
+ebitda_2021,"EBITDA 2021, old rules (K3)",-71.711,SEK million,FY2021,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebitda_2022,"EBITDA 2022, old rules (K3)",-193.822,SEK million,FY2022,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebitda_2023,"EBITDA 2023, old rules (K3)",-124.912,SEK million,FY2023,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebitda_2024,"EBITDA 2024, old rules (K3)",-82.334,SEK million,FY2024,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebitda_2025,"EBITDA 2025, old rules (K3)",4.856,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebit_2021,"Operating result 2021, old rules (K3)",-130.909,SEK million,FY2021,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebit_2022,"Operating result 2022, old rules (K3)",-343.034,SEK million,FY2022,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebit_2023,"Operating result 2023, old rules (K3)",-282.902,SEK million,FY2023,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebit_2024,"Operating result 2024, old rules (K3)",-250.325,SEK million,FY2024,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+ebit_2025,"Operating result 2025, old rules (K3)",-163.498,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+q3_26_sales,Net sales,134.775,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_25_sales,Net sales a year earlier,99.136,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_gross,Gross profit,120.783,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_ebitda,"EBITDA, IFRS",41.663,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_ebit,"Operating result, IFRS",5.24,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_25_ebit,"Operating result a year earlier, IFRS",-8.21,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_ebt,Result before tax,-8.659,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_net,Net result,-9.259,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_da,Depreciation and amortisation,-36.423,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_int_borrow,Interest on borrowings,-7.226,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_int_lease,Interest on leases,-1.87,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_int_other,Interest on other debt,-4.944,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_cfo,Operating cash flow before interest,25.17,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_capdev,Cash put into intangible assets,-27.455,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_lease,Lease repayments,-10.187,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_intpaid,Interest paid,-8.75,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_cashflow,Change in cash before currency,-22.301,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_fcf_company,Free cash flow as the company defines it,-2.989,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,leaves out interest and lease payments
+q3_26_opex_sales,Sales expenses,-41.129,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_opex_admin,Administrative expenses,-27.163,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_opex_rd,R&D expenses after capitalisation,-51.4,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+q3_26_gm,Gross margin,89.6,%,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+q3_26_organic,Organic growth,33,%,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+9m26_organic,Organic growth,47,%,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+9m26_sales,Net sales,402.121,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m25_sales,Net sales a year earlier,281.328,SEK million,9M 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_ebitda,"EBITDA, IFRS",113.009,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_ebit,"Operating result, IFRS",14.229,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_net,Net result,-17.692,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_cfo,Operating cash flow before interest,74.494,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_capdev,Cash put into intangible assets,-94.078,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_lease,Lease repayments,-29.03,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_intpaid,Interest paid,-26.435,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+9m26_cashflow,Change in cash before currency,-71.954,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS
+goodwill_effect_fy25,Goodwill amortisation removed by the change to IFRS,85.485,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,why the 2025 operating loss fell from 163.5 to 74.4
+goodwill_effect_q325,Goodwill amortisation removed by the change to IFRS,20.823,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,about the same amount helps each 2026 quarter
+q3_26_ebit_oldrules,"Operating result under the old rules, estimate",-17.5,SEK million,Q3 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,first half was -36.5 under old rules and +9.0 under new: 22.7 a quarter; 5.2 - 22.7
+fy25_ebit_ifrs,"Operating result, IFRS",-74.416,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+fy25_ebitda_ifrs,"EBITDA, IFRS",35.477,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+q3_26_ai_sales,Auto & Integration: sales,95.707,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_gross,Auto & Integration: gross profit,88.107,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_ebitda,Auto & Integration: EBITDA,37.509,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_ebit,Auto & Integration: operating result,10.763,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_soft,Auto & Integration: software sales,50.14,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_sys,Auto & Integration: systems (hardware) sales,18.552,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_ai_serv,Auto & Integration: services sales,25.413,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_sales,Behavioral Research: sales,40.67,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_gross,Behavioral Research: gross profit,32.806,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_ebitda,Behavioral Research: EBITDA,11.77,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_ebit,Behavioral Research: operating result,2.093,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_soft,Behavioral Research: software sales,29.631,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_sys,Behavioral Research: systems (hardware) sales,8.358,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_br_serv,Behavioral Research: services sales,2.681,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_26_grp_ebitda,Group items: EBITDA,-7.616,SEK million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_ai_sales,Auto & Integration: sales,59.488,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_ai_soft,Auto & Integration: software sales,20.663,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_ai_sys,Auto & Integration: systems (hardware) sales,19.556,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_ai_serv,Auto & Integration: services sales,18.637,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_br_sales,Behavioral Research: sales,40.28,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+q3_25_br_soft,Behavioral Research: software sales,28.959,SEK million,Q3 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_sales,Auto & Integration: sales,290.949,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_ebitda,Auto & Integration: EBITDA,108.69,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_ebit,Auto & Integration: operating result,37.814,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_soft,Auto & Integration: software sales,143.294,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_sys,Auto & Integration: systems (hardware) sales,54.339,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_ai_serv,Auto & Integration: services sales,89.49,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_br_sales,Behavioral Research: sales,114.998,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_br_ebitda,Behavioral Research: EBITDA,30.345,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m26_grp_ebitda,Group items: EBITDA,-26.026,SEK million,9M 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m25_ai_sales,Auto & Integration: sales,167.599,SEK million,9M 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m25_ai_soft,Auto & Integration: software sales,48.633,SEK million,9M 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m25_ai_serv,Auto & Integration: services sales,65.028,SEK million,9M 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+9m25_br_sales,Behavioral Research: sales,117.503,SEK million,9M 2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_sales,Auto & Integration: sales,244.398,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_ebitda,Auto & Integration: EBITDA,21.146,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_ebit,Auto & Integration: operating result,-51.34,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_soft,Auto & Integration: software sales,70.268,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_sys,Auto & Integration: systems (hardware) sales,77.926,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_ai_serv,Auto & Integration: services sales,90.297,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_sales,Behavioral Research: sales,165.18,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_ebitda,Behavioral Research: EBITDA,42.578,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_ebit,Behavioral Research: operating result,5.172,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_soft,Behavioral Research: software sales,123.236,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_sys,Behavioral Research: systems (hardware) sales,32.938,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_br_serv,Behavioral Research: services sales,9.007,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+fy25_grp_ebitda,Group items: EBITDA,-28.247,SEK million,FY2025,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,IFRS; restated split
+h1_26_ai_soft,"Auto & Integration software, first half",93.154,SEK million,H1 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,143.294 - 50.140; average 46.6 a quarter
+auto_old_q1_2024,"Automotive sales, old split",32.8,SEK million,Q1 2024,reported,https://storage.mfn.se/0a3e4d30-cfa3-4e6b-9d42-20f1992d795f/smart-eye-interim-report-q1-2024.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q2_2024,"Automotive sales, old split",32.9,SEK million,Q2 2024,reported,https://storage.mfn.se/a55f3f26-bce3-4c2c-b6b4-9e11652a1d9c/smart-eye-interim-report-q2-2024.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q3_2024,"Automotive sales, old split",32.4,SEK million,Q3 2024,reported,https://storage.mfn.se/2a4cfde7-dabe-4036-aab3-64eb166bcf19/smart-eye-interim-report-q3-2024.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q4_2024,"Automotive sales, old split",35.8,SEK million,Q4 2024,reported,https://storage.mfn.se/1774c1bb-85aa-4dae-9550-591f64a908fb/smart-eye-year-end-report-q4-2024.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q1_2025,"Automotive sales, old split",39.2,SEK million,Q1 2025,reported,https://storage.mfn.se/f2db0013-7833-4ef1-9c54-11c31d53c622/bulletin-from-annual-general-meeting-in-smart-eye-aktiebolag-publ.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q2_2025,"Automotive sales, old split",41.6,SEK million,Q2 2025,reported,https://storage.mfn.se/7ee15848-b77b-4df1-952f-eb4ab070a4d3/smart-eye-interim-report-q2-2025.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q3_2025,"Automotive sales, old split",48.6,SEK million,Q3 2025,reported,https://storage.mfn.se/f9d76697-f727-4788-9b2a-112a2eb71be5/smart-eye-delarsrapport-q3-2025.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q4_2025,"Automotive sales, old split",65.4,SEK million,Q4 2025,reported,https://storage.mfn.se/cc0ee860-96d2-48c3-a22f-d09951f8660c/smart-eye-year-end-report-q4-2025.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q1_2026,"Automotive sales, old split",82.1,SEK million,Q1 2026,reported,https://storage.mfn.se/37e5a8eb-549d-45f3-b85f-1d4ae66aa0d7/interim-report-q1-2026.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_old_q2_2026,"Automotive sales, old split",93.2,SEK million,Q2 2026,reported,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,2020-2023 in processed/drivers_quarterly.csv
+auto_cum_sales,"Automotive sales added up, Q2 2020 to Q2 2026",720.9,SEK million,2026-06-30,inference,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,all car sales incl. engineering and hardware
+dw_total,Design wins to date,382,models,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_total_dec,Design wins to date,388,models,2026-11-25,reported,https://mfn.se/a/smart-eye/smart-eye-secures-worlds-first-under-display-camera-dms-design-wins,382 at Q3 plus 6
+dw_active,Active design wins,367,models,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_entered,Design wins that entered production,185,models,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_exited,Design wins that left production,15,models,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_inprod,Design wins in production,170,models,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_entered_ye25,Design wins that entered production,125,models,2025-12-31,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+dw_entered_ye24,Design wins that entered production,75,models,2024-12-31,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+dw_entered_goal26,"Company estimate of design wins in production by end 2026, low",200,models,2026-12-31,guidance,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,range 200 to 250
+dw_entered_goal26_hi,"Same, high",250,models,2026-12-31,guidance,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+dw_value,Estimated lifetime value of all wins,9015,SEK million,2026-08-26,reported,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,company estimate; last time published
+dw_value_remaining,Of which still to be delivered,7600,SEK million,2026-08-26,reported,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,at EUR/SEK 10.70 and USD/SEK 9.15
+dw_value_gone,"Value delivered, lost or revalued",1415,SEK million,2026-08-26,inference,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,only 720.9 of car sales were booked Q2 2020 to Q2 2026
+dw_share_rowx,Share of design wins outside China,38,%,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,company claim
+dw_goal_share,Goal for share of design wins,40,%,2026-11-17,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+cars_per_dw_row,"Cars per design win, outside China",45000,cars,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,"company average; must be per year, see research.md L"
+cars_per_dw_china,"Cars per design win, China",32000,cars,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_life_low,"Active life of a design win, low",7,years,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,7 to 10 outside China; 1 to 4 in China
+dw_life_high,"Active life of a design win, high",10,years,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_to_sop_low,"Time from win to production, low",1,years,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_to_sop_high,"Time from win to production, high",3,years,2026-11-17,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dw_needed,New wins a year needed to stay near 40%,50,models,2026-11-17,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,illustration by the company
+dw_active_2030,"Active design wins in 2030, company scenario",560,models,2030,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,read off a chart
+take_2026,Share of new cars in the world with DMS,25,%,2026,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,company estimate
+take_2030,Same,50,%,2030,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+take_2035,Same,75,%,2035-2040,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+cars_road_apr25,Cars on the road with Smart Eye,2.0,"million, more than",2025-04-15,reported,https://storage.mfn.se/1a705b79-c67d-47c6-b729-a02dbbaa6e89/2-smart-eye-annual-report-2024-english-final-doc-april-14.pdf,
+cars_road_ye25,Same,3.0,"million, more than",2025-12-31,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+cars_road_apr26,Same,4.0,"million, more than",early 2026,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+fee_2025,"Fee per car, 2025, rough",32,SEK,FY2025,inference,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,software 70.3 / about 2.2 million cars; range 28 to 41; includes one-off licences
+fee_orderbook_low,"Fee per car implied by the order book, 10-year life",52.9,SEK,2026-08-26,inference,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,"9,015 / (379 x 45,000 x 10)"
+fee_orderbook_high,"Same, 7-year life",75.5,SEK,2026-08-26,inference,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,"9,015 / (379 x 45,000 x 7)"
+fee_runrate,"Fee per car if all 170 models sold 45,000 a year",26.2,SEK,Q3 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,50.14 x 4 / 7.65 million cars
+eu30_q2,"Car registrations, EU, EFTA and UK as quoted by the company",4.4,million,Q2 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+eu30_q3,Same,3.7,million,Q3 2026,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+eu30_q4,"Same, forecast",4.0,million,Q4 2026,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+eu30_fy26,"Same, forecast",16,million,FY2026,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,"against 12.84 million cars in 11 months at ACEA, so it seems to include vans"
+interior_models,Models with cabin monitoring,65,models,2026-12-08,reported,https://mfn.se/a/smart-eye/smart-eye-expands-interior-sensing-footprint-46-car-models-with-global-oem,19 before the December order
+interior_46_value,Value of the 46-model cabin order,75,SEK million,2026-12-08,reported,https://mfn.se/a/smart-eye/smart-eye-expands-interior-sensing-footprint-46-car-models-with-global-oem,1.6 per model
+ais_units,AIS fleet units delivered,10000,"units, more than",FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+accrued_ye22,Accrued income and ongoing projects,22.52,SEK million,2022-12-31,reported,https://storage.mfn.se/175e24ad-ba6b-4c20-94f1-ef120422c6b9/smart-eye-annual-report-2023.pdf,
+accrued_ye23,Same,36.586,SEK million,2023-12-31,reported,https://storage.mfn.se/175e24ad-ba6b-4c20-94f1-ef120422c6b9/smart-eye-annual-report-2023.pdf,
+accrued_ye24,Same,76.821,SEK million,2024-12-31,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+accrued_ye25,Same,89.187,SEK million,2025-12-31,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+prepaid_accrued_q3,Prepaid costs and accrued income,138.378,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,92.226 at year-end 2025
+geo_nordic,Sales: Nordics,11.411,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+geo_europe,Sales: Rest of Europe,108.587,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+geo_na,Sales: North America,163.286,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+geo_asia,Sales: Asia,112.073,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+geo_other,Sales: Other,8.315,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+bs_cash,Cash,63.987,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_overdraft,Unused overdraft,31.7,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_bond_book,"Bond, book value",294.912,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_lease_short,Leases due within a year,41.764,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_lease_long,"Leases, later",31.619,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_other_lt,Other long debt: iris licence and Sightic earn-out,64.041,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_goodwill,Goodwill,618.345,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_capdev,Capitalised development,531.678,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_tech,Technology,312.149,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_intang_other,Other intangible assets,91.823,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_dta,Deferred tax asset,262.606,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_equity,Equity,1495.956,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_assets,Total assets,2220.628,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+bs_taxloss,Tax losses carried forward,1779,SEK million,2026-09-30,reported,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+tangible_equity,Equity less intangible assets,-58.0,SEK million,2026-09-30,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+dev_life,Amortisation time for development,10,years,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+capdev_2025,Development put on the balance sheet incl. iris licence,175.051,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+capdev_2024,Same,97.176,SEK million,FY2024,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+capint_cash_2025,Cash put into intangible assets,114.94,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+capint_cash_2024,Same,102.882,SEK million,FY2024,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+devamort_2025,Amortisation of development,51.71,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+employees,Average employees,270,people,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+pay_2025,Salaries and fees,223.576,SEK million,FY2025,reported,https://storage.mfn.se/3ce49464-1347-4e60-8d59-f7c4bd7f8df5/smart-eye-annual-report-2025.pdf,
+bond_nominal,Bond outstanding after the November 2026 addition,360,SEK million,2026-12-04,reported,https://storage.mfn.se/65e1e1d5-49ce-45af-a3db-63dc8cc3c98a/smart-eye-successfully-places-sek-60-000-000-subsequent-senior-unsecured-bonds.pdf,300 in December 2025 plus 60
+bond_tap_price,Issue price of the 60 million,102.5,% of nominal,2026-11-27,reported,https://storage.mfn.se/65e1e1d5-49ce-45af-a3db-63dc8cc3c98a/smart-eye-successfully-places-sek-60-000-000-subsequent-senior-unsecured-bonds.pdf,
+bond_frame,Bond frame,600,SEK million,2025-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+bond_margin,Interest above 3-month STIBOR,7.0,% points,2025-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+bond_due,Due date,2028-12-18,date,2028-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,paid in one piece
+bond_rate,"Rate being charged now, estimate",9.2,%,9M 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,20.7 of bond interest in nine months on 300
+bond_interest_pf,Bond interest a year on 360,33.1,SEK million,2027,inference,https://storage.mfn.se/65e1e1d5-49ce-45af-a3db-63dc8cc3c98a/smart-eye-successfully-places-sek-60-000-000-subsequent-senior-unsecured-bonds.pdf,360 x 9.2%
+bond_call1,Early repayment price before 18 Dec 2027,103.5,% of nominal,2025-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,plus interest to that date
+bond_call2,"Early repayment price, months 24 to 30",101.75,% of nominal,2027-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+bond_call3,Months 30 to 33,100.875,% of nominal,2028-06-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+bond_call4,After month 33,100.35,% of nominal,2028-09-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+bond_put,Holders may sell back on change of control or delisting,101,% of nominal,2025-12-18,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,
+cov_cash,Cash must cover this many months of bond interest,12,months,quarterly,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,about 33 million on 360
+cov_lev,Net debt to EBITDA limit for new debt,3.0,ratio,at new debt,reported,https://wp.smarteye.se/wp-content/uploads/2026/08/Bond-Terms-and-Conditions-Smart-Eye-2026.pdf,EBITDA under the old accounting rules
+cash_pf,"Cash at 30 September plus the new bond money, before fees",125.5,SEK million,2026-12-04,inference,https://storage.mfn.se/65e1e1d5-49ce-45af-a3db-63dc8cc3c98a/smart-eye-successfully-places-sek-60-000-000-subsequent-senior-unsecured-bonds.pdf,64.0 + 61.5; fourth-quarter burn not taken off
+burn_9m,"Cash used per month, nine months",8.0,SEK million,9M 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,72.0 / 9
+burn_q3,"Cash used per month, third quarter",7.4,SEK million,Q3 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+runway_zero,Months until cash is gone at the nine-month pace,15.7,months from 30 Sep 2026,2026-09-30,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,125.5 / 8.0; no overdraft
+runway_cov,Months until the cash covenant is hit,11.6,months from 30 Sep 2026,2026-09-30,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,(125.5 - 33) / 8.0
+agm_mandate,Board may issue new shares,10,% of share capital,to next AGM,reported,https://storage.mfn.se/5f125f81-3510-4d5a-97dd-8e03aea28583/notice-to-attend-the-annual-general-meeting-in-smart-eye-aktiebolag-publ.pdf,without a new vote
+g_savings,Yearly cost saving planned,40,SEK million,full from Q2 2027,guidance,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,
+g_prog27,2025 staff programme pays from 2027 sales above,800,SEK million,FY2027,guidance,https://storage.mfn.se/35e5d71a-0916-4cc7-9de0-71d21f073462/notice-to-attend-the-annual-general-meeting-in-smart-eye-aktiebolag-publ.pdf,and operating margin above 12.5%; best public view of the board plan
+g_prog28,2026 staff programme pays from 2028 sales above,925,SEK million,FY2028,guidance,https://storage.mfn.se/b8340900-5dd2-4f34-87c6-8f4bf57ad1d4/notice-to-attend-extraordinary-general-meeting-in-smart-eye-aktiebolag-publ.pdf,and operating margin above 19%
+g_prog27_margin,"Same, 2027 operating margin above",12.5,%,FY2027,guidance,https://storage.mfn.se/35e5d71a-0916-4cc7-9de0-71d21f073462/notice-to-attend-the-annual-general-meeting-in-smart-eye-aktiebolag-publ.pdf,
+g_prog28_margin,"Same, 2028 operating margin above",19,%,FY2028,guidance,https://storage.mfn.se/b8340900-5dd2-4f34-87c6-8f4bf57ad1d4/notice-to-attend-extraordinary-general-meeting-in-smart-eye-aktiebolag-publ.pdf,
+c_sales26,Sales forecast 2026,551.7,SEK million,FY2026,consensus,https://stockanalysis.com/quote/sto/SEYE/forecast/,one analyst
+c_sales27,Sales forecast 2027,857.1,SEK million,FY2027,consensus,https://stockanalysis.com/quote/sto/SEYE/forecast/,one analyst
+c_ebit26,Operating result forecast 2026,-30.0,SEK million,FY2026,consensus,https://stockanalysis.com/quote/sto/SEYE/forecast/,old rules probably
+c_fcf26,Free cash flow forecast 2026,11.0,SEK million,FY2026,consensus,https://stockanalysis.com/quote/sto/SEYE/forecast/,
+c_target,Average price target,98,SEK,2026-12-24,consensus,https://stockanalysis.com/quote/sto/SEYE/forecast/,
+c_q4need,Sales needed in Q4 to reach the 2026 forecast,149.6,SEK million,Q4 2026,inference,https://stockanalysis.com/quote/sto/SEYE/forecast/,551.7 - 402.1
+redeye_target,Redeye base value,88,SEK,2026-11-18,consensus,https://www.placera.se/telegram/smart-eye-redeye-positiva-till-smart-eye-ser-stor-uppsida-20261118,a copy of the Redeye note says 91
+redeye_feb_26,"Redeye forecast for 2026 sales, made in February",723.4,SEK million,2026-02-18,consensus,https://res.cloudinary.com/redeye/image/upload/v1771394856/article-pdfs/update/smart-eye-q4-review-accelerating-while-the-market-hits-the-brake_bhubke.pdf,24% above the later 551.7
+redeye_feb_27,Same for 2027,1017.7,SEK million,2026-02-18,consensus,https://res.cloudinary.com/redeye/image/upload/v1771394856/article-pdfs/update/smart-eye-q4-review-accelerating-while-the-market-hits-the-brake_bhubke.pdf,
+redeye_asp_now,"Redeye fee per car now, midpoint",6.5,EUR,2026-02-18,consensus,https://res.cloudinary.com/redeye/image/upload/v1771394856/article-pdfs/update/smart-eye-q4-review-accelerating-while-the-market-hits-the-brake_bhubke.pdf,EUR 6 to 7
+redeye_asp_2030,Redeye fee per car 2030,4,EUR,2030,consensus,https://res.cloudinary.com/redeye/image/upload/v1771394856/article-pdfs/update/smart-eye-q4-review-accelerating-while-the-market-hits-the-brake_bhubke.pdf,
+law_eu_ddaw_all,"EU drowsiness warning in all new cars, vans, trucks, buses",2024-07-07,date,2024-07-07,reported,https://eur-lex.europa.eu/eli/reg/2019/2144/2026-08-02/eng,"new types from 2022-07-06; may work from steering, no camera needed"
+law_eu_addw_type,EU distraction warning in new types,2024-07-07,date,2024-07-07,reported,https://eur-lex.europa.eu/eli/reg/2019/2144/2026-08-02/eng,
+law_eu_addw_all,"EU distraction warning in all new vehicles, M1-M3 and N1-N3",2026-07-07,date,2026-07-07,reported,https://eur-lex.europa.eu/eli/reg/2019/2144/2026-08-02/eng,
+ncap_points,Euro NCAP points for driver monitoring,25,points of 100 in Safe Driving,2026-01,reported,https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Safe_Driving_Driver_Engagement_v1_2_ebce03a443.pdf,"15 distraction and phone, 10 drowsiness and impairment"
+law_cn,China rule: hands and eyes checked when driver assistance is on,2027-01-01,date,2027-01-01,reported,https://autonews.gasgoo.com/articles/news/china-issues-first-mandatory-national-standard-for-l2-combined-driving-assistance-effective-january-2075588167955427329,GB 47955-2026; secondary
+law_jp_type,Japan: new models,2031-09,date,2031-09,guidance,https://mbiz.heraldcorp.com/article/10849811,secondary
+law_jp_all,Japan: all new cars,2033-09,date,2033-09,guidance,https://mbiz.heraldcorp.com/article/10849811,secondary
+law_kr,"Korea: test programme points, no law found",2.0,points,2026,reported,https://www.asiae.co.kr/en/article/2026010416263903514,secondary
+cn_dms_2025,Cars sold in China with DMS,5.644,million,FY2025,reported,https://www.giiresearch.com/report/rinc2039281-cabin-monitoring-systems-dms-oms-etc-research.html,24.6% of new cars; secondary
+cn_dms_2027,"Same, forecast",14,"million, more than",FY2027,consensus,https://www.giiresearch.com/report/rinc2039281-cabin-monitoring-systems-dms-oms-etc-research.html,secondary
+abi_2027,"World shipments of camera DMS, forecast",47,million,2027,consensus,https://abiresearch.com/press/driver-monitoring-systems-shipments-will-jump-4875-between-2022-and-2027-increasing-safety-and-creating-a-lucrative-monetization-opportunity-for-carmakers,more than half of new cars
+abi_2030,"World shipments of DMS and OMS, forecast",71,million,2030,consensus,https://www.abiresearch.com/research-resources/research-highlight/vehicle-safety-interior-monitoring-solutions/,
+lvp_2027,"World light vehicle production, forecast",91.08,million,2027,consensus,https://www.ajot.com/news/mobility-global-2027-automotive-outlook-ten-trends-reshaping-the-industry,secondary
+acea_ytd,"New cars, EU, EFTA and UK, January to November",12.840123,million,2026-11-30,reported,https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf,up 6.1%
+see_cars_q3_24,Seeing Machines: cars produced,405669,cars,Q3 2024,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q4_24,Seeing Machines: cars produced,266654,cars,Q4 2024,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q1_25,Seeing Machines: cars produced,358162,cars,Q1 2025,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q2_25,Seeing Machines: cars produced,488294,cars,Q2 2025,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q3_25,Seeing Machines: cars produced,510167,cars,Q3 2025,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q4_25,Seeing Machines: cars produced,578363,cars,Q4 2025,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q1_26,Seeing Machines: cars produced,1284557,cars,Q1 2026,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q2_26,Seeing Machines: cars produced,2112855,cars,Q2 2026,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_cars_q3_26,Seeing Machines: cars produced,1963046,cars,Q3 2026,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,calendar quarter
+see_fee_h2_22,Seeing Machines: royalty per car,12.28,USD,H2 2022,inference,https://seeingmachines.com/wp-content/uploads/2024/10/FY2024-Results-Presentation-FINAL-31-10-24.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h1_23,Seeing Machines: royalty per car,11.59,USD,H1 2023,inference,https://seeingmachines.com/wp-content/uploads/2024/10/FY2024-Results-Presentation-FINAL-31-10-24.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h2_23,Seeing Machines: royalty per car,9.76,USD,H2 2023,inference,https://seeingmachines.com/wp-content/uploads/2024/10/FY2024-Results-Presentation-FINAL-31-10-24.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h1_24,Seeing Machines: royalty per car,9.26,USD,H1 2024,inference,https://seeingmachines.com/wp-content/uploads/2024/10/FY2024-Results-Presentation-FINAL-31-10-24.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h2_24,Seeing Machines: royalty per car,9.44,USD,H2 2024,inference,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h1_25,Seeing Machines: royalty per car,9.52,USD,H1 2025,inference,https://pdf.dfcfw.com/pdf/H22_AN202611270006940344_1.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h2_25,Seeing Machines: royalty per car,7.76,USD,H2 2025,inference,https://pdf.dfcfw.com/pdf/H22_AN202603271820795403_1.pdf,royalties / cars; early settlement of 9.979 left out
+see_fee_h1_26,Seeing Machines: royalty per car,7.49,USD,H1 2026,inference,https://pdf.dfcfw.com/pdf/H22_AN202611270006940344_1.pdf,royalties / cars; early settlement of 9.979 left out
+see_roy_fy23,"Seeing Machines: car royalties, year to June",7.58,USD million,FY23,reported,https://pdf.dfcfw.com/pdf/H22_AN202410311640636392_1.pdf,
+see_roy_fy24,"Seeing Machines: car royalties, year to June",10.632,USD million,FY24,reported,https://pdf.dfcfw.com/pdf/H22_AN202410311640636392_1.pdf,
+see_roy_fy25,"Seeing Machines: car royalties, year to June",14.406,USD million,FY25,reported,https://pdf.dfcfw.com/pdf/H22_AN202611270006940344_1.pdf,
+see_roy_fy26,"Seeing Machines: car royalties, year to June",33.876,USD million,FY26,reported,https://pdf.dfcfw.com/pdf/H22_AN202611270006940344_1.pdf,adjusted
+see_road,Seeing Machines: cars on the road,10.179189,million,2026-09-30,reported,https://pdf.dfcfw.com/pdf/H22_AN202611090006879260_1.pdf,
+see_evs,Seeing Machines EV to sales,3.11,ratio,2026-12-24,reported,https://stockanalysis.com/quote/aim/SEE/statistics/,secondary
+see_debt,Seeing Machines new loan from Magna,64,USD million,2026-12-18,reported,https://www.proactiveinvestors.com/companies/news/1103807/seeing-machines-completes-64m-refinancing-deal-update-1103807.html,"10% interest, due 31 March 2028"
+tobii_as_q1_25,Tobii Autosense sales,14,SEK million,Q1 2025,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q2_25,Tobii Autosense sales,12,SEK million,Q2 2025,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q3_25,Tobii Autosense sales,6,SEK million,Q3 2025,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q4_25,Tobii Autosense sales,37,SEK million,Q4 2025,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q1_26,Tobii Autosense sales,45,SEK million,Q1 2026,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q2_26,Tobii Autosense sales,40,SEK million,Q2 2026,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_as_q3_26,Tobii Autosense sales,12,SEK million,Q3 2026,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,
+tobii_wo,Tobii write-off on driver monitoring,180,SEK million,Q3 2026,reported,https://storage.mfn.se/38e2002d-5d0f-4d5d-8dbe-56bd4145e0ad/rapport-q3-2026.pdf,unit is up for sale or partnership
+tobii_goal,Autosense 2028 sales goal when bought,500,SEK million,FY2028,guidance,"https://news.cision.com/tobii-ab/r/tobii-acquires-autosense-from-xperi-accelerating-path-to-leadership-in-automotive-interior-sensing-w,c3891950",
+tobii_evs,Tobii EV to sales,1.13,ratio,2026-12-24,reported,https://stockanalysis.com/quote/sto/TOBII/statistics/,secondary
+mbly_evs,Mobileye EV to sales,1.33,ratio,2026-12-24,reported,https://stockanalysis.com/stocks/mbly/statistics/,secondary
+deal_affectiva,Affectiva price,73.5,USD million,2021-05-25,reported,https://storage.mfn.se/55433235-24a0-42b2-a758-084cf3b0dda8/pr-smart-eye-affectiva-english.pdf,about 5 million sales
+deal_affectiva_ps,Affectiva price to sales,14.7,ratio,2021-05-25,inference,https://storage.mfn.se/55433235-24a0-42b2-a758-084cf3b0dda8/pr-smart-eye-affectiva-english.pdf,
+deal_imotions,iMotions enterprise value,400,SEK million,2021-10-26,reported,https://storage.mfn.se/e4b62b7e-ee7a-4e97-acc3-ba17a9942cf0/smart-eye-enters-into-an-agreement-to-acquire-imotions-and-intends-to-raise-equity-in-a-directed-share-issue.pdf,plus up to 50 later
+deal_imotions_ps,iMotions price to sales,4.2,ratio,2021-10-26,inference,https://storage.mfn.se/e4b62b7e-ee7a-4e97-acc3-ba17a9942cf0/smart-eye-enters-into-an-agreement-to-acquire-imotions-and-intends-to-raise-equity-in-a-directed-share-issue.pdf,sales about 95
+deal_autosense,AutoSense minimum price,45,USD million,2023-12-13,reported,"https://news.cision.com/tobii-ab/r/tobii-acquires-autosense-from-xperi-accelerating-path-to-leadership-in-automotive-interior-sensing-w,c3891950",no cash up front
+deal_emotion3d,emotion3D price,20,USD million,2025-08-07,reported,https://s21.q4cdn.com/900030961/files/doc_news/2025/08/1/indie-Semiconductor-to-Acquire-Automotive-Perception-Software-Leader-emotion3D-2025.pdf,plus up to 10; sales not given
+deal_sightic,Sightic price in shares,60.5,SEK million,2026-02-24,reported,https://storage.mfn.se/c0f9fa43-8f4b-4a35-bb3c-8fe4cef4db43/smart-eye-completes-acquisition-of-sightic-analytics-and-resolves-on-a-new-share-issue.pdf,plus up to 50 later
+orders_2022,"New orders announced, lifetime value",1520.0,SEK million,2022,inference,https://mfn.se/a/smart-eye,sum of processed/design_win_orders.csv
+orders_2023,"New orders announced, lifetime value",2880.0,SEK million,2023,inference,https://mfn.se/a/smart-eye,sum of processed/design_win_orders.csv
+orders_2024,"New orders announced, lifetime value",1360.0,SEK million,2024,inference,https://mfn.se/a/smart-eye,sum of processed/design_win_orders.csv
+orders_2025,"New orders announced, lifetime value",490.0,SEK million,2025,inference,https://mfn.se/a/smart-eye,sum of processed/design_win_orders.csv
+orders_2026,"New orders announced, lifetime value",550.0,SEK million,2026,inference,https://mfn.se/a/smart-eye,sum of processed/design_win_orders.csv
+dw_added_2025,Design wins added between year-end reports,11,models,Feb 2025 to Feb 2026,inference,https://storage.mfn.se/cc0ee860-96d2-48c3-a22f-d09951f8660c/smart-eye-year-end-report-q4-2025.pdf,359 to 370
+dw_added_2026,Design wins added since February 2026,18,models,Feb to Dec 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,370 to 388
+ebit_h126_old,"Operating result, first half, old rules",-36.49,SEK million,H1 2026,reported,https://storage.mfn.se/5d4e046d-772e-4a39-9d68-a7e356da281c/smart-eye-interim-report-q2-2026.pdf,
+ebit_h126_new,Same half under IFRS,8.989,SEK million,H1 2026,inference,https://storage.mfn.se/c533b261-ee7b-47b3-8c80-f2e5766fe1ee/smart-eye-interim-report-q3-2026.pdf,14.229 - 5.240
