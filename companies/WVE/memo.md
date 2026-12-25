@@ -1,8 +1,8 @@
 # Wave Life Sciences (WVE): a real drug, a stronger rival, and cash that is already spoken for
 
-> **Verdict: WATCH at {{price:px2}}, for one dated event only. Do not buy at this price.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. On price alone this is an Avoid: the price is 39% above the top of my start range. The event is the first test of the fat drug in heavier people, due in 2027. I give it {{R('z_pfat','Base','FY26'):p}}. After a good result my start range would be {{R('z_dg_l','Base','FY26'):px2}} to {{R('z_dg_t','Base','FY26'):px2}}. **After a bad one, more than three times as likely, it would be {{R('z_db_l','Base','FY26'):px2}} to {{R('z_db_t','Base','FY26'):px2}}.** Confidence: low. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}, for one dated event only. Do not buy at this price.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. On price alone this is an Avoid: the price is 63% above the top of my start range. The event is the first test of the fat drug in heavier people, due in 2027. I give it {{R('z_pfat','Base','FY26'):p}}. After a good result my start range would be {{R('z_dg_l','Base','FY26'):px2}} to {{R('z_dg_t','Base','FY26'):px2}}. **After a bad one, more than three times as likely, it would be {{R('z_db_l','Base','FY26'):px2}} to {{R('z_db_t','Base','FY26'):px2}}.** Confidence: low. Prices as of {{date:d}}.
 
-> **Changed after an independent review. The word is the same, the ranges are higher.** My first draft gave $1.13 a share and a start range of $0.92 to $1.23. It counted no new patients, charged missed doses twice and counted Beam's drug twice. Two things went against the shares: new stock now sells 25% below its worth, not 15%, and the odds of the bear case rose from 33% to 51%.
+> **Changed twice, same word.** My first draft gave $1.13 a share and a start range of $0.92 to $1.23. An independent review found errors, most of them too harsh, and I went to $1.70. Then I searched for real counts of patients. They support about 300 new ones a year, not 800. That gives {{V('val','W'):px2}}.
 
 **What is it?** Wave makes RNA drugs. One repairs a faulty message in the liver of people with a gene fault that harms lungs and liver. Another silences a gene that tells the body to keep fat. Nothing is on sale. The market pays {{mktcap:m}} for all shares, warrants and stock units.
 
@@ -103,7 +103,7 @@ If the add-on works, a deal would be worth {{R('z_ob_be','Base','FY26'):m}} to {
 ## Patients, price and rivals
 
 - **Patients.** Doctors have found 10,000 to 15,000 people in the US. I count those, not the 200,000 who may carry the fault. About 8,500 use weekly plasma.
-- **New patients: 500, 800 and 1,500 a year,** as in my Beam model. Medicare plasma users per million people covered rose from 47.8 to 58.3 between 2020 and 2025, 4% a year, but not since 2023. That pace would be 500 a year and give {{R('z_t_rec','Base','FY26'):px2}}. This is my kindest input.
+- **New patients: 150, 300 and 600 a year, after deaths.** Users of plasma went from about 7,300 in 2017 to about 8,500 now. Medicare users per million people rose 4% a year from 2020 to 2025, but only 0.7% a year since 2023. At my earlier 500, 800 and 1,500 the value is {{R('z_t_rec','Base','FY26'):px2}}.
 - **Price.** Medicare paid $99,565 per plasma user in 2025. Insurers paid $82,002 in an older study. I use $80,000, $100,000 and $140,000 ($126,000 after missed doses).
 - **Copies.** The annual report gives patent families only, from 2033 to 2045 or later. It gives no date for this drug. I let copies in after 2041, 2043 and 2045. About 140 filings may have broken a Singapore rule.
 
@@ -115,11 +115,11 @@ Beam's result, due in the first half of 2028, moves several lines at once: Wave'
 | Fails on safety or effect | {{R('z_piB','Base','FY26'):p}} | {{R('z_paB','Base','FY26'):p}} | 33% | {{R('z_sB2036_be','Base','FY26'):m}} / {{R('z_sB2036','Base','FY26'):m}} / {{R('z_sB2036_bu','Base','FY26'):m}} | {{R('z_t_bB','Base','FY26'):px2}} |
 | FDA refuses the blood marker | {{R('z_piC','Base','FY26'):p}} | {{R('z_paC','Base','FY26'):p}} | 27% | {{R('z_sC2036_be','Base','FY26'):m}} / {{R('z_sC2036','Base','FY26'):m}} / {{R('z_sC2036_bu','Base','FY26'):m}} | {{R('z_t_bC','Base','FY26'):px2}} |
 
-These odds match my Beam model. Even a Beam failure adds only about 46 cents. With Beam on sale my base case has {{R('z_nA36','Base','FY26'):n}} US patients on Wave's drug in 2036. Sanofi has the only controlled data, in 97 people. Its drug does nothing for the liver.
+These odds match my Beam model. Even a Beam failure adds only about 33 cents. With Beam on sale my base case has {{R('z_nA36','Base','FY26'):n}} US patients on Wave's drug in 2036. Sanofi has the only controlled data, in 97 people. Its drug does nothing for the liver.
 
 ![Sales of WVE-006 if approved early](charts/lung.png){4.5}
 
-**Do my cases match real launches?** I listed 17 products: RNA drugs for small patient groups approved from 2013 to 2023, and the four plasma brands. Each counts for the cases its sales lie closest to. All 17 give 43%, 41% and 16%. The eight that did not come first give 59%, 28% and 13%. I average the two. **One product matters:** without Amvuttra, the biggest later seller, my value is {{R('z_t_bor','Base','FY26'):px2}}. With one more drug that sold nothing it is {{R('z_t_one','Base','FY26'):px2}}. All 17 alone give {{R('z_t_old','Base','FY26'):px2}}, the later eight {{R('z_t_lat','Base','FY26'):px2}}.
+**Do my cases match real launches?** I listed 17 products: RNA drugs for small patient groups approved from 2013 to 2023, and the four plasma brands. Each counts for the cases its sales lie closest to. All 17 give 34%, 47% and 20%. The eight that did not come first give 49%, 38% and 13%. I average the two. **One product matters:** without Amvuttra, the biggest later seller, my value is {{R('z_t_bor','Base','FY26'):px2}}. With one more drug that sold nothing it is {{R('z_t_one','Base','FY26'):px2}}. All 17 alone give {{R('z_t_old','Base','FY26'):px2}}, the later eight {{R('z_t_lat','Base','FY26'):px2}}.
 
 ## Money, and what new shares cost
 
@@ -134,7 +134,7 @@ The company says its cash lasts "into the third quarter of 2028". My chart agree
 | No trial: it closes down | {{0.77*0.25:p}} | {{R('z_v_none_no_be','Base','FY26'):px2}} / {{R('z_v_none_no','Base','FY26'):px2}} / {{R('z_v_none_no_bu','Base','FY26'):px2}} |
 
 - **Going on alone means selling about {{R('z_Rn','Base','FY26'):n}}M new shares at about {{R('z_Rp','Base','FY26'):px2}}** to raise {{R('z_R','Base','FY26'):m}}. I count 25% off for the discount, warrants and fees. Wave's last four offerings came 11% below the close on average, plus 6% in fees, but after good or calm news. A firm in need often has to add warrants.
-- **Closing today would beat waiting for a bad fat result.** If the board stopped everything now, I estimate {{R('z_stop_w','Base','FY26'):px2}} a share for holders: {{R('z_stopc_w','Base','FY26'):px2}} of cash and the rest from GSK rights, which need no running company. My weighted value is {{V('val','W'):px2}}, so going on is worth more on average. But that rests on the fat drug. If it fails, which I expect, holders end up with {{R('z_fatl_w','Base','FY26'):px2}} in today's money.
+- **Closing today is worth almost as much as going on.** If the board stopped everything now, I estimate {{R('z_stop_w','Base','FY26'):px2}} a share for holders: {{R('z_stopc_w','Base','FY26'):px2}} of cash and the rest from GSK rights, which need no running company. My weighted value is {{V('val','W'):px2}}. If the fat drug fails, which I expect, holders end up with {{R('z_fatl_w','Base','FY26'):px2}} in today's money.
 - **The trial.** I count $90M, my guess, or $750,000 a patient for 120 people. At twice the cost my value is {{R('z_t_tr','Base','FY26'):px2}}.
 - Options (average strike $7.97), warrants and stock units each count once.
 
@@ -142,13 +142,15 @@ The company says its cash lasts "into the third quarter of 2028". My chart agree
 
 There is no product revenue. The 2026 figure of {{R('rev','Base','FY26'):m}} holds $36M of old GSK money, booked when GSK left.
 
+**If WVE-006 is approved,** Wave's own income in the bull goes from {{R('x_rev_ok','Bull','FY26'):m}} in 2026 to {{R('x_rev_ok','Bull','FY36'):m}} in 2036, {{(R('x_rev_ok','Bull','FY36')/(R('x_rev_ok','Bull','FY26')))**.1-1:p}} a year, because a partner keeps most of it. If Wave sold the drug itself whenever no partner comes in 2027, it would be {{R('x_rev_own','Bull','FY36'):m}}, {{(R('x_rev_own','Bull','FY36')/(R('x_rev_ok','Bull','FY26')))**.1-1:p}} a year.
+
 | Income after the odds | 2026 | 2028 | 2031 | 2036 |
 |---|---|---|---|---|
 | Bear | {{R('rev','Bear','FY26'):m}} | {{R('rev','Bear','FY28'):m}} | {{R('rev','Bear','FY31'):m}} | {{R('rev','Bear','FY36'):m}} |
 | Base | {{R('rev','Base','FY26'):m}} | {{R('rev','Base','FY28'):m}} | {{R('rev','Base','FY31'):m}} | {{R('rev','Base','FY36'):m}} |
 | Bull | {{R('rev','Bull','FY26'):m}} | {{R('rev','Bull','FY28'):m}} | {{R('rev','Bull','FY31'):m}} | {{R('rev','Bull','FY36'):m}} |
 
-These are averages of all futures, failures included. The sales table above shows a win.
+These are averages of all futures, failures included.
 
 ## Valuation and what moves it
 
@@ -178,7 +180,7 @@ At the end of 2027 WVE-006 is worth nothing to a partner in the bear, {{R('z_XX'
 | WVE-006 at the 57% record of last-stage rare drugs | {{R('z_t_p3','Base','FY26'):px2}} | {{R('z_l_p3','Base','FY26'):px2}} to {{R('z_h_p3','Base','FY26'):px2}} |
 | No new patients, as in my draft | {{R('z_t_grow','Base','FY26'):px2}} | {{R('z_l_grow','Base','FY26'):px2}} to {{R('z_h_grow','Base','FY26'):px2}} |
 | Wave share a quarter lower | {{R('z_t_shl_','Base','FY26'):px2}} | {{R('z_l_shl_','Base','FY26'):px2}} to {{R('z_h_shl_','Base','FY26'):px2}} |
-| New patients at the Medicare pace: 400, 500, 600 | {{R('z_t_rec','Base','FY26'):px2}} | {{R('z_l_rec','Base','FY26'):px2}} to {{R('z_h_rec','Base','FY26'):px2}} |
+| New patients 500, 800, 1,500, my earlier numbers | {{R('z_t_rec','Base','FY26'):px2}} | {{R('z_l_rec','Base','FY26'):px2}} to {{R('z_h_rec','Base','FY26'):px2}} |
 | 2027 costs a quarter lower | {{R('z_t_cost','Base','FY26'):px2}} | {{R('z_l_cost','Base','FY26'):px2}} to {{R('z_h_cost','Base','FY26'):px2}} |
 | Discount rate 9% | {{R('z_t_r9','Base','FY26'):px2}} | {{R('z_l_r9','Base','FY26'):px2}} to {{R('z_h_r9','Base','FY26'):px2}} |
 | Discount rate 13% | {{R('z_t_r13','Base','FY26'):px2}} | {{R('z_l_r13','Base','FY26'):px2}} to {{R('z_h_r13','Base','FY26'):px2}} |
@@ -187,15 +189,15 @@ At the end of 2027 WVE-006 is worth nothing to a partner in the bear, {{R('z_XX'
 
 | Input | Mine | Watch on price from | Start buying from | Buy more from |
 |---|---|---|---|---|
-| Chance that the fat drug adds clearly | 20% | {{R('z_f_fat0','Base','FY26'):p}} | {{R('z_f_fat1','Base','FY26'):p}} | {{R('z_f_fat2','Base','FY26'):p}} |
+| Chance that the fat drug adds clearly | 20% | {{R('z_f_fat0','Base','FY26'):p}} | {{R('z_f_fat1','Base','FY26'):p}} | never |
 | Money from a good fat result, times mine | 1.0 | {{R('z_f_fatv0','Base','FY26'):n1}} | {{R('z_f_fatv1','Base','FY26'):n1}} | {{R('z_f_fatv2','Base','FY26'):n1}} |
-| Chance of a good WVE-006 look, trial certain to start | 58% | {{R('z_f_look0','Base','FY26'):p1}} | {{R('z_f_look1','Base','FY26'):p}} | never |
+| Chance of a good WVE-006 look, trial certain to start | 58% | {{R('z_f_look0','Base','FY26'):p}} | never | never |
 | Patients today, times mine | 1.0 | {{R('z_f_pool0','Base','FY26'):n1}} | {{R('z_f_pool1','Base','FY26'):n1}} | {{R('z_f_pool2','Base','FY26'):n1}} |
-| Wave's share, or price, times mine | 1.0 | {{R('z_f_sh0','Base','FY26'):n1}} | {{R('z_f_sh1','Base','FY26'):n1}} | {{R('z_f_px2','Base','FY26'):n1}} |
-| Chance of the bull case | 14% | {{R('z_f_bull0','Base','FY26'):p}} | {{R('z_f_bull1','Base','FY26'):p}} | {{R('z_f_bull2','Base','FY26'):p}} |
+| Price, times mine | 1.0 | {{R('z_f_px0','Base','FY26'):n1}} | {{R('z_f_px1','Base','FY26'):n1}} | {{R('z_f_px2','Base','FY26'):n1}} |
+| Chance of the bull case | 16% | {{R('z_f_bull0','Base','FY26'):p}} | {{R('z_f_bull1','Base','FY26'):p}} | {{R('z_f_bull2','Base','FY26'):p}} |
 | Costs in 2027, times mine | 1.0 | {{R('z_f_cash0','Base','FY26'):n2}} | {{R('z_f_cash1','Base','FY26'):n2}} | never |
 
-On price alone Watch would start at $2.33, so a 12% higher share or drug price would be enough. **The event watch can fall away:** if a good result brings less than {{R('z_ev_money','Base','FY26'):p}} of the money I assume, even good data leave my range under today's price. If the fat drug can only work on top of tirzepatide, the top after good data is {{R('z_ev_noalone','Base','FY26'):px2}}. With case odds from the eight later launches it is {{R('z_ev_later','Base','FY26'):px2}}. Patients, price and share all a quarter lower give {{R('z_t2_dn','Base','FY26'):px2}}. All a quarter higher give {{R('z_t2_up','Base','FY26'):px2}}. Add double odds and double money for the fat drug and I get {{R('z_t2_up2','Base','FY26'):px2}}.
+On price alone Watch would start at $1.99. **The event watch can fall away:** if a good result brings less than {{R('z_ev_money','Base','FY26'):p}} of the money I assume, even good data leave my range under today's price. If the fat drug can only work on top of tirzepatide, the top after good data is {{R('z_ev_noalone','Base','FY26'):px2}}. With case odds from the eight later launches it is {{R('z_ev_later','Base','FY26'):px2}}. Patients, price and share all a quarter lower give {{R('z_t2_dn','Base','FY26'):px2}}. All a quarter higher give {{R('z_t2_up','Base','FY26'):px2}}. Add double odds and double money for the fat drug and I get {{R('z_t2_up2','Base','FY26'):px2}}.
 
 **The range after the 2027 data**, on 30 June 2027, the middle of the company's window. The add-on test began only in late September 2026, so the data may come later.
 
@@ -223,7 +225,7 @@ The shares would jump on good data before anyone could buy inside that range. In
 
 **Risks if you own it**
 
-- The fat data fail, which I expect, and the shares lose about half of their price.
+- The fat data fail, which I expect, and the shares lose more than half of their price.
 - The company runs a $90M trial with holders' last money. The $90M is my guess.
 - A share sale near the low, with warrants.
 - Beam's drug is approved, and new patients choose one infusion.

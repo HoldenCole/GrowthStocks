@@ -2,6 +2,34 @@
 
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. They signed Watch for the 2027 fat data only, and said the ranges were too low by about 35 cents. I checked each point at source. **The word stays Watch, on the dated event only.** On price alone it stays too dear, but closer: the price was 2.1 times the top of my start range and is now 1.4 times.
 
+## Second round: patient numbers and the growth line
+
+The coordinator asked for two things after the review. **The word did not change.**
+
+**1. New patients.** I had used 500 / 800 / 1,500 a year. I searched the plasma makers, Medicare, Medicaid, private Medicare plans, veterans' hospitals, test labs and Beam's own calls. No source supports 800. Three readings give 150, 210 and 570. I now use **150 / 300 / 600**, net of deaths. Everything is in `data/new_patients.md`, written before the new run. The case odds moved by the same launch rule, from 51 / 35 / 14 to 42 / 42 / 16, because my own sales fell.
+
+**2. Growth line.** The new row `x_rev_ok` shows Wave's own income if WVE-006 is approved. The bull goes from $55M to $181M in ten years, 12.6% a year. Without the $35.9M booked once in 2026 the start is $19.3M and the pace 25%. In my model a partner or buyer always comes after a good look, so this row holds no direct sales. A second row, `x_rev_own`, has Wave sell the drug itself whenever no partner comes in 2027. That gives $602M, 27% a year. I chose which row is which before I saw either number.
+
+| Per share, $ | First draft | After the review | Now |
+|---|---|---|---|
+| Bear / base / bull value | 0.67 / 1.07 / 2.07 | 1.09 / 1.80 / 3.69 | 0.92 / 1.49 / 2.74 |
+| Case odds | 33 / 47.5 / 19.5 | 51 / 35 / 14 | 42 / 42 / 16 |
+| Weighted value | 1.13 | 1.70 | 1.45 |
+| Start buying | 0.92 to 1.23 | 1.40 to 1.87 | 1.19 to 1.59 |
+| Buy more | 0.80 to 0.92 | 1.11 to 1.40 | 1.00 to 1.19 |
+| Stricter test: weighted, start | 1.04, 0.80 to 1.07 | 1.20, 0.93 to 1.24 | 1.24, 0.96 to 1.28 |
+| Range after good data | 2.66 to 3.54 | 2.87 to 3.82 | 2.67 to 3.56 |
+| Range after bad data | 0.61 to 0.82 | 1.03 to 1.37 | 0.79 to 1.06 |
+| WVE-006 approved for certain | 2.05 | 3.73 | 2.77 |
+| Both drugs work, bull | 7.98 | 12.13 | 9.08 |
+| Closing down today | 1.16 | 1.38 | 1.40 |
+
+With the odds of the review round held, the new patient numbers alone would have given 1.32. The new odds add 0.13. The stricter test rose a little: 1.17 with the odds held, 1.24 with the new ones.
+
+**The numbers below are those of the first round.** I left them as they were, so you can follow each step.
+
+## First round: the skeptic
+
 | Per share, $ | Before | After |
 |---|---|---|
 | Bear / base / bull value | 0.67 / 1.07 / 2.07 | 1.09 / 1.80 / 3.69 |

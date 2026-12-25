@@ -45,6 +45,12 @@ Kept against the reviewer: the odds of approval (32%), the shares without Beam, 
 
 **Confirmed at source in this round.** Option strike of $7.97, 24,427,664 options, 2,761,010 stock units and 286,447 goal units on 1 October 2026: proxy statement of 14 October 2026, https://www.sec.gov/Archives/edgar/data/0001631574/000119312526421806/d162196ddef14a.htm, Proposal 3. The 10-Q gives 24,367,464 options and 3,030,432 stock units on 30 September but no strike. Weight 0.9% at six months: Wave release of 26 March 2026. Add-on part: people with type 2 diabetes, and one trial of 400 people with main finish December 2027 (ClinicalTrials.gov NCT06842186, updated 22 December 2026). Beam's second dose: one Grade 4 liver enzyme rise in three people, no symptoms (release of 25 March 2026).
 
+## 0b. Second round: patient numbers, 25 December 2026
+
+Inputs changed, all written down before the run: new patients from 500 / 800 / 1,500 to **150 / 300 / 600** (reasons in `new_patients.md`), and the case odds from 51 / 35 / 14 to **42 / 42 / 16**, by the same launch rule on my lower sales (41 / 243 / 777 in the fifth year). Wave's share stays at 14 / 29 / 38%. By its rule it would now be 15 / 30 / 38 or 39%, a rounding step I did not take.
+
+Result: bear 0.922, base 1.488, bull 2.737, weighted 1.450. Start 1.19 to 1.59. No input changed after this run. The growth rows `x_rev_ok` and `x_rev_own` change no value. A second calculation in plain Python gives the same numbers for every year.
+
 ## 1. Every input, with its reason, written before the first run
 
 Written 25 December 2026, before any value was calculated. US$ millions unless marked. Three numbers are bear / base / bull; one number holds for all.

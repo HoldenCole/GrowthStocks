@@ -1,5 +1,5 @@
 **Trend: down, and still falling.** The price of $2.60 is 16% below a falling 50-day average ($3.09) and 52% below the 200-day average ($5.43). It has lost 31% in three months and 85% in a year. The fund of its sector, XBI, rose over the same year. The low of $2.54 came on 22 December, two days before this price.
 
-**What matters for entry.** Nothing on the chart says buy. Support sits at $2.56. My start range of $1.40 to $1.87 is 28% to 46% below today's price. Sellers may appear at $3.09, $3.37 and $3.64. A date is worth more than a level here: the fat data of 2027. January talks at investor meetings may name the month.
+**What matters for entry.** Nothing on the chart says buy. Support sits at $2.56. My start range of $1.19 to $1.59 is 39% to 54% below today's price. Sellers may appear at $3.09, $3.37 and $3.64. A date is worth more than a level here: the fat data of 2027. January talks at investor meetings may name the month.
 
 **Risk sizing.** The stock moves 8% on an average day. Single news days have moved it by half or more: up 147% on 8 December 2025 and down 50% on 26 March 2026. A stop order does not protect against that. If anyone holds it through the fat data, they should hold only what they can lose nearly in full. Tax selling late in December may press the price. That is a guess, not a fact.

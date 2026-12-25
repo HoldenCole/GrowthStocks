@@ -90,7 +90,8 @@ def company(t):
     A=RULES.get('income_if_approved',{}).get(t)
     if A and A['row'] in R['rows']['Bull']: end=lambda n:R['rows'][n][A['row']].get(fy[yr]) or 0
     else: end=lambda n:sales(n,fy[yr])
-    g=lambda n:(end(n)/sales(n,fy[0]))**(1/yr)-1 if sales(n,fy[0])>0 else None
+    st=lambda n:sales(n,fy[0])-((A or {}).get('one_time_usd_m') or 0)/k  # less old partner money booked in one go
+    g=lambda n:(end(n)/st(n))**(1/yr)-1 if st(n)>0 else None
     inb=t in RULES['idea_in_bull']['tickers']; fr=None if inb else R.get('frontier')
     return dict(t=t,inBull=inb,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=z['px5'][1],x10=z['px10'][1],y5=z['yrs'][1],zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap','px5','px10','yrs')},znote=R.get('zone_note'),
