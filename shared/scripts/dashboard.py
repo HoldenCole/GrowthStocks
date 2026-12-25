@@ -86,7 +86,11 @@ def company(t):
     # sales of a plant the company part-owns never reach its own revenue line, so the growth test adds its share
     sales=lambda n,y:(R['rows'][n]['rev'].get(y) or 0)+(J['share']*(R['rows'][n][J['row']].get(y) or 0)/(k if J['usd'] else 1) if J else 0)
     yr=10 if t in RULES['no_product_yet']['tickers'] else 5
-    g=lambda n:(sales(n,fy[yr])/sales(n,fy[0]))**(1/yr)-1 if sales(n,fy[0])>0 else None
+    # a revenue line that already counts the odds of failure is swapped for the company's own income if its drug is approved, as the other drug makers' lines show it
+    A=RULES.get('income_if_approved',{}).get(t)
+    if A and A['row'] in R['rows']['Bull']: end=lambda n:R['rows'][n][A['row']].get(fy[yr]) or 0
+    else: end=lambda n:sales(n,fy[yr])
+    g=lambda n:(end(n)/sales(n,fy[0]))**(1/yr)-1 if sales(n,fy[0])>0 else None
     inb=t in RULES['idea_in_bull']['tickers']; fr=None if inb else R.get('frontier')
     return dict(t=t,inBull=inb,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=z['px5'][1],x10=z['px10'][1],y5=z['yrs'][1],zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap','px5','px10','yrs')},znote=R.get('zone_note'),
