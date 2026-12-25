@@ -1,0 +1,2955 @@
+{
+ "note": "contacts, locations, named officials and paper lists removed",
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06138132",
+     "orgStudyIdInfo": {
+      "id": "70408"
+     },
+     "organization": {
+      "fullName": "Stanford University",
+      "class": "OTHER"
+     },
+     "briefTitle": "A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell ( CAR-T) Therapy in Subjects With Non-relapsing and Progressive Forms of Multiple Sclerosis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-03",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-04-10",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-11-13",
+     "studyFirstSubmitQcDate": "2023-11-13",
+     "studyFirstPostDateStruct": {
+      "date": "2023-11-18",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-02-24",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-02-27",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Stanford University",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Kyverna Therapeutics",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T Cell Therapy in Subjects with Non-relapsing and Progressive Forms of Multiple Sclerosis",
+     "detailedDescription": "Multiple Sclerosis (MS) is an immune-mediated neurodegenerative central nervous system disease that can lead to loss of vital neurologic function. The clinical course of MS from person to person is variable. Progressive Multiple Sclerosis (pMS) is marked by a history of neurologic worsening over time; and can occur following a prior history of defined relapses that has evolved to a non-relapsing state (previously termed \"secondary progressive MS\" (SPMS)) or from disease onset (termed \"primary progressive MS\" (PPMS)).\n\nThere are now more than twenty FDA approved disease modifying therapies (DMTs) for MS in the United States. Most of these treatments have an approved FDA indication for relapsing disease. Several have a labeled indication for active secondary progressive MS, and only one has been FDA approved for primary progressive MS. There are no formally approved treatments for patients with non-relapsing progressive Multiple Sclerosis that is worsening, treatment refractory, and non-active as defined operationally by absence of relapse of magnetic resonance imaging evidence of inflammatory disease within the preceding two years.\n\nB cells play a central and multi-functional role in the immunopathogenesis of MS. B cells present antigen to T cells in stimulating a pro-inflammatory immune cascade, secrete pathogenic cytokines, moderate T cell and myeloid cell functions, form structural B cell meningeal follicles within the human central nervous system, act as reservoirs for Epstein-Barr virus (EBV) infection, and produce pathogenic antibodies upon evolution to plasma cells. CD19-targeted chimeric antigen receptor (CAR) T cells harness the ability of cytotoxic T cells to directly and specifically lyse target cells to effectively deplete B cells in the circulation and in lymphoid and potentially non-lymphoid tissues. KYV-101, a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with non-relapsing and progressive forms of MS."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Multiple Sclerosis",
+      "Multiple Sclerosis, Primary Progressive",
+      "Multiple Sclerosis, Secondary Progressive"
+     ],
+     "keywords": [
+      "KYV-101",
+      "autoimmune disease",
+      "anti-CD19 CAR-T therapy",
+      "cellular therapy"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 12,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: KYV-101 anti-CD19 CAR-T cell therapy",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "description": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ],
+       "otherNames": [
+        "Bendamustine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Frequency of dose limiting toxicities at each dose level",
+       "timeFrame": "Up to 12 months"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Incidence of adverse events (AEs) including clinical tolerance and laboratory abnormalities",
+       "description": "Clinical tolerance will be assessed with attention to cytokine release syndrome (CRS), Immune Effector Cell-associated Neurotoxicity Syndrome (ICANS) and other AE to be graded by CTCAE Version 5.0",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK)",
+       "description": "Levels of KYV-101 CAR-positive T cells in the blood and cerebrospinal fluid from treatment baseline to end of study",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD)",
+       "description": "Levels of B cells in the blood from treatment baseline to end of study",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate clinical response",
+       "description": "Time from CD19 KYV CAR T cell infusion to a change in disability and walking score, as measured by the Kurtzke Expanded Disability Status Scale (EDSS)",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate clinical response",
+       "description": "Levels of unique unmatched intrathecal oligoclonal bands from treatment baseline to 6 months following treatment",
+       "timeFrame": "6 months"
+      },
+      {
+       "measure": "To evaluate clinical response",
+       "description": "Whole brain and grey matter volume from treatment baseline to end of study",
+       "timeFrame": "12 months"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patient is \u2265 18 years old, and \u226465 years of age, at time of screening visit.\n2. Diagnosis of MS according to the 2017 McDonald Criteria.\n3. Progressive MS by 2014 Lublin MS phenotypic criteria.\n4. Presence of varicella-zoster virus (VZV) antibodies, or completion of at least one dose of the varicella zoster glycoprotein E (gE) Shingrix vaccine at least four weeks prior to treatment.\n5. Presence of anti EBV antibodies.\n6. Organ and Marrow Function\n\n   * Absolute neutrophil count (ANC) \u2265 2000/uL.\n   * Platelet count \u2265 150,000/uL.\n   * Absolute lymphocyte count \u2265 1000/uL.\n   * Serum immunoglobulin G (IgG) \u2265 500mg/dL.\n   * Hemoglobin \u2265 9 g/dL.\n   * Adequate renal, hepatic, pulmonary and cardiac function defined as:\n\n     * Creatinine \u2264 2mg/dL or creatinine clearance (as estimated by Cockcroft Gault Equation) \u2265 60 mL/min.\n     * Serum alanine transaminase (ALT)/aspartate aminotransferase (AST) \u2264 3 upper limit of normal (ULN).\n     * Total bilirubin \u2264 1.5 mg/dl, except in subjects with Gilbert's syndrome\n     * Cardiac ejection fraction \u2265 40%, no evidence of physiologically significant pericardial effusion as determined by an ECHO, and no clinically significant ECG findings.\n     * Baseline oxygen saturation \\> 94% on room air.\n7. Testing for\n\n   * Hepatitis B core antibody (HBc Ab)\n   * Hepatitis C antibody (HCV Ab)\n   * Hepatitis B surface antigen (Hep B surf. AG)\n   * HIV 1\\&2 Ab\n   * Syphilis Screen\n   * Human T-cell lymphotropic virus (HTLV) Ab I \\& II\n   * Nucleic acid test multiplex (NAT MPX) for HIV, HCV, HBV\n   * Herpes Simplex Virus 1 \\& 2 IgG panel\n   * Varicella-Zoster (VZ) IgG\n   * Cytomegalovirus (CMV) Total Ab\n\n   Must be seronegative for HIV-1 RNA polymerase chain reaction (PCR); HIV 1 and HIV 2 Ab (antibody); HTLV-1 and HTLV-2 Ab; PCR+ or negative surface antigen for hepatitis B; negative for the Treponema pallidum antibody Syphilis screen; and negative for HIV-1 and hepatitis C by nucleic acid testing (NAT) within 40 days of apheresis procedures.\n8. Females of childbearing potential have a negative serum or urine pregnancy test because of the potentially dangerous/unknown effects on the fetus. Females who have undergone hysterectomy or who have been postmenopausal for at least 2 years are not considered to be of childbearing potential.\n9. Contraception: Subjects of child-bearing or child-fathering potential must be willing to practice highly effective birth control from the time of enrollment on this study and for the entire study period which is 12 months after receiving the CAR T cell infusion.\n10. Ability to understand and the willingness to sign a written informed consent document. Patients must have signed informed consent to participate in the trial.\n11. Adequate vital sign criterion with acceptable numerical ranges of:\n\n    * Systolic Blood Pressure (mmHg) \u2265 100 and \u2264 150\n    * Diastolic Blood pressure (mmHg) \u2265 60 and \u2264 90\n    * To ensure subject safety and stability, any subject who is noted to have a BP \\> 150/90 mm Hg should be stable on anti-hypertensive medications with repeated BP \u2264150/90 for at least one month prior to enrollment in the study\n    * Heart Rate \u2265 60 and \u2264 100 bpm\n    * Oral Temperature \u2264 37.7 C/afebrile\n    * Respiratory rate \u2265 12 and \u2264 20bpm\n\nExclusion Criteria:\n\n1. History of neuromyelitis optica spectrum disorder (NMOSD) or MOG antibody associated disease (MOGAD).\n2. Prior treatment with any investigational agent within 3 months, or 5 half-lives, whichever is longer. Agents authorized by the FDA for prevention or treatment of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) are not considered investigational.\n3. Initiation of any DMT between the completion of apheresis and start of lymphodepletion (LD) chemotherapy. The use of methylprednisolone for bridging therapy between apheresis and start of LD chemotherapy will be allowed.\n4. History of CNS or spinal cord tumor, metabolic or infectious cause of myelopathy, genetically inherited progressive CNS disorder, sarcoidosis or non-MS progressive neurologic condition affecting ability to perform study assessments.\n5. History of cytopenia consistent with the diagnosis of myelodysplastic syndrome (MDS).\n6. History of sickle cell anemia or other hemoglobinopathy.\n7. Coagulation abnormalities defined by: international normalized ratio (INR) \\> 1.5, prothrombin time (PT) \\> 14 seconds, partial thromboplastin time (PTT) \\> 45 seconds to the exclusion criteria. Patients with positive antiphospholipid antibodies, including anti-cardiolipin, or lupus anticoagulant.\n8. Presence of fungal, bacterial, viral, or other infection that is not controlled and/ or requiring hospitalization or treatment with IV antimicrobials within 4 weeks of screening. Simple urinary tract infection (UTI) and uncomplicated bacterial pharyngitis are permitted if responding to active treatment.\n9. Psychiatric disorder(s) or psychosocial circumstance(s) which in the opinion of the Stanford Transplant team caring for this potential patient would place the patient at an unacceptable risk.\n10. Presence or history of liver cirrhosis.\n11. History of malignancy other than non-melanoma skin cancer or carcinoma in situ (e.g. cervix, bladder, breast) unless disease free for at least 3 years\n12. Active infection with HIV, hepatitis B (HBsAg positive) or hepatitis C virus (anti-HCV positive) as the immunosuppression contained in this study may pose unacceptable risk. A prior history of hepatitis B or hepatitis C is permitted providing the viral load is undetectable per quantitative PCR and/or nucleic acid testing. Hepatitis B surface antibody following hepatitis B immunization is not considered to be evidence of past infection.\n13. Central nervous system (CNS) disorder such as cerebrovascular ischemia/hemorrhage, dementia, cerebellar disease unrelated to MS that in the judgment of the investigator may impair the ability to evaluate neurotoxicity.\n14. History of myocardial infarction, cardiac angioplasty or stenting, unstable angina, or other clinically significant cardiac disease (uncontrolled congestive heart failure) within 4 months of enrollment. Subjects with stable cardiac disease fulfilling inclusion criteria are allowed.\n15. Subjects receiving anticoagulation therapy or subjects with concomitant use of antiplatelet agents.\n16. History of Crohn's, rheumatoid arthritis, systemic lupus that required continued systemic immunosuppression/systemic disease modifying agents within the 2 years prior to trial enrollment.\n17. A primary immune deficiency disease\n18. In the investigator's judgment, the subject is unlikely to complete protocol-required study visits or procedures, including follow-up visits, or comply with the study requirements for participation.\n19. History of severe immediate hypersensitivity reaction to any of the agents used in this study. This includes contraindications or life-threatening allergies, hypersensitivity, or intolerance to KYV-101 or its excipients, including dimethyl sulfoxide; Bendamustine; or tocilizumab.\n20. Any medical condition that in the judgement of the investigator is likely to interfere with assessment of safety or efficacy of study treatment.\n21. Prior treatment with total lymphoid irradiation or mitoxantrone exceeding 36 mg/m2 cumulative dose\n22. Prior treatment with autologous hematopoietic stem cell transplantation, or prior history of cellular immunotherapy (eg. CAR T) or gene therapy directed at any target.\n23. Prior treatment with anti-CD20+ monoclonal antibody therapy within 9 months of trial initiation. A 30-day washout will be required for prior treatment with glatiramer acetate, interferon-beta, and fumarates. A 60-day washout will be required for sphingosine-i-phosphate modulators and natalizumab. Excluded will be patients who received prior treatment with mitoxantrone regardless of prior cumulative dose.\n24. Prior history of solid organ transplantation\n25. Impaired cardiac function or clinically significant cardiac disease including:\n\n    * a. Unstable angina or myocardial infarction or coronary artery bypass graft (CABG) within 6 months prior to apheresis.\n    * b. New York Heart Association (NYHA) stage III or IV congestive heart failure.\n    * c. History of clinically significant cardiac arrhythmia (eg, ventricular tachycardia), complete left bundle branch block, high-grade atrioventricular (AV) block.\n    * d. History of severe nonischemic cardiomyopathy.\n    * e. Left ventricular ejection fraction (LVEF) \\<45% as assessed by echocardiogram (ECHO) or multi-gated acquisition (MUGA) scan (performed \u22648 weeks of apheresis).\n    * f. Active, current cardiac manifestations of systemic lupus erythematosus (SLE) including pericarditis, pericardial effusion, and myocarditis.\n26. Prior history of splenectomy\n27. History of moderate or worse than moderate asthma or chronic obstructive pulmonary disease (COPD)\n28. Corrected QT interval (QTc) \\>450msec in males or \\>470msecs in females\n29. Subjects with valvular heart disease (regurgitation, stenosis or atresia\n30. Moderate or worse renal impairment using criteria\n\n    * Stage 1: Kidney damage with normal or increased GFR (\\>90 mL/min/1.73 m\\^2).\n    * Stage 2: Mild reduction in GFR (60-89 mL/min/1.73 m\\^2).\n    * Stage 3a: Moderate reduction in GFR (45-59 mL/min/1.73 m\\^2).\n    * Stage 3b: Moderate reduction in GFR (30-44 mL/min/1.73 m\\^2).\n    * Stage 4: Severe reduction in GFR (15-29 mL/min/1.73 m\\^2).\n    * Stage 5: Kidney failure (GFR \\< 15 mL/min/1.73 m\\^2 or dialysis)\n31. Previously received Mavenclad, yet drug washout is \u22649 months.\n32. History of a seizure disorder even if the seizure disorder is well controlled with anti-epileptics\n33. Prior history of treatment with cellular immunotherapy (e.g. CAR T) gene therapy product directed as any target.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "65 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06193889",
+     "orgStudyIdInfo": {
+      "id": "KYSA-6"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-006",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-6: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy, in Patients With Generalized Myasthenia Gravis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-07",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-08-28",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-09",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-09",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-10-11",
+     "studyFirstSubmitQcDate": "2023-12-21",
+     "studyFirstPostDateStruct": {
+      "date": "2024-01-05",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-07-28",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-07-29",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of the Anti-CD 19 Chimeric Antigen Receptor T Cell Therapy for Patients with Myasthenia Gravis",
+     "detailedDescription": "Myasthenia gravis (MG) is a chronic autoimmune disease that affects the neuromuscular junction and is characterized by muscle weakness. B cells play a role in MG, and the disease is characterized by the presence of autoantibodies such as anti-AChR and anti-MuSK antibodies. CD-19 target chimeric antigen receptor (CAR) T cells harness the ability of cytotoxic T cells to directly and specifically lyse target cells to effectively deplete both normal and autoreactive B cells in the circulation as well as impacted lymphoid and potentially non-lymphoid tissues. KYV-101 (mivocabtagene autoleucel \\[miv-cel\\])), a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with myasthenia gravis (MG)."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Myasthenia Gravis",
+      "Generalized Myasthenia Gravis"
+     ],
+     "keywords": [
+      "KYV-101",
+      "myasthenia gravis",
+      "autoimmune disease",
+      "anti-CD19 CAR-T Therapy",
+      "cellular therapy",
+      "MG",
+      "KYSA-6",
+      "KYV101-006",
+      "mivocabtagene autoleucel",
+      "miv-cel"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 66,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning",
+       "type": "EXPERIMENTAL",
+       "description": "Phase 2: Dosing with KYV-101 CAR-T cells",
+       "interventionNames": [
+        "Drug: Standard lymphodepletion regimen",
+        "Biological: KYV-101"
+       ]
+      },
+      {
+       "label": "KYV-101 Treatment",
+       "type": "EXPERIMENTAL",
+       "description": "Phase 3",
+       "interventionNames": [
+        "Drug: Standard lymphodepletion regimen",
+        "Biological: KYV-101"
+       ]
+      },
+      {
+       "label": "Standard of Care",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "Phase 3 Optional crossover to receive KYV-101 Treatment after 24 weeks",
+       "interventionNames": [
+        "Drug: Standard of Care Treatment",
+        "Drug: Standard lymphodepletion regimen",
+        "Biological: KYV-101"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Standard of Care Treatment",
+       "description": "Standard of Care Medications Optional Crossover to receive KYV-101 treatment",
+       "armGroupLabels": [
+        "Standard of Care"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning",
+        "KYV-101 Treatment",
+        "Standard of Care"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      },
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101",
+       "description": "Anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning",
+        "KYV-101 Treatment",
+        "Standard of Care"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence and severity of adverse events (AEs) and laboratory abnormalities (Phase 2)",
+       "timeFrame": "18 months"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Myasthenia Gravis Activities of Daily Living (MG-ADL) change from baseline (Phase 2)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Myasthenia Gravis Activities of Daily Living (MG-ADL) change from baseline for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Quantitative Myasthenia Gravis (QMG) change from baseline for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Efficacy of KYV-101 via Myasthenia Gravis Composite (MGC) score change from baseline for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Percent change from baseline in anti acetylcholine receptors (anti-AChR) antibody levels for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Percent change from baseline in anti muscle-specific tyrosine kinase (anti-MuSK) antibody levels for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Proportion of patients with a \u22653 point improvement from baseline in Myasthenia Gravis Activities of Daily Living (MG-ADL) for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Proportion of patients with minimal symptom expression (MSE) for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Efficacy of KYV-101 via Myasthenia Gravis Quality of Life 15-item Scale (MG-QoL 15r) change from baseline for KYV-101 Treatment arm to Standard of Care arm (Phase 3)",
+       "timeFrame": "24 weeks"
+      },
+      {
+       "measure": "Incidence and severity of adverse events (AEs) and laboratory abnormalities (Phase 3)",
+       "timeFrame": "18 months"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Key Inclusion Criteria\n\n1. Presence of autoantibodies to AChR or MuSK\n2. Myasthenia Gravis Foundation of America (MGFA) Class II-IV\n3. MG-Activities of Daily Living (MG-ADL) total score of \u22656 at screening and confirmed at baseline visit\n4. QMG total score of \u226511 at screening an confirmed at baseline visit\n5. Failed treatment with 2 or more immunosuppressive/immunomodulatory therapies, or failed at least 1 immunosuppressive therapy and required chronic plasmapheresis, or IVIG (or subcutaneous or intramuscular Ig) to control symptoms\n6. On a stable dose of glucocorticoids and/or other immunotherapies for \u22651 month prior to screening. For patients treated with azathioprine, a stable dose for \u22652 months prior to screening is required\n7. No change in dose of acetylcholinesterase inhibitors for \u22652 weeks prior to screening\n8. No use of intravenous immune globulin (IVIG) or plasmapheresis (PLEX) within 4 weeks of screening or pre-dose baseline (unless this is part of their SOC treatment regimen)\n9. No use of rituximab (or any other anti-CD20 or CD19 monoclonal antibody) within 12 weeks prior to screening\n10. Able and willing to attend the necessary visits to the study site\n\nKey Exclusion Criteria\n\n1. Unable to washout or interrupt autoimmune disease therapy prior to apheresis and/or baseline if required\n2. Co-occurring neurological autoimmune disease (ie, Lambert-Eaton Myasthenic Syndrome) or any disease affecting the neuromuscular junction or muscle causing weakness (eg, myositis, myopathy, motor neuropathy)\n3. History of stroke (with residual sequalae and/or risk for recurrence), seizure (even if well controlled on antiepileptics), neurodegenerative disease, altered mental status (unexplained and/or recent/current), or uncontrolled/severe psychiatric disease\n4. Any serious and/or uncontrolled medical condition that, in the investigator's judgment, would cause unacceptable safety risk, interfere with study procedures or results, or compromise compliance with the protocol, including but not limited to, clinically significant cardiac or pulmonary disease\n5. History of primary immunodeficiency, organ or allogeneic bone marrow transplant, or splenectomy\n6. Active, uncontrolled, viral, bacterial, or systemic fungal infection or recent history of repeated infections\n7. Thymectomy \\<12 months of screening or planned during the study\n8. Prior treatment with gene therapy product or cellular immunotherapy (eg, CAR T) requiring vector integration and directed at any target\n9. Patients requiring chronic anticoagulation therapy that cannot be discontinued for medical procedures",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06342960",
+     "orgStudyIdInfo": {
+      "id": "KYSA-3"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-003",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-3: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects With Refractory Lupus Nephritis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-08",
+     "overallStatus": "TERMINATED",
+     "whyStopped": "Study discontinued due to sponsor decision.",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2022-12-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-12-22",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-12-22",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2024-03-27",
+     "studyFirstSubmitQcDate": "2024-03-27",
+     "studyFirstPostDateStruct": {
+      "date": "2024-04-02",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-27",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-31",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": true
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T Cell Therapy for Subjects With Refractory Lupus Nephritis",
+     "detailedDescription": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by a wide spectrum of organ involvement and disease severity. Renal involvement (categorized as lupus nephritis \\[LN\\]) may occur in approximately 50% of SLE patients and is marked by proteinuria, microscopic hematuria, and varying degrees of renal insufficiency. B cells play a central role in the pathogenesis of SLE and LN, with autoantibodies developing as an early finding, and local, tissue resident B cells producing pathogenic autoantibodies and driving inflammation and tissue damage over time. CD19-targeted chimeric antigen receptor (CAR) T cells harness the ability of cytotoxic T cells to directly and specifically lyse target cells to effectively deplete B cells in the circulation and in lymphoid and potentially non-lymphoid tissues. KYV-101, a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with refractory lupus nephritis."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Lupus Nephritis",
+      "Lupus Nephritis - WHO Class III",
+      "Lupus Nephritis - WHO Class IV"
+     ],
+     "keywords": [
+      "KYV-101",
+      "glomerulonephritis",
+      "autoimmune disease",
+      "anti-CD19 CAR-T therapy",
+      "cellular therapy",
+      "SLE",
+      "Systemic lupus erythematosus"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 2,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: KYV-101 anti-CD19 CAR-T cell therapy",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      },
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)",
+       "type": "EXPERIMENTAL",
+       "description": "Recommended Phase 2 Dose",
+       "interventionNames": [
+        "Biological: KYV-101 anti-CD19 CAR-T cell therapy",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "description": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence adverse events (AEs) and laboratory abnormalities (Phase 1 and Phase 2)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "Frequency of dose limiting toxicities (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To characterize the pharmacokinetics (PK) (Phase 1 and 2)",
+       "description": "Levels of KYV-101 CAR-positive T cells in the blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK) (Phase 1 and 2)",
+       "description": "Levels of KYV-101 CAR Transgene",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD) (Phase 1 and 2)",
+       "description": "Levels of B cells in the blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD) (Phase 1 and 2)",
+       "description": "Levels of systemic cytokine concentrations in serum",
+       "timeFrame": "Up to 2 months"
+      },
+      {
+       "measure": "To evaluate disease related biomarkers (Phase 1 and 2)",
+       "description": "Levels of anti-double stranded DNA (anti-dsDNA) in serum",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate disease related biomarkers (Phase 1 and 2)",
+       "description": "Levels of complement C3, C4 in serum",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101 (Phase 1 and 2)",
+       "description": "Complete renal response rates (CRR)",
+       "timeFrame": "12, 24, and 52 weeks"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101 (Phase 1 and 2)",
+       "description": "Time to Complete renal response (CRR)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101 (Phase 1 and 2)",
+       "description": "Time from first achieved Complete renal response (CRR) to disease worsening or end of study",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate the immunogenicity (humoral response) of KYV-101 (Phase 1 and 2)",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To access Patient Related Outcome (PRO) after infusion of KYV-101 (Phase 1 and 2)",
+       "description": "Change from baseline in 36-Item Short Form Survey (SF-36)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To access Patient Related Outcome (PRO) after infusion of KYV-101 (Phase 1 and 2)",
+       "description": "Change from baseline in Functional Assessment of Chronic Illness Therapy-Fatigue Scale (FACIT-F)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To access Patient Related Outcome (PRO) after infusion of KYV-101 (Phase 1 and 2)",
+       "description": "Change from baseline in Lupus Quality of Life (Qol) Questionnaire",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To access Patient Related Outcome (PRO) after infusion of KYV-101 (Phase 1 and 2)",
+       "description": "Change from baseline in Work Productivity and Activity Impairment (WPAI)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To define the recommended Phase 2 dose (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \u226518 years\n2. Clinical diagnosis of SLE according to 2019 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) classification criteria\n3. Biopsy-proven proliferative LN Class III or IV according to 2018 International Society of Nephrology/Renal Pathology Society (ISN/RPS) criteria\n4. Positive anti-nuclear antibody (ANA) (titer \u22651:80 ), anti-dsDNA (\u226530 IU/mL on enzyme-linked immunosorbent assay \\[ELISA\\]), or anti-Smith at screening or by documented medical history\n5. Up to date on recommended vaccinations, including against coronavirus disease 2019/ severe acute respiratory syndrome coronavirus 2 (Covid-19/SARS-Cov-2), per Centers for Disease Control and Prevention (CDC) or institutional guidelines for immune compromised individuals\n\nExclusion Criteria:\n\n1. Rapidly progressive glomerulonephritis; history of or currently active severe central nervous system (CNS) lupus, including cerebritis, cerebrovascular accident, and seizures\n2. Prior treatment with cellular therapy (CAR-T) or gene therapy product directed at any target\n3. History of allogeneic or autologous stem cell transplant\n4. Evidence of active hepatitis B or hepatitis C infection\n5. Positive serology for HIV\n6. Primary immunodeficiency\n7. History of splenectomy\n8. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject.\n9. Impaired cardiac function or clinically significant cardiac disease\n10. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening)\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06475495",
+     "orgStudyIdInfo": {
+      "id": "CCM-RNT-202401"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "2024-514955-13-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "Charite University, Berlin, Germany",
+      "class": "OTHER"
+     },
+     "briefTitle": "Comparison of B-cell Depletion by Rituximab and Anti-CD 19 CAR-T Therapy in Patients With Rheumatoid Arthritis",
+     "acronym": "COMPARE"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-03",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-12-04",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-06-13",
+     "studyFirstSubmitQcDate": "2024-06-25",
+     "studyFirstPostDateStruct": {
+      "date": "2024-06-26",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-03-04",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-03-05",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Charite University, Berlin, Germany",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Kyverna Therapeutics",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": false,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this phase I/II clinical trial is to compare B-cell depletion by rituximab and anti-CD 19 CAR-T therapy in patients with rheumatoid arthritis. The main questions it aims to answer are:\n\n* To assess the safety of anti-CD19 CAR T cell therapy in subjects with active, ACPA positive and treatment refractory RA (Phase-I)\n* To assess the safety of anti-CD19 CAR T cell therapy and of rituximab in subjects with active, ACPA positive and treatment refractory RA (Phase-II)\n* To assess ACPA seroconversion after anti-CD19 CAR T cell or rituximab therapy in subjects with active, ACPA positive and treatment refractory RA (Phase-II)\n\nParticipants in the test-arm will receive a single dose of KYV-101 i.v., an autologous fully-human anti-CD19 CAR T-cell immunotherapy. In the comparator group patients will receive 2x1 g Rituximab i.v.\n\nFollow-up time (both arms) is 52 weeks with regular visits at the site.",
+     "detailedDescription": "This study aims to investigate the use of either rituximab as an established therapy or KYV101 (a fully human anti-CD19 CAR T cell therapy) in ACPA-positive RA patients who are refractory to previous treatments. This study is designed to determine and compare (i) the safety of these two B-cell targeted therapies, (ii) their clinical efficacy, (iii) their impact on the immunological status of the patient and in particular on ACPA positivity, and (iv) their ability to induce long-term (deep) clinical and molecular remission and drug-free survival.\n\nThe investigational product (IMP), KYV-101, is an autologous fully-human anti-CD19 CAR T-cell immunotherapy. . Before IMP infusion, patients will receive a premedication of 4 mg Dimetindenmaleat iv or equivalent antihistamine and 1000 mg oral acetaminophene. Prophylactic doses of acyclovir of 400mg 2x daily as well as cotrimoxazole 960mg 3x weekly will be administered orally following CAR T cell infusion until week 24. Tocilizumab 8mg/kg will be administered intravenously when required for treatment of IMP-related cytokine release syndrome. Dexamethasone as needed will be administered intravenously when required for treatment of neurological adverse event (ICANS).\n\nIn the control arm in phase II, rituximab will be administered. Rituximab, a chimeric monoclonal antibody targeting CD20, induces B cell depletion and is authorized for treatment of RA. A dose of 1000 mg will be administered intravenously at baseline and at day 14 as per summary of product characteristics. The need for further courses will be evaluated 24 weeks after baseline where retreatment of 1000 mg rituximab may be initiated if residual disease activity remains.\n\nFollow-up time (both arms) is 52 weeks with regular visits at the site."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Rheumatoid Arthritis"
+     ],
+     "keywords": [
+      "treatment refractory",
+      "ACPA-positive",
+      "difficult-to-treat"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "PARALLEL",
+      "interventionModelDescription": "Two-stage interventional, prospective, randomized, controlled, open label, parallel-group phase I/II trial in patients with active, ACPA-positive and treatment refractory rheumatoid arthritis",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 13,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV101",
+       "type": "EXPERIMENTAL",
+       "description": "Participants in this arm will receive a single dose of KYV-101 i.v., an autologous fully-human anti-CD19 CAR T-cell immunotherapy.",
+       "interventionNames": [
+        "Drug: KYV101"
+       ]
+      },
+      {
+       "label": "Rituximab",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "In the Comparator group patients will receive 2x1 g Rituximab i.v. (Day 0 and Day 14).\n\nRetreatment of 1000 mg rituximab i.v. may be initiated at week 24 if residual disease activity remains, otherwise retreatment should be delayed until disease activity returns. A DAS-28-CRP \\> 3.2 will be used as a non-binding guidance for the re-treatment decision.",
+       "interventionNames": [
+        "Drug: Rituximab (active comparator)"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "KYV101",
+       "description": "an autologous fully-human anti-CD19 CAR T-cell immunotherapy",
+       "armGroupLabels": [
+        "KYV101"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Rituximab (active comparator)",
+       "description": "anti CD20 monoclonal antibody",
+       "armGroupLabels": [
+        "Rituximab"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Safety Phase I (1) Safety",
+       "description": "Incidence and grading of severity (graded 0-4) of Cytokine Release Syndrome (CRS) due to IMP within the first 4 weeks after anti-CD19 CAR T cell therapy.",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "Safety Phase I (2) Safety",
+       "description": "Incidence and grading of severity (graded 0-4) of Immune Cell Associated Neurotoxicity Syn-drome (ICANS) due to IMP within the first 4 weeks after anti-CD19 CAR T cell therapy.",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Safety Phase I (3) Safety",
+       "description": "Incidence and grading of severity (graded 0-4) of Adverse Events (AE) due to IMP within the first 4 weeks after anti-CD19 CAR T cell therapy.",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Safety Phase I (4) Safety",
+       "description": "Incidence and grading of severity (graded 0-4) of Serious Adverse Events (SAE) due to IMP within the first 4 weeks after anti-CD19 CAR T cell therapy.",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Efficacy Phase II",
+       "description": "Percentage of subjects with ACPA seroconversion = ACPA level \\<20 mU/ml at week 16.",
+       "timeFrame": "visit week 16"
+      },
+      {
+       "measure": "Safety Phase II (1)",
+       "description": "AE due to IMP and rituximab throughout the whole study",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Safety Phase II (2)",
+       "description": "SAE due to IMP and rituximab throughout the whole study",
+       "timeFrame": "up to 52 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Clinical secondary endpoint (1)",
+       "description": "Drug free survival time (beginning of immunosuppression for RA treatment except for stable dosage of MTX in the control arm) from week 7 to 52",
+       "timeFrame": "from week 7 to week 52"
+      },
+      {
+       "measure": "Clinical secondary endpoint (2)",
+       "description": "Time to relapse/flare",
+       "timeFrame": "from week 7 to week 52"
+      },
+      {
+       "measure": "Clinical secondary endpoint (3)",
+       "description": "ACR 20/50/70 response",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (4)",
+       "description": "DAS28-CRP remission",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (5)",
+       "description": "DAS28-CRP\\<3.2",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (6)",
+       "description": "SDAI remission",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (7)",
+       "description": "Boolean 2.0 remission",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (8)",
+       "description": "Change in Disease Activity Score 28-CRP (DAS28-CRP)",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (9)",
+       "description": "Change in American College of Rheumatology (ACR) score components",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (10)",
+       "description": "Change in Simplified Disease Activity Index (SDAI)",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (11)",
+       "description": "Change in Clinical Disease Activity Index (CDAI)",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Clinical secondary endpoint (12)",
+       "description": "Number of flares",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (1)",
+       "description": "Percentage of subjects with Anti-citrullinated protein antibody (ACPA) seroconversion = ACPA level \\<20 mU/ml at week 24 and 52",
+       "timeFrame": "visit week 24"
+      },
+      {
+       "measure": "cellular and humoral response (2)",
+       "description": "Duration of persistence of CAR T cells in the peripheral blood",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (3)",
+       "description": "Duration of B cell depletion in the peripheral blood",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (4)",
+       "description": "Expansion of CAR T cells in the patient over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (5)",
+       "description": "Change in Anti-citrullinated protein antibody (ACPA) levels (mU/ml) over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (6)",
+       "description": "Change in Rheumatoid Factor (RF) levels (U/ml) over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (7)",
+       "description": "Change in Anti-citrullinated protein antibody (ACPA) levels (mU/ml) in HLA-defined subgroups over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (8)",
+       "description": "Change in levels of Anti-citrullinated protein antibody (ACPA) isotypes at week over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (9)",
+       "description": "Change in levels of IgG subclasses at week over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (10)",
+       "description": "Change in IgM immunoglobulins over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (11)",
+       "description": "Change in total IgA immunoglobulins over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (12)",
+       "description": "Change in IgG immunoglobulins subclasses over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (13)",
+       "description": "Change in total IgG immunoglobulins over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "cellular and humoral response (14)",
+       "description": "Change in the number of plasmablasts, B cell and T cell numbers over time in peripheral blood",
+       "timeFrame": "up to 52 weeks"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Main Inclusion Criteria:\n\n* Understand and voluntarily sign an informed consent form\n* Male or female, age \u2265 18 and \u2264 80 years at time of consent\n* Able to adhere to the study visits and protocol\n* Fulfilment of the 2010 ACR-EULAR RA classification criteria\n* ACPA positivity (cut off 20 mU/ml) at screening\n* Disease Activity Score DAS28-ESR\\>3.2 at screening\n* Failure (defined as inadequate response after at least 3 months of therapy) of at least one conventional DMARD and at least two tsDMARD/bDMARDs\n* At least one swollen joint with Power Doppler activity of at least grade 1 or B-mode activity of at least grade 2 at screening\n* Willingness to participate in a synovial puncture and biopsy\n* Male subjects unless surgically sterile, must agree to use two accepta-ble methods for contraception (e.g. spermicide and condom) during the trial and refrain from fathering a child starting from the time of signing the Informed Consent Form (ICF) until 12 months after dosing of the IMP or rituximab\n* Females of childbearing potential (FCBP) must have a negative serum pregnancy test at screening and must agree to use a highly effective contraceptive method (Pearl index \\<1) starting from the time of signing the ICF and for 12 months after dosing of the IMP or rituximab\n* Updated vaccination record according to the STIKO recommendations for immunocompromised patients\n\nMain Exclusion Criteria:\n\n* ANC \\< 1.000/mm3, ALC \\< 500/mm3 or hemoglobin \\< 8g/dl, absolute CD3+T cell count \\< 100/\u00b5l\n* Severely impaired renal (eGFR \u2264 30 ml/min/m2), liver (Child Pugh B or C), or heart andor pulmonary (NYHA III or IV, blood oxygenation \\<92%) function\n* Any condition, including the presence of laboratory abnormalities, which places the subject at unacceptable risk if he/she were to partici-pate in the study or confounds the ability to interpret data from the study\n* Prior treatment with anti-CD19 antibody therapy, adoptive T cell thera-py or any prior gene therapy product (e.g. CAR T cell therapy)\n* Only in phase II: Prior treatment of rituximab \\< 7 months before base-line OR \u2265 7 months before baseline and B cell level \\< 0.1/nl\n* History of bone marrow/ hematopoietic stem cell or solid organ trans-plantation\n* csDMARD other than MTX at baseline\n* Any concomitant severe active infection, e.g. HIV, hepatitis B or C, SARS-CoV-2 (COVID-19), or active tuberculosis as defined by a posi-tive Quantiferon TB-test. If presence of latent tuberculosis is estab-lished then treatment according to local guidelines must have been ini-tiated prior to enrollment\n* Pregnant or lactating females\n* Females who are intending to conceive during the study\n* Known hypersensitivity to any drug components\n* Malignancy in the last 5 years before screening (except basal or squamous cell skin cancer)\n* Requirement for immunization with live vaccine during the study peri-od or within 14 days preceding leukapheresis,\n* Subjects who are younger than 18 years or are incapable to under-stand the aim, importance and consequences of the study and to give legal informed consent (according to \u00a7 40 Abs. 4 and \u00a7 41 Abs. 2 and Abs. 3 AMG),\n* Subject who Hhave a history of alcohol or substance abuse within the preceding 6 months that, in the opinion of the Investigator, may in-crease the risks associated with study participation or study agent ad-ministration, or may interfere with interpretation of results,\n* Subjects who possibly are dependent on the Sponsor, the Principal In-vestigator or Investigator (e.g. family members).\n* Subjects who are institutionalized by order of court or public authority\n* Subjects participating in another clinical trial with an investigational medicinal product or medical device (3 months before this trial)",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO",
+     "description": "results will be published anonymized and summarized"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06384976",
+     "orgStudyIdInfo": {
+      "id": "KYSA-7"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-007",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-7: A Study of Anti-CD19 CAR T-Cell Therapy, in Subjects With Refractory Primary and Secondary Progressive Multiple Sclerosis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-01",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-09-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-04",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2029-01",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-11-21",
+     "studyFirstSubmitQcDate": "2024-04-23",
+     "studyFirstPostDateStruct": {
+      "date": "2024-04-25",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2025-01-10",
+     "lastUpdatePostDateStruct": {
+      "date": "2025-01-13",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects with Refractory Primary and Secondary Progressive Multiple Sclerosis",
+     "detailedDescription": "Multiple sclerosis (MS) is an autoimmune and neurodegenerative disease in which lymphocytes at first attack the myelin sheaths within the central nervous system (CNS), accompanied or later followed by axonal damage. B cells play a central and multifunctional role in the immunopathogenesis of MS. B cells present antigen to T cells in stimulating a pro-inflammatory immune cascade, secrete pathogenic cytokines, moderate T cell and myeloid cell functions, form structural B cell meningeal follicles within the human central nervous system and produce pathogenic antibodies upon evolution to plasma cells.\n\nCD19-targeted chimeric antigen receptor (CAR) T cells harness the ability of cytotoxic T cells to directly and specifically lyse target cells to effectively deplete B cells in the circulation and in lymphoid and potentially non-lymphoid tissues. KYV-101, a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with refractory primary and secondary progressive multiple sclerosis."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Multiple Sclerosis, Primary Progressive",
+      "Multiple Sclerosis, Secondary Progressive",
+      "Multiple Sclerosis",
+      "MS"
+     ],
+     "keywords": [
+      "KYV-101",
+      "multiple sclerosis",
+      "autoimmune disease",
+      "anti-CD19 CAR-T therapy",
+      "cellular therapy",
+      "MS"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 120,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: KYV-101",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      },
+      {
+       "label": "Anti- CD20 mAb",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "Dosing with anti-CD20 mAb",
+       "interventionNames": [
+        "Drug: Anti-CD20 mAB"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101",
+       "description": "Anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "CYC/FLU",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Anti-CD20 mAB",
+       "description": "Anti-CD20 mAB",
+       "armGroupLabels": [
+        "Anti- CD20 mAb"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Confirmed disability Progression on the EDSS scale. The EDSS scale ranges from 0 to 10 in 0.5- unit increments that represent higher levels of disability. Scoring is based on an examination by a neurologist.",
+       "timeFrame": "at least 12 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To characterize the safety and tolerability of KYV-101",
+       "description": "Incidence and severity of adverse events (AEs)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the safety and tolerability of KYV-101",
+       "description": "Incidence and severity of adverse events of special interests (AESIs)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the safety and tolerability of KYV-101",
+       "description": "Incidence and severity of serious adverse events (SAEs)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Composite Confirmed Disability Progression (CCPD)",
+       "timeFrame": "up to 12 weeks"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK)",
+       "description": "Levels of Chimeric antigen receptor positive (CAR-positive) T cell counts",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK)",
+       "description": "Levels of CAR Transgene levels",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the Pharmacodynamics (PD)",
+       "description": "Levels of B cell in the blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the Pharmacodynamics (PD)",
+       "description": "Serum cytokines will be measured by multiplexed mesoscale discovery (MSD) assay and will include cytokines historically associated with potential CAR T toxicity (CRS and ICANS) such as gamma interferon (IFNg) and interleukin 6 (IL-6).",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate the immunogenicity (humoral response) of KYV-101",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays)",
+       "timeFrame": "Up to 2 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Key Inclusion Criteria:\n\n1. Subject must have a history of diagnosis of primary progressive or secondary progressive MS.\n2. History of treatment with anti-CD20 mAb with continuing evidence of worsening physical disability over a period of \u22656 months, with documented clinical disability progression within the 2 years prior to inclusion.\n\nKey Exclusion Criteria:\n\n1. Monophasic disease, radiologically isolated syndrome, clinically isolated syndrome, progressive solitary sclerosis or relapsing-remitting disease as defined by the 2017 McDonald criteria.\n2. History of CNS or spinal cord tumor, metabolic or infectious cause of myelopathy, genetically inherited progressive CNS disorder, sarcoidosis, non-MS progressive neurologic condition or PML.\n3. Prior treatment with cellular therapy (CAR-T) or gene therapy product directed at any target\n4. History of allogeneic or autologous stem cell transplant\n5. Evidence of active hepatitis B or hepatitis C infection\n6. Positive serology for HIV\n7. Primary immunodeficiency\n8. History of splenectomy\n9. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject\n10. Impaired cardiac function or clinically significant cardiac disease\n11. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening)\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "60 Years",
+     "stdAges": [
+      "ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05938725",
+     "orgStudyIdInfo": {
+      "id": "KYSA-1"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-001",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-1: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects With Refractory Lupus Nephritis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-08",
+     "overallStatus": "TERMINATED",
+     "whyStopped": "Study discontinued due to sponsor decision.",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2023-04-28",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-05-29",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-05-29",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2022-10-11",
+     "studyFirstSubmitQcDate": "2023-07-07",
+     "studyFirstPostDateStruct": {
+      "date": "2023-07-10",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-27",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-31",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": true
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T Cell Therapy for Subjects With Refractory Lupus Nephritis",
+     "detailedDescription": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by a wide spectrum of organ involvement and disease severity. Renal involvement (categorized as lupus nephritis \\[LN\\]) may occur in approximately 50% of SLE patients and is marked by proteinuria, microscopic hematuria, and varying degrees of renal insufficiency. B cells play a central role in the pathogenesis of SLE and LN, with autoantibodies developing as an early finding, and local, tissue resident B cells producing pathogenic autoantibodies and driving inflammation and tissue damage over time. CD19-targeted chimeric antigen receptor (CAR) T cells harness the ability of cytotoxic T cells to directly and specifically lyse target cells to effectively deplete B cells in the circulation and in lymphoid and potentially non-lymphoid tissues. KYV-101, a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with refractory lupus nephritis."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Lupus Nephritis",
+      "Lupus Nephritis - World Health Organization (WHO) Class III",
+      "Lupus Nephritis - WHO Class IV"
+     ],
+     "keywords": [
+      "KYV-101",
+      "glomerulonephritis",
+      "autoimmune disease",
+      "anti-CD19 CAR-T therapy",
+      "cellular therapy"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 6,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: KYV-101 anti-CD19 CAR-T cell therapy",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      },
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)",
+       "type": "EXPERIMENTAL",
+       "description": "Recommended Phase 2 Dose",
+       "interventionNames": [
+        "Biological: KYV-101 anti-CD19 CAR-T cell therapy",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "description": "KYV-101 anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence adverse events (AEs) and laboratory abnormalities (Phase 1 and Phase 2)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "Frequency of dose limiting toxicities at each dose level (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To Evaluate efficacy (Phase 2)",
+       "description": "Complete renal response rates (CRR)",
+       "timeFrame": "Up to 52 Weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To characterize the pharmacokinetics (PK) (Phase 1 and Phase 2)",
+       "description": "Levels of KYV-101 CAR-positive T cells in the blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD) (Phase 1 and Phase 2)",
+       "description": "Levels of B cells in the blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD) (Phase 1 and Phase 2)",
+       "description": "Levels of cytokines in serum",
+       "timeFrame": "Up to 2 months"
+      },
+      {
+       "measure": "To evaluate disease related biomarkers (Phase 1 and Phase 2)",
+       "description": "Levels of anti-double stranded DNA (anti-dsDNA) in serum",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate disease related biomarkers (Phase 1 and Phase 2)",
+       "description": "Levels of complement C3, C4 in serum",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy (Phase 1 and Phase 2)",
+       "description": "Complete renal response rates (CRR)",
+       "timeFrame": "12, 24, and 52 weeks"
+      },
+      {
+       "measure": "To evaluate efficacy (Phase 1 and Phase 2)",
+       "description": "Time to Complete renal response rates (CRR)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy (Phase 1 and Phase 2)",
+       "description": "Time from first achieved CRR to disease worsening or end of study",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy (Phase 2)",
+       "description": "Duration of CRR to Week 52 but no less than 12 weeks (duration of remission)",
+       "timeFrame": "Up to 52 weeks"
+      },
+      {
+       "measure": "To evaluate the immunogenicity (humoral response) of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To assess PRO after infusion of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Change from Baseline in SF-36",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To assess PRO after infusion of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Change from Baseline in FACIT-F",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To assess PRO after infusion of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Change from Baseline in Lupus QoL Questionnaire",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To assess PRO after infusion of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Change from Baseline in WPAI",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To define the Recommended Phase 2 Dose (RP2D) (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \u226518 years\n2. Clinical diagnosis of SLE according to 2019 European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) classification criteria\n3. Biopsy-proven proliferative LN Class III or IV according to 2018 International Society of Nephrology/Renal Pathology Society (ISN/RPS) criteria\n4. Positive anti-nuclear antibody (ANA) (titer \u22651:80 ), anti-dsDNA (\u226530 IU/mL on enzyme-linked immunosorbent assay \\[ELISA\\]), or anti-Smith at screening or by documented medical history\n5. Up to date on recommended vaccinations, including against coronavirus disease 2019 (COVID-19)/ severe acute respiratory syndrome coronavirus 2 (SARS-Cov-2), per Centers for Disease Control and Prevention (CDC) or institutional guidelines for immune compromised individuals\n\nExclusion Criteria:\n\n1. Rapidly progressive glomerulonephritis; history of or currently active severe central nervous system (CNS) lupus, including cerebritis, cerebrovascular accident, and seizures\n2. Prior treatment with cellular immunotherapy (CAR-T) or gene therapy product directed at any target\n3. History of allogeneic or autologous stem cell transplant\n4. Evidence of active hepatitis B or hepatitis C infection\n5. Positive serology for HIV\n6. Primary immunodeficiency\n7. History of splenectomy\n8. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject\n9. Impaired cardiac function or clinically significant cardiac disease\n10. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening)\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07403188",
+     "orgStudyIdInfo": {
+      "id": "KYV101-004"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "2024-511198-31-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Long-Term Follow-Up Study for Participants Previously Treated With KYV-101",
+     "acronym": "KYSA-4"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-02",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2025-11-24",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2041-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2041-01",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2025-12-18",
+     "studyFirstSubmitQcDate": "2026-02-03",
+     "studyFirstPostDateStruct": {
+      "date": "2026-02-11",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-02-03",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-02-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this long-term follow-up (LTFU) study is to collect delayed adverse events (AEs) and understand the persistence of KYV-101 (autologous CAR T cell product; gene-modified product), in participants who have been administered KYV-101 (gene-modified product; autologous CAR T cell product).\n\nThis LTFU protocol will be open to any participant who received at least one infusion of KYV-101 in a previous Kyverna sponsored clinical trial or Investigator Initiated Trial (IIT)."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Refractory Lupus Nephritis",
+      "Myasthaenia Gravis",
+      "Stiff Person Syndrome",
+      "Rheumatoid Arthritis (RA)",
+      "Multiple Sclerosis",
+      "Dermatomyositis",
+      "Systemic Sclerosis (SSc)"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "patientRegistry": false,
+     "designInfo": {
+      "observationalModel": "OTHER",
+      "timePerspective": "PROSPECTIVE"
+     },
+     "enrollmentInfo": {
+      "count": 70,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Cohort 1",
+       "interventionNames": [
+        "Drug: KYV-101"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "KYV-101",
+       "description": "Autologous fully-human anti-CD19 chimeric antigen receptor T-cell (CD19 CAR T) product.",
+       "armGroupLabels": [
+        "Cohort 1"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Number of participants with treatment-related adverse events (AEs) as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or recurrent malignancies as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or exacerbation of a pre-existing neurologic disorder as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or exacerbation of a prior rheumatologic or other autoimmune disorder as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new hematologic disorders as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new infections as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Replication-Competent Lentivirus (RCL) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Chimeric Antigen Receptor (CAR) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Anti-Drug-Antibody (ADA) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "For lupus nephritis participants, number of participants administered glucocorticoids and other immunosuppressants through Year 2 after KYV101 infusion.",
+       "timeFrame": "Up to 2 years from first KYV-101 infusion"
+      },
+      {
+       "measure": "For stiff-person syndrome participants, change in time required (in seconds) to complete the Timed 25-foot Walk (T25-FW) through Year 4 of LTFU.",
+       "description": "For stiff-person syndrome participants, change in time required (in seconds) from baseline to complete the Timed 25-foot Walk (T25-FW) test as assessed by the investigator through Year 4 of long-term follow-up (LTFU). The T25-FW test is a quantitative mobility and leg function performance test based on a timed 25-foot walk, with shorter times indicating better mobility and improved disease severity.",
+       "timeFrame": "Up to 4 years from study entry"
+      },
+      {
+       "measure": "For myasthenia gravis participants, change in score on the Myasthenia Gravis Activities of Daily Living (MG-ADL) questionnaire through Year 5 of LTFU.",
+       "description": "For myasthenia gravis participants, change in score from baseline on the Myasthenia Gravis Activities of Daily Living (MG-ADL) questionnaire as assessed by the investigator through Year 5 of long-term follow-up (LTFU). The MG-ADL questionnaire is a quantitative functional status instrument, with scores ranging from 0 to 24, with a higher score indicating worse disease severity.",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "For myasthenia gravis participants, change in score on the Quantitative Myasthenia Gravis (QMG) questionnaire through Year 5 of LTFU.",
+       "description": "For myasthenia gravis participants, change in score from baseline on the Quantitative Myasthenia Gravis (QMG) questionnaire as assessed by the investigator through Year 5 of long-term follow-up (LTFU). The QMG questionnaire is a quantitative muscle strength and endurance/fatigability instrument, with scores ranging from 0 to 39, with a higher score indicating worse disease severity.",
+       "timeFrame": "Up to 5 years from study entry"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Provided informed consent for the LTFU study\n* Received at least 1 infusion of KYV-101 as part of a previous KYV-101 parent treatment protocol\n\nExclusion Criteria:\n\n* Not applicable",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ],
+     "studyPopulation": "Participants who received at least 1 infusion of KYV-101 in a previous KYV-101 treatment clinical study",
+     "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06400303",
+     "orgStudyIdInfo": {
+      "id": "KYSA-5"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-005",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-5: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects With Systemic Sclerosis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-08",
+     "overallStatus": "TERMINATED",
+     "whyStopped": "Study discontinued due to sponsor decision",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-08-06",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-06-16",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-06-16",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2023-08-29",
+     "studyFirstSubmitQcDate": "2024-05-01",
+     "studyFirstPostDateStruct": {
+      "date": "2024-05-06",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-27",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-31",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T Cell Therapy for Subjects with Systemic Sclerosis",
+     "detailedDescription": "SSc is an immune-mediated rheumatic disease that is characterized by fibrosis of the skin and internal organs and vasculopathy. B-cells play a role in SSc, and the disease is characterized by the presence of autoantibodies such as anti-Scl-70 and anti-RNAP III antibodies. CD19-targeted chimeric antigen receptor (CAR) T-cells harness the ability of cytotoxic T-cells to directly and specifically lyse target cells to effectively deplete B-cells in the circulation and in lymphoid and potentially non-lymphoid tissues. KYV-101, a fully human anti-CD19 CAR T-cell therapy, will be investigated in adult subjects with systemic sclerosis."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Systemic Sclerosis",
+      "Systemic Sclerosis - Diffuse Cutaneous",
+      "Systemic Sclerosis - 2013 ACR/EULAR Classification Criteria"
+     ],
+     "keywords": [
+      "KYV-101",
+      "systemic sclerosis",
+      "autoimmune disease",
+      "anti-CD19 CAR-T therapy",
+      "cellular therapy",
+      "Scleroderma"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 3,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: KYV-101",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      },
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)",
+       "type": "EXPERIMENTAL",
+       "description": "Recommended Phase 2 Dose",
+       "interventionNames": [
+        "Biological: KYV-101",
+        "Drug: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101",
+       "description": "Anti-CD19 CAR-T cell therapy",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 1)",
+        "KYV-101 CAR-T cells with lymphodepletion conditioning (Phase 2)"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence of adverse events and laboratory abnormalities (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "Frequency of Dose-Limiting Toxicities (DLTs) at each dose level (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101(Phase 2)",
+       "description": "via revised Composite Response Index in Systemic Sclerosis (rCRISS) 30/5",
+       "timeFrame": "52 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To evaluate pharmacodynamics (PK) of KYV-101 in blood (Phase 1 and Phase 2)",
+       "description": "Chimeric antigen receptor-positive (CAR-positive) T-cell counts in blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate pharmacodynamics (PD) of KYV-101 in blood (Phase 1 and Phase 2)",
+       "description": "Levels of B-cells in blood",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate pharmacodynamics (PD) of KYV-101 in blood (Phase 1 and Phase 2)",
+       "description": "Levels of cytokines in serum",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101 (Phase 1 and Phase 2)",
+       "description": "revised Composite Response Index in Systemic Sclerosis (rCRISS) 30/5 response rate",
+       "timeFrame": "12, 24, 52 weeks"
+      },
+      {
+       "measure": "To evaluate immunogenicity (humoral response) of KYV-101 (Phase 1 and Phase 2)",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays",
+       "timeFrame": "Up to 2 years"
+      },
+      {
+       "measure": "To define the Recommended Phase 2 Dose (RP2D) (Phase 1)",
+       "timeFrame": "Up to 2 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Key Inclusion Criteria\n\n1. Clinical diagnosis of SSc according to 2013 ACR/EULAR classification\n2. Clinical disease as follows: Classified as diffuse cutaneous SSc; \u2264 6 years since first non-Raynaud's sign or symptom; active disease\n3. Up to date on all recommended vaccinations per CDC or institutional guidelines for immune-compromised individuals\n\nKey Exclusion Criteria\n\n1. Clinically significant ILD\n2. Prior treatment with cellular therapy (CAR-T) or gene therapy product directed at any target\n3. History of allogeneic or autologous stem cell transplant\n4. Evidence of active hepatitis B or hepatitis C infection\n5. Positive serology for HIV\n6. Primary immunodeficiency\n7. History of splenectomy\n8. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject\n9. Impaired cardiac function or clinically significant cardiac disease\n10. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening)\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06590545",
+     "orgStudyIdInfo": {
+      "id": "CCM-RNT-202402"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "2024-517303-36-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "Charite University, Berlin, Germany",
+      "class": "OTHER"
+     },
+     "briefTitle": "Anti-CD 19 CAR-T Cell Therapy in Patients With ANCA Vasculitis",
+     "acronym": "IDEAL"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2024-08",
+     "overallStatus": "NOT_YET_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2025-01",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-07",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-09-04",
+     "studyFirstSubmitQcDate": "2024-09-06",
+     "studyFirstPostDateStruct": {
+      "date": "2024-09-19",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2024-09-06",
+     "lastUpdatePostDateStruct": {
+      "date": "2024-09-19",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "(an individual investigator)",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Kyverna Therapeutics",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": false,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this phase I/II clinical trial is to investigate anti-CD 19 chimeric antigen receptor T cell (CAR-T cell) therapy in patients with antineutrophil cytoplasmic antibodies (ANCA) immunoglobulin (IgG) positive ANCA associated vasculitis (AAV).\n\nThe main questions it aims to answer are:\n\n* To assess the safety of anti-CD19 CAR-T cell therapy in subjects with active, treatment refractory, ANCA-IgG-positive AAV\n* To assess the clinical efficacy of anti-CD19 CAR-T cell therapy in subjects with active, treatment refractory ANCA-IgG-positive AAV\n* To assess the ANCA seroconversion rate in subjects with active, treatment refractory ANCA-IgG-positive AAV\n\nParticipants will receive a single dose of KYV-101 i.v., an autologous fully-human anti-CD19 CAR-T cell immunotherapy. Follow-up time is 52 weeks with regular visits at the site.",
+     "detailedDescription": "This study aims to investigate the use of KYV101 (a fully human anti-CD19 CAR T cell therapy) in ANCA-IgG-positive AAV patients who are refractory to previous treatments. This study is designed to determine (i) the safety of this B-cell targeted therapy, (ii) the clinical efficacy, (iii) the impact on the immunological status of the patient and in particular on ANCA positivity, and (iv) the ability to induce long-term (deep) clinical and molecular remission and drug-free survival.\n\nThe investigational product (IMP), KYV-101, is an autologous fully-human anti-CD19 CAR T-cell immunotherapy. Before IMP infusion, patients will receive a premedication of 4 mg Dimetindenmaleat iv or equivalent antihistamine and 1000 mg oral acetaminophene. Prophylactic doses of acyclovir of 400mg 2x daily as well as cotrimoxazole 960mg 3x weekly will be administered orally following CAR T cell infusion until week 24. Tocilizumab 8mg/kg will be administered intravenously when required for treatment of IMP-related cytokine release syndrome. Dexamethasone as needed will be administered intravenously when required for treatment of neurological adverse event (ICANS).\n\nFollow-up time is 52 weeks with regular visits at the site."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "ANCA-IgG-positive ANCA Associated Vasculitis"
+     ],
+     "keywords": [
+      "ANCA",
+      "CAR-T-Cell",
+      "Vasculitis",
+      "Seroconversion",
+      "anti-CD19"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "interventionModelDescription": "this is a two-stage interventional, prospective, open-label study. This study has one treatment arm (open-label KYV101), but sequential treatment (two groups). Second group of participants are assigned to receive interventions based on the achievement of the previous milestone (28 days after treatment of the third patient of group 1). A data safety monitoring board (DSMB) will decide whether to proceed to phase II \u2265 28 days after treatment of the third subject.",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 8,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101, anti-CD19 CAR T-cell immunotherapy.",
+       "type": "EXPERIMENTAL",
+       "description": "A dosage of 1x10\\^8 KYV-101 CAR+ T cells will be administered intravenously as a single infusion.",
+       "interventionNames": [
+        "Drug: KYV-101, an autologous fully-human anti-CD19 CAR T-cell immunotherapy"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "KYV-101, an autologous fully-human anti-CD19 CAR T-cell immunotherapy",
+       "description": "A dosage of 1x10\\^8 KYV-101 CAR+ T cells will be administered intravenously as a single infusion.",
+       "armGroupLabels": [
+        "KYV-101, anti-CD19 CAR T-cell immunotherapy."
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "number of subjects experiencing a cytokine release syndrome",
+       "description": "The primary safety outcome in Phase I variable will be measured as the number of subjects experiencing a cytokine release syndrome (CRS) or an immune cell-associated neurotoxicity syndrome (ICANS) as well as adverse events (AE) and serious adverse events (SAE) due to investigational medical product (IMP) within the first 4 weeks.",
+       "timeFrame": "Screening up to week 4"
+      },
+      {
+       "measure": "antineutrophil cytoplasmic antibodies (ANCA) seroconversion rate",
+       "description": "The primary efficacy outcome variable of Phase II will be the antineutrophil cytoplasmic antibodies (ANCA) seroconversion rate in subjects with active, treatment refractory ANCA-IgG-positive AAV at week 24.",
+       "timeFrame": "week 24"
+      },
+      {
+       "measure": "adverse events and serious adverse events due to investigational medical product",
+       "description": "The primary safety outcome variable of Phase II will be measured as adverse events (AE) and serious adverse events (SAE) due to investigational medical product (IMP) throughout the whole study.",
+       "timeFrame": "up to 52 weeks"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "immunoglobulin IgG",
+       "description": "Change in total IgG immunoglobulins over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "immunoglobulin IgG subclasses",
+       "description": "Change in total IgG subclasses mmunoglobulins over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "immunoglobulin IgA",
+       "description": "Change in total IgA immunoglobulins over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "immunoglobulin IgM",
+       "description": "Change in total IgM immunoglobulins over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "Change in PR3",
+       "description": "Change in PR3 specific plasmablasts and B-cells",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "Change in MPO",
+       "description": "Change in MPO specific plasmablasts and B-cells",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "number of plasmablasts",
+       "description": "Change in the number of plasmablasts cell over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "number of B cells",
+       "description": "Change in the number of pB cells numbers over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "number of T cells",
+       "description": "Change in the number T cells numbers over time",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "relapse/flare",
+       "description": "Time to relapse/flare",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "time without immunosuppression",
+       "description": "Survival time without immunosuppression",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Vasculitis Damage Index",
+       "description": "Change of Vasculitis Damage Index (VDI) compared to baseline",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Flares",
+       "description": "Number of flares",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Birmingham Vasculitis Activity Score",
+       "description": "Change in Birmingham Vasculitis Activity Score (BVAS) compared to baseline",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "B cell depletion",
+       "description": "Duration of B cell depletion in the peripheral blood",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "persistence of CAR T cells",
+       "description": "Duration of persistence of CAR T cells in the peripheral blood",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "Change in anti-PR3 antibodies",
+       "description": "Change in anti-PR3 antibodies over time (GPA)",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "anti-MPO antibodies",
+       "description": "Change in anti-MPO antibodies over time",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "anti-MPO antibodies",
+       "description": "Percentage of subjects with normal anti-MPO antibodies (less than 10 AU/ml)",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "normal anti-PR3 antibodies",
+       "description": "Percentage of subjects with normal anti-PR3 antibodies (less than 20 AU/ml in CLIA)",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "EULAR sustained remission criteria",
+       "description": "Percentage of patients who reach European Alliance of Associations for Rheumatology (EULAR) sustained remission criteria (absence of typical signs, symptoms, or other features of active ANCA associated vasculitis)",
+       "timeFrame": "up to week 52"
+      },
+      {
+       "measure": "reach EULAR response criteria",
+       "description": "Percentage of patients who reach European Alliance of Associations for Rheumatology (EULAR) response criteria (\u2265 50% reduction of Birmingham Vasculitis Activity Score (BVAS) compared to baseline",
+       "timeFrame": "up to 52 weeks"
+      },
+      {
+       "measure": "number of CAR-T cells",
+       "description": "number of CAR-T cells in the patient over time",
+       "timeFrame": "up to 52 weeks"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Understand and voluntarily sign an informed consent form\n* Male or female, age \u2265 18 and \u2264 75 years at ti me of consent\n* Able to adhere to the study visits and protocol\n* Fulfilment of\n* EITHER both of the following\n\n  * 2022 ACR-EULAR classification criteria for granulomatosis with polyangiitis (GPA)\n  * detectable anti-PR3 antibodies (\u2265 20 AU/ml in CLIA) at screening\n* OR both of the following\n\n  * 2022 ACR/EULAR classification criteria for microscopic polyangiitis (MPA)\n  * detectable anti-MPO antibodies (\u2265 10 AU/ml in CLIA) at screening\n* Active disease, defined as Clinical activity (BVAS \u2265 3) at screening\n* Insufficient response or intolerance/contraindication to glucocorticoids and to at least one of the following treatments: rituximab, mycophenolate mofetil, azathioprine, methotrexate, cyclophosphamide, avacopan. Insufficient response is defined as having disease activity based on the definition explained in the previous bullet point\n* Male subjects unless surgically sterile, must agree to use two acceptable methods for contraception (e.g. spermicide and condom) during the trial and refrain from fathering a child starting from the time of signing the Informed Consent Form (ICF) until 12 months after dosing of the IMP\n* Females of childbearing potential (FCBP) must have a negative urine pregnancy test at screening and must agree to use a highly effective contraceptive method (Pearl index less than 1) starting from the time of signing the ICF and for 12 months after dosing of the IMP\n* Updated vaccination record according to the STIKO recommendations for immuno-compromised patients\n\nExclusion Criteria:\n\n* ANC less than 500/\u00b5l, ALC less than 100/\u00b5l or hemoglobin less than 8g/dl, absolute CD3+T cell count less than 100/\u00b5l at screening\n* Severely impaired renal (eGFR \u2264 30 ml/min/m2), liver (Child Pugh C), or heart or pulmonary (NYHA IV, blood oxygenation less than 92%) function\n* Clinically relevant rapidly progressive glomerulonephritis or pulmonary alveolar hemorrhage\n* Any condition, including the presence of laboratory abnormalities, which places the subject at unacceptable risk if he/she were to participate in the study or confounds the ability to interpret data from the study\n* Prior treatment with anti-CD19 antibody therapy, adoptive T cell therapy or any prior gene therapy product (e.g. CAR T cell therapy)\n* History of bone marrow/ hematopoietic stem cell or solid organ transplantation\n* Any concomitant severe active infection, e.g. HIV, hepatitis B or C, SARS-CoV-2 (COVID-19), or active tuberculosis as defined by a positive Quantiferon TB-test. If presence of latent tuberculosis is established then treatment according to local guide-lines must have been initiated prior to enrollment\n* Pregnant or lactating females\n* Females who are intending to conceive during the study\n* Known hypersensitivity to any drug components\n* Malignancy in the last 5 years before screening (except adequately treated basal or squamous cell skin cancer)\n* Requirement for immunization with live vaccine during the study period or within 14 days preceding leukapheresis,\n* Subjects who are younger than 18 years or are incapable to understand the aim, importance and consequences of the study and to give legal informed consent (accord-ing to \u00a7 40 Abs. 4 and \u00a7 41 Abs. 2 and Abs. 3 AMG),\n* Have a history of alcohol or substance abuse within the preceding 6 months that, in the opinion of the Investigator, may increase the risks associated with study participa-tion or study agent administration, or may interfere with interpretation of results,\n* Subjects who possibly are dependent on the Sponsor, the Principal Investigator or Investigator (e.g. family members).\n* Subjects who are institutionalized by order of court or public authority,\n* Subjects participating in another clinical trial with an investigational medicinal product or medical device (3 months before this trial).",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "genderBased": true,
+     "genderDescription": "all",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO",
+     "description": "results will be published anonymized and summarized"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06152172",
+     "orgStudyIdInfo": {
+      "id": "855064 - CARTIMMUNE"
+     },
+     "organization": {
+      "fullName": "University of Pennsylvania",
+      "class": "OTHER"
+     },
+     "briefTitle": "CARTIMMUNE: Study of Patients With Autoimmune Diseases Receiving KYV-101",
+     "acronym": "CARTIMMUNE"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-09",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-08-05",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-11-21",
+     "studyFirstSubmitQcDate": "2023-11-21",
+     "studyFirstPostDateStruct": {
+      "date": "2023-11-30",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-09-16",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-09-21",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "(an individual investigator)",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Kyverna Therapeutics",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to assess the safety, tolerability, and clinical activity of KYV 101 (a fully-human anti-CD19 CAR T-cell therapy) in adult subjects with B cell-driven autoimmune diseases. The trial anticipates enrolling participants to reach a maximum of 24 participants who will receive 1 dose of KYV-101 and will be followed for 2 years.",
+     "detailedDescription": "The purpose of this study is to assess the safety, tolerability, and clinical activity of KYV 101 (a fully-human anti-CD19 CAR T-cell therapy) in 24 adult subjects with B cell-driven autoimmune diseases. The diseases under study include: idiopathic necrotizing myopathy (INM) consisting of dermatomyositis (DM), necrotizing myopathy, anti-HMGCoA-associated myopathy, and polymyositis (PM), diffuse cutaneous systemic sclerosis (dcSSc), systemic lupus erythematosus (SLE) with nephritis, and ANCA-associated vasculitis (AAV).\n\nSix participants in each autoimmune disease group for a total of 24 participants will receive a single dose of 1.0\u00d710\\[8\\] CAR+ T cells. Participants will be followed under this protocol for 2 years.\n\nLymphodepleting chemotherapy of cyclophosphamide (CYC) 300 mg/m2 and fludarabine (FLU) 30 mg/m2 intravenously (IV) daily for 3 days will be administered 5 to 7 days prior to administration of KYV-101."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Idiopathic Inflammatory Myopathies",
+      "Diffuse Cutaneous Systemic Sclerosis",
+      "SLE Nephritis",
+      "ANCA Associated Vasculitis"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "PARALLEL",
+      "interventionModelDescription": "Participants will be enrolled based on their disease.",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 24,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "IIM",
+       "type": "EXPERIMENTAL",
+       "description": "Participants with idiopathic inflammatory myopathy will receive will receive lymphodepleting chemotherapy of cyclophosphamide and fludarabine prior to administration of KYV-101.",
+       "interventionNames": [
+        "Drug: KYV-101",
+        "Drug: Cyclophosphamide",
+        "Drug: Fludarabine"
+       ]
+      },
+      {
+       "label": "DCSS",
+       "type": "EXPERIMENTAL",
+       "description": "Participants with diffuse cutaneous systemic sclerosis will receive lymphodepleting chemotherapy of cyclophosphamide and fludarabine prior to administration of KYV-101.",
+       "interventionNames": [
+        "Drug: KYV-101",
+        "Drug: Cyclophosphamide",
+        "Drug: Fludarabine"
+       ]
+      },
+      {
+       "label": "SLE",
+       "type": "EXPERIMENTAL",
+       "description": "Participants with SLE-related nephritis will receive will receive lymphodepleting chemotherapy of cyclophosphamide and fludarabine prior to administration of KYV-101.",
+       "interventionNames": [
+        "Drug: KYV-101",
+        "Drug: Cyclophosphamide",
+        "Drug: Fludarabine"
+       ]
+      },
+      {
+       "label": "AAV",
+       "type": "EXPERIMENTAL",
+       "description": "Participants with ANCA-associated vasculitis will receive will receive lymphodepleting chemotherapy of cyclophosphamide and fludarabine prior to administration of KYV-101.",
+       "interventionNames": [
+        "Drug: KYV-101",
+        "Drug: Cyclophosphamide",
+        "Drug: Fludarabine"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "KYV-101",
+       "description": "The KYV-101 will be administered IV as a single infusion dosed at 1\u00d7108 CAR+ T cells.",
+       "armGroupLabels": [
+        "AAV",
+        "DCSS",
+        "IIM",
+        "SLE"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Cyclophosphamide",
+       "description": "Lymphodepleting chemotherapy of cyclophosphamide (CYC) 300 mg/m2",
+       "armGroupLabels": [
+        "AAV",
+        "DCSS",
+        "IIM",
+        "SLE"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Fludarabine",
+       "description": "Lymphodepleting chemotherapy of Fludarabine (FLU) 30 mg/m2 intravenously (IV)",
+       "armGroupLabels": [
+        "AAV",
+        "DCSS",
+        "IIM",
+        "SLE"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence and severity of AEs in IIM.",
+       "description": "Incidence and severity of AEs in Idiopathic inflammatory myopathies",
+       "timeFrame": "3 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in IIM.",
+       "description": "Incidence and severity of AEs in Idiopathic inflammatory myopathies.",
+       "timeFrame": "6 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in IIM.",
+       "description": "Incidence and severity of AEs in Idiopathic inflammatory myopathies.",
+       "timeFrame": "12 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in IIM.",
+       "description": "Incidence and severity of AEs in Idiopathic inflammatory myopathies.",
+       "timeFrame": "24 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in DCSS",
+       "description": "Incidence and severity of AEs in diffuse cutaneous systemic sclerosis",
+       "timeFrame": "3 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in DCSS",
+       "description": "Incidence and severity of AEs in diffuse cutaneous systemic sclerosis",
+       "timeFrame": "6 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in DCSS",
+       "description": "Incidence and severity of AEs in diffuse cutaneous systemic sclerosis",
+       "timeFrame": "12 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in DCSS",
+       "description": "Incidence and severity of AEs in diffuse cutaneous systemic sclerosis",
+       "timeFrame": "24 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in SLE Nephritis",
+       "description": "Incidence and severity of AEs in systemic lupus erythematosus nephritis.",
+       "timeFrame": "3 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in SLE Nephritis",
+       "description": "Incidence and severity of AEs in systemic lupus erythematosus nephritis.",
+       "timeFrame": "6 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in SLE Nephritis",
+       "description": "Incidence and severity of AEs in systemic lupus erythematosus nephritis.",
+       "timeFrame": "12 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in SLE Nephritis",
+       "description": "Incidence and severity of AEs in systemic lupus erythematosus nephritis.",
+       "timeFrame": "24 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in AAV",
+       "description": "Incidence and severity of AEs in ANCA-Associated vasculitis",
+       "timeFrame": "3 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in AAV",
+       "description": "Incidence and severity of AEs in ANCA-Associated vasculitis",
+       "timeFrame": "6 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in AAV",
+       "description": "Incidence and severity of AEs in ANCA-Associated vasculitis",
+       "timeFrame": "12 months after CAR infusion."
+      },
+      {
+       "measure": "Incidence and severity of AEs in AAV",
+       "description": "Incidence and severity of AEs in ANCA-Associated vasculitis",
+       "timeFrame": "24 months after CAR infusion."
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion criteria\n\nIdiopathic inflammatory myopathy (including dermatomyositis, antisynthetase syndrome, immune mediated necrotizing myopathy, and polymyositis):\n\n1. Diagnosis of probable or definite (\\>55%) idiopathic inflammatory myopathy, including dermatomyositis, anti-synthetase myopathy, immune-mediated necrotizing myopathy (including anti-HMGCoR-myopathy, anti-SRP myopathy), polymyositis, according to the 2017 ACR/EULAR Classification Criteria for idiopathic inflammatory myopathies (Lundberg, Tjarnlund et al. 2017).\n2. Disease severity and minimal core set measure criteria: MMT-8 score \\<136/150, with at least 2 other abnormal core set measures (CSMs) from the following:\n\n   * Patient global VAS\u22653 on a 1-10 scale (Appendix 3).\n   * Physician's global VAS \u22653 on a 1-10 scale (Appendix 4).\n   * Global extramuscular activity score \u22652 cm (Appendix 5).\n   * Elevation of at least one of the muscle enzymes (CK, AST, ALT, aldolase, LDH) \\>1.5 times upper limit of normal (Appendix 6).\n   * HAQ-DI \u22650.25 (Appendix 7).\n3. Active disease as per one of the following:\n\n   * Creatine kinase \u22654\u00d7ULN.\n   * Active rashes of dermatomyositis such that CDASI-activity \u22656 (Appendix 8).\n   * Evidence on MRI of active myositis within last 6 months.\n   * Evidence on EMG of active myositis within last 6 months.\n   * Muscle biopsy evidence of active myositis within last 6 months\n4. Positive, at screening or by documented medical history, for one myositis-specific per pre specified list (Table 3), except for patients with DM who need not have a positive test for a myositis-specific antibody.\n\n   Table 3. Pre specified List of Autoantibodies\n\n   Myositis-specific: Target Antigen\n   * Anti-Jo-1: Histidyl-tRNA synthetase\n   * Anti-EJ: Glycyl-tRNA synthetase\n   * Anti-PL-7: Threonyl-tRNA synthetase\n   * Anti-OJ: Isoleucyl-tRNA synthetase\n   * Anti-PL-12: Alanyl-tRNA synthetase\n   * Anti-Mi-2: Nucleosome remodeling deacetylase complex\n   * Anti-TIF1 gamma; Transcription intermediary factor 1\n   * Anti-MDA5: Melanoma differentiation associated protein 5\n   * Anti-SAE: Small ubiquitin-like modifier activating enzyme\n   * Anti-NXP2: Nuclear matrix protein 2\n   * Anti-SRP: Signal recognition particle\n   * Anti-HMGCR: 3hydroxy-3methylglutaryl CoA reductase\n5. Refractory disease: subject with previous failure (or intolerance) to glucocorticoids and at least two non-glucocorticoids immunosuppressive therapies. An adequate trial of medication defined as at least 12 weeks of therapy or intolerance/adverse reaction necessitating discontinuation.\n\nDiffuse cutaneous systemic sclerosis:\n\n1. Classified as systemic sclerosis according to the 2013 ACR/EULAR classification criteria, with a total score of \u22659.\n2. Clinical disease as follows:\n\n   * Classified as diffuse cutaneous SSc.\n   * 6 years or less since first non-Raynaud's sign or symptom.\n   * Active disease defined as:\n\n     * MRSS \u226516 with, in the prior 6 months, one or more of the following:\n\n       * An increase in MRSS of \u22653 units\n       * Involvement of 1 new body area with \u22652 MRSS units\n       * 2 new body areas with \u22651 MRSS unit. OR\n     * Progressive ILD meeting all of the following criteria\n\n       * Inadequate response or intolerance to at least one treatment, including cyclophosphamide, methotrextate, MMF/mycophenolic acid, nintedanib, rituximab, or tocilizumab.\n\nAND one of the following:\n\n* Evidence of progression on HRCT\n* FVC \\<80%\n* DLCO \\<80%\n* evidence of FVC decline of 10% (absolute decline)\n* FVC decline of 5% to 9% and DLCO 15%.\n\nSLE-related nephritis:\n\n1. Clinical diagnosis of SLE consistent with the 2019 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) classification criteria.\n2. Active, biopsy-proven, proliferative LN Class III or IV according to the revised ISN/RPS criteria (Krassanairawiwong, 2021: DOI: 10.1007/s11255-020-02732-3).\n\n   * Overlapping membranous changes are allowed.\n   * Biopsy must be within 12 months prior to screening or during screening.\n   * Further, the following subjects will be excluded:\n\n     * Significant chronicity defined as: \\> 50% glomeruli with global sclerosis\n     * 50% interstitial fibrosis on renal biopsy\n     * 2018 revised International Society of Nephrology (ISN)/Renal Pathology Society (RPS) mNIH chronicity index (CI) \u22655.\n3. Inadequate response (Urine Protein \u22651.0 g/24 hours - or equivalent value by spot uPCR but not \\>7 g/24 hours or equivalent value by spot uPCR) after at least 6 months of treatment with two or more conventional therapies including, but not limited to, belimumab, a calcineurin inhibitor, CYC, mycophenolate mofetil/mycophenolic acid, obinutuzumab, or rituximab.\n\nANCA-associated vasculitis:\n\n1. Diagnosis of GPA or MPA according to the 2022 ACR/EULAR Classification Criteria.\n2. Positive serum PR3-ANCA or MPO-ANCA at screening or by documented medical history.\n3. Disease activity/course as follows: Subject must fulfill either A or B\n\n   * A) BVAS/WG \u22653 within prior 60 days (not including the BVAS-WG items of \"fever\" or \"purpura\") (Appendix 9) and either:\n\n     * Failure to achieve sustained remission with glucocorticoids and either cyclophosphamide or rituximab given for at least 4 months, OR\n     * Intolerance or contraindication to alternative treatments\n   * B) Refractory disease defined as:\n\n     * A history of repeated (\\>2) relapses of AAV despite treatment with immunosuppressive agents OR\n     * Requiring prolonged and/or repeated courses of unacceptable doses (as per investigator judgment) of glucocorticoids to maintain adequate control.\n\nOther Inclusion Criteria:\n\n1. Subject must sign a written ICF prior to any screening procedures.\n2. Subject must be \u226518 years of age.\n3. Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1 or 2.\n4. Adequate organ function as per table below.\n\nHematology\n\n* Hemoglobin \u22658.5 g/dL without any transfusion support\\[a\\]\n* Platelets \u226575,000/uL (without transfusion support within 7 days before the laboratory test).\n* Absolute Lymphocyte Count (ALC) \u2265500/uL (with detectable circulating B cells: \\>5 cells/mL)\n* Absolute Neutrophil Count (ANC) \u22651,200/\u00b5L (prior growth factor support is permitted but must be without support in the 7 days prior to the laboratory test)\n\nHepatic\n\n* AST and ALT \u22642.5\u00d7upper limit of normal (ULN)\n* Total bilirubin \u22641.5xULN, except in subjects with congenital bilirubinemia, such as Gilbert syndrome (in which case direct bilirubin \u22641.5\u00d7ULN is required)\n\nRenal - Creatinine clearance Estimated glomerular filtration rate \u226530 mL/min/1.73 m2 (measured by CKD-EPI Creatinine Equation)\n\nCardiac\n\n* Left Ventricular Ejection Fraction (LVEF) \u2265 40% confirmed by ECHO/MUGA\n\n  1. For subjects who meet the inclusion criteria at screening, transfusion of red blood cells is permitted after screening as needed to maintain a hemoglobin level \u22658.0 g/dL.\n\n     1. Women of childbearing potential must have a negative pregnancy test at screening using a highly sensitive serum pregnancy test (\u03b2-human chorionic gonadotropin \\[\u03b2-hCG\\]) at screening and prior to lymphodepletion chemotherapy.\n     2. Female subjects of childbearing potential who have a fertile male sexual partner must agree to use highly effective methods of contraception (failure rate of \\<1% per year when used consistently and correctly) specifically 2 forms of contraception, one of which must be a barrier method, from the time of signing the ICF until 1 year after the KYV-101 infusion. Examples of highly effective method of contraception include:\n\n        * Established use of hormonal methods of contraception associated with inhibition of ovulation (eg, oral, inserted, injected, implanted, transdermal), provided the subject or male subject's female partner plans to remain on the same treatment throughout the entire study and has been using that hormonal contraceptive for an adequate period of time to ensure effectiveness.\n        * Correctly placed copper containing- intrauterine device or intrauterine hormone-replacing system.\n        * Male sterilization with absence of sperm in the post-vasectomy ejaculate.\n        * Female sterilization (bilateral tubal ligation/bilateral salpingectomy or bilateral tubal occlusive procedure (provided that occlusion has been confirmed).\n        * Sexual abstinence, defined as completely and persistently refraining from all heterosexual intercourse (including during the entire period of risk associated with the study treatments) may obviate the need for contraception ONLY if this is the preferred and usual lifestyle of the subject.\n     3. Male subjects, if not surgically sterilized, must agree to use highly effective method of contraception from the time of signing the ICF until 1 year after the KYV-101 infusion.\n     4. Women and men must agree not to donate eggs (ova, oocytes) or sperm, respectively, from time of signing the ICF until at least 1 year after receiving a KYV-101 infusion.\n\n     Exclusion Criteria\n\n     Autoimmune Disease-Related Exclusion Criteria\n\n     Idiopathic inflammatory myopathy:\n\n     1a. Evidence of any of the following:\n     * Severe muscle damage as per one of the following criteria:\n\n       * Myositis Global Damage Index (MDI) \u22655.\n       * Severe proximal muscle atrophy of upper or lower extremity on MRI.\n       * Severe proximal muscle atrophy of upper or lower extremity on clinical examination.\n       * Wheelchair-bound at home.\n       * MMT-8 of \u226480.\n     * MDA5-positive rapidly progressing disease (subjects with stable ILD not requiring supplemental oxygen are eligible).\n     * Findings of muscular inflammation or myopathy other than the indication, such as inclusion body myositis (IBM), cancer-associated myositis (myositis diagnosed within 2 years of cancer), drug-induced myopathy, amyloid myopathy, muscular dystrophy, metabolic myopathies, or myositis in the context of significant overlap with another systemic autoimmune rheumatologic disease (overlap myositis), except with Sj\u00f6gren's syndrome.\n     * Patients with ILD requiring O2 therapy and/or FVC \u226445% of predicted.\n     * Generalized, severe musculoskeletal or neuro-muscular conditions other than IIM that prevent a sufficient assessment of the patient by the physician.\n\n     Diffuse cutaneous systemic sclerosis:\n\n     1.b. Subject with any of the following:\n\n     \u2022 Patients with ILD with any of the following\n     * Requiring O2 therapy and/or FVC \u226445% of predicted or DLCO \u226440% of predicted at screening\n     * Evidence of PAH as defined as estimated RVSP or \u226545 mmHg or right atrial or ventricular enlargement or dilatation, unless subsequent RHC shows no PAH.\n     * PAH on right heart catheterization requiring PAH specific treatment.\n\n       \u2022 Active bleeding related to gastric antral vascular ectasia (GAVE) in past 6 months.\n\n       \u2022 Gastrointestinal dysmotility requiring total parenteral nutrition (TPN).\n\n       \u2022 Renal crisis within 1 year prior to enrollment.\n\n       \u2022 Pericardial tamponade within 6 months prior to enrollment.\n\n       \u2022 Active infection of a digital ulcer within 3 months prior to enrollment.\n\n       \u2022 Current gangrene of a digit\n\n     SLE-related nephritis:\n\n     1.c. Subject with any of the following:\n\n     \u2022 Evidence of rapidly progressive glomerulonephritis (defined as a doubling of serum creatinine within 3 months prior to enrollment).\n\n     \u2022 History of or currently active severe CNS lupus, including cerebritis, cerebrovascular accident (CVA), and seizures. Presence of active neuropsychiatric lupus as assessed by a neurologist and a rheumatologist (at time of screening or during screening period).\n     * Patients with volume overload inadequately controlled by a stable dose of diuretics\n\n     ANCA-associated vasculitis:\n     1. d. Subject with any of the following acute manifestations of ANCA-associated vasculitis:\n\n        \u2022 Alveolar hemorrhage requiring pulmonary ventilation support.\n\n        \u2022 Respiratory failure\n        * Spinal cord lesion\n        * Stroke Abbreviations: CNS=central nervous system; CVA=cerebral vascular accident; DLCO=diffusing capacity of lung for carbon monoxide; FVC=forced vital capacity; ILD=interstitial lung disease; MDI=Myositis Damage Index; MRI=magnetic resonance imaging; PAH=pulmonary arterial hypertension; RHC=right heart catheterization; RSVP=right ventricular systolic pressure\n\n     Other Exclusion Criteria\n     1. Prior treatment with cellular immunotherapy (eg, CAR T) or gene therapy product directed at any target.\n     2. Positive hepatitis B surface antigen (HBsAg) and hepatitis C serology confirmed by polymerase chain reaction (PCR) (except hepatitis C cured with pharmacotherapy); subjects who are HBsAg negative and hepatitis B core antibody (HBc) positive with no detectable DNA will be allowed into the study but will require regular monitoring of hepatitis B virus (HBV) DNA.\n     3. Positive serology for human immunodeficiency virus (HIV).\n     4. Primary immunodeficiency.\n     5. History of other autoimmune disorders other than the target disease requiring immunosuppressve therapies.\n     6. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject.\n     7. Subjects who have central nervous system manifestations of the target disease condition i.e., Idiopathic inflammatory myopathy, Diffuse cutaneous systemic sclerosis, SLE, ANCA-associated vasculitis.\n     8. Impaired cardiac function or clinically-significant cardiac disease including:\n\n        a. Unstable angina or myocardial infarction or coronary artery bypass graft (CABG) within 6 months prior to leukapheresis.\n\n        b. New York Heart Association (NYHA) stage III or IV congestive heart failure. c. History of clinically significant cardiac arrhythmia (eg, ventricular tachycardia), complete left bundle branch block, high-grade atrioventricular (AV) block.\n\n        d. History of severe ischemic or nonischemic cardiomyopathy. e. Left ventricular ejection fraction (LVEF) \\<40% as assessed by echocardiogram (ECHO) or multi-gated acquisition (MUGA) scan (performed \u22648 weeks of leukapheresis).\n     9. Previous or concurrent malignancy with the following exceptions:\n\n        1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening).\n        2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening.\n        3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening.\n     10. Serious and/or uncontrolled medical condition that, in the investigator's judgment, would cause unacceptable safety risk, interfere with study procedures or results, or compromise compliance with the protocol, such as:\n\n         1. Active, uncontrolled, viral, bacterial or systemic fungal infection (including human T cell lymphotropic virus \\[HTLV\\], human polyomavirus 2 \\[JC virus\\], or syphilis); or recent history of repeated infections.\n         2. Requirement of supplemental oxygen to maintain oxygen saturation.\n         3. Clinical evidence of dementia or altered mental status.\n         4. Thromboembolic event within 6 months prior to enrollment\n     11. Ongoing toxicity from previous therapy that has not resolved to baseline levels or to Grade 1 or less, except for alopecia, fatigue, nausea, and constipation.\n     12. Major surgery planned within 4 weeks prior to leukapheresis or planned within 4 weeks after KYV-101 administration. For surgery planned after 4 weeks post KYV-101 administration, discuss with the sponsor investigator.\n     13. Contraindications or life-threatening allergies, hypersensitivity, or intolerance to KYV-101 or its excipients, including dimethyl sulfoxide; or to cyclophosphamide or fludarabine, or to tocilizumab.\n     14. Pregnant or breastfeeding; or plans to become pregnant or breastfeed, or father a child within 1 year after receiving the KYV-101 infusion.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06298019",
+     "orgStudyIdInfo": {
+      "id": "73464"
+     },
+     "organization": {
+      "fullName": "Stanford University",
+      "class": "OTHER"
+     },
+     "briefTitle": "Study of KYV-101 Anti-CD19 CAR T Therapy in Adult Dermatomyositis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-05",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-08-02",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-07-15",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-12-16",
+     "studyFirstSubmitQcDate": "2024-02-29",
+     "studyFirstPostDateStruct": {
+      "date": "2024-03-07",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-11-16",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-19",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Stanford University",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this clinical trial is to characterize to understand the effects of a type of cell therapy called Chimeric Antigen Receptor T lymphocyte (CAR T) therapy in adult patients with the autoimmune disease dermatomyositis. This study will utilize a technology that modifies a type of white blood cell called the cytotoxic T lymphocyte-this T cell normally functions in the immune system to kill infected or potentially harmful cells in the body. In CAR T therapy, the patients' white blood cells are harvested and the cytotoxic T cells are isolated and modified such that they are programmed to kill any cell that has a protein structure called \"CD19\" on its outer surface (membrane). Since the CD19 protein is only present on a type of white blood cell called the B lymphocyte, when these \"re-engineered\" cytotoxic T lymphocytes are then given back to the patient (by an infusion), these cells will seek out and kill essentially all of the patient's B cells. B cells are an important part of a person's immune system and have many functions, including the production of antibodies. It is thought that, in dermatomyositis and other autoimmune diseases, a tiny subset of these B cells plays a large role in making autoantibodies (antibodies directed against the patient's own tissues) and causing disease. The idea is that the therapy will \"wipe out\" all/most of the B cells in the patient so that they can make an entirely new set of B cells to recreate a functional immune system without the autoimmune disease.\n\nThe main questions the study intends to answer are:\n\n* Understanding how well patients tolerate undergoing this therapy in terms of side effects;\n* Getting an early idea if this therapy can help certain aspects of the autoimmune disease, including inflammation in the skin, muscles, and lungs;"
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Dermatomyositis"
+     ],
+     "keywords": [
+      "CAR T",
+      "CD19",
+      "KYV-101"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "interventionModelDescription": "Patients will be enrolled in a sequential manner with respect to the aggressiveness of the conditioning regimen used prior to receiving the CAR T infusion therapy. The first 3 patients will undergo standard conditioning--daily cyclophosphamide (IV, 300 mg/m2) and fludarabine (30 mg/m2) x 3 days. If this regimen is found to allow sufficient engraftment of the CAR T cells, participants will be enrolled in sequential groups (of 3-5) representing milder doses or alternative medications that overall represent gentler cytoreduction, which advancement to each sequential group contingent upon satisfactory number and function of infused CAR T cells.",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 21,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Active Intervention with CAR T",
+       "type": "EXPERIMENTAL",
+       "description": "All participants in the trial will receive an infusion of autologous, genetically modified CAR T cells specific for the CD19 antigen",
+       "interventionNames": [
+        "Biological: KYV-101"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101",
+       "description": "The investigational product, KYV-101, is an autologous CD19-targeted CAR T-cell immunotherapy.",
+       "armGroupLabels": [
+        "Active Intervention with CAR T"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Number of participants experiencing adverse events",
+       "description": "This outcome is to characterize the safety and tolerability of administering KYV-101 CAR T cells that meet the established criteria to patients with DM. Participants experiencing adverse events including laboratory abnormalities will be reported.",
+       "timeFrame": "24 weeks"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Diagnosis of probable or definite (\\>55%) IIM and subgroup classification as dermatomyositis according to the 2017 EULAR/ACR classification criteria for idiopathic inflammatory myopathies.\n2. Age \\> 25 years and \\< 72 years at time of signing informed consent Refractory disease: subject with previous failure (or intolerance) to glucocorticoids and at least two non-glucocorticoid immunosuppressive therapies (including mycophenolate mofetil or mycophenolic acid, cyclophosphamide, azathioprine, methotrexate, calcineurin inhibitors, tofacitinib or other JAK inhibitors, rituximab, or IVIG) administered for at least 12 weeks within 24 months prior to screening.\n\n.Moderate-to-severe dermatomyositis as per EITHER: muscle weakness, defined as Manual Muscle Testing (MMT-8) score \\<142/150; or cutaneous disease as per Cutaneous Dermatomyositis Assessment and Severity Index-activity subscore (CDASI-a)\\>=19.\n\nPLUS at least 2 other abnormal IMACS Core Set Measures (CSMs) from the following:\n\n* Patient global VAS\u22652 cm.\n* Physician's global VAS \u22652 cm.\n* Global extramuscular activity score \u22652 cm.\n* Elevation of at least one of the muscle enzymes (CK, AST, ALT, aldolase, LDH) \\>1.5 times upper limit of normal.\n* HAQ-DI\u22650.25.\n\n  2.For patients enrolling on the MMT-8 criterion, muscle disease must be active, as deemed by one of the following:\n* Creatine kinase, aldolase, LDH, AST, or ALT (if deemed due to muscle inflammation by investigator) \u22652\u00d7ULN.\n* MRI evidence of active myositis within last 3 months.\n* EMG evidence of active myositis within last 3 months.\n\nOther inclusion criteria: Subject must sign a written ICF prior to any screening procedures.\n\n1. Subject must be \u226525 and \u226672 years of age.\n2. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n3. Adequate organ function as per table below. Haematology Haemoglobin: \u226510.0 g/dl (without prior red blood cell transfusion within 7 days before the laboratory test)a Platelets: \u2265100,000/ \u03bcL (without transfusion support within 7 days before the laboratory test).\n\n   Absolute Lymphocyte Count (ALC):\u2265700/\u03bcL Absolute Neutrophil Count (ANC) 1,500/\u03bcL (prior growth factor support is permitted but must be without support in the 7 days prior to the laboratory test) Hepatic AST and ALT: \u22642.5\u00d7upper limit of normal (ULN) unless deemed by the investigator to be secondary to DM.\n\n   Total bilirubin \u22641.5\u00d7ULN; except in subjects with congenital bilirubinaemia, such as Gilbert syndrome (in which case direct bilirubin \u22641.5\u00d7ULN is required) Renal Creatinine clearance Calculated creatinine clearance \u226545 mL/min/1.73 m2 (measured by Cockcroft-Gault equation) Pulmonary Grade\u22641 dyspnoea Oxygen saturation measured by pulse oximetry \u226592% on room air a .For subjects who meet the inclusion criteria at screening, transfusion of red blood cells is permitted after screening as needed to maintain a haemoglobin level \u22658.0 g/dL.\n4. Must be up to date on all recommended vaccinations, including against COVID-19/ SARS CoV-2, per Centers for Disease Control and Prevention or institutional guidelines for immune-compromised individuals.\n5. Women of childbearing potential must have a negative pregnancy test at screening using a highly sensitive serum pregnancy test (\u03b2-human chorionic gonadotropin \\[\u03b2-hCG\\]). Women of childbearing potential are defined as a sexually mature woman who has not undergone a hysterectomy or tubal ligation or who has not been naturally postmenopausal for at least 24 consecutive months.\n6. Female subjects of childbearing potential who have a fertile male sexual partner must agree to use a highly effective method of contraception (failure rate of \\<1% per year when used consistently and correctly) from the time of signing the ICF until 1 year after the KYV-101 infusion. Examples of highly effective method of contraception include:\n\n   * Established use of hormonal methods of contraception associated with inhibition of ovulation (eg, oral, inserted, injected, implanted, transdermal), provided the subject or male subject's female partner plans to remain on the same treatment throughout the entire study and has been using that hormonal contraceptive for an adequate period of time to ensure effectiveness.\n   * Correctly placed copper containing- intrauterine device or intrauterine hormone-replacing system.\n   * Male sterilization with absence of sperm in the post-vasectomy ejaculate.\n   * Female sterilization (bilateral tubal ligation/bilateral salpingectomy or bilateral tubal occlusive procedure (provided that occlusion has been confirmed).\n   * Sexual abstinence, defined as completely and persistently refraining from all heterosexual intercourse (including during the entire period of risk associated with the study treatments) may obviate the need for contraception ONLY if this is the preferred and usual lifestyle of the subject.\n7. Male subjects, if not surgically sterilized, must agree to use highly effective method of contraception and not donate sperm from the time of signing the ICF until 1 year after the KYV-101 infusion.\n8. For females: a negative pregnancy test at screening and prior to lymphodepletion chemotherapy.\n9. Women and men must agree not to donate eggs (ova, oocytes) or sperm, respectively, until at least 1 year after receiving a KYV-101 infusion.\n\nEXCLUSION CRITERIA:\n\nDM-related exclusion criteria\n\n1. Evidence of any of the following:\n\n   * Severe muscle damage as per one of the following criteria:\n\n     1. Myositis Global Damage Index (MDI) \u22655.\n     2. Severe proximal muscle atrophy of upper or lower extremity on MRI.\n     3. Severe proximal muscle atrophy of upper or lower extremity on clinical examination.\n     4. Wheelchair-bound at home.\n     5. MMT-8 of \u226480.\n   * MDA5-positive rapidly progressing interstitial lung disease (subjects with stable ILD not requiring supplemental oxygen are eligible).\n   * Findings of muscular inflammation or myopathy other than the indication, such as polymyositis (PM), immune mediated necrotizing myopathy (IMNM), inclusion body myositis (IBM), cancer-associated myositis (myositis diagnosed within 2 years of cancer), drug-induced myopathy, amyloid myopathy, muscular dystrophy, metabolic myopathies, or myositis in the context of significant overlap with another systemic autoimmune rheumatologic disease (overlap myositis), except with Sjogren's syndrome.\n   * Generalized, severe musculoskeletal or neuro-muscular conditions other than DM that prevent a sufficient assessment of the patient by the investigator.\n2. Subject with any of the following:\n\n   * Patients with ILD associated with any of the following oRequiring O2 therapy and/or FVC \u226445% of predicted or DLCO \u226440% of predicted at screening oEvidence of PH as defined as estimated RVSP or \u226545 mmHg or right atrial or ventricular enlargement or dilatation, unless subsequent RHC shows no PH.\n\noPAH on right heart catheterization requiring PAH specific treatment.\n\n\u2022Current gangrene of a digit\n\nOther exclusion criteria:\n\n1. Prior treatment with cellular immunotherapy (eg, CAR T) or gene therapy product directed at any target.\n2. History of allogeneic or autologous stem cell transplant.\n3. Systemic autoimmune disease, other than DM, requiring systemic immunosuppressive therapies\n4. Plan to receive live, attenuated vaccine after signing ICF (inactive vaccines, like the flu vaccine, are allowed). Unable to washout or interrupt autoimmune disease therapy prior to apheresis as specified in Table .\n5. Positive hepatitis B surface antigen (HBsAg) and hepatitis C serology confirmed by polymerase chain reaction (PCR) (except hepatitis C cured with pharmacotherapy); subjects who are HBsAg negative and hepatitis B core antibody (HBc) positive with no detectable DNA will be allowed into the study but will require regular monitoring of hepatitis B virus (HBV) DNA.\n6. Positive serology for human immunodeficiency virus (HIV).\n7. Positive screening test for SARS-Cov-2.\n8. Primary immunodeficiency.\n9. History of splenectomy.\n10. History of stroke, seizure, dementia, Parkinson's disease, coordination movement disorder, cerebellar diseases, psychosis, paresis, aphasia, and any other neurologic disorder investigator considers would increase the risk for the subject.\n11. Impaired cardiac function or clinically significant cardiac disease including:\n\n    1. Unstable angina or myocardial infarction or coronary artery bypass graft (CABG) within 6 months prior to apheresis.\n    2. New York Heart Association (NYHA) stage III or IV congestive heart failure.\n    3. History of clinically significant cardiac arrhythmia (eg, ventricular tachycardia), complete left bundle branch block, high-grade atrioventricular (AV) block.\n    4. History of severe nonischaemic cardiomyopathy.\n    5. Left ventricular ejection fraction (LVEF) \\<45% as assessed by echocardiogram (ECHO)\n12. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening).\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening.\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening.\n13. Serious and/or uncontrolled medical condition that, in the investigator's judgment, would cause unacceptable safety risk, interfere with study procedures or results, or compromise compliance with the protocol, such as:\n\n    1. Active, uncontrolled, viral, bacterial or systemic fungal infection (including human T cell lymphotropic virus \\[HTLV\\], human polyomavirus 2 \\[JC virus\\], or syphilis); or recent history of repeated infections.\n    2. Requirement of supplemental oxygen to maintain oxygen saturation.\n    3. Clinical evidence of dementia or altered mental status.\n    4. A thromboembolic event within 6 months prior to apheresis.\n14. Ongoing toxicity from previous therapy that has not resolved to baseline levels or to Grade 1 or less, except for alopecia, fatigue, nausea, and constipation.\n15. Major surgery within 4 weeks prior to apheresis or planned within 4 weeks after KYV-101 administration. For surgery planned after 4 weeks post KYV-101 administration, discuss with the sponsor.\n16. Contraindications or life-threatening allergies, hypersensitivity, or intolerance to KYV-101 or its excipients, including dimethyl sulfoxide; or to CYC (or to fludarabine if relevant), or to tocilizumab.\n17. Pregnant or breastfeeding; or plans to become pregnant or breastfeed, or father a child within 1 year after receiving the KYV-101 infusion.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "25 Years",
+     "maximumAge": "72 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06451159",
+     "orgStudyIdInfo": {
+      "id": "23-40657"
+     },
+     "organization": {
+      "fullName": "University of California, San Francisco",
+      "class": "OTHER"
+     },
+     "briefTitle": "A Study of KYV-101, a CD19 CAR T Cell Therapy, in Participants With Treatment Refractory Progressive Multiple Sclerosis"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-06",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-06-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-02-01",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2027-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-06-03",
+     "studyFirstSubmitQcDate": "2024-06-07",
+     "studyFirstPostDateStruct": {
+      "date": "2024-06-11",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-06",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-10",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "(an individual investigator)",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Kyverna Therapeutics",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this study is to test a drug called KYV-101 in people who have progressive multiple sclerosis (MS) and who have not responded to standard therapies to slow disease progression. The main questions it aims to answer are:\n\n* What is the highest therapy dose that can be given without causing harm?\n* Can this therapy enter the central nervous system?\n\nParticipants will be asked to:\n\n* Attend 14 visits plus an 8-day inpatient hospital stay over the course of 58 weeks.\n* Complete apheresis and chemotherapy treatments in preparation for KVY-101 therapy.\n* Undergo medical and research testing such as physical and neurological exams, MRI, lumbar puncture, blood draws, questionnaires, and vision assessments.",
+     "detailedDescription": "This study will treat up to 10 participants. The primary objective is to characterize central nervous system (CNS) penetration of KYV-101 and its effectiveness of target engagement via elimination of oligoclonal bands (OCB) and/or normalization of immunoglobulin G (IgG) IgG index and to characterize a preliminary safety profile of KYV-101 in treatment-refractory MS.\n\nPharmacodynamics (PD)/Pharmacokinetics (PK) Objectives\n\n* To characterize the PK and PD of KYV 101 in blood.\n* To evaluate changes in PD and disease-related biomarkers.\n* To assess the immunophenotype of Chimeric Antigen Receptor (CAR) T cells.\n\nPharmacodynamics/Pharmacokinetics Endpoints\n\n* CAR-positive T cell counts, CAR transgene level, B-cell counts over time, systemic cytokine concentrations.\n* Immunophenotype B and T cells through flow cytometry (including non-CAR T cell and B-cell subsets, if detectable), serum proteins and gene expression analysis.\n* CAR T cell phenotypic composition as defined by markers of activation, proliferation, differentiation, and exhaustion (prior to and post infusion).\n\nAbbreviations: CAR=chimeric antigen receptor; PD=pharmacodynamics; PK=pharmacokinetics\n\nSafety/Adverse Event Objectives\n\n* To evaluate for disease re-activation.\n* To evaluate the immunogenicity (humoral response) of KYV-101.\n* To evaluate the immunogenicity (cellular response) of KYV-101.\n* To determine whether RCL is present in participants who receive KYV-101.\n* To evaluate changes in long-term humoral response after KYV-101.\n* To assess mood patient-reported outcomes (PROs) after infusion of KYV-101.\n\nSafety/Adverse Event Endpoints\n\n* Disease reactivation as defined by the presence of new T2 hyperintense or gadolinium (GAD) enhancing lesions on MRI brain at 8 weeks post-infusion of KYV-101.\n* Incidence of detectable anti-KYV-101 antibodies in peripheral blood.\n* Incidence of detectable T cells specific to KYV-101 drug product in peripheral blood.\n* Detectable replication competent lentivirus (RCL) as measured by surrogate assay (VSV-G qPCR).\n* Persistence of IgG antibody titers to common vaccine-related antigens (varicella, measles, mumps, rubella, tetanus).\n* Change from baseline in depression/anxiety including Columbia Suicide Severity Rating Scale (C-SSRS).\n\nAbbreviations: RCL=replication competent lentivirus; VSV-G qPCR=vesicular stomatitis virus G glycoprotein quantitative polymerase chain reaction; PRO=patient reported outcomes; C-SSRS=Columbia Suicide severity rating scale\n\nThe safety and tolerability of KYV-101 will be evaluated by reported adverse events (AEs), physical examination findings, vital sign measurements, neurological assessment, and laboratory analyses."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Progressive Multiple Sclerosis"
+     ],
+     "keywords": [
+      "multiple sclerosis",
+      "CAR-T",
+      "University of California, San Francisco (UCSF)",
+      "progressive multiple sclerosis",
+      "treatment refractory progressive multiple sclerosis"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 10,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Dosing Cohort #1: KYV-101 CAR+ T -- 0.33 \u00d710^8 cells",
+       "type": "EXPERIMENTAL",
+       "description": "Five participants will be enrolled at the lower dose (0.33 \u00d710\\^8 cells). Once safety and tolerability are adequately assessed, treatment will proceed to the higher dose level.",
+       "interventionNames": [
+        "Biological: KYV-101 (Biological) - 0.33 \u00d710^8 cells",
+        "Drug: Chemotherapy: cyclophosphamide (CYC)",
+        "Drug: Chemotherapy: fludarabine (FLU)"
+       ]
+      },
+      {
+       "label": "Dosing Cohort #2: KYV-101 CAR+ T -- 1\u00d710^8 cells",
+       "type": "EXPERIMENTAL",
+       "description": "An additional five participants are planned for enrollment at the higher dose level (1\u00d710\\^8 cells).",
+       "interventionNames": [
+        "Biological: KYV-101 (Biological) - 1 \u00d710^8 cells",
+        "Drug: Chemotherapy: cyclophosphamide (CYC)",
+        "Drug: Chemotherapy: fludarabine (FLU)"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101 (Biological) - 0.33 \u00d710^8 cells",
+       "description": "KYV-101 is a type of treatment called CAR T-cell therapy. It uses cells from your own immune system, called T-cells, to attack cells that cause inflammation. T-cells are a type of white blood cell.",
+       "armGroupLabels": [
+        "Dosing Cohort #1: KYV-101 CAR+ T -- 0.33 \u00d710^8 cells"
+       ],
+       "otherNames": [
+        "CAR T-cell therapy"
+       ]
+      },
+      {
+       "type": "BIOLOGICAL",
+       "name": "KYV-101 (Biological) - 1 \u00d710^8 cells",
+       "description": "KYV-101 is a type of treatment called CAR T-cell therapy. It uses cells from your own immune system, called T-cells, to attack cells that cause inflammation. T-cells are a type of white blood cell.",
+       "armGroupLabels": [
+        "Dosing Cohort #2: KYV-101 CAR+ T -- 1\u00d710^8 cells"
+       ],
+       "otherNames": [
+        "CAR T-cell therapy"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Chemotherapy: cyclophosphamide (CYC)",
+       "description": "Participants will receive one 3-day cycle of lymphodepletion with CYC 300 mg/m2 prior to administration of KYV-101.",
+       "armGroupLabels": [
+        "Dosing Cohort #1: KYV-101 CAR+ T -- 0.33 \u00d710^8 cells",
+        "Dosing Cohort #2: KYV-101 CAR+ T -- 1\u00d710^8 cells"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Chemotherapy: fludarabine (FLU)",
+       "description": "Participants will receive one 3-day cycle of lymphodepletion with FLU 30 mg/m2 prior to administration of KYV-101.",
+       "armGroupLabels": [
+        "Dosing Cohort #1: KYV-101 CAR+ T -- 0.33 \u00d710^8 cells",
+        "Dosing Cohort #2: KYV-101 CAR+ T -- 1\u00d710^8 cells"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "The presence of CAR-T cells in CSF following their peak expansion in peripheral blood.",
+       "description": "To surmise CNS penetration of CAR-T cells.",
+       "timeFrame": "Screening to Week 48"
+      },
+      {
+       "measure": "The incidence and severity of adverse events and dose-limiting toxicities.",
+       "description": "* Disease reactivation as defined by the presence of new T2 hyperintense or GAD enhancing lesions on MRI brain at 8 weeks post-infusion of KYV-101.\n* Incidence of detectable anti-KYV-101 antibodies in peripheral blood.\n* Incidence of detectable T cells specific to KYV-101 drug product in peripheral blood.\n* Detectable replication competent lentivirus as measured by surrogate assay (VSV-G qPCR).\n* Persistence of IgG antibody titers to common vaccine related antigens (varicella, measles, mumps, rubella, tetanus).\n* Change from baseline in depression/anxiety including C-SSRS.",
+       "timeFrame": "Screening to Week 48"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "The proportion of participants in whom reduction of CSF OCB and/or normalization of CSF IgG Index are detected.",
+       "description": "To characterize the evidence of target engagement within the CNS of KYV-101.",
+       "timeFrame": "Screening to Week 48"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participant must sign a written informed consent form (ICF) prior to any screening procedures.\n2. Participant must be 25-70 years of age (inclusive).\n3. Clinical diagnosis of MS with evidence of primary or secondary progressive MS based on 2017 International Panel Criteria (Thompson 2018).\n4. Historical documented presence of CSF restricted OCBs or elevated IgG Index (reconfirmed on screening).\n5. Expanded disability status score (EDSS) score 3.0-7.0\n6. Documented evidence of clinical disability progression within the 2 years prior to inclusion, i.e. a) progression of EDSS during the past two years of at least 1 point sustained for at least 6 months if inclusion EDSS is from 3.5 to 5.5 or at least 0.5 point increase sustained for at least 6 months if inclusion EDSS is from 6 to 6.5 or b) increase of Timed Walk 25 (TW25) by at least 20% in the last two years sustained for at least 6 months or c) other well-documented objective worsening despite at least 1 year of prior treatment for progressive forms of MS (including siponimod, and/or anti- B-lymphocyte antigen (CD20) MAb).\n7. Adequate organ function as per below:\n\n   Hematology- Hemoglobin \\> 8 g/dl (without prior red blood cell transfusion within 7 days before the laboratory test) Platelets \\> 50,000/\u00b5L (without transfusion support within 7 days before the laboratory test) Absolute Neutrophil Count (ANC) \\>1,000/\u00b5L (prior growth factor support is permitted but must be without support in the 7 days prior to the laboratory test) Absolute Lymphocyte Count (ALC) \\> 500/\u00b5L IgG \\> 600 mg/dL Hepatic- Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \u2264 1.5 \u00d7upper limit of normal (ULN) Total bilirubin \u2264 1.5 mg/dl, except with Gilbert's syndrome Renal- estimated Glomerular Filtration Rate (eGFR) \\> 45 mL/min/1.73 m2 (measured by Chronic Kidney Disease (CKD) - Epidemiology Collaboration (EPI) 2021 equation)\n8. Positive varicella zoster virus titer. Participants who test seronegative for varicella zoster virus IgG antibodies will be recommended to obtain vaccination prior to Investigational Product (IP) infusion.\n9. Participants are recommended to be up to date on other recommended vaccinations, including against Coronavirus Disease (COVID-19)/ Severe Acute Respiratory Syndrome (SARS) Coronavirus 2 (CoV-2), per Centers for Disease Control and Prevention or institutional guidelines for immune-compromised individuals.\n10. Women of childbearing potential must have a negative pregnancy test at screening, prior to apheresis, and prior to lymphodepletion chemotherapy using a highly sensitive serum pregnancy test (\u03b2- human Chorionic Gonadotropin (hCG)). A woman of childbearing potential is defined as a sexually mature woman who has not undergone a hysterectomy or tubal ligation or who has not been naturally postmenopausal for at least 24 consecutive months.\n11. Female participants of childbearing potential who have a fertile male sexual partner must agree to use a highly effective method of contraception (failure rate of \\< 1% per year when used consistently and correctly) from the time of signing the ICF until 24 months after the KYV-101 infusion. Examples of highly effective method of contraception include:\n\n    * Established use of hormonal methods of contraception associated with inhibition of ovulation (e.g. oral, inserted, injected, implanted, transdermal), provided the participant or male participant's female partner plans to remain on the same treatment throughout the entire study and has been using that hormonal contraceptive for adequate time to ensure effectiveness.\n    * Correctly placed copper containing- intrauterine device or intrauterine hormone-replacing system.\n    * Female sterilization (bilateral tubal ligation/bilateral salpingectomy or bilateral tubal occlusive procedure (with confirmed occlusion).\n    * Sexual abstinence, defined as completely and persistently refraining from all heterosexual intercourse (including during the entire period of risk associated with the study treatments) may obviate the need for contraception only if this is the preferred and usual lifestyle of the participant.\n12. Male participants, if not surgically sterilized, must agree to use a highly effective method of contraception until 12 months post IP infusion.\n13. Women and men must agree not to donate eggs (ova, oocytes) or sperm, respectively, until at least 12 months after receiving a KYV-101 infusion.\n14. Ability to obtain adequate vascular access for leukapheresis procedure (either peripheral line or surgically placed line).\n\nExclusion Criteria:\n\n1. MS clinical stability on Disease Modifying Therapy (DMT) therapy.\n2. Clinical relapse in the two years prior to study entry.\n3. Disease other than MS to explain the first demyelinating event; including Aquaporin-4 (AQP4) IgG or Myelin oligodendrocyte glycoprotein (MOG)-IgG seropositivity.\n4. Unwilling or unsafe to proceed with cerebral spinal fluid (CSF) exams based on coagulopathy or anatomy or other considerations in the judgment of the study investigator.\n5. Unwilling or unsafe to proceed with MRI.\n6. History of allogeneic or autologous stem cell transplant or solid organ transplant.\n7. Prior treatment CAR-T or gene therapy product directed at any target.\n8. Prior treatment with mitoxantrone, cladribine or alemtuzumab.\n9. Need for ongoing anticoagulation.\n10. Presence of hypogammaglobulinemia defined as IgG \\< 600 mg/dL.\n11. Plan to receive live, attenuated vaccine after signing ICF (inactive vaccines, like the influenza vaccine, are allowed).\n12. Unable to interrupt autoimmune disease therapy prior to apheresis\n13. Serologic status reflecting active hepatitis B or C infection. Patients who are positive for hepatitis B core antibody, hepatitis B surface antigen (HBsAg), or hepatitis C antibody must have a negative polymerase chain reaction (PCR) prior to enrollment. (PCR positive patients will be excluded.) Patients who are positive for hepatitis B core antibody will be required to remain on appropriate prophylactic antiviral therapy (e.g. with entecavir) for the duration of the study.\n14. Positive serology for human immunodeficiency virus (HIV).\n15. History of progressive multifocal leukoencephalopathy.\n16. Untreated active or untreated latent tuberculosis or documented completed treatment without a negative chest X-ray (CXR) that shows no evidence of active Tuberculosis (TB).\n17. Primary immunodeficiency as defined by a known genetic disorder.\n18. History of splenectomy.\n19. Impaired cardiac function or clinically significant cardiac disease including:\n\n    1. Unstable angina or myocardial infarction or coronary artery bypass graft (CABG) within 6 months prior to apheresis.\n    2. New York Heart Association (NYHA) stage III or IV congestive heart failure.\n    3. History of clinically significant cardiac arrhythmia (eg, ventricular tachycardia), complete left bundle branch block, high-grade atrioventricular (AV) block, or QT prolongation.\n    4. Inadequate cardiac function defined as left ventricular ejection fraction (LVEF) \\< 40% as assessed by echocardiogram within 3 months of screening. Repeat testing may occur at Investigator's discretion.\n20. Previous or concurrent malignancy with the following exceptions:\n\n    1. Adequately treated basal cell or squamous cell carcinoma (adequate wound healing is required prior to screening).\n    2. In situ carcinoma of the cervix or breast, treated curatively and without evidence of recurrence for at least 3 years prior to screening.\n    3. A primary malignancy which has been completely resected, or treated, and is in complete remission for at least 5 years prior to screening.\n21. Serious and/or uncontrolled medical condition that, in the investigator's judgment, would cause unacceptable safety risk, interfere with study procedures or results, or compromise compliance with the protocol, such as:\n\n    1. Active, uncontrolled, viral, bacterial, or systemic fungal infection.\n    2. Chronic viral, bacterial, or systemic fungal infection that may be reactivated during treatment.\n    3. Requirement of supplemental oxygen to maintain oxygen saturation.\n    4. Clinical evidence of dementia.\n    5. A thromboembolic event within 6 months prior to apheresis.\n    6. On anti-coagulation agents that would be unsafe to transiently hold for medical procedures.\n    7. Uncontrolled Diabetes Mellitus (DM) or Hypertension (HTN).\n22. Major surgery within 4 weeks prior to apheresis or planned within 4 weeks after KYV-101 administration. For surgery planned after 4 weeks post KYV-101 administration, discuss with the investigator.\n23. History of any other neurologic disorder or medical condition the investigator considers would increase the risk for the participant, including seizure disorders.\n24. Contraindications or life-threatening allergies, hypersensitivity, or intolerance to KYV-101 or its excipients, including dimethyl sulfoxide; cyclophosphamide (CYC) or fludarabine (FLU); or tocilizumab.\n25. Pregnant or breastfeeding; or plans to become pregnant or breastfeed within 24 months after receiving the KYV-101 infusion.\n26. Unwilling to participate in long-term follow up for safety monitoring after CAR-T therapy.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "25 Years",
+     "maximumAge": "70 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06588491",
+     "orgStudyIdInfo": {
+      "id": "KYSA-8"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-008",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-8: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects With Treatment Refractory Stiff Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-07",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-09-25",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2024-09-06",
+     "studyFirstSubmitQcDate": "2024-09-06",
+     "studyFirstPostDateStruct": {
+      "date": "2024-09-19",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-07-22",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-07-24",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy for Subjects with Treatment Refractory Stiff Person Syndrome",
+     "detailedDescription": "Stiff person syndrome (SPS) is a rare progressive immune-mediated disorder of the central nervous system (CNS) that is characterized by progressive rigidity and painful spasms of predominantly axial and proximal limb muscles. The condition gradually worsens over time and left untreated, it can lead to permanent disability and in some cases, mortality.\n\nB cells contribute to systemic autoimmunity and development of disease in several ways, most notably via cytokine production, antigen presentation and complement activation (via autoantibody production). In SPS, B cell involvement is supported by the presence of antibodies against glutamic acid decarboxylase (GAD), which is widely expressed within the CNS, catalyzing the conversion of the excitatory neurotransmitter l-glutamate to the inhibitory GABA.\n\nCAR-T therapy such as KYV-101 may be an effective treatment for SPS, by targeting these autoreactive B cells. Using chimeric antigen receptor (CAR) T-cell technology, engineered T cells with receptors are designed to recognize and eliminate B cells, including those that produce GAD autoantibodies. This approach aims to intervene at the root of the autoimmune response, offering a precise and potentially transformative treatment for SPS. CAR-T cell therapy holds promise as a targeted and effective intervention, addressing the autoimmune component directly and potentially halting disease progression."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome",
+      "SPS"
+     ],
+     "keywords": [
+      "SPS",
+      "Stiff-Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 27,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in the Timed 25-Foot Walk (T25-FW) from baseline",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate the safety of KYV-101",
+       "description": "Incidence of adverse events and laboratory abnormalities",
+       "timeFrame": "Up to 12 months"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Modified Rankin Scale from baseline Modified Rankin Scale: Scoring is from 0 (no symptoms) to 6 (death). A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in the scores of the distribution-of-stiffness index from baseline. Distribution of Stiffness Index: Scoring is from 0 to 6. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Hauser Ambulation Index. Hauser Ambulation Index: Scoring is from 0 to 9. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Heightened sensitivity scale. Heightened Sensitivity Scale: Scoring is from 0 to 7. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      }
+     ],
+     "otherOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "6-minute walk test",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in anti-GAD-65 antibody levels",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in anti-glycine receptor antibodies",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "36-Short form survey (SF-36). The SF-36 has eight scaled scores. Scores range from 0 - 100 with lower scores equating to more disability and higher scores equating to less disability.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK)",
+       "description": "Levels of KYV-101 CAR-positive T cells in the blood",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate the immunogenicity (humoral response) of KYV-101",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD)",
+       "description": "Levels of systemic cytokine concentrations in serum",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD)",
+       "description": "Levels of B cells in the blood",
+       "timeFrame": "Up to 12 months"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Subject must have been diagnosed SPS per the following criteria:\n\n  * Rigidity of limb and axial (trunk) muscles prominent in the abdominal and thoracolumbar paraspinal areas and making bending difficult\n  * Clinical or electrophysiological evidence of continuous contraction of agonist and antagonist muscles\n  * Episodic spasms precipitated by unexpected noises, tactile stimuli, or emotional upset\n  * Absence of any other neurologic disease that could explain the stiffness and rigidity\n  * High titer serum anti-GAD65 antibodies shown at screening -OR- seropositive for anti-glycine antibodies. If anti-GAD65 antibodies are lower than the high titer threshold peripherally but positive in the cerebrospinal fluid (CSF), the subject can be included. A prior documented high titer anti-GAD65 antibody level may be acceptable subject to sponsor review.\n* Active symptoms with inadequate response to at least one immunomodulatory therapy.\n* Stiffness index \u22652.\n* At least 20 of the 25 enrolled subjects should be ambulatory.\n\nKey Exclusion Criteria:\n\n* Bedridden subjects for more than 3 months.\n* History of CNS or spinal cord tumor, metabolic or infectious cause of myelopathy, genetically inherited progressive CNS disorder, sarcoidosis, non-SPS progressive neurologic condition or progressive multifocal leukoencephalopathy (PML).\n* History of stroke, seizure, dementia, Parkinson's disease, cerebellar diseases, psychosis, aphasia, and any other neurologic disorder that is of a nature and severity that the investigator considers would increase the risk for the subject.\n* Cardiac ejection fraction \u2264 40%.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}

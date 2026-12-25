@@ -1,0 +1,350 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,"Share price, close",5.17,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+2,"Share price, day after",5.29,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+3,First close after IPO,30.0,USD,2024-02-08,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+4,Year-end price,3.74,USD,2024-12-31,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+5,Year-end price,9.4,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+6,Lowest price since IPO,1.78,USD,2025-04,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+7,52-week high,11.62,USD,2026-04-20,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+8,52-week low,3.88,USD,2026-12-14,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,secondary
+9,Share price move on the day,32.7,%,2025-10-08,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; MG data
+10,Share price move on the day,23.2,%,2025-12-15,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; SPS trial result
+11,Share price move on the day,-32.5,%,2025-12-17,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; share offering
+12,Share price move on the day,13.3,%,2026-04-20,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; full SPS and MG data
+13,Share price move on the day,-13.7,%,2026-04-21,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes
+14,Share price move on the day,5.4,%,2026-04-22,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes
+15,Share price move on the day,-12.5,%,2026-04-23,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes
+16,Share price move on the day,-11.6,%,2026-05-15,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; finance chief change
+17,Share price move on the day,-10.0,%,2026-05-18,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; finance chief change
+18,Share price move on the day,-13.5,%,2026-07-10,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; two days after loan change
+19,Share price move on the day,-10.7,%,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; no reason found
+20,Share price move on the day,-13.5,%,2026-12-14,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; Cabaletta death
+21,Share price move on the day,16.7,%,2026-12-15,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; FDA acceptance
+22,Share price move on the day,26.6,%,2026-12-17,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes; press ties it to FDA acceptance
+23,Share price move on the day,-7.4,%,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,my sum from closes
+24,Market value quoted by data site,334.44,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+25,Enterprise value quoted by data site,196.32,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+26,"Market value, common shares only",326.9,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,63.222m x 5.17
+27,"Market value, every share counted",388.9,USD m,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/kytx/history?range=5Y&period=Daily,"75.231m x 5.17, strikes ignored"
+28,Enterprise value on September cash,181.3,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,326.9 + 25.0 loan - 170.6 cash; leases left out
+29,Enterprise value on guessed year-end cash,217,USD m,2026-12-31,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,cash of about 135
+30,Short interest,10.27,m shares,2026-12,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+31,"Short interest, month before",9.8,m shares,2026-11,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+32,"Short interest, share of free float",26.97,%,2026-12,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+33,Days to cover shorts,11.43,days,2026-12,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+34,Free float,38.09,m shares,2026-12,reported,https://stockanalysis.com/stocks/kytx/statistics/,secondary
+35,Common shares,63221970,shares,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,
+36,Common shares,62537376,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+37,Common shares,60389893,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+38,Options outstanding,9939059,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+39,"Options, average strike",6.08,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+40,Options that can be used now,3686252,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+41,"Options that can be used now, average strike",5.01,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+42,Options granted,3250218,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+43,"Options granted, average strike",8.46,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+44,Options used,722624,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+45,"Options used, average strike",3.53,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+46,Options forfeited,1699442,shares,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+47,Stock units,1919385,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+48,Performance stock units,150486,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+49,Warrants and pre-funded warrants,0,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R20.htm,none listed
+50,All shares counted,75230900,shares,2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,common + options + units
+51,Yearly growth of share plan,5,% of shares,each 1 January,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+52,Shares added to plan,3019494,shares,2026-01-01,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+53,Plan shares left to grant,4241250,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R19.htm,
+54,Unrecognised share pay,29.6,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+55,Option grant to CEO: shares,2579259,shares,2024-09-16,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+56,Option grant to CEO: strike,6.89,USD,2024-09-16,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+57,Option grant to CEO: shares,332500,shares,2025-04-11,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+58,Option grant to CEO: strike,2.06,USD,2025-04-11,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+59,Option grant to CEO: shares,350000,shares,2026-03-13,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+60,Option grant to CEO: strike,8.95,USD,2026-03-13,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+61,Option grant to medical chief: shares,425000,shares,2025-01-22,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+62,Option grant to medical chief: strike,3.29,USD,2025-01-22,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+63,Option grant to medical chief: shares,105000,shares,2026-03-13,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+64,Option grant to medical chief: strike,8.95,USD,2026-03-13,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+65,Option grant to former finance chief: shares,450000,shares,2025-06-30,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+66,Option grant to former finance chief: strike,3.07,USD,2025-06-30,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+67,Option grant to finance chief: shares,325000,shares,2026-05-18,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+68,Option grant to finance chief: strike,8.54,USD,2026-05-18,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+69,Option grant to commercial chief: shares,300000,shares,2026-05-04,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+70,Option grant to commercial chief: strike,9.0,USD,2026-05-04,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+71,Option grant to technology chief: shares,300000,shares,2026-02-09,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+72,Option grant to technology chief: strike,8.08,USD,2026-02-09,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+73,Option grant to executive chair: shares,185000,shares,2026-01-12,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP; raw/fmp_insider_trades.json
+74,Option grant to executive chair: strike,8.23,USD,2026-01-12,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,Form 4 data through FMP
+75,IPO shares sold,14500000,shares,2024-02,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312524028334/d530411d424b4.htm,
+76,IPO price,22.0,USD,2024-02,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312524028334/d530411d424b4.htm,
+77,IPO gross proceeds,319.0,USD m,2024-02,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312524028334/d530411d424b4.htm,before extra shares
+78,"Market-programme sale, net",16.4,USD m,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,"2,477,100 shares"
+79,"Market-programme sale, shares",2477100,shares,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+80,Offering shares,13333333,shares,2025-12-18,reported,https://www.sec.gov/Archives/edgar/data/1994702/000121390025123032/ea0270045-424b5_kyverna.htm,
+81,Offering price,7.5,USD,2025-12-18,reported,https://www.sec.gov/Archives/edgar/data/1994702/000121390025123032/ea0270045-424b5_kyverna.htm,
+82,Last price before offering,10.24,USD,2025-12-16,reported,https://www.sec.gov/Archives/edgar/data/1994702/000121390025123032/ea0270045-424b5_kyverna.htm,
+83,Offering discount to last price,-26.8,%,2025-12-18,inference,https://www.sec.gov/Archives/edgar/data/1994702/000121390025123032/ea0270045-424b5_kyverna.htm,
+84,Extra offering shares,704499,shares,2025-12-24,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+85,"Offering net proceeds, all in",98.7,USD m,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+86,"Market-programme sale, shares",426038,shares,2Q26,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+87,"Market-programme sale, net",3.362,USD m,2Q26,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+88,"Market-programme sale, shares",733132,shares,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+89,"Market-programme sale, net",5.33,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+90,Market programme left,90.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R18.htm,
+91,Cash and cash equivalents,31.818,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+92,Securities,138.754,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+93,Cash and securities,170.572,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+94,Cash and securities,199.4,USD m,2026-06-30,reported,https://stockanalysis.com/news/pr/7176-kyverna-therapeutics-reports-pipeline-progress-and-second-quarter-2026-financial-results/,
+95,Cash and securities,279.253,USD m,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+96,Total liabilities,56.283,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+97,Equity,133.154,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+98,Losses since founding,544.815,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+99,Operating leases,7.461,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+100,Cash used in operations,35.367,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,nine months less six
+101,Cash used in operations,117.27,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+102,Cash used in operations,153.712,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+103,Months of cash at 3Q26 pace,14.5,months,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,170.6 / 11.79; to about December 2027
+104,Months of cash with $15m more loan,15.7,months,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,
+105,"Cash runway stated, year",2028,year,2026-11-12,guidance,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,"""into 2028"", includes loan money not drawn"
+106,"Cash runway stated earlier, year",2028,year,2025-12-18,guidance,https://www.sec.gov/Archives/edgar/data/1994702/000121390025123032/ea0270045-424b5_kyverna.htm,"""through 2028"", so later than now"
+107,Research cost,27.023,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+108,Overhead cost,15.876,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+109,Overhead cost,8.27,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+110,Net loss,41.941,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+111,Loss per share,0.68,USD,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+112,Net loss,161.307,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+113,Share pay,10.297,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+114,Share pay,10.08,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001994702.json,
+115,Miv-cel outside research cost,76.054,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+116,Miv-cel outside research cost,38.942,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R22.htm,
+117,Other programmes research cost,1.23,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R22.htm,
+118,"Other research cost, mostly staff",41.712,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R22.htm,
+119,Revenue from Gilead,7.03,USD m,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+120,Revenue from Gilead,5.66,USD m,FY2021,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+121,Federal tax losses,245.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+122,State tax losses,333.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+123,Federal tax credits expected to lapse,12.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+124,Employees,130,people,2026-03-01,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+125,Loan drawn,25.0,USD m,2025-11-03,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312525261719/kytx-20251102.htm,
+126,"Loan facility, most",150.0,USD m,2025-10-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312525261719/kytx-20251102.htm,
+127,"Loan, next part",15.0,USD m,to 2026-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,
+128,"Loan, second part low",5.0,USD m,to 2027-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,
+129,"Loan, second part high",20.0,USD m,to 2027-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,
+130,"Loan, third part, two lots each",20.0,USD m,to 2028-03-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,"one needs sales, one needs trial data"
+131,"Loan, last part at lender choice",50.0,USD m,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312525261719/kytx-20251102.htm,
+132,Loan margin over base rate,5.0,%,2025-10-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+133,Loan lowest rate,8.75,%,2025-10-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+134,Loan effective rate,10.8,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+135,Loan first repayment,20281101,date yyyymmdd,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+136,Loan end,20301001,date yyyymmdd,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+137,Loan amendment fee,0.1875,USD m,2026-07-08,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,
+138,Fee on undrawn parts,1.0,%,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm,
+139,Loan cash floor starts,20270228,date yyyymmdd,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/kytx-ex10_4.htm,amount blacked out
+140,"Loan sales floor first test, earliest",20270630,date yyyymmdd,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/kytx-ex10_4.htm,amounts blacked out; can move to September or December 2027
+141,NIH upfront fee,3.3,USD m,2021-05,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+142,NIH yearly minimum,0.2,USD m a year,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+143,"NIH stage payments to first approval, own-cell product",5.7,USD m,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+144,"NIH stage payments to first approval, donor-cell product",1.7,USD m,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+145,Royalty to NIH used in my sums,3,% of sales,,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,filing says low single digit
+146,Owed to Kite,3.8,USD m,due 2026-12-31,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/R15.htm,cash or shares at market price
+147,Paid to Kite,2.5,USD m,2025-11,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+148,"Intellia stage payments, most",64.5,USD m,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,KYV-201 only
+149,"NIH design patent end, before extension",2035,year,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+150,Longest patent extension,5,years,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+151,"Own patents end, MG and SPS",2044,year,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,pending
+152,US protection from close copies,12,years from approval,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+153,US orphan protection,7,years from approval,,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+154,"Supply contract first term, ElevateBio",5,years,2026-07,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526316916/kytx-20260723.htm,
+155,KYSA-8 patients enrolled,27,patients,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+156,KYSA-8 patients treated,26,patients,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,no control group
+157,KYSA-8 US sites,3,sites,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+158,KYSA-8 median age,56,years,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+159,KYSA-8 median time since diagnosis,3.2,years,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+160,"KYSA-8 starting walk time, median",11.1,seconds,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+161,"KYSA-8 walk time change, mean, week 16",-7.69,seconds,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,95% range -11.74 to -3.64
+162,"KYSA-8 walk time change, median, week 16",-45.6,%,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+163,"KYSA-8 at least 20% faster, week 16",21,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,81%
+164,"KYSA-8 walking aid dropped, week 16",8,patients of 12,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+165,"KYSA-8 disability score change, week 16",-0.8,points,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+166,KYSA-8 GAD65 antibody level change,-56,%,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+167,KYSA-8 any CRS,24,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,92%
+168,KYSA-8 grade 2 CRS,14,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,54%
+169,KYSA-8 needed tocilizumab,21,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,81%
+170,KYSA-8 needed steroids,21,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,81%
+171,KYSA-8 any ICANS,3,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,all grade 1
+172,KYSA-8 grade 3 or worse drug-related events,11,patients of 26,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,42%
+173,KYSA-8 serious drug-related events,3,events,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,one grade 4 neck swelling with breathing tube
+174,KYSA-8 deaths,0,patients,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+175,KYSA-8 median follow-up in paper,6.5,months,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+176,KYSA-8 B cells back by week 16,54,%,2026-11-09,reported,https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388,
+177,"KYSA-8 walk time change, median, one year",-49,%,2026-07 data cut,reported,https://stockanalysis.com/news/pr/7174-kyverna-therapeutics-reports-positive-one-year-data-demonstrating-durable-clinical-responses-and-favorable-safety-profile-for-miv-cel-in-stiff-person-syndrome-and-generalized-myasthenia-gravis/,
+178,"KYSA-8 at least 20% faster, one year",20,patients of 26,2026-07 data cut,reported,https://stockanalysis.com/news/pr/7174-kyverna-therapeutics-reports-positive-one-year-data-demonstrating-durable-clinical-responses-and-favorable-safety-profile-for-miv-cel-in-stiff-person-syndrome-and-generalized-myasthenia-gravis/,77%; company headline 95% counts only week-16 responders
+179,"KYSA-8 off long-term immune drugs, one year",24,patients of 26,2026-07 data cut,reported,https://stockanalysis.com/news/pr/7174-kyverna-therapeutics-reports-positive-one-year-data-demonstrating-durable-clinical-responses-and-favorable-safety-profile-for-miv-cel-in-stiff-person-syndrome-and-generalized-myasthenia-gravis/,92%
+180,"KYSA-8 disability score change, one year",-1.0,points,2026-07 data cut,reported,https://stockanalysis.com/news/pr/7174-kyverna-therapeutics-reports-positive-one-year-data-demonstrating-durable-clinical-responses-and-favorable-safety-profile-for-miv-cel-in-stiff-person-syndrome-and-generalized-myasthenia-gravis/,
+181,KYSA-8 B cells back by one year,65,%,2026-07 data cut,reported,https://touchneurology.com/insight/miv-cel-shows-sustained-one-year-clinical-improvements-in-stiff-person-syndrome-phase-2-kysa-8-findings/,secondary; about
+182,"KYSA-8 six-minute walk gain, median, one year",119,metres,2026-07 data cut,reported,https://stockanalysis.com/news/pr/7172-kyverna-therapeutics-presents-full-one-year-registrational-data-set-demonstrating-sustained-clinical-benefit-of-miv-cel-in-stiff-person-syndrome-at-ms-toronto/,
+183,"People treated with miv-cel, all uses",100,patients,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,more than; company says no high-grade CRS or ICANS
+184,"FDA decision date, SPS",20270615,date yyyymmdd,,reported,https://stockanalysis.com/news/pr/369386-kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome/,priority review
+185,Filing completed,20261112,date yyyymmdd,,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+186,"Filing accepted, announced",20261215,date yyyymmdd,,reported,https://stockanalysis.com/news/pr/369386-kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome/,
+187,Filing first promised,20260630,date yyyymmdd,2025-12-15,guidance,https://stockanalysis.com/stocks/kytx/transcripts/531151-study-result/,"""first half of 2026""; missed"
+188,KYSA-6 Phase 2 patients,7,patients,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,no control
+189,"KYSA-6 MG-ADL change, 24 weeks",-8.3,points,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+190,"KYSA-6 QMG change, 24 weeks",-11.7,points,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+191,"KYSA-6 MG-ADL change, 52 weeks",-8.2,points,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+192,"KYSA-6 QMG change, 52 weeks",-12.8,points,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+193,KYSA-6 nearly symptom-free,57,%,2026-11-12,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,
+194,"KYSA-6 patients, both phases, planned",66,patients,,reported,https://clinicaltrials.gov/study/NCT06193889,
+195,"KYSA-6 main data, registry",202709,date yyyymm,,reported,https://clinicaltrials.gov/study/NCT06193889,
+196,KYSA-6 Phase 3 size,60,patients,,guidance,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,"about; 1 to 1 against usual care, open-label"
+197,KYSA-6 fully enrolled,202706,date yyyymm,2026-11-12,guidance,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,"""mid-2027"""
+198,"Progressive MS patients treated, Stanford",6,patients,2026-10-23,reported,https://stockanalysis.com/news/pr/7171-kyverna-therapeutics-highlights-promising-updated-clinical-data-with-miv-cel-in-progressive-multiple-sclerosis-at-ms-toronto-2026/,
+199,"Progressive MS patients treated, UCSF",2,patients,2026-09,reported,https://pubmed.ncbi.nlm.nih.gov/42818477/,
+200,Rheumatoid arthritis patients in remission,3,patients of 6,2026-08,reported,https://pubmed.ncbi.nlm.nih.gov/42661098/,
+201,"US SPS patients diagnosed, company count",6000,patients,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526168287/d100817dex991.htm,management claim from billing codes
+202,"US SPS patients not helped by immune drugs, low",2000,patients,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526168287/d100817dex991.htm,management claim
+203,"US SPS patients not helped by immune drugs, high",2500,patients,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526168287/d100817dex991.htm,management claim
+204,"SPS rate, Colorado, loose rules",2.11,per 100000 adults,2012-2022,reported,https://pubmed.ncbi.nlm.nih.gov/39621949/,95% range 1.57 to 2.64
+205,"SPS rate, Colorado, strictest rules",1.36,per 100000 adults,2012-2022,reported,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+206,"SPS new cases, Colorado",0.35,per 100000 a year,2012-2022,reported,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+207,People with SPS billing code,273,people,2012-2022,reported,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+208,"Of those, true SPS",59,people,2012-2022,reported,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+209,"SPS rate, Denmark",3.94,per million,2022,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13412219/,
+210,"SPS ten-year deaths, Denmark",27.5,%,2001-2022,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13412219/,
+211,US adults,269.76,million,2025-07-01,reported,https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html,total less under 18
+212,"US SPS patients, Colorado loose rules",5692,patients,2025,inference,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+213,"US SPS patients, Colorado strictest rules",3669,patients,2025,inference,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+214,"US SPS patients, Danish rate",1347,patients,2025,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13412219/,
+215,"US SPS new cases a year, Colorado rate",944,patients a year,2025,inference,https://pubmed.ncbi.nlm.nih.gov/39621949/,
+216,Launch centres planned,10,centres,2027,guidance,https://stockanalysis.com/stocks/kytx/transcripts/648370-status-update/,
+217,Share of ready patients those centres cover,50,%,2027,guidance,https://stockanalysis.com/stocks/kytx/transcripts/648370-status-update/,roughly half
+218,Doctors who would use it,85,% of 20,2026-02,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526168287/d100817dex991.htm,company survey
+219,Share of patients on Medicare or Medicaid,50,%,2026-09,reported,https://stockanalysis.com/stocks/kytx/transcripts/745855-morgan-stanley-24th-annual-global-healthcare-conference/,management claim
+220,"Cancer CAR-T price cited, low",500000,USD,2026-09,reported,https://stockanalysis.com/stocks/kytx/transcripts/745855-morgan-stanley-24th-annual-global-healthcare-conference/,"management claim; miv-cel to be at a ""significant premium"""
+221,"Cancer CAR-T price cited, high",600000,USD,2026-09,reported,https://stockanalysis.com/stocks/kytx/transcripts/745855-morgan-stanley-24th-annual-global-healthcare-conference/,management claim
+222,"SPS care cost over three years, low",700000,USD,2026-11,reported,https://stockanalysis.com/stocks/kytx/transcripts/796846-jefferies-global-healthcare-conference/,"management claim, no outside source"
+223,"SPS care cost over three years, high",1500000,USD,2026-11,reported,https://stockanalysis.com/stocks/kytx/transcripts/796846-jefferies-global-healthcare-conference/,"management claim, no outside source"
+224,Net price used in my sums,700000,USD,,inference,https://stockanalysis.com/stocks/kytx/transcripts/745855-morgan-stanley-24th-annual-global-healthcare-conference/,
+225,Cost to make and treat used in my sums,150000,USD,,inference,https://stockanalysis.com/stocks/kytx/transcripts/796846-jefferies-global-healthcare-conference/,company gives no figure
+226,Patients a year to break even,285,patients,,inference,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm,"151m cash cost / 529,000 left per patient"
+227,Broker average target,32,USD,2026-12-17,consensus,https://stockanalysis.com/stocks/kytx/forecast/,six brokers
+228,Broker low target,25,USD,2026-12-15,consensus,https://stockanalysis.com/stocks/kytx/forecast/,HC Wainwright
+229,Broker high target,41,USD,2026-12-08,consensus,https://stockanalysis.com/stocks/kytx/forecast/,"Wells Fargo, up from 33"
+230,Consensus sales,17.52,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary; 5 analysts; raw/fmp_estimates.json"
+231,"Consensus sales, low",6.32,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+232,"Consensus sales, high",32.02,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+233,Consensus earnings per share,-2.93,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary"
+234,Consensus sales,114.72,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary; 5 analysts; raw/fmp_estimates.json"
+235,"Consensus sales, low",39.57,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+236,"Consensus sales, high",279.78,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+237,Consensus earnings per share,-2.12,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary"
+238,Consensus sales,394.03,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary; 2 analysts; raw/fmp_estimates.json"
+239,"Consensus sales, low",128.76,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+240,"Consensus sales, high",922.15,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+241,Consensus earnings per share,-0.06,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary"
+242,Consensus sales,609.75,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary; 2 analysts; raw/fmp_estimates.json"
+243,"Consensus sales, low",199.26,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+244,"Consensus sales, high",1426.99,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,FMP
+245,Consensus earnings per share,-0.12,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=KYTX,"FMP, secondary"
+246,Consensus earnings per share,-2.69,USD,FY2026,consensus,https://stockanalysis.com/stocks/kytx/forecast/,
+247,Holding: Vida Ventures,4777060,shares,2026-03-15,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526152835/kytx-20260410.htm,7.9%
+248,Holding: Westlake,4657257,shares,2026-03-15,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526152835/kytx-20260410.htm,7.7%
+249,Holding: GordonMD,4521318,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000091957426008017/xslSCHEDULE_13G_X02/primary_doc.xml,7.34%
+250,Holding: Gilead,4126119,shares,2026-03-15,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526152835/kytx-20260410.htm,6.8%
+251,Holding: AIGH,3650000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000149315226047551/xslSCHEDULE_13G_X02/primary_doc.xml,5.9%
+252,Holding: Northpond,3466826,shares,2026-03-15,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526152835/kytx-20260410.htm,5.7%
+253,Holding: BlackRock,3103757,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000201238326002893/xslSCHEDULE_13G_X02/primary_doc.xml,5.1%
+254,Holding: Bain Capital Life Sciences,2885000,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526350332/xslSCHEDULE_13G_X02/primary_doc.xml,4.75%
+255,"Insider purchase in offering, Westlake",133333,shares,2025-12-18,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,at 7.50
+256,"Insider sale, technology chief",23998,shares,2025-12-15,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,"at 12.20, after using options at 4.83"
+257,Insider open-market trades found,0,trades,2026 to 29 May,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=KYTX,
+258,"CEO selling plan, most",434998,shares,to 2026-12-15,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+259,CEO pay,1.815,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,
+260,CEO pay,14.993,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm,13.76 of it options
+261,Finance chief salary,0.525,USD m,2026-05-18,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526227920/kytx-20260514.htm,
+262,Commercial chief salary,0.52,USD m,2026-05-04,reported,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/kytx-ex10_1.htm,
+263,"Medicare flat rate, CAR-T stay",333539,USD,FY2027,reported,https://quickintell.com/medical-coding/drg/018,"NOT KYTX; secondary; operating 309,163 + capital 24,377"
+264,"Medicare average cost, CAR-T stay",410125,USD,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,NOT KYTX
+265,Medicare outlier threshold,49346,USD,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,NOT KYTX
+266,Medicare share of cost beyond threshold,80,%,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,NOT KYTX
+267,"Medicare new-drug extra, share of cost",65,%,FY2027,reported,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,NOT KYTX; lesser of drug cost or shortfall
+268,Approval cut-off for FY2028 extra,20270501,date yyyymmdd,,reported,https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/new-medical-services-and-new-technologies,NOT KYTX; applications closed
+269,Earliest Medicare new-drug extra,20281001,date yyyymmdd,,inference,https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/new-medical-services-and-new-technologies,decision due after the 2027 cut-off
+270,"Hospital shortfall on a $700,000 drug, Medicare stay",124740,USD,FY2027,inference,https://www.hfma.org/wp-content/uploads/2026/08/510155-FY-2027-IPPS_LTCH-PPS-Final-Rule-Summary.pdf,"assumes 60,000 of care, no local extras"
+271,Medicare outpatient markup over average price,6,%,2026,reported,https://avalerehealth.com/thought-leadership/new-car-t-policies-affect-access-and-reimbursement/,NOT KYTX; secondary
+272,Yescarta list price,503580,USD,2024-2026,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT KYTX; secondary
+273,Breyanzi list price,531350,USD,2024-2026,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT KYTX; secondary
+274,Kymriah list price,593533,USD,2024-2026,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,NOT KYTX; secondary
+275,Tecelra list price,727000,USD,2024-2026,reported,https://www.fiercepharma.com/pharma/adaptimmune-scores-fda-nod-first-engineered-cell-therapy-solid-tumor,NOT KYTX; secondary
+276,Soliris yearly cost to insurers,767000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT KYTX; myasthenia; paid for by UCB
+277,Ultomiris yearly cost to insurers,585000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT KYTX; myasthenia; paid for by UCB
+278,"Vyvgart yearly cost to insurers, low",327000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT KYTX; myasthenia; paid for by UCB
+279,"Vyvgart yearly cost to insurers, high",409000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT KYTX; myasthenia; paid for by UCB
+280,Sales: Zolgensma,361,USD m,2019,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT KYTX; secondary
+281,Sales: Zolgensma,920,USD m,2020,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT KYTX; secondary
+282,Sales: Zolgensma,1350,USD m,2021,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT KYTX; secondary
+283,Sales: Zolgensma,1210,USD m,2023,reported,https://www.swissinfo.ch/eng/multinational-companies/whatever-happened-to-the-worlds-most-expensive-drug/75388576,NOT KYTX; secondary
+284,Sales: Zolgensma,1232,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+285,Sales: Elevidys,200.4,USD m,2023,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+286,Sales: Elevidys,821,USD m,2024,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+287,Sales: Elevidys,898.7,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+288,"Sales: bluebird, all drugs",3.6,USD m,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1293971/000129397124000010/exhibit99120240324.htm,NOT KYTX
+289,"Sales: bluebird, all drugs",29.5,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1293971/000129397124000010/exhibit99120240324.htm,NOT KYTX
+290,"Sales: bluebird, all drugs",83.8,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1293971/000129397125000009/R5.htm,NOT KYTX
+291,Sales: Abeona Zevaskyn,5.42,USD m,4Q25,reported,https://stockanalysis.com/stocks/abeo/financials/?p=quarterly,NOT KYTX; secondary
+292,Sales: Abeona Zevaskyn,8.72,USD m,1Q26,reported,https://stockanalysis.com/stocks/abeo/financials/?p=quarterly,NOT KYTX; secondary
+293,Sales: Abeona Zevaskyn,11.38,USD m,2Q26,reported,https://stockanalysis.com/stocks/abeo/financials/?p=quarterly,NOT KYTX; secondary
+294,Sales: Abeona Zevaskyn,13.49,USD m,3Q26,reported,https://stockanalysis.com/stocks/abeo/financials/?p=quarterly,NOT KYTX; secondary
+295,Sales: Autolus Aucatzyl,8.98,USD m,1Q25,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+296,Sales: Autolus Aucatzyl,20.92,USD m,2Q25,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+297,Sales: Autolus Aucatzyl,21.19,USD m,3Q25,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+298,Sales: Autolus Aucatzyl,24.29,USD m,4Q25,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+299,Sales: Autolus Aucatzyl,26.22,USD m,1Q26,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+300,Sales: Autolus Aucatzyl,45.69,USD m,2Q26,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+301,Sales: Autolus Aucatzyl,41.24,USD m,3Q26,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+302,Sales: Iovance,263.5,USD m,FY2025,reported,https://stockanalysis.com/stocks/iova/financials/?p=quarterly,NOT KYTX; secondary
+303,Sales: Iovance,71.43,USD m,1Q26,reported,https://stockanalysis.com/stocks/iova/financials/?p=quarterly,NOT KYTX; secondary
+304,Sales: Iovance,99.31,USD m,2Q26,reported,https://stockanalysis.com/stocks/iova/financials/?p=quarterly,NOT KYTX; secondary
+305,Sales: Iovance,121.47,USD m,3Q26,reported,https://stockanalysis.com/stocks/iova/financials/?p=quarterly,NOT KYTX; secondary
+306,Sales: Precigen Papzimeos,72.9,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001356090/000095010326016970/dp256359_ex9901.htm,NOT KYTX
+307,Sales: Precigen Papzimeos,151,USD m,launch to 3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001356090/000095010326016970/dp256359_ex9901.htm,NOT KYTX
+308,Sales: Casgevy,10.0,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT KYTX
+309,Sales: Casgevy,115.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT KYTX
+310,Sales: Casgevy,218.5,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm,NOT KYTX
+311,Sales: Roctavian,3.5,USD m,2023,reported,https://biopharmadive.com/news/biomarin-divest-roctavian-hemophilia-gene-therapy/803931,NOT KYTX; secondary
+312,Sales: Roctavian,26,USD m,2024,reported,https://biopharmadive.com/news/biomarin-divest-roctavian-hemophilia-gene-therapy/803931,NOT KYTX; secondary
+313,Sales: Roctavian,36,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+314,Sales: Hemgenix,64.9,USD m,year to 2025-06,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+315,Sales: Kebilidi and Upstaza,56.6,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+316,Sales: Lenmeldy and Libmeldy,40.2,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+317,Sales: Luxturna,51.8,USD m,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary
+318,"Patients started, bluebird",26,patients,2023,reported,https://www.sec.gov/Archives/edgar/data/1293971/000129397124000010/exhibit99120240324.htm,"NOT KYTX; 20 Zynteglo, 6 Skysona; seen in a search summary"
+319,"Patients treated, Zevaskyn",15,patients,launch to autumn 2026,reported,https://www.investing.com/news/transcripts/abeona-at-stifel-2026-healthcare-conference-launch-gains-and-pipeline-bet-93CH-5019182,"NOT KYTX; secondary; 8 centres open, 4 have treated"
+320,"Patients treated, bluebird (now Genetix)",100,patients,2025,reported,https://www.genengnews.com/topics/genome-editing/top-10-best-selling-gene-therapies-2/,NOT KYTX; secondary; more than
+321,"Patients treated, Hemgenix",20,patients,to 2024-08,reported,https://reconstrategy.com/2025/02/commercial-performance-of-aav-gene-therapies-market-review-and-future-implications/,NOT KYTX; secondary; fewer than
+322,"Patients treated, Hemgenix",100,patients,to 2026-07,reported,https://newsroom.csl.com/2026-07-24-Our-Continued-Commitment-to-the-Hemophilia-B-Community-An-Update-on-HEMGENIX-R-etranacogene-dezaparvovec-drlb-Supply-and-Patient-Access,NOT KYTX; more than
+323,"Gross margin, Autolus",-18.4,%,3Q26,reported,https://stockanalysis.com/stocks/autl/financials/?p=quarterly,NOT KYTX; secondary
+324,"Gross margin, Iovance",60.5,%,3Q26,reported,https://stockanalysis.com/stocks/iova/financials/?p=quarterly,NOT KYTX; secondary
+325,"Gross margin, Abeona",30.4,%,3Q26,reported,https://stockanalysis.com/stocks/abeo/financials/?p=quarterly,NOT KYTX; secondary
+326,"Cost of goods, bluebird",89.38,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1293971/000129397125000009/R5.htm,NOT KYTX; above sales of 83.8
+327,"Cost to make one CAR-T dose, published model",95780,USD,2019,reported,https://bioprocesstools.com/blog/cell-therapy-manufacturing-cost-analysis/,NOT KYTX; secondary; seen in a search summary
+328,"Vyvgart sales, all uses",4534,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm,NOT KYTX
+329,"Ultomiris sales, all uses",4016,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm,NOT KYTX
+330,Rystiggo sales,192,EUR m,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,NOT KYTX
+331,Zilbrysq sales,139,EUR m,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,NOT KYTX
+332,"Rituximab SPS placebo trial, patients",24,patients,2017,reported,https://pubmed.ncbi.nlm.nih.gov/28749549/,NOT KYTX; failed; 4 in each group felt better
+333,SPS patients helped by IVIg,24,patients of 36,2022,reported,https://pubmed.ncbi.nlm.nih.gov/35798561/,"NOT KYTX; median 40 months, no control"
+334,"Vyvgart Hytrulo SPS trial, patients",26,patients,data 2027-12,reported,https://clinicaltrials.gov/search?cond=Stiff%20person%20syndrome,NOT KYTX
+335,"Kedrion IVIg SPS trial, patients",38,patients,data 2028-01,reported,https://clinicaltrials.gov/search?cond=Stiff%20person%20syndrome,NOT KYTX
+336,Deaths that stopped Novartis trials,3,patients,2026-08,reported,https://www.healio.com/news/rheumatology/20260902/three-deaths-halt-novartis-car-tcell-trials-in-autoimmune-diseases,NOT KYTX; secondary
+337,Patients treated by Cabaletta before pause,71,patients,2026-12,reported,https://www.healio.com/news/rheumatology/20261221/cabaletta-bio-pauses-car-tcell-program-in-autoimmune-diseases-after-patient-death,NOT KYTX; secondary; one death
+338,Cabaletta patients with no ICANS,96,%,2026-12,reported,https://www.healio.com/news/rheumatology/20261221/cabaletta-bio-pauses-car-tcell-program-in-autoimmune-diseases-after-patient-death,NOT KYTX; secondary
+339,Immune-disease filings approved,94.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT KYTX; 202 filings
+340,Cell and gene decisions ending in refusal,42,%,2026,reported,https://adiamed.com/alliance-for-regenerative-medicine-2026-data/,NOT KYTX; secondary; was 18%; periods not given
+341,Takeover price: AveXis to Novartis,8700,USD m,2018,reported,https://ca.finance.yahoo.com/news/novartis-boosts-2019-targets-third-052753944.html,NOT KYTX; before approval
+342,Takeover price: Spark to Roche,4300,USD m,2019-02,reported,https://www.roche.com/investors/updates/inv-update-2019-02-25.htm,NOT KYTX; just approved; 122% premium
+343,Takeover price: Kite to Gilead,11900,USD m,2017-08,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2017/8/gilead-sciences-to-acquire-kite-pharma-for-119-billion,NOT KYTX; filed
+344,Takeover price: Arcellx to Gilead,7800,USD m,2026-02,reported,https://www.oncologypipeline.com/apexonco/node/1635,NOT KYTX; secondary; filed
+345,Takeover price: Orchard to Kyowa Kirin,387.4,USD m,2023-10,reported,https://www.sec.gov/Archives/edgar/data/1748907/000119312523251143/d537538dex991.htm,NOT KYTX; approved in Europe; up to 477.6
+346,Takeover price: 2seventy to BMS,286,USD m,2025-03,reported,https://www.fiercepharma.com/pharma/bristol-myers-buys-cell-therapy-partner-2seventy-286m-taking-full-control-abecma,NOT KYTX; secondary
+347,Takeover price: Tecelra to US WorldMeds,55,USD m,2025-07,reported,https://www.biopharmadive.com/news/adaptimmune-sale-tecelra-us-worldmeds-cell-therapy/754231/,NOT KYTX; secondary; plus up to 30
+348,"Takeover price: Kelonia to Lilly, upfront",3250,USD m,2026-04,reported,https://www.nature.com/articles/d41573-026-00068-8,NOT KYTX; secondary; in-body cells
+349,"Takeover price a share: bluebird, cash choice",5.0,USD,2025-05,reported,https://www.carlyle.com/media-room/news-release-archive/carlyle-sk-capital-partners-and-bluebird-bio-amend-merger-agreement,NOT KYTX; other choice 3.00 plus up to 6.84

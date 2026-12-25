@@ -1,0 +1,800 @@
+period,period_end,line,value_usd,source_url,page,statement,status
+FY2022,2022-12-31,Stockholders' equity,-73997000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:StockholdersEquity,balance,audited
+Q1 2023,2023-03-31,Cash and cash equivalents,39786000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q1 2023,2023-03-31,Stockholders' equity,-84612000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:StockholdersEquity,balance,unaudited
+Q1 2023,2023-03-31,Share-based compensation,468000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+Q1 2023,2023-03-31,Depreciation and amortisation,394000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+Q1 2023,2023-03-31,Cash from operations,-11458000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+Q1 2023,2023-03-31,Sale and maturity of securities,13683000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+Q1 2023,2023-03-31,Purchase of property and equipment,28000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+Q1 2023,2023-03-31,Cash from investing,13655000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+Q1 2023,2023-03-31,Option exercises,24000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+Q1 2023,2023-03-31,Cash from financing,-144000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+Q1 2023,2023-03-31,Change in cash and restricted cash,2053000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+Q1 2023,2023-03-31,Interest paid,44000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:InterestPaidNet,cash flow,unaudited
+Q1 2023,2023-03-31,Research and development,8711000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q1 2023,2023-03-31,General and administrative,2734000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q1 2023,2023-03-31,Operating expenses,11445000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OperatingExpenses,income,unaudited
+Q1 2023,2023-03-31,Loss from operations,-11445000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q1 2023,2023-03-31,Interest income,349000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q1 2023,2023-03-31,"Other income (expense), net",-3000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q1 2023,2023-03-31,"Total other income (expense), net",302000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q1 2023,2023-03-31,Net loss,-11143000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetIncomeLoss,income,unaudited
+Q1 2023,2023-03-31,Comprehensive loss,-11125000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q2 2023,2023-06-30,Cash and cash equivalents,53430000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q2 2023,2023-06-30,Stockholders' equity,-97195000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:StockholdersEquity,balance,unaudited
+Q2 2023,2023-06-30,Share-based compensation,447000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Depreciation and amortisation,413000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Cash from operations,-11257000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Sale and maturity of securities,0,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Purchase of property and equipment,3000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Cash from investing,-3000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Option exercises,36000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Cash from financing,24906000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Change in cash and restricted cash,13646000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Interest paid,46000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,derived: H1 2023 less Q1 2023,cash flow,derived
+Q2 2023,2023-06-30,Research and development,10405000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q2 2023,2023-06-30,General and administrative,2897000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q2 2023,2023-06-30,Operating expenses,13302000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingExpenses,income,unaudited
+Q2 2023,2023-06-30,Loss from operations,-13302000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q2 2023,2023-06-30,Interest income,264000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q2 2023,2023-06-30,"Other income (expense), net",-7000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q2 2023,2023-06-30,"Total other income (expense), net",211000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q2 2023,2023-06-30,Net loss,-13091000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetIncomeLoss,income,unaudited
+Q2 2023,2023-06-30,Comprehensive loss,-13083000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+H1 2023,2023-06-30,Share-based compensation,915000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+H1 2023,2023-06-30,Depreciation and amortisation,807000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+H1 2023,2023-06-30,Cash from operations,-22715000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+H1 2023,2023-06-30,Sale and maturity of securities,13683000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+H1 2023,2023-06-30,Purchase of property and equipment,31000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+H1 2023,2023-06-30,Cash from investing,13652000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+H1 2023,2023-06-30,Option exercises,60000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+H1 2023,2023-06-30,Cash from financing,24762000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+H1 2023,2023-06-30,Change in cash and restricted cash,15699000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+H1 2023,2023-06-30,Interest paid,90000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:InterestPaidNet,cash flow,unaudited
+H1 2023,2023-06-30,Research and development,19116000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+H1 2023,2023-06-30,General and administrative,5631000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+H1 2023,2023-06-30,Operating expenses,24747000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingExpenses,income,unaudited
+H1 2023,2023-06-30,Loss from operations,-24747000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingIncomeLoss,income,unaudited
+H1 2023,2023-06-30,Interest income,613000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:InvestmentIncomeInterest,income,unaudited
+H1 2023,2023-06-30,"Other income (expense), net",-10000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+H1 2023,2023-06-30,"Total other income (expense), net",513000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+H1 2023,2023-06-30,Net loss,-24234000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:NetIncomeLoss,income,unaudited
+H1 2023,2023-06-30,Comprehensive loss,-24208000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q3 2023,2023-09-30,Cash and cash equivalents,22967000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q3 2023,2023-09-30,Stockholders' equity,-111806000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:StockholdersEquity,balance,unaudited
+Q3 2023,2023-09-30,Share-based compensation,521000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Depreciation and amortisation,438000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Cash from operations,-11132000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Sale and maturity of securities,0,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Purchase of property and equipment,256000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Cash from investing,-54118000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Option exercises,310000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Cash from financing,34790000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Change in cash and restricted cash,-30460000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Interest paid,50000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,derived: 9M 2023 less H1 2023,cash flow,derived
+Q3 2023,2023-09-30,Research and development,13644000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q3 2023,2023-09-30,General and administrative,2638000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q3 2023,2023-09-30,Operating expenses,16282000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingExpenses,income,unaudited
+Q3 2023,2023-09-30,Loss from operations,-16282000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q3 2023,2023-09-30,Interest income,880000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q3 2023,2023-09-30,Interest expense,50000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q3 2023,2023-09-30,"Other income (expense), net",-13000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q3 2023,2023-09-30,"Total other income (expense), net",817000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q3 2023,2023-09-30,Net loss,-15465000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetIncomeLoss,income,unaudited
+Q3 2023,2023-09-30,Comprehensive loss,-15460000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+9M 2023,2023-09-30,Share-based compensation,1436000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+9M 2023,2023-09-30,Depreciation and amortisation,1245000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+9M 2023,2023-09-30,Cash from operations,-33847000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+9M 2023,2023-09-30,Purchase of securities,53862000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+9M 2023,2023-09-30,Sale and maturity of securities,13683000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+9M 2023,2023-09-30,Purchase of property and equipment,287000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+9M 2023,2023-09-30,Cash from investing,-40466000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+9M 2023,2023-09-30,Option exercises,370000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+9M 2023,2023-09-30,Cash from financing,59552000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+9M 2023,2023-09-30,Change in cash and restricted cash,-14761000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+9M 2023,2023-09-30,Interest paid,140000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:InterestPaidNet,cash flow,unaudited
+9M 2023,2023-09-30,Research and development,32760000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+9M 2023,2023-09-30,General and administrative,8269000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+9M 2023,2023-09-30,Operating expenses,41029000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingExpenses,income,unaudited
+9M 2023,2023-09-30,Loss from operations,-41029000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingIncomeLoss,income,unaudited
+9M 2023,2023-09-30,Interest income,1493000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:InvestmentIncomeInterest,income,unaudited
+9M 2023,2023-09-30,Interest expense,140000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:InterestExpenseNonoperating,income,unaudited
+9M 2023,2023-09-30,"Other income (expense), net",-23000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+9M 2023,2023-09-30,"Total other income (expense), net",1330000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+9M 2023,2023-09-30,Net loss,-39699000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:NetIncomeLoss,income,unaudited
+9M 2023,2023-09-30,Comprehensive loss,-39668000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q4 2023,2023-12-31,Share-based compensation,784000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Depreciation and amortisation,462000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Cash from operations,-18563000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Purchase of securities,985000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Sale and maturity of securities,33000000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Purchase of property and equipment,334000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Cash from investing,31681000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Option exercises,275000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Cash from financing,-1434000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Change in cash and restricted cash,11684000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Interest paid,47000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,cash flow,derived
+Q4 2023,2023-12-31,Research and development,17163000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,General and administrative,4214000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Operating expenses,21377000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Loss from operations,-21377000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Interest income,789000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Interest expense,47000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,"Other income (expense), net",-32000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,"Total other income (expense), net",710000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Net loss,-20667000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+Q4 2023,2023-12-31,Comprehensive loss,-20668000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,derived: FY2023 less 9M 2023,income,derived
+FY2023,2023-12-31,Cash and cash equivalents,34647000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,audited
+FY2023,2023-12-31,"Marketable securities, current",22896000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:MarketableSecuritiesCurrent,balance,audited
+FY2023,2023-12-31,Prepaid and other current assets,3121000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,audited
+FY2023,2023-12-31,Total current assets,60664000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:AssetsCurrent,balance,audited
+FY2023,2023-12-31,"Restricted cash, non-current",565000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:RestrictedCashNoncurrent,balance,audited
+FY2023,2023-12-31,"Property and equipment, net",2326000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:PropertyPlantAndEquipmentNet,balance,audited
+FY2023,2023-12-31,Operating lease right-of-use assets,6494000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OperatingLeaseRightOfUseAsset,balance,audited
+FY2023,2023-12-31,Finance lease right-of-use assets,1790000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:FinanceLeaseRightOfUseAsset,balance,audited
+FY2023,2023-12-31,Other non-current assets,3356000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OtherAssetsNoncurrent,balance,audited
+FY2023,2023-12-31,Total assets,75195000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:Assets,balance,audited
+FY2023,2023-12-31,Accounts payable,4358000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:AccountsPayableCurrent,balance,audited
+FY2023,2023-12-31,Accrued compensation,2812000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,audited
+FY2023,2023-12-31,Total current liabilities,19859000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:LiabilitiesCurrent,balance,audited
+FY2023,2023-12-31,"Operating lease liability, non-current",5238000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,audited
+FY2023,2023-12-31,Total liabilities,26018000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:Liabilities,balance,audited
+FY2023,2023-12-31,Accumulated deficit,-136043000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,audited
+FY2023,2023-12-31,Additional paid-in capital,4642000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,audited
+FY2023,2023-12-31,Stockholders' equity,-13139000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:StockholdersEquity,balance,audited
+FY2023,2023-12-31,Total liabilities and equity,75195000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:LiabilitiesAndStockholdersEquity,balance,audited
+FY2023,2023-12-31,Share-based compensation,2220000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:ShareBasedCompensation,cash flow,audited
+FY2023,2023-12-31,Depreciation and amortisation,1707000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:DepreciationDepletionAndAmortization,cash flow,audited
+FY2023,2023-12-31,Cash from operations,-52410000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,audited
+FY2023,2023-12-31,Purchase of securities,54847000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,audited
+FY2023,2023-12-31,Sale and maturity of securities,46683000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,audited
+FY2023,2023-12-31,Purchase of property and equipment,621000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,audited
+FY2023,2023-12-31,Cash from investing,-8785000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,audited
+FY2023,2023-12-31,Option exercises,645000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,audited
+FY2023,2023-12-31,Cash from financing,58118000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,audited
+FY2023,2023-12-31,Change in cash and restricted cash,-3077000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,audited
+FY2023,2023-12-31,Interest paid,187000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:InterestPaidNet,cash flow,audited
+FY2023,2023-12-31,Research and development,49923000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:ResearchAndDevelopmentExpense,income,audited
+FY2023,2023-12-31,General and administrative,12483000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:GeneralAndAdministrativeExpense,income,audited
+FY2023,2023-12-31,Operating expenses,62406000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OperatingExpenses,income,audited
+FY2023,2023-12-31,Loss from operations,-62406000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OperatingIncomeLoss,income,audited
+FY2023,2023-12-31,Interest income,2282000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:InvestmentIncomeInterest,income,audited
+FY2023,2023-12-31,Interest expense,187000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:InterestExpenseNonoperating,income,audited
+FY2023,2023-12-31,"Other income (expense), net",-55000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:OtherNonoperatingIncomeExpense,income,audited
+FY2023,2023-12-31,"Total other income (expense), net",2040000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:NonoperatingIncomeExpense,income,audited
+FY2023,2023-12-31,Income tax,0,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:IncomeTaxExpenseBenefit,income,audited
+FY2023,2023-12-31,Net loss,-60366000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:NetIncomeLoss,income,audited
+FY2023,2023-12-31,Comprehensive loss,-60336000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025046074/,us-gaap:ComprehensiveIncomeNetOfTax,income,audited
+Q1 2024,2024-03-31,Cash and cash equivalents,224287000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q1 2024,2024-03-31,"Marketable securities, current",145507000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q1 2024,2024-03-31,Prepaid and other current assets,5694000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q1 2024,2024-03-31,Total current assets,375488000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:AssetsCurrent,balance,unaudited
+Q1 2024,2024-03-31,"Restricted cash, non-current",570000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q1 2024,2024-03-31,"Property and equipment, net",2714000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q1 2024,2024-03-31,Operating lease right-of-use assets,8486000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q1 2024,2024-03-31,Finance lease right-of-use assets,1552000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q1 2024,2024-03-31,Other non-current assets,1174000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q1 2024,2024-03-31,Total assets,389984000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:Assets,balance,unaudited
+Q1 2024,2024-03-31,Accounts payable,7451000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q1 2024,2024-03-31,Accrued compensation,1363000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q1 2024,2024-03-31,Total current liabilities,21865000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q1 2024,2024-03-31,"Operating lease liability, non-current",6461000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q1 2024,2024-03-31,Total liabilities,28993000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:Liabilities,balance,unaudited
+Q1 2024,2024-03-31,Accumulated deficit,-162736000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q1 2024,2024-03-31,Additional paid-in capital,523728000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q1 2024,2024-03-31,Stockholders' equity,360991000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:StockholdersEquity,balance,unaudited
+Q1 2024,2024-03-31,Total liabilities and equity,389984000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024059628/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q1 2024,2024-03-31,Share-based compensation,2278000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+Q1 2024,2024-03-31,Depreciation and amortisation,482000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+Q1 2024,2024-03-31,Cash from operations,-25525000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+Q1 2024,2024-03-31,Purchase of securities,145336000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+Q1 2024,2024-03-31,Sale and maturity of securities,23000000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+Q1 2024,2024-03-31,Purchase of property and equipment,543000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+Q1 2024,2024-03-31,Cash from investing,-122879000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+Q1 2024,2024-03-31,Option exercises,64000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+Q1 2024,2024-03-31,Cash from financing,338049000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+Q1 2024,2024-03-31,Change in cash and restricted cash,189645000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+Q1 2024,2024-03-31,Interest paid,44000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:InterestPaidNet,cash flow,unaudited
+Q1 2024,2024-03-31,Research and development,22476000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q1 2024,2024-03-31,General and administrative,6882000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q1 2024,2024-03-31,Operating expenses,29358000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OperatingExpenses,income,unaudited
+Q1 2024,2024-03-31,Loss from operations,-29358000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q1 2024,2024-03-31,Interest income,2735000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q1 2024,2024-03-31,Interest expense,44000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q1 2024,2024-03-31,"Other income (expense), net",-26000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q1 2024,2024-03-31,"Total other income (expense), net",2665000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q1 2024,2024-03-31,Net loss,-26693000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetIncomeLoss,income,unaudited
+Q1 2024,2024-03-31,Comprehensive loss,-26698000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q2 2024,2024-06-30,Cash and cash equivalents,131618000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q2 2024,2024-06-30,"Marketable securities, current",214619000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q2 2024,2024-06-30,Prepaid and other current assets,2586000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q2 2024,2024-06-30,Total current assets,348823000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:AssetsCurrent,balance,unaudited
+Q2 2024,2024-06-30,"Restricted cash, non-current",574000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q2 2024,2024-06-30,"Property and equipment, net",3366000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q2 2024,2024-06-30,Operating lease right-of-use assets,7825000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q2 2024,2024-06-30,Finance lease right-of-use assets,1315000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q2 2024,2024-06-30,Other non-current assets,1213000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q2 2024,2024-06-30,Total assets,363116000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:Assets,balance,unaudited
+Q2 2024,2024-06-30,Accounts payable,4861000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q2 2024,2024-06-30,Accrued compensation,2722000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q2 2024,2024-06-30,Total current liabilities,23478000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q2 2024,2024-06-30,"Operating lease liability, non-current",5722000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q2 2024,2024-06-30,Total liabilities,29607000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:Liabilities,balance,unaudited
+Q2 2024,2024-06-30,Accumulated deficit,-191539000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q2 2024,2024-06-30,Additional paid-in capital,525085000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q2 2024,2024-06-30,Stockholders' equity,333509000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:StockholdersEquity,balance,unaudited
+Q2 2024,2024-06-30,Total liabilities and equity,363116000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024095462/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q2 2024,2024-06-30,Share-based compensation,1284000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Depreciation and amortisation,530000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Cash from operations,-24175000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Purchase of securities,79893000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Sale and maturity of securities,13000000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Purchase of property and equipment,1028000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Cash from investing,-67921000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Option exercises,73000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Cash from financing,-569000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Change in cash and restricted cash,-92665000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Interest paid,38000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,derived: H1 2024 less Q1 2024,cash flow,derived
+Q2 2024,2024-06-30,Research and development,27321000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q2 2024,2024-06-30,General and administrative,6114000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q2 2024,2024-06-30,Operating expenses,33435000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingExpenses,income,unaudited
+Q2 2024,2024-06-30,Loss from operations,-33435000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q2 2024,2024-06-30,Interest income,4694000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q2 2024,2024-06-30,Interest expense,39000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q2 2024,2024-06-30,"Other income (expense), net",-23000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q2 2024,2024-06-30,"Total other income (expense), net",4632000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q2 2024,2024-06-30,Net loss,-28803000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetIncomeLoss,income,unaudited
+Q2 2024,2024-06-30,Comprehensive loss,-28839000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+H1 2024,2024-06-30,Share-based compensation,3562000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+H1 2024,2024-06-30,Depreciation and amortisation,1012000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+H1 2024,2024-06-30,Cash from operations,-49700000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+H1 2024,2024-06-30,Purchase of securities,225229000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+H1 2024,2024-06-30,Sale and maturity of securities,36000000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+H1 2024,2024-06-30,Purchase of property and equipment,1571000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+H1 2024,2024-06-30,Software development,0,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+H1 2024,2024-06-30,Cash from investing,-190800000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+H1 2024,2024-06-30,Option exercises,137000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+H1 2024,2024-06-30,Cash from financing,337480000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+H1 2024,2024-06-30,Change in cash and restricted cash,96980000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+H1 2024,2024-06-30,Interest paid,82000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:InterestPaidNet,cash flow,unaudited
+H1 2024,2024-06-30,Research and development,49797000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+H1 2024,2024-06-30,General and administrative,12996000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+H1 2024,2024-06-30,Operating expenses,62793000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingExpenses,income,unaudited
+H1 2024,2024-06-30,Loss from operations,-62793000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingIncomeLoss,income,unaudited
+H1 2024,2024-06-30,Interest income,7429000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:InvestmentIncomeInterest,income,unaudited
+H1 2024,2024-06-30,Interest expense,83000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:InterestExpenseNonoperating,income,unaudited
+H1 2024,2024-06-30,"Other income (expense), net",-49000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+H1 2024,2024-06-30,"Total other income (expense), net",7297000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+H1 2024,2024-06-30,Net loss,-55496000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:NetIncomeLoss,income,unaudited
+H1 2024,2024-06-30,Comprehensive loss,-55537000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q3 2024,2024-09-30,Cash and cash equivalents,104663000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q3 2024,2024-09-30,"Marketable securities, current",216924000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q3 2024,2024-09-30,Prepaid and other current assets,3787000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q3 2024,2024-09-30,Total current assets,325374000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:AssetsCurrent,balance,unaudited
+Q3 2024,2024-09-30,"Restricted cash, non-current",564000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q3 2024,2024-09-30,"Property and equipment, net",3151000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q3 2024,2024-09-30,Operating lease right-of-use assets,7153000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q3 2024,2024-09-30,Finance lease right-of-use assets,1078000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q3 2024,2024-09-30,Other non-current assets,1876000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q3 2024,2024-09-30,Total assets,339196000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:Assets,balance,unaudited
+Q3 2024,2024-09-30,Accounts payable,9932000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q3 2024,2024-09-30,Accrued compensation,4440000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q3 2024,2024-09-30,Total current liabilities,30985000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q3 2024,2024-09-30,"Operating lease liability, non-current",4968000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q3 2024,2024-09-30,Total liabilities,36486000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:Liabilities,balance,unaudited
+Q3 2024,2024-09-30,Accumulated deficit,-226031000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q3 2024,2024-09-30,Additional paid-in capital,528588000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q3 2024,2024-09-30,Stockholders' equity,302710000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:StockholdersEquity,balance,unaudited
+Q3 2024,2024-09-30,Total liabilities and equity,339196000,https://www.sec.gov/Archives/edgar/data/1994702/000095017024126366/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q3 2024,2024-09-30,Share-based compensation,3413000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Depreciation and amortisation,558000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Cash from operations,-27489000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Purchase of securities,137522000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Sale and maturity of securities,138300000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Purchase of property and equipment,102000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Software development,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Cash from investing,676000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Option exercises,90000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Cash from financing,-152000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Change in cash and restricted cash,-26965000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Interest paid,33000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,derived: 9M 2024 less H1 2024,cash flow,derived
+Q3 2024,2024-09-30,Research and development,29193000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q3 2024,2024-09-30,General and administrative,9577000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q3 2024,2024-09-30,Operating expenses,38770000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingExpenses,income,unaudited
+Q3 2024,2024-09-30,Loss from operations,-38770000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q3 2024,2024-09-30,Interest income,4355000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q3 2024,2024-09-30,Interest expense,32000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q3 2024,2024-09-30,"Other income (expense), net",-45000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q3 2024,2024-09-30,"Total other income (expense), net",4278000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q3 2024,2024-09-30,Net loss,-34492000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetIncomeLoss,income,unaudited
+Q3 2024,2024-09-30,Comprehensive loss,-34302000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+9M 2024,2024-09-30,Share-based compensation,6975000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+9M 2024,2024-09-30,Depreciation and amortisation,1570000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+9M 2024,2024-09-30,Cash from operations,-77189000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+9M 2024,2024-09-30,Purchase of securities,362751000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+9M 2024,2024-09-30,Sale and maturity of securities,174300000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+9M 2024,2024-09-30,Purchase of property and equipment,1673000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+9M 2024,2024-09-30,Software development,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+9M 2024,2024-09-30,Cash from investing,-190124000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+9M 2024,2024-09-30,Option exercises,227000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+9M 2024,2024-09-30,Cash from financing,337328000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+9M 2024,2024-09-30,Change in cash and restricted cash,70015000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+9M 2024,2024-09-30,Interest paid,115000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:InterestPaidNet,cash flow,unaudited
+9M 2024,2024-09-30,Research and development,78990000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+9M 2024,2024-09-30,General and administrative,22573000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+9M 2024,2024-09-30,Operating expenses,101563000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingExpenses,income,unaudited
+9M 2024,2024-09-30,Loss from operations,-101563000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingIncomeLoss,income,unaudited
+9M 2024,2024-09-30,Interest income,11784000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:InvestmentIncomeInterest,income,unaudited
+9M 2024,2024-09-30,Interest expense,115000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:InterestExpenseNonoperating,income,unaudited
+9M 2024,2024-09-30,"Other income (expense), net",-94000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+9M 2024,2024-09-30,"Total other income (expense), net",11575000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+9M 2024,2024-09-30,Net loss,-89988000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:NetIncomeLoss,income,unaudited
+9M 2024,2024-09-30,Comprehensive loss,-89839000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q4 2024,2024-12-31,Share-based compensation,1382000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Depreciation and amortisation,563000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Cash from operations,-37061000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Purchase of securities,127246000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Sale and maturity of securities,157000000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Purchase of property and equipment,532000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Software development,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Cash from investing,29222000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Option exercises,32000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Cash from financing,-215000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Change in cash and restricted cash,-8054000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Interest paid,27000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,cash flow,derived
+Q4 2024,2024-12-31,Research and development,33483000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,General and administrative,7558000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Operating expenses,41041000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Loss from operations,-41041000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Interest income,3575000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Interest expense,27000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,"Other income (expense), net",4000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,"Total other income (expense), net",3552000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Net loss,-37489000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+Q4 2024,2024-12-31,Comprehensive loss,-37537000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2024 less 9M 2024,income,derived
+FY2024,2024-12-31,Cash and cash equivalents,96621000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,audited
+FY2024,2024-12-31,"Marketable securities, current",189358000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:MarketableSecuritiesCurrent,balance,audited
+FY2024,2024-12-31,Prepaid and other current assets,4622000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,audited
+FY2024,2024-12-31,Total current assets,290601000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:AssetsCurrent,balance,audited
+FY2024,2024-12-31,"Restricted cash, non-current",552000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:RestrictedCashNoncurrent,balance,audited
+FY2024,2024-12-31,"Property and equipment, net",3347000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PropertyPlantAndEquipmentNet,balance,audited
+FY2024,2024-12-31,Operating lease right-of-use assets,6468000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingLeaseRightOfUseAsset,balance,audited
+FY2024,2024-12-31,Finance lease right-of-use assets,841000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:FinanceLeaseRightOfUseAsset,balance,audited
+FY2024,2024-12-31,Other non-current assets,2836000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OtherAssetsNoncurrent,balance,audited
+FY2024,2024-12-31,Total assets,304645000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:Assets,balance,audited
+FY2024,2024-12-31,Accounts payable,4624000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:AccountsPayableCurrent,balance,audited
+FY2024,2024-12-31,Accrued compensation,4883000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,audited
+FY2024,2024-12-31,Total current liabilities,33756000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:LiabilitiesCurrent,balance,audited
+FY2024,2024-12-31,"Operating lease liability, non-current",4160000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,audited
+FY2024,2024-12-31,Total liabilities,38058000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:Liabilities,balance,audited
+FY2024,2024-12-31,Accumulated deficit,-263520000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,audited
+FY2024,2024-12-31,Additional paid-in capital,530002000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,audited
+FY2024,2024-12-31,Stockholders' equity,266587000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,audited
+FY2024,2024-12-31,Total liabilities and equity,304645000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:LiabilitiesAndStockholdersEquity,balance,audited
+FY2024,2024-12-31,Share-based compensation,8357000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ShareBasedCompensation,cash flow,audited
+FY2024,2024-12-31,Depreciation and amortisation,2133000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:DepreciationDepletionAndAmortization,cash flow,audited
+FY2024,2024-12-31,Cash from operations,-114250000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,audited
+FY2024,2024-12-31,Purchase of securities,489997000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,audited
+FY2024,2024-12-31,Sale and maturity of securities,331300000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,audited
+FY2024,2024-12-31,Purchase of property and equipment,2205000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,audited
+FY2024,2024-12-31,Software development,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToDevelopSoftware,cash flow,audited
+FY2024,2024-12-31,Cash from investing,-160902000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,audited
+FY2024,2024-12-31,Share sales,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromIssuanceOfCommonStock,cash flow,audited
+FY2024,2024-12-31,Option exercises,259000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,audited
+FY2024,2024-12-31,"Loan drawn, net",0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromDebtNetOfIssuanceCosts,cash flow,audited
+FY2024,2024-12-31,Cash from financing,337113000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,audited
+FY2024,2024-12-31,Change in cash and restricted cash,61961000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,audited
+FY2024,2024-12-31,Interest paid,142000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InterestPaidNet,cash flow,audited
+FY2024,2024-12-31,Research and development,112473000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ResearchAndDevelopmentExpense,income,audited
+FY2024,2024-12-31,General and administrative,30131000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:GeneralAndAdministrativeExpense,income,audited
+FY2024,2024-12-31,Operating expenses,142604000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingExpenses,income,audited
+FY2024,2024-12-31,Loss from operations,-142604000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingIncomeLoss,income,audited
+FY2024,2024-12-31,Interest income,15359000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InvestmentIncomeInterest,income,audited
+FY2024,2024-12-31,Interest expense,142000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InterestExpenseNonoperating,income,audited
+FY2024,2024-12-31,"Other income (expense), net",-90000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OtherNonoperatingIncomeExpense,income,audited
+FY2024,2024-12-31,"Total other income (expense), net",15127000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NonoperatingIncomeExpense,income,audited
+FY2024,2024-12-31,Income tax,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:IncomeTaxExpenseBenefit,income,audited
+FY2024,2024-12-31,Net loss,-127477000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetIncomeLoss,income,audited
+FY2024,2024-12-31,Comprehensive loss,-127376000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ComprehensiveIncomeNetOfTax,income,audited
+Q1 2025,2025-03-31,Cash and cash equivalents,56865000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q1 2025,2025-03-31,"Marketable securities, current",185784000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q1 2025,2025-03-31,Prepaid and other current assets,5002000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q1 2025,2025-03-31,Total current assets,247651000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:AssetsCurrent,balance,unaudited
+Q1 2025,2025-03-31,"Restricted cash, non-current",557000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q1 2025,2025-03-31,"Property and equipment, net",2436000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q1 2025,2025-03-31,Operating lease right-of-use assets,5764000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q1 2025,2025-03-31,Finance lease right-of-use assets,603000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q1 2025,2025-03-31,Other non-current assets,3644000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q1 2025,2025-03-31,Total assets,260655000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:Assets,balance,unaudited
+Q1 2025,2025-03-31,Accounts payable,8472000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q1 2025,2025-03-31,Accrued compensation,3079000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q1 2025,2025-03-31,Total current liabilities,33292000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q1 2025,2025-03-31,"Operating lease liability, non-current",3280000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q1 2025,2025-03-31,Total liabilities,36645000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:Liabilities,balance,unaudited
+Q1 2025,2025-03-31,Accumulated deficit,-308155000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q1 2025,2025-03-31,Additional paid-in capital,532166000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q1 2025,2025-03-31,Stockholders' equity,224010000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q1 2025,2025-03-31,Total liabilities and equity,260655000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q1 2025,2025-03-31,Share-based compensation,2161000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+Q1 2025,2025-03-31,Depreciation and amortisation,501000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+Q1 2025,2025-03-31,Cash from operations,-44915000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+Q1 2025,2025-03-31,Purchase of securities,81122000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+Q1 2025,2025-03-31,Sale and maturity of securities,86700000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+Q1 2025,2025-03-31,Purchase of property and equipment,0,https://www.sec.gov/Archives/edgar/data/1994702/000095017025070325/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+Q1 2025,2025-03-31,Cash from investing,5578000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+Q1 2025,2025-03-31,Option exercises,3000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+Q1 2025,2025-03-31,Cash from financing,-414000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+Q1 2025,2025-03-31,Change in cash and restricted cash,-39751000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+Q1 2025,2025-03-31,Interest paid,19000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InterestPaidNet,cash flow,unaudited
+Q1 2025,2025-03-31,Research and development,37433000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q1 2025,2025-03-31,General and administrative,9975000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q1 2025,2025-03-31,Operating expenses,47408000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingExpenses,income,unaudited
+Q1 2025,2025-03-31,Loss from operations,-47408000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q1 2025,2025-03-31,Interest income,2825000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q1 2025,2025-03-31,Interest expense,25000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q1 2025,2025-03-31,"Other income (expense), net",-27000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q1 2025,2025-03-31,"Total other income (expense), net",2773000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q1 2025,2025-03-31,Net loss,-44635000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q1 2025,2025-03-31,Comprehensive loss,-44741000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q2 2025,2025-06-30,Cash and cash equivalents,53440000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q2 2025,2025-06-30,"Marketable securities, current",158237000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q2 2025,2025-06-30,Prepaid and other current assets,2650000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q2 2025,2025-06-30,Total current assets,214327000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:AssetsCurrent,balance,unaudited
+Q2 2025,2025-06-30,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q2 2025,2025-06-30,"Property and equipment, net",2162000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q2 2025,2025-06-30,Operating lease right-of-use assets,5049000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q2 2025,2025-06-30,Finance lease right-of-use assets,366000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q2 2025,2025-06-30,Other non-current assets,4053000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q2 2025,2025-06-30,Total assets,226508000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:Assets,balance,unaudited
+Q2 2025,2025-06-30,Accounts payable,9917000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q2 2025,2025-06-30,Accrued compensation,4971000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q2 2025,2025-06-30,Total current liabilities,39789000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q2 2025,2025-06-30,"Operating lease liability, non-current",2316000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q2 2025,2025-06-30,Total liabilities,42131000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:Liabilities,balance,unaudited
+Q2 2025,2025-06-30,Accumulated deficit,-350236000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q2 2025,2025-06-30,Additional paid-in capital,534633000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q2 2025,2025-06-30,Stockholders' equity,184377000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q2 2025,2025-06-30,Total liabilities and equity,226508000,https://www.sec.gov/Archives/edgar/data/1994702/000095017025107321/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q2 2025,2025-06-30,Share-based compensation,2518000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Depreciation and amortisation,515000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Cash from operations,-31949000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Purchase of securities,94729000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Sale and maturity of securities,124100000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Purchase of property and equipment,4000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Cash from investing,29167000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Option exercises,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Cash from financing,-649000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Change in cash and restricted cash,-3431000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Interest paid,18000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2025 less Q1 2025,cash flow,derived
+Q2 2025,2025-06-30,Research and development,35816000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q2 2025,2025-06-30,General and administrative,8594000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q2 2025,2025-06-30,Operating expenses,44410000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingExpenses,income,unaudited
+Q2 2025,2025-06-30,Loss from operations,-44410000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q2 2025,2025-06-30,Interest income,2364000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q2 2025,2025-06-30,Interest expense,14000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q2 2025,2025-06-30,"Other income (expense), net",-21000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q2 2025,2025-06-30,"Total other income (expense), net",2329000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q2 2025,2025-06-30,Net loss,-42081000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q2 2025,2025-06-30,Comprehensive loss,-42100000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+H1 2025,2025-06-30,Share-based compensation,4679000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+H1 2025,2025-06-30,Depreciation and amortisation,1016000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+H1 2025,2025-06-30,Cash from operations,-76864000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+H1 2025,2025-06-30,Purchase of securities,175851000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+H1 2025,2025-06-30,Sale and maturity of securities,210800000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+H1 2025,2025-06-30,Purchase of property and equipment,4000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+H1 2025,2025-06-30,Software development,200000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+H1 2025,2025-06-30,Cash from investing,34745000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+H1 2025,2025-06-30,Share sales,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromIssuanceOfCommonStock,cash flow,unaudited
+H1 2025,2025-06-30,Option exercises,3000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+H1 2025,2025-06-30,Cash from financing,-1063000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+H1 2025,2025-06-30,Change in cash and restricted cash,-43182000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+H1 2025,2025-06-30,Interest paid,37000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestPaidNet,cash flow,unaudited
+H1 2025,2025-06-30,Research and development,73249000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+H1 2025,2025-06-30,General and administrative,18569000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+H1 2025,2025-06-30,Operating expenses,91818000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingExpenses,income,unaudited
+H1 2025,2025-06-30,Loss from operations,-91818000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingIncomeLoss,income,unaudited
+H1 2025,2025-06-30,Interest income,5189000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InvestmentIncomeInterest,income,unaudited
+H1 2025,2025-06-30,Interest expense,38000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestExpenseNonoperating,income,unaudited
+H1 2025,2025-06-30,"Other income (expense), net",-49000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+H1 2025,2025-06-30,"Total other income (expense), net",5102000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+H1 2025,2025-06-30,Net loss,-86716000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetIncomeLoss,income,unaudited
+H1 2025,2025-06-30,Comprehensive loss,-86841000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q3 2025,2025-09-30,Cash and cash equivalents,34164000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q3 2025,2025-09-30,"Marketable securities, current",136974000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q3 2025,2025-09-30,Prepaid and other current assets,3787000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q3 2025,2025-09-30,Total current assets,174925000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:AssetsCurrent,balance,unaudited
+Q3 2025,2025-09-30,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q3 2025,2025-09-30,"Property and equipment, net",1793000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q3 2025,2025-09-30,Operating lease right-of-use assets,4317000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q3 2025,2025-09-30,Finance lease right-of-use assets,212000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q3 2025,2025-09-30,Other non-current assets,5358000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q3 2025,2025-09-30,Total assets,187156000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:Assets,balance,unaudited
+Q3 2025,2025-09-30,Accounts payable,3016000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q3 2025,2025-09-30,Accrued compensation,6960000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q3 2025,2025-09-30,Total current liabilities,33871000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q3 2025,2025-09-30,"Operating lease liability, non-current",1331000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q3 2025,2025-09-30,Total liabilities,35210000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:Liabilities,balance,unaudited
+Q3 2025,2025-09-30,Accumulated deficit,-387023000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q3 2025,2025-09-30,Additional paid-in capital,538940000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q3 2025,2025-09-30,Stockholders' equity,151946000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q3 2025,2025-09-30,Total liabilities and equity,187156000,https://www.sec.gov/Archives/edgar/data/1994702/000119312525277584/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q3 2025,2025-09-30,Share-based compensation,2699000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Depreciation and amortisation,415000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Cash from operations,-43321000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Purchase of securities,72821000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Sale and maturity of securities,95700000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Purchase of property and equipment,2000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Software development,390000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Cash from investing,22557000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Option exercises,1651000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Cash from financing,1488000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Change in cash and restricted cash,-19276000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Interest paid,8000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2025 less H1 2025,cash flow,derived
+Q3 2025,2025-09-30,Research and development,30457000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q3 2025,2025-09-30,General and administrative,8270000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q3 2025,2025-09-30,Operating expenses,38727000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingExpenses,income,unaudited
+Q3 2025,2025-09-30,Loss from operations,-38727000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q3 2025,2025-09-30,Interest income,2000000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q3 2025,2025-09-30,Interest expense,7000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q3 2025,2025-09-30,"Other income (expense), net",-53000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q3 2025,2025-09-30,"Total other income (expense), net",1940000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q3 2025,2025-09-30,Net loss,-36787000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q3 2025,2025-09-30,Comprehensive loss,-36738000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+9M 2025,2025-09-30,Share-based compensation,7378000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+9M 2025,2025-09-30,Depreciation and amortisation,1431000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+9M 2025,2025-09-30,Cash from operations,-120185000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+9M 2025,2025-09-30,Purchase of securities,248672000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+9M 2025,2025-09-30,Sale and maturity of securities,306500000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+9M 2025,2025-09-30,Purchase of property and equipment,6000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+9M 2025,2025-09-30,Software development,590000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+9M 2025,2025-09-30,Cash from investing,57302000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+9M 2025,2025-09-30,Option exercises,1654000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+9M 2025,2025-09-30,Cash from financing,425000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+9M 2025,2025-09-30,Change in cash and restricted cash,-62458000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+9M 2025,2025-09-30,Interest paid,45000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestPaidNet,cash flow,unaudited
+9M 2025,2025-09-30,Research and development,103706000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+9M 2025,2025-09-30,General and administrative,26839000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+9M 2025,2025-09-30,Operating expenses,130545000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingExpenses,income,unaudited
+9M 2025,2025-09-30,Loss from operations,-130545000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingIncomeLoss,income,unaudited
+9M 2025,2025-09-30,Interest income,7189000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InvestmentIncomeInterest,income,unaudited
+9M 2025,2025-09-30,Interest expense,45000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestExpenseNonoperating,income,unaudited
+9M 2025,2025-09-30,"Other income (expense), net",-102000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+9M 2025,2025-09-30,"Total other income (expense), net",7042000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+9M 2025,2025-09-30,Net loss,-123503000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+9M 2025,2025-09-30,Comprehensive loss,-123579000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q4 2025,2025-12-31,Share-based compensation,2702000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Depreciation and amortisation,368000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Cash from operations,-33527000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Purchase of securities,115951000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Sale and maturity of securities,99201000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Purchase of property and equipment,-1000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Software development,538000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Cash from investing,-17287000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Option exercises,333000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Cash from financing,140743000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Change in cash and restricted cash,89929000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Interest paid,370000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,cash flow,derived
+Q4 2025,2025-12-31,Research and development,30014000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,General and administrative,9268000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Operating expenses,39282000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Loss from operations,-39282000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Interest income,1905000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Interest expense,444000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,"Other income (expense), net",17000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,"Total other income (expense), net",1478000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Net loss,-37804000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+Q4 2025,2025-12-31,Comprehensive loss,-37736000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,derived: FY2025 less 9M 2025,income,derived
+FY2025,2025-12-31,Cash and cash equivalents,124093000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,audited
+FY2025,2025-12-31,"Marketable securities, current",155160000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:MarketableSecuritiesCurrent,balance,audited
+FY2025,2025-12-31,Prepaid and other current assets,3700000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,audited
+FY2025,2025-12-31,Total current assets,282953000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AssetsCurrent,balance,audited
+FY2025,2025-12-31,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:RestrictedCashNoncurrent,balance,audited
+FY2025,2025-12-31,"Property and equipment, net",1546000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PropertyPlantAndEquipmentNet,balance,audited
+FY2025,2025-12-31,Operating lease right-of-use assets,3568000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingLeaseRightOfUseAsset,balance,audited
+FY2025,2025-12-31,Finance lease right-of-use assets,305000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:FinanceLeaseRightOfUseAsset,balance,audited
+FY2025,2025-12-31,Other non-current assets,4903000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherAssetsNoncurrent,balance,audited
+FY2025,2025-12-31,Total assets,293826000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:Assets,balance,audited
+FY2025,2025-12-31,Accounts payable,5306000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AccountsPayableCurrent,balance,audited
+FY2025,2025-12-31,Accrued compensation,9990000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,audited
+FY2025,2025-12-31,Total current liabilities,36487000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LiabilitiesCurrent,balance,audited
+FY2025,2025-12-31,"Operating lease liability, non-current",320000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,audited
+FY2025,2025-12-31,Term loan,24743000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LongTermDebtNoncurrent,balance,audited
+FY2025,2025-12-31,Total liabilities,61550000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:Liabilities,balance,audited
+FY2025,2025-12-31,Accumulated deficit,-424827000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,audited
+FY2025,2025-12-31,Additional paid-in capital,657005000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,audited
+FY2025,2025-12-31,Stockholders' equity,232276000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,audited
+FY2025,2025-12-31,Total liabilities and equity,293826000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LiabilitiesAndStockholdersEquity,balance,audited
+FY2025,2025-12-31,Share-based compensation,10080000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ShareBasedCompensation,cash flow,audited
+FY2025,2025-12-31,Depreciation and amortisation,1799000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:DepreciationDepletionAndAmortization,cash flow,audited
+FY2025,2025-12-31,Cash from operations,-153712000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,audited
+FY2025,2025-12-31,Purchase of securities,364623000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,audited
+FY2025,2025-12-31,Sale and maturity of securities,405701000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,audited
+FY2025,2025-12-31,Purchase of property and equipment,5000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,audited
+FY2025,2025-12-31,Software development,1128000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:PaymentsToDevelopSoftware,cash flow,audited
+FY2025,2025-12-31,Cash from investing,40015000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,audited
+FY2025,2025-12-31,Share sales,16940000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromIssuanceOfCommonStock,cash flow,audited
+FY2025,2025-12-31,Option exercises,1987000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,audited
+FY2025,2025-12-31,"Loan drawn, net",24700000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ProceedsFromDebtNetOfIssuanceCosts,cash flow,audited
+FY2025,2025-12-31,Cash from financing,141168000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,audited
+FY2025,2025-12-31,Change in cash and restricted cash,27471000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,audited
+FY2025,2025-12-31,Interest paid,415000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InterestPaidNet,cash flow,audited
+FY2025,2025-12-31,Research and development,133720000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ResearchAndDevelopmentExpense,income,audited
+FY2025,2025-12-31,General and administrative,36107000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:GeneralAndAdministrativeExpense,income,audited
+FY2025,2025-12-31,Operating expenses,169827000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingExpenses,income,audited
+FY2025,2025-12-31,Loss from operations,-169827000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OperatingIncomeLoss,income,audited
+FY2025,2025-12-31,Interest income,9094000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InvestmentIncomeInterest,income,audited
+FY2025,2025-12-31,Interest expense,489000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:InterestExpenseNonoperating,income,audited
+FY2025,2025-12-31,"Other income (expense), net",-85000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:OtherNonoperatingIncomeExpense,income,audited
+FY2025,2025-12-31,"Total other income (expense), net",8520000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NonoperatingIncomeExpense,income,audited
+FY2025,2025-12-31,Income tax,0,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:IncomeTaxExpenseBenefit,income,audited
+FY2025,2025-12-31,Net loss,-161307000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:NetIncomeLoss,income,audited
+FY2025,2025-12-31,Comprehensive loss,-161315000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/,us-gaap:ComprehensiveIncomeNetOfTax,income,audited
+Q1 2026,2026-03-31,Cash and cash equivalents,32194000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q1 2026,2026-03-31,"Marketable securities, current",204252000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q1 2026,2026-03-31,Prepaid and other current assets,5280000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q1 2026,2026-03-31,Total current assets,241726000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:AssetsCurrent,balance,unaudited
+Q1 2026,2026-03-31,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q1 2026,2026-03-31,"Property and equipment, net",1343000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q1 2026,2026-03-31,Operating lease right-of-use assets,8192000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q1 2026,2026-03-31,Finance lease right-of-use assets,198000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q1 2026,2026-03-31,Other non-current assets,5014000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q1 2026,2026-03-31,Total assets,257024000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:Assets,balance,unaudited
+Q1 2026,2026-03-31,Accounts payable,11603000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q1 2026,2026-03-31,Accrued compensation,3114000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q1 2026,2026-03-31,Total current liabilities,29674000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q1 2026,2026-03-31,"Operating lease liability, non-current",6958000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q1 2026,2026-03-31,Total liabilities,61444000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:Liabilities,balance,unaudited
+Q1 2026,2026-03-31,Accumulated deficit,-464555000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q1 2026,2026-03-31,Additional paid-in capital,660230000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q1 2026,2026-03-31,Stockholders' equity,195580000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q1 2026,2026-03-31,Total liabilities and equity,257024000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q1 2026,2026-03-31,Share-based compensation,3171000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+Q1 2026,2026-03-31,Depreciation and amortisation,351000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+Q1 2026,2026-03-31,Cash from operations,-41597000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+Q1 2026,2026-03-31,Purchase of securities,115901000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+Q1 2026,2026-03-31,Sale and maturity of securities,65700000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+Q1 2026,2026-03-31,Cash from investing,-50201000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+Q1 2026,2026-03-31,Option exercises,243000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+Q1 2026,2026-03-31,Cash from financing,-101000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+Q1 2026,2026-03-31,Change in cash and restricted cash,-91899000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+Q1 2026,2026-03-31,Interest paid,568000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InterestPaidNet,cash flow,unaudited
+Q1 2026,2026-03-31,Research and development,30073000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q1 2026,2026-03-31,General and administrative,11294000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q1 2026,2026-03-31,Operating expenses,41367000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingExpenses,income,unaudited
+Q1 2026,2026-03-31,Loss from operations,-41367000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q1 2026,2026-03-31,Interest income,2327000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q1 2026,2026-03-31,Interest expense,667000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q1 2026,2026-03-31,"Other income (expense), net",-21000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q1 2026,2026-03-31,"Total other income (expense), net",1639000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q1 2026,2026-03-31,Net loss,-39728000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q1 2026,2026-03-31,Comprehensive loss,-39921000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526219397/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q2 2026,2026-06-30,Cash and cash equivalents,31806000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q2 2026,2026-06-30,"Marketable securities, current",167621000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q2 2026,2026-06-30,Prepaid and other current assets,7115000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q2 2026,2026-06-30,Total current assets,206542000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:AssetsCurrent,balance,unaudited
+Q2 2026,2026-06-30,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q2 2026,2026-06-30,"Property and equipment, net",1326000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q2 2026,2026-06-30,Operating lease right-of-use assets,7848000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q2 2026,2026-06-30,Finance lease right-of-use assets,112000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q2 2026,2026-06-30,Other non-current assets,3444000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q2 2026,2026-06-30,Total assets,219823000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:Assets,balance,unaudited
+Q2 2026,2026-06-30,Accounts payable,2933000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q2 2026,2026-06-30,Accrued compensation,5481000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q2 2026,2026-06-30,Total current liabilities,22802000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q2 2026,2026-06-30,"Operating lease liability, non-current",6589000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q2 2026,2026-06-30,Term loan,24883000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:LongTermDebtNoncurrent,balance,unaudited
+Q2 2026,2026-06-30,Total liabilities,54274000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:Liabilities,balance,unaudited
+Q2 2026,2026-06-30,Accumulated deficit,-502874000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q2 2026,2026-06-30,Additional paid-in capital,668564000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q2 2026,2026-06-30,Stockholders' equity,165549000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q2 2026,2026-06-30,Total liabilities and equity,219823000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q2 2026,2026-06-30,Share-based compensation,3507000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Depreciation and amortisation,434000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Cash from operations,-40306000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Purchase of securities,31922000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Sale and maturity of securities,68600000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Cash from investing,36130000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Option exercises,1653000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Cash from financing,3788000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Change in cash and restricted cash,-388000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Interest paid,573000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,derived: H1 2026 less Q1 2026,cash flow,derived
+Q2 2026,2026-06-30,Research and development,24788000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q2 2026,2026-06-30,General and administrative,14768000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q2 2026,2026-06-30,Operating expenses,39556000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingExpenses,income,unaudited
+Q2 2026,2026-06-30,Loss from operations,-39556000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q2 2026,2026-06-30,Interest income,1929000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q2 2026,2026-06-30,Interest expense,674000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q2 2026,2026-06-30,"Other income (expense), net",-18000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q2 2026,2026-06-30,"Total other income (expense), net",1237000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q2 2026,2026-06-30,Net loss,-38319000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q2 2026,2026-06-30,Comprehensive loss,-38365000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+H1 2026,2026-06-30,Share-based compensation,6678000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+H1 2026,2026-06-30,Depreciation and amortisation,785000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+H1 2026,2026-06-30,Cash from operations,-81903000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+H1 2026,2026-06-30,Purchase of securities,147823000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+H1 2026,2026-06-30,Sale and maturity of securities,134300000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+H1 2026,2026-06-30,Purchase of property and equipment,293000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+H1 2026,2026-06-30,Software development,255000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+H1 2026,2026-06-30,Cash from investing,-14071000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+H1 2026,2026-06-30,Share sales,2487000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromIssuanceOfCommonStock,cash flow,unaudited
+H1 2026,2026-06-30,Option exercises,1896000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+H1 2026,2026-06-30,Cash from financing,3687000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+H1 2026,2026-06-30,Change in cash and restricted cash,-92287000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+H1 2026,2026-06-30,Interest paid,1141000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestPaidNet,cash flow,unaudited
+H1 2026,2026-06-30,Research and development,54861000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+H1 2026,2026-06-30,General and administrative,26062000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+H1 2026,2026-06-30,Operating expenses,80923000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingExpenses,income,unaudited
+H1 2026,2026-06-30,Loss from operations,-80923000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OperatingIncomeLoss,income,unaudited
+H1 2026,2026-06-30,Interest income,4256000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InvestmentIncomeInterest,income,unaudited
+H1 2026,2026-06-30,Interest expense,1341000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:InterestExpenseNonoperating,income,unaudited
+H1 2026,2026-06-30,"Other income (expense), net",-39000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+H1 2026,2026-06-30,"Total other income (expense), net",2876000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+H1 2026,2026-06-30,Net loss,-78047000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:NetIncomeLoss,income,unaudited
+H1 2026,2026-06-30,Comprehensive loss,-78286000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526344607/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+Q3 2026,2026-09-30,Cash and cash equivalents,31818000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:CashAndCashEquivalentsAtCarryingValue,balance,unaudited
+Q3 2026,2026-09-30,"Marketable securities, current",138754000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:MarketableSecuritiesCurrent,balance,unaudited
+Q3 2026,2026-09-30,Prepaid and other current assets,5686000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,balance,unaudited
+Q3 2026,2026-09-30,Total current assets,176258000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AssetsCurrent,balance,unaudited
+Q3 2026,2026-09-30,"Restricted cash, non-current",551000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:RestrictedCashNoncurrent,balance,unaudited
+Q3 2026,2026-09-30,"Property and equipment, net",1360000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PropertyPlantAndEquipmentNet,balance,unaudited
+Q3 2026,2026-09-30,Operating lease right-of-use assets,7492000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingLeaseRightOfUseAsset,balance,unaudited
+Q3 2026,2026-09-30,Finance lease right-of-use assets,51000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:FinanceLeaseRightOfUseAsset,balance,unaudited
+Q3 2026,2026-09-30,Other non-current assets,3725000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherAssetsNoncurrent,balance,unaudited
+Q3 2026,2026-09-30,Total assets,189437000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:Assets,balance,unaudited
+Q3 2026,2026-09-30,Accounts payable,3402000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AccountsPayableCurrent,balance,unaudited
+Q3 2026,2026-09-30,Accrued compensation,7414000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AccruedEmployeeBenefitsCurrent,balance,unaudited
+Q3 2026,2026-09-30,Total current liabilities,25136000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LiabilitiesCurrent,balance,unaudited
+Q3 2026,2026-09-30,"Operating lease liability, non-current",6189000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingLeaseLiabilityNoncurrent,balance,unaudited
+Q3 2026,2026-09-30,Term loan,24958000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LongTermDebtNoncurrent,balance,unaudited
+Q3 2026,2026-09-30,Total liabilities,56283000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:Liabilities,balance,unaudited
+Q3 2026,2026-09-30,Accumulated deficit,-544815000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:RetainedEarningsAccumulatedDeficit,balance,unaudited
+Q3 2026,2026-09-30,Additional paid-in capital,678119000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:AdditionalPaidInCapitalCommonStock,balance,unaudited
+Q3 2026,2026-09-30,Stockholders' equity,133154000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:StockholdersEquity,balance,unaudited
+Q3 2026,2026-09-30,Total liabilities and equity,189437000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:LiabilitiesAndStockholdersEquity,balance,unaudited
+Q3 2026,2026-09-30,Share-based compensation,3619000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Depreciation and amortisation,274000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Cash from operations,-35367000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Purchase of securities,46152000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Sale and maturity of securities,75200000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Purchase of property and equipment,174000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Software development,351000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Cash from investing,28523000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Share sales,6501000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Option exercises,657000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Cash from financing,6856000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Change in cash and restricted cash,12000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Interest paid,577000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,derived: 9M 2026 less H1 2026,cash flow,derived
+Q3 2026,2026-09-30,Research and development,27023000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+Q3 2026,2026-09-30,General and administrative,15876000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+Q3 2026,2026-09-30,Operating expenses,42899000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingExpenses,income,unaudited
+Q3 2026,2026-09-30,Loss from operations,-42899000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingIncomeLoss,income,unaudited
+Q3 2026,2026-09-30,Interest income,1680000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InvestmentIncomeInterest,income,unaudited
+Q3 2026,2026-09-30,Interest expense,728000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestExpenseNonoperating,income,unaudited
+Q3 2026,2026-09-30,"Other income (expense), net",6000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+Q3 2026,2026-09-30,"Total other income (expense), net",958000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+Q3 2026,2026-09-30,Net loss,-41941000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+Q3 2026,2026-09-30,Comprehensive loss,-41950000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited
+9M 2026,2026-09-30,Share-based compensation,10297000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ShareBasedCompensation,cash flow,unaudited
+9M 2026,2026-09-30,Depreciation and amortisation,1059000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:DepreciationDepletionAndAmortization,cash flow,unaudited
+9M 2026,2026-09-30,Cash from operations,-117270000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInOperatingActivities,cash flow,unaudited
+9M 2026,2026-09-30,Purchase of securities,193975000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToAcquireMarketableSecurities,cash flow,unaudited
+9M 2026,2026-09-30,Sale and maturity of securities,209500000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ProceedsFromSaleAndMaturityOfMarketableSecurities,cash flow,unaudited
+9M 2026,2026-09-30,Purchase of property and equipment,467000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,cash flow,unaudited
+9M 2026,2026-09-30,Software development,606000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:PaymentsToDevelopSoftware,cash flow,unaudited
+9M 2026,2026-09-30,Cash from investing,14452000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInInvestingActivities,cash flow,unaudited
+9M 2026,2026-09-30,Share sales,8988000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ProceedsFromIssuanceOfCommonStock,cash flow,unaudited
+9M 2026,2026-09-30,Option exercises,2553000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ProceedsFromStockOptionsExercised,cash flow,unaudited
+9M 2026,2026-09-30,Cash from financing,10543000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetCashProvidedByUsedInFinancingActivities,cash flow,unaudited
+9M 2026,2026-09-30,Change in cash and restricted cash,-92275000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,cash flow,unaudited
+9M 2026,2026-09-30,Interest paid,1718000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestPaidNet,cash flow,unaudited
+9M 2026,2026-09-30,Research and development,81884000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ResearchAndDevelopmentExpense,income,unaudited
+9M 2026,2026-09-30,General and administrative,41938000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:GeneralAndAdministrativeExpense,income,unaudited
+9M 2026,2026-09-30,Operating expenses,123822000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingExpenses,income,unaudited
+9M 2026,2026-09-30,Loss from operations,-123822000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OperatingIncomeLoss,income,unaudited
+9M 2026,2026-09-30,Interest income,5936000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InvestmentIncomeInterest,income,unaudited
+9M 2026,2026-09-30,Interest expense,2069000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:InterestExpenseNonoperating,income,unaudited
+9M 2026,2026-09-30,"Other income (expense), net",-33000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:OtherNonoperatingIncomeExpense,income,unaudited
+9M 2026,2026-09-30,"Total other income (expense), net",3834000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NonoperatingIncomeExpense,income,unaudited
+9M 2026,2026-09-30,Net loss,-119988000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:NetIncomeLoss,income,unaudited
+9M 2026,2026-09-30,Comprehensive loss,-120236000,https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/,us-gaap:ComprehensiveIncomeNetOfTax,income,unaudited

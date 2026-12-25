@@ -1,0 +1,3222 @@
+{
+ "note": "contacts, locations, named officials and paper lists removed",
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT02282514",
+     "orgStudyIdInfo": {
+      "id": "DIAD.SPS.2014"
+     },
+     "organization": {
+      "fullName": "Northwestern University",
+      "class": "OTHER"
+     },
+     "briefTitle": "Stem Cell Transplantation for Stiff Person Syndrome (SPS)",
+     "acronym": "SPS"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2021-01",
+     "overallStatus": "TERMINATED",
+     "whyStopped": "Could not predict who would respond, relapse or go into remission",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2014-10"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-08-19",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-08-30",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2014-10-30",
+     "studyFirstSubmitQcDate": "2014-10-31",
+     "studyFirstPostDateStruct": {
+      "date": "2014-11-04",
+      "type": "ESTIMATED"
+     },
+     "resultsFirstSubmitDate": "2020-11-16",
+     "resultsFirstSubmitQcDate": "2020-12-09",
+     "resultsFirstPostDateStruct": {
+      "date": "2021-01-06",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2021-01-06",
+     "lastUpdatePostDateStruct": {
+      "date": "2021-01-27",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Northwestern University",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": false
+    },
+    "descriptionModule": {
+     "briefSummary": "Non-myeloablative regimens (as the investigators use herein) are designed to maximally suppress the immune system without destruction of the bone marrow stem cell compartment.\n\nWhen using a non-myeloablative regimen recovery occurs without infusion of stem cells and the stem cells are autologous. While not necessary for recovery, stem cell infusion may shorten the interval of neutropenia and attendant complications. Thus in reality there is no transplant only an autologous supportive blood product.\n\nBased on our encouraging results of non-myeloablative hematopoietic stem cell transplantation, for patients with multiple sclerosis and chronic inflammatory demyelinating polyneuropathy, the investigators will investigate the role of non-myeloablative hematopoietic stem cell transplantation for patients with SPS who require assistance to ambulate.",
+     "detailedDescription": "Pre-study Testing\n\n1. History and physical\n2. Electrocardiogram (EKG)\n3. Dobutamine stress echocardiogram\n4. High-resolution computed tomography of the chest (HRCT)\n5. Blood draw for laboratory tests- these tests will include a complete blood count, evaluating liver and kidney function, assessing immune system, tissue typing, and checking for certain germs that can cause infections, including a pregnancy test for females and prostate-specific antigen (PSA) for male as well as testing for HIV\n6. Pulmonary Function Test (PFT)\n7. Electromyography (EMG)\n8. Magnetic Resonance Imaging (MRI) of the Abdomen and Pelvis\n9. Magnetic Resonance Imaging (MRI) of the Spinal Cord\n10. Magnetic Resonance Imaging (MRI) of the Brain with Gadolinium (only if PERM of cerebellar ataxia)\n11. Colonoscopy\n12. Mammogram (if female)\n13. Timed ambulation\n14. Quality of Life Questionnaires \\[ Short Form (36) Health Survey (SF36) and Barthel Index\\]\n15. Chronic Pain Acceptance Questionnaire (CPAQ)\n16. Rankin Functional Scale\n17. Modified Ashworth Scale\n18. Purkinje Cell Cytoplasmic Antibody, Type 1 (PCA-1), Purkinje Cell Cytoplasmic Antibody, Type 2 (PCA-2) antibody (only if cerebellar ataxia)\n19. Spinocerebellar ataxia (SCA) 1, 2, 3, 4, 5, 6, 7, 8 genes (only if ataxia)\n\nStudy Treatment\n\nStem Cell Collection: Cyclophosphamide 2.0 gm/m2 will be given on day 0, G-CSF 5-10 mcg/kg/day subcutaneous (SQ) will start on day +5 and will continue until apheresis is discontinued. Apheresis will begin when the absolute neutrophil count (ANC) \\> 1.0 x 109/L and continue until \\>2.0 x 106 cluster of differentiation 34 (CD34)+ cells/kg patient weight are cryopreserved. A 10-15 liter apheresis will be performed unless stopped earlier for clinical judgment of toxicity (e.g., numbness, tetany). A maximum of four apheresis will be performed."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ],
+     "keywords": [
+      "Autoimmune Diseases",
+      "Autologous Hematopoietic Stem Cell Transplantation"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 23,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Hematopoietic Stem Cell Transplantation",
+       "type": "EXPERIMENTAL",
+       "description": "The conditioning regimen will be 200 mg/kg of intravenous cyclophosphamide given in 4 equal fractions on days -5 through -2 with intravenous mesna. Rabbit antithymocyte globulin (rATG) (Thymoglobulin\u00ae) will be dosed at 0.5 mg/kg on day-5, 1.0 mg/kg on days -4 and -3, and then 1.5 mg/kg on days -2 and -1. Methylprednisolone 1000 mg will be infused intravenously before each dose of rATG. Autologous hematopoietic stem cells will be infused intravenously on day 0. A granulocyte-colony stimulating factor (G-CSF) 5-10 mcg/kg will be started on day + 5 and continued until neutrophil engraftment. Intravenous Rituxan (500mg) will be administered on days -6 and +1.",
+       "interventionNames": [
+        "Biological: Autologous Hematopoietic Stem Cells",
+        "Drug: Cyclophosphamide",
+        "Drug: Mesna",
+        "Drug: rATG",
+        "Drug: Methylprednisolone",
+        "Drug: G-CSF",
+        "Drug: Rituxan"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Autologous Hematopoietic Stem Cells",
+       "description": "The stem cells will be collected from patient's blood during mobilization. Then the patient will be given high dose chemotherapy in accordance with approved recommendations for use in conditioning regimens for stem cell transplant in autoimmune diseases. Autologous Hematopoietic Stem Cell Transplantation is to re-infuse immature cells that can re-establish blood production and patient's immune system.",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Cyclophosphamide",
+       "description": "An alkylating agent which causes prevention of cell division by forming adducts with DNA",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Cytoxan",
+        "Neosar",
+        "Endoxan"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Mesna",
+       "description": "Medication used to decrease the risk of hemorrhagic cystitis prophylaxis",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Mesnex"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "rATG",
+       "description": "A predominantly lymphocyte-specific immunosuppressive agent which contains antibodies specific to the antigens commonly found on the surface of T cells",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Thymoglobulin"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Methylprednisolone",
+       "description": "Steroid",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Solu-Medrol"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "G-CSF",
+       "description": "Granulocyte-colony stimulating factor; a glycoprotein that stimulates the bone marrow to produce granulocytes and stem cells and release them into the bloodstream",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Neupogen",
+        "Filgrastim",
+        "Granix",
+        "Zarxio"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Rituxan",
+       "description": "A chimeric monoclonal antibody used in the treatment of B cell non-Hodgkin's lymphoma, B cell leukemia, and some autoimmune disorders",
+       "armGroupLabels": [
+        "Hematopoietic Stem Cell Transplantation"
+       ],
+       "otherNames": [
+        "Rituximab"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Overall Survival",
+       "description": "Number of Participants who Did Not Experience Treatment-Related Mortality",
+       "timeFrame": "Mean 3.6 years"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Reduction of Muscle Relaxation Anti-spasmatic Medications",
+       "description": "Decrease (50%) and complete discontinuation of muscle relaxation anti-spasmatic medications",
+       "timeFrame": "Mean 3.6 years"
+      },
+      {
+       "measure": "Short-form 36 Quality of Life Questionnaire (SF-36 QOL)",
+       "description": "Improvement is defined as a statistically significant change in SF-36 QOL score. The scale is 0-100. The lower the score the worse quality of life.",
+       "timeFrame": "mean 3.6 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Diagnosis of Stiff-person Syndrome and\n\n   * Age between 18 and 60 years old\n   * Failure of medically tolerable doses (20-40 mg/day) of diazepam\n   * Failure of either intravenous immunoglobulin (IVIg) and or plasmapheresis\n   * Stiffness in the axial muscles, prominently in the abdominal and thoracolumbar paraspinal muscle leading to a fixed deformity (hyperlordosis)\n   * Superimposed painful spasms precipitated by unexpected noises, emotional stress, tactile stimuli\n   * Confirmation of the continuous motor unit activity in agonist and antagonist muscles by electromyography when off diazepam and anti-spasmatic medications\n   * Absence of neurological or cognitive impairments that could explain the stiffness\n   * Inability to run or walk, or abnormal gait\n2. Diagnosis of a SPS variant- Progressive Encephalomyelitis with Rigidity and Myoclonus (PERM) defined as:\n\n   Acute onset of painful rigidity and muscle spasms in the limbs and trunk\n   * Brainstem dysfunction (nystagmus, opsoclonus, ophthalmoparesis, deafness, dysarthria, dysphagia)\n   * Profound autonomic disturbance.\n   * Positive serology for GAD65 (or amphiphysin) autoantibodies, assessed by immunocytochemistry, western blot or radioimmunoassay (\\>1000 u/ml)\n   * MRI may show increased signal intensity throughout the spinal cord and the brainstem\n3. Diagnosis of a SPS variant - anti-GAD positive cerebellar ataxia\n\n   * Subacute or chronic onset of cerebellar symptoms-gait or limb ataxia, dysarthria, nystagmus\n   * Positive serology for GAD65 (or amphiphysin) autoantibodies, assessed by immunocytochemistry, western blot or radioimmunoassay (\\>1000 u/ml)\n   * Anti-GAD antibody in cerebrospinal fluid\n   * Abnormal MRI imaging of brainstem or cerebellum other than cerebellar atrophy\n   * Negative history of toxin or alcohol\n   * Absence of Vitamin B12 or Vitamin E deficiency\n   * Absence of positive HIV, syphilis or whipple disease\n   * Absence of consanguinity, positive family history for ataxia or positive genetic screen for spinocerebellar ataxia (SCA) 1, SCA 2, SCA 3, SCA 6, SCA 7 or SCA 8 mutation\n\nExclusion Criteria:\n\n* Current or prior history of a malignancy or paraneoplastic syndrome\n* Inability to sign and understand consent and be compliant with treatment\n* Positive pregnancy test\n* Inability to or comprehend irreversible sterility as a possible side effect\n* Amphiphysin antibody positive\n* Left ventricular ejection fraction (LVEF) \\< 45% or ischemic coronary artery disease on dobutamine stress echocardiogram\n* Diffusing capacity of the lungs for carbon monoxide (DLCO) \\< 60% predicted\n* Serum creatinine \\> 2.0 mg/dl\n* Bilirubin \\>2.0 mg/dl\n* Platelet count \\< 100,000 / ul, white blood cell count (WBC) \\< 1,500 cells/mm3\n* History of toxin or alcohol abuse\n* History of Vitamin B12 or Vitamin E deficiency\n* Positive HIV, syphilis, or whipple disease\n* Consanguinity, positive family history for ataxia or positive genetic screen for SCA1, SCA2, SCA3, SCA6, SCA 7 or SCA8 mutation (if ataxia present)\n* Absence of at least one SPS associated antibody such as anti-GAD, or gamma-aminobutyric acid (GABA)-A receptor associated protein, or synaptophysin, or gephyrin, or GABA-transaminase",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "60 Years",
+     "stdAges": [
+      "ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00091897",
+     "orgStudyIdInfo": {
+      "id": "040287"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "IND-BB: 11844, 04-N-0287"
+      }
+     ],
+     "organization": {
+      "fullName": "National Institutes of Health Clinical Center (CC)",
+      "class": "NIH"
+     },
+     "briefTitle": "Rituximab to Treat Stiff Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2011-08",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2004-09"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2007-07",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2009-05",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2004-09-18",
+     "studyFirstSubmitQcDate": "2004-09-18",
+     "studyFirstPostDateStruct": {
+      "date": "2004-09-20",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2011-08-30",
+     "lastUpdatePostDateStruct": {
+      "date": "2011-08-31",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "class": "NIH"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study will test whether rituximab (RITUXAN (Trademark)) can relieve symptoms of stiff person syndrome (SPS), a progressive disease that causes stiffness of the muscles and muscle spasms induced by unexpected noises, touches, or stressful events. People with SPS may have certain proteins in their blood called anti-GAD antibodies that may cause some of the symptoms of the disease. Rituximab, a drug approved to treat lymphomas, targets certain white blood cells that produce antibodies. This study will see if rituximab can also be effective in patients with SPS who have high anti-GAD antibodies.\n\nPatients between 25 and 80 years of age with SPS may be eligible for this study. Candidates are screened with a medical history, physical examination, and blood tests. Participants undergo the following tests and procedures:\n\n* Rituximab or placebo treatment: Patients are randomly assigned to receive two infusions by vein of either rituximab or placebo (a look-alike solution with no active ingredient) 2 weeks apart. The infusions last from 3 to 4 hours, but may take as long as 16 hours if the rate must be slowed for any reason. Patients are followed monthly for up to 6 months and then every 2 months for up to 1 year after treatment.\n* Medical history and interview, physical and neurological examinations: Patients are questioned about their vaccination history, medical, surgical, and psychiatric history, exposure to environmental toxins or viruses, and family and social history, including habits and employment.\n* Blood drawing: Blood samples are collected before the two infusions and at all follow-up visits.\n* Apheresis: For this procedure, which is used to collect white blood cells, blood is collected through a needle in an arm vein, similar to donating blood. The blood flows from the vein through a catheter (plastic tube) into a machine that separates it into its components by centrifugation (spinning). The white cells are removed and the rest of the blood (red cells, plasma and platelets) is returned to the body through a second needle in the other arm. The procedure takes about 60 to 90 minutes.\n* Lumbar puncture (spinal tap): Lumbar puncture is done to sample a small amount of cerebrospinal fluid (CSF, the fluid that bathes the brain and spinal cord), for analysis. For this procedure, the patient is given a local anesthetic and a needle is inserted into the space between the bones in the lower back where the CSF circulates below the spinal cord. A small amount of fluid is withdrawn through the needle.",
+     "detailedDescription": "This study will examine the safety, tolerability, and efficacy of the humanized monoclonal antibody Rituximab to induce a clinical and serological remission in patients with Stiff Person Syndrome (SPS) associated with high anti-GAD antibodies. Rituximab is a monoclonal antibody specific for the common B cell antigen CD20. Its administration depletes pre-B and mature B lymphocytes without altering neutrophils or hematopoietic stem cells. In humans with indolent B cell lymphomas, Rituximab can be safely administered, is well tolerated, promotes selective B cell depletion and lowers the serum IgG and IgM levels. Preliminary experience in some non-malignant antibody-mediated disorders has shown that Rituximab was beneficial in improving the patients' symptoms and reducing antibody level.\n\nSPS is an antibody-mediated autoimmune disease affecting GABA-ergic transmission resulting in incapacitating stiffness and spasms. The anti-GAD antibodies are also produced intrathecally and it is believed to be responsible for the reduction of GABA level in serum and CSF. Although removal or modulation of serum antibodies by plasmapheresis or IVIg results in clinical improvement, a number of patients do not respond or their response is modest and short-lived, and remain with significant disability. The need for more effective therapy prompted us to conduct the present study to examine in a randomized trial if Rituximab is effective in patients with GAD-antibody-positive SPS.\n\nTwenty-four patients will be randomized, in a double blind fashion, to receive placebo or Rituximab given at a fixed dose of 1 GM on Day 1and 1 GM on day 15 (plus or minus 2 days). The primary outcome will be based on measurements of stiffness using the Distribution of Stiffness Index. Secondary outcomes will be measured by the Heightened-Sensitivity Scales. The serum and CSF anti-GAD antibody titers, including intrathecal GAD-specific IgG synthesis, will be monitored before and after treatment. Clearance of GAD-reactive T cells will be also examined in the serum and CSF using T cell clones established from PBL and CSF. It is anticipated that the study will: a) provide a new, immune-based and target-oriented therapy for patients with Stiff Person Syndrome and b) examine the pathogenetic role of anti-GAD antibodies in the cause of the disease."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff Person Syndrome"
+     ],
+     "keywords": [
+      "RITUXAN",
+      "GABA",
+      "B Cells",
+      "Humanized Monoclonal Antibodies",
+      "GAD",
+      "Stiff Person Syndrome",
+      "SPS"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "DOUBLE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 24,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Rituximab or placebo",
+       "type": "EXPERIMENTAL",
+       "description": "Rituximab or placebo is administered through intravenous access on day 1 and again on day 15 (+/- 2 days)",
+       "interventionNames": [
+        "Drug: Rituximab",
+        "Drug: rituximab or placebo"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Rituximab",
+       "armGroupLabels": [
+        "Rituximab or placebo"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "rituximab or placebo",
+       "description": "A fixed dose of Rituximab or placebo 1GM on Day 1 and 1GM on day 15 (+/- 2 days)",
+       "armGroupLabels": [
+        "Rituximab or placebo"
+       ],
+       "otherNames": [
+        "Rituxan"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate the efficacy, safety of the chimeric monoclonal antibody Rituximab to deplete B lymphocytes in patients with Stiff Person Syndrome with high anti-GAD antibodies.",
+       "timeFrame": "2 Years"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "The Heightened Sensitivity Scale will be used as a secondary outcome measure.",
+       "timeFrame": "2 Years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "* INCLUSION CRITERIA:\n\nStiff Person Syndrome with elevated anti-GAD antibody titers.\n\nBetween 25 to 80 years of age.\n\nWillingness to stop IVIg therapy 6 weeks prior to Rituximab/Placebo treatment and for the remainder of the study. \\[If receiving IVIg, patients will be allowed to receive the ongoing non-immunosuppressive drugs used to treat SPS including Diazepam, Neurontin or Baclofen. The dose of these drugs will remain stable throughout the study and unchanged for 6 weeks prior to enrollment.\\]\n\nWillingness and legal ability to give and sign informed study consent.\n\nWillingness to travel to NIH for scheduled protocol studies and treatment.\n\nMen and women of reproductive potential must agree to use an acceptable method of birth control during treatment and for six months after completion of treatment.\n\nAdequate bone marrow, renal, and liver function: ANC greater than 1000/mm(3), BUN/Cr in normal range for age.\n\nPatients with Diabetes (Type II) will be allowed to participate because up to 40% of SPS patients have Diabetes.\n\nPatients with a history of controlled epilepsy will be allowed to participate because up to 5% of SPS patients have mild epilepsy which is easily controlled.\n\nEXCLUSION CRITERIA:\n\nImmunosuppressive drug therapy for SPS at the time of or 6 weeks prior to enrollment and for the remainder of the study. Specifically, candidates may not be taking prednisone, cyclosporine, tacrolimus, azathioprine, mycophenolate mofetil, anti-lymphocyte agents, cyclophosphamide, methotrexate, or other agents whose therapeutic effect is immunosuppressive.\n\nAny medical or social condition that precludes follow-up visits.\n\nAny active malignancy or any history of a hematogenous malignancy or lymphoma. Patients with primary, cutaneous basal cell or squamous cell cancers may be enrolled providing the lesions are treated prior to enrollment.\n\nHistory of a coagulopathy or patients requiring anticoagulation.\n\nAny history of cardiac insufficiency, major vascular disease, or symptomatic coronary artery disease. Patients with cardiomyopathy grade III or IV by the New York Heart Classification will be excluded from this study.\n\nSystemic edema or pulmonary edema.\n\nChronic and severe symptomatic hypotension (SBP less than 100 mmHg).\n\nChronic liver disease or alcoholism.\n\nAny condition, including active infections, that would likely increase the risk of protocol participation or confuse the understanding of the data.\n\nPregnancy. Serum pregnancy test will be performed and must be negative in all women of childbearing potential enrolled in the study.\n\nHistory of active psychiatric disorder that may interfere with participation in the study.\n\nLABORATORY EXCLUSION CRITERIA (AT SCREENING):\n\nHemoglobin: less than 7.0 gm/dL.\n\nPlatelets: less than 100,000/mm.\n\nAST or ALT greater than 2.5 x Upper Limit of Normal unless related to primary disease.\n\nPositive Hepatitis B or C serology (Hep Surface antigen and Hep C hepatitis C antibody).\n\nPositive HIV.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "25 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06242678",
+     "orgStudyIdInfo": {
+      "id": "IRB00098231"
+     },
+     "organization": {
+      "fullName": "Wake Forest University Health Sciences",
+      "class": "OTHER"
+     },
+     "briefTitle": "Evaluating Spinal Cord Stimulation for Stiff Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-06",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-11-01",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-08-21",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2025-10-27",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2024-01-24",
+     "studyFirstSubmitQcDate": "2024-02-01",
+     "studyFirstPostDateStruct": {
+      "date": "2024-02-05",
+      "type": "ACTUAL"
+     },
+     "resultsFirstSubmitDate": "2026-05-14",
+     "resultsFirstSubmitQcDate": "2026-08-06",
+     "resultsFirstPostDateStruct": {
+      "date": "2026-08-31",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-06",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-31",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Wake Forest University Health Sciences",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": false,
+     "isFdaRegulatedDevice": true,
+     "isUsExport": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this prospective pilot study is to gather preliminary evidence evaluating spinal cord stimulation (SCS) as a potential therapy for the treatment of rigidity and painful spasms in patients with stiff person syndrome (SPS), a rare autoimmune neurological condition. The hypothesis is that SCS-mediated clinical improvement occurs through multi-modal mechanisms of action targeting several components of neuronal inhibitory signaling pathways in the spinal cord.",
+     "detailedDescription": "The hypothesis is that SCS-mediated clinical improvement occurs through multi-modal mechanisms of action targeting several components of neuronal inhibitory signaling pathways in the spinal cord."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "NA"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 2,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "SCS trial lead",
+       "type": "EXPERIMENTAL",
+       "description": "placement of spinal cord stimulator trial leads",
+       "interventionNames": [
+        "Device: SCS trial lead"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DEVICE",
+       "name": "SCS trial lead",
+       "description": "placement of spinal cord stimulator trial leads to see if effective in the management of symptoms associated with stiff person syndrome",
+       "armGroupLabels": [
+        "SCS trial lead"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Pain Scores",
+       "description": "baseline pain will be measured on a 0-100 scale, with 100 being the worse level of pain, with improvement in pain level measured immediately prior to removal (kept in up to 10 days), with pain level reassessed at 14 days after trial leads removed to see if returned to baseline",
+       "timeFrame": "Baseline"
+      },
+      {
+       "measure": "Pain Scores",
+       "description": "baseline pain will be measured on a 0-100 scale, with 100 being the worse level of pain, with improvement in pain level measured immediately prior to removal (kept in up to 10 days), with pain level reassessed at 14 days after trial leads removed to see if returned to baseline",
+       "timeFrame": "Day 24"
+      },
+      {
+       "measure": "Michigan Body Map",
+       "description": "The Michigan Body Map (MBM) is a self-report measure to assess body areas of chronic pain with each area of pain marked is scored 1 point. Scores range from 0 to 35, with higher scores indicating more widespread body pain - Maximum score is 35. Higher score denotes more painful areas. It identifies the exact location of the area of recurrent or persistent pain. This map allows for accurate assessment of localized pain and widespread body pain to individualize pain management and track pain progress.",
+       "timeFrame": "baseline"
+      },
+      {
+       "measure": "Michigan Body Map",
+       "description": "The Michigan Body Map (MBM) is a self-report measure to assess body areas of chronic pain with each area of pain marked is scored 1 point. Scores range from 0 to 35, with higher scores indicating more widespread body pain - Maximum score is 35. Higher score denotes more painful areas. It allows a patient to identify the exact location of the area(s) of recurrent or persistent pain. This map allows for accurate assessment of localized pain and widespread body pain to individualize pain management and track pain progress.",
+       "timeFrame": "up to day 10"
+      },
+      {
+       "measure": "Penn Spasm Frequency and Severity Scale",
+       "description": "The first component is a 5 point scale assessing the frequency with which spasms occur ranging from \"0 = No spasms\" to \"4 = Spontaneous spasms occurring more than ten times per hour\". The second component is a 3 point scale assessing the severity of spasms ranging from \"1 = Mild\" to \"3 = Severe\"",
+       "timeFrame": "Baseline"
+      },
+      {
+       "measure": "Penn Spasm Frequency and Severity Scale",
+       "description": "The first component is a 5 point scale assessing the frequency with which spasms occur ranging from \"0 = No spasms\" to \"4 = Spontaneous spasms occurring more than ten times per hour\". The second component is a 3 point scale assessing the severity of spasms ranging from \"1 = Mild\" to \"3 = Severe\"",
+       "timeFrame": "up to day 10"
+      },
+      {
+       "measure": "Pain Disability Index",
+       "description": "The Pain Disability Index (PDI) is a self-report questionnaire that measures the impact of pain on a person's life. The PDI is scored on a scale of 0 to 70, with higher scores indicating a greater degree of disability:\n\n0: No disability 10: Total disability\n\nThe PDI is made up of seven items, each rated on a scale of 0 to 10:\n\nFamily/home, Recreation, Social activity, Occupation, Sexual behavior, Self-care, and Life-support activity.",
+       "timeFrame": "Baseline"
+      },
+      {
+       "measure": "Pain Disability Index",
+       "description": "The Pain Disability Index (PDI) is a self-report questionnaire that measures the impact of pain on a person's life. The PDI is scored on a scale of 0 to 70, with higher scores indicating a greater degree of disability:\n\n0: No disability 10: Total disability\n\nThe PDI is made up of seven items, each rated on a scale of 0 to 10:\n\nFamily/home, Recreation, Social activity, Occupation, Sexual behavior, Self-care, and Life-support activity.",
+       "timeFrame": "up to Day 10"
+      },
+      {
+       "measure": "Pittsburgh Sleep Quality Index (PSQI)",
+       "description": "The PSQI is used to evaluate the overall subjective sleep quality, sleep latency (i.e., how long it takes to fall asleep), sleep duration, habitual sleep efficiency (i.e., the percentage of time in bed that one is asleep), sleep disturbances, use of sleeping medication, and daytime dysfunction. Seven components, each of which has a range of 0-3 points. In all cases, a score of \"0\" indicates no difficulty, while a score of \"3\" indicates severe difficulty. Maximum score is 21, indicative of poor sleep quality. Higher scoring denotes more difficulty in sleep - The global Pittsburgh Sleep Quality Index (PSQI) score ranges from 0 to 21",
+       "timeFrame": "Baseline"
+      },
+      {
+       "measure": "Pittsburgh Sleep Quality Index (PSQI)",
+       "description": "The PSQI is used to evaluate the overall subjective sleep quality, sleep latency (i.e., how long it takes to fall asleep), sleep duration, habitual sleep efficiency (i.e., the percentage of time in bed that one is asleep), sleep disturbances, use of sleeping medication, and daytime dysfunction. Seven components, each of which has a range of 0-3 points. In all cases, a score of \"0\" indicates no difficulty, while a score of \"3\" indicates severe difficulty. Maximum score is 21, indicative of poor sleep quality. Higher scoring denotes more difficulty in sleep - The global Pittsburgh Sleep Quality Index (PSQI) score ranges from 0 to 21",
+       "timeFrame": "up to Day 10"
+      },
+      {
+       "measure": "Fatigue Severity Scale (FSS) Scores",
+       "description": "The FSS is a nine-item questionnaire that uses a seven-point Likert scale to score responses. The scale ranges from 1, which means \"strongly disagree,\" to 7, which means \"strongly agree\". The minimum score is 9 and the maximum score is 63. A higher score indicates more severe fatigue.",
+       "timeFrame": "baseline"
+      },
+      {
+       "measure": "Fatigue Severity Scale (FSS) Scores",
+       "description": "The FSS is a nine-item questionnaire that uses a seven-point Likert scale to score responses. The scale ranges from 1, which means \"strongly disagree,\" to 7, which means \"strongly agree\". The minimum score is 9 and the maximum score is 63. A higher score indicates more severe fatigue.",
+       "timeFrame": "up to day 10"
+      },
+      {
+       "measure": "Patient Health Questionnaire-Depression",
+       "description": "The Patient Health Questionnaire-8 (PHQ-8) is a self-reported scale that measures depressive symptoms over the previous two weeks. The PHQ-8 is scored by adding up the scores for each of the eight items, which range from 0 to 3. The response options for each item are:\n\n0: Not at all\n\n1. Several days\n2. More than half the days\n3. Nearly every day\n\nThe total score ranges from 0 to 24, with higher scores indicating more severe depressive symptoms. The PHQ-8's scoring categories are:\n\n0-4: No significant depressive symptoms 5-9: Mild symptoms 10-14: Moderate symptoms 15-19: Moderately severe symptoms 20-24: Severe symptoms A score of 10 or higher is considered major depression, and a score of 20 or higher is considered severe major depression",
+       "timeFrame": "baseline"
+      },
+      {
+       "measure": "Patient Health Questionnaire-Depression",
+       "description": "The Patient Health Questionnaire-8 (PHQ-8) is a self-reported scale that measures depressive symptoms over the previous two weeks. The PHQ-8 is scored by adding up the scores for each of the eight items, which range from 0 to 3. The response options for each item are:\n\n0: Not at all\n\n1. Several days\n2. More than half the days\n3. Nearly every day\n\nThe total score ranges from 0 to 24, with higher scores indicating more severe depressive symptoms. The PHQ-8's scoring categories are:\n\n0-4: No significant depressive symptoms 5-9: Mild symptoms 10-14: Moderate symptoms 15-19: Moderately severe symptoms 20-24: Severe symptoms A score of 10 or higher is considered major depression, and a score of 20 or higher is considered severe major depression",
+       "timeFrame": "up to day 10"
+      },
+      {
+       "measure": "Generalized Anxiety Disorder",
+       "description": "The GAD-7 is a screening tool that measures the severity of anxiety. It's scored by assigning points to the response categories of \"not at all\", \"several days\", \"more than half the days\", and \"nearly every day\". The total score ranges from 0 to 21.\n\n0-4: Minimal anxiety, no intervention required 5-9: Mild anxiety, monitoring and follow-up recommended 10-14: Moderate anxiety, education about symptoms and therapy services recommended 15-21: Severe anxiety, therapy and medication recommended",
+       "timeFrame": "baseline"
+      },
+      {
+       "measure": "Generalized Anxiety Disorder",
+       "description": "The GAD-7 is a screening tool that measures the severity of anxiety. It's scored by assigning points to the response categories of \"not at all\", \"several days\", \"more than half the days\", and \"nearly every day\". The total score ranges from 0 to 21.\n\n0-4: Minimal anxiety, no intervention required 5-9: Mild anxiety, monitoring and follow-up recommended 10-14: Moderate anxiety, education about symptoms and therapy services recommended 15-21: Severe anxiety, therapy and medication recommended",
+       "timeFrame": "up to day 10"
+      },
+      {
+       "measure": "EuroQOL (EQ-5D-5L)",
+       "description": "An index value of 1 represents the best possible health state, while an index value of \\<0 (variable) represents the worst possible health state.",
+       "timeFrame": "Baseline"
+      },
+      {
+       "measure": "EuroQOL (EQ-5D-5L)",
+       "description": "An index value of 1 represents the best possible health state, while an index value of \\<0 (variable) represents the worst possible health state.",
+       "timeFrame": "up to Day 10"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Is 18 years of age or older at the time that the Informed Consent Form (ICF) is signed.\n* Has been clinically diagnosed with stiff person syndrome\n* Has clinical symptoms of muscle rigidity and spasms in the truncal (including abdominal, thoracic paraspinal, and pectoral) or proximal lower limb musculature\n* Has Cerebrospinal fluid (CSF) Anti-glutamic acid decarboxylase 65 (anti-GAD65) antibodies or serum anti-GAD65 antibodies present at any titer\n* Is currently trying or has tried in the past at least two conventional therapies with insufficient symptomatic relief or intolerable side effects (such as nonsteroidal anti- inflammatory drugs, topical patches/creams/gels/ointments, physical therapy, acupuncture, bracing, assistive devices, and lifestyle modification).\n* If taking oral medications, is willing to maintain a stable regimen for the duration of the study period.\n* Is cleared for an implantable medical device by licensed mental health provider.\n* Is an appropriate candidate for the surgical procedures required in this study based on clinical judgement of the study physician.\n* Is willing to and capable of giving written informed consent.\n* Is willing and able to comply with study-related requirements and procedures and attend scheduled visits.\n\nExclusion criteria:\n\n* Is less than 18 years of age at the time at the time that the Informed Consent Form (ICF) is signed.\n* Has a Body Mass Index (BMI) \\> 45.\n* Has a history of spine surgery or is planning to receive a spinal injection or procedure while participating in the study, unless this procedure can be postponed until after study completion.\n* Has radiological findings or evidence of moderate to severe central spinal canal stenosis or neuroforaminal stenosis at any thoracic level or laterality.\n* Has radiological findings or evidence of moderate/severe central spinal canal stenosis at any cervical or lumbar level.\n* Has had an epidural steroid injection within 6 weeks of enrollment.\n* Has a history of infection of the spine within 6 months of enrollment.\n* Has received intravenous immunoglobulin therapy within 30 days or is unwilling to maintain a stable regimen (no change in dosage or frequency) during the study period.\n* Has a history of opioid misuse or current chronic opioid therapy.\n* Has evidence of a coagulation abnormality or low platelet count (\\<120,000) indicated on Complete Blood Count test at screening, or has a history of abnormal bleeding, or if unable to pause anticoagulation therapy in accordance with accepted guidelines for a spinal cord stimulator trial.\n* Has a current local infection at the anticipated surgical entry site, active systemic infection, or active malignancy.\n* Has a medical condition or pain in other area(s) not intended to be treated in this study, that could interfere with study procedures, accurate pain reporting, and/or confound evaluation of study endpoints, as determined by the Investigator (such as radicular pain, post-herpetic neuralgia, central canal stenosis of the cervical, thoracic or lumbar spine, critical limb ischemia due to peripheral vascular disease, or small vessel disease).\n* Has a history of untreated major depressive disorder, or history of any mental health disorder with psychotic features, such as schizophrenia.\n* Is pregnant (confirmed via pregnancy test) or plans on becoming pregnant during the study period.\n* Has had, within six months of enrollment, a significant untreated addiction to dependency producing medications, alcohol or illicit drugs.\n* Is concomitantly participating in another interventional clinical trial.\n* Is involved in an injury claim for a study-related chronic pain that is under current litigation.\n* Is a recipient of temporary Social Security Disability Insurance (SSDI) benefits due to study related chronic pain.\n* Has a pending or approved worker's compensation claim for study-related chronic pain.\n* Has low English language literacy interfering with the ability to complete study requirements.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "YES",
+     "description": "study results will be shared via publication",
+     "infoTypes": [
+      "STUDY_PROTOCOL"
+     ],
+     "timeFrame": "after study completion"
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00030940",
+     "orgStudyIdInfo": {
+      "id": "020122"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "02-N-0122"
+      }
+     ],
+     "organization": {
+      "fullName": "National Institutes of Health Clinical Center (CC)",
+      "class": "NIH"
+     },
+     "briefTitle": "Cause, Development, and Progression of Stiff-Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2007-12-28",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2002-02-11"
+     },
+     "completionDateStruct": {
+      "date": "2007-12-28"
+     },
+     "studyFirstSubmitDate": "2002-02-14",
+     "studyFirstSubmitQcDate": "2002-02-14",
+     "studyFirstPostDateStruct": {
+      "date": "2002-02-15",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2017-06-30",
+     "lastUpdatePostDateStruct": {
+      "date": "2017-07-02",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "class": "NIH"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study will explore the role of various immune factors involved in producing the disease symptoms in stiff-person syndrome (SPS) and follow disease progression in patients. SPS is a progressive disease in which unexpected noises, touches or stressful events set off muscle spasms and stiffness. It is thought to be an autoimmune disease in which the body produces antibodies that attack certain healthy tissues. A better understanding of the disease may help researchers design new therapies.\n\nPatients of any age with SPS may be eligible for this study, except those who:\n\n* Lack of serum anti-GAD antibodies\n* Have very advanced disease that precludes traveling\n* Have severe cardiovascular, renal, or other end-organ-disease states\n\nCandidates will be screened with a medical history and physical and neurological examinations to confirm the diagnosis of SPS.\n\nAfter screening, those enrolled in the study will be followed at the NIH Clinical Center every 6 months for 2 years (months 6, 12, 18, and 24) to have the following tests and procedures:\n\n* Physical and neurological examinations and review of symptoms (every visit)\n* Blood draw for routine tests and for research studies (every visit)\n* Stiffness assessment (every visit) - Patients are asked a series of questions about their stiffness, which physicians rate according to the number of stiff areas (e.g., 0-no stiff areas; 1-stiffness of the lower trunk; 2-stiffness of the upper trunk, etc.).\n* Lymphapheresis (at the beginning of the study and at 12 months) - This is a procedure for collecting large quantities of white blood cells. A needle is placed in a vein in the arm. Blood flows from the vein through a plastic tube (catheter) into a machine that spins the blood, separating it into its components. The white blood cells (lymphocytes) are removed, and the rest of the blood-plasma, red cells and platelets-is returned to the body through a second needle placed in the other arm.\n* Electrophysiologic studies - These studies include electromyography and nerve conduction testing. For electromyography, a small needle is inserted into a few muscles and the patient is asked to relax or to contract the muscles. The electrical activity of the muscle cells is recorded and analyzed by a computer. For nerve conduction testing, nerves are stimulated through small wire electrodes attached to the skin, and the response is recorded and analyzed.\n* Lumbar puncture (at the beginning of the study and at 12 months) - This procedure is done to examine the cerebrospinal fluid (CSF), which bathes the brain and spinal cord. After a local anesthetic is administered, a needle is inserted in the space between the bones in the lower back where the CSF circulates below the spinal cord. About 2 tablespoons of fluid is collected through the needle.",
+     "detailedDescription": "Stiff-person syndrome (SPS) is a progressive neurological disorder characterized by stiffness of the trunk or limb muscles and frequent muscle spasms induced by unexpected visual, auditory, or somatosensory stimuli. It is an incapacitating disorder that leads to recurrent falls and impaired ambulation. The cause of the disease is unknown but an autoimmune pathogenesis is implicated based on its association with other autoimmune diseases and auto-antibodies, specific HLA haplotypes and high titer antibodies against GAD, the rate-limiting enzyme for the synthesis of GABA. Understanding the autoimmune mechanisms of SPS is fundamental to refine the diagnostic criteria and develop specific therapies. The goals of this study are: a) define the natural history of SPS in a homogeneous cohort of patients, b) explore a pathogenetic link between SPS and viral infections based on the known peptide homology between GAD and certain viruses and c) establish GAD-specific T-cell clones and search for candidate antigenic epitopes using synthetic peptide libraries. Collected clinical data will be used to delineate the rate of disease progression and the frequency of association with other autoimmune illnesses, auto-antibodies, or malignancies. It is anticipated that the knowledge acquired from the study will help us understand the mechanism of the disease and design antigen-specific therapeutic strategies. This is an investigative study intended to define the natural history and pathogenesis of SPS. No new therapy will be provided except of standard care."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ],
+     "keywords": [
+      "Antigenic Epitopes",
+      "Glutamic Acid Decarboxylase (GAD)",
+      "Auto-antibodies",
+      "Stiffness Index",
+      "SPS",
+      "Anti-GAD",
+      "MR Spectroscopy",
+      "GAD",
+      "Stiff Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "enrollmentInfo": {
+      "count": 40
+     }
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "* INCLUSION CRITERIA:\n\nAll patients who fulfill the recently revised clinical criteria for SPS.\n\nEXCLUSION CRITERIA:\n\nLack of anti-GAD antibodies in the serum;\n\nVery advanced disease state that precludes traveling;\n\nSevere cardiovascular, renal, or other end-organ-disease states.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "25 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07341828",
+     "orgStudyIdInfo": {
+      "id": "KY2025-1015"
+     },
+     "organization": {
+      "fullName": "Huashan Hospital",
+      "class": "OTHER"
+     },
+     "briefTitle": "A Study of C-CAR168 in the Treatment of Central Nervous System Autoimmune Diseases Refractory to Standard Therapy"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-12",
+     "overallStatus": "NOT_YET_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-02",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2029-02",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-01-06",
+     "studyFirstSubmitQcDate": "2026-01-06",
+     "studyFirstPostDateStruct": {
+      "date": "2026-01-14",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-01-13",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-01-15",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Huashan Hospital",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Shanghai AbelZeta Ltd.",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": false,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "This is an investigator-initiated, single-center, open-label study of C-CAR168, an autologous bi-specific CAR-T therapy targeting CD20 and BCMA, for the treatment of adult patients with central nervous system autoimmune diseases refractory to standard therapy"
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Multiple Sclerosis (MS)",
+      "Neuromyelitis Optica Spectrum Disorders (NMOSD)",
+      "Autoimmune Encephalitis",
+      "Stiff Person Syndrome"
+     ],
+     "keywords": [
+      "CD20/BCMA-directed CAR-T cells"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 15,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "C-CAR168",
+       "type": "EXPERIMENTAL",
+       "description": "Autologous C-CAR168 administered by intravenous (IV) infusion",
+       "interventionNames": [
+        "Biological: CD20/BCMA-directed CAR-T cells"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "CD20/BCMA-directed CAR-T cells",
+       "description": "Autologous 2nd generation CD20/BCMA-directed CAR-T cells, single infusion intravenously",
+       "armGroupLabels": [
+        "C-CAR168"
+       ],
+       "otherNames": [
+        "C-CAR168"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence and severity of Adverse Events [Safety and Tolerability]",
+       "description": "Incidence and severity of adverse events (AE) and serious adverse events (SAE) within three months following infusion",
+       "timeFrame": "Throughout the first 3 months follow up period completion"
+      },
+      {
+       "measure": "The subsequent recommended dose of C-CAR168 in patients with central nervous system autoimmune diseases refractory to standard therapy",
+       "description": "Based on the assessment of overall safety profile",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Incidence and severity of adverse events (AE)",
+       "description": "Incidence and severity of adverse events (AE) and serious adverse events (SAE) during the study",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "MS: No Evidence of Disease Activity-3 (NEDA-3)",
+       "description": "Proportion of participants achieving NEDA-3 at 6 months post-infusion and during the study period",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "MS and NMOSD: Expanded Disability Status Scale (EDSS)",
+       "description": "Change from baseline in EDSS at 6 months and 24 months post-infusion. EDSS and its associated functional system (FS) score provide a system for quantifying disability and monitoring changes in the level of disability over time. EDSS consists of 7 FS (visual FS, brainstem FS, pyramidal FS, cerebellar FS, sensory FS, bowel and bladder FS, and cerebral FS) which are used to derive EDSS score ranging from 0 (normal neurological exam) to 10 (death).",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "MS and NMOSD: MRI",
+       "description": "Number of T1 gadolinium-enhancing lesions and new or enlarging T2 lesions, as well as their change from baseline, at 6 months and 24 months post-infusion. Change from baseline in total T2 lesion volume, gray matter volume (GMV), white matter volume (WMV), and brain volume (BV), as well as annualized-brain volume loss (a-BVL), at 6 months and 24 months post-infusion",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Autoimmune Encephalitis (AiE): Clinical Assessment Scale in Autoimmune Encephalitis (CASE)",
+       "description": "Change from baseline in CASE at 6 months and 24 months post-infusion. The Clinical Assessment Scale in Autoimmune Encephalitis (CASE) has a score range from 0 to 27, and higher scores indicate a worse clinical outcome.",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "MS, NMOSD and AiE: Annualized Relapse Rate (ARR)",
+       "description": "ARR at 6 months and 24 months post-infusion",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Stiff-Person Syndrome (SPS): Distribution of Stiffness Index (DSI)",
+       "description": "Change from baseline in DSI at 6 months and 24 months post-infusion. Distribution of Stiffness Index (DSI) is a validated indicator or stiffness. Scores range from 0 to 6 and reflect the extent of stiffness. Higher scores indicate a worse outcome.",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "SPS: Heightened Sensitivity Score (HSS)",
+       "description": "Change from baseline in HSS at 6 months and 24 months post-infusion. Heightened Sensitivity Score (HSS) measures changes in the frequency of spasms. Scores range from 0 to 7. Higher scores indicate a worse outcome.",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Pharmacokinetics (PK): Maximal plasma concentration (Cmax)",
+       "description": "Cmax of C-CAR168 in peripheral blood",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "PK: Time to reach the maximal plasma concentration (Tmax)",
+       "description": "Tmax of C-CAR168 in peripheral blood",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "PK: Duration in peripheral blood (Tlast)",
+       "description": "Tlast of C-CAR168 in peripheral blood",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "PK: Area under curve (AUC)",
+       "description": "AUC of C-CAR168 in peripheral blood",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Pharmacodynamics (PD): Depletion of peripheral blood B cells, plasma cells, and CD20dim T cells",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "PD: Decline of serum immunoglobulin",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      }
+     ],
+     "otherOutcomes": [
+      {
+       "measure": "Serum cytokines changes",
+       "description": "Detection of serum cytokines changes over time by flow cytometry",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Soluble BCMA changes in peripheral blood",
+       "description": "Detection of soluble BCMA changes in peripheral blood by Enzyme Linked ImmunoSorbent Assay (ELISA)",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      },
+      {
+       "measure": "Changes in CSF CAR DNA copy number and CAR-T cells",
+       "description": "Detection of changes in CSF CAR DNA copy number and CAR-T cells by quantitative polymerase chain reaction (qPCR) and flow cytometry",
+       "timeFrame": "Throughout the first 24 months follow up period completion"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 to 70 years old at the time of signing the Informed Consent Form (ICF).\n* Diagnosed as Multiple Sclerosis (MS)/Neuromyelitis Optica Spectrum Disorders (NMOSD)/Autoimmune Encephalitis(AiE)/Stiff Person Spectrum Disorder(SPSD) according to recognized diagnostic criteria for at least 6 months.\n* Prior treatment failure with standard therapy.\n* Adequate bone marrow, coagulation, cardiopulmonary, liver and renal function.\n\nExclusion Criteria:\n\n* Hepatitis B Virus (HBV), Hepatitis C Virus (HCV), Human Immunodeficiency Virus (HIV), Treponema Pallidum (TP) positive, Cytomegalovirus (CMV) DNA positive, Epstein-Barr Virus (EBV) DNA positive.\n* Uncontrolled active infection.\n* Live vaccine injection within 4 weeks prior to signing the ICF.\n* Major organ transplantation history or bone marrow/hematopoietic stem cell transplantation history.\n* Severe cardiovascular diseases within the past 6 months prior to screening.\n* A history of \u2265 Grade 2 bleeding within 4 weeks prior to screening, or requiring long-term anticoagulants treatment.\n* Inadequate washing time for previous treatment.\n* Previously treated with CAR-T cell products or genetically modified T cell therapies.\n* Pregnant or lactating women.\n* Severe central nervous system diseases or pathological changes.\n* Malignancy history within 5 years prior to signing the ICF.\n* Any contraindication to lumbar puncture.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "70 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06528392",
+     "orgStudyIdInfo": {
+      "id": "STUDY006922"
+     },
+     "organization": {
+      "fullName": "University of South Florida",
+      "class": "OTHER"
+     },
+     "briefTitle": "Efgartigimod for Stiff Person Syndrome (ESPS)",
+     "acronym": "ESPS"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-04",
+     "overallStatus": "NOT_YET_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2025-04-01",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-12-31",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-12-31",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-07-25",
+     "studyFirstSubmitQcDate": "2024-07-25",
+     "studyFirstPostDateStruct": {
+      "date": "2024-07-30",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2025-04-10",
+     "lastUpdatePostDateStruct": {
+      "date": "2025-04-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "University of South Florida",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The goal of this clinical trial is to examine the proportion of patients with stiff person syndrome with no worsening in stiffness and/or spasms while on efgartigimod-hyaluronidase (EFD) when compared to their current treatment. The main questions it aims to answer are:\n\n* proportion of patients with stiff person syndrome with no worsening in DSI and HSS scores\n* whether there are changes in laboratory values, vital signs, electrocardiogram, or depression, and suicide risk during the trial, as well as the incidence of any adverse events.\n\nParticipants will come to the clinic up to 18 times and have up to 5 phone call visits during the course of the trial. During these visits a variety of measures will be collected, including blood samples, neurological and physical exams, patient reported outcomes on stiffness, spasms, depression, and suicide risk."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ],
+     "keywords": [
+      "Stiff-Person Syndrome",
+      "Efgartigimod"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "interventionModelDescription": "This is an exploratory, single arm treatment, non-inferiority trial.",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 10,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "subcutaneous Efgartigimod-hyaluronidase (EFG)",
+       "type": "EXPERIMENTAL",
+       "description": "Participants with GAD65-antibody positive SPS will be given subcutaneous Efgartigimod-hyaluronidase (EFG).",
+       "interventionNames": [
+        "Biological: Efgartigimod"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Efgartigimod",
+       "description": "Efgartigiomd-hyaluroidase (EFG) is a neonatal Fc receptor (FcRn) inhibitor, which blocks the recycling of Immunoglobulin G (IgG), including pathogenic IgG",
+       "armGroupLabels": [
+        "subcutaneous Efgartigimod-hyaluronidase (EFG)"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Distribution of Stiffness Index (DSI)",
+       "description": "DSI is a validated indicator or stiffness. Scores range from 0 to 6 and reflect the extent of stiffness. One point is given for stiffness in each of the following areas: lower trunk, upper trunk, legs, arms, face and abdomen.",
+       "timeFrame": "From enrollment to the end of treatment at week 13"
+      },
+      {
+       "measure": "heightened sensitivity score (HSS)",
+       "description": "HSS measures changes in the frequency of spasms. Scores range from 1 to 7; one point given for each source or type of spasm: unexpected noises, visual stimuli, somatosensory stimuli, voluntary activities, emotional upset or stress, no specific stimuli, or nocturnal spasms.",
+       "timeFrame": "From enrollment to end of treatment at week 13"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Proportion of patients with SPS who are treatment responders",
+       "description": "Proportion of patients with SPS who are treatment responders, defined as: \\>= 2 points reduction in the distribution of stiffness index (DSI) AND \\>= 1 point reduction in heightened sensitivity score (HSS)",
+       "timeFrame": "enrollment to end of 13 weeks"
+      },
+      {
+       "measure": "The duration of time patients maintain responder status",
+       "description": "A responder is defined as one having \\>= 2 points reduction in the distribution of stiffness index (DSI) AND \\>= 1 point reduction in heightened sensitivity score (HSS)",
+       "timeFrame": "from enrollment to end of treatment at week 13"
+      },
+      {
+       "measure": "Modified Rankin Scale",
+       "timeFrame": "From enrollment to end of treatment at week 13"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age 18-80, men and women, capable of giving informed consent.\n2. Must have unexplained stiffness of limb and axial (trunk) muscles and involuntary striated muscle spasms.\n3. DSI and HHS must be \\>=2 (to allow for detection of improvement).\n4. Presence of serum (or CSF) anti-GAD antibodies regardless of titers.\n5. Stable dosage for at least two months before screening visit with antispasmodics (muscle relaxants, benzodiazepines, baclofen).\n6. Women with children bearing potential must be willing to use highly effective contraception method during and for a minimum of 90 days after the last dose of IP.\n\nExclusion Criteria:\n\n1\\. Exclusionary conditions:\n\n1a. type 1 DM\n\n1b. Cancer, except basal cell skin cancer\n\n1c. Infections: HIV, Hepatitis B or C, clinically significant active infection not sufficiently resolved in the investigator's opinion\n\n1d. Serum IgG (\\<6 g/L) at screening\n\n1e. pregnancy/breast feeding. 2. Exclusionary medications: rituximab within 6 months of screening. 3. IVIG or PLEX treatment 4 weeks prior to screening. 4. History of any type of solid organ or bone marrow transplant.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "UNDECIDED",
+     "description": "IPD will be shared between designated study sites during the trial. After the end of the trial data may be shared but this has yet to be determined."
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07804004",
+     "orgStudyIdInfo": {
+      "id": "CRSP-AID-502"
+     },
+     "organization": {
+      "fullName": "CRISPR Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Safety and Efficacy Study Evaluating CTX112 in Subjects With Refractory Neurologic Autoimmune Disease",
+     "acronym": "CRSP-AID-502"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-12",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-11-20",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2029-12-30",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2029-12-30",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-08-12",
+     "studyFirstSubmitQcDate": "2026-08-31",
+     "studyFirstPostDateStruct": {
+      "date": "2026-09-04",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-12-02",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-12-09",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "CRISPR Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1/2 trial evaluating the safety and preliminary efficacy of CTX112 in adult participants with neurological autoimmune diseases (AIDs), including Progressive Multiple Sclerosis, relapsing Neuromyelitis Optica Spectrum Disorder, relapsing Myelin Oligodendrocyte Glycoprotein Antiody-Associated Disease, refractory AutoImmune Encephalitis, and refractory Stiff Person Syndrome",
+     "detailedDescription": "This trial will evaluate the safety and preliminary efficacy of CTX112 in adult participants with Progressive Multiple Sclerosis (PMS), relapsing Neuromyelitis Optica Spectrum Disorder (NMOSD), relapsing Myelin Oligodendrocyte Glycoprotein Antiody-Associated Disease (MOGAD), refractory AutoImmune Encephalitis (AIE), and refractory Stiff Person Syndrome (SPS). PMS, NMOSD, MOGAD, AIE, and SPS are neurological AIDs where B cells play a significant role. Compartmentalized central nervous system (CNS) inflammation can also occur, leaving a proportion of patients unresponsive to biologics, including clusters of differentiation 19 and 20 (CD19 and CD20)-monoclonal antibodies (mAbs). Both anti-CD19 and anti-CD20 mAbs penetrate the blood-brain barrier (BBB) poorly, limiting the degree of B-cell depletion attainable within the CNS compartment. No curative treatment exists for these conditions, and despite the best available therapies a substantial proportion of patients continue to experience relapses and/or accruing disability and suffer from low quality of life combined with high morbidity and mortality. Current options focus largely on treating or preventing relapses, typically with peripherally acting agents that require repeated parenteral administration. This underscores an urgent need for novel therapies able to cross the BBB and target the CNS B-cell compartment, thereby potentially eliciting a deep immune reset and durable remission in patients who have failed multiple lines of standard therapy. Preliminary evidence suggests that chimeric antigen receptor (CAR) T cells may offer long-lasting benefits, with extended treatment-free remissions and a manageable safety and tolerability profile.CTX112 is a CD19 directed CAR-T cell immunotherapy comprised of allogeneic T cells prepared for the treatment of refractory autoimmune diseases. The cells are collected from healthy adult volunteer donors and are genetically modified ex vivo using CRISPR-Cas9 (clustered regularly interspaced short palindromic repeats/ CRISPR-associated protein 9) gene editing components (single guide RNA and Cas9 nuclease). As with autologous CD19-targeting CAR T cell therapy, CTX112 has the potential to generate clinical responses in patients with PMS, relapsing NMOSD, relapsing MOGAD, refractory AIE and SPS following a one-time treatment, but with the benefit of immediate availability and without the need for the patient to undergo apheresis for collection of T cells.\n\nThis trial may enroll up to 220 participants. The total duration of trial intervention for each participant is up to 5 years."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Progressive Multiple Sclerosis (PMS)",
+      "Neuromyelitis Optica",
+      "Myelin Oligodendrocyte Glycoprotein Antibody-associated Disease",
+      "Autoimmune Encephalitis",
+      "Stiff-Person Syndrome"
+     ],
+     "keywords": [
+      "CD19",
+      "CTX112",
+      "Zugocabtagene geleucel",
+      "zugo-cel",
+      "CAR-T",
+      "PMS",
+      "Relapsing NMOSD",
+      "Relapsing MOGAD",
+      "Refractory AIE",
+      "Refractory SPS"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 220,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "CTX112",
+       "type": "EXPERIMENTAL",
+       "description": "Administered by IV infusion following lymphodepleting chemotherapy",
+       "interventionNames": [
+        "Biological: CTX112"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "CTX112",
+       "description": "CTX112 is a CD19-directed T-cell immunotherapy comprised of allogeneic T cells genetically modified ex vivo using CRISPR-Cas9 gene editing components",
+       "armGroupLabels": [
+        "CTX112"
+       ],
+       "otherNames": [
+        "Zugocabtagene geleucel",
+        "zugo-cel"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate the safety of CTX112 in adult participants with neurological autoimmue disorders, including PMS, relapsing NMOSD, relapsing MOGAD, refractory AIE, and refractory SPS.",
+       "description": "Incidence of dose-limiting toxicities.",
+       "timeFrame": "From CTX112 infusion up to 28 days post infusion"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To assess the pharmacodynamics response to CTX112 in adults with neurological autoimmune disorders",
+       "description": "Number of B cells in blood over time.",
+       "timeFrame": "From CTX112 infusion up to 24 months post-infusion"
+      },
+      {
+       "measure": "To assess the pharmacokinetics (PK) of CTX112 in adults with neurological autoimmune disorders.",
+       "description": "Levels of CTX112 in blood over time.",
+       "timeFrame": "From CTX112 infusion up to 24 months post-infusion."
+      },
+      {
+       "measure": "To assess the preliminary efficacy of CTX112 in adults with PMS.",
+       "description": "For participants with PMS, outcomes include but are not limited to, change from baseline in Expanded Disability Status Scale (EDSS) score",
+       "timeFrame": "From CTX112 infusion up to Month 6, Month 12, Month 18, and Month 24"
+      },
+      {
+       "measure": "To assess the preliminary efficacy of CTX112 in adults with NMOSD.",
+       "description": "For participants with NMOSD, outcomes include but are not limited to, annualized rate of relapses",
+       "timeFrame": "From CTX112 infusion up to Month 6, Month 12, Month 18, and Month 24"
+      },
+      {
+       "measure": "To assess the preliminary efficacy of CTX112 in adults with MOGAD",
+       "description": "For participants with MOGAD, outcomes include but are not limited to annualized rate of relapses",
+       "timeFrame": "From CTX112 infusion up to Month 6, Month 12, Month 18, and Month 24"
+      },
+      {
+       "measure": "To assess the preliminary efficacy of CTX112 in adults with AIE",
+       "description": "For participants with AIE, outcomes include but are not limited to, change from baseline in the Modified Rankin Score (mRS) score",
+       "timeFrame": "From CTX112 infusion up to Month 6, Month 12, Month 18, and Month 24"
+      },
+      {
+       "measure": "To assess the preliminary efficacy of CTX112 in adults with SPS",
+       "description": "For participants with SPS, outcomes include but are not limited to, change from baseline in Modified Rankin Score(mRS) score",
+       "timeFrame": "From CTX112 infusion up to Month 6, Month 12, Month 18, and Month 24"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \u226518 years and \\<70 years at screening.\n2. Body weight \\>40 kg.\n3. Participants must voluntarily sign a written informed consent and be willing and able to comply with all trial requirements. Legal authorized representative, additional assent and witness may be used as appropriate.\n4. Adequate hematologic, renal, liver, cardiac and pulmonary function.\n5. Participants must agree to use acceptable methods of contraception.\n6. Willing and able to comply with scheduled visits, treatment plan, laboratory tests, contraceptive guidelines, and other trial procedures.\n7. Confirmed diagnosis of PMS, relapsing NMOSD, relapsing MOGAD, refractory AIE, and refractory SPS\n\nExclusion Criteria:\n\n1. Prior treatment with any gene therapy or genetically modified cell therapy.\n2. Prior solid organ (e.g., heart, liver, kidney, lung) transplant or hematopoietic cell transplant.\n3. Presence of another clinically significant central nervous (CNS) pathology or another condition that in the opinion of the investigator may increase CART cell-related toxicities or confound disease assessments for the main indication.\n4. Presence of other active autoimmune disease or other conditions that are likely to pose increased safety risks and/or confound disease assessments, or pose significant risk to those receiving CART cell therapy.\n5. Presence or history of certain bacterial, viral or fungal infection.\n6. Malignancy in the last 5 years (with the exception of cancers deemed to be low likelihood for recurrence).\n7. History or current diagnosis that requires uninterrupted, ongoing anticoagulation.\n8. Pregnant or lactating.\n9. Presence or history of disease requiring treatment that is not compatible with the study protocol; presence or history of other conditions that are not compatible with the study protocol.\n10. History of suicide attempts within 3 years prior to screening.\n11. Any contraindications to lumbar puncture or MRI scans",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "70 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07403188",
+     "orgStudyIdInfo": {
+      "id": "KYV101-004"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "2024-511198-31-00",
+       "type": "CTIS"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Long-Term Follow-Up Study for Participants Previously Treated With KYV-101",
+     "acronym": "KYSA-4"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-02",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2025-11-24",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2041-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2041-01",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2025-12-18",
+     "studyFirstSubmitQcDate": "2026-02-03",
+     "studyFirstPostDateStruct": {
+      "date": "2026-02-11",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-02-03",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-02-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this long-term follow-up (LTFU) study is to collect delayed adverse events (AEs) and understand the persistence of KYV-101 (autologous CAR T cell product; gene-modified product), in participants who have been administered KYV-101 (gene-modified product; autologous CAR T cell product).\n\nThis LTFU protocol will be open to any participant who received at least one infusion of KYV-101 in a previous Kyverna sponsored clinical trial or Investigator Initiated Trial (IIT)."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Refractory Lupus Nephritis",
+      "Myasthaenia Gravis",
+      "Stiff Person Syndrome",
+      "Rheumatoid Arthritis (RA)",
+      "Multiple Sclerosis",
+      "Dermatomyositis",
+      "Systemic Sclerosis (SSc)"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "patientRegistry": false,
+     "designInfo": {
+      "observationalModel": "OTHER",
+      "timePerspective": "PROSPECTIVE"
+     },
+     "enrollmentInfo": {
+      "count": 70,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Cohort 1",
+       "interventionNames": [
+        "Drug: KYV-101"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "KYV-101",
+       "description": "Autologous fully-human anti-CD19 chimeric antigen receptor T-cell (CD19 CAR T) product.",
+       "armGroupLabels": [
+        "Cohort 1"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Number of participants with treatment-related adverse events (AEs) as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or recurrent malignancies as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or exacerbation of a pre-existing neurologic disorder as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new or exacerbation of a prior rheumatologic or other autoimmune disorder as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new hematologic disorders as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with new infections as assessed by CTCAE v6.0 through Year 15 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 15 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Replication-Competent Lentivirus (RCL) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Chimeric Antigen Receptor (CAR) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "Number of participants with positive Anti-Drug-Antibody (ADA) laboratory test results through Year 5 of long-term follow-up (LTFU).",
+       "timeFrame": "Up to 5 years from study entry"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "For lupus nephritis participants, number of participants administered glucocorticoids and other immunosuppressants through Year 2 after KYV101 infusion.",
+       "timeFrame": "Up to 2 years from first KYV-101 infusion"
+      },
+      {
+       "measure": "For stiff-person syndrome participants, change in time required (in seconds) to complete the Timed 25-foot Walk (T25-FW) through Year 4 of LTFU.",
+       "description": "For stiff-person syndrome participants, change in time required (in seconds) from baseline to complete the Timed 25-foot Walk (T25-FW) test as assessed by the investigator through Year 4 of long-term follow-up (LTFU). The T25-FW test is a quantitative mobility and leg function performance test based on a timed 25-foot walk, with shorter times indicating better mobility and improved disease severity.",
+       "timeFrame": "Up to 4 years from study entry"
+      },
+      {
+       "measure": "For myasthenia gravis participants, change in score on the Myasthenia Gravis Activities of Daily Living (MG-ADL) questionnaire through Year 5 of LTFU.",
+       "description": "For myasthenia gravis participants, change in score from baseline on the Myasthenia Gravis Activities of Daily Living (MG-ADL) questionnaire as assessed by the investigator through Year 5 of long-term follow-up (LTFU). The MG-ADL questionnaire is a quantitative functional status instrument, with scores ranging from 0 to 24, with a higher score indicating worse disease severity.",
+       "timeFrame": "Up to 5 years from study entry"
+      },
+      {
+       "measure": "For myasthenia gravis participants, change in score on the Quantitative Myasthenia Gravis (QMG) questionnaire through Year 5 of LTFU.",
+       "description": "For myasthenia gravis participants, change in score from baseline on the Quantitative Myasthenia Gravis (QMG) questionnaire as assessed by the investigator through Year 5 of long-term follow-up (LTFU). The QMG questionnaire is a quantitative muscle strength and endurance/fatigability instrument, with scores ranging from 0 to 39, with a higher score indicating worse disease severity.",
+       "timeFrame": "Up to 5 years from study entry"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Provided informed consent for the LTFU study\n* Received at least 1 infusion of KYV-101 as part of a previous KYV-101 parent treatment protocol\n\nExclusion Criteria:\n\n* Not applicable",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ],
+     "studyPopulation": "Participants who received at least 1 infusion of KYV-101 in a previous KYV-101 treatment clinical study",
+     "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03829826",
+     "orgStudyIdInfo": {
+      "id": "18P.420"
+     },
+     "organization": {
+      "fullName": "Thomas Jefferson University",
+      "class": "OTHER"
+     },
+     "briefTitle": "Efficacy and Mechanism of Action of SCIg in Patients With Stiff Person Syndrome (SPS)"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2019-05",
+     "overallStatus": "UNKNOWN",
+     "lastKnownStatus": "NOT_YET_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2019-06",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2020-02",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2020-05",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2019-01-07",
+     "studyFirstSubmitQcDate": "2019-02-01",
+     "studyFirstPostDateStruct": {
+      "date": "2019-02-04",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2019-05-13",
+     "lastUpdatePostDateStruct": {
+      "date": "2019-05-14",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Thomas Jefferson University",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": true
+    },
+    "descriptionModule": {
+     "briefSummary": "This is a pilot, proof-of concept investigator-initiated trial planned for 22 patients with the diagnosis of Stiff Person Syndrome (SPS). The study will compare efficacy of treatment using subcutaneous immunoglobulin therapy (SCIg) compared to intravenous immunoglobulin (IVIg) therapy. The majority of IVIg na\u00efve subjects (those not already receiving IVIg) are typically managed with non-immunotherapy mostly Gamma Aminobutyric Acid (GABA) -enhancing drugs such as Baclofen or Diazepam.",
+     "detailedDescription": "Study Design:This is a proof of concept observational prospective, open label, study on the safety, efficacy and convenience of treatment with SCIg study of 22 patients at Thomas Jefferson University Hospital. Two cohorts of patients within the total of 22 will be included; half of them (11 patients) currently receiving and responding to IVIg and the other half starting de novo on SCIg. Patients diagnosed with SPS according to defined sets of symptoms will be eligible to enroll.\n\nThe primary clinical outcome will be based on clinical efficacy measures, as used before for the IVIg trial, based on changes in the Stiffness Index and Heightened Sensitivity scores, using the validated scales that the investigators have had previously utilized and validated (Dalakas et al 2001; see attached at the end of the protocol). These same measurements will be applied while on IVIg (weeks 0, 4, 8, 12) and will be compared to the measurements obtained during SCIg (weeks 16, 20, 24, 28). The secondary outcome will be Quality of Life (QoL) responses and patient preference for each treatment."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "OBSERVATIONAL",
+     "patientRegistry": false,
+     "designInfo": {
+      "observationalModel": "COHORT",
+      "timePerspective": "PROSPECTIVE"
+     },
+     "bioSpec": {
+      "retention": "SAMPLES_WITHOUT_DNA",
+      "description": "Blood drawn for humoral (immunological) studies."
+     },
+     "enrollmentInfo": {
+      "count": 22,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Patients receiving IVIg",
+       "description": "Patients are currently receiving IVIg regularly for at least every 6 weeks and exhibit a favorable response will be recruited into the study (11 patients). They will be observed for 12 weeks under their existing IVIg regimen and will undergo measurements of their impairment using the previously validated Stiffness and Sensitivity scales and quality of life questionnaire (QoL) at weeks 0, 4, 8, 12. At week 12, prior to the first SCIg infusion, blood will be drawn for humoral (immunological) studies. One week following the last dose of IVIg (at week 13), the participants will be started on SCIg at a total dose equivalent to the monthly dose of IVIg they have been receiving.",
+       "interventionNames": [
+        "Biological: HyQvia"
+       ]
+      },
+      {
+       "label": "de novo SCIg patients/IVIg-Naive Group",
+       "description": "This other arm of the trial will include 11 patients na\u00efve to IVIg who do not receive other immunotherapies while being symptomatic. These patients after a 12-week observation period will start directly on SCIg drug (HYQVIA), following the same schedule as described above for the previous group.",
+       "interventionNames": [
+        "Biological: HyQvia"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "HyQvia",
+       "description": "Immune Globulin Infusion 10% (Human) with Recombinant Human Hyaluronidase",
+       "armGroupLabels": [
+        "Patients receiving IVIg",
+        "de novo SCIg patients/IVIg-Naive Group"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "A >50% change from baseline on the Stiffness Index scores ( scale from 0-6; each item adds one) after 12 weeks of treatment.",
+       "description": "Proving that SCIg is as effective as IVIg on this clinical measure will be important for the patients who may have another treatment option avoiding the systemic side effects of IVIg",
+       "timeFrame": "24 MONTHS"
+      },
+      {
+       "measure": "A >50% change from baseline on the Heightened Sensitivity scores (scales from 1-7, each item adds one) after 12 weeks of treatment.",
+       "description": "Proving that SCIg is as effective as IVIg on this clinical measure will be important for the patients who may have another treatment option avoiding the systemic side effects of IVIg",
+       "timeFrame": "24 months"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "A meaningful change on Quality of Life (QoL) measures after 12 weeks of SCIg based on 6 sets of QoL Questionnaires (mobility, self-care, usual activities, pain, anxiety/depression, health state)",
+       "description": "Proving that SCIg affects Quality of life, as IVIg does, will be important for the patients who may have another treatment option avoiding the systemic side effects of IVIg",
+       "timeFrame": "24 MONTHS"
+      },
+      {
+       "measure": "If SCIg reduces the anti-GAD antibody titers measured in the patient's blood samples by more than 30%",
+       "description": "An effect on the circulating anti-Glutamic Acid Decarboxylase (GAD) antibodies will elucidate the mechanism of action of SCIg and any correlation between efficacy and antibody titers",
+       "timeFrame": "24 MONTHS"
+      },
+      {
+       "measure": "If >50% of patients prefer either SCIg or IVIg after 12 weeks of treatment based on a YES/NO questionnaire .",
+       "description": "Proving patients' preference is important because SCIg is self-administered at home and more convenient, without the need for hospitalizations.",
+       "timeFrame": "24 MONTHS"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Men or women aged \\>18 years\n* Diagnosis of SPS based on standard criteria\n* IVIg Group: Receiving the equivalent of 1-2 g/kg IVIg every 4 weeks with dependence\\* on IVIg to maintain clinical response \\*Dependence is clinically determined either by symptomatic worsening of condition at the end of the inter-dose interval or by worsening after dose reduction or discontinuation within the previous 3 months.\n* IVIg-Na\u00efve Group: Patients with symptomatic SPS and never treated with IVIg (IVIg-na\u00efve group), poorly controlled with standard therapy\n\nExclusion Criteria:\n\n* Pregnancy, planned pregnancy, breast-feeding or unwillingness to practice contraception\n* Severe concurrent medical conditions, which would prevent treatment or assessment, including significant hematological, renal or liver dysfunction or malignancies\n* Initiation of immunomodulatory treatment other than IVIg in the past 3 months\n* Participation in a trial of an investigational medicinal product in the past 12 weeks\n* Presence of any medical condition, which in the opinion of the investigator might interfere with performance or interpretation of this study.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ],
+     "studyPopulation": "Yes No Individuals with impaired decision-making capacity X Women of reproductive potential X Pregnant women/fetuses/neonates X Men of reproductive potential X Minorities X Prisoners X Economically or educationally disadvantaged persons X Students/employees X",
+     "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00716066",
+     "orgStudyIdInfo": {
+      "id": "2260.00"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "NCI-2010-00403",
+       "type": "REGISTRY",
+       "domain": "CTRP (Clinical Trial Reporting Program)"
+      },
+      {
+       "id": "2260.00",
+       "type": "OTHER",
+       "domain": "Fred Hutch/University of Washington Cancer Consortium"
+      },
+      {
+       "id": "RG9213030",
+       "type": "OTHER",
+       "domain": "Fred Hutch/University of Washington Cancer Consortium"
+      }
+     ],
+     "organization": {
+      "fullName": "Fred Hutchinson Cancer Center",
+      "class": "OTHER"
+     },
+     "briefTitle": "Autologous Stem Cell Transplant for Neurologic Autoimmune Diseases"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-02",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2008-06"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2025-12-30",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2030-01-31",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2008-07-15",
+     "studyFirstSubmitQcDate": "2008-07-15",
+     "studyFirstPostDateStruct": {
+      "date": "2008-07-16",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2026-02-25",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-02-27",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Fred Hutchinson Cancer Center",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true
+    },
+    "descriptionModule": {
+     "briefSummary": "This phase II trial studies the side effects and how well carmustine, etoposide, cytarabine and melphalan together with antithymocyte globulin before a stem cell transplant works in treating patients with autoimmune neurologic disease that did not respond to previous therapy. In autoimmune neurological diseases, the patient's own immune system 'attacks' the nervous system which might include the brain/spinal cord and/or the peripheral nerves. Giving high-dose chemotherapy, including carmustine, etoposide, cytarabine, melphalan, and antithymocyte globulin, before a stem cell transplant weakens the immune system and may help stop the immune system from 'attacking' a patient's nervous system. When the patient's own (autologous) stem cells are infused into the patient they help the bone marrow make red blood cells, white blood cells, and platelets so the blood counts can improve.",
+     "detailedDescription": "OUTLINE:\n\nPatients receive carmustine intravenously (IV) on day -6, etoposide IV and cytarabine IV twice daily (BID) on days -5 to -2, melphalan IV on day -1, and antithymocyte globulin IV on days -2 and -1. Patients then undergo autologous or syngeneic stem cell transplant on day 0. Patients also receive prednisone orally (PO) once daily (QD) on days 7-21, followed by 2 week taper.\n\nAfter completion of study treatment, patients are followed up at 3 months, 1 year, and then annually thereafter for up to 5 years."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Autoimmune Disease",
+      "Neurologic Autoimmune Disease",
+      "Autologous Transplant Autoimmune",
+      "Multiple Sclerosis Transplant",
+      "MS Stem Cell Transplant",
+      "Multiple Sclerosis Stem Cell Transplant",
+      "Stiff Person Syndrome",
+      "HCT for Neurologic Autoimmune Disorders",
+      "CIDP Transplant",
+      "Myasthenia Gravis Transplant",
+      "Autoimmune Nervous System Disorder",
+      "Central Nervous System Vasculitis",
+      "Cerebellar Degeneration",
+      "Chronic Inflammatory Demyelinating Polyneuropathy",
+      "Lambert Eaton Myasthenic Syndrome",
+      "Myasthenia Gravis",
+      "Neuromyelitis Optica",
+      "Opsoclonus Myoclonus Syndrome",
+      "Rasmussen Subacute Encephalitis"
+     ],
+     "keywords": [
+      "neurologic autoimmune disease",
+      "autologous transplant autoimmune",
+      "multiple sclerosis transplant",
+      "MS stem cell transplant",
+      "multiple sclerosis stem cell transplant",
+      "Stiff Person Syndrome",
+      "HCT for neurologic autoimmune disorders",
+      "CIDP transplant",
+      "myasthenia gravis transplant"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 53,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Treatment (immunosuppressive therapy followed by transplant)",
+       "type": "EXPERIMENTAL",
+       "description": "Patients receive carmustine IV on day -6, etoposide IV and cytarabine IV BID on days -5 to -2, melphalan IV on day -1 and antithymocyte globulin IV on days -2 and -1. Patients then undergo autologous or syngeneic stem cell transplant on day 0. Patients also receive prednisone PO QD on days 7-21, followed by 2 week taper.",
+       "interventionNames": [
+        "Biological: Anti-Thymocyte Globulin",
+        "Procedure: Autologous Hematopoietic Stem Cell Transplantation",
+        "Drug: Carmustine",
+        "Drug: Cytarabine",
+        "Drug: Etoposide",
+        "Other: Laboratory Biomarker Analysis",
+        "Drug: Melphalan",
+        "Procedure: Peripheral Blood Stem Cell Transplantation",
+        "Drug: Prednisone",
+        "Procedure: Syngeneic Bone Marrow Transplantation"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Anti-Thymocyte Globulin",
+       "description": "Given IV",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "Antithymocyte Globulin",
+        "Antithymocyte Serum",
+        "ATG",
+        "ATGAM",
+        "ATS",
+        "Thymoglobulin"
+       ]
+      },
+      {
+       "type": "PROCEDURE",
+       "name": "Autologous Hematopoietic Stem Cell Transplantation",
+       "description": "Undergo autologous or syngeneic stem cell transplantation",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "Autologous Stem Cell Transplantation"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Carmustine",
+       "description": "Given IV",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "BCNU",
+        "Becenum",
+        "Becenun",
+        "BiCNU",
+        "Bis(chloroethyl) Nitrosourea",
+        "Bis-Chloronitrosourea",
+        "Carmubris",
+        "Carmustin",
+        "Carmustinum",
+        "FDA 0345",
+        "Gliadel",
+        "N,N'-Bis(2-chloroethyl)-N-nitrosourea",
+        "Nitrourean",
+        "Nitrumon",
+        "SK 27702",
+        "SRI 1720",
+        "WR-139021",
+        "154-93-8"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Cytarabine",
+       "description": "Given IV",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        ".beta.-Cytosine arabinoside",
+        "1-.beta.-D-Arabinofuranosyl-4-amino-2(1H)pyrimidinone",
+        "1-.beta.-D-Arabinofuranosylcytosine",
+        "1-Beta-D-arabinofuranosyl-4-amino-2(1H)pyrimidinone",
+        "1-Beta-D-arabinofuranosylcytosine",
+        "1.beta.-D-Arabinofuranosylcytosine",
+        "2(1H)-Pyrimidinone, 4-Amino-1-beta-D-arabinofuranosyl-",
+        "2(1H)-Pyrimidinone, 4-amino-1.beta.-D-arabinofuranosyl-",
+        "Alexan",
+        "Ara-C",
+        "ARA-cell",
+        "Arabine",
+        "Arabinofuranosylcytosine",
+        "Arabinosylcytosine",
+        "Aracytidine",
+        "Aracytin",
+        "Aracytine",
+        "Beta-Cytosine Arabinoside",
+        "CHX-3311",
+        "Cytarabinum",
+        "Cytarbel",
+        "Cytosar",
+        "Cytosar-U",
+        "Cytosine Arabinoside",
+        "Cytosine-.beta.-arabinoside",
+        "Cytosine-beta-arabinoside",
+        "Erpalfa",
+        "Starasid",
+        "Tarabine PFS",
+        "U 19920",
+        "U-19920",
+        "Udicil",
+        "WR-28453",
+        "147-94-4"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Etoposide",
+       "description": "Given IV",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "Demethyl Epipodophyllotoxin Ethylidine Glucoside",
+        "EPEG",
+        "Lastet",
+        "Toposar",
+        "Vepesid",
+        "VP 16-213",
+        "VP-16",
+        "VP-16-213",
+        "33419-42-0"
+       ]
+      },
+      {
+       "type": "OTHER",
+       "name": "Laboratory Biomarker Analysis",
+       "description": "Correlative studies",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Melphalan",
+       "description": "Given IV",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "Alanine Nitrogen Mustard",
+        "CB-3025",
+        "L-PAM",
+        "L-Phenylalanine Mustard",
+        "L-Sarcolysin",
+        "L-Sarcolysin Phenylalanine mustard",
+        "L-Sarcolysine",
+        "Melphalanum",
+        "Phenylalanine Mustard",
+        "Phenylalanine Nitrogen Mustard",
+        "Sarcoclorin",
+        "Sarkolysin",
+        "WR-19813",
+        "148-82-3"
+       ]
+      },
+      {
+       "type": "PROCEDURE",
+       "name": "Peripheral Blood Stem Cell Transplantation",
+       "description": "Undergo autologous or syngeneic stem cell transplantation",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        "PBPC transplantation",
+        "Peripheral Blood Progenitor Cell Transplantation",
+        "Peripheral Stem Cell Support",
+        "Peripheral Stem Cell Transplantation"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Prednisone",
+       "description": "Given PO",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ],
+       "otherNames": [
+        ".delta.1-Cortisone",
+        "1, 2-Dehydrocortisone",
+        "Adasone",
+        "Cortancyl",
+        "Dacortin",
+        "DeCortin",
+        "Decortisyl",
+        "Decorton",
+        "Delta 1-Cortisone",
+        "Delta-Dome",
+        "Deltacortene",
+        "Deltacortisone",
+        "Deltadehydrocortisone",
+        "Deltasone",
+        "Deltison",
+        "Deltra",
+        "Econosone",
+        "Lisacort",
+        "Meprosona-F",
+        "Metacortandracin",
+        "Meticorten",
+        "Ofisolona",
+        "Orasone",
+        "Panafcort",
+        "Panasol-S",
+        "Paracort",
+        "PRED",
+        "Predicor",
+        "Predicorten",
+        "Prednicen-M",
+        "Prednicort",
+        "Prednidib",
+        "Prednilonga",
+        "Predniment",
+        "Prednisonum",
+        "Prednitone",
+        "Promifen",
+        "Servisone",
+        "SK-Prednisone",
+        "53-03-2"
+       ]
+      },
+      {
+       "type": "PROCEDURE",
+       "name": "Syngeneic Bone Marrow Transplantation",
+       "description": "Undergo syngeneic bone marrow transplantation",
+       "armGroupLabels": [
+        "Treatment (immunosuppressive therapy followed by transplant)"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Incidence of grades 4-5 regimen-related toxicity",
+       "description": "Assessed by the Regimen Related Toxicity Scale. Using the National Cancer Institute Common Terminology Criteria for Adverse Events version 3.0. The development of a grade 4 to 5 toxicity of any of the included major organ systems within the first 365 days after transplant will be defined as regimen-related toxicity.",
+       "timeFrame": "Up to 1 year post-transplant"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Transplant-related mortality",
+       "description": "Defined as death within the first 100 days of transplant due to transplant-related complications.",
+       "timeFrame": "Within 100 days post-transplant"
+      },
+      {
+       "measure": "Disease responses",
+       "description": "Assessed by clinical, laboratory and radiologic evaluation",
+       "timeFrame": "Up to 5 years"
+      },
+      {
+       "measure": "Engraftment kinetics",
+       "description": "Monitored for engraftment kinetics of granulocytes, platelets and red cells post-transplant.",
+       "timeFrame": "Over first 60 days post-transplant"
+      },
+      {
+       "measure": "Number of subjects achieving greater than or equal to 4.0 x 10^6 CD34+ cells/kg, after up to two peripheral blood stem cell mobilizations",
+       "description": "Efficacy of peripheral blood stem cell mobilization as evaluated by total number of harvested CD34+cells/kg, for autologous transplant.",
+       "timeFrame": "Baseline to post mobilization, assessed up to 20 days after starting final mobilization (up to two mobilizations)"
+      },
+      {
+       "measure": "Number of subjects with an exacerbation of autoimmune disease symptoms secondary to G-CSF (filgrastim) during peripheral blood stem cell mobilization",
+       "description": "Subjects are evaluated by standardized clinical neurologic tests specific to autoimmune disease type.",
+       "timeFrame": "Baseline to post mobilization, assessed up to 20 days after starting final mobilization (up to two mobilizations)"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with an autoimmune disorder of the central or peripheral nervous system will be eligible; this will include:\n\n  * Primary Central Nervous System (CNS) vasculitis\n  * Rasmussen's encephalitis\n  * Autoimmune peripheral neuropathy (anti-Hu \\[Anna-1\\], anti-GM1 \\[GD1b\\], anti-MAG, anti-ganglioside, anti-sulfatide)\n  * Autoimmune cerebellar degeneration\n  * Gait Ataxia with Late age Onset Polyneuropathy (GALOP)\n  * Stiff Person Syndrome\n  * Chronic Inflammatory Demyelinating Polyneuropathy\n  * Myasthenia Gravis\n  * Lambert-Eaton myasthenic syndrome\n  * Human T-cell lymphotropic virus (HTLV)-1-associated myelopathy (HAM) / tropical spastic paraparesis (TSP)\n  * Opsoclonus/myoclonus (anti-Ri)\n  * Neuromyelitis optica\n  * Multiple sclerosis\n  * Other central or peripheral nervous system autoimmune diseases as approved by study neurologists and the Fred Hutchinson Cancer Research Center (FHCRC) faculty at Patient Care Conference (PCC)\n* Patients must satisfy the criteria for a diagnosis of one of the severe neurological autoimmune disorders outlined\n* Patients age =\\< 70 years\n* Evidence of disease activity as outlined (e.g. gadolinium enhancement on magnetic resonance imaging of the brain or clinical progression)\n* Patients must have failed at least 2 lines of standard therapy as outlined for the specific diseases\n* DONOR: Sibling of any patient enrolled on this protocol proven by ABO typing, human leukocyte antigen (HLA) typing and variable number tandem repeat (VNTR) analysis to be syngeneic with the patient (e.g. identical twin)\n* DONOR: Willing to undergo multiple apheresis procedures (except donors \\< 12 years who will undergo bone marrow harvests)\n\nExclusion Criteria:\n\n* Age \\>= 71 years\n* Pregnancy or expressed plans to become pregnant within 1 year of the procedure\n* Patients who are serologically positive for human immunodeficiency virus (HIV)\n* Patients with pulmonary, cardiac, hepatic or renal impairment that would limit their ability to receive cytoreductive therapy and compromise their survival; this should include patients with any of the following:\n\n  * Severe pulmonary dysfunction associated with a carbon monoxide diffusing capacity (DLCO) (corrected for hemoglobin) \\< 60%, or requires supplemental oxygen; patients who are unable to perform pulmonary function test (because of underlying disease) will be excluded if the oxygen saturation is \\< 92% on room air\n  * Uncontrolled malignant arrhythmias, or clinical evidence of congestive heart failure (New York class III-IV) or ejection fraction \\< 50%\n  * Renal disease with estimated glomerular filtration rate (GFR) by creatinine clearance or iothalamate clearance \\< 50 ml/min/1.73 m\\^2 body surface area\n  * Serum glutamate pyruvate transaminase (SGPT)/aspartate aminotransferase (AST) \\> 3 times normal or direct bilirubin greater than 2.5 mg/dL on two repeated tests\n* Active uncontrolled infection\n* Demonstrated lack of compliance with prior medical care\n* Patients whose life expectancy is limited by illness other than their neurological condition\n* Patients with evidence of myelodysplasia\n* Active malignancy (excluding localized squamous cell or basal cell carcinoma of the skin)\n* DONOR: Inadequate documentation that donor and recipient are syngeneic\n* DONOR: Donors who do not fulfill criteria as apheresis donors as established by institutional guidelines\n* DONOR: Concordant for autoimmune neurological disease(s) as determined by neurological evaluation",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "maximumAge": "71 Years",
+     "stdAges": [
+      "CHILD",
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06703333",
+     "orgStudyIdInfo": {
+      "id": "CT.009.1.0.OPTION"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "MF-5527-2024-19",
+       "type": "OTHER",
+       "domain": "ADSCC Institutional Review Board (IRB)"
+      }
+     ],
+     "organization": {
+      "fullName": "Abu Dhabi Stem Cells Center",
+      "class": "OTHER_GOV"
+     },
+     "briefTitle": "Extracorporeal Photopheresis (ECP) in the Treatment of Stiff Person Syndrome (OPTION Study)",
+     "acronym": "OPTION"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-08",
+     "overallStatus": "WITHDRAWN",
+     "whyStopped": "Unavailability of funding",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-08",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-04",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-07",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-11-21",
+     "studyFirstSubmitQcDate": "2024-11-21",
+     "studyFirstPostDateStruct": {
+      "date": "2024-11-25",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-08-04",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-08-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "(an individual investigator)",
+      "class": "OTHER_GOV"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": true,
+     "isUsExport": true
+    },
+    "descriptionModule": {
+     "briefSummary": "OPTION study is a pilot, open-label, prospective, and multicentric clinical trial involving outpatients with a diagnosis of classical stiff person syndrome (SPS), whereas extracorporeal photopheresis (ECP) is the investigational treatment. The study will be conducted at the Specialized Rehabilitation Hospital/Capital Health and Yas Clinic Khalifa City (YCKC) Hospital (managed by Abu Dhabi Stem Cells Center -ADSCC), clinical sites responsible for patient assessment and inclusion, and follow-up consultations, according to the approved Protocol, while YCKC will be the site in which patients will undergo the investigational intervention (ECP).",
+     "detailedDescription": "The study complies with the current Good Clinical Practices (GCPs) and follows the principles of the Declaration of Helsinki. The primary objective is the safety profile assessment of the investigational intervention, to be assessed by ECP procedure tolerability, the incidence of treatment-emergent adverse events (TEAEs), adverse events of special interest (AESIs), and serious adverse events (SAEs) according to the Common Terminology Criteria for Adverse Events (CTCAE v5.0), and the World Health Organization - Uppsala Monitoring Center (WHO-UMC) causality assessment system. The ECP preliminary efficacy assessment, as a secondary objective, will be assessed by the proportion of SPS subjects who are treatment responders, defined as \u2265 2 points reduction in the Distribution of Stiffness Index (DSI) AND \u2265 1 point reduction in Heightened Sensitivity Score (HSS)."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff Person Syndrome"
+     ],
+     "keywords": [
+      "Stiff Person Syndrome",
+      "Extracorporeal Photopheresis",
+      "ECP",
+      "Immunoregulation"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "EARLY_PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Experimental arm",
+       "type": "EXPERIMENTAL",
+       "description": "Single group assignment in which SPS patients will receive ECP as an add-on therapy on the following schedule:\n\n* Months 1-3: One ECP cycle (two consecutive days) every other week for 3 months (12 procedures).\n* Months 4-6: One ECP cycle every month for 3 months (6 procedures).",
+       "interventionNames": [
+        "Combination Product: Extracorporeal photopheresis (ECP)"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "COMBINATION_PRODUCT",
+       "name": "Extracorporeal photopheresis (ECP)",
+       "description": "* Months 1-3: One ECP cycle (two-consecutive days) every other week for 3 months (12 procedures).\n* Months 4-6: One ECP cycle every month for 3 months (6 procedures).\n* Total: 18 procedures (within 6 months \\~24 weeks).",
+       "armGroupLabels": [
+        "Experimental arm"
+       ],
+       "otherNames": [
+        "Extracorporeal photochemotherapy"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Tolerability to ECP procedures",
+       "description": "Proportion of patients tolerating the ECP procedures reaching the cycles' goal.",
+       "timeFrame": "Weeks 0-24"
+      },
+      {
+       "measure": "Incidence of treatment-emergent adverse events (TEAEs), adverse events of special interest (AESIs), and serious adverse events (SAEs) assessed by CTCAE v5.0.",
+       "description": "Proportion of patients referring TEAEs, AESIs, and SAEs.",
+       "timeFrame": "Weeks 0-52"
+      },
+      {
+       "measure": "Tolerability to TEAEs, AESIs, and SAEs",
+       "description": "Proportion of patients tolerating TEAEs, AESIs, and SAEs, and finalizing the planned study.",
+       "timeFrame": "Weeks 0-52"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Proportion of subjects with clinical improvement",
+       "description": "Proportion of SPS subjects who are treatment responders, defined as:\n\n* \u2265 2 points reduction in the Distribution of Stiffness Index (DSI), and\n* \u2265 1 point reduction in Heightened Sensitivity Score (HSS). Marker for efficacy of the investigational intervention.\n\n  1. DSI: Scores on this index range from 0 to 6 and reflect the extent of stiffness; with one point being given for stiffness in each of the following areas: lower trunk, upper trunk, legs, arms, face, and abdomen.\n\n     Lower scores indicate less stiffness.\n  2. HSS: Scores range from 1 to 7 based on response; one point being given for each source of or type of spasm, as follows: unexpected noises, visual stimuli, somatosensory stimuli, voluntary activities, emotional upset or stress, no specific stimuli, and nocturnal spasms.\n\nLower scores indicate less frequent spasms.",
+       "timeFrame": "Baseline, months 3, 6, 9, and 12"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented history of classical SPS with serum and CSF anti-GAD antibodies.\n* Age \u2265 18 \u2264 75 years.\n* Weight \u2265 50 kg.\n* Hematocrit \u2265 30 % (with or without transfusion support).\n* Platelet count \u2265 100 x 10\\^3/uL (with or without transfusion support).\n* Willingness to use at least one reliable method of birth control (e.g., abstinence, oral contraceptives, intrauterine devices, barrier method with spermicide, or surgical sterilization) throughout the study for all men and women of childbearing potential.\n* Willingness to participate in all study tests, visits, and procedures (including ECP), as outlined in the informed consent.\n* Adequate peripheral venous access to initiate ECP therapy.\n* The patient agrees to participate in the trial and signs the informed consent form.\n\nExclusion Criteria:\n\n* Progressive encephalomyelitis with rigidity and myoclonus (PERM).\n* Paraneoplastic variants of SPS.\n* Concurrent diagnosis of a neurological condition that would interfere with the assessment of SPS.\n* Women who are pregnant and/or lactating.\n* Absolute medical contraindication to receive ECP.\n\n  * Hypersensitivity or allergy to psoralen (methoxalen).\n  * Hypersensitivity or allergy to heparin.\n  * Previous history of heparin-induced thrombocytopenia.\n  * Aphakia or photosensitive disease (systemic lupus erythematosus, porphyrias, etc.).\n* Laboratory evidence of any of the following:\n\n  * Mononuclear cell (MNC) count \\<2.0 x 10\\^3 cells/uL.\n  * Serum transaminase levels \\> x 2 UNL.\n  * Estimated Glomerular Filtration Rate (eGFR) \\<60 mL/min/1.73 m2.\n* Evidence of known infection with human immunodeficiency virus (HIV) or hepatitis B.\n* Uncontrolled infection requiring treatment at study entry.\n* Use of any investigational drug/treatment at the time of enrollment or within the previous 60 days, or five elimination half-lives, or until the expected pharmacodynamic effect has returned to baseline, whichever is longer.\n* Previous history of skin cancer, leukemia / lymphoma / myeloma, or bone marrow transplant.\n* Any other disease or condition which, in the opinion of the investigator, could interfere with participation according to the study Protocol, or with the ability of the patients to cooperate and comply with study procedures.\n* Inability to provide informed consent.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06375993",
+     "orgStudyIdInfo": {
+      "id": "ADI-202300103"
+     },
+     "organization": {
+      "fullName": "Adicet Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Phase 1 Study of Prulacabtagene Leucel (Prula-cel, Formerly ADI-001) in Autoimmune Disease"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-03",
+     "overallStatus": "ENROLLING_BY_INVITATION",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-11-10",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-12",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2027-12",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2024-04-17",
+     "studyFirstSubmitQcDate": "2024-04-17",
+     "studyFirstPostDateStruct": {
+      "date": "2024-04-19",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-03-18",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-03-19",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Adicet Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "ADI-202300103 is a phase 1 multicenter, open label, dose finding and dose expansion, safety/efficacy study in patients with autoimmune disease. The study will consist of different periods including screening, lymphodepletion, treatment, and follow-up"
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Lupus Nephritis",
+      "Autoimmune Diseases",
+      "Systemic Sclerosis (SSc)",
+      "Systemic Lupus Erythematosus (SLE)",
+      "ANCA-Associated Vasculitis (AAV)",
+      "Idiopathic Inflammatory Myopathies",
+      "Stiff Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "interventionModel": "SEQUENTIAL",
+      "interventionModelDescription": "3+3 Dose Escalation Design",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 180,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "ADI-001 Dose Escalation",
+       "type": "EXPERIMENTAL",
+       "description": "ADI-001 is administered via infusion with ascending dose levels as a single dose to determine the maximum tolerated dose (MTD) or maximum assessed dose (MAD) of ADI-001.",
+       "interventionNames": [
+        "Drug: ADI-001",
+        "Drug: Fludarabine",
+        "Drug: Cyclophosphamide"
+       ]
+      },
+      {
+       "label": "ADI-001 Dose Extension",
+       "type": "EXPERIMENTAL",
+       "description": "After dose level has been declared safe, additional patients can be enrolled at the declared safe dose to further investigate the safety profile of ADI-001. Dose extension patients will not contribute to the determination of MTD/MAD and DLT evaluation.",
+       "interventionNames": [
+        "Drug: ADI-001",
+        "Drug: Fludarabine",
+        "Drug: Cyclophosphamide"
+       ]
+      },
+      {
+       "label": "ADI-001 Dose Expansion",
+       "type": "EXPERIMENTAL",
+       "description": "Dose Expansion ADI-001 is administered via infusion at the MTD/MAD to confirm recommended phase 2 dose (Part 2).",
+       "interventionNames": [
+        "Drug: ADI-001",
+        "Drug: Fludarabine",
+        "Drug: Cyclophosphamide"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "ADI-001",
+       "description": "Anti-CD20 CAR-T",
+       "armGroupLabels": [
+        "ADI-001 Dose Escalation",
+        "ADI-001 Dose Expansion",
+        "ADI-001 Dose Extension"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Fludarabine",
+       "description": "Chemotherapy for Lymphodepletion",
+       "armGroupLabels": [
+        "ADI-001 Dose Escalation",
+        "ADI-001 Dose Expansion",
+        "ADI-001 Dose Extension"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Cyclophosphamide",
+       "description": "Chemotherapy for Lymphodepletion",
+       "armGroupLabels": [
+        "ADI-001 Dose Escalation",
+        "ADI-001 Dose Expansion",
+        "ADI-001 Dose Extension"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "The Incidence of Subjects with Dose Limiting Toxicities within each dose level cohort",
+       "description": "This primary endpoint will be used to determine the Maximum Tolerated Dose (MTD) or Maximum Assessed dose (MAD)",
+       "timeFrame": "28 Days"
+      },
+      {
+       "measure": "Proportion of treatment emergent and treatment related adverse events",
+       "description": "This primary endpoint will be used to determine the MTD/MAD of ADI-001",
+       "timeFrame": "2 year"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\nFor Cohort 1: Subjects with LN:\n\n* Clinical diagnosis of systemic lupus erythematosus (SLE) per 2019 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) classification criteria (Aringer 2019).\n* Have unequivocally positive anti-nuclear antibody (ANA) test results defined as an ANA titer \u2265 1:80 (based on Hep-2 immunofluorescence assay or equivalence by enzyme-linked immunosorbent assay (ELISA), and/or positive anti-dsDNA (\u2265 30 IU/mL based on ELISA.\n* Historical ANA and anti-dsDNA results (defined as within the 2 years prior to enrollment) may be used for eligibility. During screening a specimen will be collected.\n* Active kidney disease with biopsy-proven active LN Class III or IV (coexistent class V permitted) (per 2018 International Society of Nephrology \\[ISN\\]/Renal Pathology Society \\[RPS\\] criteria); biopsy should be performed within 6 months before enrolling in the study.\n* Proteinuria (or urine protein creatinine ratio \\[UPCR\\]) \\> 1g / 24 hours.\n* LN showing inadequate response to current standard of care, defined per 2023 EULAR/ERA-EDTA recommendations as:\n* Failure following at least two lines of standard of care therapies for LN (including at least one being mycophenolate or cyclophosphamide or a biologic at doses and durations of treatment per local standard of care.\n* Adequate renal function, including:\n* Estimated creatinine clearance \u2265 45 mL/min as calculated using the method standard for the institution, or equivalent estimated glomerular filtration rate (eGFR) determination.\n* Proteinuria \u2264 8 g/24 h or UPCR \u2264 8 in a spot urine.\n* Adequate pulmonary function defined saturated oxygen (SpO2) \u2265 93% on room air.\n\nFor Cohort 1: Subjects with SLE with Extrarenal Involvement\n\n* Clinical diagnosis of systemic lupus erythematosus (SLE) per 2019 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) classification criteria (Aringer 2019).\n* Positive anti-nuclear antibody (ANA) test results and/or a positive anti-dsDNA and/or anti-Smith antibodies above the ULN.\n* Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K) score \u2265 8 with a clinical SLEDAI-2K score (SLEDAI-2K not including points for anti-dsDNA and/or low complement) \u2265 6 and/or \u2265 1 British Isles Lupus Assessment Group (BILAG)-2004 Category A AND physician's global assessment of SLE disease activity score \u2265 1.5 (on a 0 to 3 visual analogue scale).\n* Inadequate response in terms of active disease despite treatment with current standard of care for SLE including corticosteroids and at least 2 SLE therapy.\n* Estimated creatinine clearance \u2265 60 mL/min AND Proteinuria \u2264 1 g/24 h or UPCR \u2264 1 in a spot urine.\n* Adequate pulmonary function defined saturated oxygen (SpO2) \u2265 93% on room air.\n\nFor Cohort 2: Subjects with SSc\n\n* Disease duration \u2264 6 years (from onset of first non-Raynaud manifestation)\n* Subjects with diffuse cutaneous SSc, must meet both of the following criteria: mRSS \u2265 15 at screening AND one of the following within 6 months prior to screening: (i) mRSS increase of \u2265 3 units in the total mRSS, OR (ii) Involvement of 1 new body area, OR (iii) Increase in mRSS \u2265 2 units in 1 body area\n* Subjects with diffuse or limited cutaneous SSc and ILD must meet both of the following criteria: ILD, defined as evidence of fibrosis on HRCT within 4 months of screening AND Progression of ILD by FVC or HRCT in previous 24 months:\n* Relative decline in FVC of 10% predicted or more OR 5% to \\<10% and worsening respiratory symptoms OR relative decline in FVC of 5% to \\<10% and any increased extent of fibrosis on HRCT OR Worsening of respiratory symptoms and any increased extent of fibrosis on HRCT.\n* Inadequate response to at least one (1) of the following medications administered at the appropriate dose for at least 3 months within 24 months prior to screening: mycophenolate mofetil or its derivatives, cyclophosphamide, tocilizumab, rituximab, azathioprine, methotrexate.\n* Adequate pulmonary function, defined as Baseline FVC \u2265 45% predicted AND Baseline diffusing capacity of the lung for carbon monoxide (DLCO), corrected for hemoglobin, \u2265 40% predicted.\n* Adequate renal function, defined as Estimated glomerular filtration rate \u2265 30 mL/min/1.73 m2 as estimated by the 2021 Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) equation (Inker 2021).\n\nFor Cohort 3: Subjects with AAV\n\n* Diagnosis of AAV defined as either GPA or MPA according to the 2012 Chapel Hill Consensus Conference definitions:\n* Positive for PR3-ANCA or MPO-ANCA\n* Relapsed or refractory AAV:\n* Relapsed following remission after at least 1 standard-of-care immunosuppressive regimen in addition to steroids.\n* Refractory after at least 1 immunosuppressive regimen in addition to steroids administered for at least 3 months.\n* Severe disease (i.e., presence of one or more major AAV sign or symptom per the BVAS or \u2265 3 minor items, or at least the 2 renal items of proteinuria and hematuria due to vasculitis)\n* Adequate renal function: CrCl \u2265 30 mL/min AND Proteinuria \u2264 8 g/24 hour or UPCR \u2264 8 in a spot urine.\n* Adequate pulmonary function defined as saturated oxygen (SpO2) \u2265 93% on room air.\n\nFor Cohort 4: Subjects with Idiopathic Inflammatory Myopathies\n\n* Meets the 2017 ACR/EULAR classification criteria (Lundberg 2017) for probable/definite IIM\n* Muscle weakness defined as Manual Muscle Testing (MMT)-8 score \\< 142/150, and \u2265 2 of the following abnormal core set measures: (i) Patient global assessment VAS \u2265 2 cm (on 10-cm VAS), (ii) Physician global assessment VAS \u2265 2 cm (10-cm VAS), (iii) HAQ-DI \\> 0.25 , (iv) Extra-muscular global activity VAS \u2265 2 cm (10-cm VAS)\n* Active disease defined as \u2265 1 of the following signs in the past 4 months: a) Elevated serum CK or aldolase levels \u2265 3 times ULN; b) Active myositis by muscle biopsy, muscle MRI, or EMG; c) Active DM rash and CDASI \\>14; d) Active interstitial lung disease\n* Positivity for \u2265 1 myositis-specific antibody or myositis-associated antibody at screening\n* Inadequate response or intolerance/contraindication to glucocorticoids and to \u2265 2 immunosuppressants for 3 months of an immunosuppressive medication.\n* Adequate renal function defined as estimated glomerular filtration rate \u2265 30 mL/min/1.73 m2 as estimated by the 2021 CKD-EPI equation.\n\nFor Cohort 4: Subjects with Stiff Person Syndrome\n\n* Meets the 2009 criteria for diagnosis of stiff person syndrome (SPS) (Dalakas 2009): (a) Stiffness of the axial muscles, particularly the abdominal and thoraco-lumbar paraspinals, leading to hyperlordosis; (b) Superimposed painful spasms triggered by unexpected tactile or auditory stimuli; (c) Severe anxiety with task-specific phobias especially in anticipation of physically challenging tasks; (d) Electromyographic evidence of continuous motor unit activity of agonist and antagonist muscles; (e) Absence of other neurological findings that may suggest an alternative diagnosis; (f) Highly positive anti-GAD titer (\\> 10,000 IU/mL in serum by ELISA or detectable in CSF)\n* Inadequate response or intolerance or contraindication to \u2265 1 treatment including chronic IVIG or other biologic therapy.\n\nExclusion Criteria:\n\nFor all Subjects:\n\n* Presence of severe liver disease, Child-Pugh class B or C.\n* Prior treatment with any gene therapy, genetically modified cell therapy, or adoptive T cell therapy.\n* Autoimmune disease requiring prednisone higher than 0.5 mg/kg/day (or corticosteroid equivalent).\n* Subjects unwilling to participate in an extended safety monitoring period (LTFU protocol)\n* History of a clinically significant infection (including sepsis, pneumonia, bacteremia, fungal, viral and opportunistic infections) within 4 weeks prior to first dose of study drug which in the opinion of the Investigator may compromise the safety of the subject in the study.\n* Radiation therapy within 1 week prior to study entry.\n* Autologous stem cell transplant (auto-SCT) within 6 weeks of planned prulacabtagene leucel (prula-cel) infusion.\n* History of any form of primary immunodeficiency such as severe combined immunodeficiency disease.\n* History of any one of the following cardiovascular conditions within the past 6 months: Class III or IV heart failure as defined by the New York Association (NYHA), cardiac angioplasty or stenting, myocardial infarction, unstable angina, or other clinically significant cardiac diseases.\n* Concurrent malignancy or history of prior malignancy requiring systemic treatment. Subjects with a prior history of malignancy whose natural history or treatment does not have the potential to interfere with either the safety or efficacy assessment of the investigational regimen may be included after discussion with Sponsor or designee.\n* Active acute or chronic graft-versus-host disease (GvHD) other than Grade 1 with skin involvement, or GvHD requiring immunosuppressive treatment within 4 weeks of enrollment.\n* Any other acute or chronic medical or psychiatric condition that may increase the risk associated with study participation or investigational product administration or that, in the judgment of the investigator, would make the subject inappropriate for entry into the study.\n* Concurrent opportunistic infections.\n* History of severe immediate hypersensitivity reaction to any of the agents used in this study, including known hypersensitivity reaction to dimethyl sulfoxide (DMSO) or excipients of cell therapy products.\n* Any condition that in the opinion of the Investigator might place the subject at unacceptable risk for participation in the study.\n* Anti-HLA antibodies against all available prula-cel.\n\nFor Cohort 1: Subjects with LN\n\n* Current or history in the past year of severe central nervous system involvement due to SLE. For subjects who have had seizures, seizure control should be such that no seizures have occurred in at least the past 6 months.\n* LN pure class V, per 1028 ISN/RPS criteria (Bajema 2018).\n* Presence of autoimmune disease other than LN as the main diagnosis.\n* Presence of kidney impairment due to etiologies other than LN.\n* Treatment with cyclophosphamide, voclosporin, belimumab, or rituximab within 5 half-lives or 2 weeks of enrollment, whichever is shorter.\n\nFor Cohort 1: Subjects with SLE with External Involvement\n\n* Presence of significant lupus-associated renal disease and/or renal impairment.\n* Current of history of Class III or IV LN per 2018 ISN/RPS criteria, presently with proteinuria \\> 1 g/24 h (i.e., UPCR \\> 1.0 in a spot urine).\n* Pure Class V LN per 2018 ISN/RPS criteria.\n* Current or history in the past year of severe central nervous system involvement due to SLE. For subjects who have had seizures, seizure control should be such that no seizures have occurred in at least the past 6 months.\n* Treatment with an approved or investigational immunosuppressant for SLE within at least 5 half-lives or 2 weeks of enrollment, whichever is shorter.\n* Presence of autoimmune diseases other than SLE as the main diagnosis.\n\nFor Cohort 2: Subjects with SSc\n\n* Treatment with an approved or investigational agent for SSc within at least 5 half-lives or 2 weeks of enrollment, whichever is shorter.\n* ILD requiring supplemental O2 therapy.\n* Evidence of pulmonary arterial hypertension (PAH) as defined as estimated right ventricular systolic pressure (RVSP) of \u2265 45 mmHg or right atrial or ventricular enlargement or dilatation, unless subsequent right heart catheterization shows no PAH.\n* PAH on right heart catheterization requiring specific treatment.\n* Severe gastrointestinal involvement of small and large intestine requiring total parenteral nutrition; active bleeding related to gastric antral vascular ectasia.\n* Renal crisis within 1 year prior to enrollment; presence of kidney impairment due to etiologies other than SSc\n* Active severe central nervous system (CNS) involvement; in case of seizure history, no seizures within the past 6 months prior to enrollment.\n* Presence of systemic autoimmune disease other than SSc.\n\nFor Cohort 3: Subjects with AAV\n\n* Clinically significant CNS dysfunction in the opinion of the investigator.\n* Presence of any other known systemic autoimmune disease other than GPA or MPA (subjects with well controlled thyroid disease or type 1 diabetes are eligible for the study)\n* AAV with active diffuse alveolar hemorrhage.\n* AAV with rapid progressive pneumonitis with significant oxygen requirements.\n* Presence of kidney impairment due to etiologies other than AAV.\n* Treatment with an approved or investigational agent for AAV within at least 5 half-lives or 2 weeks of enrollment, whichever is shorter.\n* Solid organ transplant at any time before enrolment.\n* Requires ongoing corticosteroid therapy for AAV on Study Day 0.\n* Required dialysis or plasma exchange within 12 weeks prior to screening.\n\nFor Cohort 4: Subjects with Autoimmune Muscle Diseases\n\n* Presence of inclusion body myositis.\n* Presence of myopathy due to malignancy, toxic myopathy, or drug-induced myopathy with the exception of steroid- or statin-induced myopathy.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07860021",
+     "orgStudyIdInfo": {
+      "id": "iRISID-2025-0812"
+     },
+     "organization": {
+      "fullName": "Thomas Jefferson University",
+      "class": "OTHER"
+     },
+     "briefTitle": "VYVGART (Hytrulo) in Patients With Stiff Person Syndrome (SPS)"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-09",
+     "overallStatus": "RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-09-30",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-12-31",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-07-31",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-09-22",
+     "studyFirstSubmitQcDate": "2026-10-01",
+     "studyFirstPostDateStruct": {
+      "date": "2026-10-06",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-10-01",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-06",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Thomas Jefferson University",
+      "class": "OTHER"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": false
+    },
+    "descriptionModule": {
+     "briefSummary": "Stiff Person Syndrome (SPS) is a rare autoimmune disorder, characterized by: a) incapacitating diffuse muscle stiffness prominent in the axial, abdominal and thoracolumbar paraspinal muscles leading to hyperlordosis, difficulty turning and bending; b) painful muscle spasms precipitated by external stimuli with difficulty performing routine daily activities; and c) slow freezing gait with frequent falls and need for walking aids leading to disability. SPS is due to impaired inhibitory GABAergic neurotransmission associated with high-titer IgG antibodies against Glutamic Acid Decarboxylase (GAD), the rate-limiting enzyme for the synthesis of the inhibitory gammaaminobutyric acid (GABA). Although SPS patients respond to IVIg based on the PI's controlled study (NEJM 2001), several patients do not improve, or their response is modest and declines over time, as documented in a longitudinal study of 36 patients followed in our Jefferson clinic; because another controlled study we performed with Rituximab was negative and SPS is a progressive disease, new therapies are needed. Efgartigimod is an FcRn inhibitor that enhances the catabolism of circulating IgG; its subcutaneous, self-administered form, HYTRULO, has been effective and FDA-approved in patients with myasthenia gravis or CIDP poorly responding to IVIg. There is evidence that patients with myasthenia who also had SPS, Hytrulo not only helped their myasthenia but the SPS also impressively improved.\n\nThe present study is an investigator- initiated, double-blind, placebo controlled, cross-over, trial in 26 GAD-positive SPS patients poorly responding to available therapies. Patients will be recruited from the large number of patients seen and referred to the PI who is known for his work in SPS and has conducted the 2 previous controlled trials. Although Hytrulo is approved as selfadministered subcutaneous drug with pre-refilled syringes, in this study will be given by a contracted home infusion company once a week to ensure convenience, safety and validity. Patients will be randomized by the Jefferson Pharmacy to receiving Hytrulo or identical hyaluronidase-containing placebo for 3 months; then they will be crossed-over to placebo/Hytrulo for another 3 months. Efficacy will be based on one primary endpoint, the stiffness index, previously validated by the PI, and on two also validated secondary endpoints of time to walk and excitability index. This design provides the statistical power to objectively assess a 25-50% or greater change and objectively determine if Hytrulo offers meaningful benefits in reducing stiffness and spasms, improving gait and increasing quality of life in SPS patients poorly responding to current therapies."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "designInfo": {
+      "interventionModel": "CROSSOVER",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "TRIPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 26,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "1000 mg efgartigimod PH20 SC",
+       "type": "EXPERIMENTAL",
+       "interventionNames": [
+        "Drug: VYVGART Hytrulo"
+       ]
+      },
+      {
+       "label": "Hytrulo-placebo (consisting of Hyaluronidase),",
+       "type": "PLACEBO_COMPARATOR",
+       "interventionNames": [
+        "Drug: Hytrulo-placebo (consisting of Hyaluronidase)"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "VYVGART Hytrulo",
+       "description": "These patients will receive 1000 mg efgartigimod PH20 SC (VYVGART Hytrulo), every week for 12 weeks (as per Hytrulo's therapeutic guidelines)",
+       "armGroupLabels": [
+        "1000 mg efgartigimod PH20 SC"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Hytrulo-placebo (consisting of Hyaluronidase)",
+       "description": "Hytrulo-placebo (consisting of Hyaluronidase)",
+       "armGroupLabels": [
+        "Hytrulo-placebo (consisting of Hyaluronidase),"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Stiffness Index",
+       "description": "The primary endpoint, and has been validated in SPS and used in two previous Dalakas's controlled trials. Change in Stiffness Index measured at monthly visits.",
+       "timeFrame": "2 Years"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "T25-FW (time to walk 25 feet)",
+       "description": "Assessments will be based on the monthly Clinic exams from baseline to Week 12 (monthly visits #1-4,) and after the cross-over from Week 12 to 24 (visits# 5-7).",
+       "timeFrame": "2 years"
+      },
+      {
+       "measure": "Modified Rankin Scale",
+       "description": "Assessments will be based on the monthly Clinic exams from baseline to Week 12 (monthly visits #1-4,) and after the cross-over from Week 12 to 24 (visits# 5-7).",
+       "timeFrame": "2 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* 26 patients age 25-80 with typical SPS as per Dalakas's diagnostic criteria (1,2) poorly or partially responding to IVIg or rituximab with declining benefits, exhibiting significant symptomatology of stiffness, painful muscle spasms, and impaired walking ability will be selected. All enrolled patients will be GAD-ab or Glycin-receptor-antibody-positive and will continue receiving the non-immunosuppressive symptomatic drugs, such as diazepam, gabapentin, or baclofen.\n* All selected patients will be among the large number we currently follow in our outpatient clinic or among those being continuously referred for a second opinion or better therapies when unresponsive to current drugs.\n* All patients should be able to provide informed consent and willing to travel for scheduled protocol visits.\n\nExclusion Criteria:\n\n* Patients will be excluded if: a) have minimal disease, and less than 1 stiffness index; b) have very severe disease unresponsive to all therapies or non-ambulatory; and c) have paraneoplastic SPS.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "25 Years",
+     "maximumAge": "80 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07552987",
+     "orgStudyIdInfo": {
+      "id": "KB075"
+     },
+     "organization": {
+      "fullName": "Kedrion S.p.A.",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "A Study Investigating Intravenous Human Normal Immune Globulin 10% in Adults With Stiff Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-10",
+     "overallStatus": "NOT_YET_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2026-11",
+      "type": "ESTIMATED"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-01",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-07",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2026-04-17",
+     "studyFirstSubmitQcDate": "2026-04-24",
+     "studyFirstPostDateStruct": {
+      "date": "2026-04-27",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-10-21",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-22",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kedrion S.p.A.",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to evaluate the efficacy and safety of QIVIGY (Intravenous Human Normal Immune Globulin 10%) compared with placebo in adult participants with stiff person syndrome (SPS).",
+     "detailedDescription": "This is a phase III, double-blind, placebo-controlled, parallel group, multicenter study to assess the efficacy and safety of QIVIGY in adult participants with stiff person syndrome.\n\nParticipants will be randomized in a 1:1 ratio, to receive either 2 g/kg of QIVIGY or equivalent volume of placebo. During the randomized phase, study treatment will be administered every 4 weeks for 24 weeks, at which point the primary efficacy endpoint assessment will be performed at an End of Randomized Treatment visit.\n\nAt this study visit, all participants will be given the option to enter an open-label study extension. Participants who choose to continue in the study will receive 2.0 g/kg QIVIGY every 4 weeks, for a duration of 24 weeks."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff Person Syndrome"
+     ],
+     "keywords": [
+      "Stiff Person Syndrome",
+      "SPS",
+      "Neurological Disorders",
+      "Autoimmune Disease",
+      "Human Immunoglobulin"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "QUADRUPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 38,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Kedrion IVIg 10%",
+       "type": "EXPERIMENTAL",
+       "description": "Participants will receive 2 g/kg IVIg 10% administered over 2-5 days at 4-week intervals for 24 weeks. Participants will have the option to enter the open label extension phase and receive IVIg 10% for 24 weeks to week 48.",
+       "interventionNames": [
+        "Biological: Kedrion IVIg 10%"
+       ]
+      },
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "Participants will receive equivalent volume of placebo administered over 2-5 days at 4-week intervals for 24 weeks. Participants will have the option to enter the open label extension phase and receive IVIg 10% for 24 weeks to week 48.",
+       "interventionNames": [
+        "Biological: Human Albumin"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Kedrion IVIg 10%",
+       "description": "Intravenous human normal immunoglobulin (IVIg) 10%",
+       "armGroupLabels": [
+        "Kedrion IVIg 10%"
+       ],
+       "otherNames": [
+        "QIVIGY",
+        "KIg10"
+       ]
+      },
+      {
+       "type": "BIOLOGICAL",
+       "name": "Human Albumin",
+       "description": "Human albumin solution, diluted with saline 0.9% to a final concentration of 0.5% as an intravenous infusion",
+       "armGroupLabels": [
+        "Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Timed 25-Foot Walk (T25-FW)",
+       "description": "Proportion of participants showing an improvement on the Timed 25-Foot Walk",
+       "timeFrame": "Baseline to Week 24"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Timed 25-Foot Walk (T25-FW)",
+       "description": "Change in the Timed 25-Foot Walk from baseline to Week 24 and, for participants entering the study extension, to Week 48",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Distribution-of-Stiffness (DSI)",
+       "description": "Change in the scores of the distribution-of-stiffness index (DSI) from baseline to Week 24 and, for participants entering the study extension, to Week 48",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Heightened Sensitivity Scale (HSS)",
+       "description": "Change in heightened sensitivity scale (HSS) from baseline to Week 24 and, for participants entering the study extension, to Week 48",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Modified Rankin Scale (mRS)",
+       "description": "Change in Modified Rankin scale (mRS) from baseline to Week 24 and, for participants entering the study extension, to Week 48",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "HRQoL assessments (Neuro-QOL)",
+       "description": "Change in score by visit",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Pain Interference Score",
+       "description": "Change in score by visit",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Change in level of walking aid dependency",
+       "description": "Change from baseline in level of walking aid dependency will be assessed by clinician-reported ambulatory status during scheduled clinical outcome assessments. Walking aid use (unaided, cane, or walker) will be recorded at baseline and at each study visit. Improvement is defined as a reduction in level of assistance (e.g., from walker to cane or unaided, or from cane to unaided).",
+       "timeFrame": "Baseline up to Week 48"
+      },
+      {
+       "measure": "Assess Safety",
+       "description": "Assess treatment-emergent AEs and SAEs",
+       "timeFrame": "Day 0 to Week 48"
+      },
+      {
+       "measure": "Duration of Response",
+       "description": "Participants on QIVIGY in the randomized phase who responded to treatment will be assessed for continued change (duration of response) through 12 months, based on the T25-FW Test",
+       "timeFrame": "Week 24 to Week 48"
+      },
+      {
+       "measure": "Time to response",
+       "description": "Participants on placebo in the randomized phase and did not achieve a response will be assessed for time to response to QIVIGY based on the T25-FW Test",
+       "timeFrame": "Week 24 to Week 48"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female, 18-70 years of age.\n2. Patient has signed the Informed Consent Form (ICF).\n3. Diagnosed with SPS per the following criteria:\n\n   a. Clinical symptoms (must have 1 of 2) i. Stiffness (axial regions, limbs, or both) ii. Episodic spasms (axial regions, limbs, or both) triggered by noises, tactile stimuli, emotional stress.\n\n   b. Clinical signs during symptomatic phase of illness (must have 1 of 3) i. Increased muscle tone (axial or limbs) ii. Exaggerated lumbar lordosis iii. Concurrent stiffness of lumbar paraspinal and abdominal muscles. c. Serological findings (must have 1 of 2), based on participant medical history: i. High-titer GAD65-IgG in the serum (e.g. \u2265 20 nmol/L by radio-immunoprecipitation assay or 10,000 IU/mL by enzyme-linked immunoassay \\[ELISA\\]) or any positive titer in cerebrospinal fluid \\[CSF\\] ii. Glycine-R-IgG in serum and/or CSF by live cell binding assay.\n4. Patients must have paravertebral stiffness and torso/lower extremity predominance.\n5. Distribution of stiffness index score of \u2265 2, including stiffness in the legs or trunk.\n6. Patient may be Ig-na\u00efve or Ig-pre-treated, however they should not have received Ig within 3 months prior to the time of study entry (Day 0).\n\n   1. Includes newly diagnosed patients\n   2. Includes patients who have received symptomatic treatments only\n   3. Includes patients who have failed to respond to rituximab.\n7. Patients who have received rituximab in the past 18 months must have B-cell reconstitution test results available from within 3 months prior to enrolment that confirms restoration of humoral immunity.\n8. Daily symptomatic therapy has been stable for a minimum of two weeks prior to screening and is expected to remain stable throughout the duration of the study.\n9. Willing to comply with all requirements of the protocol, including travel to site for scheduled protocol assessments and treatment, and completion of a diary for the study duration.\n10. For women of childbearing potential (WOCBP), a negative urine pregnancy test at screening, on enrollment (Day 0), and agreement to employ effective birth control measures during the study until the end of study (EOS) visit.\n11. Authorization to access personal health information.\n\nExclusion Criteria:\n\n1. Patients incapable of giving informed consent.\n2. Patients with SPS-plus or variants of SPS such as paraneoplastic or progressive encephalomyelitis with rigidity and myoclonus (PERM). Patients with pure cerebellar ataxia, ocular motor apraxia.\n3. Patients who are bed-bound or wheelchair-dependent.\n4. Ongoing/active infection with hepatitis B virus (HBV), hepatitis C virus (HCV) or HIV Type 1/2 infection. Subjects with chronic hepatitis B or hepatitis C infection currently on treatment may participate if they have undetectable viral load within 12 months of screening date.\n5. Patient with a history of hypersensitivity to IVIg, other injectable forms of IVIg, or to glycine (used as an excipient).\n6. Patient with known Immunoglobulin A (IgA) deficiency and antibodies against IgA.\n7. Patients who are planning to receive the following treatments within the coming 12 months, or who have received in the stated timeframe before enrollment (Day 0)\n\n   1. Botulinum toxin within 6 months\n   2. Rituximab within 6 months\n   3. Steroid-sparing immunosuppressants (azathioprine, methotrexate, cyclophosphamide, or mycophenolate mofetil) within 1 month\n   4. Plasmapheresis within 3 months.\n8. Prior chimeric antigen receptor (CAR)-T cell therapy or autologous hematopoietic stem-cell transplantation.\n9. Received any blood, blood product, or blood derivative within 1 month of the baseline visit.\n10. Had therapy with live attenuated virus vaccines within 3 months of the baseline visit.\n11. Use of loop diuretics within 1 week of the baseline visit.\n12. Patients at high-risk of thrombotic events such as deep vein thrombosis, cerebrovascular accident, pulmonary embolism, transient ischemic attacks, or myocardial infarction.\n13. Uncontrolled hypertension (i.e., diastolic blood pressure \\[BP\\] \\> 100 mmHg and/or systolic BP \\> 160 mmHg). If a single measure exceeds this limit, a triple repeat measurement may be performed and the average of the three measurements used.\n14. Congestive heart failure as per New York Heart Association III/IV, cardiomyopathy, cardiac arrhythmia associated with thromboembolic events (e.g., atrial fibrillation), unstable or advanced ischemic heart disease, hyperviscosity.\n15. Patients with significant protein losing enteropathy, nephrotic syndrome, or lymphangiectasia.\n16. Patients with hyperproteinemia, increased serum viscosity, and/or hyponatremia.\n17. Severe liver or kidney disease (normal reference ranges of laboratory doing the analysis):\n\n    1. Alanine aminotransferase (ALT) or aspartate amino transferase (AST) \\>2.5x upper limit of normal (ULN)\n    2. Creatinine \\> 120 \u00b5mol/L\n    3. Blood urea nitrogen (BUN) \\> 2.5x ULN.\n18. Signs of severe anemia: Hemoglobin of less than 7 g/dL, hemodynamically unstable due to active bleeding, and/or when evidence of end-organ ischemia secondary to severe anemia is present.\n19. Body mass index \\> 35 kg/m2 or an IVIg dose that puts the patient at risk of fluid overload.\n20. History of a malignant disease within 3 years of the baseline visit other than properly treated carcinoma in situ of the cervix or basal cell or squamous cell carcinoma of the skin.\n21. Patients having participated in an interventional, investigational clinical study within 30 days of the baseline visit, or within 5 half-lives of the investigational medicinal product (IMP) under investigation.\n22. Any condition that the Investigator believes is likely to interfere with evaluation of the IMP or with satisfactory conduct of the trial.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "70 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO",
+     "description": "Publishing of data and IPD that underlie results in the publication will be determined at study completion to comply with ICMJE minimum requirements."
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00001550",
+     "orgStudyIdInfo": {
+      "id": "960062"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "96-N-0062"
+      }
+     ],
+     "organization": {
+      "fullName": "National Institutes of Health Clinical Center (CC)",
+      "class": "NIH"
+     },
+     "briefTitle": "Intravenous Immunoglobulin (IVIg) for the Treatment of Stiff-Man Syndrome (SMS)"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2002-05",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "1996-04"
+     },
+     "completionDateStruct": {
+      "date": "2002-05"
+     },
+     "studyFirstSubmitDate": "1999-11-03",
+     "studyFirstSubmitQcDate": "1999-11-03",
+     "studyFirstPostDateStruct": {
+      "date": "1999-11-04",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2006-07-13",
+     "lastUpdatePostDateStruct": {
+      "date": "2006-07-14",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "class": "NIH"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Stiff-man Syndrome (SMS) is a chronic, progressive disorder of the nervous system. It is associated with painful muscle spasms and rigidity involving muscles of the limbs, trunk, and neck. The cause of the disease is unknown, but researchers believe it may be a result of an autoimmune process. Patients with Stiff-man Syndrome may produce antibodies that attack enzymes required for the normal function of the nervous system.\n\nSteroids, plasmapheresis, and intravenous immunoglobulin (IVIg) have been given to relieve some of the symptoms of Stiff-man Syndrome. However, none of these therapies have proven to be significantly effective.\n\nThis study will attempt to determine the effectiveness of intravenous immunoglobulin (IVIg) for the treatment of Stiff-mann Syndrome. Patients participating in this study will be divided into two groups. Group one will receive 2 injections of IVIg once a month for three months. Group two will receive 2 injections of placebo \"inactive sterile water\" once a month for three months. Following the three months of treatment, group one will begin taking the placebo and group two will begin taking IVIg for an additional 3 months. The drug will be considered effective if patients receiving it experience a significant improvement in muscle function, mobility, and stiffness.",
+     "detailedDescription": "Stiff-man Syndrome (SMS) is a chronic, disabling neurological disorder characterized by severe and painful axial and limb rigidity enhanced by anxiety, sudden motion or external stimuli. Although the cause of SMS is unknown, immunologic mechanisms have been implicated on the basis of circulating autoantibodies in the patient's serum and CSF, against GAD (glutamic acid decarboxylase), the enzyme involved in the synthesis of GABA (gamma aminobutyric acid). Uncontrolled studies have also shown that plasmapheresis, corticosteroids and high dose intravenous immunoglobulin (IVIg) are variably effective in improving the clinical symptoms of these patients. The purpose of the present study is to demonstrate in a double blind, placebo-control design, the efficacy of IVIg in patients with SMS. The effect of IVIg will be assessed with a series of objective measurements including muscle function, mobility and stiffness. Changes in the circulating anti-GAD antibodies will be also examined and their pathogenetic role in the cause of SMS will be determined. If IVIg proves effective, it will be a valuable tool in the treatment of these patients who are currently dependent on high doses of Valium (up to 60-100 mg daily), or steroids and experience significant side effects."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Muscle Rigidity",
+      "Spasm",
+      "Stiff Man Syndrome"
+     ],
+     "keywords": [
+      "Immunotherapy",
+      "Muscle Stiffness",
+      "Rigidity",
+      "Anti-GAD Antibodies",
+      "Episodic Spasms",
+      "Intravenous High-Dose Immunoglobulin",
+      "Stiff-man Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE1"
+     ],
+     "designInfo": {
+      "primaryPurpose": "TREATMENT"
+     },
+     "enrollmentInfo": {
+      "count": 20
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "IVIg"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Men and non-pregnant women, between 18-75 years of age, who meet a defined criteria for the diagnosis of Stiff-man syndrome (SMS) will be screened as inpatients or in the outpatient clinic.\n\nIf the diagnosis is confirmed, the patients will be enrolled into the protocol, provided their disease remains symptomatic and poorly responsive to benzodiazepines.\n\nOnly patients with anti-GAD antibodies will be included.\n\nPatients who have not received IVIg in the past 6 months may be included.\n\nNo pregnant or nursing women (confirmed by a pregnancy screening test).\n\nNo critically ill patients, such as those with severe cardiomyopathy, and respiratory insufficiency and severely incapacitated patients that require help for self care.\n\nNo patients with severe renal or hepatic disease, COPD or severe coronary artery disease.\n\nNo patients with serum IgA level less than 11 mg/dl.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "stdAges": [
+      "CHILD",
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06588491",
+     "orgStudyIdInfo": {
+      "id": "KYSA-8"
+     },
+     "secondaryIdInfos": [
+      {
+       "id": "KYV101-008",
+       "type": "OTHER",
+       "domain": "Kyverna Therapeutics"
+      }
+     ],
+     "organization": {
+      "fullName": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "KYSA-8: A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell (CD19 CAR T) Therapy, in Subjects With Treatment Refractory Stiff Person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-07",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2024-09-25",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2026-06-25",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2024-09-06",
+     "studyFirstSubmitQcDate": "2024-09-06",
+     "studyFirstPostDateStruct": {
+      "date": "2024-09-19",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-07-22",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-07-24",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Kyverna Therapeutics",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+     "briefSummary": "A Study of Anti-CD19 Chimeric Antigen Receptor T-Cell Therapy for Subjects with Treatment Refractory Stiff Person Syndrome",
+     "detailedDescription": "Stiff person syndrome (SPS) is a rare progressive immune-mediated disorder of the central nervous system (CNS) that is characterized by progressive rigidity and painful spasms of predominantly axial and proximal limb muscles. The condition gradually worsens over time and left untreated, it can lead to permanent disability and in some cases, mortality.\n\nB cells contribute to systemic autoimmunity and development of disease in several ways, most notably via cytokine production, antigen presentation and complement activation (via autoantibody production). In SPS, B cell involvement is supported by the presence of antibodies against glutamic acid decarboxylase (GAD), which is widely expressed within the CNS, catalyzing the conversion of the excitatory neurotransmitter l-glutamate to the inhibitory GABA.\n\nCAR-T therapy such as KYV-101 may be an effective treatment for SPS, by targeting these autoreactive B cells. Using chimeric antigen receptor (CAR) T-cell technology, engineered T cells with receptors are designed to recognize and eliminate B cells, including those that produce GAD autoantibodies. This approach aims to intervene at the root of the autoimmune response, offering a precise and potentially transformative treatment for SPS. CAR-T cell therapy holds promise as a targeted and effective intervention, addressing the autoimmune component directly and potentially halting disease progression."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome",
+      "SPS"
+     ],
+     "keywords": [
+      "SPS",
+      "Stiff-Person Syndrome"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "interventionModel": "SINGLE_GROUP",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "NONE"
+      }
+     },
+     "enrollmentInfo": {
+      "count": 27,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "KYV-101 CAR-T cells with lymphodepletion conditioning",
+       "type": "EXPERIMENTAL",
+       "description": "Dosing with KYV-101 CAR T cells",
+       "interventionNames": [
+        "Biological: Standard lymphodepletion regimen"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Standard lymphodepletion regimen",
+       "description": "Standard lymphodepletion regimen",
+       "armGroupLabels": [
+        "KYV-101 CAR-T cells with lymphodepletion conditioning"
+       ],
+       "otherNames": [
+        "Cyclophosphamide",
+        "Fludarabine"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in the Timed 25-Foot Walk (T25-FW) from baseline",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate the safety of KYV-101",
+       "description": "Incidence of adverse events and laboratory abnormalities",
+       "timeFrame": "Up to 12 months"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Modified Rankin Scale from baseline Modified Rankin Scale: Scoring is from 0 (no symptoms) to 6 (death). A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in the scores of the distribution-of-stiffness index from baseline. Distribution of Stiffness Index: Scoring is from 0 to 6. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Hauser Ambulation Index. Hauser Ambulation Index: Scoring is from 0 to 9. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in Heightened sensitivity scale. Heightened Sensitivity Scale: Scoring is from 0 to 7. A higher score indicates a worse outcome.",
+       "timeFrame": "Up to 12 months"
+      }
+     ],
+     "otherOutcomes": [
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "6-minute walk test",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in anti-GAD-65 antibody levels",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "Change in anti-glycine receptor antibodies",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate efficacy of KYV-101",
+       "description": "36-Short form survey (SF-36). The SF-36 has eight scaled scores. Scores range from 0 - 100 with lower scores equating to more disability and higher scores equating to less disability.",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacokinetics (PK)",
+       "description": "Levels of KYV-101 CAR-positive T cells in the blood",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To evaluate the immunogenicity (humoral response) of KYV-101",
+       "description": "Percentage of participants who develop anti-KYV-101 antibodies by immunoassays",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD)",
+       "description": "Levels of systemic cytokine concentrations in serum",
+       "timeFrame": "Up to 12 months"
+      },
+      {
+       "measure": "To characterize the pharmacodynamics (PD)",
+       "description": "Levels of B cells in the blood",
+       "timeFrame": "Up to 12 months"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Subject must have been diagnosed SPS per the following criteria:\n\n  * Rigidity of limb and axial (trunk) muscles prominent in the abdominal and thoracolumbar paraspinal areas and making bending difficult\n  * Clinical or electrophysiological evidence of continuous contraction of agonist and antagonist muscles\n  * Episodic spasms precipitated by unexpected noises, tactile stimuli, or emotional upset\n  * Absence of any other neurologic disease that could explain the stiffness and rigidity\n  * High titer serum anti-GAD65 antibodies shown at screening -OR- seropositive for anti-glycine antibodies. If anti-GAD65 antibodies are lower than the high titer threshold peripherally but positive in the cerebrospinal fluid (CSF), the subject can be included. A prior documented high titer anti-GAD65 antibody level may be acceptable subject to sponsor review.\n* Active symptoms with inadequate response to at least one immunomodulatory therapy.\n* Stiffness index \u22652.\n* At least 20 of the 25 enrolled subjects should be ambulatory.\n\nKey Exclusion Criteria:\n\n* Bedridden subjects for more than 3 months.\n* History of CNS or spinal cord tumor, metabolic or infectious cause of myelopathy, genetically inherited progressive CNS disorder, sarcoidosis, non-SPS progressive neurologic condition or progressive multifocal leukoencephalopathy (PML).\n* History of stroke, seizure, dementia, Parkinson's disease, cerebellar diseases, psychosis, aphasia, and any other neurologic disorder that is of a nature and severity that the investigator considers would increase the risk for the subject.\n* Cardiac ejection fraction \u2264 40%.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "ipdSharingStatementModule": {
+     "ipdSharing": "NO"
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT03749096",
+     "orgStudyIdInfo": {
+      "id": "18-007041"
+     },
+     "organization": {
+      "fullName": "Mayo Clinic",
+      "class": "OTHER"
+     },
+     "briefTitle": "Randomized Placebo Controlled Trial of IVIg in Glycine Receptor Antibody Positive Stiff-person Syndrome"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2019-06",
+     "overallStatus": "WITHDRAWN",
+     "whyStopped": "Recruitment did not meet sponsors timeline",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2018-12-07",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2019-04-26",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2019-04-26",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2018-11-16",
+     "studyFirstSubmitQcDate": "2018-11-19",
+     "studyFirstPostDateStruct": {
+      "date": "2018-11-21",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2019-06-11",
+     "lastUpdatePostDateStruct": {
+      "date": "2019-06-13",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Mayo Clinic",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Grifols Biologicals, LLC",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": false,
+     "isFdaRegulatedDrug": true,
+     "isFdaRegulatedDevice": false,
+     "isUsExport": false
+    },
+    "descriptionModule": {
+     "briefSummary": "This is a randomized double-blind controlled trial of intravenous immunoglobulin (IVIg) for glycine receptor antibody positive (GlyR\u03b11) antibody Stiff Person Syndrome (SPS) spectrum disorders. Adult patients will be enrolled over the course of 36 months. Study duration per patient will be 11 weeks. Total study duration will be 39 months. All treatment and study visits will occur at Mayo Clinic in Rochester, MN.",
+     "detailedDescription": "The purpose of this study is to determine whether intravenous immunoglobulin (IVIG) treatment reduces stiffness and spasms in patients with SPS spectrum disorders compared to patients who do not receive any treatment. In this study, investigators want to compare the effects, good and/or bad, of IVIG with placebo on participants with SPS to find out which is better. This is a \"randomized, double-blind\" study. Which treatment participants will receive is randomly determined. Participants have an equal chance of receiving IVIG or the placebo.\n\nSPS spectrum cohort will include any from the SPS spectrum patient (stiff-limbs, stiff-trunk, stiff-limbs and trunk, and PERM). Study visits will be considered part of clinical care and will occur at: enrollment (will coincide with screening visit), and 11 weeks. IVIg/placebo (saline) treatments will be administered on 2 consecutive days in week 1, week 5, week 9 in all patients."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Stiff-Person Syndrome"
+     ],
+     "keywords": [
+      "IVIG",
+      "stiff-person syndrome",
+      "SPS",
+      "glycine receptor antibody",
+      "intravenous immunoglobulin",
+      "GlyR\u03b11"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "designInfo": {
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "QUADRUPLE",
+       "maskingDescription": "Randomized double-blind",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 0,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Intravenous immunoglobulin",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "IVIg dose will be 2g/kg ideal body weight every 4 weeks (in 2 divided doses on consecutive days) for 12 weeks (3 cycles total).",
+       "interventionNames": [
+        "Drug: Intravenous Immunoglobulins, Human"
+       ]
+      },
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "interventionNames": [
+        "Drug: Placebos"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Intravenous Immunoglobulins, Human",
+       "description": "Immunoglobulins are fractionated blood products made from pooled human plasma.",
+       "armGroupLabels": [
+        "Intravenous immunoglobulin"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebos",
+       "description": "Normal Saline",
+       "armGroupLabels": [
+        "Placebo"
+       ],
+       "otherNames": [
+        "Normal Saline"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change in Distribution-of-stiffness index",
+       "description": "Scores on this index range from 0 to 6 and reflect the extent of stiffness. with One point being given for stiffness in each of the following areas: lower trunk, upper trunk, legs, arms, face, and abdomen. Lower scores indicate less stiffness.",
+       "timeFrame": "Screen, Week 11"
+      },
+      {
+       "measure": "Change in Heightened-sensitivity scale",
+       "description": "Scores range from 1 to 7 based on response; one point being given for each source of or type of spasm, as follows: unexpected noises, visual stimuli, somatosensory stimuli, voluntary activities, emotional upset or stress, no specific stimuli, and nocturnal spasms. Lower scores indicate less frequent spasms.",
+       "timeFrame": "Screen, Week 11"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria\n\n* Patient must be 18 years of age or older\n* Must have symptoms of SPS for less than 3 years\n* If taking corticosteroids, the patients must be on a stabile dose for 30 days prior to enrolment\n* Patients will have a diagnosis of SPS spectrum disorder based on both of clinical and serological status\n\nExclusion Criteria\n\n* Patients on immune suppressants initiated/dose increased in the prior 6 months\n* History of thrombotic episodes within the 2 years prior to enrollment\n* Known allergic or other severe reactions to blood products including intolerability to previous IVIG\n* Previous adequate trial of IVIG as determined by the Principal Investigator\n* IgA deficiency\n* Reproductive status:\n\n  * Women who are pregnant, breastfeeding\n  * Women and men of childbearing potential who are unwilling or unable to use an acceptable method of birth control to avoid pregnancy for the entire study period, as evaluated by the investigator.\n* Any surgical procedure within 4 weeks prior to baseline.\n* Evidence of serious uncontrolled concomitant diseases that may preclude patient participation; Other nervous system disease, cardiovascular disease, hematologic/hematopoiesis disease, respiratory disease, muscular disease, endocrine disease, renal/urologic disease, digestive system disease, congenital or acquired severe immunodeficiency\n* Known active infection within 4 weeks prior to baseline.\n* Evidence of chronic active hepatitis B or C.\n* Active ischemic heart disease in the past year prior to baseline.\n* Patients should not have severe renal or hepatic disease\n* Severe hypertension",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    }
+   },
+   "hasResults": false
+  }
+ ]
+}
