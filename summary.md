@@ -1,43 +1,44 @@
 # Growth stock summary
 
-Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23; yen 2026-12-24; won 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
+Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2026-12-24; Czech crowns 2026-12-23; Swedish crowns 2026-12-23; yen 2026-12-24; won 2026-12-24. Nothing is in a buying range today. The [README](README.md) says where everything is. The dashboard updates every weekday; this page is rebuilt with the models.
 
 ## Ranking
 
 | | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |
 |---|---|---|---|---|---|---|---|
-| 1 | [Caris Life Sciences (CAI)](companies/CAI/writeup.docx) | $16.93 | Watch | $11.45 to $15.36 | $8.59 to $11.45 | $9.49 to $12.65 | 7% |
-| 2 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $21.11 to $28.15 | $16.54 to $21.11 |  | 2% |
-| 3 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.13 | Watch | $4.54 to $6.05 | $3.46 to $4.54 | $4.06 to $5.41 | 8% |
-| 4 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.08 | Watch | $16.28 to $21.70 | $12.27 to $16.28 | $10.34 to $13.79 | 5% |
-| 5 | [Mobia Medical (MOBI)](companies/MOBI/writeup.docx) | $18.66 | Too dear | $8.80 to $14.53 | $6.60 to $8.80 |  | 2% |
-| 6 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
-| 7 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $122.13 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
-| 8 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.57 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
-| 9 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
-| 10 | [Ambiq Micro (AMBQ)](companies/AMBQ/writeup.docx) | $49.21 | Too dear | $20.41 to $27.21 | $18.02 to $20.41 |  | -5% |
-| 11 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
-| 12 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
-| 13 | [QPS Holdings (464A)](companies/464A/writeup.docx) | ¥1,350 | Too dear | ¥670.65 to ¥894.20 | ¥515.82 to ¥670.65 |  | 0% |
-| 14 | [PYC Therapeutics (PYC)](companies/PYC/writeup.docx) | A$1.52 | Watch | A$0.75 to A$1.00 | A$0.61 to A$0.75 | A$0.52 to A$0.70 | -3% |
-| 15 | [Precision BioSciences (DTIL)](companies/DTIL/writeup.docx) | $7.52 | Watch | $4.09 to $5.52 | $3.07 to $4.09 | $2.54 to $3.39 | 1% |
-| 16 | [AIRO Group (AIRO)](companies/AIRO/writeup.docx) | $3.46 | Watch | $1.43 to $1.90 | $1.13 to $1.43 | $1.06 to $1.41 | -4% |
-| 17 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $19.97 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -1% |
-| 18 | [MP Materials (MP)](companies/MP/writeup.docx) | $41.56 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
-| 19 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.68 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -5% |
-| 20 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $40.21 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
-| 21 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
-| 22 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $64.02 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -19% |
-| 23 | [Immatics (IMTX)](companies/IMTX/writeup.docx) | $6.44 | Too dear | $2.66 to $3.54 | $2.07 to $2.66 |  | -5% |
-| 24 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
-| 25 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
-| 26 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
-| 27 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
-| 28 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
-| 29 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
-| 30 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
-| 31 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
-| 32 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
+| 1 | [XVIVO Perfusion (XVIVO)](companies/XVIVO/writeup.docx) | SEK 191.20 | Watch | SEK 136.28 to SEK 181.71 | SEK 105.98 to SEK 136.28 | SEK 119.13 to SEK 158.84 | 6% |
+| 2 | [Caris Life Sciences (CAI)](companies/CAI/writeup.docx) | $16.93 | Watch | $11.45 to $15.36 | $8.59 to $11.45 | $9.49 to $12.65 | 7% |
+| 3 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $21.11 to $28.15 | $16.54 to $21.11 |  | 2% |
+| 4 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.13 | Watch | $4.54 to $6.05 | $3.46 to $4.54 | $4.06 to $5.41 | 8% |
+| 5 | [Beam Therapeutics (BEAM)](companies/BEAM/writeup.docx) | $26.08 | Watch | $16.28 to $21.70 | $12.27 to $16.28 | $10.34 to $13.79 | 5% |
+| 6 | [Mobia Medical (MOBI)](companies/MOBI/writeup.docx) | $18.66 | Too dear | $8.80 to $14.53 | $6.60 to $8.80 |  | 2% |
+| 7 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.64 to A$6.31 | A$3.48 to A$4.64 | A$4.05 to A$5.42 | 7% |
+| 8 | [Twist Bioscience (TWST)](companies/TWST/writeup.docx) | $122.13 | Too dear | $50.19 to $68.22 | $37.64 to $50.19 |  | -3% |
+| 9 | [Planet Labs PBC (PL)](companies/PL/writeup.docx) | $12.57 | Too dear | $5.16 to $6.89 | $4.07 to $5.16 |  | -2% |
+| 10 | [Primoco UAV (PRIUA)](companies/PRIUA/writeup.docx) | CZK 558.00 | Too dear | CZK 327.56 to CZK 436.75 | CZK 247.51 to CZK 327.56 | CZK 307.30 to CZK 409.73 | 5% |
+| 11 | [Ambiq Micro (AMBQ)](companies/AMBQ/writeup.docx) | $49.21 | Too dear | $20.41 to $27.21 | $18.02 to $20.41 |  | -5% |
+| 12 | [Intellia Therapeutics (NTLA)](companies/NTLA/writeup.docx) | $9.52 | Watch | $6.40 to $9.11 | $4.80 to $6.40 | $3.39 to $4.75 | 6% |
+| 13 | [Fervo Energy (FRVO)](companies/FRVO/writeup.docx) | $17.28 | Too dear | $6.64 to $8.85 | $5.14 to $6.64 |  | -6% |
+| 14 | [QPS Holdings (464A)](companies/464A/writeup.docx) | ¥1,350 | Too dear | ¥670.65 to ¥894.20 | ¥515.82 to ¥670.65 |  | 0% |
+| 15 | [PYC Therapeutics (PYC)](companies/PYC/writeup.docx) | A$1.52 | Watch | A$0.75 to A$1.00 | A$0.61 to A$0.75 | A$0.52 to A$0.70 | -3% |
+| 16 | [Precision BioSciences (DTIL)](companies/DTIL/writeup.docx) | $7.52 | Watch | $4.09 to $5.52 | $3.07 to $4.09 | $2.54 to $3.39 | 1% |
+| 17 | [AIRO Group (AIRO)](companies/AIRO/writeup.docx) | $3.46 | Watch | $1.43 to $1.90 | $1.13 to $1.43 | $1.06 to $1.41 | -4% |
+| 18 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $19.97 | Too dear | $8.17 to $11.18 | $6.13 to $8.17 |  | -1% |
+| 19 | [MP Materials (MP)](companies/MP/writeup.docx) | $41.56 | Too dear | $14.56 to $19.42 | $11.34 to $14.56 |  | -7% |
+| 20 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.68 | Too dear | $2.74 to $3.66 | $2.20 to $2.74 |  | -5% |
+| 21 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $40.21 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
+| 22 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
+| 23 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $64.02 | Too dear | $10.06 to $13.41 | $7.92 to $10.06 |  | -19% |
+| 24 | [Immatics (IMTX)](companies/IMTX/writeup.docx) | $6.44 | Too dear | $2.66 to $3.54 | $2.07 to $2.66 |  | -5% |
+| 25 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $7.60 to $10.65 | $5.70 to $7.60 | $6.38 to $8.46 | -7% |
+| 26 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.63 to $2.18 | $1.30 to $1.63 |  | -17% |
+| 27 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $8.59 to $11.45 | $6.59 to $8.59 |  | -3% |
+| 28 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
+| 29 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $3.62 to $4.87 | $2.71 to $3.62 |  | -5% |
+| 30 | [ONWARD Medical (ONWD)](companies/ONWD/writeup.docx) | €2.00 | Too dear | €0.65 to €0.94 | €0.49 to €0.65 |  | -8% |
+| 31 | [Innovacell (504A)](companies/504A/writeup.docx) | ¥420.00 | Too dear | ¥152.64 to ¥211.92 | ¥114.48 to ¥152.64 | ¥72.20 to ¥96.30 | -7% |
+| 32 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,009 to ₩1,345 | ₩862.49 to ₩1,009 |  | -9% |
+| 33 | [S.Biomedics (304360)](companies/304360/writeup.docx) | ₩20,100 | Too dear | ₩2,986 to ₩4,584 | ₩2,240 to ₩2,986 |  | -20% |
 
 The return is what today's price earns if my average five-year price forecast is right, big idea included. The stricter range links only things that really cause each other (`shared/strict/`). It is tested for stocks on Watch or closer, and a few others. The truth is probably between the two.
 
@@ -47,6 +48,7 @@ The return is what today's price earns if my average five-year price forecast is
 
 | Company | Business quality | Growth runway | Balance sheet safety | Valuation |
 |---|---|---|---|---|
+| XVIVO Perfusion | 4 | 4 | 4 | 2 |
 | Caris Life Sciences | 4 | 4 | 4 | 2 |
 | nLIGHT | 3 | 4 | 5 | 1 |
 | LightPath Technologies | 2 | 4 | 4 | 2 |
@@ -100,10 +102,10 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | Aid for Ukraine ends | **PRIUA**, **AIRO**, PL | 39 to 45 of the 69 aircraft Primoco delivered in 2022 to 2024 were aid for Ukraine. Ukraine was 12% of Planet's sales last year. Most of AIRO's drones are bought by European states and given to Ukraine. |
 | China sets the price or closes the tap | **MP**, LASR, LPTH, NB | China can lower rare earth prices to hurt MP, or withhold optical materials from the other two. A trade truce helps LASR and LPTH and hurts MP. NioCorp counts on high prices for two magnet metals that China controls. |
 | AI spending slows | **TWST**, FRVO | AI labs drive Twist's growth. Google stands behind almost half of Fervo's contracted power. |
-| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, **AMBQ**, **464A**, **AIRO**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. Two buyers made 79% of AIRO's sales in 2025. |
+| One customer or partner decides | **LPTH**, **STDN**, **EOS**, **SLX**, **LUNR**, **INFQ**, **FRVO**, **PRIUA**, **475040**, **AMBQ**, **464A**, **AIRO**, **XVIVO**, CRSP, CAI, PL, ASTS | Not shared with each other, but it means a single letter can break the case. Keep each position small. Two buyers made 79% of AIRO's sales in 2025. XVIVO's largest customer, 16% of sales, now has its own lung machine. |
 | One trial decides | **DTIL**, **OCS**, **IMTX**, **PYC**, **504A**, **304360**, NTLA, ONWD | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
 
-**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72. The average pair is 0.30.
+**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.75, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, ASTS and VOYG 0.73, BEAM and CRSP 0.72. The average pair is 0.29.
 
 ## Off the list
 
