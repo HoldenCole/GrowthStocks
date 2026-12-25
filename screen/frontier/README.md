@@ -125,7 +125,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | Near miss | State |
 |---|---|
 | [Lyntris](../ideas/LYNX.md) | Researched, then left off: an ordinary defence supplier put together by a private equity firm. Its added sales earn a thin 17% before overheads |
-| Wave Life Sciences | Research done, being modelled |
+| Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.40 to $1.87 |
 | BioAge | Research done, being modelled |
 | PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Being researched |
 
