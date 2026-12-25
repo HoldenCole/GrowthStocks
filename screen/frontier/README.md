@@ -105,3 +105,14 @@ No listed company makes only brain links.
 | [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Model built, in review |
 | [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Modelled, not independently reviewed, then left off the dashboard: good company, but at the top of its cycle and with no robot sales. Watch on price at €23.55, my range is €15 to €20 |
 | [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Researched, then left off: AI servers made 71% of the growth, the last two booms ended in falls of about a quarter, and the surgery robot is under 4% of sales. Look again if robot shipments pass about 30 a year |
+
+## Fifth search: the thin spots
+
+25 December 2026. One search went by field, for the nine fields where the others found least: quantum sensing, energy storage, fusion, robot parts, brain links and new organs, making things in space and under water, light and new chips, biology as a factory, and anything listed since July. It searched 13,740 descriptions by keyword and pulled figures for about 120 names. **No name is cheap at today's price.** Full table on the [page by field](by_field.md). A second search, by place (Norway, Denmark, Finland, Frankfurt-only shares, eastern Europe), is still running.
+
+| Company | The product | Price | Odds the price needs | My odds | State |
+|---|---|---|---|---|---|
+| General Oceans (GENO, Oslo) | Underwater sensors and robots | NOK 14.72 | 96% | 20% | Being researched: it earns money, and the dashboard has nothing like it |
+| Duksan Navcours (266690, KOSDAQ) | Navigation that resists jamming | ₩5,850 | 147% | 15% | Waiting for its 2026 accounts. Operating profit near ₩4.6B would justify a model |
+| Reach Subsea (REACH, Oslo) | Robot ships for the seabed | NOK 5.35 | 40% | 8% | Watch: only two robot ships so far |
+| Eledon (ELDN, Nasdaq) | Safer drug after kidney transplants | $1.25 | 30% | 10% | Too early: money lasts into the second quarter of 2027 |
