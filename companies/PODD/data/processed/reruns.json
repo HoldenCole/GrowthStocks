@@ -1,0 +1,836 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 119.9,
+   "start": [
+    104.5,
+    139.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "t2_20",
+   "label": "Type 2 users leave at 20% a year from 2027 in every case",
+   "cases": [
+    52.3,
+    126.6,
+    244.1
+   ],
+   "weighted": 122.4,
+   "start": [
+    107.3,
+    143.1
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "t2_40",
+   "label": "Type 2 users leave at 40% a year from 2027 in every case",
+   "cases": [
+    46.5,
+    112.3,
+    212.5
+   ],
+   "weighted": 107.4,
+   "start": [
+    95.2,
+    126.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "t2_5",
+   "label": "Type 2 loss rate 5 points higher in every case",
+   "cases": [
+    47.0,
+    117.6,
+    236.4
+   ],
+   "weighted": 115.6,
+   "start": [
+    101.3,
+    135.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "t2_5l",
+   "label": "Type 2 loss rate 5 points lower in every case",
+   "cases": [
+    49.7,
+    125.7,
+    259.6
+   ],
+   "weighted": 125.2,
+   "start": [
+    108.2,
+    144.3
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "t2_split",
+   "label": "Type 2 users pay 75% of what type 1 users pay, not 90%",
+   "cases": [
+    44.6,
+    112.4,
+    225.4
+   ],
+   "weighted": 110.1,
+   "start": [
+    95.6,
+    127.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "px_up",
+   "label": "US price holds at the 2027 level in every case",
+   "cases": [
+    64.3,
+    140.4,
+    256.4
+   ],
+   "weighted": 134.8,
+   "start": [
+    118.5,
+    158.0
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "px_dn",
+   "label": "US price 10% lower by 2031 in every case",
+   "cases": [
+    39.4,
+    104.7,
+    215.7
+   ],
+   "weighted": 103.1,
+   "start": [
+    88.1,
+    117.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "px_1",
+   "label": "US price 1% lower from 2027 in every case",
+   "cases": [
+    47.2,
+    119.3,
+    243.5
+   ],
+   "weighted": 118.0,
+   "start": [
+    102.7,
+    136.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "px_hcv",
+   "label": "Base price path of the hepatitis C drugs: rebates jump to 46% of gross in 2028",
+   "cases": [
+    48.3,
+    91.8,
+    246.9
+   ],
+   "weighted": 113.4,
+   "start": [
+    98.0,
+    130.7
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "st_dn",
+   "label": "US type 1 starts 20% lower from 2027 in every case",
+   "cases": [
+    44.8,
+    113.3,
+    231.5
+   ],
+   "weighted": 112.2,
+   "start": [
+    97.8,
+    130.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "st_up",
+   "label": "US type 1 starts 20% higher from 2027 in every case",
+   "cases": [
+    51.7,
+    129.2,
+    262.4
+   ],
+   "weighted": 127.7,
+   "start": [
+    111.3,
+    148.4
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "cost",
+   "label": "Cost per user falls 1% a year slower in every case",
+   "cases": [
+    44.0,
+    115.0,
+    237.1
+   ],
+   "weighted": 113.7,
+   "start": [
+    98.5,
+    131.3
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "sg1",
+   "label": "Selling and administration 1 point of sales higher from 2027 in every case",
+   "cases": [
+    45.1,
+    116.2,
+    238.8
+   ],
+   "weighted": 115.0,
+   "start": [
+    99.5,
+    132.7
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "intl_dn",
+   "label": "Starts abroad 20% lower from 2027 in every case",
+   "cases": [
+    44.9,
+    112.9,
+    229.3
+   ],
+   "weighted": 111.5,
+   "start": [
+    97.5,
+    130.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "intl_up",
+   "label": "Starts abroad 20% higher from 2027 in every case",
+   "cases": [
+    51.6,
+    129.8,
+    264.5
+   ],
+   "weighted": 128.4,
+   "start": [
+    111.5,
+    148.7
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "noin",
+   "label": "Base without the type 2 no-input system: type 2 starts stay at 53,000 and loss at 27.5%",
+   "cases": [
+    48.3,
+    113.8,
+    246.9
+   ],
+   "weighted": 118.3,
+   "start": [
+    103.3,
+    137.8
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "glp",
+   "label": "GLP-1 drugs take a quarter of type 2 starts from 2029 in every case",
+   "cases": [
+    47.3,
+    116.6,
+    230.4
+   ],
+   "weighted": 113.8,
+   "start": [
+    99.7,
+    132.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "thr0",
+   "label": "No threat from drugs or cell therapy",
+   "cases": [
+    48.8,
+    122.3,
+    246.9
+   ],
+   "weighted": 120.4,
+   "start": [
+    104.8,
+    139.8
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "stop",
+   "label": "FDA stops US sales for three months in 2027, and 12% of US users leave",
+   "cases": [
+    37.7,
+    105.9,
+    224.9
+   ],
+   "weighted": 105.1,
+   "start": [
+    90.6,
+    120.8
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "recall",
+   "label": "One recall of 150 in 2027, three times both of 2026 together",
+   "cases": [
+    46.8,
+    119.8,
+    245.5
+   ],
+   "weighted": 118.5,
+   "start": [
+    103.5,
+    138.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "nosale",
+   "label": "No buyer",
+   "cases": [
+    45.3,
+    114.8,
+    235.2
+   ],
+   "weighted": 113.8,
+   "start": [
+    99.4,
+    139.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "sale25",
+   "label": "A sale at the pace of the record, 28%",
+   "cases": [
+    51.2,
+    127.7,
+    258.6
+   ],
+   "weighted": 126.1,
+   "start": [
+    104.5,
+    139.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "beat",
+   "label": "Base close to the brokers: price falls 1% a year from 2028, sales of 4.8 billion and a 22% margin in 2030",
+   "cases": [
+    48.3,
+    156.2,
+    246.9
+   ],
+   "weighted": 127.6,
+   "start": [
+    110.4,
+    147.2
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    51.5,
+    131.9,
+    273.5
+   ],
+   "weighted": 131.4,
+   "start": [
+    104.5,
+    139.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    45.4,
+    112.5,
+    226.0
+   ],
+   "weighted": 110.8,
+   "start": [
+    99.0,
+    134.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_lo",
+   "label": "Exit multiples 25% lower, both years",
+   "cases": [
+    41.6,
+    104.6,
+    212.6
+   ],
+   "weighted": 103.3,
+   "start": [
+    81.2,
+    108.2
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_hi",
+   "label": "Exit multiples 25% higher, both years",
+   "cases": [
+    54.9,
+    137.9,
+    281.2
+   ],
+   "weighted": 136.5,
+   "start": [
+    121.3,
+    167.0
+   ],
+   "cap": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "peer",
+   "label": "Exit at peer multiples in full",
+   "cases": [
+    58.8,
+    133.5,
+    256.3
+   ],
+   "weighted": 130.6,
+   "start": [
+    116.3,
+    159.0
+   ],
+   "cap": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no sale price in 2031, no buyer",
+   "cases": [
+    39.8,
+    105.8,
+    225.3
+   ],
+   "weighted": 106.3,
+   "start": [
+    79.7,
+    106.3
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "cash",
+   "label": "No buyback after 2026; the cash stays in the bank",
+   "cases": [
+    48.1,
+    119.7,
+    243.9
+   ],
+   "weighted": 118.7,
+   "start": [
+    102.8,
+    137.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "org",
+   "label": "Case odds 31/31/38: without companies that had grown by merging",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 146.4,
+   "start": [
+    126.9,
+    169.2
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "next",
+   "label": "Case odds 53/35/12: next year under 15% growth, counted again",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 97.4,
+   "start": [
+    85.7,
+    114.3
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "lead",
+   "label": "Case odds 55/9/36: the eleven leaders, by the lines of the rule",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 127.1,
+   "start": [
+    110.4,
+    147.2
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "bear45",
+   "label": "Case odds 40/35/25",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 123.5,
+   "start": [
+    107.7,
+    143.6
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "cut10",
+   "label": "Case odds 50/28/22: bull line at 13.5%",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 112.4,
+   "start": [
+    98.3,
+    131.0
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "every",
+   "label": "Case odds 27/33/40: every start year counted",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 151.8,
+   "start": [
+    131.5,
+    175.4
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "both",
+   "label": "Case odds 33/50/17: next year under 15% growth, and no mergers",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 117.9,
+   "start": [
+    103.1,
+    137.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "t2win",
+   "label": "The type 2 system wins for certain: bull type 2 starts and losses in every case",
+   "cases": [
+    68.6,
+    145.6,
+    246.9
+   ],
+   "weighted": 135.5,
+   "start": [
+    116.6,
+    155.4
+   ],
+   "cap": true,
+   "signal": "Start buying"
+  },
+  {
+   "key": "t2lose",
+   "label": "The type 2 system fails for certain: bear type 2 starts and losses in every case",
+   "cases": [
+    48.3,
+    107.0,
+    186.2
+   ],
+   "weighted": 99.8,
+   "start": [
+    88.9,
+    118.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "gd_hi",
+   "label": "February guide for 2027 with a middle of 11.6% growth or more: odds 9/45/45",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 171.8,
+   "start": [
+    148.5,
+    198.0
+   ],
+   "cap": true,
+   "signal": "Buy more"
+  },
+  {
+   "key": "gd_lo",
+   "label": "February guide below 11.6%: odds 77/8/15",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 84.4,
+   "start": [
+    74.4,
+    99.2
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "hi_raw",
+   "label": "The same good guide, bare count 0/50/50",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 184.1,
+   "start": [
+    158.9,
+    211.9
+   ],
+   "cap": true,
+   "signal": "Buy more"
+  },
+  {
+   "key": "lo_raw",
+   "label": "The same weak guide, bare count 90/0/10",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 68.1,
+   "start": [
+    60.6,
+    80.8
+   ],
+   "cap": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "noprem",
+   "label": "A buyer pays no premium in the bull case",
+   "cases": [
+    48.3,
+    121.3,
+    236.6
+   ],
+   "weighted": 117.1,
+   "start": [
+    104.5,
+    139.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "lessbear",
+   "label": "Any one bear company left out: odds 47/24/29",
+   "cases": [
+    48.3,
+    121.3,
+    246.9
+   ],
+   "weighted": 123.9,
+   "start": [
+    107.9,
+    143.8
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "bm_up",
+   "label": "Base margin 2 points higher from 2027",
+   "cases": [
+    48.3,
+    133.9,
+    246.9
+   ],
+   "weighted": 122.7,
+   "start": [
+    106.8,
+    142.4
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "less_ab",
+   "label": "Abiomed left out: odds 53/24/24, bull margin in 2031 23.8%",
+   "cases": [
+    48.3,
+    121.3,
+    260.9
+   ],
+   "weighted": 115.5,
+   "start": [
+    100.6,
+    134.2
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "less_al",
+   "label": "Align left out: odds 53/24/24, bull margin in 2031 22.8%",
+   "cases": [
+    48.3,
+    121.3,
+    251.4
+   ],
+   "weighted": 113.2,
+   "start": [
+    98.8,
+    131.8
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "less_dx",
+   "label": "Dexcom left out: odds 53/24/24, bull margin in 2031 17.9%",
+   "cases": [
+    48.3,
+    121.3,
+    201.8
+   ],
+   "weighted": 101.6,
+   "start": [
+    89.6,
+    119.5
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "less_mi",
+   "label": "Mindray left out: odds 53/24/24, bull margin in 2031 24.5%",
+   "cases": [
+    48.3,
+    121.3,
+    268.0
+   ],
+   "weighted": 117.1,
+   "start": [
+    101.9,
+    135.9
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "less_pe",
+   "label": "Penumbra left out: odds 53/24/24, bull margin in 2031 22.9%",
+   "cases": [
+    48.3,
+    121.3,
+    252.5
+   ],
+   "weighted": 113.5,
+   "start": [
+    99.0,
+    132.1
+   ],
+   "cap": true,
+   "signal": "Watch"
+  }
+ ]
+}

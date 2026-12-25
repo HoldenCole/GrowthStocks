@@ -136,7 +136,7 @@ After these two searches I also took three near misses from earlier pages for fu
 
 | Company | The product | Price | Return a year on my middle guess | State |
 |---|---|---|---|---|
-| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Modelled, being reviewed |
+| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Done, then left off the list: a maturing device maker, and even my bull case grows just under 15% a year. Watch at $143.90 after a review; do not buy before the February guide. Start buying at $105 to $139 |
 | [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Modelled, being reviewed |
 | [IBA](../ideas/IBAB.md) (IBAB, Brussels) | Proton machines against cancer | €15.02 | 12.6% | Maybe: sales grow only about 6% a year, and the sum trusts a margin goal it has not reached |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | 8.8% | Best near miss, no page |
