@@ -4,6 +4,8 @@ Prices are 23 December 2026 closes. Dollars use [ECB rates][fx]. Method: `screen
 
 **Answer.** Nothing passes: no gap is above 1. The best is **General Oceans (GENO, Oslo)** at 0.29, the only name I would model now. It makes ocean sensors and underwater robots, earns money, has net cash and trades 56% below its high. **Varjo (VARJO, Helsinki)** scores only 0.11, but is second in line: it has the fastest real growth, a signed 2028 order and a very sci-fi product. Everything else costs more than its success case supports, or rests on one drug result. The shares listed only in Frankfurt, Stuttgart, Hamburg or Munich gave nothing.
 
+The first table is my ranking. It puts Varjo above Gubra, whose gap is a hair higher, because Varjo does not hang on one drug result. One-pagers: [GENO](../ideas/GENO.md), [VARJO](../ideas/VARJO.md). No third name earned one.
+
 ## Best 14: money
 
 | # | Company | Idea | Price | Value, US$ | Net cash | Free cash flow, 12 months | Sales, 12 months | Growth | Shares |
@@ -33,14 +35,14 @@ Prices are 23 December 2026 closes. Dollars use [ECB rates][fx]. Method: `screen
 | Gubra | $380M royalties. 8% (assumed) of half of 5% of a [$190B market][ms] | 80% | 3% | DKK 465 | 21.8 | 65% | 8% | 0.12 |
 | **Varjo** | €289M. Half of a [€467M military market plus a quarter of €223M for police and rescue][vaipo] | 20% | 5%, assumed | €12.97 | 0 | None (107%) | 12% | 0.11 |
 | Nordic Semi | $5.05B. 20% a year for ten years | 20% | 3% | NOK 182 | 2.8 | None (106%) | 12% | 0.11 |
-| Nykode | $406M. A quarter of [Imdelltra's current rate][amgn] | 25% | 10% | NOK 4.81 | 0.81 | 53% | 4% | 0.08 |
-| Nexstim | $162M. [Neuronetics' 2026 guidance][stim] | 20% | 6.6% | €9.51 | 0.14 | 95% | 8% | 0.08 |
+| Nykode | $406M. A quarter of [Imdelltra's current rate][amgn] | 25% | 6.2% | NOK 6.84 | 0.81 | 35% | 4% | 0.11 |
+| Nexstim | $162M. [Neuronetics' 2026 guidance][stim] | 20% | 6.2% | €9.83 | 0.14 | 92% | 8% | 0.09 |
 | ArcticZymes | NOK 848M. 20% a year for ten years | 25% | 3% | NOK 14.92 | 2.49 | None | 15% | 0.08 |
 | Bittium | €836M. 20% a year for ten years | 20% | 3% | €16.91 | 0.39 | None | 12% | 0.05 |
 | Modulight | €62M. 20% a year for ten years | 20% | 3% | €1.05 | 0.06 | None | 10% | 0.04 |
-| Bioceltix | $51M. A quarter of [Librela's US rate][zts] | 25% | 6.5% | PLN 24.5 | 4.45 | None | 12% | 0.04 |
+| Bioceltix | $51M. A quarter of [Librela's US rate][zts] | 25% | 10% | PLN 17.8 | 4.45 | None | 12% | 0.03 |
 | Solar Foods | €218M. All three phases of [its planned factory][sftgt] full, less €100M debt (assumed) | 15% | 10% | €1.61 | 0.19 | None | 10% | 0.03 |
-| Napatech | NOK 3.6B. [100,000 cards a year][naq3] at this year's average price ([guidance ÷ units][naq2]) | 20% | 10% | NOK 12.05 | 0.24 | None | 10% | 0.03 |
+| Napatech | NOK 3.6B. [100,000 cards a year][naq3] at this year's average price ([guidance ÷ units][naq2]) | 20% | 7.3% | NOK 15.45 | 0.24 | None | 10% | 0.04 |
 | poLight | $90M. $3 (assumed) on every one of [30M AR glasses in 2031][plcmd] | 20% | 10% | NOK 1.54 | 0.49 | None | 5% | 0.00 |
 | Medinice | Cannot be scored. The sale price of its probe is not public | | | | | | | |
 
@@ -54,13 +56,13 @@ Prices are 23 December 2026 closes. Dollars use [ECB rates][fx]. Method: `screen
 
 | Company | Next dated event | What is wrong with it |
 |---|---|---|
-| **General Oceans** | [Q4 report, 12 Feb 2027][gecal] | [Backlog down 20%, orders below last year][geq3]; growth partly bought |
+| **General Oceans** | [Q4 report, 12 Feb 2027][gecal] | [Backlog down 20%][geq3]; sensors, [88% of 2025 sales][geseg], are shrinking; growth partly bought |
 | **Varjo** | [28 Dec: price support may end][vafin]; [2026 results, 26 Feb][vacal] | Debt; one wireless product, not out until 2028 |
 | Gubra | AbbVie [early-trial data, first half 2027][guq3] | Partner decides everything; royalty rate unpublished |
 | Nordic Semi | Q4 report, [3 Feb (data page)][noov] | Good firm, full price, not very sci-fi |
 | Nykode | [First look at its mid-stage trial, 2027][nyq3] | First data will be tumour shrinkage in a third of patients |
 | Nexstim | Alzheimer's partner must [sign by 30 June 2027][nxsin] | [Slipped twice][nxind]; the partner still lacks money |
-| ArcticZymes | Q4 report, date not found | Sales are [still below 2022][azfi] |
+| ArcticZymes | Q4 report, date not found | Sales are only [back at their 2022 level][azfi] |
 | Solar Foods | [EU approval, June to August 2027][sfdelay] | [Factory moved from 2028 to 2029][sfdelay]; net cash covers one year of burn, before the factory |
 | Bittium | Results, [19 Feb (data page)][biov] | Priced for years of war spending |
 | Bioceltix | [EMA opinion, 17 June 2027][bcq3] | EMA asked for more proof on manufacturing |
@@ -86,7 +88,7 @@ Prices are 23 December 2026 closes. Dollars use [ECB rates][fx]. Method: `screen
 |---|---|
 | Varjo | A free-market price after 28 December, and the diluted count and debt in the February report |
 | Solar Foods | Signed buyers for the first factory phase, without halving existing holders |
-| Napatech | A signed order above 50,000 cards, or a price near NOK 12 |
+| Napatech | A signed order above 50,000 cards, or a price near NOK 15 |
 | Nexstim | A funded Alzheimer's partner |
 | Nykode | A fall to near its own cash, about NOK 1.60 a share |
 | Aqarios | First audited accounts |
@@ -100,8 +102,8 @@ General Oceans: quarterly reports and calls in English, two segments, Oslo's mai
 - **Listed:** 15,372 lines on 14 exchanges: Oslo, Copenhagen, Helsinki, Riga, Tallinn, Vilnius, Warsaw with NewConnect, Prague, Bratislava (1,530 lines); Frankfurt, Stuttgart, Munich, Düsseldorf, Hamburg (13,842 lines).
 - **Opened:** 2,321 company pages, for names worth $45M to $12.5B. Only 92 German-exchange lines had no other home exchange. They are mostly property, brewers, brokers and leftovers.
 - **Read in one line each:** 375 home-market companies left after removing banks, property, shipping, oil and shops, plus about 82 German-only ones.
-- **Studied:** figures for about 55, several years of accounts for about 35, calls for 16.
-- **Word search:** 57 theme words, mostly Norwegian and Finnish, on a [Nordic press-release site][mfn]; Norwegian, Polish and German web searches. No listed fusion, superconductor, artificial-organ, humanoid or cultivated-meat company of size turned up.
+- **Studied:** figures for about 55, several years of accounts for about 35, and 19 calls or investor updates from 13 of them, some only in part.
+- **Word search:** 66 theme words, mostly Norwegian and Finnish, on a [Nordic press-release site][mfn]; Norwegian, Polish and German web searches. No listed fusion, superconductor, artificial-organ, humanoid or cultivated-meat company of size turned up.
 
 **Not reached.** Varjo's offering circular sits behind a page asking the reader to confirm their country, so I did not open it. Company descriptions missed about 30 home-market names. Polish and Czech calls, and Baltic filings, were not read. Names worth $8M to $45M were scanned by name only. Prices for growth-market shares can be thin.
 
@@ -115,6 +117,7 @@ General Oceans: quarterly reports and calls in English, two segments, Oslo's mai
 [gest]: https://stockanalysis.com/quote/osl/GENO/statistics/
 [gebs]: https://stockanalysis.com/quote/osl/GENO/financials/balance-sheet/
 [geq3]: https://stockanalysis.com/quote/osl/GENO/transcripts/621736-q3-2026/
+[geseg]: https://stockanalysis.com/quote/osl/GENO/financials/metrics/
 [gecal]: https://www.inderes.dk/en/releases/geno-financial-calendar
 [kog]: https://stockanalysis.com/quote/osl/KOG/financials/metrics
 [vapx]: https://stockanalysis.com/api/symbol/a/hel-varjo/history?range=1Y&period=Daily

@@ -48,4 +48,7 @@ def main(a):
         if new: f.write('file,url,fetched_utc,status,bytes\n')
         f.write('\n'.join(rows)+'\n')
     bad = [r for r in rows if 'FAILED' in r]; print(len(rows),'files,',len(bad),'failed'); print('\n'.join(bad)); return bad
-if __name__ == '__main__': main(sys.argv[1:])
+if __name__ == '__main__':
+    A = sys.argv[1:]; bad = [x for x in A if x not in ('prices','sec','macro','daily','peers','all') and x not in U]
+    if not A or bad: sys.exit(f'Unknown: {bad}. Use: fetch.py [all | daily | prices | sec | macro | peers] [TICKER ...]')  # a typo must not refresh everything
+    main([x for x in A if x != 'all'])

@@ -108,11 +108,14 @@ No listed company makes only brain links.
 
 ## Fifth search: the thin spots
 
-25 December 2026. One search went by field, for the nine fields where the others found least: quantum sensing, energy storage, fusion, robot parts, brain links and new organs, making things in space and under water, light and new chips, biology as a factory, and anything listed since July. It searched 13,740 descriptions by keyword and pulled figures for about 120 names. **No name is cheap at today's price.** Full table on the [page by field](by_field.md). A second search, by place (Norway, Denmark, Finland, Frankfurt-only shares, eastern Europe), is still running.
+25 December 2026. One search went by field, for the nine fields where the others found least: quantum sensing, energy storage, fusion, robot parts, brain links and new organs, making things in space and under water, light and new chips, biology as a factory, and anything listed since July. It searched 13,740 descriptions by keyword and pulled figures for about 120 names. **No name is cheap at today's price.** Full table on the [page by field](by_field.md). A second search went by place: Norway, Denmark, Finland, shares listed only on Germany's side exchanges, Poland, Czechia and the Baltics. It opened 2,321 company pages and studied about 55. Nothing was cheap there either, and the German side exchanges gave nothing. Full table on the [page by place](nordic_frankfurt_east.md).
 
 | Company | The product | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| General Oceans (GENO, Oslo) | Underwater sensors and robots | NOK 14.72 | 96% | 20% | Being researched: it earns money, and the dashboard has nothing like it |
+| [General Oceans](../ideas/GENO.md) (GENO, Oslo) | Underwater sensors and robots | NOK 14.72 | 86% to 96% | 20% to 25% | Being researched: it earns money, and the dashboard has nothing like it |
 | Duksan Navcours (266690, KOSDAQ) | Navigation that resists jamming | ₩5,850 | 147% | 15% | Waiting for its 2026 accounts. Operating profit near ₩4.6B would justify a model |
 | Reach Subsea (REACH, Oslo) | Robot ships for the seabed | NOK 5.35 | 40% | 8% | Watch: only two robot ships so far |
 | Eledon (ELDN, Nasdaq) | Safer drug after kidney transplants | $1.25 | 30% | 10% | Too early: money lasts into the second quarter of 2027 |
+| [Varjo](../ideas/VARJO.md) (VARJO, Helsinki) | Human-eye headsets for military training | €13.82 | 107% | 12% | Waiting for its results on 26 February 2027. It listed on 4 December, and its bank may support the price until about 28 December |
+
+Two names from the first shortlist are also back in the queue, because they fit the frontier brief and sales are growing fast: [Amprius](../ideas/AMPX.md) (AMPX, light silicon batteries for drones) and [BillionToOne](../ideas/BLLN.md) (BLLN, blood tests that count single DNA molecules). Both are being researched.
