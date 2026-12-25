@@ -1,0 +1,370 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,14.72,NOK,2026-12-23,reported,https://stockanalysis.com/quote/osl/GENO/history/,secondary; raw/px_GENO.json
+px_high,Highest price since listing (intraday),33.255,NOK,2026-04-27,reported,https://stockanalysis.com/quote/osl/GENO/history/,secondary
+px_low,Lowest price since listing (intraday),13.0,NOK,2026-12-18,reported,https://stockanalysis.com/quote/osl/GENO/history/,secondary
+px_offer,Listing offer price,21.0,NOK,2026-03-26,reported,https://www.carnegie.se/app/uploads/file-manager/Private%20Banking/IPO%20term%20sheet/General%20Oceans%20-%20Term%20Sheet.pdf,
+px_first_close,First day close,23.7,NOK,2026-03-26,reported,https://stockanalysis.com/quote/osl/GENO/history/,secondary
+px_drop_q3,One-day fall on Q3 report,-11.46,%,2026-11-12,reported,https://stockanalysis.com/quote/osl/GENO/history/,secondary; -6.8% next day
+adv_20d,"Average daily value traded, last 20 trading days",3.6081,NOK M,to 2026-12-23,inference,https://stockanalysis.com/quote/osl/GENO/history/,close x volume
+adv_60d,"Average daily value traded, last 60 trading days",4.3357,NOK M,to 2026-12-23,inference,https://stockanalysis.com/quote/osl/GENO/history/,close x volume
+shares_issued,Shares issued,192.2453,M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+shares_own,Treasury shares,2.1333,M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+shares_out,Shares outstanding,190.112,M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+shares_pre_ipo,Shares outstanding before listing,163.8025,M,2026-03-16,reported,https://www.carnegie.se/app/uploads/file-manager/Private%20Banking/IPO%20term%20sheet/General%20Oceans%20-%20Term%20Sheet.pdf,
+shares_2022,Shares at end 2022 in today's terms,145.7516,M,2022-12-31,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,"1,388,110 x 35 x 3"
+shares_growth_ipo,Rise in shares outstanding from the listing,16.0617,%,2026,inference,https://www.carnegie.se/app/uploads/file-manager/Private%20Banking/IPO%20term%20sheet/General%20Oceans%20-%20Term%20Sheet.pdf,
+shares_growth_2022_2025,"Yearly rise in shares outstanding, end 2022 to end 2025",3.9687,%/yr,2022-2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,before the listing
+options_equity,Options settled in shares,2.475,M,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,2.025M for 2025 targets + 0.450M for 2026; none vested
+options_cash,Options settled in cash (US managers),0.675,M,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+options_strike,"Average exercise price, all options",12.98,NOK,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,tables give 11.67 for share-settled and 13.33 for cash-settled; these do not average to 12.98
+dilution_max,All share-settled options as share of shares outstanding,1.3019,%,2026-09-30,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+mcap,Market value,2798.4489,NOK M,2026-12-23,inference,https://stockanalysis.com/quote/osl/GENO/statistics/,
+cash,Cash,504.419,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+debt,Borrowings,0,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+leases,Lease liabilities,112.362,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+undrawn,Unused bank facilities,325,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+ev_ex_leases,"Enterprise value, leases left out",2294.0299,NOK M,2026-12-23,inference,https://stockanalysis.com/quote/osl/GENO/statistics/,
+ev_incl_leases,"Enterprise value, leases counted as debt",2406.3919,NOK M,2026-12-23,inference,https://stockanalysis.com/quote/osl/GENO/statistics/,
+sales_fy2021,Revenue,358.567,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_fy2022,Revenue,629.639,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_fy2023,Revenue,808.769,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,
+sales_fy2024,Revenue,957.068,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,as first printed
+sales_fy2025,Revenue,1280.41,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_fy2024_restated,Revenue 2024 as restated,953.269,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+toi_fy2020,Total operating income (revenue + other income),314.044,NOK M,FY2020,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR_Final-2021.pdf,Norwegian accounting rules
+toi_fy2021,Total operating income (revenue + other income),363.727,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+toi_fy2022,Total operating income (revenue + other income),640.449,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+toi_fy2023,Total operating income (revenue + other income),815.978,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,
+toi_fy2024,Total operating income (revenue + other income),960.621,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,restated
+toi_fy2025,Total operating income (revenue + other income),1303.862,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+toi_q1_2024,Total operating income,220,NOK M,Q1 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"rounded, from chart"
+toi_q2_2024,Total operating income,230,NOK M,Q2 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"rounded, from chart"
+toi_q3_2024,Total operating income,213,NOK M,Q3 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"rounded, from chart"
+toi_q4_2024,Total operating income,298,NOK M,Q4 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"rounded, from chart"
+toi_q1_2025,Total operating income,344.656,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+toi_q2_2025,Total operating income,316.284,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Q2-2026-Presentation.pdf,
+toi_q3_2025,Total operating income,282.417,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_q4_2025,Total operating income,360.505,NOK M,Q4 2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,year less nine months
+toi_q1_2026,Total operating income,327.071,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+toi_q2_2026,Total operating income,385.149,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Q2-2026-Presentation.pdf,
+toi_q3_2026,Total operating income,320.279,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_9m_2025,Total operating income,943.357,NOK M,9M 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_9m_2026,Total operating income,1032.499,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_ltm,"Total operating income, last twelve months",1393.004,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+adj_ebita_q1_2024,Adjusted EBITA,15,NOK M,Q1 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q2_2024,Adjusted EBITA,22,NOK M,Q2 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q3_2024,Adjusted EBITA,22,NOK M,Q3 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q4_2024,Adjusted EBITA,34,NOK M,Q4 2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q1_2025,Adjusted EBITA,67,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q2_2025,Adjusted EBITA,72,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q3_2025,Adjusted EBITA,49,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q4_2025,Adjusted EBITA,47,NOK M,Q4 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded; 48 on some charts for Q4 2025"
+adj_ebita_q1_2026,Adjusted EBITA,59,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q2_2026,Adjusted EBITA,85,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_q3_2026,Adjusted EBITA,43,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"company measure, rounded"
+adj_ebita_fy2023,Adjusted EBITA,100,NOK M,FY2023,reported,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+adj_ebita_fy2024,Adjusted EBITA,94,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+adj_ebita_fy2025,Adjusted EBITA,235,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebita_fy2024,EBITA as reported,95.6,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebita_fy2025,EBITA as reported,212.078,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_9m_2026,EBITA as reported,170.026,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_9m_2025,EBITA as reported,189.209,NOK M,9M 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_ltm,"EBITA as reported, last twelve months",192.895,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+adj_ebita_ltm,"Adjusted EBITA, last twelve months",234,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebit_fy2021,Operating profit,74.7,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+ebit_fy2022,Operating profit,114.9,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+ebit_fy2023,Operating profit,-39.3,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,after 117.3M goodwill write-off
+ebit_fy2024,Operating profit,69.943,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebit_fy2025,Operating profit,185.458,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebit_ltm,"Operating profit, last twelve months",148.915,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ni_fy2021,Net profit,51.1,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+ni_fy2022,Net profit,78.7,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+ni_fy2023,Net profit,-72.5,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+ni_fy2024,Net profit,39.2,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ni_fy2025,Net profit,165.081,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ni_9m_2026,Net profit,91.787,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ni_q3_2026,Net profit,1.325,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ni_ltm,"Net profit, last twelve months",117.446,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q1_2025,Gross margin (income less raw materials),62,%,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q2_2025,Gross margin (income less raw materials),69,%,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q3_2025,Gross margin (income less raw materials),70,%,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q4_2025,Gross margin (income less raw materials),60,%,Q4 2025,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q1_2026,Gross margin (income less raw materials),67,%,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q2_2026,Gross margin (income less raw materials),70,%,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_q3_2026,Gross margin (income less raw materials),64,%,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+gm_fy2025,Gross margin,65,%,FY2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+sales_marine_2021,"Revenue, Marine construction",224.001,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_defence_2021,"Revenue, Defense",58.786,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_science_2021,"Revenue, Ocean science",75.78,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_marine_2022,"Revenue, Marine construction",343.748,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_defence_2022,"Revenue, Defense",169.718,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_science_2022,"Revenue, Ocean science",116.173,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_marine_2023,"Revenue, Marine construction",531.92,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_defence_2023,"Revenue, Defense",129.431,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_science_2023,"Revenue, Ocean science",147.418,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_marine_2024,"Revenue, Marine construction",573.916,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_defence_2024,"Revenue, Defense",230.067,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_science_2024,"Revenue, Ocean science",149.286,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_marine_2025,"Revenue, Marine construction",616.182,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_defence_2025,"Revenue, Defense",354.396,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_science_2025,"Revenue, Ocean science",309.832,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_marine_q1_2025,"Revenue, marine",169.752,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_marine_q2_2025,"Revenue, marine",153.129,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_marine_q3_2025,"Revenue, marine",126.491,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_marine_q4_2025,"Revenue, marine",166.81,NOK M,Q4 2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,year less nine months
+sales_marine_q1_2026,"Revenue, marine",135.197,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_marine_q2_2026,"Revenue, marine",143.403,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_marine_q3_2026,"Revenue, marine",128.917,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_defence_q1_2025,"Revenue, defence",93.086,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_defence_q2_2025,"Revenue, defence",84.221,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_defence_q3_2025,"Revenue, defence",91.578,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_defence_q4_2025,"Revenue, defence",85.511,NOK M,Q4 2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,year less nine months
+sales_defence_q1_2026,"Revenue, defence",124.617,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_defence_q2_2026,"Revenue, defence",157.012,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_defence_q3_2026,"Revenue, defence",104.172,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_science_q1_2025,"Revenue, science",78.826,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_science_q2_2025,"Revenue, science",70.62,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_science_q3_2025,"Revenue, science",58.076,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_science_q4_2025,"Revenue, science",102.31,NOK M,Q4 2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,year less nine months
+sales_science_q1_2026,"Revenue, science",64.201,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,
+sales_science_q2_2026,"Revenue, science",80.724,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+sales_science_q3_2026,"Revenue, science",84.289,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_europe_2021,"Revenue, Europe",122.805,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_apac_2021,"Revenue, Asia and Oceania",105.021,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_americas_2021,"Revenue, Americas",124.748,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_row_2021,"Revenue, Rest of the world",5.993,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+sales_europe_2022,"Revenue, Europe",200.358,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_apac_2022,"Revenue, Asia and Oceania",160.37,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_americas_2022,"Revenue, Americas",249.94,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_row_2022,"Revenue, Rest of the world",18.971,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_europe_2023,"Revenue, Europe",366.147,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_apac_2023,"Revenue, Asia and Oceania",144.373,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_americas_2023,"Revenue, Americas",266.074,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_row_2023,"Revenue, Rest of the world",32.175,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+sales_europe_2024,"Revenue, Europe",415.084,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_apac_2024,"Revenue, Asia and Oceania",283.6,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_americas_2024,"Revenue, Americas",246.26,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_row_2024,"Revenue, Rest of the world",8.325,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_europe_2025,"Revenue, Europe",656.296,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_apac_2025,"Revenue, Asia and Oceania",341.452,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_americas_2025,"Revenue, Americas",237.68,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_row_2025,"Revenue, Rest of the world",44.982,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_europe_9m26,Revenue by region,577.617,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_apac_9m26,Revenue by region,163.668,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_americas_9m26,Revenue by region,251.75,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+sales_row_9m26,Revenue by region,29.497,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+toi_sensors_q1_2025,"Total operating income, Sensors",321,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q2_2025,"Total operating income, Sensors",296,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q3_2025,"Total operating income, Sensors",237,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q4_2025,"Total operating income, Sensors",293,NOK M,Q4 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q1_2026,"Total operating income, Sensors",260,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q2_2026,"Total operating income, Sensors",289,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_q3_2026,"Total operating income, Sensors",211.688,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q1_2025,"Total operating income, Robotics",25,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q2_2025,"Total operating income, Robotics",29,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q3_2025,"Total operating income, Robotics",50.529,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q4_2025,"Total operating income, Robotics",75,NOK M,Q4 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q1_2026,"Total operating income, Robotics",73,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q2_2026,"Total operating income, Robotics",97,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_robotics_q3_2026,"Total operating income, Robotics",109.65,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,includes sales inside the group
+toi_sensors_9m26,Sensors total operating income,760.833,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_sensors_9m25,Sensors total operating income,853.473,NOK M,9M 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_robotics_9m26,Robotics total operating income,280.202,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+toi_robotics_9m25,Robotics total operating income,104.046,NOK M,9M 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_sensors_q3_2025,EBITA by segment,29.731,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_sensors_q3_2026,EBITA by segment,10.728,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_robotics_q3_2025,EBITA by segment,16.99,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_robotics_q3_2026,EBITA by segment,27.215,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_sensors_9m25,EBITA by segment,166.983,NOK M,9M25,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_sensors_9m26,EBITA by segment,97.381,NOK M,9M26,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_robotics_9m25,EBITA by segment,11.754,NOK M,9M25,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_robotics_9m26,EBITA by segment,97.505,NOK M,9M26,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+ebita_sensors_fy2024,EBITA by segment,147.8,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebita_sensors_fy2025,EBITA by segment,210.7,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebita_robotics_fy2024,EBITA by segment,-34.4,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ebita_robotics_fy2025,EBITA by segment,22.2,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_sensors_fy2024,Sensors revenue,882.2,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_sensors_fy2025,Sensors revenue,1133.0,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_robotics_fy2024,Robotics revenue,79.0,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+sales_robotics_fy2025,Robotics revenue,169.7,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+robotics_2022_est,Robotics income 2022: SRS level with 2021 (94) + Reach 41,135.4,NOK M,FY2022,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,"SRS ""commensurate with 2021""; 2021 from pro forma note"
+orders_q1_2025,Order intake,325,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q1_2025,Order book at quarter end,573,NOK M,Q1 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q2_2025,Order intake,200,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q2_2025,Order book at quarter end,496,NOK M,Q2 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q3_2025,Order intake,420,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q3_2025,Order book at quarter end,647,NOK M,Q3 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q4_2025,Order intake,204,NOK M,Q4 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q4_2025,Order book at quarter end,587,NOK M,Q4 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q1_2026,Order intake,304,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q1_2026,Order book at quarter end,546,NOK M,Q1 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q2_2026,Order intake,331,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q2_2026,Order book at quarter end,548,NOK M,Q2 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+orders_q3_2026,Order intake,293,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_q3_2026,Order book at quarter end,518,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+book_fy2024,Order book,585.721,NOK M,2024-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+book_mrv,Order book bought with MRV,113,NOK M,2026-04-09,reported,https://www.generaloceans.com/assets/images/common/Interim-Report-Q2-and-First-Half-2026.pdf,
+btb_9m26,Orders divided by total operating income,0.8988,x,9M 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+btb_fy2025,Orders divided by total operating income,0.8812,x,FY2025,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+orders_robotics_share,Robotics share of orders,33,%,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+book_robotics_share,Robotics share of order book,53,%,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,chart prints 47% and 53%; the call says roughly 50/50
+btb_sensors_9m26,Sensors orders divided by sensors income,0.8172,x,9M 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,"income includes sales inside the group, so the true figure is a little higher"
+btb_robotics_9m26,Robotics orders divided by robotics income,1.0929,x,9M 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,0.69 if the 113M MRV book is inside orders; the reports do not say
+book_next_year,Order book for 2027 and later,258,NOK M,2026-09-30,inference,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,518 less 260 due in 2026; 332 a year before
+order_big,One military order,220,NOK M,Q3 2025,reported,https://stockanalysis.com/quote/osl/GENO/transcripts/621736-q3-2026/,secondary transcript; customer not named
+growth_q3_rep,Growth,13.4,%,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+growth_q3_cc,Growth at fixed currency,19,%,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+growth_q3_own,Growth at fixed currency without MRV,7,%,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+growth_9m_rep,Growth,9.4,%,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+growth_9m_cc,Growth at fixed currency,17,%,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+growth_9m_own,Growth at fixed currency without MRV,10,%,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+growth_2025_own,Growth without RS Aqua,23.5,%,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+growth_q3_own_rep,Growth in kroner without MRV,1.0134,%,Q3 2026,inference,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+mrv_sales_9m26,MRV sales since purchase,63,NOK M,9 Apr to 30 Sep 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+mrv_sales_q3,MRV sales,35,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+mrv_profit_9m26,MRV net result since purchase,-3,NOK M,9 Apr to 30 Sep 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,after 12M write-off of bought orders
+growth_bought_2022,Sales growth that came from purchases,140.2,NOK M,FY2022,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,"my build, section A"
+growth_ownpart_2022,"Sales growth from the companies already owned, currency included",136.5,NOK M,FY2022,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,"my build, section A"
+growth_bought_2023,Sales growth that came from purchases,124.1,NOK M,FY2023,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,"my build, section A"
+growth_ownpart_2023,"Sales growth from the companies already owned, currency included",55.0,NOK M,FY2023,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,"my build, section A"
+growth_bought_2024,Sales growth that came from purchases,52.1,NOK M,FY2024,inference,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,"my build, section A"
+growth_ownpart_2024,"Sales growth from the companies already owned, currency included",96.2,NOK M,FY2024,inference,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,"my build, section A"
+deal_srs,Price of SRS,185.8,NOK M,2021-10-21,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,149.4 shares + 36.4 cash
+deal_srs_sales,SRS sales in the year bought,94.4,NOK M,FY2021,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR_Final-2021.pdf,inference from pro forma 428.129
+deal_reach,Price of Reach Robotics,70.7,NOK M,2022-01-01,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,all shares
+deal_reach_sales,"Reach sales, first year",41.0,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+deal_tritech,Price of Tritech,165.9,NOK M,2022-09,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,cash
+deal_tritech_sales,"Tritech sales, full year",124.8,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,pro forma
+deal_klein,Price of Klein,122.2,NOK M,2023-08-21,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,cash; USD 11.5M
+deal_klein_sales,"Klein sales, full year",73.8,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,"pro forma, loss 40.0M"
+deal_rsaqua,"Price of RS Aqua, first estimate",75.0,NOK M,2024-11-18,reported,https://www.generaloceans.com/assets/images/common/GO-2024-Annual-Report.pdf,earn-out later raised to 19.7M
+deal_mrv,Price of MRV,18,USD M,2026-04-09,reported,https://mfn.se/ob/a/general-oceans/geno-agreement-to-acquire-mrv-systems-eb8468cb,170.6M kroner in the Q3 note
+deal_mrv_sales,"MRV sales, year before",12,USD M,FY2025,reported,https://mfn.se/ob/a/general-oceans/geno-agreement-to-acquire-mrv-systems-eb8468cb,"""around"""
+own_deal_evs_srs,"Price paid divided by sales, own purchase",1.9682,x,at purchase,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+own_deal_evs_reach,"Price paid divided by sales, own purchase",1.7244,x,at purchase,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+own_deal_evs_tritech,"Price paid divided by sales, own purchase",1.3293,x,at purchase,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+own_deal_evs_klein,"Price paid divided by sales, own purchase",1.6558,x,at purchase,inference,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+own_deal_evs_mrv,"Price paid divided by sales, own purchase",1.5,x,at purchase,inference,https://mfn.se/ob/a/general-oceans/geno-agreement-to-acquire-mrv-systems-eb8468cb,
+tritech_sales_2023,Tritech turnover,11.8807,GBP M,FY2023,reported,https://find-and-update.company-information.service.gov.uk/company/SC085501/filing-history,UK filing
+tritech_sales_2024,Tritech turnover,15.101,GBP M,FY2024,reported,https://find-and-update.company-information.service.gov.uk/company/SC085501/filing-history,UK filing
+tritech_sales_2025,Tritech turnover,16.985,GBP M,FY2025,reported,https://find-and-update.company-information.service.gov.uk/company/SC085501/filing-history,UK filing
+tritech_ebit_2025,Tritech operating profit,3.1485,GBP M,FY2025,reported,https://find-and-update.company-information.service.gov.uk/company/SC085501/filing-history,
+tritech_ebit_2024,Tritech operating profit,2.9649,GBP M,FY2024,reported,https://find-and-update.company-information.service.gov.uk/company/SC085501/filing-history,
+nortek_as_sales_2023,"Nortek AS sales, single company",398.066,NOK M,FY2023,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,includes sales to sister companies
+nortek_as_ebit_2023,"Nortek AS operating profit, single company",105.1,NOK M,FY2023,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,
+nortek_as_sales_2024,"Nortek AS sales, single company",411.997,NOK M,FY2024,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,includes sales to sister companies
+nortek_as_ebit_2024,"Nortek AS operating profit, single company",100.89,NOK M,FY2024,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,
+nortek_as_sales_2025,"Nortek AS sales, single company",484.818,NOK M,FY2025,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,includes sales to sister companies
+nortek_as_ebit_2025,"Nortek AS operating profit, single company",125.796,NOK M,FY2025,reported,https://data.brreg.no/regnskapsregisteret/regnskap/996707415,
+nortek_tritech_share,Nortek and Tritech share of group revenue,69,%,FY2025,reported,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+srs_units_2022,SRS systems delivered,34,units,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,
+srs_units_2023,FUSION delivery named in the report,4,units,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,one European customer; not a full count
+impair_srs,SRS goodwill written off,117.3,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,
+goodwill,Goodwill,180.668,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+intangibles,Other intangible assets,234.369,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+equity,Equity,1272.0,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+devcost_bs,Development costs on the balance sheet,3.8,NOK M,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+rd_staff,Research and development staff,80,people,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,"""over 80"""
+staff,Employees,372,people,2025-12-31,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+payroll_2025,Employee costs,427.7,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+ocf_2021,Operating cash flow,59.8,NOK M,FY2021,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2022.pdf,after interest and tax
+ocf_2022,Operating cash flow,86.001,NOK M,FY2022,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,after interest and tax
+ocf_2023,Operating cash flow,47.7,NOK M,FY2023,reported,https://www.generaloceans.com/assets/images/common/GenOcean_AR2023.pdf,after interest and tax
+ocf_2024,Operating cash flow,130.17,NOK M,FY2024,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,after interest and tax
+ocf_2025,Operating cash flow,208.416,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,after interest and tax
+ocf_9m25,Operating cash flow,167.195,NOK M,9M 2025,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+ocf_9m26,Operating cash flow,72.422,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,treasury share payment of 103.6M moved out since the half-year report
+ocf_q3_26,Operating cash flow,-1.96,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+capex_2025,Plant and intangible purchases,36.569,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+capex_9m26,Plant and intangible purchases,22.2,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+leasepay_2025,Lease payments,20.057,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+fcf_2025,Free cash flow after leases,151.79,NOK M,FY2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+prepay_2025,Rise in customer prepayments,70.471,NOK M,FY2025,reported,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+prepay_9m26,Change in customer prepayments,-95.023,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+prepay_bal,Customer prepayments held,119.8,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+fcf_ltm,"Free cash flow after leases, last twelve months",56.417,NOK M,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+nwc,Net working capital share of LTM sales,17,%,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+roce,"Return on capital, company measure",29,%,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+tax_rate_2025,Tax rate,11.8,%,FY2025,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,22.171/187.252; helped by 30.4M of US loss assets
+tax_rate_2024,Tax rate,35.4,%,FY2024,inference,https://www.generaloceans.com/assets/images/common/2025-Annual-Report-1.pdf,
+tax_rate_q3_26,Tax rate,93.5,%,Q3 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+tax_rate_9m26,Tax rate,31.1,%,9M 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+dta,Deferred tax assets,40.171,NOK M,2026-09-30,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+sbc_9m26,Share-based pay,1.406,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+da_9m26,Depreciation and amortisation,66.786,NOK M,9M 2026,reported,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+amort_q3,Amortisation of intangible assets,14.884,NOK M,Q3 2026,reported,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+fx_usd_apr,Kroner per US dollar on day of sales goal,9.4924,NOK,2026-04-10,reported,https://data.norges-bank.no/api/data/EXR/B.USD+GBP+EUR+AUD.NOK.SP?format=csv&startPeriod=2026-02-01,
+fx_usd_nov,Kroner per US dollar on day goal was cut,9.5325,NOK,2026-11-12,reported,https://data.norges-bank.no/api/data/EXR/B.USD+GBP+EUR+AUD.NOK.SP?format=csv&startPeriod=2026-02-01,"higher, not lower"
+guide_2026_old,"Total operating income 2026, first goal",1500,NOK M,FY2026,guidance,https://mfn.se/ob/a/general-oceans/geno-agreement-to-acquire-mrv-systems-eb8468cb,"""more than"", with full-year effect of purchases"
+guide_2026_new,"Total operating income 2026, cut goal",1400,NOK M,FY2026,guidance,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+guide_q4_implied,Q4 2026 income implied by the goal,367.501,NOK M,Q4 2026,inference,https://www.generaloceans.com/assets/images/common/Quarter-3-Report.pdf,
+goal_mid_sales,"Medium-term sales goal, purchases included, no year given",2800,NOK M,medium term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_mid_margin,Medium-term adjusted EBITA margin,20,%,medium term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_payout_low,"Dividend goal, share of net profit",40,%,long term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_payout_high,"Dividend goal, share of net profit",60,%,long term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_capex_low,"Investment goal, share of sales",2,%,medium term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_capex_high,"Investment goal, share of sales",4,%,medium term,guidance,https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/27/667773_General%20Oceans%20-%20ITF%20announcement.pdf,
+goal_leverage,"Net debt to EBITDA goal, upper end",2,x,medium term,guidance,https://www.generaloceans.com/assets/images/common/Q1-Presentation-1.pdf,
+nortek_saving,"Nortek cost cut, saving in 2027",27.5,NOK M,FY2027,guidance,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+cons_sales_2026,Broker average,1410,NOK M,FY2026,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_sales_2027,Broker average,1460,NOK M,FY2027,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_eps_2026,Broker average,0.98,NOK,FY2026,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_eps_2027,Broker average,1.1,NOK,FY2027,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_target,Broker average,20.5,NOK,12 months,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_target_low,Broker range end,17,NOK,12 months,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+cons_target_high,Broker range end,24,NOK,12 months,consensus,https://stockanalysis.com/quote/osl/GENO/forecast/,"secondary; 2 brokers, both houses that ran the listing"
+dps_2026,Dividend paid per share,0.12,NOK,2026,reported,https://www.generaloceans.com/assets/images/common/General-Oceans-Interim-Report-First-Quarter-2026_Spreads-F.pdf,19.7M in all
+holder_lohrmann,Atle Lohrmann stake,40.5,%,2026-04-01,reported,https://mfn.se/ob/a/general-oceans/general-oceans-exercise-of-greenshoe-option-in-full-d9a2bae2,
+holder_ferd,Ferd stake,22.8,%,2026-11-25,reported,https://mfn.se/ob/a/general-oceans/geno-major-shareholder-disclosure-notification-4945c518,
+holder_fmr,Fidelity (FMR) stake,8.4,%,2026-11-16,reported,https://mfn.se/ob/a/general-oceans/geno-major-shareholder-disclosure-notification-ede46534,
+holder_dnbam,DNB Asset Management stake,4.96,%,2026-12-23,reported,https://mfn.se/ob/a/general-oceans/major-holdings-disclosure-geno-no-3c40a568,
+holder_folketrygd,Folketrygdfondet stake,4.96,%,2026-11-11,reported,https://mfn.se/ob/a/general-oceans/geno-flagging-i-general-oceans-asa-4640dae6,
+ipo_sold,Shares sold by founder and Ferd in the listing,31.1905,M,2026-03/04,inference,https://mfn.se/ob/a/general-oceans/geno-mandatory-notification-of-trade-1f2dff2e,"26,190,477 + 5,000,000"
+peer_kd_sales_2025,"Kongsberg Discovery sales, new wider unit",7908,NOK M,FY2025,reported,https://mfn.se/all/a/kongsberg-gruppen,Q2 2026 report p23; includes half-owned satellite service
+peer_kd_ebit_2025,"Kongsberg Discovery operating margin, new wider unit",17.0,%,FY2025,reported,https://mfn.se/all/a/kongsberg-gruppen,
+peer_kd_sales_h1,Kongsberg Discovery sales growth,14.4,%,H1 2026,inference,https://mfn.se/all/a/kongsberg-gruppen,"4,394 v 3,840"
+peer_kd_book,Kongsberg Discovery order book,11578,NOK M,2026-06-30,reported,https://mfn.se/all/a/kongsberg-gruppen,
+peer_norbit_oceans_2024,Norbit Oceans sales,743.9,NOK M,FY2024,reported,https://stockanalysis.com/quote/osl/NORBT/financials/metrics/,secondary
+peer_norbit_oceans_2025,Norbit Oceans sales,877.9,NOK M,FY2025,reported,https://stockanalysis.com/quote/osl/NORBT/financials/metrics/,secondary
+peer_norbit_oceans_q3,Norbit Oceans growth,35,%,Q3 2026,reported,https://www.inderes.dk/en/releases/norbit-results-for-the-third-quarter-of-2026,Water Linked included from 1 July
+peer_norbit_oceans_margin,Norbit Oceans operating margin,29,%,Q3 2026,reported,https://www.inderes.dk/en/releases/norbit-results-for-the-third-quarter-of-2026,
+peer_exail_sales_2025,Exail sales,479,EUR M,FY2025,reported,https://www.finanznachrichten.de/nachrichten-2026-02/67725835-exail-technologies-activity-of-the-4th-quarter-2025-revenue-growth-of-26-650.htm,
+peer_exail_book,Exail order book,1001,EUR M,2026-09-30,reported,https://quartr.com/events/exail-technologies-exa-q3-2026-tu_FsjeX5wf,secondary
+deal_evs_exail,Thales bid for Exail: value to 2025 sales,8.142,x,2026-07-06,inference,https://breakingdefense.com/?p=89000,EUR 3.9bn / 479M
+deal_evs_covelya,Kraken for Covelya: price to 2025 sales,2.3473,x,2026-07-02,inference,https://oceannews.com/news/milestones/kraken-robotics-announces-signing-of-strategic-acquisition-to-expand-global-maritime-capabilities/,C$615M / middle of C$249M to 275M
+deal_evs_waterlinked,Norbit for Water Linked: price to 2026 sales,3.3,x,2026-06-30,inference,https://www.inderes.fi/en/releases/norbit-and-water-linked-join-forces-to-broaden-underwater-technology-offering,NOK 330M / about 100M; 11x to 13x EBITDA
+evs_geno,Enterprise value to sales,1.76,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/GENO/statistics/,secondary
+evebit_geno,Enterprise value to operating profit,17.37,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/GENO/statistics/,secondary
+evs_norbit,Enterprise value to sales,4.32,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/NORBT/statistics/,secondary
+evebit_norbit,Enterprise value to operating profit,19.97,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/NORBT/statistics/,secondary
+evs_kog,Enterprise value to sales,9.03,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/KOG/statistics/,secondary
+evebit_kog,Enterprise value to operating profit,47.95,x,2026-12-24,reported,https://stockanalysis.com/quote/osl/KOG/statistics/,secondary
+evs_exail,Enterprise value to sales,3.94,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXA/statistics/,secondary
+evebit_exail,Enterprise value to operating profit,53.55,x,2026-12-24,reported,https://stockanalysis.com/quote/epa/EXA/statistics/,secondary
+evs_kraken,Enterprise value to sales,7.28,x,2026-12-24,reported,https://stockanalysis.com/quote/tsxv/PNG/statistics/,secondary
+evs_coda,Enterprise value to sales,2.5,x,2026-12-24,reported,https://stockanalysis.com/stocks/coda/statistics/,secondary
+evebit_coda,Enterprise value to operating profit,12.47,x,2026-12-24,reported,https://stockanalysis.com/stocks/coda/statistics/,secondary
+evs_tdy,Enterprise value to sales,4.94,x,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary
+evebit_tdy,Enterprise value to operating profit,24.48,x,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary
+evs_saab,Enterprise value to sales,4.36,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/SAAB.B/statistics/,secondary
+evebit_saab,Enterprise value to operating profit,42.41,x,2026-12-24,reported,https://stockanalysis.com/quote/sto/SAAB.B/statistics/,secondary
+evs_oii,Enterprise value to sales,1.16,x,2026-12-24,reported,https://stockanalysis.com/stocks/oii/statistics/,secondary
+evebit_oii,Enterprise value to operating profit,11.16,x,2026-12-24,reported,https://stockanalysis.com/stocks/oii/statistics/,secondary
+evs_fugro,Enterprise value to sales,0.77,x,2026-12-24,reported,https://stockanalysis.com/quote/ams/FUR/statistics/,secondary
+evebit_fugro,Enterprise value to operating profit,14.66,x,2026-12-24,reported,https://stockanalysis.com/quote/ams/FUR/statistics/,secondary
+own_ev_ebita_adj,Enterprise value (leases in) to adjusted EBITA,10.2837,x,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+own_ev_ebita_rep,Enterprise value (leases in) to reported EBITA,12.4751,x,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+own_evs,Enterprise value (leases in) to income,1.7275,x,LTM Sept 2026,inference,https://www.generaloceans.com/assets/images/common/Q3-2026-Presentation.pdf,
+mkt_uuv_mordor_2025,"Unmanned underwater vehicles, world",4.01,USD bn,2025,reported,https://www.mordorintelligence.com/industry-reports/unmanned-underwater-vehicle-market,"secondary; paid market study, not checked"
+mkt_uuv_mordor_2030,"Unmanned underwater vehicles, world",5.58,USD bn,2030,consensus,https://www.mordorintelligence.com/industry-reports/unmanned-underwater-vehicle-market,"secondary; paid market study, not checked"
+mkt_uuv_mam_2026,"Unmanned underwater vehicles, world",6.91,USD bn,2026,consensus,https://www.marketsandmarkets.com/Market-Reports/unmanned-underwater-vehicles-market-140710720.html,"secondary; paid market study, not checked"
+mkt_uuv_mam_2031,"Unmanned underwater vehicles, world",19.22,USD bn,2031,consensus,https://www.marketsandmarkets.com/Market-Reports/unmanned-underwater-vehicles-market-140710720.html,"secondary; paid market study, not checked"
+mkt_auv_bcc_2025,"Autonomous underwater vehicles, world",2.7,USD bn,2025,reported,https://www.bccresearch.com/pressroom/ias/bcc-research-forecasts-167-cagr,"secondary; paid market study, not checked"
+mkt_auv_bcc_2030,"Autonomous underwater vehicles, world",5.9,USD bn,2030,consensus,https://www.bccresearch.com/pressroom/ias/bcc-research-forecasts-167-cagr,"secondary; paid market study, not checked"
+mkt_adcp_2024,"Current profilers (Nortek core), world",108,USD M,2024,reported,https://www.giiresearch.com/report/qyr1873647-acoustic-doppler-current-profilers-adcp-global.html,"secondary; paid market study, not checked"
+mkt_adcp_2031,"Current profilers (Nortek core), world",156,USD M,2031,consensus,https://www.giiresearch.com/report/qyr1873647-acoustic-doppler-current-profilers-adcp-global.html,"secondary; paid market study, not checked"
+us_awards_srs,"Direct US federal awards to SRS, 9 awards since 2015",0.62,USD M,2015-2026,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,fleet orders may go through resellers
+us_awards_mrv,Direct US federal awards to MRV,33.6,USD M,2015-2026,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,
+us_awards_klein,Direct US federal awards to Klein,13.0,USD M,2004-2026,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,
+rival_videoray,"US Navy contract for VideoRay Defender, ceiling",92.6,USD M,five years from 2025,reported,https://www.marinetechnologynews.com/news/videoray-awarded-million-contract-636776,secondary
+mrv_idiq,"US Navy float contract, ceiling shared by three firms",51.2,USD M,three years from 2026,reported,https://mfn.se/ob/a/general-oceans/geno-mrv-systems-supports-us-navy-for-10th-year-6133e52c,

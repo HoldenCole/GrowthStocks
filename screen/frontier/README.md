@@ -112,7 +112,7 @@ No listed company makes only brain links.
 
 | Company | The product | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [General Oceans](../ideas/GENO.md) (GENO, Oslo) | Underwater sensors and robots | NOK 14.72 | 86% to 96% | 20% to 25% | Being researched: it earns money, and the dashboard has nothing like it |
+| [General Oceans](../ideas/GENO.md) (GENO, Oslo) | Underwater sensors and robots | NOK 14.72 | 86% to 96% | 20% to 25% | Researched, then left off: sensors were 88% of 2025 sales and are shrinking, about half of its growth was bought, and robot orders come and go. Look again if robot orders grow for two quarters in a row |
 | Duksan Navcours (266690, KOSDAQ) | Navigation that resists jamming | ₩5,850 | 147% | 15% | Waiting for its 2026 accounts. Operating profit near ₩4.6B would justify a model |
 | Reach Subsea (REACH, Oslo) | Robot ships for the seabed | NOK 5.35 | 40% | 8% | Watch: only two robot ships so far |
 | Eledon (ELDN, Nasdaq) | Safer drug after kidney transplants | $1.25 | 30% | 10% | Too early: money lasts into the second quarter of 2027 |
