@@ -1,0 +1,344 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Nasdaq close",5.62,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,secondary
+px_52w_high,52-week high,11.0,USD,2026-12-24,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+px_52w_low,"52-week low, on 16 December 2026",5.03,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,secondary
+px_dec07,Fall on 7 December 2026,-15.11,%,2026-12-07,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,secondary; close 6.18; no company news found
+px_dec08,Fall on 8 December 2026,-13.27,%,2026-12-08,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,secondary; close 5.36; one press report says no company news
+px_dec01,Close on the day of the Kalayoglu trust sale,6.79,USD,2026-12-01,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,secondary
+px_topline,Fall on the Phase 2b result and share sale,-35,%,2024-07-02,reported,https://stockanalysis.com/api/symbol/s/rnac/history?range=5Y&period=Daily,secondary; close 15.77
+px_vol20,"Average daily volume, 20 days",311143,shares,2026-12-24,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+turnover_20d,"Average value traded a day, 20 days",1980000,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,close x volume
+turnover_60d,"Average value traded a day, 60 days",1420000,USD,2026-12-23,inference,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,close x volume
+mktcap_quoted,Market value quoted by the data site,171.43,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary; misses the 2 December conversion and preferred stock
+short_int,Shares sold short,1700000,shares,2026-12,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary; 2.07m a month earlier
+short_pct_float,"Short interest, share of float",14.65,%,2026-12,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+short_pct_sh,"Short interest, share of all shares",5.57,%,2026-12,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+short_days,Days to cover,8.54,days,2026-12,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+float,Free float,11585956,shares,2026-12-24,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+own_insider,Held by insiders,53.34,%,2026-12-24,reported,https://stockanalysis.com/stocks/rnac/statistics/,secondary
+sh_common,Common shares outstanding,30503005,shares,2026-10-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+sh_common_q3,Common shares outstanding,30487384,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+sh_common_ye25,Common shares outstanding,26011106,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+sh_conv_dec,Common shares from preferred converted by Kalayoglu,1122074,shares,2026-12-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000119312526486940/xslSCHEDULE_13D_X02/primary_doc.xml,"33,662.224 Series A x 33.333"
+sh_common_now,Common shares after the December conversion,31625079,shares,2026-12-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"30,503,005 + 1,122,074"
+sh_serA,"Series A preferred, as common shares, after the conversion",2146271,shares,2026-12-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"64,388.148 x 33.333"
+sh_serB,"Series B preferred, 1 for 1",437927,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"no liquidation preference, non-voting"
+sh_econ,"Common plus all preferred, one count",34209277,shares,2026-12-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"31,625,079 + 2,146,271 + 437,927"
+sh_opt,Options outstanding,3547608,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R61.htm,average strike 10.72; above the share price
+sh_opt_strike,Average option strike,10.72,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R61.htm,
+sh_opt_vested,Options vested,810404,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R61.htm,average strike 12.91
+sh_opt_intr,Value of options above strike,2.1,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R61.htm,
+sh_opt_grant,Options granted in nine months,2093850,shares,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R61.htm,average strike 7.22
+sh_rsu,Share awards not yet vested,637225,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R62.htm,
+sh_war,Warrants outstanding,692272,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R58.htm,average strike 46.76; far above the price
+sh_war_strike,Average warrant strike,46.76,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R58.htm,
+sh_loan_now,Shares the lender may take before 22 May 2027,605869,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R60.htm,5m at 8.2526
+sh_loan_max,Shares the lender may take in total,1817609,shares,2026-05-22,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,15m / 8.2526; fewer dollars per share if the next equity sale is cheaper
+sh_loan_px,Price at which the lender may convert,8.2526,USD,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,or the lowest price in the next qualifying sale of 20m or more
+sh_induce,Options granted to new staff,70500,shares,2026-12-04,reported,https://stockanalysis.com/stocks/rnac/,secondary; strike 7.27
+sh_full,"Everything counted, strikes ignored",40903991,shares,2026-12-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"34,209,277 + options + awards + warrants + 1,817,609 lender shares"
+sh_10q_dil,Shares left out of loss per share in the 10-Q,9189246,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,"includes 605,869 lender shares"
+sh_auth,Common shares authorised,350000000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+mktcap_econ,Market value on common plus preferred,192.26,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,"34,209,277 x 5.62"
+mktcap_full,"Market value, everything counted",229.88,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,"40,903,991 x 5.62; overstates, as most options and warrants are above the price"
+ev,Enterprise value,121.0,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/rnac/history?range=1Y&period=Daily,192.26 + 53.475 loan repayments - 124.71 cash; leaves out leases and the old-shareholder liability
+cash,Cash and equivalents,122975,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cash_restr,Restricted cash,1735,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cash_total,Cash including restricted,124710,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cash_total_q2,Cash including restricted,149341,USD thousand,2026-06-30,reported,https://stockanalysis.com/news/pr/26108-cartesian-therapeutics-reports-second-quarter-2026-financial-results-and-provides-business-update/,
+cash_total_ye,Cash including restricted,126874,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+burn_9m,Cash used in operations,70949,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+burn_9m25,Cash used in operations,56229,USD thousand,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+burn_q3,Cash used in operations,27732,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,nine months less six months
+capex_9m,Spending on plant,740,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+burn_month,"Cash used a month, operations and plant",7.97,USD m,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+burn_ltm,"Cash used in operations, last 12 months",88.66,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,73.941 + 70.949 - 56.229
+runway_9m,Months of cash at the nine-month rate,15.6,months,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,124.71 / 7.97; to about January 2028
+runway_q3,Months of cash at the Q3 rate,13.3,months,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,124.71 / 9.39; to about November 2027
+runway_cov,Months until cash meets the loan floor at the nine-month rate,10.4,months,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,(122.975 - 40.0) / 7.97; to about August 2027 if nothing is raised
+g_runway,Company statement: cash lasts into this year,2028,year,2026-11,guidance,https://stockanalysis.com/news/pr/640-cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update/,
+g_runway_old,Earlier company statement: mid of this year,2027,year,2026-03,guidance,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000063/exhibit991_earningsrelease.htm,before the loan
+ln_max,"Loan facility, maximum",150,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,K2 HealthVentures
+ln_drawn,Loan drawn,50,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,
+ln_t2,Second slice,25,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,"1 Jan to 1 Dec 2027; needs positive AURORA data and 125m of new net financing, 75m of it from one equity sale"
+ln_t2_raise,New money needed to unlock the second slice,125,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,by 1 Dec 2027
+ln_t2_single,Of which from one share sale,75,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,
+ln_t3,Third slice,25,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,needs FDA approval and first US sale by 1 June 2028
+ln_t4,Fourth slice,50,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,lender may refuse
+ln_rate,Lowest interest rate,8.95,%,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,or prime plus 2.20 if higher
+ln_fee,"Final fee, share of loan",6.95,%,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,about 3.475m on 50m
+ln_io,Interest-only period,36,months,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,
+ln_cov_cash,"Cash floor, share of amounts owed",80,%,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,from 1 April 2027 while market value is under 750m
+ln_cov_cash2,Cash floor after the second-slice milestone,50,%,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,back to 80 if approval milestone is missed
+ln_cov_cap,Market value above which the cash floor falls away,750,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,
+ln_cov_rev,Sales floor for each three months,40,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,"from 1 January 2029, and growing each quarter"
+ln_conv,Loan the lender may turn into shares,15,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,
+ln_mature,Loan maturity year,2030,year,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,1 June 2030
+ln_pay29,Loan repayments in 2029,28570,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R15.htm,
+ln_pay30,Loan repayments in 2030,24905,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R15.htm,includes the final fee
+ln_carry,Loan on the balance sheet,50220,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,with an attached 8.6m derivative
+ln_deriv,Derivative attached to the loan,8.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R11.htm,
+ln_floor_usd,Cash locked by the floor,40,USD m,2027-04-01,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,80% of 50m; more if fees count as owed
+ln_net,Loan cash received after costs,46030,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cvr_fv,"Owed to old Selecta shareholders, fair value",346000,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R11.htm,paid only out of money received; no duty to fund it
+cvr_fv_ye,"Owed to old Selecta shareholders, fair value",392100,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R11.htm,
+cvr_pos_lo,"Chance of success used in the valuation, low",95,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R11.htm,unchanged after the FDA refusal of June 2026
+cvr_pos_hi,"Chance of success used in the valuation, high",100,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R11.htm,
+cvr_paid,Paid to old shareholders,7754,USD thousand,2025-03,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+cvr_ga,Overhead the company may keep back each half-year,750,USD thousand,2023-11,reported,https://www.sec.gov/Archives/edgar/data/1453687/000119312523275461/d869185d8k.htm,
+sobi_miles,"Sobi milestones, maximum",630,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,passes to old shareholders after deductions
+nasp_crl,"FDA refusal letter for NASP, year",2026,year,2026-06-26,reported,https://www.inderes.fi/en/releases/swedish-orphan-biovitrum-ab-sobi-receives-complete-response-letter-from-fda-for-nasp-nanoencapsulated-sirolimus-plus-pegadricase,"manufacturing reasons, not safety or effect; new filing date missing"
+ta,Total assets,294305,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ta_ye,Total assets,296411,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+tl,Total liabilities,424772,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+tl_ye,Total liabilities,422651,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+eq,Shareholders equity,-130467,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+eq_ye,Shareholders equity,-126240,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+ipr,Descartes-08 on the balance sheet,93900,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+gw,Goodwill,48163,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ppe,Plant and equipment,10731,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+accr,Accrued costs,11383,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+prep,"Prepaid costs, current",8471,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+dtl,Deferred tax liability,6948,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+lease_cur,"Lease liability, current",4210,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+lease_lt,"Lease liability, long term",5906,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+lease_total,Lease payments left,12440,USD thousand,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R50.htm,
+rev_fy25,Revenue,2797,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+rev_fy24,Revenue,38913,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+rd_fy25,Research and development,58034,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+rd_fy24,Research and development,45105,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+ga_fy25,General and administrative,31468,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+ga_fy24,General and administrative,30126,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+oploss_fy25,Operating loss,-143405,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+oploss_fy24,Operating loss,-43897,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+ni_fy25,Net loss,-130302,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+ni_fy24,Net loss,-77424,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+cfo_fy25,Operating cash flow,-73941,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+cfo_fy24,Operating cash flow,-23674,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+capex_fy25,Spending on plant,5454,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+sbc_fy25,Pay in shares,10521,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+sbc_fy24,Pay in shares,6582,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+imp_fy25,Write-off of the lupus programme,56700,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+imp_fy24,"Write-off, Watertown lease",7579,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+rev_q3_26,Revenue,0,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rev_q3_25,Revenue,452,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rd_q3_26,Research and development,15623,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rd_q3_25,Research and development,13802,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ga_q3_26,General and administrative,9378,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ga_q3_25,General and administrative,7716,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+oploss_q3_26,Operating loss,-25001,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+oploss_q3_25,Operating loss,-21066,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ni_q3_26,Net loss,-11472,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ni_q3_25,Net loss,-35902,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cvrgain_q3_26,Gain or loss on the old-shareholder liability,10700,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cvrgain_q3_25,Gain or loss on the old-shareholder liability,-16900,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rev_9m26,"Revenue, all grants",78,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rd_9m26,Research and development,55517,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ga_9m26,General and administrative,25216,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+oploss_9m26,Operating loss,-80655,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+ni_9m26,Net loss,-34885,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+sbc_9m26,Pay in shares,7167,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+cvrgain_9m26,Gain on the old-shareholder liability,46100,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+eps_9m,Loss per share,-1.21,USD,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+rd_mg_q32026,Research spend: Descartes-08 for myasthenia gravis,6515,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_mg_9m2026,Research spend: Descartes-08 for myasthenia gravis,31115,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_mg_fy2025,Research spend: Descartes-08 for myasthenia gravis,22893,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_mg_fy2024,Research spend: Descartes-08 for myasthenia gravis,12142,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_myo_q32026,Research spend: Descartes-08 for myositis,624,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_myo_9m2026,Research spend: Descartes-08 for myositis,1087,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_early_q32026,Research spend: Early programmes,1245,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_early_9m2026,Research spend: Early programmes,2571,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_early_fy2025,Research spend: Early programmes,5795,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_early_fy2024,Research spend: Early programmes,1028,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_staff_9m2026,Research spend: Staff,11919,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_staff_fy2025,Research spend: Staff,16826,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_staff_fy2024,Research spend: Staff,11952,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_sbc_9m2026,"Research spend: Share awards, research",2479,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_sbc_fy2025,"Research spend: Share awards, research",4772,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_sbc_fy2024,"Research spend: Share awards, research",3217,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_fac_9m2026,Research spend: Buildings and other,6346,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,
+rd_fac_fy2025,Research spend: Buildings and other,7748,USD thousand,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_fac_fy2024,Research spend: Buildings and other,10616,USD thousand,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R98.htm,
+rd_mg_h1,"Research spend: myasthenia gravis, first half",24600,USD thousand,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm,"31,115 less 6,515; fell to 6,515 in Q3 as the trial filled"
+nol_fed,US federal tax losses carried forward,209000,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R91.htm,yearly limit under section 382 not found
+nol_state,State tax losses carried forward,265200,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R91.htm,
+dta_va,Tax assets not recognised,296910,USD thousand,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R94.htm,
+staff,Employees,75,people,2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,62 in research
+iss_nov23,Preferred sold at the merger,60.25,USD m,2023-11,reported,https://www.sec.gov/Archives/edgar/data/1453687/000119312523275461/d869185d8k.htm,
+iss_nov23_px,Price per common share equivalent,12.1,USD,2023-11,inference,https://www.sec.gov/Archives/edgar/data/1453687/000119312523275461/d869185d8k.htm,"403.47 / 33.333, after the 1-for-30 share merge"
+iss_jul24,Shares sold to selected investors,130,USD m,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,
+iss_jul24_px,Price,20.0,USD,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,
+iss_jul24_sh,Shares and preferred sold,6501150,shares,2024-07-02,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R74.htm,"3,563,247 common + 2,937,903 Series B"
+atm_sh_q1,Shares sold into the market,2270712,shares,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+atm_usd_q1,"Cash from those sales, net",14584,USD thousand,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,about 6.42 a share
+atm_sh_q2,Shares sold into the market,543024,shares,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+atm_usd_q2,"Cash from those sales, net",4692,USD thousand,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,about 8.64 a share
+atm_sh_q3,Shares sold into the market,382467,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,
+atm_usd_q3,"Cash from those sales, net",3471,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,about 9.08 a share
+atm_left,Left to sell under the market programme,75.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm,100m programme with Leerink
+split,"Share merge ratio, 1 new for this many old",30,x,2024-04-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm,
+p2_screen,Screened,50,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_leuk,Gave blood cells for making the drug,45,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_nomake,Not randomised because fewer than six doses could be made,9,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,given open-label drug; results not in this paper
+p2_fail,Share for whom a full course could not be made,20,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,9 of 45
+p2_rand,Randomised and dosed,36,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"20 drug, 16 placebo"
+p2_comm,Community-clinic patients kept out of the main count,9,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"5 drug, 4 placebo; one further academic patient dropped out"
+p2_main_n,Patients in the main count,26,patients,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"15 drug, 11 placebo"
+p2_resp,"Responders, drug",66.7,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,10 of 15; 5 points or more on MGC at month 3
+p2_resp_pbo,"Responders, placebo",27.3,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,3 of 11
+p2_p,Published p-value,0.0472,p,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,Wald test
+p2_mgadl,"Change in MG-ADL at month 3, drug",-4.1,points,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_mgadl_pbo,"Change in MG-ADL at month 3, placebo",-1.6,points,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,difference not significant
+p2_ach,"AChR-positive responders on MGC, drug",63.6,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,7 of 11
+p2_ach_pbo,"AChR-positive responders on MGC, placebo",12.5,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,1 of 8
+p2_adl3,"AChR-positive with 3 points or more on MG-ADL, drug",63.6,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"7 of 11; the AURORA goal, but at month 3"
+p2_adl3_pbo,"AChR-positive with 3 points or more on MG-ADL, placebo",25.0,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,2 of 8
+p2_m12,Change in MG-ADL at month 12,-4.8,points,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"12 patients, no control"
+p2_m12_mse,Free of symptoms at month 12,33,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,4 of 12
+p2_m12_keep,Kept a 2-point gain at month 12,83,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,10 of 12
+p2_naive,Responders never on a biologic,88.9,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,9 patients at month 3
+p2_prior,Responders with earlier biologics,33.3,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_sae,"Serious side effects, drug",25.0,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"5 of 20; one, a 40 degree fever, tied to the drug"
+p2_sae_pbo,"Serious side effects, placebo",18.8,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,3 of 16
+p2_inf,"Infusion reactions, drug",80.0,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_inf_pbo,"Infusion reactions, placebo",56.3,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_fever,"Fever, drug",55.0,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_fever_pbo,"Fever, placebo",6.3,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,patients may have guessed their arm
+p2_chill,"Chills, drug",60.0,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,none on placebo
+p2_dose,"Dose, million CAR-positive cells per kg",52.5,million,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"plus or minus 45%, six weekly infusions of 20 minutes"
+p2_thym,"Thymoma, drug arm",6.7,%,2026-01,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,36.4% on placebo: arms not alike
+p2_fisher,My exact test on 10 of 15 against 3 of 11,0.111,p,2026-12,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"Fisher's exact, two-sided"
+p2_fisher_ach,My exact test on 7 of 11 against 1 of 8,0.059,p,2026-12,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,
+p2_fisher_old,My exact test on 10 of 14 against 3 of 12,0.047,p,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,
+p2_old,"Responders first announced, drug",71,%,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,10 of 14; later 10 of 15
+p2_old_pbo,"Responders first announced, placebo",25,%,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,3 of 12; later 3 of 11
+p2_old_p,p-value first announced,0.018,p,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-2.htm,
+p2_pp,"Per-protocol responders, drug",69,%,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-3.htm,11 of 16
+p2_pp_pbo,"Per-protocol responders, placebo",33,%,2024-07-02,reported,https://www.sec.gov/Archives/edgar/data/1453687/000114036124032080/ef20031962_ex99-3.htm,5 of 15; p = 0.048
+p2a_n,Patients in the first open trial who improved,7,patients,2023,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,7 of 7; three relapsed within 18 months
+ret_n,Patients given a second course,5,patients,2026-09-29,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm,
+ret_gap,Median gap between courses,16.6,months,2026-09-29,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm,
+ret_adl,Change in MG-ADL at month 12 after a second course,-6.6,points,2026-09-29,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm,no control
+ret_keep,Kept the benefit at month 12,4,patients,2026-09-29,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm,of 5
+au_n,AURORA size by the company,100,patients,2026-11,guidance,https://stockanalysis.com/news/pr/640-cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update/,says approximately
+au_n_reg,AURORA enrolled by the registry,128,patients,2026-08-31,reported,https://clinicaltrials.gov/study/NCT06799247,marked actual; no longer recruiting; company has not explained the gap
+au_start,AURORA start year,2025,year,2025-05-06,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_ratio,Drug patients per placebo patient,1,x,2026,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_goal,Gain in MG-ADL needed to count as a responder,3,points,month 4,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_entry,Lowest MG-ADL score to join,6,points,2026,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_pred,Highest prednisone dose allowed,40,mg a day,2026,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_pcd,"Last main-goal visit expected, year",2026,year,2026-12-30,reported,https://clinicaltrials.gov/study/NCT06799247,30 December 2026
+au_scd,"Trial end expected, year",2027,year,2027-09-30,reported,https://clinicaltrials.gov/study/NCT06799247,
+au_top,"First results, quarter of 2027",1,quarter,2027,guidance,https://stockanalysis.com/news/pr/640-cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update/,topline data expected in the first quarter of 2027 (1Q27)
+au_bla,"FDA filing planned, year",2027,year,mid-2027,guidance,https://stockanalysis.com/news/pr/640-cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update/,
+au_pow25,Chance to win if drug 63.6% and placebo 25%,98,%,2026-12,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,"50 a side, two-sided 5%; more with 64 a side"
+au_pow44,Chance to win if drug 63.6% and placebo 44.1%,50,%,2026-12,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,50 a side; 60 with 64 a side; placebo as in NIMBLE
+au_pow52,Chance to win if drug 63.6% and placebo 52.1%,21,%,2026-12,inference,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004676/,50 a side; 26 with 64 a side; placebo as in PREVAIL
+sle_treated,Lupus patients dosed before the stop,4,patients,2025,reported,https://clinicaltrials.gov/study/NCT06038474,
+tri_n,TRITON myositis trial size,50,patients,2026,guidance,https://stockanalysis.com/news/pr/640-cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update/,registry says 60
+hel_n,HELIOS childhood trial size,50,patients,2026,reported,https://clinicaltrials.gov/study/NCT07089121,
+lic_bla,"FDA filing deadline in the NCI licence, year",2026,year,Q4 2026,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R19.htm,company now plans mid-2027; no waiver disclosed
+lic_sale,"First sale deadline in the NCI licence, year",2028,year,Q4 2028,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R19.htm,
+lic_mile,"NCI milestones, maximum",0.8,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R19.htm,plus low single-digit royalty
+bio3s,"3SBio milestones, maximum",15,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R90.htm,7.0m paid
+lot,Making time to release,21,days,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,about three weeks
+runs,Factory runs so far,200,runs,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,more than; Frederick site
+pop_us,US patients with generalised myasthenia gravis,106000,patients,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,"company claim, more than"
+pop_ach,Share with AChR antibodies,85,%,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,
+pop_myo,"Myositis, US",80000,patients,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,
+pop_bio,Treated patients on a biologic,7,%,2016-2024,reported,https://www.aan.com/msa/public/events/abstractdetails/62724,"secondary; commercial claims, 219 of 2,943"
+mkt_claim,US market claimed by the company,1000,USD m,2026-05,guidance,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnaccorpdeckmay2026.htm,its own estimate
+ins_kal_sh,Shares sold by the Kalayoglu family trust,1000000,shares,2026-12-01,reported,https://www.sec.gov/Archives/edgar/data/1453687/000206483226000377/,mostly private sales
+ins_kal_usd,Cash from that sale,6.21,USD m,2026-12-01,inference,https://www.sec.gov/Archives/edgar/data/1453687/000206483226000377/,"499,186 x 6.21 + 498,071 x 6.20 + 2,743 x 6.71"
+ins_ceo,Shares sold by the chief executive,23766,shares,2026-01-06,reported,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1453687&type=4,6.8197 a share; appears tied to tax on awards
+ins_cfo,Shares sold by the finance chief,10591,shares,2026-01-06,reported,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1453687&type=4,same price
+ins_buy12,Open-market purchases by insiders in the last 12 months,0,shares,2026-12-24,reported,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1453687&type=4,"last seen: Barabe, 30,000 at 6.86 on 4 December 2025, just over a year ago"
+hold_spr,Timothy Springer,9809877,shares,2026-04-14,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000072/rnac-20260428.htm,33.3%
+hold_kal,Kalayoglu and trust,5942334,shares,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1453687/000119312526486940/xslSCHEDULE_13D_X02/primary_doc.xml,18.8%
+hold_sq,Squarepoint,2209601,shares,2026-03-09,reported,https://www.sec.gov/Archives/edgar/data/1453687/000164257526000003/xslSCHEDULE_13G_X01/primary_doc.xml,8.3%
+hold_jpm,JPMorgan,1486252,shares,2026-06,reported,https://www.sec.gov/Archives/edgar/data/1453687/000001961726000272/xslSCHEDULE_13G_X02/primary_doc.xml,4.8%
+hold_fmr,FMR (Fidelity),799743,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1453687/000031506626001134/xslSCHEDULE_13G_X02/primary_doc.xml,3.0%
+pay_ceo,Pay of the chief executive,4.33,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000072/rnac-20260428.htm,7.31m in 2024
+tp_avg,Average price target,33.67,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/rnac/forecast/,secondary; 7 analysts
+tp_low,"Lowest price target, Cantor",16,USD,2026-08-07,consensus,https://stockanalysis.com/stocks/rnac/ratings/,secondary
+tp_high,Highest price target,44,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/rnac/forecast/,secondary
+tp_leer,Leerink target,39,USD,2026-12-22,consensus,https://stockanalysis.com/stocks/rnac/ratings/,secondary
+tp_hcw,HC Wainwright target,25,USD,2026-11-24,consensus,https://stockanalysis.com/stocks/rnac/ratings/,secondary; was 30
+cons_rev_2026,Broker average sales,0.38,USD m,FY2026,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary; 5 analysts
+cons_eps_2026,Broker average earnings per share,-2.18,USD,FY2026,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary
+cons_rev_2027,Broker average sales,0.4,USD m,FY2027,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary; 5 analysts
+cons_eps_2027,Broker average earnings per share,-3.55,USD,FY2027,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary
+cons_rev_2028,Broker average sales,22.05,USD m,FY2028,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary; 4 analysts
+cons_eps_2028,Broker average earnings per share,-3.69,USD,FY2028,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary
+cons_rev_2029,Broker average sales,87.1,USD m,FY2029,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)","secondary; 2 analysts, weak"
+cons_eps_2029,Broker average earnings per share,-3.26,USD,FY2029,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary
+cons_rev_2030,Broker average sales,234.7,USD m,FY2030,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)","secondary; 2 analysts, weak"
+cons_eps_2030,Broker average earnings per share,-1.53,USD,FY2030,consensus,"https://site.financialmodelingprep.com/ (connector, financial-estimates)",secondary
+cov_vs_cons,"Loan sales floor, yearly rate, over broker sales in 2029",1.84,x,FY2029,inference,https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/cartesian-k2hvxloanandsecu.htm,160 / 87.1
+viv_25,"Vyvgart sales, all uses",4200,USD m,FY2025,reported,https://reports.argenx.com/2025/financial-review/overview.html,NOT RNAC; rounded
+viv_9m,"Vyvgart sales, all uses",4534,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm,"NOT RNAC; 2,866 a year before"
+viv_q3,"Vyvgart sales, all uses",1721,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm,NOT RNAC; up 54%
+viv_q3us,Vyvgart US sales,1471,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm,NOT RNAC
+viv_pat,"Patients on Vyvgart, all uses",19000,patients,2025,reported,https://reports.argenx.com/2025/argenx-group/2025-in-brief.html,NOT RNAC; seen in a search summary
+ult_25,"Ultomiris sales, all uses",4718,USD m,FY2025,reported,https://mb.cision.com/Public/309/4305098/80ce8f98cc37eca1.pdf,NOT RNAC; gMG not split out
+ult_9m,"Ultomiris sales, all uses",4016,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm,NOT RNAC; up 16%
+ult_q3,"Ultomiris sales, all uses",1432,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm,NOT RNAC; up 19% at constant currency
+sol_25,"Soliris sales, all uses",1837,USD m,FY2025,reported,https://mb.cision.com/Public/309/4305098/80ce8f98cc37eca1.pdf,NOT RNAC; down 28% at constant currency
+sol_9m,"Soliris sales, all uses",1076,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm,NOT RNAC; down 26% at constant currency
+rys_25,Rystiggo sales,332,EUR m,FY2025,reported,https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf,NOT RNAC; 2025 results
+rys_h1,Rystiggo sales,192,EUR m,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,NOT RNAC; 2026 half-year report
+rys_pat,Patients who have had Rystiggo,2400,patients,2025,reported,https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf,NOT RNAC; more than
+zil_25,Zilbrysq sales,217,EUR m,FY2025,reported,https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf,NOT RNAC; 2025 results
+zil_h1,Zilbrysq sales,139,EUR m,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,NOT RNAC; 2026 half-year report
+zil_pat,Patients who have had Zilbrysq,1300,patients,2025,reported,https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf,NOT RNAC; more than
+upl_q3,"Uplizna sales, all uses",451,USD m,Q3 2026,reported,https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results,NOT RNAC; up 191%
+st_viv,New US myasthenia patients: Vyvgart,3138,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_hyt,New US myasthenia patients: Vyvgart Hytrulo,2242,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_ult,New US myasthenia patients: Ultomiris,2087,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_ima,New US myasthenia patients: Imaavy,1107,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_upl,New US myasthenia patients: Uplizna,853,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_rys,New US myasthenia patients: Rystiggo,748,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_zil,New US myasthenia patients: Zilbrysq,480,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+st_sol,New US myasthenia patients: Soliris,433,patients,9M 2026,reported,https://www.veeva.com/resources/gmg-treatments-commercial-performance-q3-2026/,"NOT RNAC; secondary, a data firm estimate"
+e_ada,"ADAPT, Vyvgart: responders",68,%,2024-2026,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13233976/,NOT RNAC; 2 points held four weeks
+e_ada_p,ADAPT: responders on placebo,30,%,2024-2026,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13233976/,NOT RNAC
+e_pre,"PREVAIL, Klygefa: 3 points or more",65.6,%,2024-2026,reported,https://www.delveinsight.com/blog/klygefa-approval-for-gmg,NOT RNAC; secondary; the AURORA yardstick
+e_pre_p,PREVAIL: 3 points or more on placebo,52.1,%,2024-2026,reported,https://www.delveinsight.com/blog/klygefa-approval-for-gmg,NOT RNAC; secondary
+e_nim,"NIMBLE, Livsayis: 3 points or more",76.6,%,2024-2026,reported,https://www.neurologylive.com/view/cemdisiran-shows-therapeutic-potential-phase-3-nimble-trial-generalized-myasthenia-gravis,NOT RNAC; secondary
+e_nim_p,NIMBLE: 3 points or more on placebo,44.1,%,2024-2026,reported,https://www.neurologylive.com/view/cemdisiran-shows-therapeutic-potential-phase-3-nimble-trial-generalized-myasthenia-gravis,NOT RNAC; secondary
+e_nim_d,NIMBLE: MG-ADL gap to placebo,-2.3,points,2024-2026,reported,https://www.neurologylive.com/view/cemdisiran-shows-therapeutic-potential-phase-3-nimble-trial-generalized-myasthenia-gravis,NOT RNAC; secondary
+e_min,"MINT, Uplizna: MG-ADL gap to placebo",-1.9,points,2024-2026,reported,https://www.neurology.org/doi/10.1212/WNL.0000000000211217,NOT RNAC; seen in a search summary
+e_viv3,"Vivacity-MG3, Imaavy: MG-ADL gap to placebo",-1.45,points,2024-2026,reported,https://med.muni.cz/neurosciencehub/news/safety-and-efficacy-of-nipocalimab-in-adults-with-generalised-myasthenia-gravis-vivacity-mg3-a-phase-3-randomised-double-blind-placebo-controlled-study,NOT RNAC; seen in a search summary
+e_myc,"MycarinG, Rystiggo 7 mg: MG-ADL gap to placebo",-2.59,points,2024-2026,reported,https://pubmed.ncbi.nlm.nih.gov/37059507/,NOT RNAC; -3.37 less -0.78; seen in a search summary
+e_bat,Batoclimab: responders on placebo,31.3,%,2024-2026,reported,https://www.ajmc.com/view/batoclimab-outperforms-placebo-in-phase-3-generalized-mg-trial,NOT RNAC; secondary; 58.2% on drug
+e_kyv,Kyverna miv-cel: MG-ADL at 24 weeks,-8.3,points,2024-2026,reported,https://stockanalysis.com/news/pr/2806-kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results/,"NOT RNAC; 7 patients, chemo first, no control"
+e_cab,Cabaletta rese-cel: MG-ADL at 24 weeks,-7.9,points,2024-2026,reported,https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update,"NOT RNAC; 10 patients, chemo first; programme paused 14 December 2026 after a death"
+e_nov,Deaths that stopped the Novartis cell trials,3,patients,2024-2026,reported,https://www.healio.com/news/rheumatology/20260902/three-deaths-halt-novartis-car-tcell-trials-in-autoimmune-diseases,NOT RNAC; secondary; August 2026
+p_ecu,"Soliris, yearly cost paid by insurers",767000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT RNAC; paid for by UCB; full adherence
+p_rav,"Ultomiris, yearly cost paid by insurers",585000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT RNAC; same
+p_efg_lo,"Vyvgart, yearly cost paid by insurers, low",327000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT RNAC; same
+p_efg_hi,"Vyvgart, yearly cost paid by insurers, high",409000,USD,2022,reported,https://milliman.com/-/media/milliman/pdfs/2023-articles/11-16-23_gmg-treatment-cost-analysis.ashx,NOT RNAC; same
+p_liv,"Livsayis, yearly list price",410000,USD,2026-11,reported,https://www.biopharmadive.com/news/regeneron-fda-approve-cemdisiran-livsayis-myasthenia-gravis-alnylam/875160/,"NOT RNAC; secondary; seen in a search summary, page not opened"
+p_ima,"Imaavy, list price per 1,200 mg vial",12480,USD,2025-04,reported,https://goodrx.com/imaavy/how-much-is-imaavy-without-insurance,NOT RNAC; secondary; seen in a search summary
+p_icer_lo,"Yearly price ICER judged fair for Vyvgart, low",18300,USD,2021-10,reported,https://icer.org/news-insights/press-releases/icer-publishes-final-evidence-report-and-policy-recommendations-on-therapies-for-myasthenia-gravis/,NOT RNAC
+p_icer_hi,"Yearly price ICER judged fair for Vyvgart, high",28400,USD,2021-10,reported,https://icer.org/news-insights/press-releases/icer-publishes-final-evidence-report-and-policy-recommendations-on-therapies-for-myasthenia-gravis/,NOT RNAC
+p_cart_lo,"Launch price of six cancer CAR-T drugs, low",373000,USD,2017-2022,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/,NOT RNAC; secondary; seen in a search summary
+p_cart_hi,"Launch price of six cancer CAR-T drugs, high",475000,USD,2017-2022,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/,NOT RNAC; secondary; seen in a search summary
+p_uk_rys,Rystiggo UK list price per 560 mg vial,17883.19,GBP,2026-04,reported,https://www.nice.org.uk/guidance/TA1155/chapter/information-about-rozanolixizumab,NOT RNAC
+b_auto,"Final stage to approval, immune diseases",61.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 421 steps
+b_neuro,"Final stage to approval, neurology",46.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 391 steps
+b_rare,"Final stage to approval, rare diseases",56.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 412 steps
+b_all,"Final stage to approval, all drugs",52.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT RNAC; 3,381 steps"
+b_auto3,"Final trial success, immune diseases",65.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 219 trials
+b_neuro3,"Final trial success, neurology",53.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 226 trials
+b_auton,"Filing to approval, immune diseases",94.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 202 filings
+b_cart3,"Final trial success, CAR-T",66.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; only 3 trials
+b_cart1,"First trial to approval, CAR-T",17.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,NOT RNAC; 67 steps; all blood cancers
+d_kel,"Lilly buys Kelonia, upfront",3250,USD m,2026-04-20,reported,https://fiercebiotech.com/biotech/lilly-picks-another-vivo-car-t-company-7b-deal-kelonia,"NOT RNAC; secondary; up to 7,000; made inside the body; seen in a search summary"
+d_orn,"Lilly buys Orna, maximum",2400,USD m,2026-02-09,reported,https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-orna-therapeutics-advance-cell-therapies,NOT RNAC; upfront not disclosed; RNA; seen in a search summary
+d_cap,"AbbVie buys Capstan, maximum at closing",2100,USD m,2025-06-30,reported,"https://news.abbvie.com/2025-06-30-AbbVie-to-Acquire-Capstan-Therapeutics,-Further-Strengthening-Commitment-to-Transforming-Patient-Care-in-Immunology","NOT RNAC; RNA, one early drug; seen in a search summary"
+d_orb,Bristol Myers buys Orbital,1500,USD m,2025-10-10,reported,https://www.businesswire.com/news/home/20251009968216/en/Bristol-Myers-Squibb-Strengthens-and-Diversifies-Cell-Therapy-Portfolio-with-Acquisition-of-Orbital-Therapeutics,"NOT RNAC; RNA, before human trials; seen in a search summary"
+d_int,Gilead buys Interius,350,USD m,2025-08,reported,https://medcitynews.com/2025/10/bristol-myers-squibb-orbital-therapeutics-acquisition-in-vivo-cell-therapy-autoimmune-bmy/,NOT RNAC; secondary; seen in a search summary
+d_can,"UCB buys Candid, upfront",2000,USD m,2026-05-03,reported,https://pharmaphorum.com/news/ucb-buys-cell-therapy-biotech-candid-2bn-upfront,"NOT RNAC; secondary; antibody drug aimed at BCMA, ready for a myasthenia Phase 2; seen in a search summary"
+d_our,"Gilead buys Ouro, upfront",1675,USD m,2026-03,reported,https://www.fiercebiotech.com/biotech/ucb-inks-2b-candid-buyout-join-gilead-autoimmune-field,NOT RNAC; secondary; one other report gives only the 2.2bn total; seen in a search summary
+d_art,Artiva staff cut after ending its cell therapy,94,%,2026-10-27,reported,https://www.sec.gov/Archives/edgar/data/0001817241/000119312526432806/d102135dex991.htm,NOT RNAC; two deaths and weak durability; 319.1m cash; may be wound up

@@ -44,13 +44,13 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 | ONWARD Medical (ONWD, Brussels) | Spinal implants after paralysis | €2.00 | 49% | 8% | Model and review done: Avoid. The full model needs 53% and gives 3% for the big idea |
 | [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Model and review done: Avoid at ¥420, a close call. A trial win in mid-2028 would lift my range to ¥310 to ¥413 |
 | [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | ₩20,350 | 33% | 10% | Model and review done: Avoid at ₩20,100. Twelve patients so far; I give the drug a 9.5% chance |
-| [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Being modelled. First look: held: priced near its cash, but not a frontier company |
+| [Zealand](../ideas/ZEAL.md) (ZEAL, Copenhagen) | Obesity drug with Roche | DKK 231.50 | 53% | 15% | Model reviewed, being corrected. It fails the growth rule |
 | [Pacific Metals](../ideas/5541.md) (5541, Tokyo) | Metals from the deep seabed | ¥2,183 | 41%, counting its stakes | 12% | Modelled, not independently reviewed, then left off the dashboard: an old smelter with shrinking sales. Certain seabed work would add only ¥175 a share |
 | AC Immune (ACIU, Nasdaq) | Vaccine against Parkinson's | $1.73 | 20% | 5% | Watch: early stage |
 | ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
 | [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Model and two reviews done: Watch at $8.34, only for the PIONEER-1 trial result. Too dear on price |
 | [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Model and review done: Avoid at ₩3,090. The growth is mostly one contract with its largest owner |
-| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Being modelled. First look: maybe: below about SEK 100 |
+| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Model done, in its second review |
 | [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Model and review done: Avoid by 11 cents at $6.44. A trial win due in the first half of 2027 would lift my range to $4.74 to $6.33 |
 
 **Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.
@@ -68,7 +68,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
 | Dimerix (DXB, ASX) | Kidney drug in a final-stage trial | US$75M value | 33% | 12% | Researched, then left off: one trial of a pill first sold for hepatitis in 1994, not a frontier company |
-| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Being researched. Two trial results due in the first half of 2027 |
+| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Being modelled. Two trial results due in the first half of 2027 |
 | EBR Systems (EBR, ASX) | Wireless heart pacer | A$0.205 | 50% | 7% | Passed over: it warns it may not be able to keep going |
 | PolyNovo (PNV, ASX) | Skin repair | see page | 88% | 12% | Passed over: price needs too much |
 
@@ -78,8 +78,8 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Being researched. Cheap on sales, but about ten months of cash |
-| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Being researched. Priced below its cash; the main loan is not approved |
+| [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Model done, in review. About 10 to 15 months of cash |
+| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Being modelled. Priced below its cash; the main loan is not approved |
 | Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
 | SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |
 
@@ -87,10 +87,10 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Being researched. Priced near its cash |
-| [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Being researched. Two final trials report in 2027 |
-| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Next in line. Final trial due in the first quarter of 2027 |
-| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Next in line. Profitable, but fully priced |
+| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Being modelled. Priced below its cash |
+| [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Being modelled. Two final trials report in 2027 |
+| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Being modelled. Final trial due in the first quarter of 2027 |
+| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Being modelled. Profitable, but in a small market |
 | [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
 
 No listed company makes only brain links.
