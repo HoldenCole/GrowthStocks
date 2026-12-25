@@ -1,0 +1,1503 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 1.64,
+   "fair": 1.64,
+   "start": [
+    1.43,
+    1.9
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 0.23,
+   "fair": 0.23,
+   "start": [
+    0.18,
+    0.24
+   ],
+   "cap": true,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 1.39,
+   "fair": 1.39,
+   "start": [
+    1.2,
+    1.6
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 11.39,
+   "fair": 11.39,
+   "start": [
+    10.08,
+    13.44
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "oldodds",
+   "label": "My old odds: 45%, 40% and 15%",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 2.37,
+   "fair": 2.37,
+   "start": [
+    2.08,
+    2.77
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "revodds",
+   "label": "The reviewer's odds: 45%, 43% and 12%",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 2.07,
+   "fair": 2.07,
+   "start": [
+    1.81,
+    2.41
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "all86",
+   "label": "All 86 similar companies: 28%, 65% and 7%",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 1.76,
+   "fair": 1.76,
+   "start": [
+    1.54,
+    2.05
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "growth",
+   "label": "Bull for growth alone, whatever the margin: 29%, 55% and 16%",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 2.65,
+   "fair": 2.65,
+   "start": [
+    2.33,
+    3.1
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "peace",
+   "label": "A lasting ceasefire by mid-2027, every case*",
+   "cases": [
+    0.11,
+    0.93,
+    10.25
+   ],
+   "weighted": 1.25,
+   "fair": 1.25,
+   "start": [
+    1.02,
+    1.36
+   ],
+   "cap": true,
+   "cash": [
+    [
+     10.0,
+     21.9,
+     37.4
+    ],
+    [
+     8.3,
+     18.3,
+     36.9
+    ],
+    [
+     7.2,
+     10.0,
+     42.7
+    ],
+    [
+     6.5,
+     10.0,
+     69.3
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "war",
+   "label": "No ceasefire before 2037, every case*",
+   "cases": [
+    0.4,
+    1.96,
+    11.89
+   ],
+   "weighted": 2.09,
+   "fair": 2.09,
+   "start": [
+    1.83,
+    2.44
+   ],
+   "cap": false,
+   "cash": [
+    [
+     12.7,
+     32.1,
+     37.8
+    ],
+    [
+     10.1,
+     34.2,
+     40.8
+    ],
+    [
+     12.6,
+     31.8,
+     54.8
+    ],
+    [
+     16.3,
+     33.6,
+     92.3
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bk_lo",
+   "label": "Order book: 55% and 10% arrive in every case",
+   "cases": [
+    0.11,
+    1.07,
+    10.67
+   ],
+   "weighted": 1.35,
+   "fair": 1.35,
+   "start": [
+    1.2,
+    1.6
+   ],
+   "cap": false,
+   "cash": [
+    [
+     6.8,
+     16.0,
+     22.0
+    ],
+    [
+     8.8,
+     16.2,
+     21.7
+    ],
+    [
+     9.4,
+     10.1,
+     30.5
+    ],
+    [
+     10.0,
+     10.0,
+     65.4
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bk_hi",
+   "label": "Order book: 95% and 80% arrive in every case",
+   "cases": [
+    0.77,
+    1.75,
+    11.39
+   ],
+   "weighted": 2.03,
+   "fair": 2.03,
+   "start": [
+    1.73,
+    2.3
+   ],
+   "cap": false,
+   "cash": [
+    [
+     26.8,
+     37.8,
+     37.8
+    ],
+    [
+     33.8,
+     46.4,
+     40.5
+    ],
+    [
+     38.6,
+     44.5,
+     53.5
+    ],
+    [
+     39.8,
+     43.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "us0",
+   "label": "US: no orders beyond the book, 10% of the book, every case*",
+   "cases": [
+    0.19,
+    0.39,
+    7.31
+   ],
+   "weighted": 0.74,
+   "fair": 0.74,
+   "start": [
+    0.64,
+    0.85
+   ],
+   "cap": true,
+   "cash": [
+    [
+     10.7,
+     17.2,
+     36.1
+    ],
+    [
+     9.4,
+     15.4,
+     31.8
+    ],
+    [
+     10.0,
+     10.0,
+     34.9
+    ],
+    [
+     10.1,
+     10.0,
+     54.2
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bk_peace",
+   "label": "A ceasefire also cancels a third of the 2027 book outside the US",
+   "cases": [
+    0.09,
+    1.25,
+    11.23
+   ],
+   "weighted": 1.5,
+   "fair": 1.5,
+   "start": [
+    1.32,
+    1.76
+   ],
+   "cap": false,
+   "cash": [
+    [
+     6.2,
+     21.1,
+     31.8
+    ],
+    [
+     8.7,
+     20.8,
+     31.1
+    ],
+    [
+     9.2,
+     15.8,
+     43.4
+    ],
+    [
+     9.9,
+     13.9,
+     78.5
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "eu_half",
+   "label": "European armies buy half as many*",
+   "cases": [
+    0.14,
+    0.51,
+    8.78
+   ],
+   "weighted": 0.9,
+   "fair": 0.9,
+   "start": [
+    0.73,
+    0.98
+   ],
+   "cap": true,
+   "cash": [
+    [
+     10.2,
+     18.3,
+     37.3
+    ],
+    [
+     9.1,
+     16.0,
+     37.4
+    ],
+    [
+     9.1,
+     10.0,
+     44.1
+    ],
+    [
+     8.4,
+     10.0,
+     67.2
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "eu_15",
+   "label": "European armies buy 50% more*",
+   "cases": [
+    0.34,
+    2.47,
+    13.99
+   ],
+   "weighted": 2.52,
+   "fair": 2.52,
+   "start": [
+    2.22,
+    2.96
+   ],
+   "cap": false,
+   "cash": [
+    [
+     12.2,
+     34.6,
+     38.2
+    ],
+    [
+     9.9,
+     37.6,
+     43.6
+    ],
+    [
+     11.7,
+     36.5,
+     62.8
+    ],
+    [
+     14.0,
+     40.6,
+     110.2
+    ]
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "r70",
+   "label": "RQ-70 never sells*",
+   "cases": [
+    0.21,
+    0.71,
+    8.43
+   ],
+   "weighted": 1.02,
+   "fair": 1.02,
+   "start": [
+    0.85,
+    1.13
+   ],
+   "cap": true,
+   "cash": [
+    [
+     10.9,
+     20.3,
+     37.7
+    ],
+    [
+     9.5,
+     17.3,
+     39.3
+    ],
+    [
+     10.3,
+     11.7,
+     48.3
+    ],
+    [
+     10.7,
+     10.6,
+     73.1
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r70h",
+   "label": "RQ-70 sells half as many*",
+   "cases": [
+    0.22,
+    1.05,
+    9.91
+   ],
+   "weighted": 1.33,
+   "fair": 1.33,
+   "start": [
+    1.16,
+    1.54
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.0,
+     23.4,
+     37.8
+    ],
+    [
+     9.5,
+     23.1,
+     39.9
+    ],
+    [
+     10.4,
+     18.1,
+     50.9
+    ],
+    [
+     10.9,
+     16.7,
+     80.9
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p-10",
+   "label": "RQ-35 price 10% lower from 2027",
+   "cases": [
+    0.05,
+    0.31,
+    8.46
+   ],
+   "weighted": 0.72,
+   "fair": 0.72,
+   "start": [
+    0.58,
+    0.77
+   ],
+   "cap": true,
+   "cash": [
+    [
+     7.4,
+     13.8,
+     33.6
+    ],
+    [
+     8.5,
+     15.0,
+     28.9
+    ],
+    [
+     7.7,
+     10.0,
+     32.1
+    ],
+    [
+     6.3,
+     10.0,
+     51.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "p+",
+   "label": "RQ-35 price stays at 100 in every case",
+   "cases": [
+    0.6,
+    2.74,
+    11.94
+   ],
+   "weighted": 2.65,
+   "fair": 2.65,
+   "start": [
+    2.34,
+    3.11
+   ],
+   "cap": false,
+   "cash": [
+    [
+     16.4,
+     35.3,
+     38.2
+    ],
+    [
+     15.6,
+     39.2,
+     42.3
+    ],
+    [
+     19.8,
+     39.4,
+     58.0
+    ],
+    [
+     27.0,
+     45.5,
+     98.1
+    ]
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "c+10",
+   "label": "RQ-35 cost 10% higher from 2027",
+   "cases": [
+    0.14,
+    0.92,
+    10.39
+   ],
+   "weighted": 1.25,
+   "fair": 1.25,
+   "start": [
+    1.02,
+    1.37
+   ],
+   "cap": true,
+   "cash": [
+    [
+     8.7,
+     20.4,
+     34.8
+    ],
+    [
+     9.0,
+     17.3,
+     34.1
+    ],
+    [
+     9.2,
+     10.9,
+     43.6
+    ],
+    [
+     8.8,
+     10.0,
+     73.3
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "dan_on",
+   "label": "The 20% claim is renewed for good",
+   "cases": [
+    0.22,
+    0.79,
+    9.14
+   ],
+   "weighted": 1.12,
+   "fair": 1.12,
+   "start": [
+    0.83,
+    1.11
+   ],
+   "cap": true,
+   "cash": [
+    [
+     11.0,
+     20.7,
+     37.8
+    ],
+    [
+     9.5,
+     17.6,
+     40.5
+    ],
+    [
+     10.4,
+     13.0,
+     53.5
+    ],
+    [
+     10.3,
+     10.9,
+     74.9
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "dan_off",
+   "label": "No 20% claim from 2027",
+   "cases": [
+    0.28,
+    1.55,
+    12.0
+   ],
+   "weighted": 1.8,
+   "fair": 1.8,
+   "start": [
+    1.55,
+    2.07
+   ],
+   "cap": false,
+   "cash": [
+    [
+     12.6,
+     31.1,
+     47.7
+    ],
+    [
+     9.6,
+     35.4,
+     62.3
+    ],
+    [
+     11.0,
+     33.0,
+     86.0
+    ],
+    [
+     11.7,
+     31.5,
+     121.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "leak0",
+   "label": "No extra Danish tax from 2027",
+   "cases": [
+    0.29,
+    1.87,
+    11.96
+   ],
+   "weighted": 2.0,
+   "fair": 2.0,
+   "start": [
+    1.74,
+    2.32
+   ],
+   "cap": false,
+   "cash": [
+    [
+     12.6,
+     34.5,
+     45.0
+    ],
+    [
+     9.6,
+     38.9,
+     53.0
+    ],
+    [
+     10.9,
+     36.2,
+     69.0
+    ],
+    [
+     12.4,
+     38.0,
+     107.0
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ho+",
+   "label": "Head office stays at 19.6 a year in the base case",
+   "cases": [
+    0.23,
+    0.62,
+    11.39
+   ],
+   "weighted": 1.15,
+   "fair": 1.15,
+   "start": [
+    0.92,
+    1.23
+   ],
+   "cap": true,
+   "cash": [
+    [
+     11.1,
+     15.6,
+     37.8
+    ],
+    [
+     9.5,
+     16.1,
+     40.5
+    ],
+    [
+     10.4,
+     11.5,
+     53.5
+    ],
+    [
+     11.1,
+     10.0,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ho-",
+   "label": "Head office cut to 10 a year from 2028 in the base case",
+   "cases": [
+    0.23,
+    1.8,
+    11.39
+   ],
+   "weighted": 1.9,
+   "fair": 1.9,
+   "start": [
+    1.66,
+    2.22
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     30.4,
+     37.8
+    ],
+    [
+     9.5,
+     35.5,
+     40.5
+    ],
+    [
+     10.4,
+     31.2,
+     53.5
+    ],
+    [
+     11.1,
+     31.8,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "el",
+   "label": "Electric aircraft runs on at 7.6 a year to the end of 2029, base case",
+   "cases": [
+    0.23,
+    1.02,
+    11.39
+   ],
+   "weighted": 1.4,
+   "fair": 1.4,
+   "start": [
+    1.23,
+    1.64
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     20.8,
+     37.8
+    ],
+    [
+     9.5,
+     17.0,
+     40.5
+    ],
+    [
+     10.4,
+     10.0,
+     53.5
+    ],
+    [
+     11.1,
+     10.0,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "el0",
+   "label": "Electric aircraft stops at once, every case",
+   "cases": [
+    0.32,
+    1.49,
+    11.6
+   ],
+   "weighted": 1.75,
+   "fair": 1.75,
+   "start": [
+    1.51,
+    2.02
+   ],
+   "cap": false,
+   "cash": [
+    [
+     15.4,
+     31.9,
+     45.5
+    ],
+    [
+     11.8,
+     33.9,
+     50.4
+    ],
+    [
+     12.7,
+     29.6,
+     63.6
+    ],
+    [
+     13.4,
+     27.9,
+     99.0
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "atm0",
+   "label": "No planned share sales in any case, only rescue sales",
+   "cases": [
+    0.23,
+    1.4,
+    11.81
+   ],
+   "weighted": 1.68,
+   "fair": 1.68,
+   "start": [
+    1.48,
+    1.97
+   ],
+   "cap": false,
+   "cash": [
+    [
+     9.1,
+     13.1,
+     18.4
+    ],
+    [
+     9.5,
+     16.0,
+     28.4
+    ],
+    [
+     10.4,
+     11.3,
+     41.2
+    ],
+    [
+     11.1,
+     10.0,
+     76.3
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_lo",
+   "label": "Buyers in 2031 pay a quarter less",
+   "cases": [
+    0.23,
+    1.22,
+    10.31
+   ],
+   "weighted": 1.47,
+   "fair": 1.47,
+   "start": [
+    1.12,
+    1.49
+   ],
+   "cap": true,
+   "cash": [
+    [
+     11.1,
+     24.7,
+     37.8
+    ],
+    [
+     9.5,
+     25.4,
+     40.5
+    ],
+    [
+     10.4,
+     20.9,
+     53.5
+    ],
+    [
+     11.1,
+     19.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_hi",
+   "label": "Buyers in 2031 pay half more",
+   "cases": [
+    0.23,
+    1.72,
+    13.56
+   ],
+   "weighted": 1.98,
+   "fair": 1.98,
+   "start": [
+    1.78,
+    2.4
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     30.3,
+     37.8
+    ],
+    [
+     9.5,
+     32.1,
+     40.5
+    ],
+    [
+     10.4,
+     27.8,
+     53.5
+    ],
+    [
+     11.1,
+     26.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_old",
+   "label": "The old 9x and 11x",
+   "cases": [
+    0.23,
+    1.44,
+    13.12
+   ],
+   "weighted": 1.78,
+   "fair": 1.78,
+   "start": [
+    1.58,
+    2.11
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     27.1,
+     37.8
+    ],
+    [
+     9.5,
+     29.0,
+     40.5
+    ],
+    [
+     10.4,
+     24.6,
+     53.5
+    ],
+    [
+     11.1,
+     22.8,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    0.26,
+    1.82,
+    13.64
+   ],
+   "weighted": 2.06,
+   "fair": 2.06,
+   "start": [
+    1.54,
+    2.06
+   ],
+   "cap": true,
+   "cash": [
+    [
+     11.3,
+     29.8,
+     37.8
+    ],
+    [
+     9.5,
+     31.7,
+     40.5
+    ],
+    [
+     10.4,
+     27.3,
+     53.5
+    ],
+    [
+     11.1,
+     25.7,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r15",
+   "label": "Discount rate 15%",
+   "cases": [
+    0.21,
+    1.09,
+    9.79
+   ],
+   "weighted": 1.35,
+   "fair": 1.35,
+   "start": [
+    1.19,
+    1.58
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.0,
+     24.2,
+     37.8
+    ],
+    [
+     9.5,
+     25.4,
+     40.5
+    ],
+    [
+     10.4,
+     20.9,
+     53.5
+    ],
+    [
+     11.1,
+     19.1,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale0",
+   "label": "No odds of a sale of the company in any case",
+   "cases": [
+    0.08,
+    1.3,
+    11.52
+   ],
+   "weighted": 1.54,
+   "fair": 1.54,
+   "start": [
+    1.38,
+    1.84
+   ],
+   "cap": false,
+   "cash": [
+    [
+     9.9,
+     25.8,
+     37.8
+    ],
+    [
+     9.5,
+     27.7,
+     40.5
+    ],
+    [
+     10.4,
+     23.2,
+     53.5
+    ],
+    [
+     11.1,
+     21.5,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale35",
+   "label": "Odds of a sale 35% in the base case",
+   "cases": [
+    0.23,
+    1.51,
+    11.39
+   ],
+   "weighted": 1.72,
+   "fair": 1.72,
+   "start": [
+    1.47,
+    1.95
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     27.5,
+     37.8
+    ],
+    [
+     9.5,
+     29.3,
+     40.5
+    ],
+    [
+     10.4,
+     24.9,
+     53.5
+    ],
+    [
+     11.1,
+     23.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "idea",
+   "label": "Big idea at 2%, taken out of the bull",
+   "cases": [
+    0.23,
+    1.39,
+    11.39
+   ],
+   "weighted": 1.44,
+   "fair": 1.89,
+   "start": [
+    1.58,
+    2.11
+   ],
+   "cap": false,
+   "cash": [
+    [
+     11.1,
+     26.5,
+     37.8
+    ],
+    [
+     9.5,
+     28.3,
+     40.5
+    ],
+    [
+     10.4,
+     23.9,
+     53.5
+    ],
+    [
+     11.1,
+     22.2,
+     88.7
+    ]
+   ],
+   "signal": "Avoid"
+  }
+ ],
+ "bull_watch": 0.135,
+ "bull_start": 0.195,
+ "events": {
+  "guide": {
+   "chance": 0.201,
+   "win": [
+    3.7,
+    4.94
+   ],
+   "lose": [
+    0.86,
+    1.14
+   ],
+   "win_w": 4.21,
+   "lose_w": 0.99,
+   "win_odds": [
+    0.015,
+    0.701,
+    0.284
+   ],
+   "lose_odds": [
+    0.372,
+    0.625,
+    0.004
+   ],
+   "win_signal": "Start buying or better",
+   "lose_signal": "Avoid"
+  },
+  "order": {
+   "chance": 0.122,
+   "win": [
+    3.75,
+    5.0
+   ],
+   "lose": [
+    1.11,
+    1.47
+   ],
+   "win_w": 4.26,
+   "lose_w": 1.28,
+   "win_odds": [
+    0.074,
+    0.631,
+    0.296
+   ],
+   "lose_odds": [
+    0.331,
+    0.641,
+    0.027
+   ],
+   "win_signal": "Start buying or better",
+   "lose_signal": "Avoid"
+  }
+ },
+ "mult_watch": 1.9,
+ "mult_start": 2.6
+}

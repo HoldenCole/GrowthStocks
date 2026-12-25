@@ -1,0 +1,5 @@
+**Trend: down.** The price is 19% below its 50-day average and 49% below its 200-day average, and both are falling. The stock is 75% below its January high of 13.80. It fell from 5.58 to 4.79 on the day after the November filing to sell shares and closed at 3.01 on 16 December.
+
+**What matters for entry.** There is no support on the chart below the November low of 2.92. The first resistance is near 4.75. The company may start selling shares any day, into a stock that trades about $1.3M a day. That selling can hold the price down for months. My start-buying range of 1.43 to 1.90 lies below every price the stock has traded at, so a close below 2.92 would not by itself be a reason to buy.
+
+**Risk sizing.** I would hold no position now. Daily swings average 7%, and the worst fall since listing was 90%. If the March guide is strong the stock may jump at the open. Use a limit order inside the new range, not a market order. Volume is enough for a private holder: a fifth of trading over a month is about US$5M.
