@@ -125,3 +125,4 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 - **BWX Technologies (BWXT):** It fits none of the frontier themes. No big idea: it is a mature company. Too slow: 13% a year even in my bull case, under the 15% floor.
 - **Zealand Pharma (ZEAL):** Too slow: 12% a year even in my bull case, under the 15% floor.
 - **NioCorp Developments (NB):** One mine with a dated loan decision, not a frontier company. A full mine grows about 3% a year.
+- **Basler (BSL):** A good camera maker at the top of its cycle, not a frontier company. It shows no robot sales, and my bull case grows about 10% a year. The model has not had an independent review. Too slow: 10% a year even in my bull case, under the 15% floor.
