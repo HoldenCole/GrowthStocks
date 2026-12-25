@@ -1,0 +1,511 @@
+period,check,calculated,printed,difference,result
+FY2020,Current assets add up,13950187663,13950187663,0,OK
+FY2020,Non-current assets add up,5180086085,5180086085,0,OK
+FY2020,Current liabilities add up,3732392349,3732392349,0,OK
+FY2020,Non-current liabilities add up,1701594067,1701594067,0,OK
+FY2020,Total assets = current + non-current,19130273748,19130273748,0,OK
+FY2020,Total liabilities = current + non-current,5433986416,5433986416,0,OK
+FY2020,Assets = liabilities + equity,19130273748,19130273748,0,OK
+FY2020,Equity parts add up,13696287332,13696287332,0,OK
+FY2020,Revenue - cost of sales = gross profit,5688637582,5688637582,0,OK
+FY2020,Gross profit - SG&A = operating profit,2331588161,2331588161,0,OK
+FY2020,Operating profit + other + finance = profit before tax,2310939797,2310939797,0,OK
+FY2020,Profit before tax - tax = net profit,2680286869,1941592725,738694144,FAIL as printed: the tax line is shown with the opposite sign in this report; it ties once the sign is turned
+FY2020,Net profit + OCI = total comprehensive income,1927087759,1927087759,0,OK
+FY2020,Opening cash + three flows + exchange effect = closing cash,4370253198,4370253198,0,OK
+FY2020,Closing cash in cash flow = balance sheet,4370253198,4370253198,0,OK
+Q1 2021,Revenue - cost of sales = gross profit,604677987,604677987,0,OK
+Q1 2021,Gross profit - SG&A = operating profit,-324552434,-324552434,0,OK
+Q1 2021,Operating profit + other + finance = profit before tax,-251459859,-251459859,0,OK
+Q1 2021,Profit before tax - tax = net profit,-250689552,-252230166,1540614,FAIL as printed: the tax line is shown with the opposite sign in this report; it ties once the sign is turned
+Q1 2021,Net profit + OCI = total comprehensive income,-241505669,-241505669,0,OK
+Q1 2021,Opening cash + three flows + exchange effect = closing cash,4888908256,4888908256,0,OK
+Q2 2021,Revenue - cost of sales = gross profit,1775335494,1775335494,0,OK
+Q2 2021,Gross profit - SG&A = operating profit,877944707,877944707,0,OK
+Q2 2021,Operating profit + other + finance = profit before tax,908418164,908418164,0,OK
+Q2 2021,Profit before tax - tax = net profit,849892726,849892726,0,OK
+Q2 2021,Net profit + OCI = total comprehensive income,854019609,854019609,0,OK
+H1 2021,Revenue - cost of sales = gross profit,2380013481,2380013481,0,OK
+H1 2021,Gross profit - SG&A = operating profit,553392273,553392273,0,OK
+H1 2021,Operating profit + other + finance = profit before tax,656958305,656958305,0,OK
+H1 2021,Profit before tax - tax = net profit,626537070,626537070,0,OK
+H1 2021,Net profit + OCI = total comprehensive income,641388450,641388450,0,OK
+H1 2021,Opening cash + three flows + exchange effect = closing cash,1007714337,1007714337,0,OK
+Q3 2021,Revenue - cost of sales = gross profit,1562408916,1562408916,0,OK
+Q3 2021,Gross profit - SG&A = operating profit,552329201,552329201,0,OK
+Q3 2021,Operating profit + other + finance = profit before tax,650570586,650570586,0,OK
+Q3 2021,Profit before tax - tax = net profit,560061636,560061636,0,OK
+Q3 2021,Net profit + OCI = total comprehensive income,574843385,574843385,0,OK
+9M 2021,Revenue - cost of sales = gross profit,3942422397,3942422397,0,OK
+9M 2021,Gross profit - SG&A = operating profit,1105721474,1105721474,0,OK
+9M 2021,Operating profit + other + finance = profit before tax,1307528891,1307528891,0,OK
+9M 2021,Profit before tax - tax = net profit,1186598706,1186598706,0,OK
+9M 2021,Net profit + OCI = total comprehensive income,1216231835,1216231835,0,OK
+9M 2021,Opening cash + three flows + exchange effect = closing cash,1732442004,1732442004,0,OK
+FY2021,Current assets add up,17794186280,17794186280,0,OK
+FY2021,Non-current assets add up,6590954212,6590954212,0,OK
+FY2021,Current liabilities add up,5612303018,5612303018,0,OK
+FY2021,Non-current liabilities add up,2307315691,2307315691,0,OK
+FY2021,Total assets = current + non-current,24385140492,24385140492,0,OK
+FY2021,Total liabilities = current + non-current,7919618709,7919618709,0,OK
+FY2021,Assets = liabilities + equity,24385140492,24385140492,0,OK
+FY2021,Equity parts add up,16465521783,16465521783,0,OK
+FY2021,Revenue - cost of sales = gross profit,6188818916,6188818916,0,OK
+FY2021,Gross profit - SG&A = operating profit,2559277569,2559277569,0,OK
+FY2021,Operating profit + other + finance = profit before tax,2781184070,2781184070,0,OK
+FY2021,Profit before tax - tax = net profit,2677512366,2677512366,0,OK
+FY2021,Net profit + OCI = total comprehensive income,2718532430,2718532430,0,OK
+FY2021,Opening cash + three flows + exchange effect = closing cash,3917176142,3917176142,0,OK
+FY2021,Closing cash in cash flow = balance sheet,3917176142,3917176142,0,OK
+FY2021,Net profit in cash flow = income statement,2677512366,2677512366,0,OK
+Q1 2022,Current assets add up,26774815559,26774815559,0,OK
+Q1 2022,Non-current assets add up,7303335039,7210339756,92995283,"FAIL: right-of-use assets are printed as a line but already sit inside property, plant and equipment"
+Q1 2022,Current liabilities add up,5849237546,5849237546,0,OK
+Q1 2022,Non-current liabilities add up,3368550012,3368550012,0,OK
+Q1 2022,Total assets = current + non-current,33985155315,33985155315,0,OK
+Q1 2022,Total liabilities = current + non-current,9217787558,9217787558,0,OK
+Q1 2022,Assets = liabilities + equity,33985155315,33985155315,0,OK
+Q1 2022,Equity parts add up,24767367757,24767367757,0,OK
+Q1 2022,Revenue - cost of sales = gross profit,1128227561,1128227561,0,OK
+Q1 2022,Gross profit - SG&A = operating profit,906374,906374,0,OK
+Q1 2022,Operating profit + other + finance = profit before tax,-3540954702,-3540954702,0,OK
+Q1 2022,Profit before tax - tax = net profit,-3542818539,-3539090865,-3727674,FAIL as printed: the tax line is shown with the opposite sign in this report; it ties once the sign is turned
+Q1 2022,Net profit + OCI = total comprehensive income,-3530754026,-3530754026,0,OK
+Q1 2022,Opening cash + three flows + exchange effect = closing cash,13471604472,13471604472,0,OK
+Q1 2022,Closing cash in cash flow = balance sheet,13471604472,13471604472,0,OK
+Q2 2022,Revenue - cost of sales = gross profit,1808306188,1808306188,0,OK
+Q2 2022,Gross profit - SG&A = operating profit,828443866,828443866,0,OK
+Q2 2022,Operating profit + other + finance = profit before tax,-667811418,-667811418,0,OK
+Q2 2022,Profit before tax - tax = net profit,-250979793,-250979793,0,OK
+Q2 2022,Net profit + OCI = total comprehensive income,-245653786,-245653786,0,OK
+H1 2022,Current assets add up,28121904613,28121904613,0,OK
+H1 2022,Non-current assets add up,9575573814,9575573814,0,OK
+H1 2022,Current liabilities add up,7886481694,7886481694,0,OK
+H1 2022,Non-current liabilities add up,3764206473,3764206473,0,OK
+H1 2022,Total assets = current + non-current,37697478427,37697478427,0,OK
+H1 2022,Total liabilities = current + non-current,11650688167,11650688167,0,OK
+H1 2022,Assets = liabilities + equity,37697478427,37697478427,0,OK
+H1 2022,Equity parts add up,26046790260,26046790260,0,OK
+H1 2022,Revenue - cost of sales = gross profit,2936533749,2936533749,0,OK
+H1 2022,Gross profit - SG&A = operating profit,829350240,829350240,0,OK
+H1 2022,Operating profit + other + finance = profit before tax,-4208766120,-4208766120,0,OK
+H1 2022,Profit before tax - tax = net profit,-3790070658,-3790070658,0,OK
+H1 2022,Net profit + OCI = total comprehensive income,-3776407812,-3776407812,0,OK
+H1 2022,Opening cash + three flows + exchange effect = closing cash,13306722357,13306722357,0,OK
+H1 2022,Closing cash in cash flow = balance sheet,13306722357,13306722357,0,OK
+Q3 2022,Revenue - cost of sales = gross profit,1627478128,1627478128,0,OK
+Q3 2022,Gross profit - SG&A = operating profit,737320039,737320039,0,OK
+Q3 2022,Operating profit + other + finance = profit before tax,1093596220,1093596220,0,OK
+Q3 2022,Profit before tax - tax = net profit,1088463698,1088463698,0,OK
+Q3 2022,Net profit + OCI = total comprehensive income,1101692951,1101692951,0,OK
+9M 2022,Current assets add up,29342596192,29342596192,0,OK
+9M 2022,Non-current assets add up,10107417728,10107417728,0,OK
+9M 2022,Current liabilities add up,8347227116,8347227116,0,OK
+9M 2022,Non-current liabilities add up,3348746834,3348746834,0,OK
+9M 2022,Total assets = current + non-current,39450013920,39450013920,0,OK
+9M 2022,Total liabilities = current + non-current,11695973950,11695973950,0,OK
+9M 2022,Assets = liabilities + equity,39450013920,39450013920,0,OK
+9M 2022,Equity parts add up,27754039970,27754039970,0,OK
+9M 2022,Revenue - cost of sales = gross profit,4564011877,4564011877,0,OK
+9M 2022,Gross profit - SG&A = operating profit,1566670279,1566670279,0,OK
+9M 2022,Operating profit + other + finance = profit before tax,-3115169900,-3115169900,0,OK
+9M 2022,Profit before tax - tax = net profit,-2701606960,-2701606960,0,OK
+9M 2022,Net profit + OCI = total comprehensive income,-2674714861,-2674714861,0,OK
+9M 2022,Opening cash + three flows + exchange effect = closing cash,14409648218,14409648218,0,OK
+9M 2022,Closing cash in cash flow = balance sheet,14409648218,14409648218,0,OK
+FY2022,Current assets add up,27697610639,27697610639,0,OK
+FY2022,Non-current assets add up,12004766771,12004766771,0,OK
+FY2022,Current liabilities add up,6070321780,6070321780,0,OK
+FY2022,Non-current liabilities add up,4508765347,4508765347,0,OK
+FY2022,Total assets = current + non-current,39702377410,39702377410,0,OK
+FY2022,Total liabilities = current + non-current,10579087127,10579087127,0,OK
+FY2022,Assets = liabilities + equity,39702377410,39702377410,0,OK
+FY2022,Equity parts add up,29123290283,29123290283,0,OK
+FY2022,Revenue - cost of sales = gross profit,7358371178,7358371178,0,OK
+FY2022,Gross profit - SG&A = operating profit,3418167444,3418167444,0,OK
+FY2022,Operating profit + other + finance = profit before tax,-1639387999,-1639387999,0,OK
+FY2022,Profit before tax - tax = net profit,-1547505995,-1731270003,183764008,FAIL as printed: the tax line is shown with the opposite sign in this report; it ties once the sign is turned
+FY2022,Net profit + OCI = total comprehensive income,-1749680015,-1749680015,0,OK
+FY2022,Opening cash + three flows + exchange effect = closing cash,11866514740,11866514740,0,OK
+FY2022,Closing cash in cash flow = balance sheet,11866514740,11866514740,0,OK
+FY2022,Net profit in cash flow = income statement,-1731270003,-1731270003,0,OK
+Q1 2023,Current assets add up,26244516554,26244516554,0,OK
+Q1 2023,Non-current assets add up,13308543896,13308543896,0,OK
+Q1 2023,Current liabilities add up,5677964076,5677964076,0,OK
+Q1 2023,Non-current liabilities add up,4308149774,4308149774,0,OK
+Q1 2023,Total assets = current + non-current,39553060450,39553060450,0,OK
+Q1 2023,Total liabilities = current + non-current,9986113850,9986113850,0,OK
+Q1 2023,Assets = liabilities + equity,39553060450,39553060450,0,OK
+Q1 2023,Equity parts add up,29566946600,29566946600,0,OK
+Q1 2023,Revenue - cost of sales = gross profit,1457296146,1457296146,0,OK
+Q1 2023,Gross profit - SG&A = operating profit,212034735,212034735,0,OK
+Q1 2023,Operating profit + other + finance = profit before tax,450983439,450983439,0,OK
+Q1 2023,Profit before tax - tax = net profit,421521829,421521829,0,OK
+Q1 2023,Net profit + OCI = total comprehensive income,443656317,443656317,0,OK
+Q1 2023,Opening cash + three flows + exchange effect = closing cash,6876706782,6876706782,0,OK
+Q1 2023,Closing cash in cash flow = balance sheet,6876706782,6876706782,0,OK
+Q1 2023,Net profit in cash flow = income statement,421521829,421521829,0,OK
+Q2 2023,Revenue - cost of sales = gross profit,1217596586,1217596586,0,OK
+Q2 2023,Gross profit - SG&A = operating profit,34308257,34308257,0,OK
+Q2 2023,Operating profit + other + finance = profit before tax,353303974,353303974,0,OK
+Q2 2023,Profit before tax - tax = net profit,333506810,333506810,0,OK
+Q2 2023,Net profit + OCI = total comprehensive income,312528965,312528965,0,OK
+H1 2023,Current assets add up,27287490563,27287490563,0,OK
+H1 2023,Non-current assets add up,14123206308,14123206308,0,OK
+H1 2023,Current liabilities add up,7249533862,7249533862,0,OK
+H1 2023,Non-current liabilities add up,4281687444,4281687444,0,OK
+H1 2023,Total assets = current + non-current,41410696871,41410696871,0,OK
+H1 2023,Total liabilities = current + non-current,11531221306,11531221306,0,OK
+H1 2023,Assets = liabilities + equity,41410696871,41410696871,0,OK
+H1 2023,Equity parts add up,29879475565,29879475565,0,OK
+H1 2023,Revenue - cost of sales = gross profit,2674892732,2674892732,0,OK
+H1 2023,Gross profit - SG&A = operating profit,246342992,246342992,0,OK
+H1 2023,Operating profit + other + finance = profit before tax,804287413,804287413,0,OK
+H1 2023,Profit before tax - tax = net profit,755028639,755028639,0,OK
+H1 2023,Net profit + OCI = total comprehensive income,756185282,756185282,0,OK
+H1 2023,Opening cash + three flows + exchange effect = closing cash,8524933085,8524933085,0,OK
+H1 2023,Closing cash in cash flow = balance sheet,8524933085,8524933085,0,OK
+H1 2023,Net profit in cash flow = income statement,755028639,755028639,0,OK
+Q3 2023,Revenue - cost of sales = gross profit,2777120275,2777120275,0,OK
+Q3 2023,Gross profit - SG&A = operating profit,1227214687,1227214687,0,OK
+Q3 2023,Operating profit + other + finance = profit before tax,1396792151,1396792151,0,OK
+Q3 2023,Profit before tax - tax = net profit,1301821506,1301821506,0,OK
+Q3 2023,Net profit + OCI = total comprehensive income,1309452535,1309452535,0,OK
+9M 2023,Current assets add up,24674593601,24674593601,0,OK
+9M 2023,Non-current assets add up,15759563235,15759563235,0,OK
+9M 2023,Current liabilities add up,4634010291,4634010291,0,OK
+9M 2023,Non-current liabilities add up,4576876445,4576876445,0,OK
+9M 2023,Total assets = current + non-current,40434156836,40434156836,0,OK
+9M 2023,Total liabilities = current + non-current,9210886736,9210886736,0,OK
+9M 2023,Assets = liabilities + equity,40434156836,40434156836,0,OK
+9M 2023,Equity parts add up,31223270100,31223270100,0,OK
+9M 2023,Revenue - cost of sales = gross profit,5452013007,5452013007,0,OK
+9M 2023,Gross profit - SG&A = operating profit,1473557679,1473557679,0,OK
+9M 2023,Operating profit + other + finance = profit before tax,2201079564,2201079564,0,OK
+9M 2023,Profit before tax - tax = net profit,2056850145,2056850145,0,OK
+9M 2023,Net profit + OCI = total comprehensive income,2065637817,2065637817,0,OK
+9M 2023,Opening cash + three flows + exchange effect = closing cash,8129314508,8129314508,0,OK
+9M 2023,Closing cash in cash flow = balance sheet,8129314508,8129314508,0,OK
+9M 2023,Net profit in cash flow = income statement,2056850145,2056850145,0,OK
+FY2023,Current assets add up,25148149073,25148149073,0,OK
+FY2023,Non-current assets add up,15555860101,15555860101,0,OK
+FY2023,Current liabilities add up,4256726782,4256726782,0,OK
+FY2023,Non-current liabilities add up,4437328191,4437328191,0,OK
+FY2023,Total assets = current + non-current,40704009174,40704009174,0,OK
+FY2023,Total liabilities = current + non-current,8694054973,8694054973,0,OK
+FY2023,Assets = liabilities + equity,40704009174,40704009174,0,OK
+FY2023,Equity parts add up,32009954201,32009954201,0,OK
+FY2023,Revenue - cost of sales = gross profit,7782338525,7782338525,0,OK
+FY2023,Gross profit - SG&A = operating profit,2616602601,2616602601,0,OK
+FY2023,Operating profit + other + finance = profit before tax,3005345661,3005345661,0,OK
+FY2023,Profit before tax - tax = net profit,2851494746,2851494746,0,OK
+FY2023,Net profit + OCI = total comprehensive income,2852321918,2852321918,0,OK
+FY2023,Opening cash + three flows + exchange effect = closing cash,6528646396,6528646396,0,OK
+FY2023,Closing cash in cash flow = balance sheet,6528646396,6528646396,0,OK
+FY2023,Net profit in cash flow = income statement,2851494746,2851494746,0,OK
+Q1 2024,Current assets add up,27786891938,27786891938,0,OK
+Q1 2024,Non-current assets add up,15396855290,15396855290,0,OK
+Q1 2024,Current liabilities add up,6350440846,6350440846,0,OK
+Q1 2024,Non-current liabilities add up,4245916445,4245916445,0,OK
+Q1 2024,Total assets = current + non-current,43183747228,43183747228,0,OK
+Q1 2024,Total liabilities = current + non-current,10596357291,10596357291,0,OK
+Q1 2024,Assets = liabilities + equity,43183747228,43183747228,0,OK
+Q1 2024,Equity parts add up,32587389937,32587389937,0,OK
+Q1 2024,Revenue - cost of sales = gross profit,2648518477,2648518477,0,OK
+Q1 2024,Gross profit - SG&A = operating profit,986986687,986986687,0,OK
+Q1 2024,Operating profit + other + finance = profit before tax,1281821973,1281821973,0,OK
+Q1 2024,Profit before tax - tax = net profit,1217513005,1217513005,0,OK
+Q1 2024,Net profit + OCI = total comprehensive income,1228520236,1228520236,0,OK
+Q1 2024,Opening cash + three flows + exchange effect = closing cash,5775630404,5775630404,0,OK
+Q1 2024,Closing cash in cash flow = balance sheet,5775630404,5775630404,0,OK
+Q1 2024,Net profit in cash flow = income statement,1217513005,1217513005,0,OK
+Q2 2024,Revenue - cost of sales = gross profit,4258626985,4258626985,0,OK
+Q2 2024,Gross profit - SG&A = operating profit,2765209050,2765209050,0,OK
+Q2 2024,Operating profit + other + finance = profit before tax,3041266295,3041266295,0,OK
+Q2 2024,Profit before tax - tax = net profit,2719517982,2719517982,0,OK
+Q2 2024,Net profit + OCI = total comprehensive income,2732691477,2732691477,0,OK
+H1 2024,Current assets add up,32539896391,32539896391,0,OK
+H1 2024,Non-current assets add up,15872021597,15872021597,0,OK
+H1 2024,Current liabilities add up,8997735501,8997735501,0,OK
+H1 2024,Non-current liabilities add up,4094101073,4094101073,0,OK
+H1 2024,Total assets = current + non-current,48411917988,48411917988,0,OK
+H1 2024,Total liabilities = current + non-current,13091836574,13091836574,0,OK
+H1 2024,Assets = liabilities + equity,48411917988,48411917988,0,OK
+H1 2024,Equity parts add up,35320081414,35320081414,0,OK
+H1 2024,Revenue - cost of sales = gross profit,6907145462,6907145462,0,OK
+H1 2024,Gross profit - SG&A = operating profit,3752195737,3752195737,0,OK
+H1 2024,Operating profit + other + finance = profit before tax,4323088268,4323088268,0,OK
+H1 2024,Profit before tax - tax = net profit,3937030987,3937030987,0,OK
+H1 2024,Net profit + OCI = total comprehensive income,3961211713,3961211713,0,OK
+H1 2024,Opening cash + three flows + exchange effect = closing cash,7149078936,7149078936,0,OK
+H1 2024,Closing cash in cash flow = balance sheet,7149078936,7149078936,0,OK
+H1 2024,Net profit in cash flow = income statement,3937030987,3937030987,0,OK
+Q3 2024,Revenue - cost of sales = gross profit,2525101035,2525101035,0,OK
+Q3 2024,Gross profit - SG&A = operating profit,921025215,921025215,0,OK
+Q3 2024,Operating profit + other + finance = profit before tax,635371634,635371634,0,OK
+Q3 2024,Profit before tax - tax = net profit,601234234,601234234,0,OK
+Q3 2024,Net profit + OCI = total comprehensive income,595497058,595497058,0,OK
+9M 2024,Current assets add up,32807383005,32807383005,0,OK
+9M 2024,Non-current assets add up,15705537087,15705537087,0,OK
+9M 2024,Current liabilities add up,8742778950,8742778950,0,OK
+9M 2024,Non-current liabilities add up,3811365670,3811365670,0,OK
+9M 2024,Total assets = current + non-current,48512920092,48512920092,0,OK
+9M 2024,Total liabilities = current + non-current,12554144620,12554144620,0,OK
+9M 2024,Assets = liabilities + equity,48512920092,48512920092,0,OK
+9M 2024,Equity parts add up,35958775472,35958775472,0,OK
+9M 2024,Revenue - cost of sales = gross profit,9432246497,9432246497,0,OK
+9M 2024,Gross profit - SG&A = operating profit,4673220952,4673220952,0,OK
+9M 2024,Operating profit + other + finance = profit before tax,4958459902,4958459902,0,OK
+9M 2024,Profit before tax - tax = net profit,4538265221,4538265221,0,OK
+9M 2024,Net profit + OCI = total comprehensive income,4556708771,4556708771,0,OK
+9M 2024,Opening cash + three flows + exchange effect = closing cash,9160885968,9160885968,0,OK
+9M 2024,Closing cash in cash flow = balance sheet,9160885968,9160885968,0,OK
+9M 2024,Net profit in cash flow = income statement,4538265221,4538265221,0,OK
+FY2024,Current assets add up,33604450026,33604450026,0,OK
+FY2024,Non-current assets add up,16257038936,16257038936,0,OK
+FY2024,Current liabilities add up,7622353824,7622353824,0,OK
+FY2024,Non-current liabilities add up,3628776281,3628776281,0,OK
+FY2024,Total assets = current + non-current,49861488962,49861488962,0,OK
+FY2024,Total liabilities = current + non-current,11251130105,11251130105,0,OK
+FY2024,Assets = liabilities + equity,49861488962,49861488962,0,OK
+FY2024,Equity parts add up,38610358857,38610358857,0,OK
+FY2024,Revenue - cost of sales = gross profit,13637387004,13637387004,0,OK
+FY2024,Gross profit - SG&A = operating profit,7206689949,7206689949,0,OK
+FY2024,Operating profit + other + finance = profit before tax,8098922497,8098922497,0,OK
+FY2024,Profit before tax - tax = net profit,7152320255,7152320255,0,OK
+FY2024,Net profit + OCI = total comprehensive income,7208292156,7208292156,0,OK
+FY2024,Opening cash + three flows + exchange effect = closing cash,10476607391,10476607391,0,OK
+FY2024,Closing cash in cash flow = balance sheet,10476607391,10476607391,0,OK
+FY2024,Net profit in cash flow = income statement,7152320255,7152320255,0,OK
+Q1 2025,Current assets add up,34600980528,34600980528,0,OK
+Q1 2025,Non-current assets add up,17029890975,17029890975,0,OK
+Q1 2025,Current liabilities add up,10477930547,10477930547,0,OK
+Q1 2025,Non-current liabilities add up,3338649552,3338649552,0,OK
+Q1 2025,Total assets = current + non-current,51630871503,51630871503,0,OK
+Q1 2025,Total liabilities = current + non-current,13816580099,13816580099,0,OK
+Q1 2025,Assets = liabilities + equity,51630871503,51630871503,0,OK
+Q1 2025,Equity parts add up,37814291404,37814291404,0,OK
+Q1 2025,Revenue - cost of sales = gross profit,3670480710,3670480710,0,OK
+Q1 2025,Gross profit - SG&A = operating profit,1242333129,1242333129,0,OK
+Q1 2025,Operating profit + other + finance = profit before tax,1386255418,1386255418,0,OK
+Q1 2025,Profit before tax - tax = net profit,1360866125,1360866125,0,OK
+Q1 2025,Net profit + OCI = total comprehensive income,1361767897,1361767897,0,OK
+Q1 2025,Opening cash + three flows + exchange effect = closing cash,8615288121,8615288121,0,OK
+Q1 2025,Closing cash in cash flow = balance sheet,8615288121,8615288121,0,OK
+Q1 2025,Net profit in cash flow = income statement,1360866125,1360866125,0,OK
+Q2 2025,Revenue - cost of sales = gross profit,4141645335,4141645335,0,OK
+Q2 2025,Gross profit - SG&A = operating profit,2075369607,2075369607,0,OK
+Q2 2025,Operating profit + other + finance = profit before tax,1572278322,1572278322,0,OK
+Q2 2025,Profit before tax - tax = net profit,1568084492,1568084492,0,OK
+Q2 2025,Net profit + OCI = total comprehensive income,1531391780,1531391780,0,OK
+H1 2025,Current assets add up,39248801668,39248801668,0,OK
+H1 2025,Non-current assets add up,17420616708,17420616708,0,OK
+H1 2025,Current liabilities add up,9175011856,9175011856,0,OK
+H1 2025,Non-current liabilities add up,8148723336,8148723336,0,OK
+H1 2025,Total assets = current + non-current,56669418376,56669418376,0,OK
+H1 2025,Total liabilities = current + non-current,17323735192,17323735192,0,OK
+H1 2025,Assets = liabilities + equity,56669418376,56669418376,0,OK
+H1 2025,Equity parts add up,39345683184,39345683184,0,OK
+H1 2025,Revenue - cost of sales = gross profit,7812126045,7812126045,0,OK
+H1 2025,Gross profit - SG&A = operating profit,3317702736,3317702736,0,OK
+H1 2025,Operating profit + other + finance = profit before tax,2958533740,2958533740,0,OK
+H1 2025,Profit before tax - tax = net profit,2928950617,2928950617,0,OK
+H1 2025,Net profit + OCI = total comprehensive income,2893159677,2893159677,0,OK
+H1 2025,Opening cash + three flows + exchange effect = closing cash,12217782664,12217782664,0,OK
+H1 2025,Closing cash in cash flow = balance sheet,12217782664,12217782664,0,OK
+H1 2025,Net profit in cash flow = income statement,2928950617,2928950617,0,OK
+Q3 2025,Revenue - cost of sales = gross profit,5802526004,5802526004,0,OK
+Q3 2025,Gross profit - SG&A = operating profit,3825440826,3825440826,0,OK
+Q3 2025,Operating profit + other + finance = profit before tax,4143737506,4143737506,0,OK
+Q3 2025,Profit before tax - tax = net profit,3543723024,3543723024,0,OK
+Q3 2025,Net profit + OCI = total comprehensive income,3565278183,3565278183,0,OK
+9M 2025,Current assets add up,40489151650,40489151650,0,OK
+9M 2025,Non-current assets add up,18091019545,18091019545,0,OK
+9M 2025,Current liabilities add up,7763780406,7763780406,0,OK
+9M 2025,Non-current liabilities add up,7885101422,7885101422,0,OK
+9M 2025,Total assets = current + non-current,58580171195,58580171195,0,OK
+9M 2025,Total liabilities = current + non-current,15648881828,15648881828,0,OK
+9M 2025,Assets = liabilities + equity,58580171195,58580171195,0,OK
+9M 2025,Equity parts add up,42931289367,42931289367,0,OK
+9M 2025,Revenue - cost of sales = gross profit,13614652049,13614652049,0,OK
+9M 2025,Gross profit - SG&A = operating profit,7143143562,7143143562,0,OK
+9M 2025,Operating profit + other + finance = profit before tax,7102271246,7102271246,0,OK
+9M 2025,Profit before tax - tax = net profit,6472673641,6472673641,0,OK
+9M 2025,Net profit + OCI = total comprehensive income,6458437860,6458437860,0,OK
+9M 2025,Opening cash + three flows + exchange effect = closing cash,15712364875,15712364875,0,OK
+9M 2025,Closing cash in cash flow = balance sheet,15712364875,15712364875,0,OK
+9M 2025,Net profit in cash flow = income statement,6472673641,6472673641,0,OK
+FY2025,Current assets add up,40376502100,40376502100,0,OK
+FY2025,Non-current assets add up,20340872639,20340872639,0,OK
+FY2025,Current liabilities add up,7205439852,7205439852,0,OK
+FY2025,Non-current liabilities add up,7720221782,7720221782,0,OK
+FY2025,Total assets = current + non-current,60717374739,60717374739,0,OK
+FY2025,Total liabilities = current + non-current,14925661634,14925661634,0,OK
+FY2025,Assets = liabilities + equity,60717374739,60717374739,0,OK
+FY2025,Equity parts add up,45791713105,45791713105,0,OK
+FY2025,Revenue - cost of sales = gross profit,18600030668,18600030668,0,OK
+FY2025,Gross profit - SG&A = operating profit,10117199890,10117199890,0,OK
+FY2025,Operating profit + other + finance = profit before tax,10280006911,10280006911,0,OK
+FY2025,Profit before tax - tax = net profit,9309096266,9309096266,0,OK
+FY2025,Net profit + OCI = total comprehensive income,9318861598,9318861598,0,OK
+FY2025,Opening cash + three flows + exchange effect = closing cash,13125313856,13125313856,0,OK
+FY2025,Closing cash in cash flow = balance sheet,13125313856,13125313856,0,OK
+FY2025,Net profit in cash flow = income statement,9309096266,9309096266,0,OK
+Q1 2026,Current assets add up,48881537924,48881537924,0,OK
+Q1 2026,Non-current assets add up,23454235706,23454235706,0,OK
+Q1 2026,Current liabilities add up,12078329347,12078329347,0,OK
+Q1 2026,Non-current liabilities add up,12451504283,12451504283,0,OK
+Q1 2026,Total assets = current + non-current,72335773630,72335773630,0,OK
+Q1 2026,Total liabilities = current + non-current,24529833630,24529833630,0,OK
+Q1 2026,Assets = liabilities + equity,72335773630,72335773630,0,OK
+Q1 2026,Equity parts add up,47805940000,47805940000,0,OK
+Q1 2026,Revenue - cost of sales = gross profit,6887470315,6887470315,0,OK
+Q1 2026,Gross profit - SG&A = operating profit,4755307539,4755307539,0,OK
+Q1 2026,Operating profit + other + finance = profit before tax,5291287501,5291287501,0,OK
+Q1 2026,Profit before tax - tax = net profit,4770023003,4770023003,0,OK
+Q1 2026,Net profit + OCI = total comprehensive income,4813609745,4813609745,0,OK
+Q1 2026,Opening cash + three flows + exchange effect = closing cash,15822534559,15822534559,0,OK
+Q1 2026,Closing cash in cash flow = balance sheet,15822534559,15822534559,0,OK
+Q1 2026,Net profit in cash flow = income statement,4770023003,4770023003,0,OK
+Q2 2026,Revenue - cost of sales = gross profit,6119281311,6119281311,0,OK
+Q2 2026,Gross profit - SG&A = operating profit,2698929119,2698929119,0,OK
+Q2 2026,Operating profit + other + finance = profit before tax,2878669008,2878669008,0,OK
+Q2 2026,Profit before tax - tax = net profit,2361164789,2361164789,0,OK
+Q2 2026,Net profit + OCI = total comprehensive income,2391947224,2391947224,0,OK
+H1 2026,Current assets add up,48705291992,48705291992,0,OK
+H1 2026,Non-current assets add up,23628348011,23628348011,0,OK
+H1 2026,Current liabilities add up,9855578864,9855578864,0,OK
+H1 2026,Non-current liabilities add up,12084781944,12084781944,0,OK
+H1 2026,Total assets = current + non-current,72333640003,72333640003,0,OK
+H1 2026,Total liabilities = current + non-current,21940360808,21940360808,0,OK
+H1 2026,Assets = liabilities + equity,72333640003,72333640003,0,OK
+H1 2026,Equity parts add up,50393279195,50393279195,0,OK
+H1 2026,Revenue - cost of sales = gross profit,13006751626,13006751626,0,OK
+H1 2026,Gross profit - SG&A = operating profit,7454236658,7454236658,0,OK
+H1 2026,Operating profit + other + finance = profit before tax,8169956509,8169956509,0,OK
+H1 2026,Profit before tax - tax = net profit,7131187792,7131187792,0,OK
+H1 2026,Net profit + OCI = total comprehensive income,7205556969,7205556969,0,OK
+H1 2026,Opening cash + three flows + exchange effect = closing cash,12224156760,12224156760,0,OK
+H1 2026,Closing cash in cash flow = balance sheet,12224156760,12224156760,0,OK
+H1 2026,Net profit in cash flow = income statement,7131187792,7131187792,0,OK
+Q3 2026,Revenue - cost of sales = gross profit,9374480973,9374480973,0,OK
+Q3 2026,Gross profit - SG&A = operating profit,6443422568,6443422568,0,OK
+Q3 2026,Operating profit + other + finance = profit before tax,5120375894,5120375894,0,OK
+Q3 2026,Profit before tax - tax = net profit,4053812925,4053812925,0,OK
+Q3 2026,Net profit + OCI = total comprehensive income,3949932730,3949932730,0,OK
+9M 2026,Current assets add up,51916522924,51916522924,0,OK
+9M 2026,Non-current assets add up,25951951966,25951951966,0,OK
+9M 2026,Current liabilities add up,11475550654,11475550654,0,OK
+9M 2026,Non-current liabilities add up,11682853917,11682853917,0,OK
+9M 2026,Total assets = current + non-current,77868474890,77868474890,0,OK
+9M 2026,Total liabilities = current + non-current,23158404571,23158404571,0,OK
+9M 2026,Assets = liabilities + equity,77868474890,77868474890,0,OK
+9M 2026,Equity parts add up,54710070319,54710070319,0,OK
+9M 2026,Revenue - cost of sales = gross profit,22381232599,22381232599,0,OK
+9M 2026,Gross profit - SG&A = operating profit,13897659226,13897659226,0,OK
+9M 2026,Operating profit + other + finance = profit before tax,13290332403,13290332403,0,OK
+9M 2026,Profit before tax - tax = net profit,11185000717,11185000717,0,OK
+9M 2026,Net profit + OCI = total comprehensive income,11155489699,11155489699,0,OK
+9M 2026,Opening cash + three flows + exchange effect = closing cash,8405827701,8405827701,0,OK
+9M 2026,Closing cash in cash flow = balance sheet,8405827701,8405827701,0,OK
+9M 2026,Net profit in cash flow = income statement,11185000717,11185000717,0,OK
+H1 2021,Q1 + Q2 = H1: Revenue,6121678993,6121678993,0,OK
+9M 2021,H1 + Q3 = nine months: Revenue,9842900499,9842900499,0,OK
+H1 2021,Q1 + Q2 = H1: Cost of sales,3741665512,3741665512,0,OK
+9M 2021,H1 + Q3 = nine months: Cost of sales,5900478102,5900478102,0,OK
+H1 2021,Q1 + Q2 = H1: Gross profit,2380013481,2380013481,0,OK
+9M 2021,H1 + Q3 = nine months: Gross profit,3942422397,3942422397,0,OK
+H1 2021,Q1 + Q2 = H1: Selling and administrative expenses,1826621208,1826621208,0,OK
+9M 2021,H1 + Q3 = nine months: Selling and administrative expenses,2836700923,2836700923,0,OK
+H1 2021,Q1 + Q2 = H1: Operating profit,553392273,553392273,0,OK
+9M 2021,H1 + Q3 = nine months: Operating profit,1105721474,1105721474,0,OK
+H1 2021,Q1 + Q2 = H1: Profit before tax,656958305,656958305,0,OK
+9M 2021,H1 + Q3 = nine months: Profit before tax,1307528891,1307528891,0,OK
+H1 2021,Q1 + Q2 = H1: Income tax expense,57755131,30421235,27333896,"FAIL: first quarter 2021 tax comes from the comparative column of the Q1 2022 report, printed with the opposite sign and later changed; the shell company did not publish Fiberpro accounts in 2021"
+9M 2021,H1 + Q3 = nine months: Income tax expense,120930185,120930185,0,OK
+H1 2021,Q1 + Q2 = H1: Net profit,597662560,626537070,-28874510,FAIL: 2021 interim figures exist only as comparatives and were changed between the Q1 2022 and H1 2022 reports
+9M 2021,H1 + Q3 = nine months: Net profit,1186598706,1186598706,0,OK
+FY2022,Opening cash = prior year closing cash,3917176142,3917176142,0,OK
+H1 2022,Q1 + Q2 = H1: Revenue,7637073842,7637073842,0,OK
+9M 2022,H1 + Q3 = nine months: Revenue,12350231977,12350231977,0,OK
+H1 2022,Q1 + Q2 = H1: Cost of sales,4700540093,4700540093,0,OK
+9M 2022,H1 + Q3 = nine months: Cost of sales,7786220100,7786220100,0,OK
+H1 2022,Q1 + Q2 = H1: Gross profit,2936533749,2936533749,0,OK
+9M 2022,H1 + Q3 = nine months: Gross profit,4564011877,4564011877,0,OK
+H1 2022,Q1 + Q2 = H1: Selling and administrative expenses,2107183509,2107183509,0,OK
+9M 2022,H1 + Q3 = nine months: Selling and administrative expenses,2997341598,2997341598,0,OK
+H1 2022,Q1 + Q2 = H1: Operating profit,829350240,829350240,0,OK
+9M 2022,H1 + Q3 = nine months: Operating profit,1566670279,1566670279,0,OK
+H1 2022,Q1 + Q2 = H1: Profit before tax,-4208766120,-4208766120,0,OK
+9M 2022,H1 + Q3 = nine months: Profit before tax,-3115169900,-3115169900,0,OK
+H1 2022,Q1 + Q2 = H1: Income tax expense,-414967788,-418695462,3727674,"FAIL: tax of 1,863,837 was printed with the opposite sign in the Q1 2022 report"
+9M 2022,H1 + Q3 = nine months: Income tax expense,-413562940,-413562940,0,OK
+H1 2022,Q1 + Q2 = H1: Net profit,-3790070658,-3790070658,0,OK
+9M 2022,H1 + Q3 = nine months: Net profit,-2701606960,-2701606960,0,OK
+FY2023,Opening cash = prior year closing cash,11866514740,11866514740,0,OK
+H1 2023,Q1 + Q2 = H1: Revenue,6659637443,6659637443,0,OK
+9M 2023,H1 + Q3 = nine months: Revenue,14526504856,14526504856,0,OK
+H1 2023,Q1 + Q2 = H1: Cost of sales,3984744711,3984744711,0,OK
+9M 2023,H1 + Q3 = nine months: Cost of sales,9074491849,9074491849,0,OK
+H1 2023,Q1 + Q2 = H1: Gross profit,2674892732,2674892732,0,OK
+9M 2023,H1 + Q3 = nine months: Gross profit,5452013007,5452013007,0,OK
+H1 2023,Q1 + Q2 = H1: Selling and administrative expenses,2428549740,2428549740,0,OK
+9M 2023,H1 + Q3 = nine months: Selling and administrative expenses,3978455328,3978455328,0,OK
+H1 2023,Q1 + Q2 = H1: Operating profit,246342992,246342992,0,OK
+9M 2023,H1 + Q3 = nine months: Operating profit,1473557679,1473557679,0,OK
+H1 2023,Q1 + Q2 = H1: Profit before tax,804287413,804287413,0,OK
+9M 2023,H1 + Q3 = nine months: Profit before tax,2201079564,2201079564,0,OK
+H1 2023,Q1 + Q2 = H1: Income tax expense,49258774,49258774,0,OK
+9M 2023,H1 + Q3 = nine months: Income tax expense,144229419,144229419,0,OK
+H1 2023,Q1 + Q2 = H1: Net profit,755028639,755028639,0,OK
+9M 2023,H1 + Q3 = nine months: Net profit,2056850145,2056850145,0,OK
+FY2024,Opening cash = prior year closing cash,6528646396,6528646396,0,OK
+H1 2024,Q1 + Q2 = H1: Revenue,16648812099,16648812099,0,OK
+9M 2024,H1 + Q3 = nine months: Revenue,23263613547,23263613547,0,OK
+H1 2024,Q1 + Q2 = H1: Cost of sales,9741666637,9741666637,0,OK
+9M 2024,H1 + Q3 = nine months: Cost of sales,13831367050,13831367050,0,OK
+H1 2024,Q1 + Q2 = H1: Gross profit,6907145462,6907145462,0,OK
+9M 2024,H1 + Q3 = nine months: Gross profit,9432246497,9432246497,0,OK
+H1 2024,Q1 + Q2 = H1: Selling and administrative expenses,3154949725,3154949725,0,OK
+9M 2024,H1 + Q3 = nine months: Selling and administrative expenses,4759025545,4759025545,0,OK
+H1 2024,Q1 + Q2 = H1: Operating profit,3752195737,3752195737,0,OK
+9M 2024,H1 + Q3 = nine months: Operating profit,4673220952,4673220952,0,OK
+H1 2024,Q1 + Q2 = H1: Profit before tax,4323088268,4323088268,0,OK
+9M 2024,H1 + Q3 = nine months: Profit before tax,4958459902,4958459902,0,OK
+H1 2024,Q1 + Q2 = H1: Income tax expense,386057281,386057281,0,OK
+9M 2024,H1 + Q3 = nine months: Income tax expense,420194681,420194681,0,OK
+H1 2024,Q1 + Q2 = H1: Net profit,3937030987,3937030987,0,OK
+9M 2024,H1 + Q3 = nine months: Net profit,4538265221,4538265221,0,OK
+FY2025,Opening cash = prior year closing cash,10476607391,10476607391,0,OK
+H1 2025,Q1 + Q2 = H1: Revenue,17485515607,17485515607,0,OK
+9M 2025,H1 + Q3 = nine months: Revenue,31244458285,31244458285,0,OK
+H1 2025,Q1 + Q2 = H1: Cost of sales,9673389562,9673389562,0,OK
+9M 2025,H1 + Q3 = nine months: Cost of sales,17629806236,17629806236,0,OK
+H1 2025,Q1 + Q2 = H1: Gross profit,7812126045,7812126045,0,OK
+9M 2025,H1 + Q3 = nine months: Gross profit,13614652049,13614652049,0,OK
+H1 2025,Q1 + Q2 = H1: Selling and administrative expenses,4494423309,4494423309,0,OK
+9M 2025,H1 + Q3 = nine months: Selling and administrative expenses,6471508487,6471508487,0,OK
+H1 2025,Q1 + Q2 = H1: Operating profit,3317702736,3317702736,0,OK
+9M 2025,H1 + Q3 = nine months: Operating profit,7143143562,7143143562,0,OK
+H1 2025,Q1 + Q2 = H1: Profit before tax,2958533740,2958533740,0,OK
+9M 2025,H1 + Q3 = nine months: Profit before tax,7102271246,7102271246,0,OK
+H1 2025,Q1 + Q2 = H1: Income tax expense,29583123,29583123,0,OK
+9M 2025,H1 + Q3 = nine months: Income tax expense,629597605,629597605,0,OK
+H1 2025,Q1 + Q2 = H1: Net profit,2928950617,2928950617,0,OK
+9M 2025,H1 + Q3 = nine months: Net profit,6472673641,6472673641,0,OK
+H1 2026,Q1 + Q2 = H1: Revenue,27615755495,27615755495,0,OK
+9M 2026,H1 + Q3 = nine months: Revenue,47314167583,47314167583,0,OK
+H1 2026,Q1 + Q2 = H1: Cost of sales,14609003869,14609003869,0,OK
+9M 2026,H1 + Q3 = nine months: Cost of sales,24932934984,24932934984,0,OK
+H1 2026,Q1 + Q2 = H1: Gross profit,13006751626,13006751626,0,OK
+9M 2026,H1 + Q3 = nine months: Gross profit,22381232599,22381232599,0,OK
+H1 2026,Q1 + Q2 = H1: Selling and administrative expenses,5552514968,5552514968,0,OK
+9M 2026,H1 + Q3 = nine months: Selling and administrative expenses,8483573373,8483573373,0,OK
+H1 2026,Q1 + Q2 = H1: Operating profit,7454236658,7454236658,0,OK
+9M 2026,H1 + Q3 = nine months: Operating profit,13897659226,13897659226,0,OK
+H1 2026,Q1 + Q2 = H1: Profit before tax,8169956509,8169956509,0,OK
+9M 2026,H1 + Q3 = nine months: Profit before tax,13290332403,13290332403,0,OK
+H1 2026,Q1 + Q2 = H1: Income tax expense,1038768717,1038768717,0,OK
+9M 2026,H1 + Q3 = nine months: Income tax expense,2105331686,2105331686,0,OK
+H1 2026,Q1 + Q2 = H1: Net profit,7131187792,7131187792,0,OK
+9M 2026,H1 + Q3 = nine months: Net profit,11185000717,11185000717,0,OK
