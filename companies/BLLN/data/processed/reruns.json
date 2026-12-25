@@ -1,0 +1,949 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 62.1,
+   "start": [
+    54.7,
+    76.9
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_ev",
+   "label": "Case odds 35/45/20: my chances for named events, a cross-check",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 58.1,
+   "start": [
+    51.2,
+    71.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_a",
+   "label": "Case odds 32/32/36: count by growth alone, losses ignored",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 73.8,
+   "start": [
+    64.7,
+    92.0
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_b",
+   "label": "Case odds 32/52/16: fast growers with a loss are all base",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 55.8,
+   "start": [
+    49.2,
+    68.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_lst",
+   "label": "Case odds 29/49/22: listed labs only",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 62.0,
+   "start": [
+    54.6,
+    76.7
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_old",
+   "label": "Case odds 41/37/22: first version, listed labs, every loss one case down",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 56.8,
+   "start": [
+    50.1,
+    70.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_oldx",
+   "label": "Case odds 40/37/23: first version of the rule on the longer list",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 58.3,
+   "start": [
+    51.4,
+    72.3
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_th",
+   "label": "Case odds 35/44/22: one more failed lab (True Health) counted",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 59.9,
+   "start": [
+    52.7,
+    74.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_p37",
+   "label": "Case odds 36/45/19: price cuts for sold labs at 3 and 7 times sales",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 56.5,
+   "start": [
+    49.8,
+    69.8
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_gen",
+   "label": "Case odds 21/54/25: only labs with mainly genetic tests",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 68.3,
+   "start": [
+    60.1,
+    84.7
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_437",
+   "label": "Case odds 40/40/20: listed labs counted from its size today",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 55.9,
+   "start": [
+    49.3,
+    69.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_150",
+   "label": "Case odds 38/54/8: listed labs, start line at sales of $150M",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 45.5,
+   "start": [
+    40.3,
+    55.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_lat",
+   "label": "Case odds 22/70/7: listed labs counted from one year later, only if still growing",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 52.3,
+   "start": [
+    46.3,
+    64.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "md_on",
+   "label": "Medicaid event happens in base too",
+   "cases": [
+    11.8,
+    31.8,
+    145.5
+   ],
+   "weighted": 51.5,
+   "start": [
+    45.5,
+    63.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "md_b0",
+   "label": "Medicaid event never happens",
+   "cases": [
+    16.9,
+    55.3,
+    145.5
+   ],
+   "weighted": 63.7,
+   "start": [
+    56.3,
+    78.7
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "md_b1",
+   "label": "Medicaid event is certain in bear",
+   "cases": [
+    8.1,
+    55.3,
+    145.5
+   ],
+   "weighted": 60.9,
+   "start": [
+    53.5,
+    75.7
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "md_35",
+   "label": "Medicaid event in base, with Medicaid at 35% of pregnancy sales",
+   "cases": [
+    10.9,
+    28.5,
+    145.5
+   ],
+   "weighted": 49.8,
+   "start": [
+    44.0,
+    61.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "md_fine",
+   "label": "Medicaid event in base, settlement three times as large",
+   "cases": [
+    9.0,
+    26.8,
+    145.5
+   ],
+   "weighted": 48.4,
+   "start": [
+    42.5,
+    60.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ar25",
+   "label": "A quarter of the extra receivables is never paid and the price stays that much lower (base)",
+   "cases": [
+    11.8,
+    52.2,
+    145.5
+   ],
+   "weighted": 60.7,
+   "start": [
+    53.5,
+    75.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ar50",
+   "label": "Half of them (base)",
+   "cases": [
+    11.8,
+    49.1,
+    145.5
+   ],
+   "weighted": 59.3,
+   "start": [
+    52.3,
+    73.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ar100",
+   "label": "All of them (base)",
+   "cases": [
+    11.8,
+    42.8,
+    145.5
+   ],
+   "weighted": 56.5,
+   "start": [
+    49.8,
+    69.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ar66",
+   "label": "Receivables stay at 20% of sales in every case, all paid",
+   "cases": [
+    11.6,
+    54.4,
+    143.7
+   ],
+   "weighted": 61.2,
+   "start": [
+    53.8,
+    76.1
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "roy1",
+   "label": "Illumina wins a 5% royalty in every case",
+   "cases": [
+    10.4,
+    48.9,
+    131.6
+   ],
+   "weighted": 55.6,
+   "start": [
+    49.1,
+    68.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "roy0",
+   "label": "No royalty and no ban",
+   "cases": [
+    13.5,
+    59.5,
+    149.1
+   ],
+   "weighted": 65.4,
+   "start": [
+    57.5,
+    81.1
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "ban10",
+   "label": "Court ban on sales in 10% of futures",
+   "cases": [
+    11.7,
+    52.7,
+    134.1
+   ],
+   "weighted": 58.3,
+   "start": [
+    51.4,
+    72.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bx11",
+   "label": "Bear sold at 1.1 times sales, as in the first draft",
+   "cases": [
+    10.6,
+    55.3,
+    145.5
+   ],
+   "weighted": 61.7,
+   "start": [
+    54.4,
+    76.4
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "sp14",
+   "label": "Only 14,000 cancer tests a quarter now, at $1,218 each (all cases)",
+   "cases": [
+    10.3,
+    46.3,
+    125.2
+   ],
+   "weighted": 52.9,
+   "start": [
+    46.8,
+    65.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sp16",
+   "label": "16,000, the first draft (all cases)",
+   "cases": [
+    10.9,
+    49.9,
+    133.3
+   ],
+   "weighted": 56.6,
+   "start": [
+    50.0,
+    69.8
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sp22",
+   "label": "22,000 cancer tests a quarter now, at $775 each (all cases)",
+   "cases": [
+    12.6,
+    60.6,
+    157.7
+   ],
+   "weighted": 67.5,
+   "start": [
+    59.3,
+    84.1
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "spc",
+   "label": "Cost per cancer test rises with the price, as the review has it (all cases)",
+   "cases": [
+    11.3,
+    53.6,
+    142.8
+   ],
+   "weighted": 60.6,
+   "start": [
+    53.4,
+    75.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "pp0",
+   "label": "Pregnancy price stays at $520 (base)",
+   "cases": [
+    11.8,
+    47.2,
+    145.5
+   ],
+   "weighted": 58.5,
+   "start": [
+    51.5,
+    72.3
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "pp4",
+   "label": "Pregnancy price up 4% a year to 2031, then flat (base)",
+   "cases": [
+    11.8,
+    62.3,
+    145.5
+   ],
+   "weighted": 65.2,
+   "start": [
+    57.3,
+    81.2
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "sh25",
+   "label": "Share of births reaches 25% by 2036 (base)",
+   "cases": [
+    11.8,
+    69.2,
+    145.5
+   ],
+   "weighted": 68.4,
+   "start": [
+    60.1,
+    84.9
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "sh14",
+   "label": "Share of births stops at 14% (base)",
+   "cases": [
+    11.8,
+    47.6,
+    145.5
+   ],
+   "weighted": 58.7,
+   "start": [
+    51.7,
+    72.6
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "co20",
+   "label": "Company talk for 2027 comes true: pregnancy sales +20%, cancer tests 2.2 times (base)",
+   "cases": [
+    11.8,
+    65.0,
+    145.5
+   ],
+   "weighted": 66.5,
+   "start": [
+    58.4,
+    82.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "rs0",
+   "label": "Medicare never covers Response: price stays at $385 (base)",
+   "cases": [
+    11.8,
+    39.7,
+    145.5
+   ],
+   "weighted": 55.1,
+   "start": [
+    48.7,
+    67.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rs1",
+   "label": "Response earns as in bull, about $960 by 2032 (base)",
+   "cases": [
+    11.8,
+    63.8,
+    145.5
+   ],
+   "weighted": 66.0,
+   "start": [
+    58.0,
+    81.9
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "on75",
+   "label": "A quarter fewer cancer tests from 2028 (base)",
+   "cases": [
+    11.8,
+    43.5,
+    145.5
+   ],
+   "weighted": 56.8,
+   "start": [
+    50.1,
+    70.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "mr0",
+   "label": "No sales for leftover cancer (base)",
+   "cases": [
+    11.8,
+    52.0,
+    145.5
+   ],
+   "weighted": 60.6,
+   "start": [
+    53.4,
+    75.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "mr1",
+   "label": "Leftover cancer as in bull (base)",
+   "cases": [
+    11.8,
+    65.4,
+    145.5
+   ],
+   "weighted": 66.7,
+   "start": [
+    58.7,
+    82.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "lt0",
+   "label": "No more late money (all cases; bear keeps its write-off)",
+   "cases": [
+    11.8,
+    55.0,
+    144.7
+   ],
+   "weighted": 61.8,
+   "start": [
+    54.4,
+    76.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "lt28",
+   "label": "Late money stays at 28 a year to 2031 (base)",
+   "cases": [
+    11.8,
+    58.4,
+    145.5
+   ],
+   "weighted": 63.5,
+   "start": [
+    55.8,
+    78.8
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "op5",
+   "label": "Selling, administration and research 5% lower by 2029 (base), as the review has it",
+   "cases": [
+    11.8,
+    58.7,
+    145.5
+   ],
+   "weighted": 63.6,
+   "start": [
+    56.0,
+    79.0
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "op3",
+   "label": "Selling, administration and research 3.5% higher by 2029 (base): 24 cents of each new dollar kept, the middle of the listed labs",
+   "cases": [
+    11.8,
+    52.8,
+    145.5
+   ],
+   "weighted": 61.0,
+   "start": [
+    53.7,
+    75.5
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "op-",
+   "label": "Selling, administration and research 10% lower by 2029 (base)",
+   "cases": [
+    11.8,
+    62.1,
+    145.5
+   ],
+   "weighted": 65.2,
+   "start": [
+    57.3,
+    81.0
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "op+",
+   "label": "The same 10% higher (base)",
+   "cases": [
+    11.8,
+    48.3,
+    145.5
+   ],
+   "weighted": 58.9,
+   "start": [
+    52.0,
+    72.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "m30",
+   "label": "Company aim of a 30% operating margin reached by 2031 (base)",
+   "cases": [
+    11.8,
+    78.2,
+    145.5
+   ],
+   "weighted": 72.4,
+   "start": [
+    63.7,
+    89.8
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "sbc8",
+   "label": "Stock pay stays at 8% of sales (all cases)",
+   "cases": [
+    10.8,
+    54.1,
+    143.4
+   ],
+   "weighted": 60.8,
+   "start": [
+    53.4,
+    75.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    12.5,
+    63.0,
+    169.4
+   ],
+   "weighted": 71.3,
+   "start": [
+    63.3,
+    86.3
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "r12",
+   "label": "Discount rate 12%",
+   "cases": [
+    11.1,
+    49.4,
+    128.6
+   ],
+   "weighted": 55.4,
+   "start": [
+    48.4,
+    69.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_lo",
+   "label": "Exit multiples 25% lower, both years",
+   "cases": [
+    10.7,
+    48.7,
+    126.1
+   ],
+   "weighted": 54.3,
+   "start": [
+    48.8,
+    65.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_hi",
+   "label": "Exit multiples 25% higher, both years",
+   "cases": [
+    12.9,
+    61.8,
+    164.9
+   ],
+   "weighted": 69.9,
+   "start": [
+    60.5,
+    88.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "ex77",
+   "label": "Someone pays 7.7 times sales in 2031, as Abbott did for Exact (base and bull)",
+   "cases": [
+    11.8,
+    79.4,
+    149.8
+   ],
+   "weighted": 73.9,
+   "start": [
+    63.6,
+    94.7
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone",
+   "cases": [
+    9.9,
+    50.5,
+    120.8
+   ],
+   "weighted": 53.7,
+   "start": [
+    40.3,
+    53.7
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "exo",
+   "label": "Year-5 exit alone",
+   "cases": [
+    14.0,
+    64.2,
+    174.2
+   ],
+   "weighted": 73.4,
+   "start": [
+    58.1,
+    86.3
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "nol0",
+   "label": "No tax losses can be used",
+   "cases": [
+    11.7,
+    54.8,
+    145.0
+   ],
+   "weighted": 61.8,
+   "start": [
+    54.3,
+    76.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "gd_hi",
+   "label": "First 2027 sales guide has a middle of $560M or more (20% growth): odds move to 20/49/31",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 74.5,
+   "start": [
+    65.4,
+    92.6
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "gd_lo",
+   "label": "First 2027 guide below that: odds move to 46/40/14",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 47.4,
+   "start": [
+    41.9,
+    58.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "good",
+   "label": "Good guide, Response covered as in bull, no Medicaid event and 4% price growth together",
+   "cases": [
+    16.9,
+    70.9,
+    145.5
+   ],
+   "weighted": 83.1,
+   "start": [
+    72.8,
+    103.8
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "bull",
+   "label": "Bull case is certain",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 145.5,
+   "start": [
+    126.6,
+    183.2
+   ],
+   "signal": "Buy more"
+  },
+  {
+   "key": "idea2",
+   "label": "Big idea counted at 2%, taken from the bull odds",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 63.6,
+   "start": [
+    56.0,
+    78.8
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "idea5",
+   "label": "Big idea counted at 5%, taken from the bull odds",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 65.8,
+   "start": [
+    57.9,
+    81.5
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "idea10",
+   "label": "Big idea counted at 10%, taken from the bull odds",
+   "cases": [
+    11.8,
+    55.3,
+    145.5
+   ],
+   "weighted": 69.5,
+   "start": [
+    61.1,
+    86.2
+   ],
+   "signal": "Watch"
+  }
+ ]
+}

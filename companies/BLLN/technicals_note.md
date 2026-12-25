@@ -1,0 +1,5 @@
+**Trend: unclear, with a weak edge.** The price is about 8% below its 50-day average and 5% below its 200-day average. The 50-day average is falling and the 200-day average is still rising a little. The stock hit $150 on 5 August and fell 39% the next day, when sales rose only 1% on the quarter. It has lagged small caps and biotech over the last three and six months.
+
+**What matters for entry.** Support sits near $91, then $82 and $72. The low of the past year is $62, from March. My start-buying range tops out near $77, between the $82 and $72 supports. So a fall of about 18% would reach it. A move above $106 would show that buyers are back, but it would not make the shares cheap on my numbers.
+
+**Risk sizing.** The stock moves about 6% on an average day. About $89M trades daily, so getting in and out is easy. One day in August cost holders 39%, and the next two dates that matter are mid January and early March. New insider sale plans run to the end of March 2027 and cover up to about 214,000 shares and options.

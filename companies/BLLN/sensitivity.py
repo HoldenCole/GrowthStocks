@@ -1,0 +1,58 @@
+"""Reruns every formula of the BLLN model with one change at a time and writes data/processed/reruns.json, which the WhatIf and Receivables tabs show.
+Uses the shared formula evaluator (shared/strict/evaluator.py); nothing in shared/ is changed. In each rerun the share price path is redrawn through that rerun's own 2031 and 2036 prices. Multiples stay as typed. Run it, then rebuild BLLN."""
+import sys, json; from pathlib import Path
+R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict')]
+from evaluator import *
+IDEA = 219.2                                             # value today of the big idea if it happens: BigIdea tab
+GUIDE = np.array([.34, .59, .73])                       # my chance, in bear, base and bull, that the first 2027 sales guide has a middle of $560M or more. Set so that the odds after a good guide are those of the 15 labs in the list that grew 20% or more in the next year (20/49/31)
+def path(a, b): l = [a/1.1**(5-i) for i in range(1, 6)]; return np.array([1., l[0]**.5, *l[1:]]+[a*(b/a)**(i/5) for i in range(1, 6)])
+def main():
+    s = Workbook('BLLN'); s.cases(); G = {k: s.m.wb['Inputs'][v.split('!')[1].replace('$', '')].value for k, v in s.meta['G'].items() if k in ('zl', 'zh', 'zr', 'mos')}; c3 = np.arange(3)
+    def case(ch, odds=None):
+        sc, sr = s.pick({}, c3); sc = {k: v.astype(float).copy() for k, v in sc.items()}; sr = {k: v.astype(float).copy() for k, v in sr.items()}
+        for k, f in ch.items(): d = sc if k in sc else sr; assert k in d, k; d[k] = np.array(np.asarray(f(d[k]) if callable(f) else np.broadcast_to(f, d[k].shape), float))
+        for _ in range(8 if ch else 1):
+            with np.errstate(**QUIET): s.run(sc, sr, 3); v = s.value('val'); p5 = s.value('p5'); p10 = s.value('p10')
+            if ch: sr['px_index'] = np.column_stack([path(max(.02, p5[j]/s.price), max(.02, p10[j]/s.price)) for j in range(3)])
+        net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; pv5 = s.value('pvexit'); at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5'); V = [v+sc['w_exit']*(at(x)-pv5) for x in (G['zl'], 1, G['zh'])]
+        q = np.array(s.odds) if odds is None else np.array(odds)/sum(odds); y = float(s.value('y5')[0]); fair = [float(x@q) for x in V]; top = min(fair[2], float(p5@q)/(1+G['zr'])**y); case.om = (s.row('ebit', 5)/s.row('rev', 5))[1]
+        return dict(cases=[round(float(x), 1) for x in v], weighted=round(float(v@q), 1), start=[round(min(fair[0], top*(1-G['mos'])), 1), round(top, 1)], exact=[min(fair[0], top*(1-G['mos'])), top])
+    def col(j, x):
+        def g(v): v = v.copy(); y = np.asarray(x(v[:, j]) if callable(x) else x, float); v[:, j] = y; return v
+        return g
+    base = lambda x: col(1, x); yr = np.arange(11)
+    def one(j, x):
+        def g(v): v = v.copy(); v[j] = x; return v
+        return g
+    al = lambda f: (lambda v: np.vstack([v[:1], f(v[1:])])); ramp = lambda t, n: 1+t*np.minimum(1, yr/n); mult = lambda f: {k: (lambda v: v*f) for k in ('exit_eb5', 'exit_s5', 'exit_eb10', 'exit_s10')}
+    # n thousand cancer tests today instead of 19: tests scale, cost per test scales the other way so today's margin ties, prices close half the gap to the old path by 2031
+    K = 16/19; up = lambda k: k+(1-k)/2*np.minimum(1, yr/5); half = lambda n: (lambda v: v*(up(16/n)/up(K))[:, None])
+    spl = lambda n: dict(sel_n=lambda v: v*n/19, rsp_n=lambda v: v*n/19, sel_c=lambda v: v*19/n, rsp_c=lambda v: v*19/n, sel_p=half(n), rsp_p=half(n))
+    def unpaid(x): 
+        cut = 37.486*x/275.462
+        return dict(pre_p=base(lambda v: v*(1-cut)), late=base(lambda v: v-np.where(yr == 1, 37.486*x, 0)))
+    od = lambda o: '/'.join(f'{100*x:.0f}' for x in np.array(o)/sum(o)); O = np.array(s.odds)
+    T = [('now', 'Model as it stands', {}, {}),
+      ('o_ev', 'Case odds 35/45/20: my chances for named events, a cross-check', {}, dict(odds=(.35, .45, .20))), ('o_a', 'Case odds 32/32/36: count by growth alone, losses ignored', {}, dict(odds=(8, 8, 9))), ('o_b', 'Case odds 32/52/16: fast growers with a loss are all base', {}, dict(odds=(8, 13, 4))), ('o_lst', 'Case odds 29/49/22: listed labs only', {}, dict(odds=(.294, .490, .216))), ('o_old', 'Case odds 41/37/22: first version, listed labs, every loss one case down', {}, dict(odds=(.412, .373, .216))), ('o_oldx', 'Case odds 40/37/23: first version of the rule on the longer list', {}, dict(odds=(.40, .373, .227))), ('o_th', 'Case odds 35/44/22: one more failed lab (True Health) counted', {}, dict(odds=(.346, .436, .218))), ('o_p37', 'Case odds 36/45/19: price cuts for sold labs at 3 and 7 times sales', {}, dict(odds=(.36, .453, .187))), ('o_gen', 'Case odds 21/54/25: only labs with mainly genetic tests', {}, dict(odds=(.211, .544, .246))), ('o_437', 'Case odds 40/40/20: listed labs counted from its size today', {}, dict(odds=(.4, .4, .2))), ('o_150', 'Case odds 38/54/8: listed labs, start line at sales of $150M', {}, dict(odds=(.385, .538, .077))), ('o_lat', 'Case odds 22/70/7: listed labs counted from one year later, only if still growing', {}, dict(odds=(.222, .704, .074))),
+      ('md_on', 'Medicaid event happens in base too', dict(md_x=one(1, 1.)), {}), ('md_b0', 'Medicaid event never happens', dict(md_x=0.), {}), ('md_b1', 'Medicaid event is certain in bear', dict(md_x=one(0, 1.)), {}), ('md_35', 'Medicaid event in base, with Medicaid at 35% of pregnancy sales', dict(md_x=one(1, 1.), md_s=.35), {}), ('md_fine', 'Medicaid event in base, settlement three times as large', dict(md_x=one(1, 1.), md_d=lambda v: v*3), {}),
+      ('ar25', 'A quarter of the extra receivables is never paid and the price stays that much lower (base)', unpaid(.25), {}), ('ar50', 'Half of them (base)', unpaid(.5), {}), ('ar100', 'All of them (base)', unpaid(1.), {}), ('ar66', 'Receivables stay at 20% of sales in every case, all paid', dict(ar_pct=.20), {}),
+      ('roy1', 'Illumina wins a 5% royalty in every case', dict(roy_o=1.), {}), ('roy0', 'No royalty and no ban', dict(roy_o=0., w_cust=0., w_dcf=.5, w_exit=.5), {}), ('ban10', 'Court ban on sales in 10% of futures', dict(w_cust=.10, w_dcf=.45, w_exit=.45), {}), ('bx11', 'Bear sold at 1.1 times sales, as in the first draft', dict(exit_s5=one(0, 1.1), exit_s10=one(0, 1.1)), {}),
+      ('sp14', 'Only 14,000 cancer tests a quarter now, at $1,218 each (all cases)', spl(14), {}), ('sp16', '16,000, the first draft (all cases)', spl(16), {}), ('sp22', '22,000 cancer tests a quarter now, at $775 each (all cases)', spl(22), {}),
+      ('spc', 'Cost per cancer test rises with the price, as the review has it (all cases)', dict(sel_c=lambda v: v*(up(K)/K)[:, None], rsp_c=lambda v: v*(up(K)/K)[:, None]), {}),
+      ('pp0', 'Pregnancy price stays at $520 (base)', dict(pre_p=base(np.full(11, 520.2))), {}), ('pp4', 'Pregnancy price up 4% a year to 2031, then flat (base)', dict(pre_p=base(520.2*1.04**np.minimum(yr, 5))), {}), ('sh25', 'Share of births reaches 25% by 2036 (base)', dict(pre_s=base(lambda v: v*(1+(.25/.1801-1)*yr/10))), {}), ('sh14', 'Share of births stops at 14% (base)', dict(pre_s=base(lambda v: np.minimum(v, .14))), {}), ('co20', 'Company talk for 2027 comes true: pregnancy sales +20%, cancer tests 2.2 times (base)', dict(pre_s=base(lambda v: v*ramp(.035, 1)), sel_n=base(lambda v: v*ramp(.16, 1)), rsp_n=base(lambda v: v*ramp(.16, 1))), {}),
+      ('rs0', 'Medicare never covers Response: price stays at $385 (base)', dict(rsp_p=base(np.full(11, 385.))), {}), ('rs1', 'Response earns as in bull, about $960 by 2032 (base)', dict(rsp_p=lambda v: np.column_stack([v[:, 0], v[:, 2], v[:, 2]])), {}), ('on75', 'A quarter fewer cancer tests from 2028 (base)', dict(sel_n=base(lambda v: v*ramp(-.25, 2)), rsp_n=base(lambda v: v*ramp(-.25, 2))), {}), ('mr0', 'No sales for leftover cancer (base)', dict(mrd_n=base(np.zeros(11))), {}), ('mr1', 'Leftover cancer as in bull (base)', {k: (lambda v: np.column_stack([v[:, 0], v[:, 2], v[:, 2]])) for k in ('mrd_n', 'mrd_p', 'mrd_c')}, {}),
+      ('lt0', 'No more late money (all cases; bear keeps its write-off)', dict(late=lambda v: np.minimum(v, 0)), {}), ('lt28', 'Late money stays at 28 a year to 2031 (base)', dict(late=base(np.where((yr > 0) & (yr < 6), 28., 0.))), {}),
+      ('op5', 'Selling, administration and research 5% lower by 2029 (base), as the review has it', dict(sgx=base(lambda v: v*ramp(-.05, 3)), rd=base(lambda v: v*ramp(-.05, 3))), {}), ('op3', 'Selling, administration and research 3.5% higher by 2029 (base): 24 cents of each new dollar kept, the middle of the listed labs', dict(sgx=base(lambda v: v*ramp(.035, 3)), rd=base(lambda v: v*ramp(.035, 3))), {}), ('op-', 'Selling, administration and research 10% lower by 2029 (base)', dict(sgx=base(lambda v: v*ramp(-.1, 3)), rd=base(lambda v: v*ramp(-.1, 3))), {}), ('op+', 'The same 10% higher (base)', dict(sgx=base(lambda v: v*ramp(.1, 3)), rd=base(lambda v: v*ramp(.1, 3))), {}), ('m30', 'Company aim of a 30% operating margin reached by 2031 (base)', dict(sgx=base(lambda v: v*ramp(-.268, 5)), rd=base(lambda v: v*ramp(-.268, 5)), tm=one(1, .30)), {}), ('sbc8', 'Stock pay stays at 8% of sales (all cases)', dict(sbc_pct=.08), {}),
+      ('r9', 'Discount rate 9%', dict(wacc=.09), {}), ('r12', 'Discount rate 12%', dict(wacc=.12), {}), ('m_lo', 'Exit multiples 25% lower, both years', mult(.75), {}), ('m_hi', 'Exit multiples 25% higher, both years', mult(1.25), {}), ('ex77', 'Someone pays 7.7 times sales in 2031, as Abbott did for Exact (base and bull)', dict(exit_metric=2., exit_s5=lambda v: np.array([v[0], 7.7, 7.7])), {}), ('dcfo', 'Cash flow alone', dict(w_dcf=1., w_exit=0., w_cust=0.), {}), ('exo', 'Year-5 exit alone', dict(w_dcf=0., w_exit=1., w_cust=0.), {}), ('nol0', 'No tax losses can be used', dict(nol0=0.), {}),
+      ('gd_hi', f'First 2027 sales guide has a middle of $560M or more (20% growth): odds move to {od(O*GUIDE)}', {}, dict(odds=tuple(O*GUIDE))), ('gd_lo', f'First 2027 guide below that: odds move to {od(O*(1-GUIDE))}', {}, dict(odds=tuple(O*(1-GUIDE)))),
+      ('good', 'Good guide, Response covered as in bull, no Medicaid event and 4% price growth together', dict(md_x=0., rsp_p=lambda v: np.column_stack([v[:, 0], v[:, 2], v[:, 2]]), pre_p=base(520.2*1.04**np.minimum(yr, 5))), dict(odds=tuple(O*GUIDE))), ('bull', 'Bull case is certain', {}, dict(odds=(0, 0, 1)))]
+    out = []
+    for k, lab, ch, kw in T:
+        r = case(ch, **kw); e = r.pop('exact'); r['signal'] = 'Buy more' if s.price <= e[0] else 'Start buying' if s.price <= e[1] else 'Watch' if s.price <= 1.25*e[1] else 'Avoid'
+        out.append(dict(key=k, label=lab, **r)); print(f"{k:8s} {r['cases']} w {r['weighted']} start {r['start']} {r['signal']}  base om31 {case.om:.3f}")
+    idea = IDEA
+    n, b = out[0], out[-1]; hi = b['start'][1]*idea/b['cases'][2]; lo = b['start'][0]*idea/b['cases'][2]                    # the idea's range is stretched like the bull's
+    for q in (.02, .05, .10): st = [round(n['start'][0]+q*(lo-b['start'][0]), 1), round(n['start'][1]+q*(hi-b['start'][1]), 1)]; out.append(dict(key=f'idea{100*q:.0f}', label=f'Big idea counted at {100*q:.0f}%, taken from the bull odds', cases=n['cases'], weighted=round(n['weighted']+q*(idea-b['cases'][2]), 1), start=st, signal='Watch' if s.price <= 1.25*st[1] else 'Avoid')); print(out[-1])
+    Z = s.pub['zone']; print(Z['start']); assert abs(out[0]['start'][1]-Z['start'][2]) < .2, 'published range not reproduced'
+    print('chance of a good guide', round(float(O@GUIDE), 2)); (R/'companies/BLLN/data/processed/reruns.json').write_text(json.dumps(dict(rows=out), indent=1, default=float))
+if __name__ == "__main__": big_stack(main)
