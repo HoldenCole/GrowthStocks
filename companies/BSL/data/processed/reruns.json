@@ -1,0 +1,840 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 16.49,
+   "start": [
+    14.73,
+    20.02
+   ],
+   "more": [
+    11.05,
+    14.73
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o_all",
+   "label": "Odds 21/28/51: sales bought with deals left in, my first count",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 20.32,
+   "start": [
+    18.14,
+    24.67
+   ],
+   "more": [
+    13.6,
+    18.14
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "o_first",
+   "label": "Odds 21/50/29: only the first boom of each company, few deals",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 16.42,
+   "start": [
+    14.67,
+    19.94
+   ],
+   "more": [
+    11.0,
+    14.67
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o_few",
+   "label": "Odds 33/33/35: only booms with few deals",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 16.26,
+   "start": [
+    14.52,
+    19.73
+   ],
+   "more": [
+    10.89,
+    14.52
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "mild",
+   "label": "Base case never has a down year: orders and costs of the bull to 2028, then growth of 4% a year",
+   "cases": [
+    3.57,
+    17.98,
+    30.94
+   ],
+   "weighted": 18.05,
+   "start": [
+    16.17,
+    21.81
+   ],
+   "more": [
+    12.13,
+    16.17
+   ],
+   "p5": [
+    6.4,
+    32.2,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "deep",
+   "label": "Base case falls like 2023: orders, costs and job cuts of the bear to 2028, then its own rebound",
+   "cases": [
+    3.57,
+    9.21,
+    30.94
+   ],
+   "weighted": 15.06,
+   "start": [
+    13.42,
+    18.36
+   ],
+   "more": [
+    10.06,
+    13.42
+   ],
+   "p5": [
+    6.4,
+    17.2,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "o10",
+   "label": "Orders of 2027 and 2028 10% lower in every case",
+   "cases": [
+    1.92,
+    10.6,
+    23.95
+   ],
+   "weighted": 12.58,
+   "start": [
+    11.12,
+    15.51
+   ],
+   "more": [
+    8.34,
+    11.12
+   ],
+   "p5": [
+    3.9,
+    19.9,
+    43.6
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "o11",
+   "label": "Orders of 2027 and 2028 10% higher in every case",
+   "cases": [
+    4.98,
+    16.53,
+    34.64
+   ],
+   "weighted": 19.29,
+   "start": [
+    17.32,
+    23.23
+   ],
+   "more": [
+    12.99,
+    17.32
+   ],
+   "p5": [
+    8.5,
+    29.5,
+    61.2
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "gup",
+   "label": "Growth from 2029 two points a year higher in every case",
+   "cases": [
+    4.36,
+    15.42,
+    35.24
+   ],
+   "weighted": 18.93,
+   "start": [
+    16.93,
+    22.91
+   ],
+   "more": [
+    12.7,
+    16.93
+   ],
+   "p5": [
+    7.5,
+    27.4,
+    61.5
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "gdn",
+   "label": "Growth from 2029 two points a year lower in every case",
+   "cases": [
+    2.77,
+    11.73,
+    27.33
+   ],
+   "weighted": 14.41,
+   "start": [
+    12.85,
+    17.54
+   ],
+   "more": [
+    9.63,
+    12.85
+   ],
+   "p5": [
+    5.2,
+    21.8,
+    49.5
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "cn0",
+   "label": "China sales halve from the 2028 level, in every case",
+   "cases": [
+    2.72,
+    11.43,
+    26.01
+   ],
+   "weighted": 13.83,
+   "start": [
+    12.33,
+    16.84
+   ],
+   "more": [
+    9.25,
+    12.33
+   ],
+   "p5": [
+    4.9,
+    20.8,
+    45.8
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "pcut",
+   "label": "Prices fall twice as fast from 2029, costs unchanged, in every case",
+   "cases": [
+    0.94,
+    10.02,
+    27.46
+   ],
+   "weighted": 13.31,
+   "start": [
+    11.94,
+    16.05
+   ],
+   "more": [
+    8.95,
+    11.94
+   ],
+   "p5": [
+    1.3,
+    17.6,
+    48.6
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "mup",
+   "label": "Margin two points higher for good in every case",
+   "cases": [
+    4.74,
+    15.33,
+    34.02
+   ],
+   "weighted": 18.59,
+   "start": [
+    16.57,
+    22.62
+   ],
+   "more": [
+    12.43,
+    16.57
+   ],
+   "p5": [
+    8.9,
+    28.4,
+    61.4
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "mdn",
+   "label": "Margin two points lower for good in every case",
+   "cases": [
+    2.38,
+    11.48,
+    27.85
+   ],
+   "weighted": 14.39,
+   "start": [
+    12.88,
+    17.41
+   ],
+   "more": [
+    9.66,
+    12.88
+   ],
+   "p5": [
+    3.8,
+    20.4,
+    48.8
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m18",
+   "label": "Base case keeps the margin of 2026, 18%, for good",
+   "cases": [
+    3.57,
+    18.52,
+    30.94
+   ],
+   "weighted": 18.23,
+   "start": [
+    16.26,
+    22.18
+   ],
+   "more": [
+    12.19,
+    16.26
+   ],
+   "p5": [
+    6.4,
+    35.1,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m094",
+   "label": "Base case long-run margin at the ten-year average, 9.4%",
+   "cases": [
+    3.57,
+    10.42,
+    30.94
+   ],
+   "weighted": 15.48,
+   "start": [
+    13.84,
+    18.76
+   ],
+   "more": [
+    10.38,
+    13.84
+   ],
+   "p5": [
+    6.4,
+    18.2,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "usd",
+   "label": "Margin 1.6 points lower: my guess for a dollar and yuan 10% weaker (47% of sales, two thirds of it met by cheaper parts)",
+   "cases": [
+    2.62,
+    11.86,
+    28.47
+   ],
+   "weighted": 14.81,
+   "start": [
+    13.25,
+    17.93
+   ],
+   "more": [
+    9.94,
+    13.25
+   ],
+   "p5": [
+    4.4,
+    21.2,
+    50.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    3.85,
+    14.79,
+    34.48
+   ],
+   "weighted": 18.29,
+   "start": [
+    16.35,
+    21.95
+   ],
+   "more": [
+    12.26,
+    16.35
+   ],
+   "p5": [
+    6.5,
+    25.4,
+    57.7
+   ],
+   "limited": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    3.34,
+    12.31,
+    28.18
+   ],
+   "weighted": 15.08,
+   "start": [
+    13.46,
+    18.32
+   ],
+   "more": [
+    10.1,
+    13.46
+   ],
+   "p5": [
+    6.3,
+    23.7,
+    53.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "p18",
+   "label": "Peer multiple 18 times operating profit, not 23.3",
+   "cases": [
+    3.34,
+    12.48,
+    28.89
+   ],
+   "weighted": 15.39,
+   "start": [
+    13.67,
+    18.23
+   ],
+   "more": [
+    10.43,
+    13.67
+   ],
+   "p5": [
+    5.5,
+    21.1,
+    47.7
+   ],
+   "limited": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "p27",
+   "label": "Peer multiple 27 times",
+   "cases": [
+    3.74,
+    14.05,
+    32.36
+   ],
+   "weighted": 17.26,
+   "start": [
+    15.31,
+    21.17
+   ],
+   "more": [
+    11.48,
+    15.31
+   ],
+   "p5": [
+    7.0,
+    26.7,
+    60.2
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "xpeer",
+   "label": "Exit at the peer multiple alone, 23.3 times",
+   "cases": [
+    4.33,
+    15.82,
+    35.64
+   ],
+   "weighted": 19.2,
+   "start": [
+    16.76,
+    24.07
+   ],
+   "more": [
+    12.57,
+    16.76
+   ],
+   "p5": [
+    9.1,
+    33.1,
+    72.0
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "xown",
+   "label": "Exit at own later cash flows alone",
+   "cases": [
+    2.88,
+    11.09,
+    26.33
+   ],
+   "weighted": 13.88,
+   "start": [
+    10.78,
+    14.37
+   ],
+   "more": [
+    9.58,
+    10.78
+   ],
+   "p5": [
+    3.9,
+    16.1,
+    38.6
+   ],
+   "limited": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "xhis",
+   "label": "Exit at Basler's own middle since 2017, 3.3 times sales, in base and bull",
+   "cases": [
+    3.57,
+    16.91,
+    31.8
+   ],
+   "weighted": 17.98,
+   "start": [
+    15.85,
+    22.25
+   ],
+   "more": [
+    11.89,
+    15.85
+   ],
+   "p5": [
+    6.4,
+    37.0,
+    58.2
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no exit price, no buyer",
+   "cases": [
+    2.72,
+    10.65,
+    24.98
+   ],
+   "weighted": 13.21,
+   "start": [
+    9.91,
+    13.21
+   ],
+   "more": [
+    9.91,
+    9.91
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "sale0",
+   "label": "No sale of the company",
+   "cases": [
+    3.34,
+    12.88,
+    29.56
+   ],
+   "weighted": 15.76,
+   "start": [
+    13.8,
+    19.68
+   ],
+   "more": [
+    10.35,
+    13.8
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "sale25",
+   "label": "Odds of a sale 25% in every case",
+   "cases": [
+    3.92,
+    14.18,
+    33.01
+   ],
+   "weighted": 17.59,
+   "start": [
+    15.39,
+    20.53
+   ],
+   "more": [
+    12.09,
+    15.39
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "capd",
+   "label": "Development on the balance sheet 25% higher from 2027",
+   "cases": [
+    3.29,
+    13.04,
+    30.41
+   ],
+   "weighted": 16.09,
+   "start": [
+    14.34,
+    19.59
+   ],
+   "more": [
+    10.76,
+    14.34
+   ],
+   "p5": [
+    6.0,
+    23.9,
+    54.3
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "opex",
+   "label": "Operating costs 5% higher from 2027, long-run margin 1.8 points lower",
+   "cases": [
+    2.5,
+    11.74,
+    28.34
+   ],
+   "weighted": 14.69,
+   "start": [
+    13.15,
+    17.76
+   ],
+   "more": [
+    9.86,
+    13.15
+   ],
+   "p5": [
+    4.1,
+    20.9,
+    49.7
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "first",
+   "label": "Inputs of my first run",
+   "cases": [
+    3.76,
+    13.26,
+    31.17
+   ],
+   "weighted": 16.59,
+   "start": [
+    14.82,
+    20.11
+   ],
+   "more": [
+    11.12,
+    14.82
+   ],
+   "p5": [
+    7.9,
+    23.9,
+    54.3
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "win",
+   "label": "After Q2 2027 orders above 68.5 (37% chance)",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 23.46,
+   "start": [
+    20.94,
+    28.51
+   ],
+   "more": [
+    15.71,
+    20.94
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "lose",
+   "label": "After Q2 2027 orders below 68.5",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 12.46,
+   "start": [
+    11.14,
+    15.11
+   ],
+   "more": [
+    8.36,
+    11.14
+   ],
+   "p5": [
+    6.4,
+    24.4,
+    55.1
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "big2",
+   "label": "With the robot idea at 2%, taken from the bull (range scaled)",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 17.17,
+   "start": [
+    15.34,
+    20.84
+   ],
+   "more": [],
+   "p5": [],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "big6",
+   "label": "With the robot idea at 6%, taken from the bull (range scaled)",
+   "cases": [
+    3.57,
+    13.4,
+    30.94
+   ],
+   "weighted": 18.39,
+   "start": [
+    16.42,
+    22.32
+   ],
+   "more": [],
+   "p5": [],
+   "limited": false,
+   "signal": "Watch"
+  }
+ ]
+}
