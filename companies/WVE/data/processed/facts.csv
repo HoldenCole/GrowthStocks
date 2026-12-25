@@ -1,0 +1,517 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price,2.68,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+2,"Share price, day after as-of date",2.6,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+3,52-week high,19.5,USD,2026-01-06,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,intraday
+4,52-week low,2.54,USD,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,intraday
+5,"Share price, end of 2021",3.14,USD,2021-12-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,last close of the year
+6,"Share price, end of 2022",7.0,USD,2022-12-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,last close of the year
+7,"Share price, end of 2023",5.05,USD,2023-12-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,last close of the year
+8,"Share price, end of 2024",12.37,USD,2024-12-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,last close of the year
+9,"Share price, end of 2025",17.0,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,last close of the year
+10,"Share price, month end 2026-01",12.94,USD,2026-01-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+11,"Share price, month end 2026-02",13.93,USD,2026-02-27,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+12,"Share price, month end 2026-03",7.25,USD,2026-03-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+13,"Share price, month end 2026-04",7.06,USD,2026-04-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+14,"Share price, month end 2026-05",6.58,USD,2026-05-29,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+15,"Share price, month end 2026-06",5.81,USD,2026-06-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+16,"Share price, month end 2026-07",5.51,USD,2026-07-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+17,"Share price, month end 2026-08",4.9,USD,2026-08-31,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+18,"Share price, month end 2026-09",3.7,USD,2026-09-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+19,"Share price, month end 2026-10",3.59,USD,2026-10-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+20,"Share price, month end 2026-11",3.13,USD,2026-11-30,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,close
+21,Price change in 2026 to as-of date,-84.2,%,2025-12-31 to 2026-12-23,inference,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,2.68 against 17.00
+22,One-day share move,-30.4,%,2023-12-07,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,share offering at $5.00
+23,One-day share move,53,%,2024-09-24,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,DMD data
+24,One-day share move,-11,%,2024-09-26,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,offering at $8.00
+25,One-day share move,74,%,2024-10-16,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,first RNA editing in people
+26,One-day share move,-17,%,2025-05-06,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,cause not checked
+27,One-day share move,-16.8,%,2025-09-03,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,AATD update
+28,One-day share move,147,%,2025-12-08,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,INHBE three-month data
+29,One-day share move,15,%,2025-12-09,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,offering announced after close
+30,One-day share move,-17.2,%,2025-12-11,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=5Y&period=Daily,offering at $19.00 closes
+31,One-day share move,-9.3,%,2026-02-27,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,day after FY25 results
+32,One-day share move,-49.6,%,2026-03-26,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,INHBE six-month data
+33,One-day share move,-5.5,%,2026-05-18,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,AATD repeat-dose data; XBI -2.3%
+34,One-day share move,-9.1,%,2026-06-02,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,sector day; XBI -4.4%
+35,One-day share move,-16.9,%,2026-08-11,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,no cause found; XBI 0.0%
+36,One-day share move,-9.2,%,2026-09-23,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,broker downgrade per FMP; XBI -4.1%
+37,One-day share move,4.9,%,2026-10-01,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,FDA feedback
+38,One-day share move,-11.0,%,2026-11-05,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,XBI -6.7%
+39,One-day share move,15.2,%,2026-11-24,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,XBI +6.6%
+40,One-day share move,-6.8,%,2026-12-04,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,day after Arrowhead ALK7 data
+41,One-day share move,16.1,%,2026-12-17,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,no cause found; XBI +2.6%
+42,One-day share move,-11.1,%,2026-12-18,reported,https://stockanalysis.com/api/symbol/s/wve/history?range=1Y&period=Daily,no cause found; XBI -1.3%
+43,XBI biotech fund price change in 2026,29,%,2025-12-31 to 2026-12-23,inference,https://stockanalysis.com/api/symbol/e/XBI/history?range=1Y&period=Daily,NOT WVE; 121.93 to 157.14
+44,"Arrowhead share price, end of 2025",66.39,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/arwr/history?range=1Y&period=Daily,NOT WVE; close
+45,Arrowhead share price,44.27,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/arwr/history?range=1Y&period=Daily,NOT WVE; close
+46,"Korro share price, end of 2025",8.01,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/krro/history?range=1Y&period=Daily,NOT WVE; close
+47,Korro share price,11.18,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/krro/history?range=1Y&period=Daily,NOT WVE; close
+48,"ProQR share price, end of 2025",2.02,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/prqr/history?range=1Y&period=Daily,NOT WVE; close
+49,ProQR share price,0.77,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/prqr/history?range=1Y&period=Daily,NOT WVE; close
+50,"Beam share price, end of 2025",27.72,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,NOT WVE; close
+51,Beam share price,26.08,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/beam/history?range=1Y&period=Daily,NOT WVE; close
+52,"Market value, common shares only",528.5,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"2.68 x 197,213,583"
+53,Market value incl. pre-funded warrants,547.5,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"2.68 x 204,307,239"
+54,Fully diluted shares,231.7,million,2026-10-08,inference,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,"common 197.23 + pre-funded 7.09 + options 24.43 + RSU 2.76 + PSU 0.29; all counted gross, most options are above today's price"
+55,"Value of the business after cash, common plus pre-funded",116.5,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,547.5 less cash and securities 431.0; leases not deducted
+56,Value of the business after cash and leases,159.8,USD m,2026-12-23,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,adds back lease liabilities 43.3
+57,"Cash and securities per share, common plus pre-funded",2.11,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,431.0 / 204.31
+58,Consensus revenue 2026,64.1,USD m,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,range 57.6 to 71.0; 14 to 16 analysts
+59,Consensus EPS 2026,-1.107,USD,FY2026,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+60,Consensus revenue 2027,36.5,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,range 27.0 to 59.4; 14 to 16 analysts
+61,Consensus EPS 2027,-1.29,USD,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+62,Consensus net income 2027,-274.2,USD m,FY2027,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+63,Consensus revenue 2028,56.2,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,14 to 16 analysts
+64,Consensus EPS 2028,-1.248,USD,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+65,Consensus net income 2028,-304.5,USD m,FY2028,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+66,Consensus revenue 2029,162.5,USD m,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,range 131.4 to 217.2; 14 analysts
+67,Consensus EPS 2029,-0.969,USD,FY2029,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,7 analysts
+68,Consensus revenue 2030,376.5,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,range 304.5 to 503.2; 14 analysts
+69,Consensus EPS 2030,-0.289,USD,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,11 analysts
+70,Consensus net income 2030,-48.8,USD m,FY2030,consensus,https://financialmodelingprep.com/stable/analyst-estimates?symbol=WVE&period=annual,
+71,"Consensus revenue 2026, second vendor",64.0,USD m,FY2026,consensus,https://stockanalysis.com/stocks/wve/forecast/,range 53.7 to 77.7
+72,"Average price target, S&P via Stock Analysis",16.39,USD,2026-12-23,consensus,https://stockanalysis.com/stocks/wve/forecast/,20 analysts; median 13.50; range 10 to 44
+73,"Median price target, S&P via Stock Analysis",13.5,USD,2026-12-23,consensus,https://stockanalysis.com/stocks/wve/forecast/,20 analysts
+74,"Average price target, FMP",11.33,USD,2026-12-23,consensus,https://financialmodelingprep.com/stable/price-target-consensus?symbol=WVE,range 10 to 13
+75,Short interest,21.05,million shares,2026-12,reported,https://stockanalysis.com/stocks/wve/statistics/,"10.67% of shares, 20.05% of float"
+76,Short interest share of float,20.05,%,2026-12,reported,https://stockanalysis.com/stocks/wve/statistics/,
+77,Days to cover,7.09,days,2026-12,reported,https://stockanalysis.com/stocks/wve/statistics/,
+78,Free float,104.99,million shares,2026-12,reported,https://stockanalysis.com/stocks/wve/statistics/,
+79,Institutional ownership,71.71,%,2026-12,reported,https://stockanalysis.com/stocks/wve/statistics/,
+80,Revenue FY2021,40.964,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+81,R&D expense FY2021,121.875,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+82,G&A expense FY2021,46.105,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+83,Operating result FY2021,-127.016,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+84,Net result FY2021,-122.245,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+85,Operating cash flow FY2021,-88.993,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+86,Share-based pay FY2021,16.407,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+87,Capital spending FY2021,0.56,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+88,Revenue FY2022,3.649,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+89,R&D expense FY2022,115.856,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+90,G&A expense FY2022,50.513,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+91,Operating result FY2022,-162.72,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+92,Net result FY2022,-161.823,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+93,Operating cash flow FY2022,-127.781,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+94,Share-based pay FY2022,17.194,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+95,Capital spending FY2022,1.361,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+96,Revenue FY2023,113.305,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+97,R&D expense FY2023,130.009,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+98,G&A expense FY2023,51.292,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+99,Operating result FY2023,-67.996,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+100,Net result FY2023,-57.513,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+101,Operating cash flow FY2023,-19.431,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+102,Share-based pay FY2023,9.795,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+103,Capital spending FY2023,1.115,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+104,Revenue FY2024,108.302,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+105,R&D expense FY2024,159.682,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+106,G&A expense FY2024,59.023,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+107,Operating result FY2024,-110.403,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+108,Net result FY2024,-97.008,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+109,Operating cash flow FY2024,-151.026,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+110,Share-based pay FY2024,13.141,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+111,Capital spending FY2024,0.938,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+112,Revenue FY2025,42.727,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+113,R&D expense FY2025,182.779,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+114,G&A expense FY2025,75.331,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+115,Operating result FY2025,-215.383,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+116,Net result FY2025,-204.378,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+117,Operating cash flow FY2025,-187.493,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+118,Share-based pay FY2025,24.973,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+119,Capital spending FY2025,0.718,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+120,Revenue Q1 2024,12.538,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+121,R&D expense Q1 2024,33.447,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+122,G&A expense Q1 2024,13.549,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+123,Net result Q1 2024,-31.558,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+124,Operating cash flow Q1 2024,-33.432,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+125,Share-based pay Q1 2024,2.881,USD m,Q1 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+126,Revenue Q2 2024,19.692,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+127,R&D expense Q2 2024,40.393,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+128,G&A expense Q2 2024,14.296,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+129,Net result Q2 2024,-32.923,USD m,Q2 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+130,Operating cash flow Q2 2024,-27.468,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+131,Share-based pay Q2 2024,3.485,USD m,Q2 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+132,R&D expense Q3 2024,41.197,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+133,G&A expense Q3 2024,15.042,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+134,Net result Q3 2024,-61.78,USD m,Q3 2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+135,Operating cash flow Q3 2024,-46.478,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+136,Share-based pay Q3 2024,3.531,USD m,Q3 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+137,R&D expense Q4 2024,44.645,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+138,G&A expense Q4 2024,16.136,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+139,Net result Q4 2024,29.253,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+140,Operating cash flow Q4 2024,-43.648,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+141,Share-based pay Q4 2024,3.244,USD m,Q4 2024,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+142,Revenue Q1 2025,9.175,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+143,R&D expense Q1 2025,40.622,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+144,G&A expense Q1 2025,18.357,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+145,Net result Q1 2025,-46.878,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+146,Operating cash flow Q1 2025,-63.039,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+147,Share-based pay Q1 2025,4.953,USD m,Q1 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+148,Revenue Q2 2025,8.699,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+149,R&D expense Q2 2025,43.469,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+150,G&A expense Q2 2025,17.989,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+151,Net result Q2 2025,-50.469,USD m,Q2 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+152,Operating cash flow Q2 2025,-46.012,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+153,Share-based pay Q2 2025,6.196,USD m,Q2 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+154,Revenue Q3 2025,7.608,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+155,R&D expense Q3 2025,45.874,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+156,G&A expense Q3 2025,18.087,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+157,Net result Q3 2025,-53.852,USD m,Q3 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+158,Operating cash flow Q3 2025,-44.666,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+159,Share-based pay Q3 2025,6.472,USD m,Q3 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+160,Revenue Q4 2025,17.245,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+161,R&D expense Q4 2025,52.814,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+162,G&A expense Q4 2025,20.898,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+163,Net result Q4 2025,-53.179,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+164,Operating cash flow Q4 2025,-33.776,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+165,Share-based pay Q4 2025,7.352,USD m,Q4 2025,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+166,Revenue Q1 2026,38.246,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+167,R&D expense Q1 2026,47.44,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+168,G&A expense Q1 2026,22.104,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+169,Net result Q1 2026,-26.087,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+170,Operating cash flow Q1 2026,-59.553,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+171,Share-based pay Q1 2026,9.063,USD m,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+172,Revenue Q2 2026,2.272,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+173,R&D expense Q2 2026,51.293,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+174,G&A expense Q2 2026,24.781,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+175,Net result Q2 2026,-69.355,USD m,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+176,Operating cash flow Q2 2026,-53.582,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+177,Share-based pay Q2 2026,10.733,USD m,Q2 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+178,Revenue Q3 2026,13.158,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+179,R&D expense Q3 2026,53.843,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+180,G&A expense Q3 2026,25.362,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+181,Net result Q3 2026,-61.912,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+182,Operating cash flow Q3 2026,-60.142,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+183,Share-based pay Q3 2026,10.288,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,derived from year-to-date figures
+184,Revenue 9M 2025,25.482,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+185,R&D expense 9M 2025,129.965,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+186,G&A expense 9M 2025,54.433,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+187,Net result 9M 2025,-151.199,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+188,Operating cash flow 9M 2025,-153.717,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+189,Share-based pay 9M 2025,17.621,USD m,9M 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+190,Revenue 9M 2026,53.676,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+191,R&D expense 9M 2026,152.576,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+192,G&A expense 9M 2026,72.246,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+193,Net result 9M 2026,-157.354,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+194,Operating cash flow 9M 2026,-173.277,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+195,Share-based pay 9M 2026,30.084,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+196,AATD deferred revenue released when GSK handed WVE-006 back,35.9,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,non-cash; mostly 1Q26
+197,GSK milestone in 3Q26 revenue,12.0,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,cash due 4Q26
+198,"Revenue, last twelve months",70.92,USD m,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+199,"Net loss, last twelve months",210.53,USD m,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+200,Interest income 3Q26,4.378,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+201,Interest income 9M26,14.4,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+202,"R&D spend, INHBE (WVE-007)",6.374,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+203,"R&D spend, INHBE (WVE-007)",4.574,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+204,"R&D spend, INHBE (WVE-007)",18.08,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+205,"R&D spend, INHBE (WVE-007)",10.628,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+206,"R&D spend, AATD (WVE-006)",3.057,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+207,"R&D spend, AATD (WVE-006)",0.967,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+208,"R&D spend, AATD (WVE-006)",7.796,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+209,"R&D spend, AATD (WVE-006)",4.259,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+210,"R&D spend, DMD (WVE-N531)",3.633,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+211,"R&D spend, DMD (WVE-N531)",4.973,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+212,"R&D spend, DMD (WVE-N531)",11.724,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+213,"R&D spend, DMD (WVE-N531)",10.692,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+214,"R&D spend, HD (WVE-003)",0.25,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+215,"R&D spend, HD (WVE-003)",0.487,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+216,"R&D spend, HD (WVE-003)",0.47,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+217,"R&D spend, HD (WVE-003)",2.443,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+218,"R&D spend, Other: staff, discovery, plant, PNPLA3, GSK",40.529,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+219,"R&D spend, Other: staff, discovery, plant, PNPLA3, GSK",34.873,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+220,"R&D spend, Other: staff, discovery, plant, PNPLA3, GSK",114.506,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+221,"R&D spend, Other: staff, discovery, plant, PNPLA3, GSK",101.943,USD m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,external cost for named drugs
+222,Share of R&D not tied to a named drug,75,%,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,114.5 of 152.6
+223,Cash and securities,302.1,USD m,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+224,Cash and securities,602.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+225,Cash and securities,544.6,USD m,2026-03-31,reported,https://ir.wavelifesciences.com/static-files/951e5d1a-9ffd-4cc3-bb36-744607f29c2f,
+226,Cash and securities,490.6,USD m,2026-06-30,reported,https://ir.wavelifesciences.com/static-files/89a198d9-03dd-452d-a14a-02482cb1f736,
+227,Cash and securities,431.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+228,Fall in cash and securities,57.5,USD m,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+229,Fall in cash and securities,54.0,USD m,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+230,Fall in cash and securities,59.6,USD m,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+231,Cash,197.315,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+232,"Securities, current",233.434,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+233,"Securities, long-term",0.263,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+234,Restricted cash,3.815,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+235,Accounts receivable (GSK),12.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+236,Total assets,507.93,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+237,Total liabilities,105.994,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+238,Deferred revenue,21.449,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+239,Lease liabilities,43.271,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+240,Equity,401.936,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+241,Accumulated deficit,1483.59,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+242,Debt,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,none on the balance sheet
+243,"Unsatisfied transaction price, GSK",18.9,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,revenue still to be booked from money already in the contract
+244,Lease liability added by Lexington extension,30.0,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,lease runs to January 2038
+245,Runway claimed,into 3Q 2028,text,2026-10-27,guidance,https://www.biospace.com/press-releases/wave-life-sciences-reports-third-quarter-2026-financial-results-and-provides-business-update,excludes GSK milestones
+246,Quarters of cash at the 3Q26 pace,7.4,quarters,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,(431.0 + 12.0) / 59.6; reaches about mid-3Q28
+247,Net money raised since founding,2086.7,USD m,to 2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"offerings 1,450.5; collaborations 546.9; private 89.3"
+248,Collaboration money received since founding,546.9,USD m,to 2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+249,US federal tax losses,501.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,section 382 limit not studied
+250,US state tax losses,150.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+251,Singapore tax losses,144.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+252,UK tax losses,414.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+253,US federal research credits,15.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+254,US state research credits,7.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+255,Orphan drug credits,3.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+256,Valuation allowance,326.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+257,Employees,317,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,all full-time
+258,Lexington plant and lab,90000,sq ft,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,own drug-substance manufacturing since 2018
+259,Common shares outstanding,59841116,shares,2021-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+260,Common shares outstanding,86924643,shares,2022-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+261,Common shares outstanding,119162234,shares,2023-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+262,Common shares outstanding,153037286,shares,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+263,Common shares outstanding,160288481,shares,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+264,Common shares outstanding,187660263,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,
+265,Common shares outstanding,192337566,shares,2026-03-31,reported,https://ir.wavelifesciences.com/static-files/951e5d1a-9ffd-4cc3-bb36-744607f29c2f,
+266,Common shares outstanding,193277622,shares,2026-06-30,reported,https://ir.wavelifesciences.com/static-files/89a198d9-03dd-452d-a14a-02482cb1f736,
+267,Common shares outstanding,197213583,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+268,Common shares outstanding,197228968,shares,2026-10-21,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+269,Weighted average shares,51825566,shares,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,includes pre-funded warrants
+270,Weighted average shares,78855810,shares,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,includes pre-funded warrants
+271,Weighted average shares,106097268,shares,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,includes pre-funded warrants
+272,Weighted average shares,138277468,shares,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,includes pre-funded warrants
+273,Weighted average shares,168649795,shares,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,includes pre-funded warrants
+274,Weighted average shares,204222255,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,includes pre-funded warrants
+275,"Common shares, growth since end of 2021",230,%,2021-12-31 to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,"59.8m to 197.2m, 3.3 times"
+276,"Common shares, growth in the last year",23,%,2025-09-30 to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+277,Pre-funded warrants,7093656,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,strike $0.0001; all held by RA Capital
+278,Pre-funded warrants a year earlier,8968679,warrants,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+279,Series A preferred turned into common,3901348,shares,2026-03-23,reported,https://ir.wavelifesciences.com/static-files/951e5d1a-9ffd-4cc3-bb36-744607f29c2f,"one for one, held by SNBL"
+280,Options outstanding,6958160,options,2021-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+281,Options outstanding,9682054,options,2022-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+282,Options outstanding,14107710,options,2023-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+283,Options outstanding,19453131,options,2024-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+284,Options outstanding,20326871,options,2025-12-31,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+285,Options outstanding,24367464,options,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001631574.json,
+286,Average option strike,7.97,USD,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,7.0 years left
+287,Options above the share price,68,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,average strike of those 10.06; the price used was that of 1 October
+288,RSUs,2761010,units,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+289,PSUs,286447,units,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+290,New shares added to the stock plan,11000000,shares,2026-11-12,reported,https://ir.wavelifesciences.com/static-files/301759aa-cb74-433f-95a6-154f304a2f7a,"119.8m for, 22.9m against"
+291,Overhang after the plan increase,17.5,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,13.6% before
+292,Offering price,2.15,USD per share,2022-06-14,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-22-173526,"25,464,483 shares and 7,093,656 pre-funded warrants; net 65.8"
+293,"Offering gross proceeds, before option",70.0,USD m,2022-06-14,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-22-173526,"25,464,483 shares and 7,093,656 pre-funded warrants; net 65.8"
+294,Price now against offering price,25,%,2022-06-14 to 2026-12-23,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-22-173526,
+295,Offering price,4.68,USD per share,2023-01-27,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,"GSK bought 10,683,761 shares"
+296,"Offering gross proceeds, before option",50.0,USD m,2023-01-27,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,"GSK bought 10,683,761 shares"
+297,Price now against offering price,-43,%,2023-01-27 to 2026-12-23,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,
+298,Offering price,5.0,USD per share,2023-12-06,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-23-291137,"20,000,000 shares; option of 3,000,000 used January 2024 for 14.0 net"
+299,"Offering gross proceeds, before option",100.0,USD m,2023-12-06,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-23-291137,"20,000,000 shares; option of 3,000,000 used January 2024 for 14.0 net"
+300,Price now against offering price,-46,%,2023-12-06 to 2026-12-23,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-23-291137,
+301,Offering price,8.0,USD per share,2024-09-25,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-24-227080,"23,125,001 shares and 1,875,023 pre-funded warrants; option of 3,750,000 used, 28.2 net"
+302,"Offering gross proceeds, before option",200.0,USD m,2024-09-25,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-24-227080,"23,125,001 shares and 1,875,023 pre-funded warrants; option of 3,750,000 used, 28.2 net"
+303,Price now against offering price,-66,%,2024-09-25 to 2026-12-23,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/424b5/0001193125-24-227080,
+304,Offering price,19.0,USD per share,2025-12-09,reported,https://ir.wavelifesciences.com/static-files/7082470f-5b0d-492b-9ad3-d2e6232ad111,"15,789,475 shares and 2,631,578 pre-funded warrants; option of 2,763,157 used in full, 52.5 more"
+305,"Offering gross proceeds, before option",350.0,USD m,2025-12-09,reported,https://ir.wavelifesciences.com/static-files/7082470f-5b0d-492b-9ad3-d2e6232ad111,"15,789,475 shares and 2,631,578 pre-funded warrants; option of 2,763,157 used in full, 52.5 more"
+306,Price now against offering price,-86,%,2025-12-09 to 2026-12-23,inference,https://ir.wavelifesciences.com/static-files/7082470f-5b0d-492b-9ad3-d2e6232ad111,
+307,"December 2025 offering, gross with option",402.5,USD m,2025-12-11,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-314746,"350.0 + 2,763,157 x 19.00"
+308,Shares sold through the market programme,97375,shares,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"net 1.262 USD m, average 12.96"
+309,Shares sold through the market programme,1388934,shares,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"net 11.099 USD m, average 7.99"
+310,Shares sold through the market programme,3934128,shares,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,"net 30.212 USD m, average 7.68"
+311,Size of the market programme,250,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,Jefferies; none sold in 9M26
+312,Shares held by RA Capital,34272406,shares,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,"incl. 7,093,656 pre-funded warrants; partner Peter Kolchinsky is a director"
+313,Stake of RA Capital,16.76,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+314,Shares held by GSK,18245691,shares,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+315,Stake of GSK,9.25,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+316,Shares held by SNBL and Takanashi,9800917,shares,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+317,Stake of SNBL and Takanashi,4.97,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+318,Shares held by Directors and officers together,51280000,shares,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,includes RA Capital holding
+319,Stake of Directors and officers together,24.34,%,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,
+320,Shares held by BlackRock,13356138,shares,2026,reported,https://ir.wavelifesciences.com/static-files/a10f5cc3-776a-48e9-87fb-fbeea95d789c,
+321,Shares held by FMR (Fidelity),5192761,shares,2026,reported,https://ir.wavelifesciences.com/static-files/345bf10f-1eb3-4973-b11a-d5edd97265ea,
+322,Stake of FMR (Fidelity),2.8,%,2026,reported,https://ir.wavelifesciences.com/static-files/345bf10f-1eb3-4973-b11a-d5edd97265ea,
+323,CEO shares owned outright,19770,shares,2026-10-01,reported,https://ir.wavelifesciences.com/static-files/a0572775-cff6-4fb4-b672-846b02e74308,"3,049,807 counted as beneficial, nearly all options"
+324,RA Capital purchase,4954558,shares,2026-03-26 to 2026-03-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000123191926000297/0001231919-26-000297-index.htm,at 6.06 USD
+325,RA Capital purchase,351224,shares,2026-03-26 to 2026-03-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000123191926000297/0001231919-26-000297-index.htm,at 6.38 USD
+326,RA Capital purchase,2495623,shares,2026-03-26 to 2026-03-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000123191926000297/0001231919-26-000297-index.htm,at 6.43 USD
+327,RA Capital purchase,971091,shares,2026-03-26 to 2026-03-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000123191926000297/0001231919-26-000297-index.htm,at 6.5 USD
+328,"RA Capital purchase, total",8772496,shares,2026-03-26 to 2026-03-30,inference,https://www.sec.gov/Archives/edgar/data/1631574/000123191926000297/0001231919-26-000297-index.htm,"about 54.6 USD m, average 6.23; down 57% at 2.68"
+329,GSK purchase in the offering,1470000,shares,2025-12-11,reported,https://www.sec.gov/Archives/edgar/data/1131399/000199937125020336/0001999371-25-020336-index.htm,at 19.00 USD
+330,"Director sale on the day of the spike, Henry",87000,shares,2025-12-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,price 12.75 to 18.02 USD; Form 4 via FMP
+331,"Director sale on the day of the spike, Tan",88494,shares,2025-12-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,price 12.75 to 15.00 USD; Form 4 via FMP
+332,"Director sale on the day of the spike, Rawcliffe",42000,shares,2025-12-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,price 15.00 USD; Form 4 via FMP
+333,"Director sale on the day of the spike, Wagner",14000,shares,2025-12-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,price 13 to 14 USD; Form 4 via FMP
+334,"Director sale on the day of the spike, Verdine",20000,shares,2025-12-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,price 13.09 to 14.05 USD; Form 4 via FMP
+335,"Insider sale, finance officer Francis",33194,shares,2026-02-26,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,about 15 USD
+336,"Insider sale, Rawcliffe, to zero",12700,shares,2026-08,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,5.29 USD
+337,Open-market buying by officers,0,shares,2025-12 to 2026-12,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,none in 100 trades read; RA Capital and GSK bought
+338,CEO option grant,1000000,options,2026-02-05,reported,https://financialmodelingprep.com/stable/insider-trading/search?symbol=WVE,strike 12.75
+339,"WVE-006 total AAT, 200 mg single",12.9,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+340,"WVE-006 normal protein (M-AAT) share, 200 mg single",44.4,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+341,"WVE-006 cut in faulty protein (Z-AAT), 200 mg single",47.3,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+342,"WVE-006 M-AAT, 200 mg single",5.7,uM,2026-05-18,inference,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,total x share; approximate
+343,"WVE-006 total AAT, 400 mg single",14.0,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+344,"WVE-006 normal protein (M-AAT) share, 400 mg single",48.0,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+345,"WVE-006 cut in faulty protein (Z-AAT), 400 mg single",49.7,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+346,"WVE-006 M-AAT, 400 mg single",6.7,uM,2026-05-18,inference,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,total x share; approximate
+347,"WVE-006 total AAT, 600 mg single",13.0,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+348,"WVE-006 normal protein (M-AAT) share, 600 mg single",52.3,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+349,"WVE-006 cut in faulty protein (Z-AAT), 600 mg single",59.1,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+350,"WVE-006 M-AAT, 600 mg single",6.8,uM,2026-05-18,inference,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,total x share; approximate
+351,"WVE-006 total AAT, 200 mg every two weeks",11.9,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+352,"WVE-006 normal protein (M-AAT) share, 200 mg every two weeks",64.4,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+353,"WVE-006 cut in faulty protein (Z-AAT), 200 mg every two weeks",70.5,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+354,"WVE-006 M-AAT, 200 mg every two weeks",7.7,uM,2026-05-18,inference,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,total x share; approximate
+355,"WVE-006 total AAT, 400 mg monthly",13.6,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+356,"WVE-006 normal protein (M-AAT) share, 400 mg monthly",58.7,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+357,"WVE-006 cut in faulty protein (Z-AAT), 400 mg monthly",67.7,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,"n=8 per cohort; open label, no control; mean of each patient's peak"
+358,"WVE-006 M-AAT, 400 mg monthly",8.0,uM,2026-05-18,inference,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,total x share; approximate
+359,"WVE-006 first two patients, total AAT",10.8,uM,2024-10-16,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-24-237869,"n=2, day 15, 200 mg"
+360,"WVE-006 first two patients, M-AAT",6.9,uM,2024-10-16,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-24-237869,n=2; the full group of eight averaged 4.8 (44%)
+361,"WVE-006 M-AAT, 200 mg single, full group",4.8,uM,2025-09-03,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-194511,n=8
+362,"WVE-006 M-AAT, 200 mg every two weeks",7.2,uM,2025-09-03,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-194511,"n=8, seven more doses"
+363,"WVE-006 Z cut, 200 mg every two weeks, first report",60.3,%,2025-09-03,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-194511,shown as 70.5 in May 2026
+364,WVE-006 single highest level in illness,20.6,uM,2025-09-03,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-194511,ONE patient with a kidney stone; M-AAT 10.3
+365,"MZ carriers, average M share",64,%,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,range 57 to 71; the company's comparison
+366,Protection line used by companies,11,uM,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,long-used threshold for lung protection
+367,WVE-006 patients dosed in the study,24,people,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,company says enrolment and dosing are done
+368,RestorAATion-2 planned size on the registry,48,people,2026-12-07,reported,https://clinicaltrials.gov/study/NCT06405633,"five arms, still recruiting"
+369,RestorAATion-2 primary completion,2027-09,date,2026-12-07,reported,https://clinicaltrials.gov/study/NCT06405633,
+370,RestorAATion-1 healthy volunteers,47,people,2026,reported,https://clinicaltrials.gov/study/NCT06186492,completed
+371,WVE-006 serious side effects,0,events,2026-05-18,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-update-restoraation-2,all mild to moderate
+372,WVE-006 600 mg monthly result,"due 4Q26, not seen by 24 December",text,2026-10-27,guidance,https://www.biospace.com/press-releases/wave-life-sciences-reports-third-quarter-2026-financial-results-and-provides-business-update,
+373,WVE-006 registration trial length,24,months,2026-10-01,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-fda-feedback-supports,one trial; one-year look for possible accelerated approval
+374,WVE-006 registration trial size,MISSING,people,2026-12-24,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-fda-feedback-supports,"not disclosed, nor start, dose, endpoints or cost"
+375,People with PiZZ in US and Europe,200000,people,2026,reported,https://ir.wavelifesciences.com/static-files/70d130e3-8c51-4059-9dc4-5b5f117a62fc,company estimate
+376,Share of patients on plasma drugs,10,%,2026-12-03,reported,https://stockanalysis.com/stocks/wve/transcripts/816038-citi-annual-global-healthcare-conference-2026/,CEO; in May he said under 10% are diagnosed and managed
+377,WVE-007 maintenance trial,"due to start 4Q26, no start notice seen by 24 December",text,2026-10-27,guidance,https://www.biospace.com/press-releases/wave-life-sciences-reports-third-quarter-2026-financial-results-and-provides-business-update,
+378,"Plasma drug cost per year, low",100000,USD,undated page,reported,https://alpha1.org/statement-of-a1f-to-the-fda-on-the-need-for-new-therapies-for-alpha-1,Alpha-1 Foundation
+379,"Plasma drug cost per year, high",150000,USD,undated page,reported,https://alpha1.org/statement-of-a1f-to-the-fda-on-the-need-for-new-therapies-for-alpha-1,Alpha-1 Foundation
+380,"Plasma drug sales, worldwide",1400,USD m,2023,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-24-237869,"company statement, ""over"""
+381,GSK upfront cash,120,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,
+382,GSK first equity purchase,50,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,"10,683,761 shares at 4.68"
+383,"WVE-006 milestones under the old deal, development and launch",225,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,no longer due
+384,"WVE-006 milestones under the old deal, commercial",300,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,no longer due
+385,"GSK other programmes, development and launch milestones",1200,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,up to eight
+386,"GSK other programmes, commercial milestones",1600,USD m,2022-12-13,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-22-303251,up to eight
+387,WVE-006 milestones received,30,USD m,to 2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526073472/wve-20251231.htm,20 in 1Q24 and 10 in 4Q25
+388,Date Wave took WVE-006 back,2026-02-02,date,2026-02-02,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-plans-accelerate-regulatory,GSK will not pay for the pivotal trial; the deal to return it was struck before the 400 mg repeat data
+389,"GSK milestone, first drug chosen",12,USD m,2026-09-30,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-gsks-selection-sirna-program,
+390,GSK programmes started,4,programmes,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+391,End of the first research term with GSK,2027-01-27,date,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,four years from 2023-01-27; may be extended by up to three years
+392,Revenue from GSK,100,%,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1631574/000119312526432714/wve-20260930.htm,
+393,"WVE-007 visceral fat, three months",-7.8,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+394,"WVE-007 visceral fat, six months",-14.3,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+395,"WVE-007 total fat, three months",-5.1,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+396,"WVE-007 total fat, six months",-5.3,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+397,"WVE-007 lean mass, three months",2.2,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+398,"WVE-007 lean mass, six months",2.4,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+399,"WVE-007 waist, three months",-0.4,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+400,"WVE-007 waist, six months",-3.3,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+401,"WVE-007 body weight, three months",-0.3,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+402,"WVE-007 body weight, six months",-0.9,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,240 mg single; against pooled placebo; mean BMI near 32
+403,"WVE-007 400 mg visceral fat, three months",-5.0,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,against placebo; baseline visceral fat about 30% lower
+404,"WVE-007 400 mg total fat, three months",-0.7,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,against placebo; baseline visceral fat about 30% lower
+405,"WVE-007 400 mg lean mass, three months",-0.2,%,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,against placebo; baseline visceral fat about 30% lower
+406,"WVE-007 240 mg visceral fat, three months, December headline",-9.4,%,2025-12-08,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,"against the patient's own start, not placebo"
+407,"WVE-007 240 mg total fat, three months, December headline",-4.5,%,2025-12-08,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,"against the patient's own start, not placebo"
+408,"WVE-007 240 mg lean mass, three months, December headline",3.2,%,2025-12-08,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,"against the patient's own start, not placebo"
+409,"WVE-007 240 mg visceral fat, three months, December against placebo",-9.2,%,2025-12-08,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,later recut; see March rows
+410,"WVE-007 240 mg total fat, three months, December against placebo",-4.0,%,2025-12-08,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,later recut; see March rows
+411,"WVE-007 240 mg lean mass, three months, December against placebo",0.9,%,2025-12-08,inference,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,later recut; see March rows
+412,"WVE-007 240 mg body weight, three months, December against placebo",-0.9,%,2025-12-08,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-310595,later recut; see March rows
+413,"WVE-007 people per dose, 75 mg",8,people,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,"three on drug to one on placebo, so 24 and 8 in the larger groups"
+414,"WVE-007 people per dose, 240, 400 and 600 mg, each",32,people,2026-03-26,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-positive-interim-phase-1-data,"three on drug to one on placebo, so 24 and 8 in the larger groups"
+415,"Activin E cut, 240, 400 and 600 mg","82, 84, 88",%,2026-11-13,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-highlights-wve-007-inhbe-sirna-progress,
+416,WVE-007 600 mg total fat,relatively unchanged,text,2026-11-13,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-highlights-wve-007-inhbe-sirna-progress,company's words
+417,INLIGHT planned size on the registry,400,people,2026,reported,https://clinicaltrials.gov/study/NCT06842186,
+418,INLIGHT primary completion,2027-12,date,2026,reported,https://clinicaltrials.gov/study/NCT06842186,
+419,WVE-007 Phase 2a single-drug part,160,people,2026-06-24,reported,https://ir.wavelifesciences.com/news-releases/news-release-details/wave-life-sciences-announces-initiation-phase-2a-portion,BMI 35 to 50; 240 or 400 mg on days 1 and 85; 12 months; six-month data 2027
+420,Weight-loss goal for the drug alone,5,%,2026,guidance,https://stockanalysis.com/stocks/wve/transcripts/816032-9th-annual-evercore-isi-healthconx-conference/,above; the FDA bar
+421,WVE-N531 dystrophin at 48 weeks,7.8,% of normal,2025-03-26,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-063184,no placebo
+422,WVE-N531 boys above 5%,88,%,2025-03-26,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-063184,
+423,"WVE-N531 time to rise, gain",3.8,seconds,2025-03-26,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-25-063184,against outside history
+424,"WVE-003 cut in mutant HTT, 24 weeks",46,%,2024-06-25,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-24-167481,"against placebo; 16 on drug, 7 on placebo"
+425,WVE-003 multidose patients,23,people,2024-06-25,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-24-167481,
+426,"PNPLA3 homozygous patients, US and Europe",9,million,2026,reported,https://ir.wavelifesciences.com/static-files/70d130e3-8c51-4059-9dc4-5b5f117a62fc,"company estimate, ""over"""
+427,"DMD exon 53 patients, US and Europe",2300,people,2026,reported,https://ir.wavelifesciences.com/static-files/70d130e3-8c51-4059-9dc4-5b5f117a62fc,company estimate
+428,"HD patients with the SNP3 marker, with symptoms",25000,people,2026,reported,https://ir.wavelifesciences.com/static-files/70d130e3-8c51-4059-9dc4-5b5f117a62fc,company estimate
+429,Own drugs dropped after patient data,4,drugs,2019 to 2023,reported,https://ir.wavelifesciences.com/sec-filings/sec-filing/8-k/0001193125-21-098276,"suvodirsen (2019 release), WVE-120101 and WVE-120102 (this 8-K), WVE-004 (10-K FY25)"
+430,WVE-008 trial application,"due 4Q26, not seen by 24 December",text,2026-10-27,guidance,https://www.biospace.com/press-releases/wave-life-sciences-reports-third-quarter-2026-financial-results-and-provides-business-update,
+431,"Vyondys 53 failed trial, primary endpoint p value",0.309,p,2025-11-03,reported,https://www.biospace.com/press-releases/sarepta-therapeutics-announces-third-quarter-2025-financial-results-and-recent-corporate-developments-including-completion-of-its-confirmatory-study-essence,NOT WVE; Sarepta ESSENCE; same exon as WVE-N531
+432,Vyondys 53 quarterly sales as transcribed,134,USD m,Q4 2025,reported,https://www.fool.com/earnings/call-transcripts/2026/02/25/sarepta-srpt-q4-2025-earnings-call-transcript,"NOT WVE; secondary; the three drugs in the transcript add to 359, not the stated 259, so do not use"
+433,BEAM-302 60 mg total AAT,16.1,uM,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,"NOT WVE; n=6, one dose, mass spectrometry"
+434,BEAM-302 60 mg Z cut,84,%,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=6
+435,BEAM-302 60 mg M share,94,%,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=6
+436,BEAM-302 75 mg total AAT,14.4,uM,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=9
+437,BEAM-302 75 mg Z cut,79,%,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=9
+438,BEAM-302 75 mg M share,91,%,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=9
+439,BEAM-302 two 60 mg doses total AAT,16.5,uM,2026-03,reported,https://lite.aol.com/tech/story/0022/20260325/9678073.htm,NOT WVE; n=3
+440,"BEAM-302 total AAT, Part A at 60 mg",14.4,uM,2026-09,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT WVE; different test; baseline 5.0
+441,"BEAM-302 total AAT, Part B",13.5,uM,2026-09,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT WVE; patients with liver disease
+442,BEAM-302 patients dosed,38,people,2026-09,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT WVE
+443,BEAM-302 infusion reactions,41,%,2026-09,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT WVE; n=29
+444,BEAM-302 grade 3 ALT cases,1,people,2026-09,reported,https://finviz.com/news/389319/beam-therapeutics-presents-updated-clinical-data-from-the-phase-12-trial-of-beam-302-in-alpha-1-antitrypsin-deficiency-aatd-at-the-european-respiratory-society-ers-congress-2026,NOT WVE; n=29; one grade 4 in a redosed patient
+445,BEAM-302 pivotal size,50,people,2026-11,reported,https://www.sec.gov/Archives/edgar/data/0001745999/000119312526444454/beam-ex99_1.htm,"NOT WVE; about; dosing since July 2026, data 1H28, launch 2029"
+446,Korro KRRO-110 highest AAT,10,uM,2025-11-12,reported,https://www.biospace.com/drug-development/korro-suffers-cacophony-of-bad-news-as-lead-candidate-fails-novo-pauses-rna-deal,NOT WVE; about; rise near 3 uM; dropped
+447,Korro one-day fall,-80,%,2025-11-13,reported,https://www.biospace.com/drug-development/korro-suffers-cacophony-of-bad-news-as-lead-candidate-fails-novo-pauses-rna-deal,NOT WVE; secondary
+448,Korro staff cut,34,%,2025-11-12,reported,https://www.biospace.com/drug-development/korro-suffers-cacophony-of-bad-news-as-lead-candidate-fails-novo-pauses-rna-deal,NOT WVE
+449,Korro cash,124.8,USD m,2026-09-30,reported,https://www.biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update,NOT WVE
+450,Novo upfront to Korro,10,USD m,2026-11-03,reported,https://www.sec.gov/Archives/edgar/data/1703647/000119312526448532/krro-20261103.htm,NOT WVE; Novo ended the deal; no milestones earned
+451,Korro market value,163.34,USD m,2026-12,reported,https://stockanalysis.com/stocks/krro/,NOT WVE
+452,ProQR market value,109.02,USD m,2026-12,reported,https://stockanalysis.com/stocks/prqr/,NOT WVE
+453,Arrowhead market value,6300,USD m,2026-12,reported,https://stockanalysis.com/stocks/arwr/,NOT WVE
+454,Beam market value,2620,USD m,2026-12,reported,https://stockanalysis.com/stocks/beam/,NOT WVE
+455,Alnylam market value,23040,USD m,2026-12,reported,https://stockanalysis.com/stocks/alny/,NOT WVE; the winner in RNA silencing
+456,ProQR AX-0810 healthy volunteers,33,people,2026-12-09,reported,https://finviz.com/news/431998/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease,NOT WVE; target hit; no serious side effects
+457,"Efdoralprin trough rise, every 3 weeks",24.1,uM,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE; 97 patients in the trial; plasma +7.6
+458,"Efdoralprin trough rise, every 4 weeks",16.8,uM,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE
+459,Weekly plasma trough rise,7.6,uM,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE
+460,"Efdoralprin days in normal range, every 3 weeks",100,%,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE
+461,"Efdoralprin days in normal range, every 4 weeks",89.3,%,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE
+462,Weekly plasma days in normal range,40.8,%,2026-05-18,reported,https://www.sanofi.com/en/media-room/press-releases/2026/2026-05-18-19-30-00-3296985,NOT WVE
+463,Efdoralprin trial size,97,people,2025-10-22,reported,https://www.sanofi.com/en/media-room/press-releases/2025/2025-10-22-05-00-00-3170787,NOT WVE
+464,Sanofi price for efdoralprin owner Inhibrx,1700,USD m,2024-01-23,reported,https://www.sanofi.com/en/media-room/press-releases/2024/2024-01-23-06-30-00-2813696,NOT WVE; 30.00 a share plus a 5.00 right
+465,Fazirsiran Phase 3 size,160,people,2026,reported,https://clinicaltrials.gov/study/NCT05677971,NOT WVE; liver disease; primary completion January 2029
+466,SPARTA plasma trial size,345,people,2026,reported,https://clinicaltrials.gov/study/NCT01983241,"NOT WVE; three years, placebo, lung density; topline due by end of 2026"
+467,"Medicare Part B spend, plasma AAT brands in J0256",102.3,USD m,2020,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,"NOT WVE; Aralast, Prolastin, Zemaira together"
+468,"Medicare Part B spend, plasma AAT brands in J0256",131.3,USD m,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT WVE
+469,"Medicare Part B spend, plasma AAT brands in J0256",135.2,USD m,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT WVE
+470,"Medicare Part B users, J0256",1380,people,2020,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT WVE
+471,"Medicare Part B users, J0256",1389,people,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0256,NOT WVE
+472,"Medicare Part B users, J0256",1358,people,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT WVE
+473,"Medicare spend per user, J0256",99565,USD,2025,reported,https://data.cms.gov/data-api/v1/dataset/bf6a5b3b-31ee-4abb-b1ad-2607a1e7510a/data?filter[HCPCS_Cd]=J0256,NOT WVE
+474,"Medicare Part B spend, Glassia",22.5,USD m,2024,reported,https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data?filter[HCPCS_Cd]=J0257,NOT WVE; 254 users
+475,"Commercial insurer drug cost per year, plasma AAT",82002,USD,published 2019,reported,https://journal.copdfoundation.org/Portals/0/JCOPDF/Files/Volume6-Issue1/JCOPDF-2017-0187-Sieluk.pdf,NOT WVE
+476,Canada price cut needed for Zemaira,93,%,review,reported,https://canjhealthtechnol.ca/index.php/cjht/article/download/st0702/666?inline=1,NOT WVE
+477,US PiZZ people,100000,people,2026-11-17,reported,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,NOT WVE; Beam CEO
+478,"US people diagnosed, low",10000,people,2026-11-17,reported,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,NOT WVE; Beam CEO
+479,"US people diagnosed, high",15000,people,2026-11-17,reported,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,NOT WVE; Beam CEO
+480,"US people on plasma drugs, low",8000,people,2026-11-17,reported,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,NOT WVE; Beam CEO
+481,"US people on plasma drugs, high",9000,people,2026-11-17,reported,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,NOT WVE; Beam CEO
+482,"ARO-INHBE + tirzepatide weight, week 16",-9.4,%,2026-01-06,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000004/exhibit991.htm,"NOT WVE; n=4; tirzepatide alone -4.8, n=5"
+483,"Tirzepatide alone weight, week 16, same trial",-4.8,%,2026-01-06,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000004/exhibit991.htm,NOT WVE; n=5
+484,"ARO-INHBE visceral fat, week 16, one dose",-9.9,%,2026-01-06,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000004/exhibit991.htm,NOT WVE; n=4 per dose
+485,"ARO-INHBE visceral fat, week 24, two doses",-15.6,%,2026-01-06,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000004/exhibit991.htm,NOT WVE; against placebo
+486,ARO-INHBE activin E cut,85,%,2026-01-06,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000004/exhibit991.htm,"NOT WVE; mean of peaks, 400 mg"
+487,ARO-INHBE liver fat,-44,%,2026-05-27,reported,https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-presents-new-clinical-data-on-rnai-based-obesity-and-mash-candidate-aro-inhbe-at-easl-2026,NOT WVE; against placebo; n=10
+488,"ARO-ALK7 + tirzepatide weight, week 24",-11,%,2026-12-03,reported,https://finviz.com/news/429619/arrowhead-pharmaceuticals-presents-interim-clinical-data-on-aro-alk7-the-first-adipocyte-targeted-rnai-based-therapeutic-candidate-for-treatment-of-obesity,NOT WVE; tirzepatide alone -5
+489,"Tirzepatide alone weight, week 24, same trial",-5,%,2026-12-03,reported,https://finviz.com/news/429619/arrowhead-pharmaceuticals-presents-interim-clinical-data-on-aro-alk7-the-first-adipocyte-targeted-rnai-based-therapeutic-candidate-for-treatment-of-obesity,NOT WVE
+490,"ARO-ALK7 + tirzepatide weight, week 36",-12,%,2026-12-03,reported,https://finviz.com/news/429619/arrowhead-pharmaceuticals-presents-interim-clinical-data-on-aro-alk7-the-first-adipocyte-targeted-rnai-based-therapeutic-candidate-for-treatment-of-obesity,NOT WVE; tirzepatide alone -7
+491,ARO-ALK7 + tirzepatide visceral fat,-32,%,2026-12-03,reported,https://finviz.com/news/429619/arrowhead-pharmaceuticals-presents-interim-clinical-data-on-aro-alk7-the-first-adipocyte-targeted-rnai-based-therapeutic-candidate-for-treatment-of-obesity,NOT WVE; tirzepatide alone -11
+492,Mounjaro sales,10.7,USD bn,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT WVE; +65%
+493,Zepbound sales,5.4,USD bn,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT WVE; +49%
+494,Zepbound sales,14.4,USD bn,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT WVE; +56%
+495,Lilly realised prices,-15,%,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT WVE
+496,Foundayo sales,184,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm,NOT WVE; weight pill
+497,Novo obesity drug sales,70210,DKK m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm,NOT WVE; +20% at fixed currencies
+498,Wegovy pill sales,10868,DKK m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm,NOT WVE
+499,US plasma AAT market,850,USD m,2026,inference,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,"NOT WVE; 8,500 people x 100,000 USD"
+500,WVE-006 US sales if it wins half of treated patients,319,USD m,"a year, today's patients",inference,https://stockanalysis.com/stocks/beam/transcripts/796968-ubs-global-biopharma-conference-2026/,"4,250 people x 75,000 net USD; illustration only"
+501,"Chance of US approval from Phase 1, All drugs",7.9,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+502,"Chance of US approval from Phase 2, All drugs",15.1,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+503,"Chance of US approval from Phase 3, All drugs",52.4,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+504,"Chance of US approval from filing, All drugs",90.6,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+505,"Chance of US approval from Phase 1, Metabolic",15.5,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+506,"Chance of US approval from Phase 2, Metabolic",25.0,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+507,"Chance of US approval from Phase 3, Metabolic",55.7,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+508,"Chance of US approval from filing, Metabolic",87.5,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+509,"Chance of US approval from Phase 1, Respiratory",7.5,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+510,"Chance of US approval from Phase 2, Respiratory",13.5,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+511,"Chance of US approval from Phase 3, Respiratory",61.6,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+512,"Chance of US approval from filing, Respiratory",95.6,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+513,"Chance of US approval from Phase 1, Rare disease",17.0,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+514,"Chance of US approval from Phase 2, Rare disease",25.2,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+515,"Chance of US approval from Phase 3, Rare disease",56.6,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
+516,"Chance of US approval from filing, Rare disease",93.6,%,2011 to 2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT WVE; BIO, Informa, QLS"
