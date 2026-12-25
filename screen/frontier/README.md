@@ -68,7 +68,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
 | Dimerix (DXB, ASX) | Kidney drug in a final-stage trial | US$75M value | 33% | 12% | Researched, then left off: one trial of a pill first sold for hepatitis in 1994, not a frontier company |
-| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Being modelled. Two trial results due in the first half of 2027 |
+| [Clarity](../ideas/CU6.md) (CU6, ASX) | Longer-lasting copper scans and treatments for cancer | A$2.10 | 72% | 13% | Model reviewed, being corrected. Two trial results due in the first half of 2027 |
 | EBR Systems (EBR, ASX) | Wireless heart pacer | A$0.205 | 50% | 7% | Passed over: it warns it may not be able to keep going |
 | PolyNovo (PNV, ASX) | Skin repair | see page | 88% | 12% | Passed over: price needs too much |
 
@@ -79,7 +79,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
 | [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Model and review done: Watch at $3.46, only for the 2027 sales guide in late March. Far too dear on price |
-| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Being modelled. Priced below its cash; the main loan is not approved |
+| [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Model reviewed, being corrected. Waiting for the US export bank |
 | Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
 | SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |
 
@@ -87,10 +87,21 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Being modelled. Priced below its cash |
+| [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model reviewed, being corrected |
 | [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Being modelled. Two final trials report in 2027 |
-| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Being modelled. Final trial due in the first quarter of 2027 |
-| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Being modelled. Profitable, but in a small market |
+| [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model done, in review. Final trial due in the first quarter of 2027 |
+| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model done, in review |
 | [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
 
 No listed company makes only brain links.
+
+## Fourth search: companies that already sell and grow
+
+25 December 2026. The first three searches mostly found drug makers that hang on one trial. This one looked at 11,541 companies in the size range for fast growers with a frontier product on sale. 2,210 grew fast enough, 981 were read as one line each, 45 were studied closely. **Nothing is cheap: on my growth guesses no name returns 10% a year.** They sit closer to a fair price than the drug makers do. Full table on the [growing sellers page](growing_sellers.md).
+
+| Company | The product | Price | Sales growth | My return guess | State |
+|---|---|---|---|---|---|
+| [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Being researched |
+| [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Being researched |
+| [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Next in line |
+| [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Next in line |
