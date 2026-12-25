@@ -1,0 +1,990 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07608354",
+   "orgStudyIdInfo": {
+    "id": "D8456C00001"
+   },
+   "organization": {
+    "fullName": "AstraZeneca",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Evaluate the Efficacy and Safety of Concomitant Use of Eplontersen and ALXN2220 Compared With Eplontersen and Placebo for Adults Participants With ATTR-CM",
+   "officialTitle": "A Phase IIb, Randomised, Double-blind, Placebo-controlled, Multicentre Study to Evaluate the Efficacy and Safety of Concomitant Use of Eplontersen and ALXN2220 Compared With Eplontersen and Placebo in Adult Participants With Transthyretin-Mediated Amyloid Cardiomyopathy (ATTR-CM)",
+   "acronym": "ATTRiumph"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-07",
+   "overallStatus": "ACTIVE_NOT_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2026-06-11",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2029-02-06",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2029-02-06",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2026-05-12",
+   "studyFirstSubmitQcDate": "2026-05-19",
+   "studyFirstPostDateStruct": {
+    "date": "2026-05-27",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-07-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-07-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "AstraZeneca",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this randomised, double-blind, placebo-controlled, multicenter study is to evaluate the efficacy and safety of concomitant use of eplontersen and ALXN2220 compared with eplontersen and placebo in adult participants with Transthyretin-mediated amyloid cardiomyopathy (ATTR-CM).",
+   "detailedDescription": "This is a Phase IIb, multicenter, double-blind study in 326 participants, who will be randomized to receive either eplontersen and ALXN2220 or eplontersen and placebo once every four weeks. Participants will also receive daily supplemental doses of the recommended daily allowance of vitamin A."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Transthyretin Amyloid Cardiomyopathy (ATTR-CM)"
+   ],
+   "keywords": [
+    "Transthyretin amyloid cardiomyopathy",
+    "ATTR-CM",
+    "Eplontersen",
+    "ALXN2220"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 326,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Eplontersen and ALXN2220",
+     "type": "EXPERIMENTAL",
+     "description": "Subcutaneous eplontersen and intravenous ALXN2220 every 4 weeks",
+     "interventionNames": [
+      "Drug: Eplontersen",
+      "Biological: ALXN2220"
+     ]
+    },
+    {
+     "label": "Eplontersen and placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Subcutaneous eplontersen and intravenous placebo every 4 weeks",
+     "interventionNames": [
+      "Drug: Eplontersen",
+      "Other: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Eplontersen",
+     "description": "Eplontersen delivered subcutaneously, once every 4 weeks",
+     "armGroupLabels": [
+      "Eplontersen and ALXN2220",
+      "Eplontersen and placebo"
+     ]
+    },
+    {
+     "type": "BIOLOGICAL",
+     "name": "ALXN2220",
+     "description": "ALXN2220 delivered intravenously, once every 4 weeks",
+     "armGroupLabels": [
+      "Eplontersen and ALXN2220"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo",
+     "description": "Placebo delivered intravenously, once every 4 weeks",
+     "armGroupLabels": [
+      "Eplontersen and placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Cardiopulmonary exercise test peak VO2",
+     "description": "Change from baseline in Cardiopulmonary exercise test peak VO2 at week 52",
+     "timeFrame": "52 week"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Extracellular volume",
+     "description": "Change from baseline in Extracellular volume (subgroup) at week 52",
+     "timeFrame": "52 week"
+    },
+    {
+     "measure": "NT-proBNP",
+     "description": "Change from baseline in NT-proBNP at week 52",
+     "timeFrame": "52 week"
+    },
+    {
+     "measure": "Kansas City Cardiomyopathy Questionnaire-Clinical Summary Score",
+     "description": "Change from baseline in Kansas City Cardiomyopathy Questionnaire-Clinical Summary Score at week 52.\n\nThe minimum score is 0 and maximum score is 100. Higher scores indicate better health status.",
+     "timeFrame": "52 week"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Capable of giving informed consent.\n\nInclusion Criteria:\n\n* Participant must be \u2265 18 years to \u2264 85 years at the time of signing the informed consent.\n* Participants who have a diagnosis of ATTR-CM with either wild-type or variant TTR genotype based on 1 of the following:\n\n  1. Endomyocardial biopsy with confirmatory TTR amyloid typing OR\n  2. Grade 2 or 3 cardiac uptake on 99mTc scintigraphy in the absence of monoclonal gammopathy OR\n  3. Grade 2 or 3 cardiac uptake on 99mTc scintigraphy AND confirmatory TTR amyloid typing in the presence of monoclonal gammopathy.\n* NYHA Class I to III at Screening and life expectancy of \u2265 1 year as per the Investigator's judgement.\n* End-diastolic IVST \u2265 12 mm on echocardiography.\n* NT-proBNP \u2265 600pg/mL for participants without ongoing atrial fibrillation/flutter at Screening or NT-proBNP \u2265 1200pg/mL for participants with ongoing atrial fibrillation/flutter at Screening.\n* Able to complete symptom-limited maximal CPET at Screening based on the following test criteria:\n\n  1. Able to exercise to near exhaustion during CPET as exhibited by RER \u2265 1.0 during symptom-limited CPET conducted during screening.\n  2. If participant does not achieve RER \u22651.0, the CPET may be repeated once, at least 48 hours but less than 2 weeks (but before randomization) after the initial test.\n* Treated according to locally recognised guidelines on standard-of-care treatment for patients with HF. Therapy should have been individually optimised and stable for \u2265 4 weeks (except diuretics) and include, unless contraindicated or not tolerated, treatment of high BP (targeting SBP \\< 130 mmHg as suggested in 2022 American College of Cardiology/American Heart Association/Heart Failure Society of America HF guidelines), and ischaemic heart disease.\n* Willingness to adhere to daily self-administered vitamin A supplementation (3000 IU).\n\nExclusion Criteria:\n\n* Known leptomeningeal amyloidosis.\n* Known light chain (AL) or secondary (amyloid A) amyloidosis, or any other form of systemic amyloidosis.\n* Cardiomyopathy not primarily caused by ATTR-CM, for example, cardiomyopathy primarily due to hypertension, valvular heart disease, or ischaemic heart disease per Investigator's assessment.\n* Acute coronary syndrome, unstable angina, stroke, transient ischaemic attack, coronary revascularisation, cardiac device implantation, cardiac valve repair, or major surgery within 12 weeks of Screening.\n* Uncontrolled hypertension (average resting SBP \\> 160 mmHg or DBP \\> 100 mmHg at Screening).\n* Average resting SBP \\< 90 mmHg or symptomatic orthostatic hypotension, despite appropriate treatment, at Screening per Investigator's assessment.\n* Uncontrolled ventricular clinically significant cardiac arrhythmia, per Investigator's assessment.\n* Left ventricular ejection fraction \\< 30% on echocardiography measured locally at Screening.\n* Severe pulmonary impairment (SpO\u2082 \\< 92%) defined as resting SpO\u2082 below 92% on room air, measured by pulse oximetry, indicative of severe lung disease. Participants requiring supplemental oxygen to maintain SpO\u2082 \u2265 92%.\n* Participants with renal failure requiring dialysis.\n* History of solid organ transplantation or ventricular assist device or listing for heart transplantation at Screening. Note: prior history of planned corneal transplant is not an exclusion criterion.\n* Suspected or known intolerance/allergy to proteins or any components of the study intervention.\n* Any of the following results conducted at screening:\n\n  i) Haemoglobin \\<8g/dL for women or \\<9g/dL for men. ii) Platelet count \\<125 X10\\*9/L or other disorder associated with clinically significant thrombocytopenia.\n\niii) ALT \\>2.0 X ULN iv) TBL \\>2.5 X ULN (participants with known Gilbert's syndrome can be included with TBL \\>2.5 X ULN as long as direct bilirubin is \u2264 1.5 X ULN) v) Serum retinol level \\< LLN vi) By CKD-EPI formula, eGFR \\<20 mL/min/1.73 m2 measured by the central laboratory at Screening.\n\n* Current unstable liver or biliary disease per Investigator's assessment.\n* Multiple myeloma, lymphoma, leukemia, or any malignancy or clonal stem cell disorder within the past 5 years (except basal cell or squamous epithelial carcinomas of the skin, melanoma in situ or cervical carcinoma in situ that have been curatively resected, Stage I cancer in remission, or adequately treated prostate cancer stage I, IIA, or IIB with Gleason score \u2264 3+4 and prostate-specific antigen \\< 20 ng/mL).\n* Any prior treatment with an ATTR amyloid depleter or a TTR gene silencing agent approved or in clinical development.\n* Participated in a structured exercise training programme within the 1 month prior to Screening or planned to start during the trial.\n* Participation in another investigational clinical study or intake of another investigational drug within 30 calendar days or 5 half-lives of the IMP, whichever is longer before signing the ICF.\n* Judgement by the Investigator that the participant should not participate in the study if the participant has a known medical or psychological condition or other risk factor that might interfere with the participant's full participation in the study, pose any additional risk for the participant, or confound the assessment of the participant or outcome of the study.\n* Previous enrolment or randomisation in the present study.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Research Site",
+     "city": "La Jolla",
+     "state": "California",
+     "zip": "92037",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84727,
+      "lon": -117.2742
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Stanford",
+     "state": "California",
+     "zip": "94305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.42411,
+      "lon": -122.16608
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Aurora",
+     "state": "Colorado",
+     "zip": "80045",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.72943,
+      "lon": -104.83192
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20010",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Weston",
+     "state": "Florida",
+     "zip": "33331",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.10037,
+      "lon": -80.39977
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60637",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Chapel Hill",
+     "state": "North Carolina",
+     "zip": "27599",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.9132,
+      "lon": -79.05584
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Durham",
+     "state": "North Carolina",
+     "zip": "27710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.99403,
+      "lon": -78.89862
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97239",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Danville",
+     "state": "Pennsylvania",
+     "zip": "17822",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.96342,
+      "lon": -76.61273
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Germantown",
+     "state": "Tennessee",
+     "zip": "38138",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08676,
+      "lon": -89.81009
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Salt Lake City",
+     "state": "Utah",
+     "zip": "84132",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.76078,
+      "lon": -111.89105
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Falls Church",
+     "state": "Virginia",
+     "zip": "22042",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88233,
+      "lon": -77.17109
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T2N 4Z6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V6Z 1Y6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Halifax",
+     "state": "Nova Scotia",
+     "zip": "B3H 3A7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 44.64269,
+      "lon": -63.57688
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "London",
+     "state": "Ontario",
+     "zip": "N6A 5A5",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 42.98339,
+      "lon": -81.23304
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5G 2C4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H1T 1C8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Beijing",
+     "zip": "100034",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Beijing",
+     "zip": "100730",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Changsha",
+     "zip": "410012",
+     "country": "China",
+     "geoPoint": {
+      "lat": 28.19874,
+      "lon": 112.97087
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Chongqing",
+     "zip": "400042",
+     "country": "China",
+     "geoPoint": {
+      "lat": 29.56026,
+      "lon": 106.55771
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Guangzhou",
+     "zip": "510080",
+     "country": "China",
+     "geoPoint": {
+      "lat": 23.11667,
+      "lon": 113.25
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Hangzhou",
+     "zip": "310009",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.29365,
+      "lon": 120.16142
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Cr\u00e9teil",
+     "zip": "94010",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Marseille",
+     "zip": "13005",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Rennes",
+     "zip": "35033",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.11109,
+      "lon": -1.67431
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Berlin",
+     "zip": "10117",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Cologne",
+     "zip": "50937",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 50.93333,
+      "lon": 6.95
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Essen",
+     "zip": "45147",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Hamburg",
+     "zip": "22767",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 53.55073,
+      "lon": 9.99302
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Heidelberg",
+     "zip": "69120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Homburg",
+     "zip": "66421",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.32637,
+      "lon": 7.33867
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "M\u00fcnchen",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "M\u00fcnster",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Bologna",
+     "zip": "40138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Florence",
+     "zip": "50134",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.77925,
+      "lon": 11.24626
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Milan",
+     "zip": "20138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.78235,
+      "lon": 12.59836
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Padova",
+     "zip": "35128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.50094,
+      "lon": 9.23458
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Pavia",
+     "zip": "27100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.19205,
+      "lon": 9.15917
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Pisa",
+     "zip": "56124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Torino",
+     "zip": "10154",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.88856,
+      "lon": 11.99138
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Torrette - Ancona",
+     "zip": "60126",
+     "country": "Italy"
+    },
+    {
+     "facility": "Research Site",
+     "city": "Trieste",
+     "zip": "IT-34149",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.64953,
+      "lon": 13.77678
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Bunky\u014d City",
+     "zip": "113-8431",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.5331,
+      "lon": 139.4217
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Kurume-shi",
+     "zip": "830-0011",
+     "country": "Japan"
+    },
+    {
+     "facility": "Research Site",
+     "city": "Sapporo",
+     "zip": "060-8543",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Shinjuku-ku",
+     "zip": "160-8582",
+     "country": "Japan"
+    },
+    {
+     "facility": "Research Site",
+     "city": "Suita",
+     "zip": "565-8565",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.76143,
+      "lon": 135.51567
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Ja\u00e9n",
+     "zip": "23007",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.76922,
+      "lon": -3.79028
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "L'Hospitalet de Llobregat",
+     "zip": "08907",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.35967,
+      "lon": 2.10028
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Majadahonda",
+     "zip": "28222",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.47353,
+      "lon": -3.87182
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "M\u00e1laga",
+     "zip": "29010",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Pamplona",
+     "zip": "31008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 42.81687,
+      "lon": -1.64323
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Salamanca",
+     "zip": "37007",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.96882,
+      "lon": -5.66388
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Valencia",
+     "zip": "46010",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Gothenburg",
+     "zip": "413 45",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 57.70716,
+      "lon": 11.96679
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Lund",
+     "zip": "22242",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 55.70584,
+      "lon": 13.19321
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Stockholm",
+     "zip": "171 64",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.32938,
+      "lon": 18.06871
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "Uppsala",
+     "zip": "751 85",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.85882,
+      "lon": 17.63889
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "London",
+     "zip": "NW10 2PB",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Research Site",
+     "city": "London",
+     "zip": "NW3 2QG",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "Qualified researchers can request access to anonymized individual patient-level data from AstraZeneca group of companies sponsored clinical trials via the request portal. All request will be evaluated as per the AZ disclosure commitment: https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.\n\nYes, indicates that AZ are accepting requests for IPD, but this does not mean all requests will be shared.",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP"
+   ],
+   "timeFrame": "AstraZeneca will meet or exceed data availability as per the commitments made to the EFPIA Pharma Data Sharing Principles. For details of our timelines, please rerefer to our disclosure commitment at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+   "accessCriteria": "When a request has been approved AstraZeneca will provide access to the de-identified individual patient-level data in an approved sponsored tool . Signed Data Sharing Agreement (non-negotiable contract for data accessors) must be in place before accessing requested information. Additionally, all users will need to accept the terms and conditions of the SAS MSE to gain access. For additional details, please review the Disclosure Statements at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+   "url": "https://vivli.org/"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000730926",
+     "term": "eplontersen"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

@@ -1,0 +1,2458 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07174310",
+   "orgStudyIdInfo": {
+    "id": "BN44715"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2025-522683-32-00",
+     "type": "CTIS"
+    }
+   ],
+   "organization": {
+    "fullName": "Hoffmann-La Roche",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Evaluate the Efficacy and Safety of Intravenous (IV) Prasinezumab in Participants With Early-Stage Parkinson's Disease",
+   "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Intravenous Prasinezumab in Participants With Early-Stage Parkinson's Disease",
+   "acronym": "PARAISO"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-12",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2025-11-24",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2029-06-30",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2031-06-30",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2025-09-12",
+   "studyFirstSubmitQcDate": "2025-09-12",
+   "studyFirstPostDateStruct": {
+    "date": "2025-09-15",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-12-03",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-04",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Hoffmann-La Roche",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Prothena Biosciences Limited",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, and pharmacokinetics (PK) of prasinezumab compared with placebo in participants with early-stage Parkinson's disease (PD) on stable symptomatic monotherapy with levodopa."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Parkinson's Disease"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "TRIPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 900,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Prasinezumab",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive Prasinezumab as an IV infusion in the double blind treatment period. Upon completion, eligible participants will enter into the Open Label Extension (OLE) phase.",
+     "interventionNames": [
+      "Drug: Prasinezumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive placebo as an IV Infusion.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Prasinezumab",
+     "description": "Participants will receive Prasinezumab as an IV Infusion as per the schedule mentioned in the protocol.",
+     "armGroupLabels": [
+      "Prasinezumab"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Participants will receive Placebo as an IV Infusion per the schedule mentioned in the protocol",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Time to Confirmed Motor Progression Event on Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III Score",
+     "timeFrame": "Up to at least Week 104"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change From Baseline in Motor Function as Measured by the MDS-UPDRS Part III off Medication Score",
+     "timeFrame": "Baseline, Week 104"
+    },
+    {
+     "measure": "Time to Worsening of Participants Motor Function as Reported by the Participant in the Presence of a Confirmed Motor Progression Event",
+     "timeFrame": "Up to at least Week 104"
+    },
+    {
+     "measure": "Time to Meaningful Worsening in Clinician Global Impression of Change (CGI-C), Overall Disease Subscale",
+     "timeFrame": "Up to at least Week 104"
+    },
+    {
+     "measure": "Time to increase in Levodopa Equivalent Daily Dose (LEDD)",
+     "timeFrame": "Up to at least Week 104"
+    },
+    {
+     "measure": "Percentage of Participants With Treatment Emergent Adverse Events (TEAEs)",
+     "timeFrame": "From Baseline up to 70 days after the final study dose (up to at least Week 104)"
+    },
+    {
+     "measure": "Percentage of Participants With Adverse Events of Special Interest (AESI)",
+     "timeFrame": "From Baseline up to 70 days after the final study dose (up to at least Week 104)"
+    },
+    {
+     "measure": "Percentage of Participants With Infusion Related Reactions (IRRs)",
+     "timeFrame": "From Baseline up to 70 days after the final study dose (up to at least Week 104)"
+    },
+    {
+     "measure": "Percentage of Participants With Suicidal Ideation, as Measured by the Columbia-Suicide Severity Rating Scale (C-SSRS)",
+     "timeFrame": "From Baseline up to 70 days after the final study dose (up to at least Week 104)"
+    },
+    {
+     "measure": "Serum Concentration of Prasinezumab",
+     "timeFrame": "Predose and postdose at Baseline, Week 1, 4, 12, 24, 36, 52, 76, and after week 76 every 12 weeks thereafter until end of study (up to at least Week 104)"
+    },
+    {
+     "measure": "Percentage of Participants With Anti-drug Antibodies (ADAs) Against Prasinezumab at Baseline",
+     "timeFrame": "At Baseline"
+    },
+    {
+     "measure": "Percentage of Participants With ADAs Against Prasinezumab During the Study",
+     "timeFrame": "From Baseline up to 70 days after the final study dose (up to at least Week 104)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Body weight within 40-110 kilograms (kg) (88-242 pounds \\[lbs\\]) and a body mass index within the range 18-34 kg/m2\n* Diagnosis of idiopathic PD based on Movement Disorder Society (MDS) criteria\n* Has received monotherapy treatment\n* An MDS-UPDRS Part IV score of 0 at screening and prior to randomization\n* Hoehn and Yahr (H\\&Y) Stage 1 or 2 off medication at screening and prior to randomization\n* Agreement to adhere to the contraception requirements\n\nExclusion Criteria:\n\n* Pregnant or breastfeeding, or intention of becoming pregnant during the study or within the time frame in which contraception is required\n* Medical history indicating a parkinsonian syndrome other than idiopathic PD\n* Diagnosis of a significant neurologic disease other than PD\n* Chronic uncontrolled hypertension",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "50 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "University of Alabama at Birmingham",
+     "status": "RECRUITING",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35233",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Barrow Neurological Institute",
+     "status": "RECRUITING",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85013",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Neurology Center of North Orange County",
+     "status": "RECRUITING",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "UC San Diego",
+     "status": "RECRUITING",
+     "city": "La Jolla",
+     "state": "California",
+     "zip": "92037",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84727,
+      "lon": -117.2742
+     }
+    },
+    {
+     "facility": "Keck School of Medicine of USC",
+     "status": "RECRUITING",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "900033",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "UCLA Neurology Outpatient Clinic",
+     "status": "RECRUITING",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90095",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Parkinson?s Research Centers of America ? Palo Alto",
+     "status": "RECRUITING",
+     "city": "Palo Alto",
+     "state": "California",
+     "zip": "94301",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.44188,
+      "lon": -122.14302
+     }
+    },
+    {
+     "facility": "Profound Research LLC at The Neurology Center of Southern California",
+     "status": "RECRUITING",
+     "city": "Pasadena",
+     "state": "California",
+     "zip": "91105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.14778,
+      "lon": -118.14452
+     }
+    },
+    {
+     "facility": "UCSF Weill Institute for Neurosciences",
+     "status": "RECRUITING",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94158",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Stanford Neuroscience Health Center (SNHC)",
+     "status": "RECRUITING",
+     "city": "Stanford",
+     "state": "California",
+     "zip": "94304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.42411,
+      "lon": -122.16608
+     }
+    },
+    {
+     "facility": "Rocky Mountain Movement Disorders",
+     "status": "RECRUITING",
+     "city": "Englewood",
+     "state": "Colorado",
+     "zip": "80113",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64777,
+      "lon": -104.98776
+     }
+    },
+    {
+     "facility": "Institute for Neurodegenerative Disorders",
+     "status": "RECRUITING",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Georgetown University",
+     "status": "RECRUITING",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20007",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "JEM Research LLC",
+     "status": "RECRUITING",
+     "city": "Atlantis",
+     "state": "Florida",
+     "zip": "33462",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.5909,
+      "lon": -80.10088
+     }
+    },
+    {
+     "facility": "Parkinson's Disease and Movement Disorders Center of Boca Raton",
+     "status": "RECRUITING",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "K2 - Villages",
+     "status": "RECRUITING",
+     "city": "Lady Lake",
+     "state": "Florida",
+     "zip": "32159",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.91749,
+      "lon": -81.92286
+     }
+    },
+    {
+     "facility": "K2 Medical Research-Maitland",
+     "status": "RECRUITING",
+     "city": "Maitland",
+     "state": "Florida",
+     "zip": "32751",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.62778,
+      "lon": -81.36312
+     }
+    },
+    {
+     "facility": "Baptist Hospital of Miami",
+     "status": "RECRUITING",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Charter Research - Winter Park/Orlando",
+     "status": "RECRUITING",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32803",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Advent Health Orlando",
+     "status": "RECRUITING",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32804",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "USF Parkinsons Disease and Movement Disorders Center",
+     "status": "RECRUITING",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33613",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Grady Memorial Hospital",
+     "status": "RECRUITING",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Hawaii Pacific Neuroscience",
+     "status": "RECRUITING",
+     "city": "Honolulu",
+     "state": "Hawaii",
+     "zip": "96817",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 21.30694,
+      "lon": -157.85833
+     }
+    },
+    {
+     "facility": "Northwestern University Feinberg School Of Medicine",
+     "status": "RECRUITING",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "University of Kansas Medical Center",
+     "status": "RECRUITING",
+     "city": "Kansas City",
+     "state": "Kansas",
+     "zip": "66160",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.11417,
+      "lon": -94.62746
+     }
+    },
+    {
+     "facility": "Massachusetts General Hospital",
+     "status": "RECRUITING",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02114",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Quest Research Institute",
+     "status": "RECRUITING",
+     "city": "Farmington Hills",
+     "state": "Michigan",
+     "zip": "48334",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.48531,
+      "lon": -83.37716
+     }
+    },
+    {
+     "facility": "Washington Uni School of Medicine",
+     "status": "RECRUITING",
+     "city": "St Louis",
+     "state": "Missouri",
+     "zip": "63110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.62727,
+      "lon": -90.19789
+     }
+    },
+    {
+     "facility": "Cleveland Clinic Lou Ruvo",
+     "status": "RECRUITING",
+     "city": "Las Vegas",
+     "state": "Nevada",
+     "zip": "89106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.17497,
+      "lon": -115.13722
+     }
+    },
+    {
+     "facility": "Renown Health",
+     "status": "RECRUITING",
+     "city": "Reno",
+     "state": "Nevada",
+     "zip": "89502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.52963,
+      "lon": -119.8138
+     }
+    },
+    {
+     "facility": "Hackensack University Medical Center;Department of Neurology, Neuroscience Institute",
+     "status": "RECRUITING",
+     "city": "Paramus",
+     "state": "New Jersey",
+     "zip": "07652",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.94454,
+      "lon": -74.07542
+     }
+    },
+    {
+     "facility": "University of New Mexico",
+     "status": "RECRUITING",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87106",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Dent Neurological Institute",
+     "status": "RECRUITING",
+     "city": "Amherst",
+     "state": "New York",
+     "zip": "14226",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.97839,
+      "lon": -78.79976
+     }
+    },
+    {
+     "facility": "Parkinson's Research Centers of America - Long Island",
+     "status": "RECRUITING",
+     "city": "Commack",
+     "state": "New York",
+     "zip": "11725",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.84288,
+      "lon": -73.29289
+     }
+    },
+    {
+     "facility": "Weill Cornell Medical College",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10021",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Columbia University Medical Center",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Asheville Neurology",
+     "status": "RECRUITING",
+     "city": "Asheville",
+     "state": "North Carolina",
+     "zip": "28806",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.60095,
+      "lon": -82.55402
+     }
+    },
+    {
+     "facility": "Duke University Medical Center",
+     "status": "RECRUITING",
+     "city": "Durham",
+     "state": "North Carolina",
+     "zip": "27705",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.99403,
+      "lon": -78.89862
+     }
+    },
+    {
+     "facility": "NeuroCare Center",
+     "status": "RECRUITING",
+     "city": "Canton",
+     "state": "Ohio",
+     "zip": "44718",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.79895,
+      "lon": -81.37845
+     }
+    },
+    {
+     "facility": "Cleveland Clinic",
+     "status": "RECRUITING",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "The Movement Disorder Clinic of Oklahoma",
+     "status": "RECRUITING",
+     "city": "Tulsa",
+     "state": "Oklahoma",
+     "zip": "74136",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.15398,
+      "lon": -95.99277
+     }
+    },
+    {
+     "facility": "Oregon Health and Science University",
+     "status": "RECRUITING",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97239",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "University Pennsylvania Hospital",
+     "status": "RECRUITING",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Allegheny General Hospital",
+     "status": "RECRUITING",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Avera Medical Group",
+     "status": "RECRUITING",
+     "city": "Sioux Falls",
+     "state": "South Dakota",
+     "zip": "57105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.54369,
+      "lon": -96.72796
+     }
+    },
+    {
+     "facility": "Veracity Neuroscience",
+     "status": "RECRUITING",
+     "city": "Memphis",
+     "state": "Tennessee",
+     "zip": "38157",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.14953,
+      "lon": -90.04898
+     }
+    },
+    {
+     "facility": "Vanderbilt University Medical Center",
+     "status": "RECRUITING",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Texas Neurology PA",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Central Texas Neurology Consultants",
+     "status": "RECRUITING",
+     "city": "Round Rock",
+     "state": "Texas",
+     "zip": "78681",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.50826,
+      "lon": -97.6789
+     }
+    },
+    {
+     "facility": "University of Vermont Medical Center",
+     "status": "RECRUITING",
+     "city": "Burlington",
+     "state": "Vermont",
+     "zip": "05401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.47588,
+      "lon": -73.21207
+     }
+    },
+    {
+     "facility": "University of Virginia Health System",
+     "status": "RECRUITING",
+     "city": "Charlottesville",
+     "state": "Virginia",
+     "zip": "22903",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.02931,
+      "lon": -78.47668
+     }
+    },
+    {
+     "facility": "VCU Health North Hospital",
+     "status": "RECRUITING",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23298",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "West Virginia University",
+     "status": "RECRUITING",
+     "city": "Morgantown",
+     "state": "West Virginia",
+     "zip": "26506",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.62953,
+      "lon": -79.9559
+     }
+    },
+    {
+     "facility": "Southern Neurology",
+     "status": "RECRUITING",
+     "city": "Kogarah",
+     "state": "New South Wales",
+     "zip": "2217",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.9681,
+      "lon": 151.13564
+     }
+    },
+    {
+     "facility": "Westmead Hospital",
+     "status": "RECRUITING",
+     "city": "Westmead",
+     "state": "New South Wales",
+     "zip": "2145",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.80383,
+      "lon": 150.98768
+     }
+    },
+    {
+     "facility": "Princess Alexandra Hospital",
+     "status": "RECRUITING",
+     "city": "Woolloongabba",
+     "state": "Queensland",
+     "zip": "4102",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.48855,
+      "lon": 153.03655
+     }
+    },
+    {
+     "facility": "Monash Health",
+     "status": "RECRUITING",
+     "city": "Clayton",
+     "state": "Victoria",
+     "zip": "3168",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.91667,
+      "lon": 145.11667
+     }
+    },
+    {
+     "facility": "Royal Melbourne Hospital",
+     "status": "RECRUITING",
+     "city": "Parkville",
+     "state": "Victoria",
+     "zip": "3050",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 144.95
+     }
+    },
+    {
+     "facility": "The Alfred Hospital",
+     "status": "RECRUITING",
+     "city": "Prahan",
+     "state": "Victoria",
+     "zip": "3181",
+     "country": "Australia"
+    },
+    {
+     "facility": "Perron Institute for Neurological and Translational Science",
+     "status": "RECRUITING",
+     "city": "Nedlands",
+     "state": "Western Australia",
+     "zip": "6009",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -31.98184,
+      "lon": 115.8073
+     }
+    },
+    {
+     "facility": "Medizinische Universit\u00e4t Graz",
+     "status": "RECRUITING",
+     "city": "Graz",
+     "zip": "8036",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.06733,
+      "lon": 15.44197
+     }
+    },
+    {
+     "facility": "Uniklinik fuer Neurologie, Medizinische Universitaet Innsbruck",
+     "status": "RECRUITING",
+     "city": "Innsbruck",
+     "zip": "6020",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.26266,
+      "lon": 11.39454
+     }
+    },
+    {
+     "facility": "Kepler Universit\u00e4tsklinikum GmbH - Neuromed Campus",
+     "status": "RECRUITING",
+     "city": "Linz",
+     "zip": "4020",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.30639,
+      "lon": 14.28611
+     }
+    },
+    {
+     "facility": "Medizinische Universit\u00e4t Wien",
+     "status": "WITHDRAWN",
+     "city": "Vienna",
+     "zip": "1090",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "Klinik Ottakring",
+     "status": "RECRUITING",
+     "city": "Vienna",
+     "zip": "1160",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "Santa Casa de Misericordia de Salvador",
+     "status": "RECRUITING",
+     "city": "Salvador",
+     "state": "Estado de Bahia",
+     "zip": "40050-410",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -12.97563,
+      "lon": -38.49096
+     }
+    },
+    {
+     "facility": "L2 Ip Instituto de Pesquisas Clinicas Ltda ME",
+     "status": "RECRUITING",
+     "city": "Bras\u00edlia",
+     "state": "Federal District",
+     "zip": "70200-730",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -15.77972,
+      "lon": -47.92972
+     }
+    },
+    {
+     "facility": "Hospital das Clinicas - UFMG",
+     "status": "RECRUITING",
+     "city": "Belo Horizonte",
+     "state": "Minas Gerais",
+     "zip": "31270-901",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -19.92083,
+      "lon": -43.93778
+     }
+    },
+    {
+     "facility": "Instituto de Neurologia de Curitiba",
+     "status": "RECRUITING",
+     "city": "Curitiba",
+     "state": "Paran\u00e1",
+     "zip": "81210-310",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -25.42778,
+      "lon": -49.27306
+     }
+    },
+    {
+     "facility": "N\u00facleo de Pesquisa do Rio Grande do Sul",
+     "status": "RECRUITING",
+     "city": "Porto Alegre",
+     "state": "Rio Grande do Sul",
+     "zip": "90430-001",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -30.03283,
+      "lon": -51.23019
+     }
+    },
+    {
+     "facility": "Faculdade de Medicina de Ribeir\u00e3o Preto - Universidade de Sao Paulo",
+     "status": "RECRUITING",
+     "city": "Ribeir\u00e3o Preto",
+     "state": "S\u00e3o Paulo",
+     "zip": "14051-140",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -21.1775,
+      "lon": -47.81028
+     }
+    },
+    {
+     "facility": "Faculdade de Medicina de Sao Jose do Rio Preto - FAMERP*X*",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Jos\u00e9 do Rio Preto",
+     "state": "S\u00e3o Paulo",
+     "zip": "15090-000",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -20.81972,
+      "lon": -49.37944
+     }
+    },
+    {
+     "facility": "Centro de Pesquisas Clinicas",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Paulo",
+     "state": "S\u00e3o Paulo",
+     "zip": "01228-200",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "University Health Network",
+     "status": "RECRUITING",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5G 2C4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "CHUM",
+     "status": "RECRUITING",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H2X 0A9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Montreal Neurological Institute and Hospital",
+     "status": "RECRUITING",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H3A 2B4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Beijing Friendship Hospital Affiliated of Capital University of Medical Science",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100050",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Xuanwu Hospital, Capital Medical University",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100053",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Beijing Tian Tan Hospital,Capital Medical University",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100071",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "Beijing Hospital of Ministry of Health",
+     "status": "RECRUITING",
+     "city": "Beijing",
+     "zip": "100730",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.9075,
+      "lon": 116.39723
+     }
+    },
+    {
+     "facility": "The First Hospital of Jilin University",
+     "status": "RECRUITING",
+     "city": "Changchun",
+     "zip": "130021",
+     "country": "China",
+     "geoPoint": {
+      "lat": 43.88,
+      "lon": 125.32278
+     }
+    },
+    {
+     "facility": "West China Hospital of Sichuan University",
+     "status": "RECRUITING",
+     "city": "Chengdu",
+     "zip": "610041",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.66667,
+      "lon": 104.06667
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital, Chongqing Medical University",
+     "status": "RECRUITING",
+     "city": "Chongqing",
+     "zip": "400016",
+     "country": "China",
+     "geoPoint": {
+      "lat": 29.56026,
+      "lon": 106.55771
+     }
+    },
+    {
+     "facility": "Fujian Medical University Union Hospital",
+     "status": "RECRUITING",
+     "city": "Fuzhou",
+     "zip": "350001",
+     "country": "China",
+     "geoPoint": {
+      "lat": 26.06139,
+      "lon": 119.30611
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital of Sun Yat-sen University",
+     "status": "RECRUITING",
+     "city": "Guangzhou",
+     "zip": "510080",
+     "country": "China",
+     "geoPoint": {
+      "lat": 23.11667,
+      "lon": 113.25
+     }
+    },
+    {
+     "facility": "Guangdong Provincial People's Hospital",
+     "status": "RECRUITING",
+     "city": "Guangzhou",
+     "zip": "510115",
+     "country": "China",
+     "geoPoint": {
+      "lat": 23.11667,
+      "lon": 113.25
+     }
+    },
+    {
+     "facility": "The First Affiliated Hospital of Guangzhou Medical University",
+     "status": "RECRUITING",
+     "city": "Guangzhou",
+     "zip": "510120",
+     "country": "China",
+     "geoPoint": {
+      "lat": 23.11667,
+      "lon": 113.25
+     }
+    },
+    {
+     "facility": "The Second Affiliated Hospital of Zhejiang University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Hangzhou",
+     "zip": "310009",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.29365,
+      "lon": 120.16142
+     }
+    },
+    {
+     "facility": "Sir Run Run Shaw Hospital, School of Medicine, Zhejiang University",
+     "status": "RECRUITING",
+     "city": "Hangzhou",
+     "country": "China",
+     "geoPoint": {
+      "lat": 30.29365,
+      "lon": 120.16142
+     }
+    },
+    {
+     "facility": "Nanjing Brain Hospital",
+     "status": "RECRUITING",
+     "city": "Nanjing",
+     "zip": "210029",
+     "country": "China",
+     "geoPoint": {
+      "lat": 32.06167,
+      "lon": 118.77778
+     }
+    },
+    {
+     "facility": "Ruijin Hospital Shanghai Jiaotong University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Shanghai",
+     "zip": "200025",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "Huashan Hospital, Fudan University",
+     "status": "RECRUITING",
+     "city": "Shanghai",
+     "zip": "200040",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "Renji Hospital Affiliated to Shanghai Jiao Tong University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Shanghai",
+     "zip": "200127",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.22222,
+      "lon": 121.45806
+     }
+    },
+    {
+     "facility": "The Second Affiliated Hospital of Soochow University",
+     "status": "RECRUITING",
+     "city": "Suzhou",
+     "zip": "215004",
+     "country": "China",
+     "geoPoint": {
+      "lat": 31.30408,
+      "lon": 120.59538
+     }
+    },
+    {
+     "facility": "Tianjin Medical University General Hospital",
+     "status": "RECRUITING",
+     "city": "Tianjin",
+     "zip": "300052",
+     "country": "China",
+     "geoPoint": {
+      "lat": 39.14222,
+      "lon": 117.17667
+     }
+    },
+    {
+     "facility": "First Affiliated Hospital of Medical College of Xi'an Jiaotong University",
+     "status": "RECRUITING",
+     "city": "Xi'an",
+     "zip": "710061",
+     "country": "China",
+     "geoPoint": {
+      "lat": 34.25833,
+      "lon": 108.92861
+     }
+    },
+    {
+     "facility": "The Affiliated Hospital of Xuzhou Medical University",
+     "status": "RECRUITING",
+     "city": "Xuzhou",
+     "country": "China",
+     "geoPoint": {
+      "lat": 34.20442,
+      "lon": 117.28386
+     }
+    },
+    {
+     "facility": "Aarhus Universitetshospital Skejby",
+     "status": "RECRUITING",
+     "city": "Aarhus N",
+     "zip": "8200",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 56.20367,
+      "lon": 10.17317
+     }
+    },
+    {
+     "facility": "Regionshospitalet G\u00f8dstrup;Neurologisk Afdeling",
+     "status": "RECRUITING",
+     "city": "Herning",
+     "zip": "7400",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 56.13615,
+      "lon": 8.97662
+     }
+    },
+    {
+     "facility": "Bispebjerg Hospital;Neurologisk Afdeling",
+     "status": "RECRUITING",
+     "city": "K\u00f8benhavn NV",
+     "zip": "2400",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.71258,
+      "lon": 12.52343
+     }
+    },
+    {
+     "facility": "AP-HM- H\u00f4pital de La Timone",
+     "status": "RECRUITING",
+     "city": "Marseille",
+     "state": "Bouches-du-Rh\u00f4ne",
+     "zip": "13005",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "Hospices Civils de Lyon - H\u00f4pital Pierre Wertheimer",
+     "status": "RECRUITING",
+     "city": "Bron",
+     "state": "Rh\u00f4ne",
+     "zip": "69003",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.73865,
+      "lon": 4.91303
+     }
+    },
+    {
+     "facility": "CHU de Clermont-Ferrand - Site Gabriel-Montpied",
+     "status": "RECRUITING",
+     "city": "Clermont-Ferrand",
+     "zip": "63000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.77969,
+      "lon": 3.08682
+     }
+    },
+    {
+     "facility": "APHP - Hopital Henri Mondor",
+     "status": "RECRUITING",
+     "city": "Cr\u00e9teil",
+     "zip": "94010",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "CHU de Grenoble - H\u00f4pital Andr\u00e9 Michallon",
+     "status": "RECRUITING",
+     "city": "La Tronche",
+     "zip": "38700",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.20507,
+      "lon": 5.74629
+     }
+    },
+    {
+     "facility": "Hopital Roger Salengro",
+     "status": "RECRUITING",
+     "city": "Lille",
+     "zip": "59037",
+     "country": "France",
+     "geoPoint": {
+      "lat": 50.63391,
+      "lon": 3.05512
+     }
+    },
+    {
+     "facility": "CHU de Limoges - H\u00f4pital Dupuytren",
+     "status": "RECRUITING",
+     "city": "Limoges",
+     "zip": "87042",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.83362,
+      "lon": 1.24759
+     }
+    },
+    {
+     "facility": "CHU de Montpellier - H\u00f4pital Gui de Chauliac",
+     "status": "RECRUITING",
+     "city": "Montpellier",
+     "zip": "34295",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.61093,
+      "lon": 3.87635
+     }
+    },
+    {
+     "facility": "CHU de Nice Hopital Pasteur",
+     "status": "RECRUITING",
+     "city": "Nice",
+     "zip": "06002",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "APHP - Hopital de la Pitie Salpetriere",
+     "status": "RECRUITING",
+     "city": "Paris",
+     "zip": "75013",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "CHU de Toulouse - H\u00f4pital Purpan",
+     "status": "RECRUITING",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Kliniken Beelitz GmbH",
+     "status": "RECRUITING",
+     "city": "Beelitz",
+     "zip": "14547",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.23812,
+      "lon": 12.9714
+     }
+    },
+    {
+     "facility": "Charite Universit\u00e4tsmed. Berlin",
+     "status": "RECRUITING",
+     "city": "Berlin",
+     "zip": "10117",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Charite Universitaetsmedizin Berlin - Campus Benjamin Franklin",
+     "status": "RECRUITING",
+     "city": "Berlin",
+     "zip": "12203",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "St. Josef-Hospital, Klinik f\u00fcr Neurologie",
+     "status": "RECRUITING",
+     "city": "Bochum",
+     "zip": "44791",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.48165,
+      "lon": 7.21648
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum \"Carl Gustav Carus\"",
+     "status": "RECRUITING",
+     "city": "Dresden",
+     "zip": "01307",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.05089,
+      "lon": 13.73832
+     }
+    },
+    {
+     "facility": "Heinrich-Heine Universit\u00e4tsklinik D\u00fcsseldorf",
+     "status": "RECRUITING",
+     "city": "D\u00fcsseldorf",
+     "zip": "40225",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.22319,
+      "lon": 6.77927
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum Erlangen, Abteilung Molekulare Neurologie",
+     "status": "RECRUITING",
+     "city": "Erlangen",
+     "zip": "91054",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.59099,
+      "lon": 11.00783
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum Freiburg, Klinik f\u00fcr Neurologie und Neurophysiologie",
+     "status": "RECRUITING",
+     "city": "Freiburg im Breisgau",
+     "zip": "79106",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 47.9959,
+      "lon": 7.85222
+     }
+    },
+    {
+     "facility": "Medizinische Hochschule Hannover, Klinik f\u00fcr Neurologie",
+     "status": "RECRUITING",
+     "city": "Hanover",
+     "zip": "30625",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.37052,
+      "lon": 9.73322
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum Heidelberg, Neurologische Klinik, Abteilung f\u00fcr Neuroradiologie",
+     "status": "RECRUITING",
+     "city": "Heidelberg",
+     "zip": "69120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "Universit\u00e4t Des Saarlandes",
+     "status": "RECRUITING",
+     "city": "Homburg",
+     "zip": "66421",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.32637,
+      "lon": 7.33867
+     }
+    },
+    {
+     "facility": "Paracelsus Elena Klinik Kassel",
+     "status": "RECRUITING",
+     "city": "Kassel",
+     "zip": "34128",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.31667,
+      "lon": 9.5
+     }
+    },
+    {
+     "facility": "Klinikum rechts der Isar der TU M\u00fcnchen",
+     "status": "RECRUITING",
+     "city": "Munich",
+     "zip": "81675",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "LMU Klinikum, Neurologische Klinik und Poliklinik",
+     "status": "RECRUITING",
+     "city": "M\u00fcnchen",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Universitatsklinikum Munster",
+     "status": "RECRUITING",
+     "city": "M\u00fcnster",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Universitaettsklinikum T\u00fcbingen",
+     "status": "RECRUITING",
+     "city": "T\u00fcbingen",
+     "zip": "72076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum W\u00fcrzburg, Neurologische Klinik und Poliklinik",
+     "status": "RECRUITING",
+     "city": "W\u00fcrzburg",
+     "zip": "97080",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.79391,
+      "lon": 9.95121
+     }
+    },
+    {
+     "facility": "Universit\u00e0 degli studi della Campania Luigi Vanvitelli",
+     "status": "RECRUITING",
+     "city": "Naples",
+     "state": "Campania",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Az. Osp. OO.RR. S. Giovanni di Dio e Ruggi D' Aragona",
+     "status": "RECRUITING",
+     "city": "Salerno",
+     "state": "Campania",
+     "zip": "84131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.67545,
+      "lon": 14.79328
+     }
+    },
+    {
+     "facility": "Ospedale Bellaria",
+     "status": "RECRUITING",
+     "city": "Bologna",
+     "state": "Emilia-Romagna",
+     "zip": "40139",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "San Raffaele Cassino",
+     "status": "RECRUITING",
+     "city": "Cassino",
+     "state": "Lazio",
+     "zip": "03043",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.48581,
+      "lon": 13.82835
+     }
+    },
+    {
+     "facility": "IRCCS San Raffaele;Clinical Trial Center",
+     "status": "RECRUITING",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00166",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Policlinico Universitario Agostino Gemelli",
+     "status": "RECRUITING",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Irccs A.O.U.San Martino Ist",
+     "status": "RECRUITING",
+     "city": "Genoa",
+     "state": "Liguria",
+     "zip": "16132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.40478,
+      "lon": 8.94439
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Spedali Civili",
+     "status": "RECRUITING",
+     "city": "Brescia",
+     "state": "Lombardy",
+     "zip": "25100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.53558,
+      "lon": 10.21472
+     }
+    },
+    {
+     "facility": "Centro Parkinson e Parkinsonismi",
+     "status": "RECRUITING",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "IRCCS Ospedale San Raffaele",
+     "status": "RECRUITING",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "IRCCS Istituto Neurologico Carlo Besta",
+     "status": "RECRUITING",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "A.O. Universitaria Pisana",
+     "status": "RECRUITING",
+     "city": "Pisa",
+     "state": "Tuscany",
+     "zip": "56126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera di Padova",
+     "status": "RECRUITING",
+     "city": "Padova",
+     "state": "Veneto",
+     "zip": "35128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.26618,
+      "lon": 11.77208
+     }
+    },
+    {
+     "facility": "Instituto Nacional de Neurologia y Neurocirugia",
+     "status": "RECRUITING",
+     "city": "Mexico City",
+     "state": "Mexico CITY (federal District)",
+     "zip": "14390",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.42847,
+      "lon": -99.12766
+     }
+    },
+    {
+     "facility": "Hospital General de Mexico",
+     "status": "RECRUITING",
+     "city": "Mexico City",
+     "state": "Mexico CITY (federal District)",
+     "zip": "6726",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.42847,
+      "lon": -99.12766
+     }
+    },
+    {
+     "facility": "Podlaskie Centrum Psychogeriatrii",
+     "status": "WITHDRAWN",
+     "city": "Bia?ystok",
+     "zip": "15-756",
+     "country": "Poland"
+    },
+    {
+     "facility": "NZOZ Vitamed",
+     "status": "RECRUITING",
+     "city": "Bydgoszcz",
+     "zip": "85-079",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Szpital Sw. Wojciecha",
+     "status": "RECRUITING",
+     "city": "Gda?sk",
+     "zip": "80-462",
+     "country": "Poland"
+    },
+    {
+     "facility": "NEURO-CARE Sp. z o.o. Sp. Komandytowa",
+     "status": "RECRUITING",
+     "city": "Katowice",
+     "zip": "40-749",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.2597,
+      "lon": 19.02173
+     }
+    },
+    {
+     "facility": "Krakowska Akademia Neurologii Sp z o.o. Centrum Neurologii K",
+     "status": "RECRUITING",
+     "city": "Krakow",
+     "zip": "31-505",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Indywidualna Praktyka Lekarska Prof. Dr Hab. N. Med. Konrad Rejdak.",
+     "status": "RECRUITING",
+     "city": "Lublin",
+     "zip": "20-410",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Instytut Zdrowia Dr Boczarska-Jedynak Sp. z o.o. Sp. k.",
+     "status": "RECRUITING",
+     "city": "O\u015bwi\u0119cim",
+     "zip": "32-600",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.03437,
+      "lon": 19.21037
+     }
+    },
+    {
+     "facility": "Nmedis sp. z o.o.",
+     "status": "RECRUITING",
+     "city": "Rzesz\u00f3w",
+     "zip": "35-232",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.04132,
+      "lon": 21.99901
+     }
+    },
+    {
+     "facility": "NeuroProtect",
+     "status": "RECRUITING",
+     "city": "Warsaw",
+     "zip": "01-684",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Mazowiecki Szpital Br\u00f3dnowski w Warszawie Sp. z o.o.",
+     "status": "RECRUITING",
+     "city": "Warsaw",
+     "zip": "03-242",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Hospital de Braga",
+     "status": "RECRUITING",
+     "city": "Braga",
+     "zip": "4710-243",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.5514,
+      "lon": -8.42311
+     }
+    },
+    {
+     "facility": "Hospital da Luz Coimbra",
+     "status": "RECRUITING",
+     "city": "Coimbra",
+     "zip": "3020-479",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 40.20686,
+      "lon": -8.41996
+     }
+    },
+    {
+     "facility": "Hospital Dr. N\u00e9lio Mendon\u00e7a;Servi\u00e7o de Neurologia",
+     "status": "RECRUITING",
+     "city": "Funchal",
+     "zip": "9004-514",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 32.66568,
+      "lon": -16.92547
+     }
+    },
+    {
+     "facility": "Hospital da Senhora da Oliveira-Guimar\u00e3es",
+     "status": "RECRUITING",
+     "city": "Guimar\u00e3es",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.44443,
+      "lon": -8.29619
+     }
+    },
+    {
+     "facility": "Hospital de Santa Maria",
+     "status": "RECRUITING",
+     "city": "Lisbon",
+     "zip": "1649-035",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Hospital Pedro Hispano",
+     "status": "RECRUITING",
+     "city": "Matosinhos Municipality",
+     "zip": "4464-513",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.18207,
+      "lon": -8.68908
+     }
+    },
+    {
+     "facility": "CNS - Campus Neurol\u00f3gico",
+     "status": "RECRUITING",
+     "city": "Torres Vedras",
+     "zip": "2560-280",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 39.09109,
+      "lon": -9.2586
+     }
+    },
+    {
+     "facility": "Severance Hospital, Yonsei University Health System",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "03722",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Asan Medical Center",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "05505",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Samsung Medical Center",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "06351",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Boramae Medical Center",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "07061",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Korea University Guro Hospital",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "08308",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Seoul National University Hospital",
+     "status": "RECRUITING",
+     "city": "Seoul",
+     "zip": "110-744",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Hospital General Universitario de Elche",
+     "status": "RECRUITING",
+     "city": "Elche",
+     "state": "Alicante",
+     "zip": "03203",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 38.26218,
+      "lon": -0.70107
+     }
+    },
+    {
+     "facility": "Hospital General De Catalunya",
+     "status": "RECRUITING",
+     "city": "Sant Cugat del Vall\u00e8s",
+     "state": "Barcelona",
+     "zip": "08195",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.47063,
+      "lon": 2.08611
+     }
+    },
+    {
+     "facility": "Policlinica Guipuzcoa",
+     "status": "RECRUITING",
+     "city": "Donostia / San Sebastian",
+     "state": "Guipuzcoa",
+     "zip": "20009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.31283,
+      "lon": -1.97499
+     }
+    },
+    {
+     "facility": "Complejo Hospitalario Universitario A Coru\u00f1a",
+     "status": "RECRUITING",
+     "city": "A Coru\u00f1a",
+     "state": "LA Coruna",
+     "zip": "15006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.37135,
+      "lon": -8.396
+     }
+    },
+    {
+     "facility": "Hospital Universitario Fundaci\u00f3n Alcorc\u00f3n",
+     "status": "RECRUITING",
+     "city": "Alcorc\u00f3n",
+     "state": "Madrid",
+     "zip": "28922",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.34582,
+      "lon": -3.82487
+     }
+    },
+    {
+     "facility": "Hospital Quiron de Madrid",
+     "status": "RECRUITING",
+     "city": "Pozuelo de Alarc\u00f3n",
+     "state": "Madrid",
+     "zip": "28223",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.43293,
+      "lon": -3.81338
+     }
+    },
+    {
+     "facility": "Hospital Universitari Vall d Hebron",
+     "status": "RECRUITING",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Clinic Barcelona",
+     "status": "RECRUITING",
+     "city": "Barcelona",
+     "zip": "08036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Ruber Juan Bravo",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario de La Princesa",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Univ 12 de Octubre",
+     "status": "RECRUITING",
+     "city": "Madrid",
+     "zip": "28041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Regional Universitario de Malaga ? Hospital General",
+     "status": "WITHDRAWN",
+     "city": "M\u00e1laga",
+     "zip": "29009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen del Rocio",
+     "status": "RECRUITING",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Changhua Christian Hospital",
+     "status": "RECRUITING",
+     "city": "Changhua County",
+     "zip": "500",
+     "country": "Taiwan"
+    },
+    {
+     "facility": "China Medical University Hospital",
+     "status": "RECRUITING",
+     "city": "North Dist.",
+     "zip": "40447",
+     "country": "Taiwan"
+    },
+    {
+     "facility": "National Cheng Kung University Hospital",
+     "status": "RECRUITING",
+     "city": "Tainan",
+     "zip": "704",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 22.99259,
+      "lon": 120.20507
+     }
+    },
+    {
+     "facility": "National Taiwan University Hospital",
+     "status": "RECRUITING",
+     "city": "Taipei",
+     "zip": "100",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Taipei Veterans General Hospital",
+     "status": "RECRUITING",
+     "city": "Taipei",
+     "zip": "11217",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Chang Gung Memorial Hospital - Linkou",
+     "status": "RECRUITING",
+     "city": "Taoyuan City",
+     "zip": "333",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 24.99368,
+      "lon": 121.29696
+     }
+    },
+    {
+     "facility": "Ninewells Hospital, Dundee- Scotland",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Dundee",
+     "zip": "DD2 1SY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 56.46913,
+      "lon": -2.97489
+     }
+    },
+    {
+     "facility": "Royal Devon and Exeter Hospital (Wonford)",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Exeter",
+     "zip": "EX2 5DW",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.7236,
+      "lon": -3.52751
+     }
+    },
+    {
+     "facility": "Royal London Hospital",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "London",
+     "zip": "E1 1FR",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Charing Cross Hospital",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "London",
+     "zip": "W6 8RF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Campus for Ageing and Vitality",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Newcastle",
+     "zip": "NE4 5PL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 54.21804,
+      "lon": -5.88979
+     }
+    },
+    {
+     "facility": "Oxford University Hospitals NHS Foundation Trust",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Oxford",
+     "zip": "OX3 7LE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.75222,
+      "lon": -1.25596
+     }
+    },
+    {
+     "facility": "Plymouth Hospitals NHS Trust - Derriford Hospital",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Plymouth,Devon",
+     "zip": "PL6 8DH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.37153,
+      "lon": -4.14305
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "42208564",
+     "type": "DERIVED",
+     "citation": "Nikolcheva T, Pagano G, Anzures-Cabrera J, Trundell D, Kustermann T, Simuni T, Marek K, Pavese N, Seppi K, Stocchi F, Postuma RB, Pross N, Monnet A, Respondek G, Schlegel V, Boak L, Rutten-Jacobs L, Kerchner GA, Brundin P, Svoboda H, Bonni A; PADOVA Investigators; Prasinezumab Study Group. Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study. Lancet. 2026 May 30;407(10544):2227-2240. doi: 10.1016/S0140-6736(26)00865-2."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "Please use this form to submit your questions for a faster response: https://www.gene.com/contact-us/submit-medical-inquiry. Do not include or attach any medical records when emailing or completing the form. A nurse will respond within 24 business hours.",
+     "url": "https://www.gene.com/contact-us/submit-medical-inquiry"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "For eligible studies, qualified researchers may request access to individual patient level clinical data. See Roche's commitment to transparency of clinical study information here: https://go.roche.com/data\\_sharing"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D010300",
+     "term": "Parkinson Disease"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D020734",
+     "term": "Parkinsonian Disorders"
+    },
+    {
+     "id": "D001480",
+     "term": "Basal Ganglia Diseases"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D009069",
+     "term": "Movement Disorders"
+    },
+    {
+     "id": "D000080874",
+     "term": "Synucleinopathies"
+    },
+    {
+     "id": "D019636",
+     "term": "Neurodegenerative Diseases"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

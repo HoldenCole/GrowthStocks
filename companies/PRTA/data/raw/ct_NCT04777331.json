@@ -1,0 +1,5093 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04777331",
+   "orgStudyIdInfo": {
+    "id": "BN42358"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2020-004997-23",
+     "type": "EUDRACT_NUMBER"
+    },
+    {
+     "id": "2023-507132-21-00",
+     "type": "CTIS"
+    }
+   ],
+   "organization": {
+    "fullName": "Hoffmann-La Roche",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Study to Evaluate the Efficacy and Safety of Intravenous Prasinezumab in Participants With Early Parkinson's Disease",
+   "officialTitle": "A Phase IIB, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Intravenous Prasinezumab in Participants With Early Parkinson's Disease",
+   "acronym": "PADOVA"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-11",
+   "overallStatus": "ACTIVE_NOT_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2021-05-05",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2024-09-11",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2031-06-30",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2021-02-26",
+   "studyFirstSubmitQcDate": "2021-02-26",
+   "studyFirstPostDateStruct": {
+    "date": "2021-03-02",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2025-09-09",
+   "resultsFirstSubmitQcDate": "2025-11-17",
+   "resultsFirstPostDateStruct": {
+    "date": "2025-12-02",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-30",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-12-02",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Hoffmann-La Roche",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Prothena Biosciences Limited",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This is a multicenter, randomized, double-blind, placebo-controlled study that will evaluate the efficacy and safety of intravenous (IV) prasinezumab versus placebo in participants with Early Parkinson's Disease (PD) who are on stable symptomatic PD medication."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Parkinsons Disease"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 586,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Prasinezumab",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive an IV infusion of prasinezumab every 4 weeks (Q4W).\n\nParticipants will enter into the optional Open Label Extension (OLE) once the double-blind treatment period has completed.",
+     "interventionNames": [
+      "Drug: Prasinezumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive placebo as an IV infusion Q4W.",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Prasinezumab",
+     "description": "Prasinezumab will be administered as an IV infusion to participants Q4W.",
+     "armGroupLabels": [
+      "Prasinezumab"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Prasinezumab placebo will be administered to participants.",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "DBT Period: Time to Confirmed Motor Progression Event Assessed by Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III",
+     "description": "Time to confirmed motor progression event was the first time point of a worsening event defined as either \\>= 5 points increase in MDS-UPDRS Part III score (assessed in \"OFF\" medication state) from baseline sustained over 2 consecutive assessments or a change in medication after first occurrence of \\>= 5 points increase in MDS-UPDRS Part III score from baseline \\& before follow-up assessment. MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. The total MDS-UPDRS Part III score (ranging from 0 to 132) is calculated by summing these 33 individual ratings, with higher scores indicating severe impairment.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "DBT Period: Time-to-worsening of Participant's Motor Function as Reported by the Participant in the Presence of a Confirmed Motor Progression Event",
+     "description": "Time to worsening of the motor function was defined as \u22653 points increase in MDS-UPDRS Part II score from baseline in the presence of a confirmed motor progression event. For the confirmed motor progression event the definition is as per primary endpoint definition. MDS-UPDRS Part II assesses motor experiences of daily living \\& contained 13 questions answered by participant. For each question a numeric score is assigned between 0-4, 0 = Normal, 1=Slight, 2=Mild, 3=Moderate, 4=Severe. Score range: 0 to 52 with higher score=severe impairment.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Time to Meaningful Worsening in Participant Global Impression of Change (PGI-C) Overall Disease Subscale",
+     "description": "The PGI is a measure commonly used in PD clinical trials to provide a concise assessment of overall health state. The change component (PGI-C) was intended to measure health state changes as reported by the participant on a 7-point scale (1=Very much improved to 7=Very much worse). The meaningfulness of the change was assessed and reported by the participant.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Time to Meaningful Worsening in Clinician Global Impression of Change (CGI-C) Overall Disease Subscale",
+     "description": "The CGI was a measure commonly used in PD clinical trials to provide a concise assessment of overall health state. The change component (CGI-C) was intended to measure health state changes as reported by the clinician on a 7-point scale (1=Very much improved to 7=Very much worse).",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Time to Onset of Motor Complications as Assessed Through MDS-UPDRS Part IV",
+     "description": "MDS-UPDRS Part IV assessed motor complications of symptomatic treatment, dyskinesias, and motor fluctuations. The rater completed this assessment only for participants on L-Dopa treatment.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Change in Motor Function From Baseline to Week 76, as Measured by the MDS-UPDRS Part III Score",
+     "description": "MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. The total MDS-UPDRS Part III score (ranging from 0 to 132) is calculated by summing these 33 individual ratings, with higher scores indicating severe impairment.",
+     "timeFrame": "From baseline up to Week 76"
+    },
+    {
+     "measure": "DBT Period: Change in Bradykinesia and Rigidity From Baseline to Week 76, as Measured by the MDS-UPDRS Part III Bradykinesia and Rigidity Subscore",
+     "description": "MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. For bradykinesia, subscore ranges from 0 to 52, while rigidity subscore ranges from 0 to 20, with higher scores indicating greater impairment. Change in bradykinesia and rigidity was assessed in \"OFF\" medication state. Adjusted mean is reported here.",
+     "timeFrame": "From baseline up to Week 76"
+    },
+    {
+     "measure": "DBT Period: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product. SAE is any significant hazard, contraindication, or side effect that is fatal or life-threatening, requires hospitalization or prolongation of an existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, is medically significant or requires intervention. Number of participants with atleast 1 AE and SAE are reported here.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Number of Participants With Adverse Events of Special Interest (AESI)",
+     "description": "An AE was any untoward medical occurrence in participant administered a pharmaceutical product \\& which does not necessarily have to have a causal relationship with treatment. It can therefore be any unfavorable and unintended sign (including abnormal laboratory values/ abnormal clinical test results), symptoms/disease temporally associated with use of pharmaceutical product, whether/not considered related to product. AESIs included potential drug-induced liver injury that include an elevated alanine transaminase (ALT) \\& aspartate aminotransferase (AST) in combination with either an elevated bilirubin/clinical jaundice defined by Hy's law and suspected transmission of an infectious agent by study drug.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Number of Participants With Treatment Discontinuation Due to AEs",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Number of Participants With Infusion Related Reactions (IRRs)",
+     "description": "IRRs were defined as any signs and symptoms (AEs) occurring during infusion and/or within 24 hours administration after the end of infusion and were considered related to study treatment by the investigator. Symptoms include flushing, rash, respiratory difficulty, hypotension, tachycardia.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Number of Participants With in Suicidal Ideation, as Measured by the Columbia-Suicide Severity Rating Scale (C-SSRS)",
+     "description": "C-SSRS=assessment tool used to assess lifetime suicidality of participant (at baseline) as well as any new instances of suicidality (C-SSRS since last visit). Structured interview prompts recollection of suicidal ideation, including intensity of ideation, behavior, and attempts with actual/potential lethality. Categories have binary responses (yes/no) and include Wish to be Dead; Non-specific Active Suicidal Thoughts; Active Suicidal Ideation with Any Methods (Not Plan) without Intent to Act; Active Suicidal Ideation with Some Intent to Act, without Specific Plan; Active Suicidal Ideation with Specific Plan and Intent, Preparatory Acts and Behavior; Aborted Attempt; Interrupted Attempt; Actual Attempt (non-fatal); Completed Suicide. Suicidal ideation/behavior is indicated by a \"yes\" answer to any of the listed categories. Score of 0 is assigned if no suicide risk is present. Score of 1 or higher= suicidal ideation or behavior. Categories with non-zero values are only reported here.",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "DBT Period: Maximum Observed Concentration at Steady-state (Cmax,SS)",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76"
+    },
+    {
+     "measure": "DBT Period: Minimum Observed Concentration at Steady-state (Cmin,SS)",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76"
+    },
+    {
+     "measure": "DBT Period: Area Under the Serum Concentration Time Curve Over the Dosing Interval (AUCTau,SS)",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76"
+    },
+    {
+     "measure": "DBT Period: Percentage of Participants With Anti-Drug Antibodies (ADAs) at Baseline and Post-Treatment",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks"
+    },
+    {
+     "measure": "OLE Period: Number of Participants With AEs and SAEs",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product. SAE is any significant hazard, contraindication, or side effect that is fatal or life-threatening, requires hospitalization or prolongation of an existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, is medically significant or requires intervention.",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)"
+    },
+    {
+     "measure": "OLE Period: Number of Participants With AESI",
+     "description": "An AE was any untoward medical occurrence in participant administered a pharmaceutical product \\& which does not necessarily have to have a causal relationship with treatment. It can therefore be any unfavorable and unintended sign (including abnormal laboratory values/ abnormal clinical test results), symptoms/disease temporally associated with use of pharmaceutical product, whether/not considered related to product. AESIs included potential drug-induced liver injury that include an elevated ALT \\& AST in combination with either an elevated bilirubin/clinical jaundice defined by Hy's law and suspected transmission of an infectious agent by study drug.",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)"
+    },
+    {
+     "measure": "OLE Period: Number of Participants With IRRs",
+     "description": "IRRs were defined as any signs and symptoms (AEs) occurring during infusion and/or within 24 hours administration after the end of infusion and were considered related to study treatment by the investigator. Symptoms include flushing, rash, respiratory difficulty, hypotension, tachycardia.",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)"
+    },
+    {
+     "measure": "OLE Period: Number of Participants With in Suicidal Ideation, as Measured by the C-SSRS",
+     "description": "C-SSRS=assessment tool used to assess lifetime suicidality of participant (at baseline) as well as any new instances of suicidality (C-SSRS since last visit). Structured interview prompts recollection of suicidal ideation, including intensity of ideation, behavior, and attempts with actual/potential lethality. Categories have binary responses (yes/no) and include Wish to be Dead; Non-specific Active Suicidal Thoughts; Active Suicidal Ideation with Any Methods (Not Plan) without Intent to Act; Active Suicidal Ideation with Some Intent to Act, without Specific Plan; Active Suicidal Ideation with Specific Plan and Intent, Preparatory Acts and Behavior; Aborted Attempt; Interrupted Attempt; Actual Attempt (non-fatal); Completed Suicide. Suicidal ideation/behavior is indicated by a \"yes\" answer to any of the listed categories. Score of 0 is assigned if no suicide risk is present. Score of 1 or higher= suicidal ideation or behavior.",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of idiopathic PD based on MDS criteria with bradykinesia plus one of the other cardinal signs of PD (resting tremor, rigidity), without any other known or suspected cause of parkinsonism\n* On symptomatic PD medication, with stable doses for at least 3 months prior to baseline\n* A diagnosis of PD for at least 3 months to maximum 3 years at screening\n* MDS-UPDRS Part IV score of 0 at screening and prior to randomization\n* Hoehn and Yahr (H\\&Y) Stage I or II in OFF medication state at screening and prior to randomization\n* Dopamine transporter imaging with single photon emission computed tomography (DaT-SPECT) imaging consistent with dopamine transporter deficit, as assessed by the central reader\n* No anticipated changes in PD medication from baseline throughout the study duration based on clinical status during screening\n* Willingness and ability to use a smartphone application to measure PD-related symptoms for the duration of the study\n* Willingness and ability to wear a smartwatch to measure PD-related motor signs\n\nExclusion Criteria:\n\n* Medical history indicating a Parkinsonian syndrome other than idiopathic PD\n* Diagnosis of PD dementia\n* Diagnosis of a significant neurologic disease other than PD\n* Within the last year, unstable or clinically significant cardiovascular disease\n* Uncontrolled hypertension\n* Drug and/or alcohol abuse within 12 months prior to screening, in the investigator's judgment (Nicotine is allowed, Marijuana use is not allowed)\n* Clinically significant abnormalities in laboratory test results at the screening visit, including hepatic and renal panels, complete blood count, chemistry panel and urinalysis\n* Allergy to any of the components of prasinezumab, a known hypersensitivity, or a previous IRR following administration of any other monoclonal antibody\n* Any contraindications to obtaining a brain magnetic resonance imaging (MRI)\n* Any contraindications to DaT-SPECT imaging",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "50 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "University of Alabama at Birmingham",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35294",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Barrow Neurological Institute",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85013",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Neurology Center of North Orange County",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "UC San Diego",
+     "city": "La Jolla",
+     "state": "California",
+     "zip": "92037",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.84727,
+      "lon": -117.2742
+     }
+    },
+    {
+     "facility": "Keck School of Medicine of USC",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90033",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Cedars Sinai Medical Center",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90048",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "University of California San Francisco",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94143",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "CenExel Rocky Mountain Clinical Research, LLC",
+     "city": "Englewood",
+     "state": "Colorado",
+     "zip": "80113",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64777,
+      "lon": -104.98776
+     }
+    },
+    {
+     "facility": "Institute for Neurodegenerative Disorders",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "JEM Research LLC",
+     "city": "Atlantis",
+     "state": "Florida",
+     "zip": "33462",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.5909,
+      "lon": -80.10088
+     }
+    },
+    {
+     "facility": "Parkinson's Disease and Movement Disorders Center of Boca Raton",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33486",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Renstar Medical Research",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34470",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "University of South Florida",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33613-4706",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Charter Research - Winter Park/Orlando",
+     "city": "Winter Park",
+     "state": "Florida",
+     "zip": "32792",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.6,
+      "lon": -81.33924
+     }
+    },
+    {
+     "facility": "Northwestern University Feinberg School Of Medicine",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Southern Illinois University, School of Medicine",
+     "city": "Springfield",
+     "state": "Illinois",
+     "zip": "62702",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.80172,
+      "lon": -89.64371
+     }
+    },
+    {
+     "facility": "University of Kansas Medical Center",
+     "city": "Kansas City",
+     "state": "Kansas",
+     "zip": "66160",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.11417,
+      "lon": -94.62746
+     }
+    },
+    {
+     "facility": "Massachusetts General Hospital",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02114-2759",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Quest Research Institute",
+     "city": "Farmington Hills",
+     "state": "Michigan",
+     "zip": "48334",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.48531,
+      "lon": -83.37716
+     }
+    },
+    {
+     "facility": "Henry Ford Hospital",
+     "city": "West Bloomfield",
+     "state": "Michigan",
+     "zip": "48322",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.56891,
+      "lon": -83.38356
+     }
+    },
+    {
+     "facility": "Dent Neurological Institute",
+     "city": "Amherst",
+     "state": "New York",
+     "zip": "14226",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.97839,
+      "lon": -78.79976
+     }
+    },
+    {
+     "facility": "Cleveland Clinic",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "The Movement Disorder Clinic of Oklahoma",
+     "city": "Tulsa",
+     "state": "Oklahoma",
+     "zip": "74136",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.15398,
+      "lon": -95.99277
+     }
+    },
+    {
+     "facility": "University Pennsylvania Hospital",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Texas Neurology PA",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Baylor College of Medicine Medical Center",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Central Texas Neurology Consultants",
+     "city": "Round Rock",
+     "state": "Texas",
+     "zip": "78681",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.50826,
+      "lon": -97.6789
+     }
+    },
+    {
+     "facility": "University of Vermont Medical Center",
+     "city": "Burlington",
+     "state": "Vermont",
+     "zip": "05401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.47588,
+      "lon": -73.21207
+     }
+    },
+    {
+     "facility": "Sentara Neurology Specialists",
+     "city": "Norfolk",
+     "state": "Virginia",
+     "zip": "23507",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.84681,
+      "lon": -76.28522
+     }
+    },
+    {
+     "facility": "EvergreenHealth Investigational Drug Services",
+     "city": "Kirkland",
+     "state": "Washington",
+     "zip": "98034",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.68149,
+      "lon": -122.20874
+     }
+    },
+    {
+     "facility": "Inland Northwest Research",
+     "city": "Spokane",
+     "state": "Washington",
+     "zip": "99202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.65966,
+      "lon": -117.42908
+     }
+    },
+    {
+     "facility": "Medizinische Universit\u00e4t Graz",
+     "city": "Graz",
+     "zip": "8036",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.06733,
+      "lon": 15.44197
+     }
+    },
+    {
+     "facility": "Uniklinik fuer Neurologie, Medizinische Universitaet Innsbruck",
+     "city": "Innsbruck",
+     "zip": "6020",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.26266,
+      "lon": 11.39454
+     }
+    },
+    {
+     "facility": "Klinik Ottakring",
+     "city": "Vienna",
+     "zip": "1160",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20849,
+      "lon": 16.37208
+     }
+    },
+    {
+     "facility": "Toronto Memory Program",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M3B 2S7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Toronto Western Hospital",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5T 2S8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Clinique Neuro Outaouais",
+     "city": "Gatineau",
+     "state": "Quebec",
+     "zip": "J8Y 1W2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.47723,
+      "lon": -75.70164
+     }
+    },
+    {
+     "facility": "Montreal Neurological Institute and Hospital",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H3A 2B4",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Groupe Hospitalier Pellegrin",
+     "city": "Bordeaux",
+     "zip": "33000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.84124,
+      "lon": -0.58046
+     }
+    },
+    {
+     "facility": "Groupement Hospitalier Est - H\u00f4pital Neurologique",
+     "city": "Bron",
+     "zip": "69677",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.73865,
+      "lon": 4.91303
+     }
+    },
+    {
+     "facility": "Hopital Gabriel Montpied",
+     "city": "Clermont-Ferrand",
+     "zip": "63003",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.77969,
+      "lon": 3.08682
+     }
+    },
+    {
+     "facility": "H\u00f4pital Henri Mondor",
+     "city": "Cr\u00e9teil",
+     "zip": "94000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "H\u00f4pital Michallon - Centre d'Investigation Clinique",
+     "city": "Grenoble",
+     "zip": "38043",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.17869,
+      "lon": 5.71479
+     }
+    },
+    {
+     "facility": "CHU de Limoges - H\u00f4pital Dupuytren",
+     "city": "Limoges",
+     "zip": "87042",
+     "country": "France",
+     "geoPoint": {
+      "lat": 45.83362,
+      "lon": 1.24759
+     }
+    },
+    {
+     "facility": "hopital de la Timone",
+     "city": "Marseille",
+     "zip": "13385",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "CHU Gui de Chauliac",
+     "city": "Montpellier",
+     "zip": "34000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.61093,
+      "lon": 3.87635
+     }
+    },
+    {
+     "facility": "CHU de Nice Hopital Pasteur",
+     "city": "Nice",
+     "zip": "06002",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.70313,
+      "lon": 7.26608
+     }
+    },
+    {
+     "facility": "Hopital Pitie-Salpetriere APHP",
+     "city": "Paris",
+     "zip": "75013",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "CHU Poitiers",
+     "city": "Poitiers",
+     "zip": "86021",
+     "country": "France",
+     "geoPoint": {
+      "lat": 46.58261,
+      "lon": 0.34348
+     }
+    },
+    {
+     "facility": "CHU Rouen Charles Nicolle",
+     "city": "Rouen",
+     "zip": "76031",
+     "country": "France",
+     "geoPoint": {
+      "lat": 49.44313,
+      "lon": 1.09932
+     }
+    },
+    {
+     "facility": "CHU de Nantes - Hopital Laennec",
+     "city": "Saint-Herblain",
+     "zip": "44800",
+     "country": "France",
+     "geoPoint": {
+      "lat": 47.21154,
+      "lon": -1.651
+     }
+    },
+    {
+     "facility": "CHU Strasbourg Hpital Hautepierre",
+     "city": "Strasbourg",
+     "zip": "67098",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.58392,
+      "lon": 7.74553
+     }
+    },
+    {
+     "facility": "CIC - H\u00f4pital Purpan",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Universit\u00e0 degli studi della Campania Luigi Vanvitelli",
+     "city": "Naples",
+     "state": "Campania",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Az. Osp. OO.RR. S. Giovanni di Dio e Ruggi D' Aragona",
+     "city": "Salerno",
+     "state": "Campania",
+     "zip": "84131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.67545,
+      "lon": 14.79328
+     }
+    },
+    {
+     "facility": "Ospedale Bellaria",
+     "city": "Bologna",
+     "state": "Emilia-Romagna",
+     "zip": "40139",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "IRCCS San Raffaele;Clinical Trial Center",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00166",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Policlinico Universitario Agostino Gemelli",
+     "city": "Rome",
+     "state": "Lazio",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Irccs A.O.U.San Martino Ist",
+     "city": "Genoa",
+     "state": "Liguria",
+     "zip": "16132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.40478,
+      "lon": 8.94439
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Spedali Civili",
+     "city": "Brescia",
+     "state": "Lombardy",
+     "zip": "25100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.53558,
+      "lon": 10.21472
+     }
+    },
+    {
+     "facility": "IRCCS Ospedale San Raffaele",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20132",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "IRCCS Istituto Neurologico Carlo Besta",
+     "city": "Milan",
+     "state": "Lombardy",
+     "zip": "20133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "IRCCS Neuromed",
+     "city": "Pozzilli (IS)",
+     "state": "Molise",
+     "zip": "86077",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.51142,
+      "lon": 14.06252
+     }
+    },
+    {
+     "facility": "A.O.U. Policlinico \"G.Rodolico - San Marco\"",
+     "city": "Catania",
+     "state": "Sicily",
+     "zip": "95123",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 37.49223,
+      "lon": 15.07041
+     }
+    },
+    {
+     "facility": "A.O. Universitaria Pisana",
+     "city": "Pisa",
+     "state": "Tuscany",
+     "zip": "56126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "AO di Perugia - Ospedale S. Maria della Misericordia",
+     "city": "Perugia",
+     "state": "Umbria",
+     "zip": "06156",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.1122,
+      "lon": 12.38878
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera S. Maria",
+     "city": "Terni",
+     "state": "Umbria",
+     "zip": "05100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.56335,
+      "lon": 12.64329
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera di Padova",
+     "city": "Padova",
+     "state": "Veneto",
+     "zip": "35128",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.26618,
+      "lon": 11.77208
+     }
+    },
+    {
+     "facility": "Centre Hospitalier de Luxembourg",
+     "city": "Luxembourg",
+     "zip": "1210",
+     "country": "Luxembourg",
+     "geoPoint": {
+      "lat": 49.60982,
+      "lon": 6.13268
+     }
+    },
+    {
+     "facility": "NeuroKlinika Gabinet Lekarski Prof. Andrzej Bogucki",
+     "city": "?\u00f3d?",
+     "zip": "90-640",
+     "country": "Poland"
+    },
+    {
+     "facility": "NZOZ Vitamed",
+     "city": "Bydgoszcz",
+     "zip": "85-079",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 53.1235,
+      "lon": 18.00762
+     }
+    },
+    {
+     "facility": "Szpital Sw. Wojciecha",
+     "city": "Gda?sk",
+     "zip": "80-462",
+     "country": "Poland"
+    },
+    {
+     "facility": "Krakowska Akademia Neurologii Sp z o.o. Centrum Neurologii K",
+     "city": "Krakow",
+     "zip": "31-505",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.06143,
+      "lon": 19.93658
+     }
+    },
+    {
+     "facility": "Indywidualna Praktyka Lekarska Prof. Dr Hab. N. Med. Konrad Rejdak.",
+     "city": "Lublin",
+     "zip": "20-016",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 51.25058,
+      "lon": 22.57009
+     }
+    },
+    {
+     "facility": "Nmedis sp. z o.o.",
+     "city": "Rzesz\u00f3w",
+     "zip": "35-232",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 50.04132,
+      "lon": 21.99901
+     }
+    },
+    {
+     "facility": "Samodzielny Publiczny Szpital Kliniczny im. prof. Orlowskiego",
+     "city": "Warsaw",
+     "zip": "00-416",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Centrum Medyczne NeuroProtect",
+     "city": "Warsaw",
+     "zip": "01-684",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Mazowiecki Szpital Br\u00f3dnowski w Warszawie Sp. z o.o.",
+     "city": "Warsaw",
+     "zip": "03-242",
+     "country": "Poland",
+     "geoPoint": {
+      "lat": 52.22977,
+      "lon": 21.01178
+     }
+    },
+    {
+     "facility": "Hospital General Universitario de Elche",
+     "city": "Elche",
+     "state": "Alicante",
+     "zip": "03203",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 38.26218,
+      "lon": -0.70107
+     }
+    },
+    {
+     "facility": "Hospital General De Catalunya",
+     "city": "Sant Cugat del Vall\u00e8s",
+     "state": "Barcelona",
+     "zip": "8195",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.47063,
+      "lon": 2.08611
+     }
+    },
+    {
+     "facility": "Policl\u00ednica Guipuzkoa",
+     "city": "Donosti-San Sebasti\u00e1n",
+     "state": "Guipuzcoa",
+     "zip": "20014",
+     "country": "Spain"
+    },
+    {
+     "facility": "Complejo Hospitalario Universitario A Coru\u00f1a (CHUAC)",
+     "city": "A Coru\u00f1a",
+     "state": "LA Coruna",
+     "zip": "15006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.37135,
+      "lon": -8.396
+     }
+    },
+    {
+     "facility": "Hospital Universitario Fundaci\u00f3n Alcorc\u00f3n",
+     "city": "Alcorc\u00f3n",
+     "state": "Madrid",
+     "zip": "28922",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.34582,
+      "lon": -3.82487
+     }
+    },
+    {
+     "facility": "HM Universitario Puerta del Sur CINAC (C.Integ.Neuroc);",
+     "city": "M\u00f3stoles",
+     "state": "Madrid",
+     "zip": "28938",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.32234,
+      "lon": -3.86496
+     }
+    },
+    {
+     "facility": "Hospital Quiron de Madrid",
+     "city": "Pozuelo de Alarc\u00f3n",
+     "state": "Madrid",
+     "zip": "28223",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.43293,
+      "lon": -3.81338
+     }
+    },
+    {
+     "facility": "Clinica Universidad de Navarra",
+     "city": "Pamplona",
+     "state": "Navarre",
+     "zip": "31008",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 42.81687,
+      "lon": -1.64323
+     }
+    },
+    {
+     "facility": "Hospital Virgen del Puerto",
+     "city": "Plasencia",
+     "state": "Palencia",
+     "zip": "10600",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.03116,
+      "lon": -6.08845
+     }
+    },
+    {
+     "facility": "Hospital de Cruces",
+     "city": "Barakaldo",
+     "state": "Vizcaya",
+     "zip": "48903",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.29639,
+      "lon": -2.98813
+     }
+    },
+    {
+     "facility": "Hospital Vall d'Hebron",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Clinic Servicio de Neurologia",
+     "city": "Barcelona",
+     "zip": "08036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital de la Santa Creu i Sant Pau",
+     "city": "Barcelona",
+     "zip": "08041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Universitario de Burgos. Servicio de Neurolog\u00eda",
+     "city": "Burgos",
+     "zip": "09006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 42.34106,
+      "lon": -3.70184
+     }
+    },
+    {
+     "facility": "Hospital Ruber Juan Bravo",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario de la Princesa",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital General Universitario Gregorio Mara\u00f1on",
+     "city": "Madrid",
+     "zip": "28007",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario Cl\u00ednico San Carlos",
+     "city": "Madrid",
+     "zip": "28040",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitario 12 de Octubre",
+     "city": "Madrid",
+     "zip": "28041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Regional Universitario Carlos Haya",
+     "city": "M\u00e1laga",
+     "zip": "29010",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen Macarena",
+     "city": "Seville",
+     "zip": "41009",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital Virgen del Roc\u00edo",
+     "city": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital Universitario Dr. Peset",
+     "city": "Valencia",
+     "zip": "46017",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Hospital Universitari i Politecnic La Fe",
+     "city": "Valencia",
+     "zip": "46026",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Servicio de Neurolog\u00eda Hospital Viamed Montecanal.",
+     "city": "Zaragoza",
+     "zip": "50012",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.65606,
+      "lon": -0.87734
+     }
+    },
+    {
+     "facility": "Ninewells Hospital, Dundee- Scotland",
+     "city": "Dundee",
+     "zip": "DD2 1SY",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 56.46913,
+      "lon": -2.97489
+     }
+    },
+    {
+     "facility": "Kings College Hospital",
+     "city": "London",
+     "zip": "SE5 9RS",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Charing Cross Hospital",
+     "city": "London",
+     "zip": "W6 8RF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Campus for Ageing and Vitality",
+     "city": "Newcastle",
+     "zip": "NE4 5PL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 54.21804,
+      "lon": -5.88979
+     }
+    },
+    {
+     "facility": "Oxford University Hospitals NHS Foundation Trust",
+     "city": "Oxford",
+     "zip": "OX3 7LE",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.75222,
+      "lon": -1.25596
+     }
+    },
+    {
+     "facility": "North West Anglia NHS Foundation Trust",
+     "city": "Peterborough",
+     "zip": "PE3 9GZ",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.57364,
+      "lon": -0.24777
+     }
+    },
+    {
+     "facility": "Derriford Hospital",
+     "city": "Plymouth",
+     "zip": "PL6 8DH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.37153,
+      "lon": -4.14305
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "42208564",
+     "type": "DERIVED",
+     "citation": "Nikolcheva T, Pagano G, Anzures-Cabrera J, Trundell D, Kustermann T, Simuni T, Marek K, Pavese N, Seppi K, Stocchi F, Postuma RB, Pross N, Monnet A, Respondek G, Schlegel V, Boak L, Rutten-Jacobs L, Kerchner GA, Brundin P, Svoboda H, Bonni A; PADOVA Investigators; Prasinezumab Study Group. Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study. Lancet. 2026 May 30;407(10544):2227-2240. doi: 10.1016/S0140-6736(26)00865-2."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "For eligible studies, qualified researchers may request access to individual patient level clinical data. See Roche's commitment to transparency of clinical study information here: https://go.roche.com/data\\_sharing"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "After completing the DBT period, consenting \\& eligible participants entered the OLE period to receive prasinezumab. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis. The study is still ongoing.",
+   "recruitmentDetails": "A total of 586 participants with early-stage Parkinson's disease (PD) took part in the study across 110 investigative sites in 9 countries. The study consisted of double-blind treatment (DBT), where participants were randomized in 1:1 ratio to receive prasinezumab or placebo and an optional open-label extension (OLE).",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "DBT Period: Placebo",
+     "description": "Participants received prasinezumab matching placebo as an intravenous (IV) infusion, every 4 weeks (Q4W) up to at least 76 weeks."
+    },
+    {
+     "id": "FG001",
+     "title": "DBT Period: Prasinezumab",
+     "description": "Participants received prasinezumab, 1500 milligrams (mg), as an intravenous (IV) infusion, Q4W up to at least 76 weeks."
+    },
+    {
+     "id": "FG002",
+     "title": "OLE Period: Prasinezumab",
+     "description": "Eligible and consenting participants who completed the DBT period enrolled in the OLE period, to receive prasinezumab, 1500 mg, as an IV infusion, Q4W up to 104 weeks."
+    }
+   ],
+   "periods": [
+    {
+     "title": "DBT Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "293"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "293"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Safety Analysis Set (SAS)",
+       "comment": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received.",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "comment": "3 participants in prasinezumab arm and 1 participant in placebo arm were randomized but not treated. 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+         "numSubjects": "290"
+        },
+        {
+         "groupId": "FG001",
+         "comment": "3 participants in prasinezumab arm and 1 participant in placebo arm were randomized but not treated. 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+         "numSubjects": "292"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "273"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "277"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "20"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "16"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Death",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Reason not Specified",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Physician Decision",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "12"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "11"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "Randomized but not Treated",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "OLE Period",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "534"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "534"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Ongoing in OLE",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "534"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Full Analysis Set (FAS) included all randomized participants, with participants grouped according to their randomized treatment.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "DBT Period: Placebo",
+     "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+    },
+    {
+     "id": "BG001",
+     "title": "DBT Period: Prasinezumab",
+     "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+    },
+    {
+     "id": "BG002",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "293"
+      },
+      {
+       "groupId": "BG001",
+       "value": "293"
+      },
+      {
+       "groupId": "BG002",
+       "value": "586"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "64.4",
+           "spread": "7.5"
+          },
+          {
+           "groupId": "BG001",
+           "value": "64.0",
+           "spread": "7.2"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64.2",
+           "spread": "7.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "104"
+          },
+          {
+           "groupId": "BG001",
+           "value": "110"
+          },
+          {
+           "groupId": "BG002",
+           "value": "214"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "189"
+          },
+          {
+           "groupId": "BG001",
+           "value": "183"
+          },
+          {
+           "groupId": "BG002",
+           "value": "372"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "31"
+          },
+          {
+           "groupId": "BG001",
+           "value": "33"
+          },
+          {
+           "groupId": "BG002",
+           "value": "64"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "246"
+          },
+          {
+           "groupId": "BG001",
+           "value": "241"
+          },
+          {
+           "groupId": "BG002",
+           "value": "487"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "16"
+          },
+          {
+           "groupId": "BG001",
+           "value": "19"
+          },
+          {
+           "groupId": "BG002",
+           "value": "35"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "American Indian or Alaska Native",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "4"
+          },
+          {
+           "groupId": "BG002",
+           "value": "6"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          }
+         ]
+        },
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "278"
+          },
+          {
+           "groupId": "BG001",
+           "value": "275"
+          },
+          {
+           "groupId": "BG002",
+           "value": "553"
+          }
+         ]
+        },
+        {
+         "title": "More than one race",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "11"
+          },
+          {
+           "groupId": "BG001",
+           "value": "14"
+          },
+          {
+           "groupId": "BG002",
+           "value": "25"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "DBT Period: Time to Confirmed Motor Progression Event Assessed by Movement Disorder Society - Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part III",
+     "description": "Time to confirmed motor progression event was the first time point of a worsening event defined as either \\>= 5 points increase in MDS-UPDRS Part III score (assessed in \"OFF\" medication state) from baseline sustained over 2 consecutive assessments or a change in medication after first occurrence of \\>= 5 points increase in MDS-UPDRS Part III score from baseline \\& before follow-up assessment. MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. The total MDS-UPDRS Part III score (ranging from 0 to 132) is calculated by summing these 33 individual ratings, with higher scores indicating severe impairment.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "weeks",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "293"
+        },
+        {
+         "groupId": "OG001",
+         "value": "293"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "49.7",
+           "lowerLimit": "40.1",
+           "upperLimit": "58.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "61.1",
+           "lowerLimit": "52.3",
+           "upperLimit": "71.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "groupDescription": "Stratified Analysis",
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0657",
+       "statisticalMethod": "Log Rank",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.84",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.69",
+       "ciUpperLimit": "1.01"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Time-to-worsening of Participant's Motor Function as Reported by the Participant in the Presence of a Confirmed Motor Progression Event",
+     "description": "Time to worsening of the motor function was defined as \u22653 points increase in MDS-UPDRS Part II score from baseline in the presence of a confirmed motor progression event. For the confirmed motor progression event the definition is as per primary endpoint definition. MDS-UPDRS Part II assesses motor experiences of daily living \\& contained 13 questions answered by participant. For each question a numeric score is assigned between 0-4, 0 = Normal, 1=Slight, 2=Mild, 3=Moderate, 4=Severe. Score range: 0 to 52 with higher score=severe impairment.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "weeks",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "293"
+        },
+        {
+         "groupId": "OG001",
+         "value": "293"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "88.3",
+           "lowerLimit": "62.7",
+           "upperLimit": "105.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "112.1",
+           "lowerLimit": "81.1",
+           "upperLimit": "NA",
+           "comment": "Upper limit of 95 % confidence interval (CI) was not estimable due to insufficient follow-up duration to observe events and a very small number of individuals at risk by the end of the DBT period."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0914",
+       "statisticalMethod": "Cox-regression adjusted",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.82",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.66",
+       "ciUpperLimit": "1.03"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Time to Meaningful Worsening in Participant Global Impression of Change (PGI-C) Overall Disease Subscale",
+     "description": "The PGI is a measure commonly used in PD clinical trials to provide a concise assessment of overall health state. The change component (PGI-C) was intended to measure health state changes as reported by the participant on a 7-point scale (1=Very much improved to 7=Very much worse). The meaningfulness of the change was assessed and reported by the participant.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "weeks",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "293"
+        },
+        {
+         "groupId": "OG001",
+         "value": "293"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "36.1",
+           "lowerLimit": "29.9",
+           "upperLimit": "42.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "44.4",
+           "lowerLimit": "38.1",
+           "upperLimit": "52.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1574",
+       "statisticalMethod": "Cox-regression adjusted",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.88",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.73",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Time to Meaningful Worsening in Clinician Global Impression of Change (CGI-C) Overall Disease Subscale",
+     "description": "The CGI was a measure commonly used in PD clinical trials to provide a concise assessment of overall health state. The change component (CGI-C) was intended to measure health state changes as reported by the clinician on a 7-point scale (1=Very much improved to 7=Very much worse).",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "weeks",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "293"
+        },
+        {
+         "groupId": "OG001",
+         "value": "293"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "52.1",
+           "lowerLimit": "44.1",
+           "upperLimit": "59.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.6",
+           "lowerLimit": "56.1",
+           "upperLimit": "67.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0622",
+       "statisticalMethod": "Cox-regression adjusted",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.83",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.69",
+       "ciUpperLimit": "1.01"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Time to Onset of Motor Complications as Assessed Through MDS-UPDRS Part IV",
+     "description": "MDS-UPDRS Part IV assessed motor complications of symptomatic treatment, dyskinesias, and motor fluctuations. The rater completed this assessment only for participants on L-Dopa treatment.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "95% Confidence Interval",
+     "unitOfMeasure": "weeks",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "293"
+        },
+        {
+         "groupId": "OG001",
+         "value": "293"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "91.1",
+           "lowerLimit": "77.0",
+           "upperLimit": "107.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "100.1",
+           "lowerLimit": "81.0",
+           "upperLimit": "117.1"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5515",
+       "statisticalMethod": "Cox-regression adjusted",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.94",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "0.75",
+       "ciUpperLimit": "1.17"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Change in Motor Function From Baseline to Week 76, as Measured by the MDS-UPDRS Part III Score",
+     "description": "MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. The total MDS-UPDRS Part III score (ranging from 0 to 132) is calculated by summing these 33 individual ratings, with higher scores indicating severe impairment.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment. Overall number analyzed is the number of participants with data available for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Units on a scale",
+     "timeFrame": "From baseline up to Week 76",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "266"
+        },
+        {
+         "groupId": "OG001",
+         "value": "266"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.00",
+           "spread": "0.592"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3.61",
+           "spread": "0.597"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.5944",
+       "statisticalMethod": "Mixed-model for Repeated Measures (MMRM)",
+       "paramType": "Difference in Adjusted Means",
+       "paramValue": "-0.39",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.84",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Change in Bradykinesia and Rigidity From Baseline to Week 76, as Measured by the MDS-UPDRS Part III Bradykinesia and Rigidity Subscore",
+     "description": "MDS-UPDRS Part III is a clinician rater scale that assessed the motor signs of PD. The scale is composed of 18 clinical domains or tasks, which yield 33 distinct scores or ratings. For each distinct rating, a numeric score is assigned between 0-4, where 0 = Normal, 1 = Slight, 2 = Mild, 3 = Moderate, and 4 = Severe. For bradykinesia, subscore ranges from 0 to 52, while rigidity subscore ranges from 0 to 20, with higher scores indicating greater impairment. Change in bradykinesia and rigidity was assessed in \"OFF\" medication state. Adjusted mean is reported here.",
+     "populationDescription": "FAS included all randomized participants, with participants grouped according to their randomized treatment. Overall number analyzed is the number of participants with data available for analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Error",
+     "unitOfMeasure": "Units on a scale",
+     "timeFrame": "From baseline up to Week 76",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "267"
+        },
+        {
+         "groupId": "OG001",
+         "value": "266"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2.77",
+           "spread": "0.476"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2.85",
+           "spread": "0.479"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.8955",
+       "statisticalMethod": "MMRM",
+       "paramType": "Difference in Adjusted Means",
+       "paramValue": "0.08",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.08",
+       "ciUpperLimit": "1.24"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product. SAE is any significant hazard, contraindication, or side effect that is fatal or life-threatening, requires hospitalization or prolongation of an existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, is medically significant or requires intervention. Number of participants with atleast 1 AE and SAE are reported here.",
+     "populationDescription": "Safety Analysis Set (SAS) included all participants who received at least one dose of study drug, with participants grouped according to treatment received. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "AEs",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "260"
+          },
+          {
+           "groupId": "OG001",
+           "value": "267"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "SAEs",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "34"
+          },
+          {
+           "groupId": "OG001",
+           "value": "34"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Number of Participants With Adverse Events of Special Interest (AESI)",
+     "description": "An AE was any untoward medical occurrence in participant administered a pharmaceutical product \\& which does not necessarily have to have a causal relationship with treatment. It can therefore be any unfavorable and unintended sign (including abnormal laboratory values/ abnormal clinical test results), symptoms/disease temporally associated with use of pharmaceutical product, whether/not considered related to product. AESIs included potential drug-induced liver injury that include an elevated alanine transaminase (ALT) \\& aspartate aminotransferase (AST) in combination with either an elevated bilirubin/clinical jaundice defined by Hy's law and suspected transmission of an infectious agent by study drug.",
+     "populationDescription": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Number of Participants With Treatment Discontinuation Due to AEs",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product.",
+     "populationDescription": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Number of Participants With Infusion Related Reactions (IRRs)",
+     "description": "IRRs were defined as any signs and symptoms (AEs) occurring during infusion and/or within 24 hours administration after the end of infusion and were considered related to study treatment by the investigator. Symptoms include flushing, rash, respiratory difficulty, hypotension, tachycardia.",
+     "populationDescription": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "37"
+          },
+          {
+           "groupId": "OG001",
+           "value": "32"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Number of Participants With in Suicidal Ideation, as Measured by the Columbia-Suicide Severity Rating Scale (C-SSRS)",
+     "description": "C-SSRS=assessment tool used to assess lifetime suicidality of participant (at baseline) as well as any new instances of suicidality (C-SSRS since last visit). Structured interview prompts recollection of suicidal ideation, including intensity of ideation, behavior, and attempts with actual/potential lethality. Categories have binary responses (yes/no) and include Wish to be Dead; Non-specific Active Suicidal Thoughts; Active Suicidal Ideation with Any Methods (Not Plan) without Intent to Act; Active Suicidal Ideation with Some Intent to Act, without Specific Plan; Active Suicidal Ideation with Specific Plan and Intent, Preparatory Acts and Behavior; Aborted Attempt; Interrupted Attempt; Actual Attempt (non-fatal); Completed Suicide. Suicidal ideation/behavior is indicated by a \"yes\" answer to any of the listed categories. Score of 0 is assigned if no suicide risk is present. Score of 1 or higher= suicidal ideation or behavior. Categories with non-zero values are only reported here.",
+     "populationDescription": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Placebo",
+       "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks."
+      },
+      {
+       "id": "OG001",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        },
+        {
+         "groupId": "OG001",
+         "value": "292"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Passive: Wish to be Dead",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Non-specific Active Suicidal Thoughts",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Active Suicidal Ideation with Any Methods (Not Plan) without Intent to Act",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Self-injurious Behavior, no Suicidal Intent",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Maximum Observed Concentration at Steady-state (Cmax,SS)",
+     "populationDescription": "Pharmacokinetic (PK) Analysis Set (PAS) included all randomized participants exposed to study treatment with sufficient dosing information and at least one adequately documented and quantifiable prasinezumab concentration.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "90% Confidence Interval",
+     "unitOfMeasure": "micrograms/milliliter (\u00b5g/mL)",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "313.5",
+           "lowerLimit": "217.3",
+           "upperLimit": "514.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Minimum Observed Concentration at Steady-state (Cmin,SS)",
+     "populationDescription": "PAS included all randomized participants exposed to study treatment with sufficient dosing information and at least one adequately documented and quantifiable prasinezumab concentration.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "90% Confidence Interval",
+     "unitOfMeasure": "\u00b5g/mL",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "28.7",
+           "lowerLimit": "12.1",
+           "upperLimit": "60.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Area Under the Serum Concentration Time Curve Over the Dosing Interval (AUCTau,SS)",
+     "populationDescription": "PAS included all randomized participants exposed to study treatment with sufficient dosing information and at least one adequately documented and quantifiable prasinezumab concentration.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEDIAN",
+     "dispersionType": "90% Confidence Interval",
+     "unitOfMeasure": "hours*microgram/milliter (h*\u00b5g/mL)",
+     "timeFrame": "Day 1 of Weeks 1, 2, 4, 8, 12, 24, 36, 52, 64, 76",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "290"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "49384",
+           "lowerLimit": "34850",
+           "upperLimit": "82330"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "DBT Period: Percentage of Participants With Anti-Drug Antibodies (ADAs) at Baseline and Post-Treatment",
+     "populationDescription": "Immunogenicity population included all participants on active treatment with at least one ADA assessment. Percentages have been rounded off.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "percentage of participants",
+     "timeFrame": "From study start to end of DBT period to at least 76 weeks",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "DBT Period: Prasinezumab",
+       "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "289"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "OLE Period: Number of Participants With AEs and SAEs",
+     "description": "An AE was any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An AE can therefore be any unfavorable and unintended sign (including abnormal laboratory values or abnormal clinical test results), symptoms, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product. SAE is any significant hazard, contraindication, or side effect that is fatal or life-threatening, requires hospitalization or prolongation of an existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, is medically significant or requires intervention.",
+     "reportingStatus": "NOT_POSTED",
+     "anticipatedPostingDate": "2027-12",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "SECONDARY",
+     "title": "OLE Period: Number of Participants With AESI",
+     "description": "An AE was any untoward medical occurrence in participant administered a pharmaceutical product \\& which does not necessarily have to have a causal relationship with treatment. It can therefore be any unfavorable and unintended sign (including abnormal laboratory values/ abnormal clinical test results), symptoms/disease temporally associated with use of pharmaceutical product, whether/not considered related to product. AESIs included potential drug-induced liver injury that include an elevated ALT \\& AST in combination with either an elevated bilirubin/clinical jaundice defined by Hy's law and suspected transmission of an infectious agent by study drug.",
+     "reportingStatus": "NOT_POSTED",
+     "anticipatedPostingDate": "2027-12",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "SECONDARY",
+     "title": "OLE Period: Number of Participants With IRRs",
+     "description": "IRRs were defined as any signs and symptoms (AEs) occurring during infusion and/or within 24 hours administration after the end of infusion and were considered related to study treatment by the investigator. Symptoms include flushing, rash, respiratory difficulty, hypotension, tachycardia.",
+     "reportingStatus": "NOT_POSTED",
+     "anticipatedPostingDate": "2027-12",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)",
+     "denomUnitsSelected": "Participants"
+    },
+    {
+     "type": "SECONDARY",
+     "title": "OLE Period: Number of Participants With in Suicidal Ideation, as Measured by the C-SSRS",
+     "description": "C-SSRS=assessment tool used to assess lifetime suicidality of participant (at baseline) as well as any new instances of suicidality (C-SSRS since last visit). Structured interview prompts recollection of suicidal ideation, including intensity of ideation, behavior, and attempts with actual/potential lethality. Categories have binary responses (yes/no) and include Wish to be Dead; Non-specific Active Suicidal Thoughts; Active Suicidal Ideation with Any Methods (Not Plan) without Intent to Act; Active Suicidal Ideation with Some Intent to Act, without Specific Plan; Active Suicidal Ideation with Specific Plan and Intent, Preparatory Acts and Behavior; Aborted Attempt; Interrupted Attempt; Actual Attempt (non-fatal); Completed Suicide. Suicidal ideation/behavior is indicated by a \"yes\" answer to any of the listed categories. Score of 0 is assigned if no suicide risk is present. Score of 1 or higher= suicidal ideation or behavior.",
+     "reportingStatus": "NOT_POSTED",
+     "anticipatedPostingDate": "2027-12",
+     "timeFrame": "From signing of informed consent form up to 70 days after final dose of study treatment (Up to 66.6 months)",
+     "denomUnitsSelected": "Participants"
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From study start until the end of DBT period for at least 76 weeks",
+   "description": "SAS included all participants who received at least one dose of study drug, with participants grouped according to treatment received. Data collected up to primary completion date is reported. Final data would be reported 1 year after study completion. 3 participants in the prasinezumab arm and 1 participant in the placebo arm were randomized but not treated and 2 participants randomized to placebo arm received 1 dose of prasinezumab and were included in the prasinezumab arm for safety analysis.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "DBT Period: Placebo",
+     "description": "Participants received prasinezumab matching placebo as an IV infusion, Q4W up to at least 76 weeks.",
+     "deathsNumAffected": 2,
+     "deathsNumAtRisk": 290,
+     "seriousNumAffected": 34,
+     "seriousNumAtRisk": 290,
+     "otherNumAffected": 205,
+     "otherNumAtRisk": 290
+    },
+    {
+     "id": "EG001",
+     "title": "DBT Period: Prasinezumab",
+     "description": "Participants received prasinezumab, 1500 mg, as an IV infusion, Q4W up to at least 76 weeks.",
+     "deathsNumAffected": 1,
+     "deathsNumAtRisk": 292,
+     "seriousNumAffected": 34,
+     "seriousNumAtRisk": 292,
+     "otherNumAffected": 206,
+     "otherNumAtRisk": 292
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Anaemia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Acute myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Angina pectoris",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Atrial fibrillation",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Bradycardia",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Epiretinal membrane",
+     "organSystem": "Eye disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Inguinal hernia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Large intestine polyp",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Oesophageal food impaction",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Oesophageal perforation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Pancreatitis acute",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Cyst",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Infusion site reaction",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Oedema",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Bile duct stone",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Cholangitis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis acute",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Hepatitis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Appendicitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Bacteraemia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Diverticulitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Endocarditis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Erysipelas",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia influenzal",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Pneumonia pneumococcal",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Sinusitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Urosepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Femoral neck fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Femur fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Humerus fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Infusion related reaction",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Joint dislocation",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Meniscus injury",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Shoulder fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Spinal compression fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Tibia fracture",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Osteoarthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Osteoporosis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Spinal stenosis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Tendon disorder",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Adenocarcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Breast cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Invasive ductal breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Malignant melanoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Metastatic malignant melanoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Prostate cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Transitional cell carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Cerebrospinal fluid leakage",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Haemorrhage intracranial",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Ischaemic stroke",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Loss of consciousness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Migraine with aura",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Presyncope",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Seizure",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Syncope",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Transient ischaemic attack",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Delirium",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Mental status changes",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Acute kidney injury",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Haematuria",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Nephrolithiasis",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Urinary retention",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Dyspnoea",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Haemothorax",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Pulmonary embolism",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Appendicectomy",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Aortic aneurysm",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Haemorrhage",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Hypotension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Peripheral arterial occlusive disease",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 292
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 15,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 26,
+       "numAffected": 19,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 17,
+       "numAffected": 13,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 21,
+       "numAffected": 15,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Fatigue",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 23,
+       "numAffected": 21,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 77,
+       "numAffected": 68,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 96,
+       "numAffected": 84,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 16,
+       "numAffected": 16,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 23,
+       "numAffected": 21,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Nasopharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 46,
+       "numAffected": 31,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 48,
+       "numAffected": 36,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Upper respiratory tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 21,
+       "numAffected": 19,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 30,
+       "numAffected": 21,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 44,
+       "numAffected": 32,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 36,
+       "numAffected": 24,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Fall",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 60,
+       "numAffected": 30,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 58,
+       "numAffected": 34,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Infusion related reaction",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 87,
+       "numAffected": 36,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 55,
+       "numAffected": 31,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Arthralgia",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 31,
+       "numAffected": 25,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 26,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 45,
+       "numAffected": 40,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 66,
+       "numAffected": 46,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Pain in extremity",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 22,
+       "numAffected": 20,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 23,
+       "numAffected": 18,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 17,
+       "numAffected": 13,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 45,
+       "numAffected": 27,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Anxiety",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 18,
+       "numAffected": 18,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 22,
+       "numAffected": 17,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Insomnia",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 19,
+       "numAffected": 16,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 17,
+       "numAtRisk": 292
+      }
+     ]
+    },
+    {
+     "term": "Hypertension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 27.1",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 21,
+       "numAffected": 20,
+       "numAtRisk": 290
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 14,
+       "numAffected": 14,
+       "numAtRisk": 292
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "The Study being conducted under this Agreement is part of the Overall Study. Investigator is free to publish in reputable journals or to present at professional conferences the results of the Study, but only after the first publication or presentation that involves the Overall Study. The Sponsor may request that Confidential Information be deleted and/or the publication be postponed in order to protect the Sponsor's intellectual property rights."
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2025-04-15",
+     "uploadDate": "2025-09-09T17:47",
+     "filename": "Prot_000.pdf",
+     "size": 15666327
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2024-08-05",
+     "uploadDate": "2025-09-09T17:47",
+     "filename": "SAP_001.pdf",
+     "size": 690539
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22",
+   "removedCountries": [
+    "Argentina",
+    "Australia",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Chile",
+    "China",
+    "Colombia",
+    "Croatia",
+    "Czechia",
+    "Germany",
+    "Hungary",
+    "Portugal"
+   ],
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2025-09-30",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D010300",
+     "term": "Parkinson Disease"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D020734",
+     "term": "Parkinsonian Disorders"
+    },
+    {
+     "id": "D001480",
+     "term": "Basal Ganglia Diseases"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D009069",
+     "term": "Movement Disorders"
+    },
+    {
+     "id": "D000080874",
+     "term": "Synucleinopathies"
+    },
+    {
+     "id": "D019636",
+     "term": "Neurodegenerative Diseases"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

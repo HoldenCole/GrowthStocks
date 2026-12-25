@@ -1,0 +1,240 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price at Nasdaq close,7.49,USD,2026-12-24,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary; shared/data/raw/px_PRTA.json
+px_52w_high,52-week high,11.8,USD,2026-05-08,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+px_52w_low,52-week low,7.38,USD,2026-12-23,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+px_5y_high,Five-year high,79.65,USD,2023-05-05,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary; from price file
+adv_usd,"Average daily value traded, 60 days",3.95,USD m,2026-12-24,inference,https://stockanalysis.com/stocks/prta/statistics/,computed from price file
+short_shares,Shares sold short,7.24,m,2026-12,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+short_pct_out,"Short interest, share of shares outstanding",14.1,%,2026-12,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+short_pct_float,"Short interest, share of float",21.29,%,2026-12,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+short_days,Days to cover,15.42,days,2026-12,reported,https://stockanalysis.com/stocks/prta/statistics/,secondary
+shares_out,Ordinary shares outstanding,51.349796,m,2026-10-29,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+shares_auth,Ordinary shares authorized,100,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+mktcap,Market value,384.6,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,7.49 x 51.35m
+ev,Market value less cash,113.2,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,384.6 less 271.4; leases of 6.3 not added
+options_n,Options outstanding,10.907212,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+options_strike,Average strike of options,20.98,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+options_life,Average life left of options,5.48,years,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+options_exercisable,Options that can be used now,7.552265,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rsu_n,Unvested share units,0.944047,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+plan_available,Shares free for new awards,16.780773,m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,
+cash,Cash and equivalents,271.368,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+cash_restricted,Restricted cash,0.86,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+debt,Borrowings,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+leases,Lease liabilities,6.26,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+cash_us,Cash held in the US and treated as staying there,237.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,moving it would trigger withholding tax
+dwt,Dividend withholding tax rate,25,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,see 10-K risk text
+total_liab,Total liabilities,14.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+equity,Shareholders' equity,268.8,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rev_fy2021,Revenue,200.58,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_fy2022,Revenue,53.91,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_fy2023,Revenue,91.37,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_fy2024,Revenue,135.16,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_fy2025,Revenue,9.68,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_fy2021,R&D expense,82.28,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_fy2022,R&D expense,135.56,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_fy2023,R&D expense,220.57,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_fy2024,R&D expense,222.52,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_fy2025,R&D expense,134.85,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_fy2021,G&A expense,46.32,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_fy2022,G&A expense,49.9,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_fy2023,G&A expense,61.84,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_fy2024,G&A expense,67.2,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_fy2025,G&A expense,59.39,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_fy2021,Net result,66.97,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_fy2022,Net result,-116.95,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_fy2023,Net result,-147.03,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_fy2024,Net result,-122.31,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_fy2025,Net result,-244.09,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_fy2021,Operating cash flow,92.61,USD m,FY2021,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_fy2022,Operating cash flow,-108.82,USD m,FY2022,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_fy2023,Operating cash flow,-133.91,USD m,FY2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_fy2024,Operating cash flow,-150.05,USD m,FY2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_fy2025,Operating cash flow,-163.58,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_4q24,Revenue,2.13,USD m,4Q24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+rev_1q25,Revenue,2.83,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_2q25,Revenue,4.42,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_3q25,Revenue,2.42,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_4q25,Revenue,0.02,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+rev_1q26,Revenue,51.08,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_2q26,Revenue,1.01,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rev_3q26,Revenue,0.62,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_4q24,R&D expense,50.17,USD m,4Q24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+rd_1q25,R&D expense,50.81,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_2q25,R&D expense,40.52,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_3q25,R&D expense,28.94,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_4q25,R&D expense,14.58,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+rd_1q26,R&D expense,12.63,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_2q26,R&D expense,8.8,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+rd_3q26,R&D expense,8.43,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_4q24,G&A expense,16.85,USD m,4Q24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ga_1q25,G&A expense,17.6,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_2q25,G&A expense,15.91,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_3q25,G&A expense,13.24,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_4q25,G&A expense,12.64,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ga_1q26,G&A expense,12.67,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_2q26,G&A expense,10.9,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ga_3q26,G&A expense,10.59,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_4q24,Net result,-57.96,USD m,4Q24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ni_1q25,Net result,-60.2,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_2q25,Net result,-125.77,USD m,2Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_3q25,Net result,-36.54,USD m,3Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_4q25,Net result,-21.59,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ni_1q26,Net result,32.72,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_2q26,Net result,-18.58,USD m,2Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ni_3q26,Net result,-16.51,USD m,3Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_4q24,Operating cash flow,-47.77,USD m,4Q24,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ocf_1q25,Operating cash flow,-53.36,USD m,1Q25,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_2q25,Operating cash flow,-46.34,USD m,2Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ocf_3q25,Operating cash flow,-40.57,USD m,3Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ocf_4q25,Operating cash flow,-23.31,USD m,4Q25,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ocf_1q26,Operating cash flow,28.88,USD m,1Q26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+ocf_2q26,Operating cash flow,-25.05,USD m,2Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+ocf_3q26,Operating cash flow,-11.96,USD m,3Q26,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,by subtraction
+sbc_fy2025,Share-based pay,37.64,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+sbc_9m26,Share-based pay,21.2,USD m,9M26,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001559053.json,
+int_income_q3,"Other income, mostly interest",2.314,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+rev_novo_26,Novo milestone in 2026 revenue,50,USD m,1Q26,reported,https://www.businesswire.com/news/home/20260309588944/en/,
+rd_birtamimab_9m25,R&D on birtamimab,52.483,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_birtamimab_9m26,R&D on birtamimab,0.019,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_birtamimab_3q26,R&D on birtamimab,0.058,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx012_9m25,R&D on prx012,47.821,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx012_9m26,R&D on prx012,8.681,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx012_3q26,R&D on prx012,1.067,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx019_9m25,R&D on prx019,6.118,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx019_9m26,R&D on prx019,3.723,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_prx019_3q26,R&D on prx019,0.365,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_other_9m25,R&D on other,13.844,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_other_9m26,R&D on other,17.429,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+rd_other_3q26,R&D on other,6.937,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+guide_burn_lo,"Operating and investing cash use, low end",18,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,after the 50 from Novo
+guide_burn_hi,"Operating and investing cash use, high end",23,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,after the 50 from Novo
+guide_cash_ye,"Year-end cash, midpoint",259,USD m,2026-12-31,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,before further buybacks
+guide_loss_lo,"Net loss, low end",25,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+guide_loss_hi,"Net loss, high end",30,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+guide_sbc,Share-based pay in guidance,26,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+burn_ex_novo_mid,"Cash use without the Novo payment, midpoint",70.5,USD m,FY2026,inference,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,18-23 plus 50
+burn_run_rate,Yearly cash use at the Q3 rate,48,USD m,3Q26 x 4,inference,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,
+cash_2029e,"Cash at end of 2029 at the Q3 burn rate, no payments or buybacks",115,USD m,2029-12-31,inference,https://www.sec.gov/Archives/edgar/data/0001559053/000155905326000030/exhibit991q32026earningsre.htm,259 less 3 x 48
+runway,Cash lasts beyond year,2030,year,2026-12-02,guidance,https://au.investing.com/news/stock-market-news/prothena-at-piper-sandler-healthcare-conference-cash-catalysts-and-partnerships-93CH-4808469,secondary
+bb_auth,Buyback approved,100,USD m,2026-02-27,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000009/a2026febexx991sharerepurch.htm,ends 2026-12-31
+bb_spent,Buyback used,26.6,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+bb_shares,Shares bought back,2.74538,m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+bb_avg,Average buyback price,9.69,USD,9M26,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+capred,"Share premium approved for turning into payable reserves, up to",479.7,USD m,2025-11-19,reported,https://www.sec.gov/Archives/edgar/data/1559053/000114036125037500/ny20053507x2_def14a.htm,
+restr_total,Restructuring cost expected in all,32.6,USD m,2026-09-30,guidance,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+restr_owed,Restructuring still owed,0.587,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+commitments,Contract commitments,8.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+staff,Employees,67,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,17 more were due to go in 2026
+nol_irish,"Irish trading losses carried forward, about",1400,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,no expiry
+nol_irish_other,Irish non-trading losses,25.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,no expiry
+nol_fed,US federal losses,14.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,80% of income limit
+nol_state,US state losses,211.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,from 2032
+credit_fed,US research credit,19.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,from 2042
+credit_ca,California research credit,22.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R18.htm,
+tax_irish,Irish trading tax rate,12.5,%,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,
+dta_va,Tax assets written down,266.576,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/R64.htm,
+cons_target,Average price target,21.4,USD,2026-12-14,consensus,https://stockanalysis.com/stocks/prta/forecast/,secondary; 7 analysts
+target_high,Highest price target seen,36,USD,2026-12-14,consensus,https://stockanalysis.com/stocks/prta/forecast/,secondary; Piper
+target_low,Lowest price target,8,USD,2026-11-06,consensus,https://stockanalysis.com/stocks/prta/forecast/,secondary; BofA Sell
+cons_rev_2026,Revenue estimate,64.67,USD m,FY2026,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 5 analysts
+cons_eps_2026,EPS estimate,-0.18,USD,FY2026,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 4 analysts; other vendor says 0.66
+cons_rev_2027,Revenue estimate,24.54,USD m,FY2027,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 5 analysts
+cons_eps_2027,EPS estimate,-1.02,USD,FY2027,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 4 analysts
+cons_rev_2028,Revenue estimate,101.08,USD m,FY2028,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 5 analysts
+cons_eps_2028,EPS estimate,-0.246,USD,FY2028,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 5 analysts
+cons_rev_2029,Revenue estimate,149.36,USD m,FY2029,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 2 analysts
+cons_eps_2029,EPS estimate,-0.476,USD,FY2029,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 1 analysts
+cons_rev_2030,Revenue estimate,236.28,USD m,FY2030,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 2 analysts
+cons_eps_2030,EPS estimate,1.638,USD,FY2030,consensus,companies/PRTA/data/raw/fmp_estimates.json,secondary; FMP connector; 1 analysts
+roche_total,Roche: total milestones in contract,755,USD m,2013 licence,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,includes 30 upfront
+roche_paid,Roche: received so far,135,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000008/prta-20251231.htm,
+roche_left_reg,"Roche: left for development, regulatory and first sale, up to",290,USD m,2026-09-30,reported,https://s201.q4cdn.com/351053094/files/doc_presentations/2026/May/07/Corporate-Presentation_5-7-2026_Final.pdf,includes 5 outside Parkinson's; split not disclosed
+roche_left_us,"Roche: left for US sales steps, up to",155,USD m,2026-09-30,reported,https://s201.q4cdn.com/351053094/files/doc_presentations/2026/May/07/Corporate-Presentation_5-7-2026_Final.pdf,
+roche_left_exus,"Roche: left for sales steps outside US, up to",175,USD m,2026-09-30,reported,https://s201.q4cdn.com/351053094/files/doc_presentations/2026/May/07/Corporate-Presentation_5-7-2026_Final.pdf,
+roche_roy_lo,"Roche royalty, low tier guess",8,%,contract,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,filing says high single-digit
+roche_roy_hi,"Roche royalty, top tier guess",18,%,contract,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,filing says high double-digit royalties in the teens
+pra_peak_roche,"Prasinezumab peak sales by Roche, more than",3000,CHF m,2026-10-22,guidance,https://www.roche.com/irp261022.pdf,unadjusted for risk
+pra_cons_2030,"Prasinezumab sales, broker average in Roche deck",200,CHF m,2030E; 2026-04-23,consensus,https://roche.com/irp260423-a.pdf,
+pra_cons_2029,"Prasinezumab sales, broker average in Roche deck",300,CHF m,2029E; 2025-09-22,consensus,https://assets.roche.com/f/176343/x/059c686d27/20250922_pharma-day-2025_vf_online.pdf,17 brokers
+pasadena_n,PASADENA people,316,people,2022-08,reported,https://pubmed.ncbi.nlm.nih.gov/35921451,
+pasadena_lo,"PASADENA main goal, 1500 mg against placebo",-2.0,points,week 52,reported,https://pubmed.ncbi.nlm.nih.gov/35921451,80% range -4.2 to 0.2; p=0.24; missed
+pasadena_hi,"PASADENA main goal, 4500 mg against placebo",-0.6,points,week 52,reported,https://pubmed.ncbi.nlm.nih.gov/35921451,80% range -2.8 to 1.6; p=0.72; missed
+padova_n,PADOVA people,586,people,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,
+padova_hr,PADOVA main goal hazard ratio,0.84,ratio,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,0.69 to 1.01; missed
+padova_p,PADOVA main goal p-value,0.0657,p,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,
+padova_delay,PADOVA delay in median time to worsening,11.4,weeks,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,61.1 against 49.7
+padova_ldopa_hr,PADOVA hazard ratio on levodopa,0.79,ratio,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,0.63 to 0.99; nominal p=0.043; 435 people; planned subgroup
+padova_mao_hr,PADOVA hazard ratio on MAO-B,0.96,ratio,2024-12,reported,https://s201.q4cdn.com/351053094/files/doc_events/2026/Mar/21/ADPD-2026-presentation-nikolcheva-prasinezumab-in-early-stage-parkinsons-disease.pdf,0.67 to 1.39; 151 people
+padova_w76,PADOVA motor score difference,-0.39,points,week 76,reported,https://s201.q4cdn.com/351053094/files/doc_events/2025/Apr/01/ADPD-2025-presentation-nikolcheva-PADOVA-topline-results-1.pdf,p=0.5994; no effect
+padova_w104,PADOVA motor score difference,-2.18,points,week 104,reported,https://s201.q4cdn.com/351053094/files/doc_events/2025/Apr/01/ADPD-2025-presentation-nikolcheva-PADOVA-topline-results-1.pdf,326 people; about 35% less; nominal p=0.0117
+paraiso_n,PARAISO planned people,900,people,2026-12-04,reported,https://clinicaltrials.gov/study/NCT07174310,
+paraiso_pcd,"PARAISO main data date, year",2029.5,year,2029-06-30,reported,https://clinicaltrials.gov/study/NCT07174310,registry estimate
+novo_total,"Novo: total price, up to",1230,USD m,2021-07-08,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+novo_paid,Novo: received so far,150,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,60 + 40 + 50
+novo_left,"Novo: sales milestones left, up to",1080,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,levels MISSING; no royalty
+cora_n,Coramitug Phase 2 people dosed,104,people,2025-11,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851541/,
+cora_bnp,"NT-proBNP against placebo, 60 mg/kg",-48,%,week 52,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851541/,ratio 0.52 (0.35 to 0.78); p=0.0017
+cora_bnp_lo,"NT-proBNP against placebo, 10 mg/kg",-28,%,week 52,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851541/,ratio 0.72 (0.49 to 1.07); p=0.104
+cora_walk,"Six-minute walk against placebo, 60 mg/kg",13.45,m,week 52,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851541/,-29.56 to 56.46; missed
+cora_base,"NT-proBNP ratio to own start, 60 mg/kg",0.85,ratio,week 52,reported,https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf,placebo 1.63
+cleo_n,CLEOPATTRA planned people,1280,people,2026-10-21,reported,https://clinicaltrials.gov/study/NCT07207811,
+cleo_pcd,"CLEOPATTRA main data date, year",2029.5,year,2029-06-29,reported,https://clinicaltrials.gov/study/NCT07207811,registry estimate
+bms_tau_paid,Bristol: paid for tau rights,135,USD m,2021 and 2023,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,80 + 55
+bms_tau_reg,"Bristol: tau regulatory milestones left, up to",187.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+bms_tau_sales,"Bristol: tau sales milestones left, up to",375,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,
+bms_prx019_lost,"Bristol: PRX019 milestones lost, up to",617.5,USD m,2026-10-28,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000026/prta-20261028.htm,
+tt1_n,TargetTau-1 people,310,people,2026-11-02,reported,https://clinicaltrials.gov/study/NCT06268886,
+tt1_pcd,"TargetTau-1 main data date, year",2026.96,year,2026-12-17,reported,https://clinicaltrials.gov/study/NCT06268886,registry; results guided first half of 2027
+left_total,"All partner milestones left, up to",2262.5,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,620 + 1080 + 562.5
+left_sales_share,Share of those milestones that depends on sales,78.9,%,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,(155+175+1080+375)/2262.5
+partner_2027_28,Stated partner payments with a trigger in 2027 or 2028,0,USD m,2027 to 2028,inference,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000031/prta-20260930.htm,none found; not proof of none
+affirm_hr,Birtamimab AFFIRM-AL hazard ratio,0.915,ratio,2025-05-23,reported,https://www.businesswire.com/news/home/20250523499173/en/,p=0.7680; failed
+prx012_aria400,PRX012 brain swelling at 400 mg,41.7,%,2025-08-27,reported,https://www.businesswire.com/news/home/20250827764180/en,10 of 24
+prx012_aria200,PRX012 brain swelling at 200 mg,38.1,%,2025-08-27,reported,https://www.businesswire.com/news/home/20250827764180/en,37 of 97
+hold_fid,Fidelity holding,7.199218,m shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1559053/000031506626002104/xslSCHEDULE_13G_X02/primary_doc.xml,13.8% of shares
+hold_scully,William Scully holding,6.404846,m shares,2026-11-13,reported,https://www.sec.gov/Archives/edgar/data/1559053/000104546326000026/xslSCHEDULE_13G_X02/primary_doc.xml,12.5% of shares
+hold_fennell,Todd Fennell as trustee holding,5.248846,m shares,2026,reported,https://www.sec.gov/Archives/edgar/data/1559053/000201142026000007/xslSCHEDULE_13G_X02/primary_doc.xml,10.2% of shares; may overlap with Scully
+hold_rubric,Rubric Capital holding,5.0,m shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1559053/000110465926062524/xslSCHEDULE_13G_X02/primary_doc.xml,9.29% of shares
+hold_blk,BlackRock holding,3.58748,m shares,2026,reported,https://www.sec.gov/Archives/edgar/data/1559053/000201238326002784/xslSCHEDULE_13G_X02/primary_doc.xml,6.9% of shares
+scully_buys,"Scully market purchases, 22 May to 16 Dec 2026",1.861,m shares,2026-12-16,reported,https://www.sec.gov/Archives/edgar/data/1559053/000104546326000032/xslF345X06/primary_doc.xml,secondary total from FMP list; average price 8.51
+agm_cooke_against,"Votes against director Cooke, share of votes cast",34.4,%,2026-05,inference,https://www.sec.gov/Archives/edgar/data/1559053/000119312526226968/d48146d8k.htm,"11.92m against, 22.72m for"
+ceo_pay,Chief executive pay,5.9,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1559053/000155905326000012/prta-20260327.htm,bonus at 100% of target
+cli_n,Cliramitug DepleTTR-CM people,1181,people,2026-12-15,reported,https://clinicaltrials.gov/study/NCT06183931,NOT PRTA; closed to entry; main data 2027-12-06; results guided 2028
+rp_cli_fixed,Royalty Pharma fixed payments for cliramitug royalty,250,USD m,2026-07-22,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 125 now and 125 in Q1 2027
+rp_cli_cond,Royalty Pharma conditional payments for cliramitug,175,USD m,2026-07-22,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; clinical and regulatory
+rp_cli_roy_lo,"Royalty bought on cliramitug, low",3,%,2026-07-22,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 
+rp_cli_roy_hi,"Royalty bought on cliramitug, high",4,%,2026-07-22,reported,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 
+cli_peak_lo,"AstraZeneca peak sales target for cliramitug, low",3000,USD m,2024-05,guidance,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 
+cli_peak_hi,"AstraZeneca peak sales target for cliramitug, high",5000,USD m,2024-05,guidance,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 
+rp_cli_point,"Fixed price per royalty point, cliramitug",71.4,USD m,2026-07-22,inference,https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/,NOT PRTA; 250 over 3.5 points
+rp_olp,Olpasiran royalty upfront,250,USD m,2022-11-09,reported,https://www.royaltypharma.com/news/royalty-pharma-agrees-acquire-royalty-interest-olpasiran/,NOT PRTA; plus up to 160; low double-digit royalty; result open
+rp_pel,Pelacarsen royalty price,150,USD m,2023-01,reported,https://uk.investing.com/news/stock-market-news/royalty-pharma-expects-modest-return-despite-pelacarsen-trial-failure-93CH-4859333,NOT PRTA; secondary; trial failed September 2026
+rp_gan,Gantenerumab royalty write-off,273.6,USD m,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1802768/000180276824000012/rprx-20231231.htm,NOT PRTA; trial failed
+rp_oti,Otilimab royalty write-off,160.1,USD m,FY2022,reported,https://www.sec.gov/Archives/edgar/data/1802768/000180276824000012/rprx-20231231.htm,NOT PRTA; trial failed
+xoma_px,XOMA Royalty sale price,39,USD per share,2026-04-27,reported,https://finance.yahoo.com/sectors/healthcare/articles/ligand-pharmaceuticals-buying-xoma-royalty-131039926.html,NOT PRTA; secondary; about 739m; 14% above 30-day average
+tbph_px,Theravance Biopharma sale price,17,USD per share,2026-06-29,reported,https://www.sec.gov/Archives/edgar/data/0001583107/000110465926078453/tm2619064d1_ex99-1.htm,NOT PRTA; 22% above 3 March 2026 close; about 929m
+pdl_nav,PDL BioPharma net assets in liquidation,386.9,USD m,2020-12-31,reported,https://www.sec.gov/Archives/edgar/data/882104/000088210421000035/pdli-20201231.htm,NOT PRTA; 
+gen_px,Generation Bio sale price,4.29,USD per share,2025-12-15,reported,https://www.biopharmadive.com/news/xoma-generation-acquisition-zombie-biotech/807974/,NOT PRTA; secondary; last price 5.39
+epl_rr,Eplontersen heart trial rate ratio,0.89,ratio,2026-08-28,reported,https://pubmed.ncbi.nlm.nih.gov/42663301,NOT PRTA; 0.73 to 1.09; p=0.28; missed; 1432 people
+taf_hr,Tafamidis death hazard ratio,0.7,ratio,2018-08,reported,https://pubmed.ncbi.nlm.nih.gov/30145929,NOT PRTA; won
+vut_hr,Vutrisiran death hazard ratio,0.65,ratio,2024-08,reported,https://pubmed.ncbi.nlm.nih.gov/39213194,NOT PRTA; won
+ans_wr,Anselamimab win ratio in AL amyloidosis,1.11,ratio,2026-09-11,reported,https://www.onclive.com/view/anselamimab-misses-overall-primary-end-point-but-reduces-mortality-in-kappa-al-amyloidosis,NOT PRTA; secondary; p=0.332; missed
+amv_q3,Amvuttra sales,1130,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm,NOT PRTA; all uses
+ttr_guide_lo,"Alnylam TTR sales guide, low",4200,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm,NOT PRTA; 
+ttr_guide_hi,"Alnylam TTR sales guide, high",4500,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0001178670/000117867026000074/alny2026q3earningsrelease.htm,NOT PRTA; 
+att_q3,Attruby US sales,253.2,USD m,3Q26,reported,https://biospace.com/press-releases/bridgebio-reports-third-quarter-2026-financial-results-and-corporate-updates,NOT PRTA; 
+attr_mkt_2025,"ATTR-CM market, broker average",50,DKK bn,2025,consensus,https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf,"NOT PRTA; Visible Alpha in Novo deck, September 2026"
+attr_mkt_2030,"ATTR-CM market, broker average",107,DKK bn,2030,consensus,https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf,"NOT PRTA; Visible Alpha in Novo deck, September 2026"
+attr_mkt_2035,"ATTR-CM market, broker average",136,DKK bn,2035,consensus,https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf,"NOT PRTA; Visible Alpha in Novo deck, September 2026"
+attr_us_n,"US people with ATTR-CM, up to",150000,people,2026-09,reported,https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/capital-markets-day/2026/CVD-liver-presentation.pdf,NOT PRTA; about 14000 treated
+pd_us_n,US people with Parkinson's,1.1,m,2026,reported,https://www.parkinson.org/understanding-parkinsons/statistics.md,NOT PRTA; 
+pd_us_new,"New US Parkinson's cases a year, nearly",90000,people,2026,reported,https://www.parkinson.org/understanding-parkinsons/statistics.md,NOT PRTA; 
+base_override,Phase 3 brain trials won after a missed Phase 2,23.5,%,2011 to 2021,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11226307/,NOT PRTA; 4 of 17
+base_supported,Phase 3 brain trials won after a positive Phase 2,56.7,%,2011 to 2021,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11226307/,NOT PRTA; 34 of 60
+base_asyn,Alpha-synuclein antibody trials that met the main goal,0,of 5,2026-12-25,inference,https://pubmed.ncbi.nlm.nih.gov/35921450,two of the five are prasinezumab; see section B6
+base_tau,Tau antibody Phase 2 trials that slowed the clinical score,0,of 7,2026-12-25,inference,https://pubmed.ncbi.nlm.nih.gov/43008775,NOT PRTA; one won one of two goals; see section B6
+base_attr,ATTR-CM Phase 3 trials that met the main goal,4,of 5,2026-12-25,inference,https://pubmed.ncbi.nlm.nih.gov/42663301,NOT PRTA; none was a depleter
+bep_cdr,Bepranemab CDR-SB difference at 90 mg/kg,0.34,points,week 80,reported,https://pubmed.ncbi.nlm.nih.gov/43008775,NOT PRTA; p=0.12; wrong side; missed
+bep_pet_lo,"Bepranemab slowing of tau scan, low",33,%,week 80,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12739807/,NOT PRTA; 
+bep_pet_hi,"Bepranemab slowing of tau scan, high",58,%,week 80,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12739807/,NOT PRTA; 

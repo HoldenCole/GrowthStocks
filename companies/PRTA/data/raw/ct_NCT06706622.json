@@ -1,0 +1,1110 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT06706622",
+   "orgStudyIdInfo": {
+    "id": "20432A"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2024-517169-18-00",
+     "type": "REGISTRY",
+     "domain": "EU CT"
+    }
+   ],
+   "organization": {
+    "fullName": "H. Lundbeck A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Trial of Amlenetug (Lu AF82422) in Participants With Multiple System Atrophy (MSA)",
+   "officialTitle": "Interventional, Randomized, Double-blind, Placebo-controlled, Optional Open-label Extension Trial of Lu AF82422 in Participants With Multiple System Atrophy",
+   "acronym": "MASCOT"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-10",
+   "overallStatus": "ACTIVE_NOT_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2024-12-03",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2028-02-17",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2029-10-25",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2024-11-22",
+   "studyFirstSubmitQcDate": "2024-11-22",
+   "studyFirstPostDateStruct": {
+    "date": "2024-11-26",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-10-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-10-14",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "H. Lundbeck A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The main goal of this trial is to evaluate the efficacy and safety of amlenetug for the treatment of participants with Multiple System Atrophy (MSA).",
+   "detailedDescription": "This study will consist of a screening period of 10 days up to 6 weeks, a 72-week placebo-controlled period (PCP), and will include a 72-week optional open-label treatment extension (OLE) period. Participants in the PCP will be randomized to amlenetug or placebo. All participants entering the OLE will receive amlenetug during the OLE. Participants will receive intravenous infusions approximately every 4 weeks during both the PCP and OLE."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Multiple System Atrophy"
+   ],
+   "keywords": [
+    "Lu AF82422",
+    "MSA",
+    "Neurodegenerative Disorder"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 401,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Amlenetug",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive amlenetug by intravenous infusion",
+     "interventionNames": [
+      "Drug: Amlenetug"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive commercially available saline solution for infusion",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Amlenetug",
+     "description": "Solution for infusion",
+     "armGroupLabels": [
+      "Amlenetug"
+     ],
+     "otherNames": [
+      "Lu AF82422"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Commercially available saline solution",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Rest of the World (RoW; All Countries Except European Union [EU] and Japan [JP]) Regional-specific Outcome Measure: Mortality-adjusted Clinical Progression",
+     "description": "Mortality-adjusted clinical progression will be assessed by the composite endpoint modified Unified Multiple System Atrophy Rating Scale (mUMSARS) score and time-to-death (any cause).",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "EU and JP Regional-specific Outcome Measure: Mortality-adjusted Clinical Progression",
+     "description": "Mortality-adjusted clinical progression will be assessed by the composite endpoint Unified Multiple System Atrophy Rating Scale (UMSARS) Total Score (TS) and time-to-death (any cause).",
+     "timeFrame": "Baseline up to Week 72"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "RoW Regional-specific Outcome Measure: Mortality-adjusted Clinical Progression",
+     "description": "Mortality-adjusted clinical progression will be assessed by the composite endpoint UMSARS TS and time-to-death (any cause).",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "EU and JP Regional-specific Outcome Measure: Change from Baseline in UMSARS TS",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "RoW Regional-specific Outcome Measure: Change from Baseline in UMSARS TS",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Mortality-adjusted Clinical Progression",
+     "description": "Mortality-adjusted clinical progression will be assessed by the composite endpoint UMSARS Part I and time-to-death (any cause).",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Mortality-adjusted Clinical Progression",
+     "description": "Mortality-adjusted clinical progression will be assessed by the composite endpoint UMSARS Part II and time-to-death (any cause).",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Change from Baseline in mUMSARS Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in UMSARS Part I Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in UMSARS Part II Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in Clinical Global Impression - Severity of Illness (CGI-S) Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in Patient Global Impression - Severity of Illness (PGI-S) Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in Observer-reported Global Impression-Severity of Illness (OGI-S) Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in UMSARS Part IV Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in Schwab and England Activities of Daily Living (SE-ADL) Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in UMSARS Part I Item 1: Speech Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Time to Disability",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Change from Baseline in EuroQol 5-dimensions, 5-levels (EQ-5D-5L) Domain Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in EQ-5D-5L Visual Analog Scale (VAS) Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Change from Baseline in Multiple System Atrophy Quality of Life (MSA-QoL) Questionnaire Domain Scores",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Combined Clinical Progression and Survival Score",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Time from Baseline to Death (Any Cause)",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Number of Participants with an Absolute Increase in mUMSARS Score of <5, <7, and <9 points",
+     "timeFrame": "Baseline to Week 72"
+    },
+    {
+     "measure": "Number of Participants with an Absolute Increase in UMSARS TS of <16, <21, and <26 Points",
+     "timeFrame": "Baseline to Week 72"
+    },
+    {
+     "measure": "Percentage Change from Baseline in Brain Volume in Brain Regions of Interest (ROIs)",
+     "timeFrame": "Baseline, Week 72"
+    },
+    {
+     "measure": "Area Under the Curve (AUC) of amlenetug",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Maximum Observed Concentration (Cmax) of Amlenetug",
+     "timeFrame": "Baseline up to Week 72"
+    },
+    {
+     "measure": "Number of Participants with Treatment-emergent Adverse Events (TEAEs)",
+     "timeFrame": "Day 1 up to Week 144"
+    },
+    {
+     "measure": "Number of Participants with Anti-amlenetug Antibodies (ADAs)",
+     "timeFrame": "Baseline up to Week 144"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Key Inclusion Criteria:\n\n* The participant has a diagnosis of clinically established multiple system atrophy parkinsonian type (MSA-P) or multiple system atrophy cerebellar type (MSA-C), or clinically probable MSA-P or MSA-C, according to the 2022 Movement Disorders Society (MDS) criteria for the diagnosis of MSA at the Screening Visit.\n* The participant had onset of motor MSA symptoms (that is, parkinsonian and/or cerebellar) within 5 years prior to the Screening Visit in the judgement of the investigator.\n* The participant has an anticipated survival of \\>3 years, in the opinion of the investigator, at the Screening Visit.\n* The participant has suitable peripheral venous access for investigational medicinal product (IMP) administration and blood sampling.\n* The participant has an UMSARS Part I score \u226416 (omitting item 11 on sexual function) at the Screening Visit.\n\nExclusion Criteria:\n\n* The participant has previously been dosed with amlenetug.\n* The participant has taken any active IMP within 3 months or 5 half lives of that product, whichever is longer, prior to the first dose of IMP.\n* The participant has 2 or more first degree relatives with a history of MSA.\n* The participant, if of MSA-P subtype, has unexplained anosmia (not explained by other common causes such as allergic rhinitis or smoking, nasal structural lesions, or nasal surgery) on olfactory testing at the Screening Visit.\n* The participant has evidence (clinically or on magnetic resonance imaging (MRI)) and/or history of any clinically significant disease or condition other than MSA, that is, in the investigator's opinion, likely to affect CNS functioning, e.g., serious neurological disorder, other intracranial or systemic disease.\n* The participant has a current diagnosis of movement disorders that could mimic MSA, e.g., Parkinson's disease, dementia with Lewy bodies, essential tremor, progressive supranuclear palsy, spinocerebellar ataxia, spastic paraparesis, corticobasal degeneration, or vascular, pharmacological, or post-encephalitic parkinsonism, per investigator discretion. Participants who have previously been incorrectly diagnosed with Parkinson's disease will not be excluded.\n\nOther protocol-defined inclusion and exclusion criteria apply.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "40 Years",
+   "maximumAge": "75 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Mayo Clinic - Vascular Center - Arizona",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85054-4502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "University of Arkansas for Medical Sciences (UAMS) - Medical Center",
+     "city": "Little Rock",
+     "state": "Arkansas",
+     "zip": "72205-7101",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.74648,
+      "lon": -92.28959
+     }
+    },
+    {
+     "facility": "University of California San Francisco - Sandler Neurosciences Center",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94158-0003",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "CenExel CBH - CenExel Rocky Mountain Clinical Research (CenExel RMCR) (Rocky Mountain Movement Di...",
+     "city": "Englewood",
+     "state": "Colorado",
+     "zip": "80113-2776",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.64777,
+      "lon": -104.98776
+     }
+    },
+    {
+     "facility": "Yale New Haven Health System",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06519-1304",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Parkinson's Disease and Movement Disorders Center of Boca Raton",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33486-2359",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "University of Florida-College of Medicine - Gainesville",
+     "city": "Gainesville",
+     "state": "Florida",
+     "zip": "32610-3003",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.65163,
+      "lon": -82.32483
+     }
+    },
+    {
+     "facility": "Indiana University (IU) Health-Senior Health Center",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46202-1476",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Johns Hopkins University School of Medicine - The Johns Hopkins Multiple Sclerosis (MS) Center",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21287-0005",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "Brigham and Women's Hospital (BWH)",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Harvard Medical School - Beth Israel Deaconess Medical Center (BIDMC) - West Campus",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02215-5321",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "QUEST Research Institute",
+     "city": "Farmington",
+     "state": "Michigan",
+     "zip": "48334-2980",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.46448,
+      "lon": -83.37632
+     }
+    },
+    {
+     "facility": "Mayo Clinic - Children's Center - Rochester",
+     "city": "Rochester",
+     "state": "Minnesota",
+     "zip": "55905-0001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.02163,
+      "lon": -92.4699
+     }
+    },
+    {
+     "facility": "University of Nebraska Medical Center (UNMC) - The Lied Transplant Center",
+     "city": "Omaha",
+     "state": "Nebraska",
+     "zip": "68198-3285",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.25626,
+      "lon": -95.94043
+     }
+    },
+    {
+     "facility": "NYU Langone Health (NYU Langone Medical Center)",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Columbia University Irving Medical Center - The Neurological Institute of New York",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032-3726",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Cleveland Clinic - Neurological Institute - Cerebrovascular Center",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195-0001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "University of Pennsylvania - Penn Comprehensive Neuroscience Center",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19107-6103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "University of Pittsburgh Medical Center-Magee-Womens Hospital (MWH)",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15213-3108",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Vanderbilt University Medical Center (VUMC) - Vanderbilt Orthopaedic Institute-Nashville",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37232-0001",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "University of Texas Southwestern Medical Center (UT Southwestern Medical Center)",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390-7208",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Baylor College of Medicine (BCM)",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030-3411",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Inland Northwest Research (INWR)",
+     "city": "Spokane",
+     "state": "Washington",
+     "zip": "99202-1342",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.65966,
+      "lon": -117.42908
+     }
+    },
+    {
+     "facility": "University of New South Wales-Liverpool Hospital - Liverpool Cancer Therapy Centre",
+     "city": "Liverpool",
+     "state": "New South Wales",
+     "zip": "2170",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.91938,
+      "lon": 150.92588
+     }
+    },
+    {
+     "facility": "Westmead Hospital",
+     "city": "Westmead",
+     "state": "New South Wales",
+     "zip": "2145",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.80383,
+      "lon": 150.98768
+     }
+    },
+    {
+     "facility": "Gold Coast University Hospital (GCUH) (Gold Coast Hospital)",
+     "city": "Southport",
+     "state": "Queensland",
+     "zip": "4215",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.96724,
+      "lon": 153.39796
+     }
+    },
+    {
+     "facility": "The Alfred Hospital",
+     "city": "Melbourne",
+     "state": "Victoria",
+     "zip": "3004",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.814,
+      "lon": 144.96332
+     }
+    },
+    {
+     "facility": "The Ottawa Hospital - Centre for Rehabilitation Research and Development (CRRD) (The Institute fo...",
+     "city": "Ottawa",
+     "state": "Ontario",
+     "zip": "K1H 8M2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.41117,
+      "lon": -75.69812
+     }
+    },
+    {
+     "facility": "University Health Network-Toronto Western Hospital - Krembil Neuroscience Centre (KNC)",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5T 2S8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Rennes-Hopital Pontchaillou",
+     "city": "Rennes",
+     "state": "Brittany Region",
+     "zip": "35033",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.11109,
+      "lon": -1.67431
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Lille (CHU Lille) - Centre Regional de Pharmacovigilance (CRPV)",
+     "city": "Lille",
+     "state": "Hauts-de-France",
+     "zip": "59045",
+     "country": "France",
+     "geoPoint": {
+      "lat": 50.63391,
+      "lon": 3.05512
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire (CHU) de Bordeaux - Groupe Hospitalier Pellegrin - Tripode",
+     "city": "Bordeaux",
+     "state": "New Aquitaine",
+     "zip": "33000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 44.84124,
+      "lon": -0.58046
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Montpellier (CHU Montpellier)",
+     "city": "Montpellier",
+     "state": "Occitanie",
+     "zip": "34295",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.61093,
+      "lon": 3.87635
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Toulouse-Hopital Purpan",
+     "city": "Toulouse",
+     "state": "Occitanie",
+     "zip": "31300",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "AP-HM- H\u00f4pital de La Timone",
+     "city": "Marseille",
+     "zip": "13005",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "CHU de la Piti\u00e9-Salp\u00eatri\u00e8re",
+     "city": "Paris",
+     "zip": "75651",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Tuebingen - Universitaetsklinik fuer Psychiatrie und Psychotherapie",
+     "city": "T\u00fcbingen",
+     "state": "Baden-Wurttemberg",
+     "zip": "72076",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.52266,
+      "lon": 9.05222
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Erlangen - Psychiatrische und Psychotherapeutische Klinik",
+     "city": "Erlangen",
+     "state": "Bavaria",
+     "zip": "91054",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.59099,
+      "lon": 11.00783
+     }
+    },
+    {
+     "facility": "Curiositas Ad Sanum - Haag In Oberbayern",
+     "city": "Haag I.Ob",
+     "state": "Bavaria",
+     "zip": "83527",
+     "country": "Germany"
+    },
+    {
+     "facility": "Ludwig-Maximilians-Universitaet Muenchen (LMU) - Klinik und Poliklinik fuer Frauenheilkunde und G...",
+     "city": "Munich",
+     "state": "Bavaria",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Muenster (UKM) - Medizinische Klinik A",
+     "city": "M\u00fcnster",
+     "state": "North Rhine-Westphalia",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Movement Disorders Clinic Beelitz-Heilst\u00e4tten",
+     "city": "Beelitz-Heilst\u00e4tten",
+     "zip": "14547",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.25965,
+      "lon": 12.92662
+     }
+    },
+    {
+     "facility": "Universita di Bologna - IRCCS Istituto delle Scienze Neurologiche di Bologna",
+     "city": "Bologna",
+     "zip": "40123",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico - Centro Dino Ferrari",
+     "city": "Milan",
+     "zip": "20122",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta",
+     "city": "Milan",
+     "zip": "20133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.46427,
+      "lon": 9.18951
+     }
+    },
+    {
+     "facility": "Universita degli Studi della Campania \"Luigi Vanvitelli\" - Centro Cefalee",
+     "city": "Naples",
+     "zip": "80138",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.85216,
+      "lon": 14.26811
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero Universitaria Pisana - Stabilimento Ospedaliero di Santa Chiara - Istituto To...",
+     "city": "Pisa",
+     "zip": "56126",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliera Universitaria OO.RR. San Giovanni di Dio e Ruggi d'Aragona - Scuola Medica Sa...",
+     "city": "Salerno",
+     "zip": "84131",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 40.67545,
+      "lon": 14.79328
+     }
+    },
+    {
+     "facility": "National Hospital Organization Higashinagoya National Hospital",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "465-8620",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Fujita Health University Hospital",
+     "city": "Toyoake-Shi",
+     "state": "Aichi-ken",
+     "zip": "470-1192",
+     "country": "Japan"
+    },
+    {
+     "facility": "Gifu University Hospital",
+     "city": "Gifu",
+     "state": "Gifu",
+     "zip": "501-1194",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.42291,
+      "lon": 136.76039
+     }
+    },
+    {
+     "facility": "Hokkaido University Hospital",
+     "city": "Sapporo",
+     "state": "Hokkaido",
+     "zip": "060-8648",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 43.06667,
+      "lon": 141.35
+     }
+    },
+    {
+     "facility": "National Hospital Organization Sendai Nishitaga National Hospital",
+     "city": "Sendai",
+     "state": "Miyagi",
+     "zip": "982-8555",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 38.26667,
+      "lon": 140.86667
+     }
+    },
+    {
+     "facility": "Niigata University Medical and Dental Hospital",
+     "city": "Niigata",
+     "state": "Niigata",
+     "zip": "951-8510",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 37.92259,
+      "lon": 139.04125
+     }
+    },
+    {
+     "facility": "Saitama Medical University (SMU) - Moro Hospital",
+     "city": "Iruma-shi",
+     "state": "Saitama",
+     "zip": "350-0495",
+     "country": "Japan"
+    },
+    {
+     "facility": "Juntendo University-Juntendo University Hospital",
+     "city": "Bunky\u014d City",
+     "state": "Tokyo-To",
+     "zip": "113-8431",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.5331,
+      "lon": 139.4217
+     }
+    },
+    {
+     "facility": "National Center of Neurology and Psychiatry-National Center Hospital",
+     "city": "Kodaira-shi",
+     "state": "Tokyo-To",
+     "zip": "187-8551",
+     "country": "Japan"
+    },
+    {
+     "facility": "Keio University Hospital",
+     "city": "Shinjuku-Ku",
+     "state": "Tokyo-To",
+     "zip": "160-8582",
+     "country": "Japan"
+    },
+    {
+     "facility": "Tottori University Hospital",
+     "city": "Yonago-shi",
+     "state": "Tottori",
+     "zip": "683-8504",
+     "country": "Japan"
+    },
+    {
+     "facility": "Kyung Hee University Hospital",
+     "city": "Seoul",
+     "zip": "02447",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Severance Hospital, Yonsei University Health System",
+     "city": "Seoul",
+     "zip": "03722",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Samsung Medical Center",
+     "city": "Seoul",
+     "zip": "06351",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen del Rocio (HUVR) - Instituto de Biomedicina de Sevilla (IBIS)",
+     "city": "Seville",
+     "state": "Seville",
+     "zip": "41013",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 37.38283,
+      "lon": -5.97317
+     }
+    },
+    {
+     "facility": "Hospital Universitari Vall d'Hebron",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Clinic de Barcelona (Hospital Clinic i Provincial) - Institut Clinic de Neurociencies (ICN)",
+     "city": "Barcelona",
+     "zip": "08036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital de la Santa Creu I Sant Pau - Institut de Recerca de l'Hospital de la Santa Creu i Sant ...",
+     "city": "Barcelona",
+     "zip": "08041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Universidad Autonoma de Madrid (UAM) - Hospital Universitario de La Princesa - Instituto de Inves...",
+     "city": "Madrid",
+     "zip": "28006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    },
+    {
+     "facility": "Hospital Universitari i Politecnic La Fe de Valencia (Hospital La Fe Bulevar Sur)",
+     "city": "Valencia",
+     "zip": "46026",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.47391,
+      "lon": -0.37966
+     }
+    },
+    {
+     "facility": "Newcastle University - Clinical Ageing Research Unit (CARU)",
+     "city": "Newcastle upon Tyne",
+     "state": "North East",
+     "zip": "NE4 5PL",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 54.97328,
+      "lon": -1.61396
+     }
+    },
+    {
+     "facility": "Northern Care Alliance NHS Foundation Trust - Salford Royal Hospital (Hope Hospital)",
+     "city": "Salford",
+     "state": "North West, United Kingdom",
+     "zip": "M6 8HD",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48771,
+      "lon": -2.29042
+     }
+    },
+    {
+     "facility": "Oxford University Hospitals NHS Foundation Trust-Oxford Centre for Functional MRI of the Brain (F...",
+     "city": "Oxford",
+     "state": "South East",
+     "zip": "OX3 9DU",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.75222,
+      "lon": -1.25596
+     }
+    },
+    {
+     "facility": "NHS Greater Glasgow and Clyde-Glasgow Clinical Research Facility - Queen Elizabeth University Hos...",
+     "city": "Glasgow",
+     "state": "South Western Scotland",
+     "zip": "G51 4TF",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.86515,
+      "lon": -4.25763
+     }
+    },
+    {
+     "facility": "Royal Devon University Healthcare NHS Foundation Trust - Royal Devon and Exeter Hospital (RD&E) -...",
+     "city": "Exeter",
+     "state": "South West",
+     "zip": "EX2 5PW",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 50.7236,
+      "lon": -3.52751
+     }
+    },
+    {
+     "facility": "University College London Hospitals NHS Foundation Trust-National Hospital for Neurology & Neuros...",
+     "city": "London",
+     "zip": "WC1N 3BG",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D019578",
+     "term": "Multiple System Atrophy"
+    },
+    {
+     "id": "D019636",
+     "term": "Neurodegenerative Diseases"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D054969",
+     "term": "Primary Dysautonomias"
+    },
+    {
+     "id": "D001342",
+     "term": "Autonomic Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D001480",
+     "term": "Basal Ganglia Diseases"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    },
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009069",
+     "term": "Movement Disorders"
+    },
+    {
+     "id": "D000080874",
+     "term": "Synucleinopathies"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

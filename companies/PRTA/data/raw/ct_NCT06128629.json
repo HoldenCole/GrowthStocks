@@ -1,0 +1,1716 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT06128629",
+   "orgStudyIdInfo": {
+    "id": "ITL-2001-CL-301"
+   },
+   "organization": {
+    "fullName": "Intellia Therapeutics",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)",
+   "officialTitle": "MAGNITUDE: A Phase 3, Multinational, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-03",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2023-12-13",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2027-12",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2028-04",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2023-11-08",
+   "studyFirstSubmitQcDate": "2023-11-08",
+   "studyFirstPostDateStruct": {
+    "date": "2023-11-13",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-02",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-04",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Intellia Therapeutics",
+    "class": "INDUSTRY"
+   },
+   "collaborators": [
+    {
+     "name": "Regeneron Pharmaceuticals",
+     "class": "INDUSTRY"
+    }
+   ]
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "To evaluate the efficacy and safety of a single dose of NTLA-2001 compared to placebo in participants with ATTR-CM.",
+   "detailedDescription": "This is a multinational, multicenter, double-blind, placebo-controlled study in approximately 1200 participants, who will be randomized to receive a single infusion of either NTLA-2001 or placebo."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
+   ],
+   "keywords": [
+    "TTR",
+    "Amyloidosis",
+    "Cardiomyopathy",
+    "NTLA-2001",
+    "ATTR-CM",
+    "Transthyretin",
+    "ATTR",
+    "TTR-mediated amyloidosis",
+    "Amyloidosis, Hereditary",
+    "Amyloidosis, Hereditary, Transthyretin-Related Amyloidosis",
+    "Transthyretin amyloid cardiomyopathy",
+    "TTR cardiomyopathy",
+    "Wild-type TTR",
+    "V122I",
+    "Amyloidosis, Wild Type",
+    "CRISPR/Cas9"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "interventionModelDescription": "Participants will be randomized in a 2:1 ratio to NTLA-2001 or placebo",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 1200,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "NTLA-2001",
+     "type": "EXPERIMENTAL",
+     "description": "Single intravenous (IV) infusion of NTLA-2001",
+     "interventionNames": [
+      "Biological: NTLA-2001"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Single IV infusion of normal saline",
+     "interventionNames": [
+      "Drug: Placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "BIOLOGICAL",
+     "name": "NTLA-2001",
+     "description": "NTLA-2001 (55mg) by IV infusion",
+     "armGroupLabels": [
+      "NTLA-2001"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo",
+     "description": "Normal saline (0.9% NaCl) by IV infusion",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Composite outcome of cardiovascular (CV) mortality and CV events",
+     "timeFrame": "Maximum study duration is dependent on event rates and is estimated to be at least 18 months and up to approximately 5 years"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change in baseline to month 18 in serum TTR",
+     "timeFrame": "Baseline, Month 18"
+    },
+    {
+     "measure": "Change from baseline to month 18 in KCCQ-OS score",
+     "timeFrame": "Baseline, Month 18"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented diagnosis of ATTR amyloidosis with cardiomyopathy\n* Medical history of heart failure (HF)\n* Symptoms of HF are optimally managed and clinically stable within 28 days prior to administration of study intervention\n* Screening NT-proBNP, a blood marker of HF severity, greater than or equal to 600 pg/mL and less than 10,000 pg/mL\n\nExclusion Criteria:\n\n* New York Heart Association (NYHA) Class IV HF\n* Polyneuropathy Disability score of IV (confined to wheelchair or bed)\n* Has hepatitis B, hepatitis C or human immunodeficiency virus (HIV) infection\n* History of active malignancy within 3 years prior to screening\n* RNA silencer therapy (patisiran, inotersen and/or eplontersen) within 12 months prior to dosing. Any prior vutrisiran use is not allowed\n* Initiation of tafamidis or acoramidis within 56 days prior to study dosing\n* Estimated glomerular filtration rate (eGFR) \\<30 mL/min/1.73m\\^2\n* History of liver disease\n* Uncontrolled blood pressure\n* Unable or unwilling to take vitamin A supplementation for the duration of the study",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "90 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "University of Arizona",
+     "status": "WITHDRAWN",
+     "city": "Tucson",
+     "state": "Arizona",
+     "zip": "85724",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.22174,
+      "lon": -110.92648
+     }
+    },
+    {
+     "facility": "Cedars-Sinai Medical Center",
+     "status": "RECRUITING",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90048",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Western Greater Los Angeles VA Medical Center",
+     "status": "RECRUITING",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90073",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Stanford University",
+     "status": "RECRUITING",
+     "city": "Palo Alto",
+     "state": "California",
+     "zip": "94305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.44188,
+      "lon": -122.14302
+     }
+    },
+    {
+     "facility": "University of California, San Diego (UCSD) - Medical Center",
+     "status": "RECRUITING",
+     "city": "San Diego",
+     "state": "California",
+     "zip": "92103",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.71571,
+      "lon": -117.16472
+     }
+    },
+    {
+     "facility": "University of Colorado Denver",
+     "status": "RECRUITING",
+     "city": "Denver",
+     "state": "Colorado",
+     "zip": "80045",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.73915,
+      "lon": -104.9847
+     }
+    },
+    {
+     "facility": "Yale University School of Medicine",
+     "status": "RECRUITING",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "MedStar Washington Hospital Center - MedStar Heart and Vascular Institute",
+     "status": "RECRUITING",
+     "city": "Washington D.C.",
+     "state": "District of Columbia",
+     "zip": "20010",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.89511,
+      "lon": -77.03637
+     }
+    },
+    {
+     "facility": "Mayo Clinic - Jacksonville",
+     "status": "RECRUITING",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Cleveland Clinic of Florida",
+     "status": "RECRUITING",
+     "city": "Weston",
+     "state": "Florida",
+     "zip": "33331",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.10037,
+      "lon": -80.39977
+     }
+    },
+    {
+     "facility": "Emory University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Atlanta",
+     "state": "Georgia",
+     "zip": "30322",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.749,
+      "lon": -84.38798
+     }
+    },
+    {
+     "facility": "Northwestern University",
+     "status": "RECRUITING",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Indiana University Health",
+     "status": "RECRUITING",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46202",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "University of Kentucky Gill Heart Institute",
+     "status": "RECRUITING",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40536",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "Johns Hopkins University",
+     "status": "RECRUITING",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21287",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "Brigham and Women's Hospital",
+     "status": "RECRUITING",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02115",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Boston University School of Medicine",
+     "status": "RECRUITING",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02118",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "University of Michigan",
+     "status": "RECRUITING",
+     "city": "Ann Arbor",
+     "state": "Michigan",
+     "zip": "48109",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.27756,
+      "lon": -83.74088
+     }
+    },
+    {
+     "facility": "Barbara Ann Karmanos Cancer Institute",
+     "status": "WITHDRAWN",
+     "city": "Detroit",
+     "state": "Michigan",
+     "zip": "48201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33143,
+      "lon": -83.04575
+     }
+    },
+    {
+     "facility": "Mayo Clinic",
+     "status": "RECRUITING",
+     "city": "Rochester",
+     "state": "Minnesota",
+     "zip": "55905",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.02163,
+      "lon": -92.4699
+     }
+    },
+    {
+     "facility": "St. Luke's Hospital",
+     "status": "RECRUITING",
+     "city": "Kansas City",
+     "state": "Missouri",
+     "zip": "64111",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.09973,
+      "lon": -94.57857
+     }
+    },
+    {
+     "facility": "New York University (NYU) School of Medicine - Langone Medical Center",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Columbia University Medical Center",
+     "status": "RECRUITING",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Duke University Medical Center",
+     "status": "RECRUITING",
+     "city": "Durham",
+     "state": "North Carolina",
+     "zip": "27710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.99403,
+      "lon": -78.89862
+     }
+    },
+    {
+     "facility": "Cleveland Clinic",
+     "status": "RECRUITING",
+     "city": "Cleveland",
+     "state": "Ohio",
+     "zip": "44195",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.4995,
+      "lon": -81.69541
+     }
+    },
+    {
+     "facility": "Ohio Health Research Institute",
+     "status": "RECRUITING",
+     "city": "Columbus",
+     "state": "Ohio",
+     "zip": "43214",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.96118,
+      "lon": -82.99879
+     }
+    },
+    {
+     "facility": "Oregon Health and Science University (OHSU)",
+     "status": "RECRUITING",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97239",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "Penn Presbyterian Medical Center",
+     "status": "RECRUITING",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Allegheny General Hospital",
+     "status": "RECRUITING",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "University of Pittsburgh Medical Center",
+     "status": "RECRUITING",
+     "city": "Pittsburgh",
+     "state": "Pennsylvania",
+     "zip": "15219",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.44062,
+      "lon": -79.99589
+     }
+    },
+    {
+     "facility": "Medical University of South Carolina",
+     "status": "RECRUITING",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Baylor Scott & White Research Institute",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "University of Texas Southwestern Medical Center",
+     "status": "RECRUITING",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75390",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Baylor College of Medicine",
+     "status": "RECRUITING",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Houston Methodist Hospital",
+     "status": "RECRUITING",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77030",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Baylor Scott and White - The Heart Hospital Baylor Plano",
+     "status": "RECRUITING",
+     "city": "Plano",
+     "state": "Texas",
+     "zip": "75093",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.01984,
+      "lon": -96.69889
+     }
+    },
+    {
+     "facility": "INOVA Fairfax Hospital",
+     "status": "RECRUITING",
+     "city": "Falls Church",
+     "state": "Virginia",
+     "zip": "22042",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88233,
+      "lon": -77.17109
+     }
+    },
+    {
+     "facility": "Virginia Commonwealth University - Department of Internal Medicine",
+     "status": "RECRUITING",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23298",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "University of Wisconsin - Madison",
+     "status": "RECRUITING",
+     "city": "Madison",
+     "state": "Wisconsin",
+     "zip": "53792",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.07305,
+      "lon": -89.40123
+     }
+    },
+    {
+     "facility": "Fundacion Favalro",
+     "status": "RECRUITING",
+     "city": "Buenos Aires",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Hospital Italiano de Buenos Aires",
+     "status": "RECRUITING",
+     "city": "Buenos Aires",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "ICBA",
+     "status": "RECRUITING",
+     "city": "Buenos Aires",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -34.61315,
+      "lon": -58.37723
+     }
+    },
+    {
+     "facility": "Fundacion Favaloro",
+     "status": "RECRUITING",
+     "city": "Ciudad Autonoma de Buenos Aire",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Hospital Italiano de Buenos Aires",
+     "status": "RECRUITING",
+     "city": "Ciudad Autonoma de Buenos Aire",
+     "country": "Argentina"
+    },
+    {
+     "facility": "Hospital Privado de Rosario",
+     "status": "RECRUITING",
+     "city": "Rosario",
+     "country": "Argentina",
+     "geoPoint": {
+      "lat": -32.94682,
+      "lon": -60.63932
+     }
+    },
+    {
+     "facility": "The Canberra Hospital",
+     "status": "RECRUITING",
+     "city": "Garran",
+     "state": "Australian Capital Territory",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -35.34206,
+      "lon": 149.10846
+     }
+    },
+    {
+     "facility": "Westmead Hospital",
+     "status": "RECRUITING",
+     "city": "Westmead",
+     "state": "New South Wales",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.80383,
+      "lon": 150.98768
+     }
+    },
+    {
+     "facility": "Cairns Hospital",
+     "status": "WITHDRAWN",
+     "city": "Cairns",
+     "state": "Queensland",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -16.92366,
+      "lon": 145.76613
+     }
+    },
+    {
+     "facility": "Eastern Health - Box Hill Hospital",
+     "status": "RECRUITING",
+     "city": "Box Hill",
+     "state": "Victoria",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.81887,
+      "lon": 145.12545
+     }
+    },
+    {
+     "facility": "Fiona Stanley Hospital",
+     "status": "RECRUITING",
+     "city": "Perth",
+     "state": "Western Australia",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -31.95224,
+      "lon": 115.8614
+     }
+    },
+    {
+     "facility": "Royal Adelaide Hospital",
+     "status": "RECRUITING",
+     "city": "Adelaide",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -34.92866,
+      "lon": 138.59863
+     }
+    },
+    {
+     "facility": "The Alfred Hospital",
+     "status": "RECRUITING",
+     "city": "Melbourne",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.814,
+      "lon": 144.96332
+     }
+    },
+    {
+     "facility": "Princess Alexandra Hospital",
+     "status": "RECRUITING",
+     "city": "Woolloongabba",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -27.48855,
+      "lon": 153.03655
+     }
+    },
+    {
+     "facility": "Medizinische Universitaet Innsbruck",
+     "status": "RECRUITING",
+     "city": "Innsbruck",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 47.26266,
+      "lon": 11.39454
+     }
+    },
+    {
+     "facility": "Universitaesklinikum St. Poelten",
+     "status": "RECRUITING",
+     "city": "Sankt P\u00f6lten",
+     "country": "Austria",
+     "geoPoint": {
+      "lat": 48.20762,
+      "lon": 15.63725
+     }
+    },
+    {
+     "facility": "AZ Sint-Jan Brugge",
+     "status": "RECRUITING",
+     "city": "Bruges",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.20892,
+      "lon": 3.22424
+     }
+    },
+    {
+     "facility": "Universite Libre de Bruxelles (ULB) - Hopital Erasme",
+     "status": "RECRUITING",
+     "city": "Brussels",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.85045,
+      "lon": 4.34878
+     }
+    },
+    {
+     "facility": "Antwerp University Hospital",
+     "status": "RECRUITING",
+     "city": "Edegem",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 51.15662,
+      "lon": 4.44504
+     }
+    },
+    {
+     "facility": "UZ Leuven",
+     "status": "RECRUITING",
+     "city": "Leuven",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87959,
+      "lon": 4.70093
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Regional de la Citadelle",
+     "status": "RECRUITING",
+     "city": "Li\u00e8ge",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.63373,
+      "lon": 5.56749
+     }
+    },
+    {
+     "facility": "Centro de Pesquisa NUPEC - Instituto Orizonti em Belo Horizonte",
+     "status": "RECRUITING",
+     "city": "Belo Horizonte",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -19.92083,
+      "lon": -43.93778
+     }
+    },
+    {
+     "facility": "UNICAMP",
+     "status": "RECRUITING",
+     "city": "Campinas",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90556,
+      "lon": -47.06083
+     }
+    },
+    {
+     "facility": "Complexo Hospitalar de Niter\u00f3i (CHN-DASA)",
+     "status": "RECRUITING",
+     "city": "Niter\u00f3i",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.88333,
+      "lon": -43.10361
+     }
+    },
+    {
+     "facility": "CAPED - Centro Avancado de Pesquisa",
+     "status": "RECRUITING",
+     "city": "Ribeir\u00e3o Preto",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -21.1775,
+      "lon": -47.81028
+     }
+    },
+    {
+     "facility": "HCFMRP - Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto",
+     "status": "RECRUITING",
+     "city": "Ribeir\u00e3o Preto",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -21.1775,
+      "lon": -47.81028
+     }
+    },
+    {
+     "facility": "Instituto de Educacao, Pesquisa e Gestao em Saude",
+     "status": "RECRUITING",
+     "city": "Rio de Janeiro",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -22.90642,
+      "lon": -43.18223
+     }
+    },
+    {
+     "facility": "Cardiopulmonar da Bahia S. A. (Hospital Cardio Pulmonar)",
+     "status": "RECRUITING",
+     "city": "Salvador",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -12.97563,
+      "lon": -38.49096
+     }
+    },
+    {
+     "facility": "Hospital Israelita Albert Einstein",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Paulo",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "Instituto Dante Pazzanese de Cardiologia",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Paulo",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "Instituto do Coracao (InCor) do Hospital das Clinicas da FMUSP",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Paulo",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "PSEG Centro de Pesquisa Clinica S.A.",
+     "status": "RECRUITING",
+     "city": "S\u00e3o Paulo",
+     "country": "Brazil",
+     "geoPoint": {
+      "lat": -23.5475,
+      "lon": -46.63611
+     }
+    },
+    {
+     "facility": "Alberta Health Services - University of Calgary",
+     "status": "RECRUITING",
+     "city": "Calgary",
+     "state": "Alberta",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "Vancouver Coastal Health Research Institute",
+     "status": "RECRUITING",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "University Health Network - Toronto General Hospital",
+     "status": "RECRUITING",
+     "city": "Toronto",
+     "state": "Ontario",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "McGill University Health Centre",
+     "status": "RECRUITING",
+     "city": "Montreal",
+     "state": "Quebec",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Montreal Heart Institute",
+     "status": "RECRUITING",
+     "city": "Montreal",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Fakultni nemocnice u sv. Anny v Brne",
+     "status": "RECRUITING",
+     "city": "Brno",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 49.19522,
+      "lon": 16.60796
+     }
+    },
+    {
+     "facility": "Aarhus University Hospital",
+     "status": "RECRUITING",
+     "city": "Aarhus",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 56.15674,
+      "lon": 10.21076
+     }
+    },
+    {
+     "facility": "Rigshospitalet",
+     "status": "RECRUITING",
+     "city": "Copenhagen",
+     "country": "Denmark",
+     "geoPoint": {
+      "lat": 55.67594,
+      "lon": 12.56553
+     }
+    },
+    {
+     "facility": "AP-HP Hopital Henri Mondor",
+     "status": "RECRUITING",
+     "city": "Cr\u00e9teil",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "AP-HM - Hopital de la Timone",
+     "status": "RECRUITING",
+     "city": "Marseille",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.29695,
+      "lon": 5.38107
+     }
+    },
+    {
+     "facility": "AP-HP Hopital Bichat - Claude Bernard",
+     "status": "RECRUITING",
+     "city": "Paris",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.85341,
+      "lon": 2.3488
+     }
+    },
+    {
+     "facility": "CHU Rennes - Hopital Pontchaillou",
+     "status": "RECRUITING",
+     "city": "Rennes",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.11109,
+      "lon": -1.67431
+     }
+    },
+    {
+     "facility": "CHU de Toulouse - Hopital Rangueil",
+     "status": "RECRUITING",
+     "city": "Toulouse",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Charite Universitaetsmedizin Berlin",
+     "status": "RECRUITING",
+     "city": "Berlin",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 52.52437,
+      "lon": 13.41053
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Essen",
+     "status": "RECRUITING",
+     "city": "Essen",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.45657,
+      "lon": 7.01228
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Heidelberg",
+     "status": "RECRUITING",
+     "city": "Heidelberg",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "LMU Klinikum Muenchen",
+     "status": "RECRUITING",
+     "city": "Munich",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 48.13743,
+      "lon": 11.57549
+     }
+    },
+    {
+     "facility": "Universitaetsklinikum Wuerzburg",
+     "status": "RECRUITING",
+     "city": "W\u00fcrzburg",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.79391,
+      "lon": 9.95121
+     }
+    },
+    {
+     "facility": "Semmelweis Egyetem Belgyogyaszati es Hematologiai Klinika",
+     "status": "RECRUITING",
+     "city": "Budapest",
+     "country": "Hungary",
+     "geoPoint": {
+      "lat": 47.49835,
+      "lon": 19.04045
+     }
+    },
+    {
+     "facility": "Rambam Health Care Campus",
+     "status": "RECRUITING",
+     "city": "Haifa",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.81303,
+      "lon": 34.99928
+     }
+    },
+    {
+     "facility": "Hadassah University Hospital, Ein Karem",
+     "status": "RECRUITING",
+     "city": "Jerusalem",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 31.76904,
+      "lon": 35.21633
+     }
+    },
+    {
+     "facility": "Sheba Medical Center",
+     "status": "RECRUITING",
+     "city": "Tel HaShomer",
+     "country": "Israel",
+     "geoPoint": {
+      "lat": 32.04829,
+      "lon": 34.84489
+     }
+    },
+    {
+     "facility": "IRCCS Azienda Ospedaliero-Universitaria di Bologna - Policlinico di Sant'Orsola",
+     "status": "RECRUITING",
+     "city": "Bologna",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.49381,
+      "lon": 11.33875
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero-Universitaria di Ferrara-Arcispedale Sant'Anna",
+     "status": "RECRUITING",
+     "city": "Cona",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.80583,
+      "lon": 11.7069
+     }
+    },
+    {
+     "facility": "Azienda Ospedaliero-Universitaria Careggi",
+     "status": "RECRUITING",
+     "city": "Florence",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.77925,
+      "lon": 11.24626
+     }
+    },
+    {
+     "facility": "Ospedale Policlinico San Martino IRCCS",
+     "status": "RECRUITING",
+     "city": "Genova",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.21604,
+      "lon": 11.87211
+     }
+    },
+    {
+     "facility": "Fondazione IRCCS Policlinico San Matteo",
+     "status": "RECRUITING",
+     "city": "Pavia",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.19205,
+      "lon": 9.15917
+     }
+    },
+    {
+     "facility": "Fondazione Toscana Gabriele Monasterio per la Ricerca Medica",
+     "status": "RECRUITING",
+     "city": "Pisa",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Azienda sanitaria universitaria Giuliano Isontina (ASU GI) - Ospedale di Cattinara",
+     "status": "RECRUITING",
+     "city": "Trieste",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.64953,
+      "lon": 13.77678
+     }
+    },
+    {
+     "facility": "Kumamoto University Hospital",
+     "status": "RECRUITING",
+     "city": "Kumamoto",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 32.80589,
+      "lon": 130.69181
+     }
+    },
+    {
+     "facility": "National Cerebral and Cardiovascular Center",
+     "status": "RECRUITING",
+     "city": "Osaka",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "The University of Tokyo Hospital",
+     "status": "RECRUITING",
+     "city": "Tokyo",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Toyama University Hospital",
+     "status": "RECRUITING",
+     "city": "Toyama",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.7,
+      "lon": 137.21667
+     }
+    },
+    {
+     "facility": "Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran",
+     "status": "RECRUITING",
+     "city": "Mexico City",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 19.42847,
+      "lon": -99.12766
+     }
+    },
+    {
+     "facility": "University Medical Center",
+     "status": "RECRUITING",
+     "city": "Groningen",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 53.21917,
+      "lon": 6.56667
+     }
+    },
+    {
+     "facility": "Maastricht University Medical Center",
+     "status": "RECRUITING",
+     "city": "Maastricht",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 50.84833,
+      "lon": 5.68889
+     }
+    },
+    {
+     "facility": "Erasmus MC",
+     "status": "RECRUITING",
+     "city": "Rotterdam",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 51.9225,
+      "lon": 4.47917
+     }
+    },
+    {
+     "facility": "Universitair Medisch Centrum Utrecht",
+     "status": "RECRUITING",
+     "city": "Utrecht",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.09083,
+      "lon": 5.12222
+     }
+    },
+    {
+     "facility": "New Zealand Clinical Research",
+     "status": "RECRUITING",
+     "city": "Auckland",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -36.84853,
+      "lon": 174.76349
+     }
+    },
+    {
+     "facility": "New Zealand Clinical Research",
+     "status": "RECRUITING",
+     "city": "Christchurch",
+     "country": "New Zealand",
+     "geoPoint": {
+      "lat": -43.53333,
+      "lon": 172.63333
+     }
+    },
+    {
+     "facility": "Oslo University Hospital - Rikshospitalet",
+     "status": "RECRUITING",
+     "city": "Oslo",
+     "country": "Norway",
+     "geoPoint": {
+      "lat": 59.91273,
+      "lon": 10.74609
+     }
+    },
+    {
+     "facility": "Centro Hospitalar Universitario de Lisboa Norte",
+     "status": "RECRUITING",
+     "city": "Lisbon",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 38.72509,
+      "lon": -9.1498
+     }
+    },
+    {
+     "facility": "Centro Hospitalar Universitario do Porto",
+     "status": "WITHDRAWN",
+     "city": "Porto",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.1485,
+      "lon": -8.61097
+     }
+    },
+    {
+     "facility": "National Heart Centre",
+     "status": "RECRUITING",
+     "city": "Singapore",
+     "country": "Singapore",
+     "geoPoint": {
+      "lat": 1.28967,
+      "lon": 103.85007
+     }
+    },
+    {
+     "facility": "National University Hospital",
+     "status": "RECRUITING",
+     "city": "Singapore",
+     "country": "Singapore",
+     "geoPoint": {
+      "lat": 1.28967,
+      "lon": 103.85007
+     }
+    },
+    {
+     "facility": "Chonnam National University Hospital",
+     "status": "WITHDRAWN",
+     "city": "Gwangju",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 35.15472,
+      "lon": 126.91556
+     }
+    },
+    {
+     "facility": "Samsung Medical Center",
+     "status": "WITHDRAWN",
+     "city": "Seoul",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Seoul National University Hospital",
+     "status": "WITHDRAWN",
+     "city": "Seoul",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Severance Hospital, Yonsei University Health System",
+     "status": "WITHDRAWN",
+     "city": "Seoul",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.566,
+      "lon": 126.9784
+     }
+    },
+    {
+     "facility": "Hospital Universitario de A Coruna",
+     "status": "RECRUITING",
+     "city": "A Coru\u00f1a",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 43.37135,
+      "lon": -8.396
+     }
+    },
+    {
+     "facility": "Hospital Universitari de Bellvitge",
+     "status": "RECRUITING",
+     "city": "Barcelona",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Universitario Vall d'Hebron",
+     "status": "RECRUITING",
+     "city": "Barcelona",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Hospital Universitario Puerta de Hierro",
+     "status": "RECRUITING",
+     "city": "Majadahonda",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.47353,
+      "lon": -3.87182
+     }
+    },
+    {
+     "facility": "Hospital Universitario Virgen de la Victoria",
+     "status": "RECRUITING",
+     "city": "M\u00e1laga",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 36.72016,
+      "lon": -4.42034
+     }
+    },
+    {
+     "facility": "Hospital Universitario Son Llatzer",
+     "status": "RECRUITING",
+     "city": "Palma de Mallorca",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 39.56939,
+      "lon": 2.65024
+     }
+    },
+    {
+     "facility": "Karolinska University Hospital",
+     "status": "RECRUITING",
+     "city": "Stockholm",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 59.32938,
+      "lon": 18.06871
+     }
+    },
+    {
+     "facility": "University Hospital of Umea",
+     "status": "RECRUITING",
+     "city": "Ume\u00e5",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 63.82842,
+      "lon": 20.25972
+     }
+    },
+    {
+     "facility": "Far Eastern Memorial Hospital",
+     "status": "RECRUITING",
+     "city": "New Taipei City",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.06199,
+      "lon": 121.45703
+     }
+    },
+    {
+     "facility": "National Taiwan University Hospital",
+     "status": "RECRUITING",
+     "city": "Taipei",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Taipai Veterans General Hospital",
+     "status": "RECRUITING",
+     "city": "Taipei",
+     "country": "Taiwan",
+     "geoPoint": {
+      "lat": 25.05306,
+      "lon": 121.52639
+     }
+    },
+    {
+     "facility": "Synexus Midlands Clinical Research Centre",
+     "status": "RECRUITING",
+     "city": "Birmingham",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 52.48142,
+      "lon": -1.89983
+     }
+    },
+    {
+     "facility": "Synexus Wales Clinical Research Centre",
+     "status": "RECRUITING",
+     "city": "Cardiff",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.48,
+      "lon": -3.18
+     }
+    },
+    {
+     "facility": "Synexus Scotland Clinical Research Centre",
+     "status": "RECRUITING",
+     "city": "Glasgow",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 55.86515,
+      "lon": -4.25763
+     }
+    },
+    {
+     "facility": "Synexus Hexham Clinical Research Centre",
+     "status": "WITHDRAWN",
+     "city": "Hexham",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 54.96986,
+      "lon": -2.104
+     }
+    },
+    {
+     "facility": "Synexus Merseyside Clinical Research Centre",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "city": "Liverpool",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.41058,
+      "lon": -2.97794
+     }
+    },
+    {
+     "facility": "Richmond Pharmacology",
+     "status": "RECRUITING",
+     "city": "London",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Synexus Manchester Clinical Research Centre",
+     "status": "RECRUITING",
+     "city": "Manchester",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.48095,
+      "lon": -2.23743
+     }
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "NO"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C567782",
+     "term": "Amyloidosis, Hereditary, Transthyretin-Related"
+    },
+    {
+     "id": "D000686",
+     "term": "Amyloidosis"
+    },
+    {
+     "id": "D009202",
+     "term": "Cardiomyopathies"
+    },
+    {
+     "id": "D028226",
+     "term": "Amyloidosis, Familial"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D057165",
+     "term": "Proteostasis Deficiencies"
+    },
+    {
+     "id": "D008659",
+     "term": "Metabolic Diseases"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D006331",
+     "term": "Heart Diseases"
+    },
+    {
+     "id": "D002318",
+     "term": "Cardiovascular Diseases"
+    },
+    {
+     "id": "D008661",
+     "term": "Metabolism, Inborn Errors"
+    },
+    {
+     "id": "D030342",
+     "term": "Genetic Diseases, Inborn"
+    },
+    {
+     "id": "D009358",
+     "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000718870",
+     "term": "NTLA-2001"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

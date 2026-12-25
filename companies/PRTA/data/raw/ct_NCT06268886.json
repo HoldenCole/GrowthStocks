@@ -1,0 +1,2123 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT06268886",
+   "orgStudyIdInfo": {
+    "id": "CN008-0003"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2023-504840-32",
+     "type": "OTHER",
+     "domain": "EU CTR"
+    },
+    {
+     "id": "U1111-1290-3539",
+     "type": "REGISTRY",
+     "domain": "WHO"
+    }
+   ],
+   "organization": {
+    "fullName": "Bristol-Myers Squibb",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Study to Evaluate the Efficacy, Safety, and Tolerability of an Anti-MTBR Tau Monoclonal Antibody (BMS-986446) in Participants With Early Alzheimer's Disease",
+   "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Global Proof-of-concept Study to Evaluate the Efficacy, Safety, and Tolerability of BMS-986446, an Anti-MTBR Tau Monoclonal Antibody, in Participants With Early Alzheimer's Disease (TargetTau-1)",
+   "acronym": "TargetTau-1"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-10",
+   "overallStatus": "ACTIVE_NOT_RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2024-03-20",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2026-12-17",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2028-04-17",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2024-02-13",
+   "studyFirstSubmitQcDate": "2024-02-13",
+   "studyFirstPostDateStruct": {
+    "date": "2024-02-20",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-10-30",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-02",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Bristol-Myers Squibb",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "The purpose of this study is to assess the effectiveness, safety, and tolerability of BMS-986446 an Anti-MTBR Tau Monoclonal Antibody in participants with Early Alzheimer's Disease."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Alzheimer Disease, Early Onset"
+   ],
+   "keywords": [
+    "Alzheimer Disease",
+    "BMS-986446",
+    "Neurodegenerative disease",
+    "Dementia",
+    "Brain Diseases",
+    "Anti-MTBR tau monoclonal antibody",
+    "TargetTau-1",
+    "Anti-tau therapy"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 310,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "interventionNames": [
+      "Other: Placebo"
+     ]
+    },
+    {
+     "label": "BMS-986446 Dose A",
+     "type": "EXPERIMENTAL",
+     "interventionNames": [
+      "Drug: BMS-986446"
+     ]
+    },
+    {
+     "label": "BMS-986446 Dose B",
+     "type": "EXPERIMENTAL",
+     "interventionNames": [
+      "Drug: BMS-986446"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "BMS-986446",
+     "description": "Specified dose on specified days",
+     "armGroupLabels": [
+      "BMS-986446 Dose A",
+      "BMS-986446 Dose B"
+     ]
+    },
+    {
+     "type": "OTHER",
+     "name": "Placebo",
+     "description": "Specified dose on specified days",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change from baseline in brain tau deposition as measured by tau positron emission tomography (PET)",
+     "timeFrame": "At week 76"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change from baseline in Clinical Dementia Rating Scale Sum of Boxes (CDR-SB) score",
+     "timeFrame": "At week 76"
+    },
+    {
+     "measure": "Change from baseline in Mini Mental State Examination (MMSE) score",
+     "timeFrame": "At week 76"
+    },
+    {
+     "measure": "Change from baseline in integrated Alzheimer's Disease Rating Scale (iADRS) score",
+     "timeFrame": "At week 76"
+    },
+    {
+     "measure": "Change from baseline in Alzheimer's Disease Assessment Scale-Cognitive subscale (ADASCog14) score",
+     "timeFrame": "At week 76"
+    },
+    {
+     "measure": "Change from baseline in Alzheimer's Disease Cooperative Study-instrumental Activities of Daily Living scale (ADCS-iADL) score",
+     "timeFrame": "At week 76"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria\n\n* Mild cognitive impairment (MCI) due to Alzheimer's disease (AD) or mild AD dementia consistent with the National Institute on Aging and the Alzheimer's Association (NIA-AA) core clinical criteria.\n* Global Clinical Dementia Rating (CDR) score of 0.5 to 1.0 and a CDR-Memory Box score of 0.5 and greater at screening and Baseline.\n* Evidence of AD pathology.\n* Objective impairment in episodic memory as indicated by at least 1 standard deviation below age-adjusted mean in the Wechsler Memory Scale IV-Logical Memory Subtest II (WMS-IV LM II).\n* Mini Mental Status Examination (MMSE) score \u2265 20 to 28 (inclusive).\n\nExclusion Criteria\n\n* Any evidence of a condition that may affect cognition other than AD.\n* Contraindications to PET imaging.\n* Inability to tolerate or contraindication to magnetic resonance imaging.\n* Any serious medical condition that could, in the opinion of the investigator, affect the participant's safety or interfere with study assessments.\n* Geriatric Depression Scale (GDS) score greater than or equal to 8 at screening.\n* Other protocol-defined Inclusion/Exclusion criteria apply.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "50 Years",
+   "maximumAge": "80 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Local Institution - 0068",
+     "city": "Chandler",
+     "state": "Arizona",
+     "zip": "85226-3732",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.30616,
+      "lon": -111.84125
+     }
+    },
+    {
+     "facility": "Local Institution - 0102",
+     "city": "Gilbert",
+     "state": "Arizona",
+     "zip": "85297-0441",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.35283,
+      "lon": -111.78903
+     }
+    },
+    {
+     "facility": "Local Institution - 0019",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85004",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Local Institution - 0018",
+     "city": "Scottsdale",
+     "state": "Arizona",
+     "zip": "85253",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.50921,
+      "lon": -111.89903
+     }
+    },
+    {
+     "facility": "Local Institution - 0026",
+     "city": "Scottsdale",
+     "state": "Arizona",
+     "zip": "85258-4595",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.50921,
+      "lon": -111.89903
+     }
+    },
+    {
+     "facility": "Local Institution - 0077",
+     "city": "Tucson",
+     "state": "Arizona",
+     "zip": "85718-6522",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.22174,
+      "lon": -110.92648
+     }
+    },
+    {
+     "facility": "Local Institution - 0038",
+     "city": "Tucson",
+     "state": "Arizona",
+     "zip": "85718-6632",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.22174,
+      "lon": -110.92648
+     }
+    },
+    {
+     "facility": "Local Institution - 0164",
+     "city": "Encino",
+     "state": "California",
+     "zip": "91316-1511",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.15917,
+      "lon": -118.50119
+     }
+    },
+    {
+     "facility": "Local Institution - 0139",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835-1040",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "Local Institution - 0191",
+     "city": "Irvine",
+     "state": "California",
+     "zip": "92614-9403",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.66946,
+      "lon": -117.82311
+     }
+    },
+    {
+     "facility": "Local Institution - 0234",
+     "city": "Long Beach",
+     "state": "California",
+     "zip": "90804-2128",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.76696,
+      "lon": -118.18923
+     }
+    },
+    {
+     "facility": "Local Institution - 0142",
+     "city": "Los Alamitos",
+     "state": "California",
+     "zip": "90720-3589",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.80307,
+      "lon": -118.07256
+     }
+    },
+    {
+     "facility": "Local Institution - 0037",
+     "city": "Napa",
+     "state": "California",
+     "zip": "94558-2415",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.29714,
+      "lon": -122.28553
+     }
+    },
+    {
+     "facility": "Local Institution - 0209",
+     "city": "Sacramento",
+     "state": "California",
+     "zip": "95816",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.58157,
+      "lon": -121.4944
+     }
+    },
+    {
+     "facility": "Local Institution - 0052",
+     "city": "San Francisco",
+     "state": "California",
+     "zip": "94143-2350",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.77493,
+      "lon": -122.41942
+     }
+    },
+    {
+     "facility": "Local Institution - 0137",
+     "city": "Santa Ana",
+     "state": "California",
+     "zip": "92705-8675",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.74557,
+      "lon": -117.86783
+     }
+    },
+    {
+     "facility": "Local Institution - 0046",
+     "city": "Sherman Oaks",
+     "state": "California",
+     "zip": "91403-2131",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.15112,
+      "lon": -118.44925
+     }
+    },
+    {
+     "facility": "Local Institution - 0106",
+     "city": "Danbury",
+     "state": "Connecticut",
+     "zip": "06810-4088",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.39482,
+      "lon": -73.45401
+     }
+    },
+    {
+     "facility": "Local Institution - 0148",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06510",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Local Institution - 0056",
+     "city": "New Haven",
+     "state": "Connecticut",
+     "zip": "06511-5249",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.30815,
+      "lon": -72.92816
+     }
+    },
+    {
+     "facility": "Local Institution - 0153",
+     "city": "Stamford",
+     "state": "Connecticut",
+     "zip": "06905-1206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.05343,
+      "lon": -73.53873
+     }
+    },
+    {
+     "facility": "Local Institution - 0022",
+     "city": "Altamonte Springs",
+     "state": "Florida",
+     "zip": "32714-2436",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.66111,
+      "lon": -81.36562
+     }
+    },
+    {
+     "facility": "Local Institution - 0048",
+     "city": "Atlantis",
+     "state": "Florida",
+     "zip": "33462-6631",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.5909,
+      "lon": -80.10088
+     }
+    },
+    {
+     "facility": "Local Institution - 0228",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33428-2236",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Local Institution - 0250",
+     "city": "Boca Raton",
+     "state": "Florida",
+     "zip": "33487-3626",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.35869,
+      "lon": -80.0831
+     }
+    },
+    {
+     "facility": "Local Institution - 0224",
+     "city": "Bradenton",
+     "state": "Florida",
+     "zip": "34205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.49893,
+      "lon": -82.57482
+     }
+    },
+    {
+     "facility": "Local Institution - 0020",
+     "city": "Clermont",
+     "state": "Florida",
+     "zip": "34711-5933",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.54944,
+      "lon": -81.77285
+     }
+    },
+    {
+     "facility": "Local Institution - 0009",
+     "city": "Daytona Beach",
+     "state": "Florida",
+     "zip": "32117-5532",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.21081,
+      "lon": -81.02283
+     }
+    },
+    {
+     "facility": "Local Institution - 0213",
+     "city": "Fort Myers",
+     "state": "Florida",
+     "zip": "33912-4302",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.62168,
+      "lon": -81.84059
+     }
+    },
+    {
+     "facility": "Local Institution - 0059",
+     "city": "Greenacres City",
+     "state": "Florida",
+     "zip": "33467",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.62368,
+      "lon": -80.12532
+     }
+    },
+    {
+     "facility": "Local Institution - 0207",
+     "city": "Hialeah",
+     "state": "Florida",
+     "zip": "33012-4170",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.8576,
+      "lon": -80.27811
+     }
+    },
+    {
+     "facility": "Local Institution - 0212",
+     "city": "Hialeah",
+     "state": "Florida",
+     "zip": "33015-5110",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.8576,
+      "lon": -80.27811
+     }
+    },
+    {
+     "facility": "Local Institution - 0198",
+     "city": "Hialeah",
+     "state": "Florida",
+     "zip": "33016-1814",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.8576,
+      "lon": -80.27811
+     }
+    },
+    {
+     "facility": "Local Institution - 0151",
+     "city": "Lady Lake",
+     "state": "Florida",
+     "zip": "32159",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.91749,
+      "lon": -81.92286
+     }
+    },
+    {
+     "facility": "Local Institution - 0146",
+     "city": "Lakeland",
+     "state": "Florida",
+     "zip": "33805-2208",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.03947,
+      "lon": -81.9498
+     }
+    },
+    {
+     "facility": "Local Institution - 0192",
+     "city": "Maitland",
+     "state": "Florida",
+     "zip": "32751-3320",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.62778,
+      "lon": -81.36312
+     }
+    },
+    {
+     "facility": "Local Institution - 0143",
+     "city": "Maitland",
+     "state": "Florida",
+     "zip": "32751",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.62778,
+      "lon": -81.36312
+     }
+    },
+    {
+     "facility": "Local Institution - 0027",
+     "city": "Merritt Island",
+     "state": "Florida",
+     "zip": "32952-3616",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.359,
+      "lon": -80.69
+     }
+    },
+    {
+     "facility": "Local Institution - 0203",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0058",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33122-1335",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0034",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33125-4719",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0211",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33126",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0195",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33133-4231",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0014",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33135-2957",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0005",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33135-2968",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0208",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33135-4759",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0013",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33135",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0008",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33137-2706",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0199",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33144",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0206",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155-4630",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0176",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33155-6540",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0071",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33166-2710",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0156",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33175-3598",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0249",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176-2151",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0039",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176-7947",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0225",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33176",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Local Institution - 0197",
+     "city": "Miami Springs",
+     "state": "Florida",
+     "zip": "33166-7225",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.82232,
+      "lon": -80.2895
+     }
+    },
+    {
+     "facility": "Local Institution - 0217",
+     "city": "Naples",
+     "state": "Florida",
+     "zip": "34105",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.14234,
+      "lon": -81.79596
+     }
+    },
+    {
+     "facility": "Local Institution - 0017",
+     "city": "New Port Richey",
+     "state": "Florida",
+     "zip": "34652-4020",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.24418,
+      "lon": -82.71927
+     }
+    },
+    {
+     "facility": "Local Institution - 0144",
+     "city": "Ocala",
+     "state": "Florida",
+     "zip": "34471",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.1872,
+      "lon": -82.14009
+     }
+    },
+    {
+     "facility": "Local Institution - 0202",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32806-8521",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Local Institution - 0219",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32807",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Local Institution - 0035",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32819-8031",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Local Institution - 0238",
+     "city": "Orlando",
+     "state": "Florida",
+     "zip": "32832",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.53834,
+      "lon": -81.37924
+     }
+    },
+    {
+     "facility": "Local Institution - 0210",
+     "city": "Port Orange",
+     "state": "Florida",
+     "zip": "32127-5170",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.13832,
+      "lon": -80.99561
+     }
+    },
+    {
+     "facility": "Local Institution - 0204",
+     "city": "Sarasota",
+     "state": "Florida",
+     "zip": "34239-3228",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.33643,
+      "lon": -82.53065
+     }
+    },
+    {
+     "facility": "Local Institution - 0012",
+     "city": "Stuart",
+     "state": "Florida",
+     "zip": "34997-5765",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.19755,
+      "lon": -80.25283
+     }
+    },
+    {
+     "facility": "Local Institution - 0136",
+     "city": "Stuart",
+     "state": "Florida",
+     "zip": "34997-6405",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.19755,
+      "lon": -80.25283
+     }
+    },
+    {
+     "facility": "Local Institution - 0200",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33607-6210",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Local Institution - 0080",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33607-6616",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Local Institution - 0087",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33609-4049",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Local Institution - 0042",
+     "city": "Tampa",
+     "state": "Florida",
+     "zip": "33613-4808",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 27.94752,
+      "lon": -82.45843
+     }
+    },
+    {
+     "facility": "Local Institution - 0194",
+     "city": "Viera",
+     "state": "Florida",
+     "zip": "32940-7948",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.24696,
+      "lon": -80.737
+     }
+    },
+    {
+     "facility": "Local Institution - 0011",
+     "city": "Wellington",
+     "state": "Florida",
+     "zip": "33414-9320",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.65868,
+      "lon": -80.24144
+     }
+    },
+    {
+     "facility": "Local Institution - 0223",
+     "city": "West Palm Beach",
+     "state": "Florida",
+     "zip": "33407-3234",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.71534,
+      "lon": -80.05337
+     }
+    },
+    {
+     "facility": "Local Institution - 0149",
+     "city": "West Palm Beach",
+     "state": "Florida",
+     "zip": "33409-6611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.71534,
+      "lon": -80.05337
+     }
+    },
+    {
+     "facility": "Local Institution - 0029",
+     "city": "Windermere",
+     "state": "Florida",
+     "zip": "34786-8919",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.49556,
+      "lon": -81.5348
+     }
+    },
+    {
+     "facility": "Local Institution - 0101",
+     "city": "Winter Park",
+     "state": "Florida",
+     "zip": "32789-1848",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.6,
+      "lon": -81.33924
+     }
+    },
+    {
+     "facility": "Local Institution - 0154",
+     "city": "Winter Park",
+     "state": "Florida",
+     "zip": "32792",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 28.6,
+      "lon": -81.33924
+     }
+    },
+    {
+     "facility": "Local Institution - 0105",
+     "city": "Columbus",
+     "state": "Georgia",
+     "zip": "31909-1692",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.46098,
+      "lon": -84.98771
+     }
+    },
+    {
+     "facility": "Local Institution - 0236",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60611-2818",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Local Institution - 0021",
+     "city": "Chicago",
+     "state": "Illinois",
+     "zip": "60640-2831",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.85003,
+      "lon": -87.65005
+     }
+    },
+    {
+     "facility": "Local Institution - 0161",
+     "city": "Elk Grove Village",
+     "state": "Illinois",
+     "zip": "60007-3362",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.00392,
+      "lon": -87.97035
+     }
+    },
+    {
+     "facility": "Local Institution - 0003",
+     "city": "Gurnee",
+     "state": "Illinois",
+     "zip": "60031",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.3703,
+      "lon": -87.90202
+     }
+    },
+    {
+     "facility": "Local Institution - 0145",
+     "city": "Park Ridge",
+     "state": "Illinois",
+     "zip": "60068",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.01114,
+      "lon": -87.84062
+     }
+    },
+    {
+     "facility": "Local Institution - 0081",
+     "city": "Springfield",
+     "state": "Illinois",
+     "zip": "62702-4968",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.80172,
+      "lon": -89.64371
+     }
+    },
+    {
+     "facility": "Local Institution - 0235",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02116",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Local Institution - 0025",
+     "city": "Boston",
+     "state": "Massachusetts",
+     "zip": "02131-2515",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.35843,
+      "lon": -71.05977
+     }
+    },
+    {
+     "facility": "Local Institution - 0015",
+     "city": "Braintree",
+     "state": "Massachusetts",
+     "zip": "02184",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.20384,
+      "lon": -71.00215
+     }
+    },
+    {
+     "facility": "Local Institution - 0174",
+     "city": "Foxborough",
+     "state": "Massachusetts",
+     "zip": "02035-1309",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.06538,
+      "lon": -71.24783
+     }
+    },
+    {
+     "facility": "Local Institution - 0118",
+     "city": "Methuen",
+     "state": "Massachusetts",
+     "zip": "01844-5864",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.7262,
+      "lon": -71.19089
+     }
+    },
+    {
+     "facility": "Local Institution - 0040",
+     "city": "Newton",
+     "state": "Massachusetts",
+     "zip": "02459-3328",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.33704,
+      "lon": -71.20922
+     }
+    },
+    {
+     "facility": "Local Institution - 0120",
+     "city": "Plymouth",
+     "state": "Massachusetts",
+     "zip": "02360-7223",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.95844,
+      "lon": -70.66726
+     }
+    },
+    {
+     "facility": "Local Institution - 0045",
+     "city": "Watertown",
+     "state": "Massachusetts",
+     "zip": "02472-4153",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.37093,
+      "lon": -71.18283
+     }
+    },
+    {
+     "facility": "Local Institution - 0119",
+     "city": "Portsmouth",
+     "state": "New Hampshire",
+     "zip": "03801-6822",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 43.07704,
+      "lon": -70.75766
+     }
+    },
+    {
+     "facility": "Local Institution - 0031",
+     "city": "Princeton",
+     "state": "New Jersey",
+     "zip": "08540-2859",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.34872,
+      "lon": -74.65905
+     }
+    },
+    {
+     "facility": "Local Institution - 0062",
+     "city": "Toms River",
+     "state": "New Jersey",
+     "zip": "08755-5043",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95373,
+      "lon": -74.19792
+     }
+    },
+    {
+     "facility": "Local Institution - 0060",
+     "city": "Albany",
+     "state": "New York",
+     "zip": "12208-3464",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.65258,
+      "lon": -73.75623
+     }
+    },
+    {
+     "facility": "Local Institution - 0157",
+     "city": "Amherst",
+     "state": "New York",
+     "zip": "14226-1727",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.97839,
+      "lon": -78.79976
+     }
+    },
+    {
+     "facility": "Local Institution - 0061",
+     "city": "Manhasset",
+     "state": "New York",
+     "zip": "11030-3816",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.79788,
+      "lon": -73.69957
+     }
+    },
+    {
+     "facility": "Local Institution - 0205",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029-5611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Local Institution - 0214",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029-5611",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Local Institution - 0104",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10029-6504",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Local Institution - 0133",
+     "city": "New York",
+     "state": "New York",
+     "zip": "10032-3726",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.71427,
+      "lon": -74.00597
+     }
+    },
+    {
+     "facility": "Local Institution - 0043",
+     "city": "Matthews",
+     "state": "North Carolina",
+     "zip": "28105-8336",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.11681,
+      "lon": -80.72368
+     }
+    },
+    {
+     "facility": "Local Institution - 0215",
+     "city": "Dayton",
+     "state": "Ohio",
+     "zip": "45459-4296",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.75895,
+      "lon": -84.19161
+     }
+    },
+    {
+     "facility": "Local Institution - 0155",
+     "city": "Independence",
+     "state": "Ohio",
+     "zip": "44131",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.36866,
+      "lon": -81.6379
+     }
+    },
+    {
+     "facility": "Local Institution - 0023",
+     "city": "Plymouth Meeting",
+     "state": "Pennsylvania",
+     "zip": "19462-7401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.10233,
+      "lon": -75.27435
+     }
+    },
+    {
+     "facility": "Local Institution - 0024",
+     "city": "East Providence",
+     "state": "Rhode Island",
+     "zip": "02914",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.81371,
+      "lon": -71.37005
+     }
+    },
+    {
+     "facility": "Local Institution - 0163",
+     "city": "Providence",
+     "state": "Rhode Island",
+     "zip": "02906-4800",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.82399,
+      "lon": -71.41283
+     }
+    },
+    {
+     "facility": "Local Institution - 0132",
+     "city": "Cordova",
+     "state": "Tennessee",
+     "zip": "38018-4254",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.15565,
+      "lon": -89.7762
+     }
+    },
+    {
+     "facility": "Local Institution - 0140",
+     "city": "Franklin",
+     "state": "Tennessee",
+     "zip": "37067-5922",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.92506,
+      "lon": -86.86889
+     }
+    },
+    {
+     "facility": "Local Institution - 0222",
+     "city": "Nashville",
+     "state": "Tennessee",
+     "zip": "37212",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 36.16589,
+      "lon": -86.78444
+     }
+    },
+    {
+     "facility": "Local Institution - 0069",
+     "city": "Austin",
+     "state": "Texas",
+     "zip": "78757-8046",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.26715,
+      "lon": -97.74306
+     }
+    },
+    {
+     "facility": "Local Institution - 0033",
+     "city": "Beaumont",
+     "state": "Texas",
+     "zip": "77702",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.08605,
+      "lon": -94.10185
+     }
+    },
+    {
+     "facility": "Local Institution - 0051",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75231-4316",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Local Institution - 0016",
+     "city": "Houston",
+     "state": "Texas",
+     "zip": "77074-1812",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.76328,
+      "lon": -95.36327
+     }
+    },
+    {
+     "facility": "Local Institution - 0196",
+     "city": "Fairfax",
+     "state": "Virginia",
+     "zip": "22031-5216",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.84622,
+      "lon": -77.30637
+     }
+    },
+    {
+     "facility": "Local Institution - 0168",
+     "city": "Richmond",
+     "state": "Virginia",
+     "zip": "23294",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.55376,
+      "lon": -77.46026
+     }
+    },
+    {
+     "facility": "Local Institution - 0111",
+     "city": "East Gosford",
+     "state": "New South Wales",
+     "zip": "2250",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.43874,
+      "lon": 151.35338
+     }
+    },
+    {
+     "facility": "Local Institution - 0170",
+     "city": "Macquarie Park",
+     "state": "New South Wales",
+     "zip": "2113",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -33.78105,
+      "lon": 151.12757
+     }
+    },
+    {
+     "facility": "Local Institution - 0116",
+     "city": "Griffith University",
+     "state": "Queensland",
+     "zip": "4222",
+     "country": "Australia"
+    },
+    {
+     "facility": "Local Institution - 0115",
+     "city": "Carlton North",
+     "state": "Victoria",
+     "zip": "3053",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78818,
+      "lon": 144.97014
+     }
+    },
+    {
+     "facility": "Local Institution - 0093",
+     "city": "Ivanhoe",
+     "state": "Victoria",
+     "zip": "3081",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.76903,
+      "lon": 145.04308
+     }
+    },
+    {
+     "facility": "Local Institution - 0001",
+     "city": "Malvern",
+     "state": "Victoria",
+     "zip": "3144",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.86259,
+      "lon": 145.02811
+     }
+    },
+    {
+     "facility": "Local Institution - 0125",
+     "city": "Melbourne",
+     "state": "Victoria",
+     "zip": "03181",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.814,
+      "lon": 144.96332
+     }
+    },
+    {
+     "facility": "Local Institution - 0147",
+     "city": "Parkville",
+     "state": "Victoria",
+     "zip": "3050",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -37.78333,
+      "lon": 144.95
+     }
+    },
+    {
+     "facility": "Local Institution - 0094",
+     "city": "Nedlands",
+     "state": "Western Australia",
+     "zip": "6009",
+     "country": "Australia",
+     "geoPoint": {
+      "lat": -31.98184,
+      "lon": 115.8073
+     }
+    },
+    {
+     "facility": "Local Institution - 0122",
+     "city": "Anderlecht",
+     "state": "Brussels Capital",
+     "zip": "1070",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.83619,
+      "lon": 4.31454
+     }
+    },
+    {
+     "facility": "Local Institution - 0175",
+     "city": "Antwerpen",
+     "state": "Brussels Capital",
+     "zip": "2018",
+     "country": "Belgium"
+    },
+    {
+     "facility": "Local Institution - 0082",
+     "city": "Kortrijk",
+     "state": "VWV",
+     "zip": "8500",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.82803,
+      "lon": 3.26487
+     }
+    },
+    {
+     "facility": "Local Institution - 0097",
+     "city": "Brussels",
+     "zip": "1200",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.85045,
+      "lon": 4.34878
+     }
+    },
+    {
+     "facility": "Local Institution - 0076",
+     "city": "Leuven",
+     "zip": "3000",
+     "country": "Belgium",
+     "geoPoint": {
+      "lat": 50.87959,
+      "lon": 4.70093
+     }
+    },
+    {
+     "facility": "Local Institution - 0112",
+     "city": "Ottawa",
+     "state": "Ontario",
+     "zip": "K1Z 8R7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.41117,
+      "lon": -75.69812
+     }
+    },
+    {
+     "facility": "Local Institution - 0047",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M3B 2S7",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Local Institution - 0044",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M5T 2S8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Local Institution - 0109",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M6A 2E1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Local Institution - 0113",
+     "city": "Greenfield Park",
+     "state": "Quebec",
+     "zip": "J4V 2J2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.48649,
+      "lon": -73.46223
+     }
+    },
+    {
+     "facility": "Local Institution - 0248",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H4A 3T2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Local Institution - 0053",
+     "city": "Qu\u00e9bec",
+     "zip": "G3K 2P8",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.81228,
+      "lon": -71.21454
+     }
+    },
+    {
+     "facility": "Local Institution - 0181",
+     "city": "Nagoya",
+     "state": "Aichi-ken",
+     "zip": "4570818",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Local Institution - 0227",
+     "city": "Toride-Shi",
+     "state": "Ibaraki",
+     "zip": "302-0004",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0186",
+     "city": "Kurashiki-Shi",
+     "state": "Okayama-ken",
+     "zip": "710-0813",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0242",
+     "city": "Hirakata-Shi",
+     "state": "Osaka",
+     "zip": "573-1121",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0253",
+     "city": "Osaka",
+     "state": "Osaka",
+     "zip": "556-0015",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Local Institution - 0185",
+     "city": "Bunkyo-Ku",
+     "state": "Tokyo",
+     "zip": "1130034",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0218",
+     "city": "Hachioji-Shi",
+     "state": "Tokyo",
+     "zip": "192-0071",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0184",
+     "city": "Setagaya-Ku",
+     "state": "Tokyo",
+     "zip": "1588531",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0226",
+     "city": "Ch\u016b\u014dku",
+     "zip": "104-0031",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.63867,
+      "lon": 130.67068
+     }
+    },
+    {
+     "facility": "Local Institution - 0190",
+     "city": "Himeji-shi",
+     "zip": "670-8560",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0188",
+     "city": "Kasukabe-Shi",
+     "zip": "344-0036",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0179",
+     "city": "Kodaira-Shi",
+     "zip": "187-8551",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0221",
+     "city": "Musashimurayama-Shi",
+     "zip": "208-0022",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0220",
+     "city": "Musashino-shi",
+     "zip": "180-8610",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0180",
+     "city": "Nagoya",
+     "zip": "451-0052",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.18147,
+      "lon": 136.90641
+     }
+    },
+    {
+     "facility": "Local Institution - 0178",
+     "city": "Osaka",
+     "zip": "545-8586",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Local Institution - 0232",
+     "city": "\u014cbu",
+     "zip": "474-8511",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.01756,
+      "lon": 136.94947
+     }
+    },
+    {
+     "facility": "Local Institution - 0240",
+     "city": "Tachikawa-Shi",
+     "zip": "190-0022",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0239",
+     "city": "Takatsuki-Shi",
+     "zip": "569-1192",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0189",
+     "city": "Toyonaka-Shi",
+     "zip": "560-0004",
+     "country": "Japan"
+    },
+    {
+     "facility": "Local Institution - 0091",
+     "city": "Singapore",
+     "zip": "119228",
+     "country": "Singapore",
+     "geoPoint": {
+      "lat": 1.28967,
+      "lon": 103.85007
+     }
+    },
+    {
+     "facility": "Local Institution - 0117",
+     "city": "Songpa-gu",
+     "state": "Seoul",
+     "zip": "138-736",
+     "country": "South Korea"
+    },
+    {
+     "facility": "Local Institution - 0110",
+     "city": "Gwangjingu",
+     "zip": "143-729",
+     "country": "South Korea"
+    },
+    {
+     "facility": "Local Institution - 0050",
+     "city": "Incheon",
+     "zip": "21565",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.45646,
+      "lon": 126.70515
+     }
+    },
+    {
+     "facility": "Local Institution - 0114",
+     "city": "Junggu",
+     "zip": "22332",
+     "country": "South Korea",
+     "geoPoint": {
+      "lat": 37.69175,
+      "lon": 126.60024
+     }
+    },
+    {
+     "facility": "Local Institution - 0158",
+     "city": "Barcelona",
+     "state": "B",
+     "zip": "08036",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Local Institution - 0054",
+     "city": "Sant Cugat del Vall\u00e8s",
+     "state": "CT",
+     "zip": "08195",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.47063,
+      "lon": 2.08611
+     }
+    },
+    {
+     "facility": "Local Institution - 0231",
+     "city": "Lleida",
+     "state": "L",
+     "zip": "25006",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.61674,
+      "lon": 0.62218
+     }
+    },
+    {
+     "facility": "Local Institution - 0096",
+     "city": "Barcelona",
+     "zip": "08003",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Local Institution - 0171",
+     "city": "Barcelona",
+     "zip": "08035",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Local Institution - 0172",
+     "city": "Barcelona",
+     "zip": "08041",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 41.38879,
+      "lon": 2.15899
+     }
+    },
+    {
+     "facility": "Local Institution - 0167",
+     "city": "Malm\u00f6",
+     "state": "M",
+     "zip": "212 24",
+     "country": "Sweden",
+     "geoPoint": {
+      "lat": 55.60587,
+      "lon": 13.00073
+     }
+    },
+    {
+     "facility": "Local Institution - 0121",
+     "city": "Enfield",
+     "state": "LND",
+     "zip": "EN3 4GS",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.65147,
+      "lon": -0.08497
+     }
+    },
+    {
+     "facility": "Local Institution - 0252",
+     "city": "London",
+     "state": "LND",
+     "zip": "EC2Y 8EA",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.50853,
+      "lon": -0.12574
+     }
+    },
+    {
+     "facility": "Local Institution - 0247",
+     "city": "Bath",
+     "state": "SOM",
+     "zip": "BA1 3NG",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.3751,
+      "lon": -2.36172
+     }
+    },
+    {
+     "facility": "Local Institution - 0089",
+     "city": "Chertsey",
+     "state": "Surrey",
+     "zip": "KT16 9AU",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.38812,
+      "lon": -0.50782
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "seeAlsoLinks": [
+    {
+     "label": "BMS Clinical Trial Information",
+     "url": "https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html"
+    },
+    {
+     "label": "BMS Clinical Trial Patient Recruiting",
+     "url": "https://www.bmsclinicaltrials.com/us/en/clinical-trials/NCT06268886.html"
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "BMS will provide access to individual anonymized participant data upon request from qualified researchers, and subject to certain criteria. Additional information regarding Bristol Myer Squibb's data sharing policy and process can be found at https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html",
+   "infoTypes": [
+    "STUDY_PROTOCOL",
+    "SAP",
+    "CSR"
+   ],
+   "timeFrame": "See Plan Description",
+   "accessCriteria": "See Plan Description",
+   "url": "https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22",
+   "removedCountries": [
+    "Denmark",
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Poland"
+   ]
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D000544",
+     "term": "Alzheimer Disease"
+    },
+    {
+     "id": "D019636",
+     "term": "Neurodegenerative Diseases"
+    },
+    {
+     "id": "D003704",
+     "term": "Dementia"
+    },
+    {
+     "id": "D001927",
+     "term": "Brain Diseases"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D002493",
+     "term": "Central Nervous System Diseases"
+    },
+    {
+     "id": "D009422",
+     "term": "Nervous System Diseases"
+    },
+    {
+     "id": "D024801",
+     "term": "Tauopathies"
+    },
+    {
+     "id": "D019965",
+     "term": "Neurocognitive Disorders"
+    },
+    {
+     "id": "D001523",
+     "term": "Mental Disorders"
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

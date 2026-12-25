@@ -1,0 +1,640 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT05442047",
+   "orgStudyIdInfo": {
+    "id": "NN6019-4940"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "U1111-1271-3861",
+     "type": "OTHER",
+     "domain": "World Health Organization (WHO)"
+    },
+    {
+     "id": "2021-006226-49",
+     "type": "EUDRACT_NUMBER"
+    }
+   ],
+   "organization": {
+    "fullName": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "A Research Study to Look at How a New Medicine Called NNC6019-0001 Works and How Safe it is for People Who Have Heart Disease Due to Transthyretin (TTR) Amyloidosis",
+   "officialTitle": "Efficacy and Safety of NNC6019-0001 at Two Dose Levels in Participants With Transthyretin Amyloid Cardiomyopathy (ATTR CM)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-02",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2022-08-02",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2025-02-17",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2025-05-13",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2022-06-28",
+   "studyFirstSubmitQcDate": "2022-06-28",
+   "studyFirstPostDateStruct": {
+    "date": "2022-07-01",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2026-02-13",
+   "dispFirstPostDateStruct": {
+    "date": "2026-02-17",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-02-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-02-17",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": true,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study is testing a potential new medicine, NNC6019-0001, for people who have a heart disease due to TTR amyloidosis.The study will look at if this medicine can reduce the symptoms of a heart disease due to TTR amyloidosis, such as heart failure. Participants will either get NNC6019-0001 (apotential new medicine) or placebo (a medicine which has no effect on the body). Which treatment participants get is decided by chance. The chance of getting NNC6019-0001 is two times higher than getting placebo. NNC6019-0001 is not yet approved in any country or region in the world. It is a new medicine that doctors cannot prescribe yet. Participants will get an infusion of the study medicine 13 times, once every 4 weeks. The study will last for about 64 weeks after the first dose of medicine. Participants cannot participate in this study if they have a heart disease other than a heart disease due to TTR amyloidosis."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Transthyretin Amyloid Cardiomyopathy (ATTR CM)"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 105,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "NNC6019-0001, Dose 1",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive dose 1 intravenous (i.v.) infusion of NNC6019-0001 every 4 weeks (Q4W) added to standard of care until week 52.",
+     "interventionNames": [
+      "Drug: NNC6019-0001"
+     ]
+    },
+    {
+     "label": "NNC6019-0001, Dose 2",
+     "type": "EXPERIMENTAL",
+     "description": "Participants will receive dose 2 i.v. infusion of NNC6019-0001 Q4W added to standard of care until week 52.",
+     "interventionNames": [
+      "Drug: NNC6019-0001"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Participants will receive i.v. infusion of placebo (NNC6019-0001) Q4W added to standard of care until week 52.",
+     "interventionNames": [
+      "Drug: Placebo (NNC6019-0001)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "NNC6019-0001",
+     "description": "Participants will receive i.v infusionof NNC6019-0001.",
+     "armGroupLabels": [
+      "NNC6019-0001, Dose 1",
+      "NNC6019-0001, Dose 2"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo (NNC6019-0001)",
+     "description": "Participants will receive i.v. infusion of placebo (NNC6019-0001).",
+     "armGroupLabels": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change in 6-minute walk test (6-MWT)",
+     "description": "Measured in Meters",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Change in N-terminal-pro brain natriuretic peptide (NT-proBNP)",
+     "description": "Measured in Percentage",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change in myocardial extracellular volume (ECV)",
+     "description": "Measured in Percentage (%)-points",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Change in Kansas City Cardiomyopathy Questionnaire (KCCQ) Clinical Summary Score (CSS)",
+     "description": "The KCCQ is a disease-specific health status instrument composed of 23 items that quantify the domains of physical limitation, symptoms, self-efficacy, social limitation, and health-related quality of life limitation from heart failure. The overall summary score and all domains have been independently demonstrated to be valid, reliable, and responsive to clinical change. CSS scores range from 0 to 100 and lower scores represent more severe symptoms and/or limitations and scores of 100 indicate no symptoms, no limitations, and excellent quality of life.",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Change in neuropathy impairment score (NIS)",
+     "description": "NIS is a clinical assessment that tests muscle strength, reflex activity, and sensation of toes and fingers, and can be used to assess neurologic function in hereditary transthyretin amyloid (hATTR). The total NIS score is graded on a scale of 0-244, with a higher score indicating greater impairment.",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Change in troponin I",
+     "description": "Measured in nanogram per milliliter (ng/mL)",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Change in global longitudinal strain (GLS) on echocardiography",
+     "description": "Measured in Percentage (%)-points",
+     "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+    },
+    {
+     "measure": "Number of treatment emergent adverse events",
+     "description": "Measured as Events",
+     "timeFrame": "From baseline (week 0) to visit 16 (week 64)"
+    },
+    {
+     "measure": "Time to occurrence of all-cause mortality",
+     "description": "Measured in Weeks",
+     "timeFrame": "From baseline (week 0) to visit 16 (week 64)"
+    },
+    {
+     "measure": "Number of cardiovascular (CV) events comprising hospitalisation due to CV events or urgent heart failure visits",
+     "description": "Measured as Events",
+     "timeFrame": "From baseline (week 0) to visit 16 (week 64)"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female.\n* Age greater than or equal to (\\>=) 18 to less than (\\<) 85 years at the time of signing informed consent.\n* Have an established diagnosis of Transthyretin amyloid cardiomyopathy (ATTR CM) with either wild-type transhyretin (TTR) or hereditary transthyretin (TTR) genotype as per local standards.\n* Expected to be on stable doses of cardiovascular medical therapy 6 weeks prior to the randomisation visit.\n* Known end-diastolic interventricular septal wall thickness greater than or equal to (\\>=) 12 millimeters (mm).\n* Presently classified as New York Heart Association (NYHA) Class II-III.\n* N-terminal-pro brain natriuretic peptide (NT-proBNP) concentration greater than or equal to (\\>=) 650 picograms per milliliter (pg/mL) in sinus cardiac rhythm and greater than (\\>) 1000 pg/mL in atrial fibrillation at screening.\n* Completed greater than or equal to (\\>=) 150 meters to less than or equal to (\\<=) 450 meters on the 6-minute walk test (MWT) at screening.\n* Estimated glomerular filtration rate (eGFR) greater than or equal to (\\>=) 25 milliliter per minute per 1.73 meter square (mL/min/1.73 m\\^2) at screening.\n\nExclusion Criteria:\n\n* Cardiomyopathy not primarily caused by transthyretin amyloid cardiomyopathy transthyretin amyloid cardiomyopathy (ATTR CM), for example, cardiomyopathy due to hypertension, valvular heart disease, or ischemic heart disease.\n* A prior solid organ transplant.\n* Planned solid organ transplant during the study.\n* Presence or history of malignant neoplasm (other than basal or squamous cell skin cancer, insitu carcinomas of the cervix, or in-situ/high grade prostatic intraepithelial neoplasia (PIN) or low-grade prostate cancer) within 5 years before screening.\n* Current treatment with calcium channel blockers with conduction system effects (example \\[e.g.\\], verapamil, diltiazem). The use of dihydropyridine calcium channel blockers is allowed. The use of digoxin will only be allowed if required for management of atrial fibrillation with rapid ventricular response.\n* Acute coronary syndrome, unstable angina, stroke, transient ischemic attack (TIA), coronary revascularization, cardiac valve repair, or major surgery within 3 months of screening.\n* Body weight \\>120 kilogram (kg) (264.6 pounds \\[lb\\]) at screening.\n* History of contrast allergy or adverse reactions to gadolinium-containing agents.",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "maximumAge": "85 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "locations": [
+    {
+     "facility": "Mayo Clinic Arizona",
+     "city": "Phoenix",
+     "state": "Arizona",
+     "zip": "85054",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.44838,
+      "lon": -112.07404
+     }
+    },
+    {
+     "facility": "Cedars-Sinai Medical Center_Los Angeles",
+     "city": "Beverly Hills",
+     "state": "California",
+     "zip": "90211",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.07362,
+      "lon": -118.40036
+     }
+    },
+    {
+     "facility": "Stanford Hlth Cre-Boswell Clin",
+     "city": "Stanford",
+     "state": "California",
+     "zip": "94305",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.42411,
+      "lon": -122.16608
+     }
+    },
+    {
+     "facility": "Mayo Clinic Jacksonville",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32224",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "NW Univ-Bluhm Cardiovasc Inst",
+     "city": "Evanston",
+     "state": "Illinois",
+     "zip": "60208",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.04114,
+      "lon": -87.69006
+     }
+    },
+    {
+     "facility": "Univ of MD Schl of Med",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "University of Maryland School of Medicine",
+     "city": "Baltimore",
+     "state": "Maryland",
+     "zip": "21201",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.29038,
+      "lon": -76.61219
+     }
+    },
+    {
+     "facility": "Mayo Clinic Rochester",
+     "city": "Rochester",
+     "state": "Minnesota",
+     "zip": "55905",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 44.02163,
+      "lon": -92.4699
+     }
+    },
+    {
+     "facility": "Oregon Hlth Sci Univ-Portland",
+     "city": "Portland",
+     "state": "Oregon",
+     "zip": "97239-4501",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.52345,
+      "lon": -122.67621
+     }
+    },
+    {
+     "facility": "University of Calgary_Cardiology",
+     "city": "Calgary",
+     "state": "Alberta",
+     "zip": "T2N 4Z6",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 51.05011,
+      "lon": -114.08529
+     }
+    },
+    {
+     "facility": "Ctr for Cardiovascular Innovation",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V5Z 1M9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "II. interni klinika VFN - Kardiologie a angiologie",
+     "city": "Prague",
+     "zip": "12808",
+     "country": "Czechia",
+     "geoPoint": {
+      "lat": 50.08804,
+      "lon": 14.42076
+     }
+    },
+    {
+     "facility": "Ap-Hp-Hopital Henri Mondor",
+     "city": "Cr\u00e9teil",
+     "zip": "94000",
+     "country": "France",
+     "geoPoint": {
+      "lat": 48.79266,
+      "lon": 2.46569
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Toulouse-Hopital Rangueil",
+     "city": "Toulouse",
+     "zip": "31059",
+     "country": "France",
+     "geoPoint": {
+      "lat": 43.60426,
+      "lon": 1.44367
+     }
+    },
+    {
+     "facility": "Centre Hospitalier Universitaire de Toulouse-Hopital Rangueil-1",
+     "city": "Toulouse Cedex 9 TSA 50032",
+     "zip": "31059",
+     "country": "France"
+    },
+    {
+     "facility": "UniklinikHeidelberg - Innere Med. III - Kardiologie, Angiologie, Pneumologie",
+     "city": "Heidelberg",
+     "zip": "69120",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.40768,
+      "lon": 8.69079
+     }
+    },
+    {
+     "facility": "LMU Klinikum M\u00fcnchen Klinik und Poliklinik 1",
+     "city": "M\u00fcnchen",
+     "zip": "81377",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.60698,
+      "lon": 13.31243
+     }
+    },
+    {
+     "facility": "Universit\u00e4tsklinikum M\u00fcnster - Klinik f\u00fcr Kardiologie I",
+     "city": "M\u00fcnster",
+     "zip": "48149",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 51.96236,
+      "lon": 7.62571
+     }
+    },
+    {
+     "facility": "Universitatsklinikum Wurzburg A\u00f6R",
+     "city": "W\u00fcrzburg",
+     "zip": "97078",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.79391,
+      "lon": 9.95121
+     }
+    },
+    {
+     "facility": "Universitatsklinikum W\u00fcrzburg - Zentrum f\u00fcr Herzinsuffizienz",
+     "city": "W\u00fcrzburg",
+     "zip": "97078",
+     "country": "Germany",
+     "geoPoint": {
+      "lat": 49.79391,
+      "lon": 9.95121
+     }
+    },
+    {
+     "facility": "Fondazione Toscana Gabriele Monasterio - Dipartimento Cardiotoracico - UOC Cardiologia e Medicina Cardiovascolare",
+     "city": "Pisa",
+     "state": "Pi",
+     "zip": "56124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Centro per lo Studio e la Cura delle Amiloidosi Sistemiche Fondazione IRCCS Policlinico San Matteo",
+     "city": "Pavia",
+     "state": "PV",
+     "zip": "27100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 45.19205,
+      "lon": 9.15917
+     }
+    },
+    {
+     "facility": "Hospital of the University of Occupational and Environmental Health, Cardiology, Nephrology",
+     "city": "Fukuoka",
+     "zip": "807-8556",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "Hospital of the University of Occupational and Environmental Health",
+     "city": "Fukuoka",
+     "zip": "807-8556",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 33.6,
+      "lon": 130.41667
+     }
+    },
+    {
+     "facility": "Hiroshima University hospital, Cardiovascular Medicine",
+     "city": "Hiroshima",
+     "zip": "734-8551",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.4,
+      "lon": 132.45
+     }
+    },
+    {
+     "facility": "Hiroshima University hospital_Cardiovascular Medicine",
+     "city": "Hiroshima",
+     "zip": "734-8551",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.4,
+      "lon": 132.45
+     }
+    },
+    {
+     "facility": "Kumamoto University Hospital, Cardiovascular Medicine",
+     "city": "Kumamoto-shi, Kumamoto",
+     "zip": "860-8556",
+     "country": "Japan"
+    },
+    {
+     "facility": "Shinshu University Hospital, Department of Neurology",
+     "city": "Nagano",
+     "zip": "390-8621",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 36.65,
+      "lon": 138.18333
+     }
+    },
+    {
+     "facility": "Nagasaki University Hospital, Cardiovascular Medicine",
+     "city": "Nagasaki",
+     "zip": "852-8501",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 32.75,
+      "lon": 129.88333
+     }
+    },
+    {
+     "facility": "Okayama University Hospital_Cardiovascular Medicine",
+     "city": "Okayama-shi, Okayama",
+     "zip": "700-8558",
+     "country": "Japan"
+    },
+    {
+     "facility": "UMC Groningen afdeling Cardiologie",
+     "city": "Groningen",
+     "zip": "9713 GZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 53.21917,
+      "lon": 6.56667
+     }
+    },
+    {
+     "facility": "UMC Groningen",
+     "city": "Groningen",
+     "zip": "9713 GZ",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 53.21917,
+      "lon": 6.56667
+     }
+    },
+    {
+     "facility": "Universitair Medisch Centrum Utrecht",
+     "city": "Utrecht",
+     "zip": "3584 CX",
+     "country": "Netherlands",
+     "geoPoint": {
+      "lat": 52.09083,
+      "lon": 5.12222
+     }
+    },
+    {
+     "facility": "Hospital da Senhora da Oliveira - Guimar\u00e3es",
+     "city": "Guimar\u00e3es",
+     "zip": "4835-044",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.44443,
+      "lon": -8.29619
+     }
+    },
+    {
+     "facility": "ULS Do Alto Ave, E.P.E. - Hospital Senhora da Oliveira - Guimar\u00e3es",
+     "city": "Guimar\u00e3es",
+     "zip": "4835-044",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.44443,
+      "lon": -8.29619
+     }
+    },
+    {
+     "facility": "Unidade Local de Saude do Alto Ave, E.P.E.",
+     "city": "Guimar\u00e3es",
+     "zip": "4835-044",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.44443,
+      "lon": -8.29619
+     }
+    },
+    {
+     "facility": "ULS De Tras-Os-Montes E Alto Douro E.P.E. - Unidade Hospitalar de Vila Real",
+     "city": "Vila Real",
+     "zip": "5000-508",
+     "country": "Portugal",
+     "geoPoint": {
+      "lat": 41.3001,
+      "lon": -7.7432
+     }
+    },
+    {
+     "facility": "Hospital Universitario Puerta de Hierro Majadahonda",
+     "city": "Majadahonda",
+     "state": "Madrid",
+     "zip": "28222",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.47353,
+      "lon": -3.87182
+     }
+    },
+    {
+     "facility": "Hospital Universitario Puerta de Hierro Majadahonda",
+     "city": "Madrid",
+     "zip": "28222",
+     "country": "Spain",
+     "geoPoint": {
+      "lat": 40.4165,
+      "lon": -3.70256
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "41212997",
+     "type": "DERIVED",
+     "citation": "Fontana M, Garcia-Pavia P, Grogan M, Shah SJ, Engelmann MDM, Hovingh GK, Kristen AV, Lim-Watson MZ, Malling B, Kar S, Revanna M, Sarswat N, Tsujita K, Alexander KM, Maurer MS. Coramitug, a Humanized Monoclonal Antibody for the Treatment of Transthyretin Amyloid Cardiomyopathy: A Phase 2, Randomized, Multicenter, Double-Blind, Placebo-Controlled Trial. Circulation. 2026 Jan 27;153(4):214-225. doi: 10.1161/CIRCULATIONAHA.125.077304. Epub 2025 Nov 10."
+    },
+    {
+     "pmid": "39472768",
+     "type": "DERIVED",
+     "citation": "Suhr OB, Grogan M, Silva AMD, Karam C, Garcia-Pavia P, Drachman B, Zago W, Tripuraneni R, Kinney GG. PRX004 in variant amyloid transthyretin (ATTRv) amyloidosis: results of a phase 1, open-label, dose-escalation study. Amyloid. 2025 Mar;32(1):14-21. doi: 10.1080/13506129.2024.2420809. Epub 2024 Oct 29."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "According to the Novo Nordisk disclosure commitment on novonordisk-trials.com",
+   "url": "http://novonordisk-trials.com"
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-22"
+  }
+ },
+ "hasResults": false
+}
