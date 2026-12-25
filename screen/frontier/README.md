@@ -118,6 +118,13 @@ No listed company makes only brain links.
 | Eledon (ELDN, Nasdaq) | Safer drug after kidney transplants | $1.25 | 30% | 10% | Too early: money lasts into the second quarter of 2027 |
 | [Varjo](../ideas/VARJO.md) (VARJO, Helsinki) | Human-eye headsets for military training | €13.82 | 107% | 12% | Waiting for its results on 26 February 2027. It listed on 4 December, and its bank may support the price until about 28 December |
 
-Two names from the first shortlist are also back in the queue, because they fit the frontier brief and sales are growing fast: [Amprius](../ideas/AMPX.md) (AMPX, light silicon batteries for drones) and [BillionToOne](../ideas/BLLN.md) (BLLN, blood tests that count single DNA molecules). Both are being researched.
+Two names from the first shortlist are also back in the queue, because they fit the frontier brief and sales are growing fast: [Amprius](../ideas/AMPX.md) (AMPX, light silicon batteries for drones) and [BillionToOne](../ideas/BLLN.md) (BLLN, blood tests that count single DNA molecules). Both are being modelled.
 
 After these two searches I also took three near misses from earlier pages for full research: [Lyntris](../ideas/LYNX.md) (LYNX, sensors and satellite payloads for missile defence), BioAge (BIOA, a pill against inflammation found by studying ageing, priced below its cash) and Wave Life Sciences (WVE, the first RNA editing shown in patients).
+
+| Near miss | State |
+|---|---|
+| [Lyntris](../ideas/LYNX.md) | Researched, then left off: an ordinary defence supplier put together by a private equity firm. Its added sales earn a thin 17% before overheads |
+| Wave Life Sciences | Research done, being modelled |
+| BioAge | Research done, being modelled |
+| PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Being researched |

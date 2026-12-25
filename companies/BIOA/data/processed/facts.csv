@@ -1,0 +1,452 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, Nasdaq close",5.21,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_52w_high_close,Highest close in 52 weeks (2 July 2026),25.1,USD,2026-07-02,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_52w_low_close,Lowest close in 52 weeks (23 November 2026),4.26,USD,2026-11-23,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_52w_high,Highest trade in 52 weeks,25.955,USD,2026-07-06,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_52w_low,Lowest trade in 52 weeks,4.21,USD,2026-11-23,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_alltime_low,Lowest close since listing,3.04,USD,2025-04-08,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_eoy25,Close at end of 2025,13.23,USD,2025-12-31,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec22,Move on 22 December 2026 (QUELL-CV result); close 4.94,-26.6,%,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec21,Move the day before the result; close 6.73,8.4,%,2026-12-21,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec24,Move on 24 December 2026,5.89,%,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+vol_dec22,Shares traded on 22 December 2026,5710000,shares,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_jul31,Move on 31 July 2026 (rival ZEUS trial failed); close 9.04,-63.62,%,2026-07-31,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_jul30,Move the day before; close 24.85,12,%,2026-07-30,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_aug3,Move on 3 August 2026; close 10.78,19.25,%,2026-08-03,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec9_24,Move on 9 December 2024 (azelaprag stopped); close 4.65,-76.85,%,2024-12-09,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec10,Move on 10 December 2026; close 6.77,26.5,%,2026-12-10,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_nov24,Move on 24 November 2026,16.9,%,2026-11-24,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+px_dec14,Move on 14 December 2026,-11.8,%,2026-12-14,reported,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,secondary
+ipo_price,"Listing price, September 2024",18,USD,2024-09-26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526019530/d88736d424b5.htm,
+adv20,"Average shares traded a day, last 20 days",1527072,shares,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,my average of daily volumes
+adv20_usd,"Average value traded a day, last 20 days",9.04,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,volume times close
+adv60_usd,"Average value traded a day, last 60 days",6.25,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,
+rvol60,Yearly volatility from last 60 days,118,%,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,daily log moves times root 252
+rvol250,Yearly volatility from last 250 days,137,%,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,
+mcap,Market value,239.44,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+ev,Market value less net cash,-110.1,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+net_cash_ps,Net cash per share,7.61,USD,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+book_ps,Book value per share,7.54,USD,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+pb,Price to book,0.69,x,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+short_shares,Shares sold short,4500000,shares,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+short_pct,"Shares sold short, share of all shares",9.8,%,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+short_float,"Shares sold short, share of float",10.82,%,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+short_days,Days to cover,5.54,days,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+float,Free float,41640000,shares,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+inst_pct,Held by institutions,76.81,%,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+insider_pct,Held by insiders (vendor method),2.36,%,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+beta,Beta,1.2,x,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+staff,Employees,62,people,2026-12-24,reported,https://stockanalysis.com/stocks/bioa/statistics/,secondary
+pt_avg,Average broker target,26.56,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_low,Lowest broker target,6,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_med,Median broker target,20,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_high,Highest broker target,50,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+n_brokers,Brokers counted,10,count,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_ms,"Morgan Stanley target, hold, 23 December",20,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_citi,"Citi target, buy, 23 December",20,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_needham,"Needham target, buy, 22 December (was 35)",20,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+pt_ubs,"UBS target, hold, 30 November (was 8)",6,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+cons_rev26,Sales forecast 2026,6.81,USD m,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+cons_rev27,Sales forecast 2027,14.63,USD m,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+cons_eps26,Loss per share forecast 2026,-2.62,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+cons_eps27,Loss per share forecast 2027,-2.72,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/bioa/forecast/,secondary; some targets are older than the 22 December result
+fmp_rev2026,"Sales forecast 2026, vendor average",6.592,USD m,2026,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 9 analysts; raw/fmp_estimates.json
+fmp_eps2026,"Loss per share forecast 2026, vendor average",-2.639,USD,2026,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 7 analysts; raw/fmp_estimates.json
+fmp_rev2027,"Sales forecast 2027, vendor average",7.238,USD m,2027,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 8 analysts; raw/fmp_estimates.json
+fmp_eps2027,"Loss per share forecast 2027, vendor average",-2.564,USD,2027,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 7 analysts; raw/fmp_estimates.json
+fmp_rev2028,"Sales forecast 2028, vendor average",2.811,USD m,2028,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 8 analysts; raw/fmp_estimates.json
+fmp_eps2028,"Loss per share forecast 2028, vendor average",-2.591,USD,2028,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 7 analysts; raw/fmp_estimates.json
+fmp_rev2029,"Sales forecast 2029, vendor average",4.352,USD m,2029,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 6 analysts; raw/fmp_estimates.json
+fmp_eps2029,"Loss per share forecast 2029, vendor average",-2.725,USD,2029,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 2 analysts; raw/fmp_estimates.json
+fmp_rev2030,"Sales forecast 2030, vendor average",41.02,USD m,2030,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 6 analysts; raw/fmp_estimates.json
+fmp_eps2030,"Loss per share forecast 2030, vendor average",-2.611,USD,2030,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; 4 analysts; raw/fmp_estimates.json
+fmp_pt,"Vendor consensus target (high 25, low 8, median 21)",18,USD,2026-12-25,consensus,"https://site.financialmodelingprep.com/ (connector, analyst estimates)",secondary; disagrees with the 26.56 average on stockanalysis
+cv_n_pbo,"QUELL-CV: patients randomised and dosed, placebo",40,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_n_30,"QUELL-CV: patients randomised and dosed, 30 mg",39,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_n_60,"QUELL-CV: patients randomised and dosed, 60 mg",40,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_n_90,"QUELL-CV: patients randomised and dosed, 90 mg",38,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_n,QUELL-CV: all patients randomised and dosed,157,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,registry planned 160
+cv_fas,QUELL-CV: patients in the full count,156,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_mas,QUELL-CV: patients in the trimmed count,141,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_excl,"QUELL-CV: patients left out for little or no drug in blood, 5 in each drug arm",15,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,about 13% of patients given drug (15 of about 117)
+cv_complete,QUELL-CV: patients who finished,147,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,10 stopped; none for side effects
+cv_hscrp_pbo,"QUELL-CV: median fall in hsCRP, full count, placebo",-10,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,p<0.0001 for each dose
+cv_hscrp_30,"QUELL-CV: median fall in hsCRP, full count, 30 mg",-71,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,p<0.0001 for each dose
+cv_hscrp_60,"QUELL-CV: median fall in hsCRP, full count, 60 mg",-78,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,p<0.0001 for each dose
+cv_hscrp_90,"QUELL-CV: median fall in hsCRP, full count, 90 mg",-71,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,p<0.0001 for each dose
+cv_hscrp_mas_30,"QUELL-CV: median fall in hsCRP, trimmed count, 30 mg",-75,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_mas_60,"QUELL-CV: median fall in hsCRP, trimmed count, 60 mg",-81,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_mas_90,"QUELL-CV: median fall in hsCRP, trimmed count, 90 mg",-79,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_end_pbo,"QUELL-CV: median hsCRP at week 12, full count, placebo",5.1,mg/L,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_end_30,"QUELL-CV: median hsCRP at week 12, full count, 30 mg",2.0,mg/L,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_end_60,"QUELL-CV: median hsCRP at week 12, full count, 60 mg",1.75,mg/L,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_end_90,"QUELL-CV: median hsCRP at week 12, full count, 90 mg",1.65,mg/L,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_base_pbo,"QUELL-CV: median hsCRP at start, placebo",5.2,mg/L,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_base_30,"QUELL-CV: median hsCRP at start, 30 mg",6.5,mg/L,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_base_60,"QUELL-CV: median hsCRP at start, 60 mg",6.8,mg/L,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_hscrp_base_90,"QUELL-CV: median hsCRP at start, 90 mg",5.4,mg/L,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_lt2_pbo,"QUELL-CV: patients below 2 mg/L, full count, placebo",3,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_lt2_30,"QUELL-CV: patients below 2 mg/L, full count, 30 mg",50,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_lt2_60,"QUELL-CV: patients below 2 mg/L, full count, 60 mg",65,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_lt2_90,"QUELL-CV: patients below 2 mg/L, full count, 90 mg",59,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_lt2_mas_30,"QUELL-CV: patients below 2 mg/L, trimmed count, 30 mg",55,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_lt2_mas_60,"QUELL-CV: patients below 2 mg/L, trimmed count, 60 mg",75,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_lt2_mas_90,"QUELL-CV: patients below 2 mg/L, trimmed count, 90 mg",69,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_il6_pbo,"QUELL-CV: median change in IL-6, full count, placebo",2,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_il6_30,"QUELL-CV: median change in IL-6, full count, 30 mg",-58,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_il6_60,"QUELL-CV: median change in IL-6, full count, 60 mg",-63,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_il6_90,"QUELL-CV: median change in IL-6, full count, 90 mg",-62,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_teae_pbo,"QUELL-CV: patients with any side effect, placebo",60.0,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_teae_30,"QUELL-CV: patients with any side effect, 30 mg",43.6,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_teae_60,"QUELL-CV: patients with any side effect, 60 mg",45.0,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_teae_90,"QUELL-CV: patients with any side effect, 90 mg",52.6,%,week 12,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,
+cv_diar_pbo,"QUELL-CV: patients with diarrhoea, placebo",5.0,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck
+cv_diar_30,"QUELL-CV: patients with diarrhoea, 30 mg",17.9,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck
+cv_diar_60,"QUELL-CV: patients with diarrhoea, 60 mg",2.5,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck
+cv_diar_90,"QUELL-CV: patients with diarrhoea, 90 mg",5.3,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck
+cv_inf_pbo,"QUELL-CV: patients with any infection, placebo",12.5,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck; company call confirms higher at 90 mg
+cv_inf_30,"QUELL-CV: patients with any infection, 30 mg",7.7,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck; company call confirms higher at 90 mg
+cv_inf_60,"QUELL-CV: patients with any infection, 60 mg",10.0,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck; company call confirms higher at 90 mg
+cv_inf_90,"QUELL-CV: patients with any infection, 90 mg",23.7,%,week 12,reported,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,secondary; read from the company deck; company call confirms higher at 90 mg
+cv_inf_p,Chance that 9 of 38 against 5 of 40 infections is luck (exact test),0.25,p-value,2026-12-22,inference,https://biotechdistilled.substack.com/p/update-bioage-labs-bioa-the-coin,my sum; not a proven difference
+cv_diab_pbo,"QUELL-CV: patients with diabetes, placebo",5,patients,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,30 mg arm had none
+cv_diab_30,"QUELL-CV: patients with diabetes, 30 mg",0,patients,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,30 mg arm had none
+cv_diab_60,"QUELL-CV: patients with diabetes, 60 mg",7,patients,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,30 mg arm had none
+cv_diab_90,"QUELL-CV: patients with diabetes, 90 mg",5,patients,baseline,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm,30 mg arm had none
+cv_sae,QUELL-CV: serious side effects,0,patients,2026-12-22,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,
+cv_padj_lo,"Fall in hsCRP beyond placebo, lowest dose arm",61,points,week 12,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,71 less 10
+cv_padj_hi,"Fall in hsCRP beyond placebo, best dose arm",68,points,week 12,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm,78 less 10
+cv_reg_n,QUELL-CV: planned patients in registry,160,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07656727,
+cv_reg_sites,QUELL-CV: sites,17,sites,2026-12,reported,https://clinicaltrials.gov/study/NCT07656727,
+p1_hscrp,"Phase 1, obese patients: fall in hsCRP, both doses",-86,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_lt2_60,"Phase 1: patients below 2 mg/L, 60 mg",87,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_lt2_120,"Phase 1: patients below 2 mg/L, 120 mg",93,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_n_obese,"Phase 1: obese patients dosed (19 at 60 mg, 14 at 120 mg, 8 placebo)",41,patients,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_ae_drug,"Phase 1: any side effect, drug",61,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_ae_pbo,"Phase 1: any side effect, placebo",59,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_csf,Drug in spinal fluid against blood,0.7,ratio,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_il1_60,"Phase 1: IL-1beta held down at lowest point, 60 mg",90,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+p1_il1_120,"Phase 1: IL-1beta held down at lowest point, 120 mg",98,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+claim_pts,Company claim in April 2026: US heart patients with inflammation,15,million people,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+claim_mace,Company claim in April 2026: cut in heart events if hsCRP is below 2,25,%,2026-04,reported,https://stockanalysis.com/stocks/bioa/transcripts/652799-study-result/,secondary transcript
+dme_n,QUELL-DME: planned patients,180,patients,2026-10-02,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,
+dme_arms,"QUELL-DME: arms, about 60 each",3,arms,2026-10-02,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,90 mg + sham; 90 mg + eye injection; injection + placebo
+dme_weeks,QUELL-DME: treatment length,12,weeks,2026-10-02,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,plus 4 weeks of follow-up
+dme_power,QUELL-DME: power,90,%,2026-10-02,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,for a 4-letter gap
+dme_letters,QUELL-DME: gap the trial is sized for,4,letters,2026-10-02,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,
+dme_n_old,QUELL-DME: planned patients before the change,90,patients,2026-03,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,"8 weeks, main goal IL-6 in the eye"
+dme_sites,QUELL-DME: US sites,16,sites,2026-12,reported,https://clinicaltrials.gov/study/NCT07812090,
+dme_pc,QUELL-DME: main completion date in registry,2027.87,year (Nov 2027),2026-12,guidance,https://clinicaltrials.gov/study/NCT07812090,company says second half of 2027
+dme_pc_old,QUELL-DME: result date given in March and August 2026,2027.5,year (mid-2027),2026-08-05,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,slipped
+dme_sd,Spread of letter gain implied by the power claim,6.8,letters,2026-10-02,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm,"two-sided 5% test, 60 per arm"
+dme_win_2,Chance the trial wins if the true gap is 2 letters,31,%,2026-12-25,inference,https://clinicaltrials.gov/study/NCT05151744,my sum; spread 7.5 letters as in the Roche eye trial at week 12; 60 per arm; no dropouts
+dme_win_2_5,Chance the trial wins if the true gap is 2.5 letters,45,%,2026-12-25,inference,https://clinicaltrials.gov/study/NCT05151744,my sum; spread 7.5 letters as in the Roche eye trial at week 12; 60 per arm; no dropouts
+dme_win_3,Chance the trial wins if the true gap is 3 letters,59,%,2026-12-25,inference,https://clinicaltrials.gov/study/NCT05151744,my sum; spread 7.5 letters as in the Roche eye trial at week 12; 60 per arm; no dropouts
+dme_win_4,Chance the trial wins if the true gap is 4 letters,83,%,2026-12-25,inference,https://clinicaltrials.gov/study/NCT05151744,my sum; spread 7.5 letters as in the Roche eye trial at week 12; 60 per arm; no dropouts
+dme_us_co,Company figure: US patients with DME,1.0,million people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,inference by the company
+dme_refr,Company figure: share not helped enough by eye injections,45,%,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,
+dme_us_nhanes,"US people aged 40+ with DME (national survey, 2010 population)",0.746,million people,2010,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC4576994/,NOT BIOA
+cvot_cost,Company estimate of a heart outcomes trial,500,USD m,2026-12,guidance,https://stockanalysis.com/stocks/bioa/transcripts/827357-citi-annual-global-healthcare-conference-2026/,five years; stopped being a priority
+ph2_cost,Company remark: a normal one-year Phase 2,20,USD m,2026-09,guidance,https://stockanalysis.com/stocks/bioa/transcripts/744581-citigroup-s-biopharma-back-to-school-summit-2026/,"general remark, not a quote for QUELL-DME"
+az_n,STRIDES (azelaprag): patients enrolled,204,patients,2024-12,reported,https://clinicaltrials.gov/study/NCT06515418,
+az_liver,STRIDES: patients on azelaprag with raised liver tests,11,patients,2024-12-06,reported,https://www.biopharmadive.com/news/bioage-azelaprag-GLP-2T-study-2-stop-obesity/734931/,secondary; none on tirzepatide alone
+az_plan,STRIDES: planned patients,220,patients,2024-12,reported,https://www.biopharmadive.com/news/bioage-azelaprag-GLP-2T-study-2-stop-obesity/734931/,secondary
+ipo_raise,"Listing proceeds, September 2024",198,USD m,2024-09,reported,https://www.biopharmadive.com/news/bioage-azelaprag-GLP-2T-study-2-stop-obesity/734931/,secondary
+pre_ipo,"Private round, February 2024",170,USD m,2024-02,reported,https://www.biopharmadive.com/news/bioage-azelaprag-GLP-2T-study-2-stop-obesity/734931/,secondary
+leap_paid,"Wellcome Leap money for an azelaprag lung trial, received",3.3,USD m,2023-09,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R19.htm,
+leap_back,Wellcome Leap money returned,2.4,USD m,2024-06,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R19.htm,trial dropped
+old_NCT04815603,BGE-117: withdrawn; patients,0,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT04815603,
+old_NCT05152641,BGE-117: withdrawn; patients,0,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT05152641,
+old_NCT04705597,BGE-175 in COVID: terminated; patients,194,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT04705597,
+nvs_upfront,"Novartis: upfront and research funding, up to",21.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm,was 20.0
+nvs_miles,"Novartis: later payments, up to",530,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm,no share-out disclosed
+nvs_rev25,Novartis sales 2025,9.0,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R19.htm,
+nvs_rev9m26,Novartis sales nine months 2026,5.5,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm,
+nvs_defer,"Novartis money received, not yet booked",4.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm,
+nvs_cut,Catch-up cut to sales in third quarter,-1.7,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm,
+rev_fy2023,"Sales, FY2023",0,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rd_fy2023,"Research cost, FY2023",33.89,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ga_fy2023,"Office cost, FY2023",14.51,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+opl_fy2023,"Operating loss, FY2023",-48.4,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+nl_fy2023,"Net loss, FY2023",-63.85,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ocf_fy2023,"Cash used in operations, FY2023",-37.36,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rev_fy2024,"Sales, FY2024",0,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rd_fy2024,"Research cost, FY2024",59.04,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ga_fy2024,"Office cost, FY2024",19.16,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+opl_fy2024,"Operating loss, FY2024",-78.19,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+nl_fy2024,"Net loss, FY2024",-71.11,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ocf_fy2024,"Cash used in operations, FY2024",-51.52,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rev_fy2025,"Sales, FY2025",8.99,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rd_fy2025,"Research cost, FY2025",73.97,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ga_fy2025,"Office cost, FY2025",27.81,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+opl_fy2025,"Operating loss, FY2025",-92.78,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+nl_fy2025,"Net loss, FY2025",-80.61,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+ocf_fy2025,"Cash used in operations, FY2025",-81.63,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rev_9m25,"Sales, 9M25",5.92,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+rd_9m25,"Research cost, 9M25",49.47,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+ga_9m25,"Office cost, 9M25",20.81,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+ocf_9m25,"Cash used in operations, 9M25",-53.38,USD m,9M25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+rev_9m26,"Sales, 9M26",5.52,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+rd_9m26,"Research cost, 9M26",75.01,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+ga_9m26,"Office cost, 9M26",22.63,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+opl_9m26,"Operating loss, 9M26",-92.12,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+nl_9m26,"Net loss, 9M26",-81.85,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+ocf_9m26,"Cash used in operations, 9M26",-74.27,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+rd_q3_2024,"Research cost, Q3 2024",20.02,USD m,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312525270012/0001193125-25-270012-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q4_2024,"Research cost, Q4 2024",19.23,USD m,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q1_2025,"Research cost, Q1 2025",11.11,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q2_2025,"Research cost, Q2 2025",19.84,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q3_2025,"Research cost, Q3 2025",18.51,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q4_2025,"Research cost, Q4 2025",24.5,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q1_2026,"Research cost, Q1 2026",20.41,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q2_2026,"Research cost, Q2 2026",24.36,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+rd_q3_2026,"Research cost, Q3 2026",30.23,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q3_2024,"Office cost, Q3 2024",4.73,USD m,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312525270012/0001193125-25-270012-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q4_2024,"Office cost, Q4 2024",6.14,USD m,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q1_2025,"Office cost, Q1 2025",6.79,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q2_2025,"Office cost, Q2 2025",7.34,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q3_2025,"Office cost, Q3 2025",6.68,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q4_2025,"Office cost, Q4 2025",7.0,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q1_2026,"Office cost, Q1 2026",7.74,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q2_2026,"Office cost, Q2 2026",7.42,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+ga_q3_2026,"Office cost, Q3 2026",7.48,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q3_2024,"Cash used in operations, Q3 2024",-14.93,USD m,Q3 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312525270012/0001193125-25-270012-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q4_2024,"Cash used in operations, Q4 2024",-5.14,USD m,Q4 2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q1_2025,"Cash used in operations, Q1 2025",-17.36,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q2_2025,"Cash used in operations, Q2 2025",-19.97,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q3_2025,"Cash used in operations, Q3 2025",-16.04,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q4_2025,"Cash used in operations, Q4 2025",-28.25,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q1_2026,"Cash used in operations, Q1 2026",-24.05,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q2_2026,"Cash used in operations, Q2 2026",-19.26,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,fourth quarters are year less nine months; see accounts.csv
+ocf_q3_2026,"Cash used in operations, Q3 2026",-30.96,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,fourth quarters are year less nine months; see accounts.csv
+rev_q1_2025,"Sales, Q1 2025",1.45,USD m,Q1 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,see accounts.csv
+rev_q2_2025,"Sales, Q2 2025",2.41,USD m,Q2 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,see accounts.csv
+rev_q3_2025,"Sales, Q3 2025",2.05,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+rev_q4_2025,"Sales, Q4 2025",3.08,USD m,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,see accounts.csv
+rev_q1_2026,"Sales, Q1 2026",2.77,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526213466/0001193125-26-213466-index.htm,see accounts.csv
+rev_q2_2026,"Sales, Q2 2026",2.45,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,see accounts.csv
+rev_q3_2026,"Sales, Q3 2026",0.3,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,see accounts.csv
+dir_fy24,"Direct trial and drug cost, FY2024",37.13,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R65.htm,
+dir_fy25,"Direct trial and drug cost, FY2025",49.45,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R65.htm,
+dir_9m26,"Direct trial and drug cost, 9M26",52.06,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R52.htm,
+dir_q326,"Direct trial and drug cost, Q3 2026",22.24,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R52.htm,
+dir_q325,"Direct trial and drug cost, Q3 2025",12.25,USD m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R52.htm,
+ind_q326,"Staff and other research cost, Q3 2026",7.99,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R52.htm,
+sbc_fy25,"Pay in shares, FY2025",11.69,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm,
+sbc_9m26,"Pay in shares, 9M26",13.17,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+capex_fy25,"Equipment bought, FY2025",0.72,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,
+capex_9m26,"Equipment bought, 9M26",0.37,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+fin_9m26,"Cash raised, 9M26",141.76,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+int_q326,"Interest earned, Q3 2026",3.39,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+sbc_rd_fy25,"Pay in shares inside research cost, FY2025",3.188,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm,
+sbc_ga_fy25,"Pay in shares inside office cost, FY2025",8.503,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm,
+cash_q326,Cash and securities,352.3,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm,
+cash_pure,of which cash,52.67,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+sec_cur,of which securities due within a year,230.97,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+sec_non,of which securities due later,68.68,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+cash_q226,Cash and securities,381.3,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,
+cash_fy25,Cash and securities,285.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,
+liab,All liabilities,21.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+lease,Lease liability,2.73,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+debt,Bank loan,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R12.htm,repaid 1 April 2026
+equity,Net worth in the accounts,346.4,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+deficit,Losses to date,415.27,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+runway_g,Company: cash lasts through,2029,year,2026-11,guidance,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm,current plan; no heart outcomes trial
+runway_i,Cash life at the third-quarter pace,11.4,quarters,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm,352.3 over 31.0; ends about mid-2029
+runway_need,Average quarterly cash use needed to last through 2029,27,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm,352.3 over 13 quarters; interest is already inside operating cash use
+cash_ps,Cash per share before liabilities,7.67,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm,"352.3m over 45,958,509 shares"
+cvot_gap,Heart trial cost beyond cash held,-147.7,USD m,2026-09-30,inference,https://stockanalysis.com/stocks/bioa/transcripts/827357-citi-annual-global-healthcare-conference-2026/,"352.3 less 500, before any other spending"
+nol_fed,US tax losses,204.1,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm,use may be limited by section 382
+nol_fed_noexp,US tax losses that never lapse,200.3,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm,use may be limited by section 382
+nol_st,State tax losses,15.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm,use may be limited by section 382
+cred_fed,US research credits,9.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm,use may be limited by section 382
+cred_st,State research credits,5.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm,use may be limited by section 382
+sh_out,Shares in issue,45958509,shares,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/bioa-20260930.htm,
+sh_q3,Shares in issue,45951078,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+sh_fy25,Shares in issue,37386908,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,
+sh_wavg,"Average shares, Q3 2026",45911481,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/0001193125-26-450023-index.htm,
+opt_n,Options outstanding,9058130,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_k,Average exercise price,10.19,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_life,Average remaining life,7.7,years,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_vest,Options that can be used now,4567598,options,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_vest_k,"Average exercise price, usable now",9.03,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_grant,Options granted in nine months,1928345,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_grant_k,Average price of those grants,18.91,USD,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_ex,Options exercised in nine months,765802,options,9M26,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+opt_25_n,Options granted in 2025,2964646,options,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm,
+opt_25_k,Average price of 2025 grants,4.38,USD,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm,
+opt_avail,"Shares left for new grants, 2024 plan",2086138,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+espp,Shares left for staff purchase plan,1046051,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+unrec,Pay in shares not yet booked,40.1,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm,
+war_n,Warrants,31690,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R10.htm,
+pref,Preferred shares,0,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R13.htm,
+auth,Common shares allowed,500000000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R13.htm,
+war_fv,Warrant liability,0.164,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R10.htm,
+war_k1,"Warrants: exercise price of 6,722",3.22,USD,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526019530/d88736d424b5.htm,
+war_k2,"Warrants: exercise price of 24,968",10.27,USD,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526019530/d88736d424b5.htm,
+war_exp,"Warrant expiry (24,968 of them, 20 May 2032)",2032,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R15.htm,"other 6,722 not described there"
+ovh,"Options, warrants and shares left to grant, share of shares in issue",26.6,%,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R13.htm,"12,222,009 over 45,951,078"
+jan26_n,January 2026 sale: shares,5897435,shares,2026-01-21,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R24.htm,
+jan26_k,January 2026 sale: price,19.5,USD,2026-01-21,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R24.htm,
+jan26_net,January 2026 sale: net proceeds,107.6,USD m,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R24.htm,
+feb26_n,Banks' extra shares,884615,shares,2026-02,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R24.htm,
+feb26_net,Banks' extra shares: net proceeds,16.2,USD m,2026-02,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R24.htm,
+atm_cap,"Share-sale programme (Leerink), size",75.0,USD m,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526019530/d88736d424b5.htm,
+atm_q4_n,Sold under it after 30 September 2025,1400000,shares,Q4 2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526019530/d88736d424b5.htm,
+atm_q2_n,Sold under it in Q2 2026,1000000,shares,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,
+atm_q2,"Net proceeds, Q2 2026",15.64,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,
+stock_fy25,Share sales in 2025,17.155,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/0001193125-26-120873-index.htm,
+atm_left,Room left under the programme,42,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526335407/0001193125-26-335407-index.htm,75.0 less about 17.2 and 15.8; assumes one programme with no change since; company figure not found
+h_corm,Cormorant (4.88% on 30 September 2026),2240605,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1709941/000117266126005290/xslSCHEDULE_13G_X02/primary_doc.xml,"from 3,290,605 in the April proxy: selling down"
+h_a16z,Andreessen Horowitz,3233170,shares,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,7.28%
+h_ceo,"Chief executive Kristen Fortney, options included",2593128,shares,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,5.64%
+h_healy,"Director James Healy, Sofinnova included",2341901,shares,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,5.27%
+h_do,"All directors and officers, options included",8368088,shares,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,17.55%
+h_blk,BlackRock,2236460,shares,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000201238326001675/xslSCHEDULE_13G_X02/primary_doc.xml,5.03%
+ins_buy,"Insider purchases, last 12 months",0,USD m,2026-12-25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000203275126000003/0002032751-26-000003-index.htm,raw/fmp_insider_trades.json
+ins_sell,"Insider sales, last 12 months",6.87,USD m,2026-12-25,inference,https://www.sec.gov/Archives/edgar/data/1709941/000203275126000003/0002032751-26-000003-index.htm,sum of Form 4 rows; most under pre-set plans; raw/fmp_insider_trades.json
+ins_ceo,"CEO sale, 13 January 2026: 233,107 shares at 18.12",4.22,USD m,2026-12-25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000203275126000003/0002032751-26-000003-index.htm,pre-set plan of November 2024; raw/fmp_insider_trades.json
+ins_acct,"Accounting chief sales, 29 and 30 June 2026: 62,566 shares at about 25.20",1.58,USD m,2026-12-25,reported,https://www.sec.gov/Archives/edgar/data/1709941/000183629726000005/0001836297-26-000005-index.htm,pre-set plan of December 2025; a month before the 64% fall; raw/fmp_insider_trades.json
+pay_ceo25,CEO pay 2025,2.89,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,
+pay_ceo24,CEO pay 2024,12.23,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526166738/bioa-20260421.htm,
+pat_first,Earliest expiry of the main US drug patents,2042,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,five of eight; 23 March 2042
+pat_last,Latest expiry of issued US patents,2045,year,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,one; 25 March 2045
+pat_fam,Patent families on the drug,11,families,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,one shared with HitGen
+ira,Years on the market before Medicare can set a pill price,7,years,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,
+zeus_n,"ZEUS (ziltivekimab, IL-6): patients",6376,patients,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_hr,ZEUS: risk of heart event against placebo,0.99,hazard ratio,2026-07-31,reported,https://www.biopharminternational.com/view/novo-nordisk-ziltivekimab-zeus-phase-3-cardiovascular,NOT BIOA
+zeus_lo,ZEUS: low end of range,0.88,hazard ratio,2026-07-31,reported,https://www.biopharminternational.com/view/novo-nordisk-ziltivekimab-zeus-phase-3-cardiovascular,NOT BIOA
+zeus_hi,ZEUS: high end of range,1.11,hazard ratio,2026-07-31,reported,https://www.biopharminternational.com/view/novo-nordisk-ziltivekimab-zeus-phase-3-cardiovascular,NOT BIOA
+zeus_ev_d,"ZEUS: events, drug",561,patients,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_ev_p,"ZEUS: events, placebo",565,patients,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_crp,ZEUS: hsCRP against placebo,-64,%,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_il6,ZEUS: IL-6 against placebo,-76,%,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_inf_d,"ZEUS: serious infections, drug",20,%,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+zeus_inf_p,"ZEUS: serious infections, placebo",18,%,2026-11,reported,https://newsroom.heart.org/news/researchers-say-inflammation-as-a-treatment-target-still-important-despite-neutral-results-of-zeus-trial,NOT BIOA
+hermes_n,"HERMES (heart failure), stopped early",4874,patients,2026-09,reported,https://www.clinicaltrialsarena.com/news/novo-nordisk-ziltivekimab-phase-iii-terminations/,NOT BIOA
+athena_n,"ATHENA (heart failure), stopped early",673,patients,2026-09,reported,https://www.clinicaltrialsarena.com/news/novo-nordisk-ziltivekimab-phase-iii-terminations/,NOT BIOA
+cantos_n,"CANTOS (canakinumab, IL-1beta): patients",10061,patients,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_hr,"CANTOS: risk, 150 mg",0.85,hazard ratio,2017,reported,https://discovery-pp.ucl.ac.uk/id/eprint/10057983/1/nejmoa1707914.pdf,NOT BIOA; seen in search summary; journal copy
+cantos_rate_d,"CANTOS: events per 100 patient-years, 150 mg",3.86,rate,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_rate_p,"CANTOS: events per 100 patient-years, placebo",4.5,rate,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_lt2,CANTOS: risk in patients whose hsCRP fell below 2,0.75,hazard ratio,2018,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,"NOT BIOA; patients were not randomised to this split, so it is not proof"
+cantos_ge2,CANTOS: risk in patients whose hsCRP stayed at 2 or more,0.9,hazard ratio,2018,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_crp,"CANTOS: hsCRP against placebo, 150 mg",-37,%,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_fi_d,"CANTOS: fatal infections per 100 patient-years, drug",0.31,rate,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+cantos_fi_p,"CANTOS: fatal infections per 100 patient-years, placebo",0.18,rate,2017,reported,https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2017/08/26/08/35/CANTOS,NOT BIOA
+clear_n,CLEAR SYNERGY (colchicine): patients,7062,patients,2024,reported,https://www.acc.org/latest-in-cardiology/clinical-trials/2024/10/25/04/34/clear-synergy,NOT BIOA
+clear_hr,CLEAR SYNERGY: risk,0.99,hazard ratio,2024,reported,https://www.acc.org/latest-in-cardiology/clinical-trials/2024/10/25/04/34/clear-synergy,NOT BIOA
+lodoco2_hr,LoDoCo2 (colchicine): risk,0.69,hazard ratio,2020,reported,https://www.acc.org/Latest-in-Cardiology/Articles/2025/04/07/11/00/The-Evolving-Role-of-Colchicine-in-Coronary-Atherosclerosis-Management,NOT BIOA
+colcot_hr,COLCOT (colchicine): risk,0.77,hazard ratio,2019,reported,https://www.acc.org/Latest-in-Cardiology/Articles/2025/04/07/11/00/The-Evolving-Role-of-Colchicine-in-Coronary-Atherosclerosis-Management,NOT BIOA
+artemis_n,ARTEMIS (ziltivekimab after a heart attack): patients,8350,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT06118281,NOT BIOA
+paci_n,Novartis pacibekitug (IL-6) heart trial: patients,10000,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07938411,NOT BIOA
+clz_n,CSL clazakizumab in dialysis: patients,3110,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT05485961,NOT BIOA
+vtx_n,Lilly VTX3232: Phase 2 patients,175,patients,2025-10,reported,https://finviz.com/news/200903/ventyx-biosciences-announces-positive-topline-results-from-phase-2-study-of-vtx3232-in-participants-with-obesity-and-cardiovascular-risk-factors,NOT BIOA; secondary
+vtx_crp_d,"VTX3232: median change in hsCRP at week 12, full count",-63.77,%,2025,reported,https://clinicaltrials.gov/study/NCT06771115,NOT BIOA
+vtx_crp_p,VTX3232 trial: placebo,2.98,%,2025,reported,https://clinicaltrials.gov/study/NCT06771115,NOT BIOA
+vtx_crp_mas,VTX3232: trimmed count,-78,%,2025-10,reported,https://finviz.com/news/200903/ventyx-biosciences-announces-positive-topline-results-from-phase-2-study-of-vtx3232-in-participants-with-obesity-and-cardiovascular-risk-factors,NOT BIOA; secondary
+vtx_lt2,"VTX3232: below 2 mg/L, trimmed count",69,%,2025-10,reported,https://finviz.com/news/200903/ventyx-biosciences-announces-positive-topline-results-from-phase-2-study-of-vtx3232-in-participants-with-obesity-and-cardiovascular-risk-factors,NOT BIOA; secondary
+vtx_combo,VTX3232 with semaglutide: hsCRP,-75.0,%,2025,reported,https://clinicaltrials.gov/study/NCT06771115,NOT BIOA
+vtx_sema,Semaglutide alone: hsCRP,-28.11,%,2025,reported,https://clinicaltrials.gov/study/NCT06771115,NOT BIOA
+vtyx_price,"Lilly paid for Ventyx, per share",14.0,USD,2026-01-07,reported,https://www.sec.gov/Archives/edgar/data/1851194/000119312526006520/d98679dex991.htm,NOT BIOA
+vtyx_val,"Lilly paid for Ventyx, total",1200,USD m,2026-01-07,reported,https://www.sec.gov/Archives/edgar/data/1851194/000119312526006520/d98679dex991.htm,NOT BIOA
+vtyx_prem,Premium to 30-day average,62,%,2026-01-07,reported,https://www.sec.gov/Archives/edgar/data/1851194/000119312526006520/d98679dex991.htm,NOT BIOA
+vtyx_low,Ventyx: lowest close,0.8361,USD,2025-04-07,reported,https://stockanalysis.com/api/symbol/s/vtyx/history?range=5Y&period=Daily,NOT BIOA; secondary
+vtyx_cash,"Ventyx: cash, end of 2024",252.9,USD m,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1851194/000095017025029047/vtyx-ex99_1.htm,NOT BIOA
+vtyx_wavg,"Ventyx: average shares, Q4 2024 (about)",70.8,million shares,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1851194/000095017025029047/vtyx-ex99_1.htm,NOT BIOA
+vtyx_last,Ventyx: last trade before it left the market,14.0,USD,2026-03-03,reported,https://stockanalysis.com/api/symbol/s/vtyx/history?range=5Y&period=Daily,NOT BIOA; secondary
+vtyx_mc,Ventyx: market value at its low,59,USD m,2025-04-07,inference,https://stockanalysis.com/api/symbol/s/vtyx/history?range=5Y&period=Daily,NOT BIOA; 0.8361 times 70.8m shares
+rz_n,Rezera (was NodThera) RESOLVE-1: patients,176,patients,2026-09,reported,https://www.healio.com/news/cardiology/20261208/ruvonoflast-shows-potential-as-antiinflammatory-cv-agent,NOT BIOA
+rz_crp_150,"RESOLVE-1: hsCRP at week 24, 150 mg",-25.7,%,2026-11,reported,https://www.hcplive.com/view/ruvonoflast-reduces-hscrp-inflammation-cvd-risk-with-downstream-effects,"NOT BIOA; secondary; patients not picked for high hsCRP; averages, not medians"
+rz_crp_300,"RESOLVE-1: hsCRP at week 24, 300 mg",-25.9,%,2026-11,reported,https://www.hcplive.com/view/ruvonoflast-reduces-hscrp-inflammation-cvd-risk-with-downstream-effects,"NOT BIOA; secondary; patients not picked for high hsCRP; averages, not medians"
+rz_crp4_150,"RESOLVE-1: hsCRP at week 4, 150 mg",-38.1,%,2026-11,reported,https://www.hcplive.com/view/ruvonoflast-reduces-hscrp-inflammation-cvd-risk-with-downstream-effects,"NOT BIOA; secondary; patients not picked for high hsCRP; averages, not medians"
+rz_crp4_300,"RESOLVE-1: hsCRP at week 4, 300 mg",-40.7,%,2026-11,reported,https://www.hcplive.com/view/ruvonoflast-reduces-hscrp-inflammation-cvd-risk-with-downstream-effects,"NOT BIOA; secondary; patients not picked for high hsCRP; averages, not medians"
+rz_crp_pbo,"RESOLVE-1: hsCRP at week 24, placebo (a rise as printed)",11.6,%,2026-11,reported,https://www.hcplive.com/view/ruvonoflast-reduces-hscrp-inflammation-cvd-risk-with-downstream-effects,"NOT BIOA; secondary; patients not picked for high hsCRP; averages, not medians"
+rz_cash,Rezera cash,20.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm,NOT BIOA
+rz_ipo,"Rezera share sale put off, November 2026",200,USD m,2026-11,reported,https://www.renaissancecapital.com/IPO-Center/News/122702/inflammatory-disease-biotech-rezera-postpones-200-million-ipo,NOT BIOA
+rz_note,"Rezera emergency notes, December 2026",9.2,USD m,2026-12-04,reported,https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm,NOT BIOA
+rz_disc,Those notes turn into shares at this share of the listing price,70,%,2026-12-04,reported,https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm,NOT BIOA
+rz_mkt,Rezera: claimed US market in leg artery disease,5000,USD m,2026-12,reported,https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm,NOT BIOA
+glue_n,Monte Rosa MRT-8102 (NEK7): Phase 1 patients,108,patients,2026-10,reported,https://finviz.com/news/416671/monte-rosa-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates,NOT BIOA; secondary
+glue_mc,Monte Rosa market value,792.98,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/glue/statistics/,NOT BIOA; secondary
+glue_ev,Monte Rosa value less net cash,251.52,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/glue/statistics/,NOT BIOA; secondary
+glue_nc,Monte Rosa net cash,541.46,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/glue/statistics/,NOT BIOA; secondary
+nmra_mc,Neumora market value,40.46,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/nmra/statistics/,NOT BIOA; secondary
+nmra_ev,Neumora value less net cash,8.37,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/nmra/statistics/,NOT BIOA; secondary
+eypt_mc,EyePoint market value,23.54,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/eypt/statistics/,NOT BIOA; secondary
+eypt_ev,EyePoint value less net cash,-72.92,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/eypt/statistics/,NOT BIOA; secondary
+eypt_1,EyePoint fall on first Phase 3 miss,-66.98,%,2026-08-17,reported,https://stockanalysis.com/api/symbol/s/eypt/history?range=1Y&period=Daily,NOT BIOA; secondary
+eypt_2,EyePoint fall on second Phase 3 miss,-85.28,%,2026-10-19,reported,https://stockanalysis.com/api/symbol/s/eypt/history?range=1Y&period=Daily,NOT BIOA; secondary
+dfv_oa_p,Novartis DFV890 knee arthritis: chance result is luck,0.087,p-value,2024-12,reported,https://clinicaltrials.gov/study/NCT04886258,NOT BIOA
+dfv_oa_gap,"DFV890 knee arthritis: pain gap against placebo, 100-point scale",4.98,points,2024-12,reported,https://clinicaltrials.gov/study/NCT04886258,NOT BIOA
+dfv_oa_n,DFV890 knee arthritis: patients,115,patients,2024-12,reported,https://clinicaltrials.gov/study/NCT04886258,NOT BIOA
+dfv_chd,"DFV890 heart patients: IL-6 at 100 mg, share of start",0.39,ratio,2025,reported,https://clinicaltrials.gov/study/NCT06031844,NOT BIOA
+dfv_covid,DFV890 COVID: score gap against usual care,0.11,points,2021,reported,https://clinicaltrials.gov/study/NCT04382053,NOT BIOA
+dfv_covid_p,DFV890 COVID: chance result is luck,0.467,p-value,2021,reported,https://clinicaltrials.gov/study/NCT04382053,NOT BIOA
+sel_n,Roche selnoflast artery-scan trial: patients,162,patients,2026-12,reported,https://clinicaltrials.gov/study/NCT07448038,NOT BIOA
+az_n2,AstraZeneca AZD4144 Phase 2b CALMERA: patients (about),111,patients,2026-11,reported,https://clinicaltrials.eu/trial/a-phase-iib-randomized-double-blind-placebo-controlled-study-of-azd4144-in-adults-with-atherosclerotic-cardiovascular-disease-and-elevated-hscrp,NOT BIOA; seen in search summary
+tour_val,Novartis paid for Tourmaline (IL-6),1400,USD m,2025-09-09,reported,https://finance.yahoo.com/news/novartis-acquire-tourmaline-bio-deal-051452361.html,NOT BIOA
+tour_ps,"Novartis paid for Tourmaline, per share",48,USD,2025-09-09,reported,https://finance.yahoo.com/news/novartis-acquire-tourmaline-bio-deal-051452361.html,NOT BIOA
+infl_up,"Roche paid for Inflazome (NLRP3), upfront",380,EUR m,2020-09-21,reported,https://www.biospace.com/roche-dives-into-nlrp3-inflammasome-inhibition-with-acquisition-of-inflazome,NOT BIOA
+vent_up,"Novo to Ventus (NLRP3), upfront and near-term",70,USD m,2022-09,reported,https://www.clinicaltrialsarena.com/news/novo-nordisk-subject-dosing-trial/,NOT BIOA; seen in search summary
+vent_mil,"Novo to Ventus, later payments up to",633,USD m,2022-09,reported,https://www.clinicaltrialsarena.com/news/novo-nordisk-subject-dosing-trial/,NOT BIOA; seen in search summary
+vam_a,"Vamikibart alone (IL-6, eye), 0.25 mg: letters gained at about week 46",5.2,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151731,"NOT BIOA; week 44 and 48 average; drug alone lost clearly, p<0.0001"
+vam_b,"Vamikibart alone, 1 mg every 8 weeks",3.3,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151731,"NOT BIOA; week 44 and 48 average; drug alone lost clearly, p<0.0001"
+vam_c,"Vamikibart alone, 1 mg every 4 weeks",3.8,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151731,"NOT BIOA; week 44 and 48 average; drug alone lost clearly, p<0.0001"
+vam_d,Ranibizumab in the same trial,11.7,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151731,"NOT BIOA; week 44 and 48 average; drug alone lost clearly, p<0.0001"
+vamc_d,Vamikibart + ranibizumab: letters gained,12.4,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+vamc_r,Ranibizumab alone in that trial,9.1,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+vamc_gap,"Gap, all patients",3.3,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+vamc_p,"Chance gap is luck, all patients (secondary count)",0.019,p-value,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+vamc_pp,"Chance gap is luck, main count (new patients)",0.0625,p-value,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+vamc_w12,"Gap at week 12, all patients",2.5,letters,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA; week 12 gap is 8.9 less 6.4
+vamc_n,Patients in the combination trial,187,patients,2024,reported,https://clinicaltrials.gov/study/NCT05151744,NOT BIOA
+ume_m,Vamikibart 1 mg MEERKAT: gained 15 letters (sham 6.3%),43.2,%,2026-10,reported,https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/fda-accepts-vamikibart-bla-for-uveitic-macular-edema/,NOT BIOA
+ume_s,Vamikibart 1 mg SANDCAT: gained 15 letters (sham 13.3%); missed,21.8,%,2026-10,reported,https://retinalphysician.com/issues/2026/aao-retina-subspecialty-day/fda-accepts-vamikibart-bla-for-uveitic-macular-edema/,NOT BIOA
+rz402_n,"RZ402 pill in DME: patients; thinner retina, no gain in sight",94,patients,2024-05,reported,https://escrs.org/channels/eurotimes-articles/targeting-the-kallikrein-kinin-system-to-treat-dme/,NOT BIOA
+bi_gap,BI 1026706 pill in DME: retina thickness gap against placebo (worse),16.5,microns,2020,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC7396196,NOT BIOA
+ylea_hd,"Eylea HD US sales, quarter",699,USD m,Q3 2026,reported,https://finviz.com/news/412417/regeneron-reports-third-quarter-2026-financial-and-operating-results,"NOT BIOA; all uses, not DME alone"
+ylea_all,"Eylea and Eylea HD US sales, quarter",1099,USD m,Q3 2026,reported,https://finviz.com/news/412417/regeneron-reports-third-quarter-2026-financial-and-operating-results,"NOT BIOA; all uses, not DME alone"
+ylea_wac,Eylea HD list price per injection,2866.43,USD,2026-07-01,reported,https://regeneron.com/downloads/codrugcosteducation_eyleahd.pdf,NOT BIOA
+syf,"Syfovre US sales, quarter",150.9,USD m,Q3 2025,reported,https://finviz.com/news/210786/apellis-pharmaceuticals-reports-third-quarter-2025-financial-results,NOT BIOA
+arc_q3,"Arcalyst (IL-1) sales, quarter",286.0,USD m,Q3 2026,reported,https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution,NOT BIOA
+arc_fy,"Arcalyst sales guidance 2026, midpoint",1047.5,USD m,FY2026,reported,https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution,NOT BIOA
+arc_pts,US patients a year with repeat pericarditis,14000,patients,2026-09-30,reported,https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution,NOT BIOA
+arc_pen,Share of them on Arcalyst,23,%,2026-09-30,reported,https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution,NOT BIOA
+lod_px,Lodoco (colchicine heart pill): 30 tablets,559.56,USD,2026-12,reported,https://drugs.com/price-guide/lodoco,NOT BIOA; seen in search summary; discount cash prices are far lower
+arc_net,Arcalyst sales per patient on drug (about),355000,USD a year,Q3 2026,inference,https://finviz.com/news/408613/kiniksa-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-portfolio-execution,"NOT BIOA; 286.0m times 4 over 23% of 14,000; rough"
+base_all_phase_1_to_2,"Past success, all diseases: Phase 1 to 2",52.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_all_phase_2_to_3,"Past success, all diseases: Phase 2 to 3",28.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_all_phase_3_to_filing,"Past success, all diseases: Phase 3 to filing",57.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_all_filing_to_approval,"Past success, all diseases: filing to approval",90.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_all_approval_from_phase_1,"Past success, all diseases: approval from Phase 1",7.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_all_approval_from_phase_2,"Past success, all diseases: approval from Phase 2",15.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_phase_1_to_2,"Past success, heart: Phase 1 to 2",50.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_phase_2_to_3,"Past success, heart: Phase 2 to 3",21.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_phase_3_to_filing,"Past success, heart: Phase 3 to filing",55.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_filing_to_approval,"Past success, heart: filing to approval",82.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_approval_from_phase_1,"Past success, heart: approval from Phase 1",4.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_cv_approval_from_phase_2,"Past success, heart: approval from Phase 2",9.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_phase_1_to_2,"Past success, eye: Phase 1 to 2",71.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_phase_2_to_3,"Past success, eye: Phase 2 to 3",35.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_phase_3_to_filing,"Past success, eye: Phase 3 to filing",51.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_filing_to_approval,"Past success, eye: filing to approval",91.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_approval_from_phase_1,"Past success, eye: approval from Phase 1",11.9,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_eye_approval_from_phase_2,"Past success, eye: approval from Phase 2",16.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_phase_1_to_2,"Past success, autoimmune: Phase 1 to 2",55.2,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_phase_2_to_3,"Past success, autoimmune: Phase 2 to 3",31.4,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_phase_3_to_filing,"Past success, autoimmune: Phase 3 to filing",65.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_filing_to_approval,"Past success, autoimmune: filing to approval",94.1,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_approval_from_phase_1,"Past success, autoimmune: approval from Phase 1",10.7,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_auto_approval_from_phase_2,"Past success, autoimmune: approval from Phase 2",19.3,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_phase_1_to_2,"Past success, metabolic: Phase 1 to 2",61.8,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_phase_2_to_3,"Past success, metabolic: Phase 2 to 3",45.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_phase_3_to_filing,"Past success, metabolic: Phase 3 to filing",63.6,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_filing_to_approval,"Past success, metabolic: filing to approval",87.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_approval_from_phase_1,"Past success, metabolic: approval from Phase 1",15.5,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+base_metab_approval_from_phase_2,"Past success, metabolic: approval from Phase 2",25.0,%,2011-2020,reported,https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf,"NOT BIOA; BIO, QLS and Informa report"
+own_low_mc,"BioAge market value at its low, 8 April 2025",109,USD m,2025-04-08,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,"3.04 times 35,850,037 shares"
+own_low_cash,"BioAge cash and securities, 31 March 2025",335.1,USD m,2025-03-31,reported,https://www.sec.gov/Archives/edgar/data/1709941/000095017025064552/0000950170-25-064552-index.htm,"257.5 cash, 63.0 and 14.6 securities; see accounts.csv"
+own_mult,Rise from that low to the July 2026 high close,8.3,x,2026-07-02,inference,https://stockanalysis.com/api/symbol/s/bioa/history?range=1Y&period=Daily,25.10 over 3.04
+ill_dme,"Illustration only: DME sales if 450,000 hard-to-treat US patients, 10% use it, 8,000 a year kept",360,USD m,peak,inference,https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm,"share and price are my placeholders, not data"
+lod_year,Lodoco list price for a year (12 fills),6715,USD a year,2026-12,inference,https://drugs.com/price-guide/lodoco,NOT BIOA; 559.56 times 12; search summary

@@ -1,0 +1,541 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,16.66,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,secondary
+px_prev,Share price close,16.42,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,secondary
+px_low,Lowest price since IPO (intraday),8.75,USD,2026-11-04,reported,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,secondary
+px_high,Highest price since 21 Dec run (intraday),18.11,USD,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,secondary
+px_ipo,IPO price,17.5,USD,2026-08-18,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+px_first_close,First day close,15.01,USD,2026-08-19,reported,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,secondary
+px_move_nov5,"One-day price move, day after results and day Shield AI announced Echodyne deal",20.8,percent,2026-11-05,inference,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,11.34 / 9.39
+px_move_nov6,One-day price move,28.7,percent,2026-11-06,inference,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,14.59 / 11.34
+px_move_dec21,"One-day price move, no company news found",15.7,percent,2026-12-21,inference,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,17.49 / 15.12
+sh_out,"Shares outstanding, one class",115949384,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,cover page; no dilutive securities outstanding at 30 Sep 2026
+mktcap,Market value,1931.7,USD M,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/lynx/history?range=1Y&period=Daily,115.949M x 16.66
+ev,Enterprise value incl. finance leases,2083.2,USD M,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,market value + 202.1 loans + 37.8 finance leases - 88.4 cash
+ev_ltm_sales,EV / last-12-month sales,3.84,x,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ev_ltm_ebitda,EV / last-12-month adjusted EBITDA,23.5,x,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+ev_ltm_gp,EV / last-12-month gross profit,14.6,x,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ev_2026_ebitda,EV / 2026 guided adjusted EBITDA midpoint,21.6,x,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+ev_2027_sales,EV / 2027 consensus sales,2.54,x,2026-12-24,inference,https://stockanalysis.com/stocks/lynx/forecast/,
+short_int,Shares sold short,721862,shares,Dec 2026,reported,https://stockanalysis.com/stocks/lynx/statistics/,secondary; 0.62% of shares out
+addback_acquisition_fy2024,Adjusted EBITDA add-back: Acquisition,14.599,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_other_fy2024,Adjusted EBITDA add-back: Other,0.0,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_restructuring_fy2024,Adjusted EBITDA add-back: Restructuring,2.263,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_sponsor_fy2024,Adjusted EBITDA add-back: Sponsor,0.451,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_stockcomp_fy2024,Adjusted EBITDA add-back: StockComp,0.803,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_systems_fy2024,Adjusted EBITDA add-back: Systems,0.304,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+adjustedebitda_fy2024,Adjusted EBITDA (company),48.648,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_fy2024,Adjusted net income (company),-7.782,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_fy2024,"Backlog, end of period (company definition)",413.188,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+capexppeandsoftware_fy2024,Capital spending,5.408,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_fy2024,Cost of revenue,233.602,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_fy2024,Depreciation and amortisation (in operating costs),13.474,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+ebitda_fy2024,EBITDA (company),30.228,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_fy2024,Gross profit,100.353,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+incometaxexpense_fy2024,Income tax expense (benefit),1.253,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+interestexpensenet_fy2024,Net interest expense,34.685,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+netloss_fy2024,Net income (loss),-31.017,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_fy2024,Cash from operations,-9.916,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+operatingincome_fy2024,Operating income,4.921,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_fy2024,Revenue,333.955,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_airmissiledefense_fy2024,"Revenue, Air & Missile Defense",118.021,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_maritimedomainawareness_fy2024,"Revenue, Maritime Domain Awareness",124.167,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_fy2024,"Revenue, Space ISR & Resilient Comms",91.768,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+sellinggeneraladmin_fy2024,"Selling, general and administrative",81.958,USD M,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+adjustedebitda_h1_2025,Adjusted EBITDA (company),25.267,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_h1_2025,Adjusted net income (company),-1.225,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_h1_2025,"Backlog, end of period (company definition)",436.112,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+capexppeandsoftware_h1_2025,Capital spending,2.824,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_h1_2025,Cost of revenue,126.75,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_h1_2025,Depreciation and amortisation (in operating costs),6.156,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+ebitda_h1_2025,EBITDA (company),19.492,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_h1_2025,Gross profit,52.333,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+netloss_h1_2025,Net income (loss),-9.705,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_h1_2025,Cash from operations,-13.296,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+operatingincome_h1_2025,Operating income,7.383,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_h1_2025,Revenue,179.083,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_airmissiledefense_h1_2025,"Revenue, Air & Missile Defense",70.677,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_maritimedomainawareness_h1_2025,"Revenue, Maritime Domain Awareness",67.875,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_h1_2025,"Revenue, Space ISR & Resilient Comms",40.531,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+sellinggeneraladmin_h1_2025,"Selling, general and administrative",38.794,USD M,H1 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+adjustedebitda_9m_2025,Adjusted EBITDA (company),40.157,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_9m_2025,Adjusted net income (company),2.444,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+capexppeandsoftware_9m_2025,Capital spending,3.172,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_9m_2025,Cost of revenue,201.212,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_9m_2025,Depreciation and amortisation (in operating costs),9.323,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+ebitda_9m_2025,EBITDA (company),31.714,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_9m_2025,Gross profit,79.963,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+incometaxexpense_9m_2025,Income tax expense (benefit),0.811,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+interestexpensenet_9m_2025,Net interest expense,25.414,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+netloss_9m_2025,Net income (loss),-13.175,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_9m_2025,Cash from operations,-16.78,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+operatingincome_9m_2025,Operating income,13.05,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_9m_2025,Revenue,281.175,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_amd_overtime_9m_2025,Air & Missile Defense revenue recognised over time,62.89,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_amd_pointintime_9m_2025,Air & Missile Defense revenue recognised on delivery,40.631,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_airmissiledefense_9m_2025,"Revenue, Air & Missile Defense",103.521,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_mda_overtime_9m_2025,Maritime revenue recognised over time,109.469,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_mda_pointintime_9m_2025,Maritime revenue recognised on delivery,0.356,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_maritimedomainawareness_9m_2025,"Revenue, Maritime Domain Awareness",109.825,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_9m_2025,"Revenue, Space ISR & Resilient Comms",67.829,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_space_overtime_9m_2025,Space revenue recognised over time,61.184,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_space_pointintime_9m_2025,Space revenue recognised on delivery,6.645,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+sellinggeneraladmin_9m_2025,"Selling, general and administrative",57.59,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+adjustedebitda_q3_2025,Adjusted EBITDA (company),14.89,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_q3_2025,Adjusted net income (company),1.679,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_q3_2025,"Backlog, end of period (company definition)",427.2,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+capexppeandsoftware_q3_2025,Capital spending,0.348,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_q3_2025,Cost of revenue,74.461,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_q3_2025,Depreciation and amortisation (in operating costs),3.168,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+ebitda_q3_2025,EBITDA (company),12.222,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_q3_2025,Gross profit,27.631,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+incometaxexpense_q3_2025,Income tax expense (benefit),0.555,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+interestexpensenet_q3_2025,Net interest expense,8.582,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+netloss_q3_2025,Net income (loss),-3.47,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_q3_2025,Cash from operations,-3.484,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+operatingincome_q3_2025,Operating income,5.667,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_q3_2025,Revenue,102.092,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_amd_overtime_q3_2025,Air & Missile Defense revenue recognised over time,21.283,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_amd_pointintime_q3_2025,Air & Missile Defense revenue recognised on delivery,11.56,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_airmissiledefense_q3_2025,"Revenue, Air & Missile Defense",32.843,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_mda_overtime_q3_2025,Maritime revenue recognised over time,41.856,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_mda_pointintime_q3_2025,Maritime revenue recognised on delivery,0.096,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_maritimedomainawareness_q3_2025,"Revenue, Maritime Domain Awareness",41.952,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_q3_2025,"Revenue, Space ISR & Resilient Comms",27.297,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_space_overtime_q3_2025,Space revenue recognised over time,24.441,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_space_pointintime_q3_2025,Space revenue recognised on delivery,2.856,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+sellinggeneraladmin_q3_2025,"Selling, general and administrative",18.796,USD M,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+addback_acquisition_fy2025,Adjusted EBITDA add-back: Acquisition,6.88,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_other_fy2025,Adjusted EBITDA add-back: Other,0.32,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_restructuring_fy2025,Adjusted EBITDA add-back: Restructuring,2.822,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_sponsor_fy2025,Adjusted EBITDA add-back: Sponsor,1.293,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_stockcomp_fy2025,Adjusted EBITDA add-back: StockComp,0.577,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+addback_systems_fy2025,Adjusted EBITDA add-back: Systems,0.379,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,adjusted EBITDA reconciliation
+adjustedebitda_fy2025,Adjusted EBITDA (company),62.559,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_fy2025,Adjusted net income (company),9.196,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_fy2025,"Backlog, end of period (company definition)",475.849,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+capexppeandsoftware_fy2025,Capital spending,3.858,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_fy2025,Cost of revenue,273.829,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_fy2025,Depreciation and amortisation (in operating costs),12.742,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+ebitda_fy2025,EBITDA (company),50.288,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_fy2025,Gross profit,115.114,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+incometaxexpense_fy2025,Income tax expense (benefit),-0.46,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+interestexpensenet_fy2025,Net interest expense,33.75,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+netloss_fy2025,Net income (loss),-8.458,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_fy2025,Cash from operations,-20.911,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+operatingincome_fy2025,Operating income,24.832,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_fy2025,Revenue,388.943,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_airmissiledefense_fy2025,"Revenue, Air & Missile Defense",135.661,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_maritimedomainawareness_fy2025,"Revenue, Maritime Domain Awareness",156.68,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_fy2025,"Revenue, Space ISR & Resilient Comms",96.601,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+sellinggeneraladmin_fy2025,"Selling, general and administrative",77.54,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+adjustedebitda_q4_2025,Adjusted EBITDA (company),22.402,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+costofrevenuetable_q4_2025,Cost of revenue,72.617,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+depreciationamortizationopex_q4_2025,Depreciation and amortisation (in operating costs),3.419,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+ebitda_q4_2025,EBITDA (company),18.574,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+grossprofittable_q4_2025,Gross profit,35.151,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+incometaxexpense_q4_2025,Income tax expense (benefit),-1.271,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+interestexpensenet_q4_2025,Net interest expense,8.336,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+netloss_q4_2025,Net income (loss),4.717,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+operatingcashflow_q4_2025,Cash from operations,-4.131,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+operatingincome_q4_2025,Operating income,11.782,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+revenue_q4_2025,Revenue,107.768,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+revenue_airmissiledefense_q4_2025,"Revenue, Air & Missile Defense",32.14,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+revenue_maritimedomainawareness_q4_2025,"Revenue, Maritime Domain Awareness",46.855,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+revenue_spaceisrresilientcomms_q4_2025,"Revenue, Space ISR & Resilient Comms",28.772,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+sellinggeneraladmin_q4_2025,"Selling, general and administrative",19.95,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,DERIVED: FY2025 (prospectus) less 9M 2025 (10-Q)
+adjustedebitda_h1_2026,Adjusted EBITDA (company),37.83,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_h1_2026,Adjusted net income (company),9.165,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_h1_2026,"Backlog, end of period (company definition)",923.883,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+capexppeandsoftware_h1_2026,Capital spending,5.668,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_h1_2026,Cost of revenue,176.916,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_h1_2026,Depreciation and amortisation (in operating costs),6.892,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+ebitda_h1_2026,EBITDA (company),14.489,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_h1_2026,Gross profit,64.068,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+netloss_h1_2026,Net income (loss),-13.046,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_h1_2026,Cash from operations,34.866,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+operatingincome_h1_2026,Operating income,1.006,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_h1_2026,Revenue,240.984,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_airmissiledefense_h1_2026,"Revenue, Air & Missile Defense",70.722,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_maritimedomainawareness_h1_2026,"Revenue, Maritime Domain Awareness",112.681,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_h1_2026,"Revenue, Space ISR & Resilient Comms",57.581,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+sellinggeneraladmin_h1_2026,"Selling, general and administrative",56.17,USD M,H1 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,"table, prospectus or 10-Q"
+addback_acquisition_9m_2026,Adjusted EBITDA add-back: Acquisition,10.453,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_other_9m_2026,Adjusted EBITDA add-back: Other,7.67,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_restructuring_9m_2026,Adjusted EBITDA add-back: Restructuring,2.163,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_sponsor_9m_2026,Adjusted EBITDA add-back: Sponsor,0.275,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_stockcomp_9m_2026,Adjusted EBITDA add-back: StockComp,20.07,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_systems_9m_2026,Adjusted EBITDA add-back: Systems,0.393,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+adjustedebitda_9m_2026,Adjusted EBITDA (company),66.337,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_9m_2026,Adjusted net income (company),30.629,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+capexppeandsoftware_9m_2026,Capital spending,10.599,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; prospectus columns are PP&E"
+costofrevenuetable_9m_2026,Cost of revenue,328.107,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_9m_2026,Depreciation and amortisation (in operating costs),10.698,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+ebitda_9m_2026,EBITDA (company),25.313,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_9m_2026,Gross profit,107.305,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+incometaxexpense_9m_2026,Income tax expense (benefit),-0.634,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+interestexpensenet_9m_2026,Net interest expense,23.326,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+netloss_9m_2026,Net income (loss),-18.018,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_9m_2026,Cash from operations,118.902,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+operatingincome_9m_2026,Operating income,12.097,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_9m_2026,Revenue,435.412,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_amd_overtime_9m_2026,Air & Missile Defense revenue recognised over time,111.633,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_amd_pointintime_9m_2026,Air & Missile Defense revenue recognised on delivery,42.458,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_airmissiledefense_9m_2026,"Revenue, Air & Missile Defense",154.091,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_mda_overtime_9m_2026,Maritime revenue recognised over time,166.4,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_mda_pointintime_9m_2026,Maritime revenue recognised on delivery,0.578,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_maritimedomainawareness_9m_2026,"Revenue, Maritime Domain Awareness",166.978,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_9m_2026,"Revenue, Space ISR & Resilient Comms",114.343,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_space_overtime_9m_2026,Space revenue recognised over time,102.749,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_space_pointintime_9m_2026,Space revenue recognised on delivery,11.594,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+sellinggeneraladmin_9m_2026,"Selling, general and administrative",84.51,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+addback_acquisition_q3_2026,Adjusted EBITDA add-back: Acquisition,4.447,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_other_q3_2026,Adjusted EBITDA add-back: Other,7.44,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_restructuring_q3_2026,Adjusted EBITDA add-back: Restructuring,0.663,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_sponsor_q3_2026,Adjusted EBITDA add-back: Sponsor,0.046,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_stockcomp_q3_2026,Adjusted EBITDA add-back: StockComp,4.882,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+addback_systems_q3_2026,Adjusted EBITDA add-back: Systems,0.204,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,adjusted EBITDA reconciliation
+adjustedebitda_q3_2026,Adjusted EBITDA (company),28.505,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+adjustednetincome_q3_2026,Adjusted net income (company),17.012,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP; tax-rate method changed from 25% in the prospectus to the actual rate in the Q3 release"
+backlog_q3_2026,"Backlog, end of period (company definition)",1013.2,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; company definition; includes awards awaiting execution"
+costofrevenuetable_q3_2026,Cost of revenue,151.191,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+depreciationamortizationopex_q3_2026,Depreciation and amortisation (in operating costs),3.806,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+ebitda_q3_2026,EBITDA (company),10.823,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,"table, prospectus or 10-Q; non-GAAP"
+grossprofittable_q3_2026,Gross profit,43.238,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+incometaxexpense_q3_2026,Income tax expense (benefit),0.234,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+interestexpensenet_q3_2026,Net interest expense,6.458,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+netloss_q3_2026,Net income (loss),-3.025,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q; H1 2026 is as printed in the prospectus; later revised to -14,993,000 in the 10-Q"
+operatingcashflow_q3_2026,Cash from operations,84.036,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+operatingincome_q3_2026,Operating income,11.09,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_q3_2026,Revenue,194.429,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_amd_overtime_q3_2026,Air & Missile Defense revenue recognised over time,68.677,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_amd_pointintime_q3_2026,Air & Missile Defense revenue recognised on delivery,14.692,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_airmissiledefense_q3_2026,"Revenue, Air & Missile Defense",83.369,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_mda_overtime_q3_2026,Maritime revenue recognised over time,53.81,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_mda_pointintime_q3_2026,Maritime revenue recognised on delivery,0.487,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_maritimedomainawareness_q3_2026,"Revenue, Maritime Domain Awareness",54.297,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_spaceisrresilientcomms_q3_2026,"Revenue, Space ISR & Resilient Comms",56.763,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+revenue_space_overtime_q3_2026,Space revenue recognised over time,52.459,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+revenue_space_pointintime_q3_2026,Space revenue recognised on delivery,4.304,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10-Q revenue note
+sellinggeneraladmin_q3_2026,"Selling, general and administrative",28.342,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,"table, prospectus or 10-Q"
+gm_fy2024,Gross margin,30.0,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,gross profit / revenue
+sga_pct_fy2024,SG&A share of revenue,24.5,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+aebitda_m_fy2024,Adjusted EBITDA margin,14.6,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_maritime_fy2024,Share of revenue: maritime,37.2,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_airmissile_fy2024,Share of revenue: airmissile,35.3,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_space_fy2024,Share of revenue: space,27.5,percent,FY2024,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+gm_fy2025,Gross margin,29.6,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,gross profit / revenue
+sga_pct_fy2025,SG&A share of revenue,19.9,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+aebitda_m_fy2025,Adjusted EBITDA margin,16.1,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_maritime_fy2025,Share of revenue: maritime,40.3,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_airmissile_fy2025,Share of revenue: airmissile,34.9,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_space_fy2025,Share of revenue: space,24.8,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+gm_h1_2025,Gross margin,29.2,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,gross profit / revenue
+sga_pct_h1_2025,SG&A share of revenue,21.7,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+aebitda_m_h1_2025,Adjusted EBITDA margin,14.1,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_maritime_h1_2025,Share of revenue: maritime,37.9,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_airmissile_h1_2025,Share of revenue: airmissile,39.5,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_space_h1_2025,Share of revenue: space,22.6,percent,H1 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+gm_h1_2026,Gross margin,26.6,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,gross profit / revenue
+sga_pct_h1_2026,SG&A share of revenue,23.3,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+aebitda_m_h1_2026,Adjusted EBITDA margin,15.7,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_maritime_h1_2026,Share of revenue: maritime,46.8,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_airmissile_h1_2026,Share of revenue: airmissile,29.3,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_space_h1_2026,Share of revenue: space,23.9,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+gm_q3_2025,Gross margin,27.1,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,gross profit / revenue
+sga_pct_q3_2025,SG&A share of revenue,18.4,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+aebitda_m_q3_2025,Adjusted EBITDA margin,14.6,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_maritime_q3_2025,Share of revenue: maritime,41.1,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_airmissile_q3_2025,Share of revenue: airmissile,32.2,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_space_q3_2025,Share of revenue: space,26.7,percent,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+gm_q3_2026,Gross margin,22.2,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,gross profit / revenue
+sga_pct_q3_2026,SG&A share of revenue,14.6,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+aebitda_m_q3_2026,Adjusted EBITDA margin,14.7,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_maritime_q3_2026,Share of revenue: maritime,27.9,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_airmissile_q3_2026,Share of revenue: airmissile,42.9,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_space_q3_2026,Share of revenue: space,29.2,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+gm_9m_2025,Gross margin,28.4,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,gross profit / revenue
+sga_pct_9m_2025,SG&A share of revenue,20.5,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+aebitda_m_9m_2025,Adjusted EBITDA margin,14.3,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_maritime_9m_2025,Share of revenue: maritime,39.1,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_airmissile_9m_2025,Share of revenue: airmissile,36.8,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_space_9m_2025,Share of revenue: space,24.1,percent,9M 2025,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+gm_9m_2026,Gross margin,24.6,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,gross profit / revenue
+sga_pct_9m_2026,SG&A share of revenue,19.4,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+aebitda_m_9m_2026,Adjusted EBITDA margin,15.2,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_maritime_9m_2026,Share of revenue: maritime,38.3,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_airmissile_9m_2026,Share of revenue: airmissile,35.4,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mix_space_9m_2026,Share of revenue: space,26.3,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+gm_q4_2025,Gross margin,32.6,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,gross profit / revenue
+sga_pct_q4_2025,SG&A share of revenue,18.5,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+aebitda_m_q4_2025,Adjusted EBITDA margin,20.8,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_maritime_q4_2025,Share of revenue: maritime,43.5,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_airmissile_q4_2025,Share of revenue: airmissile,29.8,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+mix_space_q4_2025,Share of revenue: space,26.7,percent,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_total_fy2025,Revenue growth year on year: total,16.5,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_total_h1_2026,Revenue growth year on year: total,34.6,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_total_q3_2026,Revenue growth year on year: total,90.4,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_total_9m_2026,Revenue growth year on year: total,54.9,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_maritime_fy2025,Revenue growth year on year: maritime,26.2,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_maritime_h1_2026,Revenue growth year on year: maritime,66.0,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_maritime_q3_2026,Revenue growth year on year: maritime,29.4,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_maritime_9m_2026,Revenue growth year on year: maritime,52.0,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_airmissile_fy2025,Revenue growth year on year: airmissile,14.9,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_airmissile_h1_2026,Revenue growth year on year: airmissile,0.1,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_airmissile_q3_2026,Revenue growth year on year: airmissile,153.8,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_airmissile_9m_2026,Revenue growth year on year: airmissile,48.8,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_space_fy2025,Revenue growth year on year: space,5.3,percent,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_space_h1_2026,Revenue growth year on year: space,42.1,percent,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+growth_space_q3_2026,Revenue growth year on year: space,107.9,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+growth_space_9m_2026,Revenue growth year on year: space,68.6,percent,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+incr_gm_q3,Gross margin on the extra Q3 revenue year on year,16.9,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ltm_rev,Revenue last 12 months,543.18,USD M,to 2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,9M 26 + Q4 25
+ltm_gp,Gross profit last 12 months,142.456,USD M,to 2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ltm_aebitda,Adjusted EBITDA last 12 months,88.739,USD M,to 2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+organic_q3,Organic growth,89,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,excludes revenue of businesses bought in the prior 12 months
+bought_q3,Growth from acquisitions,1.4,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,90.4 total less 89 organic
+nonus_q3_26,Share of revenue from non-US contracts,15,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,Q3 2025: 3
+nonus_q3_25,Share of revenue from non-US contracts,3,percent,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+nonus_9m_26,Share of revenue from non-US contracts,11,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+nonus_9m_25,Share of revenue from non-US contracts,3,percent,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+us_fy25,Share of revenue from US contracts,97,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,includes foreign military sales bought through the US
+us_fy24,Share of revenue from US contracts,100,percent,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+nonus_q3_usd,Non-US contract revenue,29.2,USD M,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,15% x 194.4; rounding +/- 1
+cust_over10,Customers above 10% of revenue,2,count,Q3 2026 and 9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,names withheld; none in 2025
+customers,Customers,150,count,2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,about
+programmes,Programmes,200,count,2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,more than
+top_prog,Largest programme share of revenue,7,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,no programme above this
+sole_source,"Share of revenue sole, single or directed source",90,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,about; company claim
+own_ip,Share of product revenue from owned designs,85,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,about; company claim
+rpo,Remaining performance obligations (audited-type measure),53.2,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,excludes FAR contracts without big wind-down costs; not comparable with peers
+rpo_12m,Share of that due within 12 months,85,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+rpo_backlog,RPO as share of backlog,5.3,percent,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,53.2 / 1013.2
+btb_q3,Book-to-bill,1.5,x,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+book_fy25,Net bookings,451.6,USD M,FY2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,change in backlog + revenue
+book_h1_26,Net bookings,689.0,USD M,H1 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,change in backlog + revenue
+book_q3_26,Net bookings,283.7,USD M,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,change in backlog + revenue
+book_q4_25,Net bookings,156.4,USD M,Q4 2025,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,change in backlog + revenue
+backlog_intl,International share of backlog,25,percent,2026-09-30,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/lyntris-lynx-q3-2026-earnings-call-transcript/,nearly; said on call
+backlog_cover,Backlog / 2026 guided revenue midpoint,1.62,years,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+cash,Cash,88.367,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+restricted,Restricted cash,2.673,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+loan,Term loan principal,198.745,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,matures 31 Jul 2031; SOFR + 2.50-3.50%
+loan_other,Equipment loan,3.351,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+revolver,"Revolver size, undrawn",100,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+loan_rate,Weighted loan rate,7.0,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,10.48 at Dec 2025
+fin_lease,Finance lease liability,37.792,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,property leases
+op_lease,Operating lease liability,2.288,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+net_debt_leases,Net debt incl. finance leases,151.5,USD M,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+net_debt_co,"Net debt, company",109.5,USD M,2026-09-30,reported,https://www.fool.com/earnings/call-transcripts/2026/11/06/lyntris-lynx-q3-2026-earnings-call-transcript/,said on call; excludes leases
+net_lev,"Net leverage, company",1.2,x,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,4.2x at Dec 2025
+cov_lev_1,Maximum net leverage covenant,4.25,x,from Dec 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+cov_lev_2,Maximum net leverage covenant,3.5,x,after Mar 2028,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,4.0x for a time after a deal
+cov_fc,Minimum fixed charge cover,1.25,x,from Dec 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_2026,Loan repayments due,1.556,USD M,rest of 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_2027,Loan repayments due,8.61,USD M,2027,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_2028,Loan repayments due,11.075,USD M,2028,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_2029,Loan repayments due,13.151,USD M,2029,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_2030,Loan repayments due,17.615,USD M,2030,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+mat_after,Loan repayments due,150.089,USD M,2031,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+defrev,Customer advances (deferred revenue),79.284,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,30.0 at Dec 2025
+subaccr,Subcontractor and other accruals,69.39,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,11.8 at Dec 2025
+wc_help,"Cash help from advances, payables and accruals",130.4,USD M,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,48.4 + 25.6 + 56.4; operating cash flow was 118.9
+dna_total_9m,All depreciation and amortisation incl. in cost of sales,20.639,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+sbc_9m,"Stock compensation, non-cash",15.2,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,old partner units; all vested at the merger
+sbc_cash_q3,Phantom units paid in cash,4.7,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+goodwill,Goodwill,192.069,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+intang,Intangibles,51.726,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+plan_reserve,Shares reserved for staff awards,12790350,shares,2026-08,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526359991/d821382dex992.htm,fixed; 11% of shares; no grants disclosed yet
+auth,Authorised common shares,1000000000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,plus 100M preferred
+ipo_sh,Shares sold in IPO,17000000,shares,2026-08-18,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+ipo_primary,Of which new shares,5714286,shares,2026-08-18,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+ipo_secondary,Of which holders,11285714,shares,2026-08-18,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+ipo_net,Net cash to company,67.1,USD M,2026-08,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ipo_cost,IPO costs besides underwriting,26.9,USD M,2026-08,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+ipo_range_lo,"First price range, low",19,USD,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526314602/d23330ds1.htm,24M shares planned
+ipo_range_hi,"First price range, high",22,USD,2026-08-10,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526314602/d23330ds1.htm,
+avg_cost,Average price paid by pre-IPO holders,2.05,USD,2026-08,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,
+lock_total,Shares held by pre-IPO holders,98.9,M shares,2026-08,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,85% of shares
+lock_1,"Lock-up release 1, up to",24.7,M shares,2027-02-14,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,25% at 180 days
+lock_2,"Lock-up release 2, up to",24.7,M shares,2027-08-13,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,25% at 360 days
+lock_3,"Lock-up release 3, up to",24.7,M shares,2028-02-09,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,25% at 540 days
+lock_4,"Lock-up release 4, up to",24.7,M shares,2028-08-07,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,rest at 720 days
+trive_sold,Trive shares sold in IPO,8333333,shares,2026-08-20,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526363660/xslF345X06/ownership.xml,at 17.50
+trive_dist,Trive shares handed to fund partners,67628171,shares,2026-08-20,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526363660/xslF345X06/ownership.xml,58% of the company
+trive_votes,Trive voting power left,6850790,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526463590/xslSCHEDULE_13G_X02/primary_doc.xml,5.9%; no economic interest
+ceo_buy,CEO bought shares,1705,shares,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/2132582/000089914026001346/xslF345X06/form4.xml,"at 14.55, about $25,000"
+ceo_sell,CEO sold shares,186752,shares,2026-08-20,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526361354/xslF345X06/ownership.xml,at 16.45 net
+ceo_hold,CEO shares held incl. trust,1682472,shares,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/2132582/000089914026001346/xslF345X06/form4.xml,"1,288,688 + 393,784"
+pres_sell,President sold shares,238583,shares,2026-08-20,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526361370/xslF345X06/ownership.xml,at 16.45
+cfo_sell,CFO sold shares,55169,shares,2026-08-20,reported,https://www.sec.gov/Archives/edgar/data/2132582/000119312526361359/xslF345X06/ownership.xml,at 16.45
+weak,Material weaknesses in controls,4,count,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,not fixed; no date given
+g26_rev_lo,2026 revenue guidance low,623,USD M,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,given 4 Nov 2026
+g26_rev_hi,2026 revenue guidance high,630,USD M,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+g26_eb_lo,2026 adjusted EBITDA guidance low,95.5,USD M,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+g26_eb_hi,2026 adjusted EBITDA guidance high,97,USD M,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+q4_rev_lo,Implied Q4 2026 revenue low,187.6,USD M,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,guidance less 435.4
+q4_rev_hi,Implied Q4 2026 revenue high,194.6,USD M,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+q4_eb_lo,Implied Q4 2026 adjusted EBITDA low,29.2,USD M,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+q4_eb_hi,Implied Q4 2026 adjusted EBITDA high,30.7,USD M,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,
+g27_growth,"2027 growth management is comfortable with, at least",30,percent,FY2027,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/lyntris-lynx-q3-2026-earnings-call-transcript/,call remark; formal guide due early 2027
+g_margin_lt,Long-term adjusted EBITDA margin aim,20,percent,no date,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/lyntris-lynx-q3-2026-earnings-call-transcript/,"""two handle""; will take longer than first thought"
+g_margin_step,"Margin gain a year, aim",1,percentage points,no date,guidance,https://www.fool.com/earnings/call-transcripts/2026/11/06/lyntris-lynx-q3-2026-earnings-call-transcript/,
+c26_rev,Consensus revenue,628.95,USD M,FY2026,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary; 7 analysts; 623.2-639.7
+c27_rev,Consensus revenue,819.7,USD M,FY2027,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary; 7 analysts
+c26_eps,Consensus adjusted EPS,0.32,USD,FY2026,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary
+c27_eps,Consensus adjusted EPS,0.64,USD,FY2027,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary
+fmp27_rev,"Consensus revenue, second source",810.54,USD M,FY2027,consensus,https://financialmodelingprep.com/,"FMP connector, copy in raw/fmp_estimates.json; 5 analysts; raw/fmp_estimates.json"
+fmp28_rev,Consensus revenue,1067.58,USD M,FY2028,consensus,https://financialmodelingprep.com/,"FMP connector, copy in raw/fmp_estimates.json; 6 analysts; 991.5-1102.9"
+fmp28_eps,Consensus GAAP-type EPS,0.9,USD,FY2028,consensus,https://financialmodelingprep.com/,"FMP connector, copy in raw/fmp_estimates.json; 5 analysts"
+fmp27_eps,Consensus GAAP-type EPS,0.59,USD,FY2027,consensus,https://financialmodelingprep.com/,"FMP connector, copy in raw/fmp_estimates.json; 3 analysts = weak"
+fmp26_ebitda,Consensus unadjusted EBITDA,61.9,USD M,FY2026,consensus,https://financialmodelingprep.com/,"FMP connector, copy in raw/fmp_estimates.json; model-built figure"
+pt_avg,Average price target,19.83,USD,2026-12,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary; low 17 high 25
+c_q3_rev,Consensus Q3 revenue before the report,136.93,USD M,Q3 2026,consensus,https://stockanalysis.com/stocks/lynx/forecast/,secondary; actual 194.4
+egypt_tot,"Egypt navy coastal surveillance contract, money committed",99.78,USD M,2025-02-21 to 2028-07-20,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_N0002425C5310_9700_-NONE-_-NONE-/,cost plus fixed fee; paid by Egypt through the US Navy
+egypt_jan26,Of which added,63.745,USD M,2026-01-16,reported,https://api.usaspending.gov/api/v2/transactions/,award N0002425C5310
+egypt_mar26,Of which added,20.13,USD M,2026-03-25,reported,https://api.usaspending.gov/api/v2/transactions/,award N0002425C5310
+pss_navy,"Navy programme-office support, money committed",87.79,USD M,2023-09 to 2027-09,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_N0003923F3006_9700_N0017819D7769_9700/,services; potential 179.8 to Mar 2029
+pss_pot,"Same, full potential value",179.831,USD M,to 2029-03,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_N0003923F3006_9700_N0017819D7769_9700/,
+cbc2,"Air Force CBC2 screens, money committed",67.73,USD M,2023-03 to 2027-08,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA861223CB007_9700_-NONE-_-NONE-/,potential 108.9 to Aug 2029
+rrl,"Navy training content (SoarTech), money committed",60.782,USD M,2022-09 to 2027-03,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_N6134022C0024_9700_-NONE-_-NONE-/,potential 69.7
+taiwan,"Taiwan naval systems support, money committed",6.88,USD M,2026-05 to 2027-05,reported,https://api.usaspending.gov/api/v2/awards/CONT_AWD_N0003926CE002_9700_-NONE-_-NONE-/,potential 68.1 to Nov 2031
+ltamds_sub_24,"Raytheon LTAMDS orders to Nevada Heat Treating, reported",6.921,USD M,2024,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,"subaward reports; a floor, not all orders are filed"
+ltamds_sub_25,"Raytheon LTAMDS orders to Nevada Heat Treating, reported",3.423,USD M,2025,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,
+ltamds_sub_26,"Raytheon LTAMDS orders to Nevada Heat Treating, reported",25.968,USD M,2026 to 22 Oct,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,mostly Jul-Aug 2026
+spy6_sub_22,"Raytheon SPY-6 orders, reported",12.943,USD M,2022,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,
+spy6_sub_23,"Raytheon SPY-6 orders, reported",11.561,USD M,2023,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,none reported since
+shield_oblig,SHIELD starting order per winner,500,USD,2025-12,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,a licence to bid
+shield_n,SHIELD winners,2400,count,2026-01,reported,https://dsm.forecastinternational.com/2026/01/16/pentagon-mobilizes-industrial-base-for-golden-dome-missile-shield-with-151b-shield-award/,secondary; more than
+ptsg_prime,PTS-G first-two-satellite award to Viasat and Intelsat General together,437.7,USD M,2026-05,reported,https://www.satellitetoday.com/government-military/2026/05/26/space-force-awards-viasat-and-intelsat-general-438m-for-continued-work-on-pts-g/,secondary; Lyntris share not given
+ptsg_fy27,PTS-G FY2027 development request,150,USD M,FY2027,reported,https://www.executivebiz.com/articles/air-force-it-cyber-modernization-fy27-budget,secondary; not passed
+ltamds_fy26,LTAMDS buying money passed,532,USD M,FY2026,reported,https://www.armyrecognition.com/news/army-news/2026/u-s-army-reveals-major-missile-air-defense-build-up-in-fy2027-budget-with-patriot-thaad-ifpc,secondary
+ltamds_fy27,LTAMDS buying money asked,2036,USD M,FY2027,reported,https://www.armyrecognition.com/news/army-news/2026/u-s-army-reveals-major-missile-air-defense-build-up-in-fy2027-budget-with-patriot-thaad-ifpc,secondary; 12 radars; not passed
+gd_enacted,Golden Dome money passed (2025 law),25,USD B,2025-07,reported,https://defensescoop.com/2026/11/19/cr-not-slowing-golden-dome-progress-deputy-director-argues/,secondary; source says nearly 25 and all of it committed; another source says 23
+gd_asked,Golden Dome money asked,17.5,USD B,FY2027,reported,https://defensescoop.com/2026/11/19/cr-not-slowing-golden-dome-progress-deputy-director-argues/,secondary; 0.398 normal + 17.1 needing a party-line bill
+gd_senate,Golden Dome in Senate bill,9.4,USD B,FY2027,reported,https://defensescoop.com/2026/11/19/cr-not-slowing-golden-dome-progress-deputy-director-argues/,"secondary; draft, not law"
+track_ask,SDA missile-tracking satellites asked,2730,USD M,FY2027,reported,https://cosmicherald.com/article/senate-appropriators-space-force-golden-dome-multiple-vendors-november-2026,secondary
+track_sen,SDA missile-tracking satellites in Senate bill,833,USD M,FY2027,reported,https://cosmicherald.com/article/senate-appropriators-space-force-golden-dome-multiple-vendors-november-2026,secondary
+novium,Novium purchase price,7.9,USD M,2026-03-04,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,cash; only price disclosed
+acq_cash_25,Cash paid for businesses,12.85,USD M,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,net of cash
+acq_cash_26,Cash paid for businesses,6.331,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,net of cash
+gw_25,Goodwill added by purchases,11.765,USD M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,
+n_acq,Acquisitions since 2018,12,count,to 2026-08,reported,https://www.sec.gov/Archives/edgar/data/0002132582/000119312526356916/d23330d424b4.htm,list not given
+addback_debt_q3,"Of Q3 add-backs, one-time loss on repaying loans",7.423,USD M,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,inside the Other line
+addback_rest_q3,"Q3 add-backs without the loan loss, share of adjusted EBITDA",36.0,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,10.26 / 28.5
+ocf_ex_wc,Cash from operations without working-capital moves,34.7,USD M,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/2132582/000213258226000007/lynx-20260930.htm,118.9 - 84.2 net help
+cost_plus,Accelint: cost-plus share of money committed on 45 largest prime contracts,86.8,percent,2016 to 2026-12,inference,https://api.usaspending.gov/api/v2/awards/,575.4 / 662.6; list in raw/usaspending_prime_awards.json
+oblig_fy24,"US money committed to Accelint units, direct contracts",131.2,USD M,US FY2024,reported,https://api.usaspending.gov/api/v2/search/spending_over_time/,includes years before Trive bought the units
+oblig_fy25,"US money committed to Accelint units, direct contracts",123.5,USD M,US FY2025,reported,https://api.usaspending.gov/api/v2/search/spending_over_time/,
+oblig_fy26,"US money committed to Accelint units, direct contracts",173.9,USD M,US FY2026,reported,https://api.usaspending.gov/api/v2/search/spending_over_time/,defence data can lag 90 days
+eps_tax_help,Adjusted net income lift from new tax method,4.5,USD M,Q3 2026,reported,https://finsee.ai/earnings/lynx/2026/q3/en/,secondary; about 0.04 a share
+aebitda_q3_pre_addbacks,Q3 add-backs as share of adjusted EBITDA,62.0,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0002132582/000213258226000003/lynx-q32026ex991x2026x11.htm,17.7 / 28.5
+peer_avav_ev,AVAV Enterprise Value,7210.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary; last 12 months
+peer_avav_ev_sales,AVAV EV / Sales,3.47,x,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary; last 12 months
+peer_avav_ev_ebitda,AVAV EV / EBITDA,31.36,x,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary; last 12 months
+peer_avav_gm,AVAV Gross Margin,27.71,percent,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary; last 12 months
+peer_avav_ltm_rev,AVAV Revenue,2080.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/avav/statistics/,secondary; last 12 months
+peer_avav_ev_gp,AVAV EV / gross profit,12.5,x,2026-12-24,inference,https://stockanalysis.com/stocks/avav/statistics/,secondary
+peer_avex_ev,AVEX Enterprise Value,2560.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/avex/statistics/,secondary; last 12 months
+peer_avex_ev_sales,AVEX EV / Sales,3.35,x,2026-12-24,reported,https://stockanalysis.com/stocks/avex/statistics/,secondary; last 12 months
+peer_avex_ev_ebitda,AVEX EV / EBITDA,22.14,x,2026-12-24,reported,https://stockanalysis.com/stocks/avex/statistics/,secondary; last 12 months
+peer_avex_gm,AVEX Gross Margin,26.3,percent,2026-12-24,reported,https://stockanalysis.com/stocks/avex/statistics/,secondary; last 12 months
+peer_avex_ltm_rev,AVEX Revenue,765.49,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/avex/statistics/,secondary; last 12 months
+peer_avex_ev_gp,AVEX EV / gross profit,12.7,x,2026-12-24,inference,https://stockanalysis.com/stocks/avex/statistics/,secondary
+peer_bwxt_ev,BWXT Enterprise Value,14380.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/bwxt/statistics/,secondary; last 12 months
+peer_bwxt_ev_sales,BWXT EV / Sales,3.99,x,2026-12-24,reported,https://stockanalysis.com/stocks/bwxt/statistics/,secondary; last 12 months
+peer_bwxt_ev_ebitda,BWXT EV / EBITDA,28.92,x,2026-12-24,reported,https://stockanalysis.com/stocks/bwxt/statistics/,secondary; last 12 months
+peer_bwxt_gm,BWXT Gross Margin,22.61,percent,2026-12-24,reported,https://stockanalysis.com/stocks/bwxt/statistics/,secondary; last 12 months
+peer_bwxt_ltm_rev,BWXT Revenue,3600.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/bwxt/statistics/,secondary; last 12 months
+peer_bwxt_ev_gp,BWXT EV / gross profit,17.7,x,2026-12-24,inference,https://stockanalysis.com/stocks/bwxt/statistics/,secondary
+peer_caci_ev,CACI Enterprise Value,20670.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/caci/statistics/,secondary; last 12 months
+peer_caci_ev_sales,CACI EV / Sales,2.12,x,2026-12-24,reported,https://stockanalysis.com/stocks/caci/statistics/,secondary; last 12 months
+peer_caci_ev_ebitda,CACI EV / EBITDA,16.55,x,2026-12-24,reported,https://stockanalysis.com/stocks/caci/statistics/,secondary; last 12 months
+peer_caci_gm,CACI Gross Margin,33.97,percent,2026-12-24,reported,https://stockanalysis.com/stocks/caci/statistics/,secondary; last 12 months
+peer_caci_ltm_rev,CACI Revenue,9750.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/caci/statistics/,secondary; last 12 months
+peer_caci_ev_gp,CACI EV / gross profit,6.2,x,2026-12-24,inference,https://stockanalysis.com/stocks/caci/statistics/,secondary
+peer_drs_ev,DRS Enterprise Value,10060.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/drs/statistics/,secondary; last 12 months
+peer_drs_ev_sales,DRS EV / Sales,2.59,x,2026-12-24,reported,https://stockanalysis.com/stocks/drs/statistics/,secondary; last 12 months
+peer_drs_ev_ebitda,DRS EV / EBITDA,19.23,x,2026-12-24,reported,https://stockanalysis.com/stocks/drs/statistics/,secondary; last 12 months
+peer_drs_gm,DRS Gross Margin,25.25,percent,2026-12-24,reported,https://stockanalysis.com/stocks/drs/statistics/,secondary; last 12 months
+peer_drs_ltm_rev,DRS Revenue,3890.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/drs/statistics/,secondary; last 12 months
+peer_drs_ev_gp,DRS EV / gross profit,10.3,x,2026-12-24,inference,https://stockanalysis.com/stocks/drs/statistics/,secondary
+peer_krmn_ev,KRMN Enterprise Value,5980.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/krmn/statistics/,secondary; last 12 months
+peer_krmn_ev_sales,KRMN EV / Sales,8.93,x,2026-12-24,reported,https://stockanalysis.com/stocks/krmn/statistics/,secondary; last 12 months
+peer_krmn_ev_ebitda,KRMN EV / EBITDA,34.78,x,2026-12-24,reported,https://stockanalysis.com/stocks/krmn/statistics/,secondary; last 12 months
+peer_krmn_gm,KRMN Gross Margin,42.11,percent,2026-12-24,reported,https://stockanalysis.com/stocks/krmn/statistics/,secondary; last 12 months
+peer_krmn_ltm_rev,KRMN Revenue,669.39,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/krmn/statistics/,secondary; last 12 months
+peer_krmn_ev_gp,KRMN EV / gross profit,21.2,x,2026-12-24,inference,https://stockanalysis.com/stocks/krmn/statistics/,secondary
+peer_ktos_ev,KTOS Enterprise Value,5170.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/ktos/statistics/,secondary; last 12 months
+peer_ktos_ev_sales,KTOS EV / Sales,3.14,x,2026-12-24,reported,https://stockanalysis.com/stocks/ktos/statistics/,secondary; last 12 months
+peer_ktos_ev_ebitda,KTOS EV / EBITDA,57.49,x,2026-12-24,reported,https://stockanalysis.com/stocks/ktos/statistics/,secondary; last 12 months
+peer_ktos_gm,KTOS Gross Margin,23.02,percent,2026-12-24,reported,https://stockanalysis.com/stocks/ktos/statistics/,secondary; last 12 months
+peer_ktos_ltm_rev,KTOS Revenue,1650.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/ktos/statistics/,secondary; last 12 months
+peer_ktos_ev_gp,KTOS EV / gross profit,13.6,x,2026-12-24,inference,https://stockanalysis.com/stocks/ktos/statistics/,secondary
+peer_lhx_ev,LHX Enterprise Value,59130.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/lhx/statistics/,secondary; last 12 months
+peer_lhx_ev_sales,LHX EV / Sales,2.53,x,2026-12-24,reported,https://stockanalysis.com/stocks/lhx/statistics/,secondary; last 12 months
+peer_lhx_ev_ebitda,LHX EV / EBITDA,13.95,x,2026-12-24,reported,https://stockanalysis.com/stocks/lhx/statistics/,secondary; last 12 months
+peer_lhx_gm,LHX Gross Margin,25.55,percent,2026-12-24,reported,https://stockanalysis.com/stocks/lhx/statistics/,secondary; last 12 months
+peer_lhx_ltm_rev,LHX Revenue,23330.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/lhx/statistics/,secondary; last 12 months
+peer_lhx_ev_gp,LHX EV / gross profit,9.9,x,2026-12-24,inference,https://stockanalysis.com/stocks/lhx/statistics/,secondary
+peer_loar_ev,LOAR Enterprise Value,8310.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/loar/statistics/,secondary; last 12 months
+peer_loar_ev_sales,LOAR EV / Sales,13.07,x,2026-12-24,reported,https://stockanalysis.com/stocks/loar/statistics/,secondary; last 12 months
+peer_loar_ev_ebitda,LOAR EV / EBITDA,35.08,x,2026-12-24,reported,https://stockanalysis.com/stocks/loar/statistics/,secondary; last 12 months
+peer_loar_gm,LOAR Gross Margin,53.61,percent,2026-12-24,reported,https://stockanalysis.com/stocks/loar/statistics/,secondary; last 12 months
+peer_loar_ltm_rev,LOAR Revenue,635.59,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/loar/statistics/,secondary; last 12 months
+peer_loar_ev_gp,LOAR EV / gross profit,24.4,x,2026-12-24,inference,https://stockanalysis.com/stocks/loar/statistics/,secondary
+peer_mrcy_ev,MRCY Enterprise Value,5610.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/mrcy/statistics/,secondary; last 12 months
+peer_mrcy_ev_sales,MRCY EV / Sales,5.55,x,2026-12-24,reported,https://stockanalysis.com/stocks/mrcy/statistics/,secondary; last 12 months
+peer_mrcy_ev_ebitda,MRCY EV / EBITDA,56.09,x,2026-12-24,reported,https://stockanalysis.com/stocks/mrcy/statistics/,secondary; last 12 months
+peer_mrcy_gm,MRCY Gross Margin,30.39,percent,2026-12-24,reported,https://stockanalysis.com/stocks/mrcy/statistics/,secondary; last 12 months
+peer_mrcy_ltm_rev,MRCY Revenue,1010.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/mrcy/statistics/,secondary; last 12 months
+peer_mrcy_ev_gp,MRCY EV / gross profit,18.2,x,2026-12-24,inference,https://stockanalysis.com/stocks/mrcy/statistics/,secondary
+peer_noc_ev,NOC Enterprise Value,95950.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/noc/statistics/,secondary; last 12 months
+peer_noc_ev_sales,NOC EV / Sales,2.2,x,2026-12-24,reported,https://stockanalysis.com/stocks/noc/statistics/,secondary; last 12 months
+peer_noc_ev_ebitda,NOC EV / EBITDA,13.12,x,2026-12-24,reported,https://stockanalysis.com/stocks/noc/statistics/,secondary; last 12 months
+peer_noc_gm,NOC Gross Margin,20.02,percent,2026-12-24,reported,https://stockanalysis.com/stocks/noc/statistics/,secondary; last 12 months
+peer_noc_ltm_rev,NOC Revenue,43590.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/noc/statistics/,secondary; last 12 months
+peer_noc_ev_gp,NOC EV / gross profit,11.0,x,2026-12-24,inference,https://stockanalysis.com/stocks/noc/statistics/,secondary
+peer_psn_ev,PSN Enterprise Value,7150.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/psn/statistics/,secondary; last 12 months
+peer_psn_ev_sales,PSN EV / Sales,1.13,x,2026-12-24,reported,https://stockanalysis.com/stocks/psn/statistics/,secondary; last 12 months
+peer_psn_ev_ebitda,PSN EV / EBITDA,15.16,x,2026-12-24,reported,https://stockanalysis.com/stocks/psn/statistics/,secondary; last 12 months
+peer_psn_gm,PSN Gross Margin,22.21,percent,2026-12-24,reported,https://stockanalysis.com/stocks/psn/statistics/,secondary; last 12 months
+peer_psn_ltm_rev,PSN Revenue,6320.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/psn/statistics/,secondary; last 12 months
+peer_psn_ev_gp,PSN EV / gross profit,5.1,x,2026-12-24,inference,https://stockanalysis.com/stocks/psn/statistics/,secondary
+peer_rdw_ev,RDW Enterprise Value,1180.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/rdw/statistics/,secondary; last 12 months
+peer_rdw_ev_sales,RDW EV / Sales,2.72,x,2026-12-24,reported,https://stockanalysis.com/stocks/rdw/statistics/,secondary; last 12 months
+peer_rdw_gm,RDW Gross Margin,24.1,percent,2026-12-24,reported,https://stockanalysis.com/stocks/rdw/statistics/,secondary; last 12 months
+peer_rdw_ltm_rev,RDW Revenue,431.88,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/rdw/statistics/,secondary; last 12 months
+peer_rdw_ev_gp,RDW EV / gross profit,11.3,x,2026-12-24,inference,https://stockanalysis.com/stocks/rdw/statistics/,secondary
+peer_rtx_ev,RTX Enterprise Value,314950.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/rtx/statistics/,secondary; last 12 months
+peer_rtx_ev_sales,RTX EV / Sales,3.28,x,2026-12-24,reported,https://stockanalysis.com/stocks/rtx/statistics/,secondary; last 12 months
+peer_rtx_ev_ebitda,RTX EV / EBITDA,18.57,x,2026-12-24,reported,https://stockanalysis.com/stocks/rtx/statistics/,secondary; last 12 months
+peer_rtx_gm,RTX Gross Margin,21.1,percent,2026-12-24,reported,https://stockanalysis.com/stocks/rtx/statistics/,secondary; last 12 months
+peer_rtx_ltm_rev,RTX Revenue,95990.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/rtx/statistics/,secondary; last 12 months
+peer_rtx_ev_gp,RTX EV / gross profit,15.6,x,2026-12-24,inference,https://stockanalysis.com/stocks/rtx/statistics/,secondary
+peer_tdy_ev,TDY Enterprise Value,32180.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary; last 12 months
+peer_tdy_ev_sales,TDY EV / Sales,4.94,x,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary; last 12 months
+peer_tdy_ev_ebitda,TDY EV / EBITDA,19.42,x,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary; last 12 months
+peer_tdy_gm,TDY Gross Margin,43.6,percent,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary; last 12 months
+peer_tdy_ltm_rev,TDY Revenue,6520.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/tdy/statistics/,secondary; last 12 months
+peer_tdy_ev_gp,TDY EV / gross profit,11.3,x,2026-12-24,inference,https://stockanalysis.com/stocks/tdy/statistics/,secondary
+peer_voyg_ev,VOYG Enterprise Value,1760.0,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/voyg/statistics/,secondary; last 12 months
+peer_voyg_ev_sales,VOYG EV / Sales,7.88,x,2026-12-24,reported,https://stockanalysis.com/stocks/voyg/statistics/,secondary; last 12 months
+peer_voyg_gm,VOYG Gross Margin,10.36,percent,2026-12-24,reported,https://stockanalysis.com/stocks/voyg/statistics/,secondary; last 12 months
+peer_voyg_ltm_rev,VOYG Revenue,223.36,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/voyg/statistics/,secondary; last 12 months
+peer_voyg_ev_gp,VOYG EV / gross profit,76.1,x,2026-12-24,inference,https://stockanalysis.com/stocks/voyg/statistics/,secondary
+peer_yss_ev,YSS Enterprise Value,432.16,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/yss/statistics/,secondary; last 12 months
+peer_yss_ev_sales,YSS EV / Sales,1.08,x,2026-12-24,reported,https://stockanalysis.com/stocks/yss/statistics/,secondary; last 12 months
+peer_yss_gm,YSS Gross Margin,20.31,percent,2026-12-24,reported,https://stockanalysis.com/stocks/yss/statistics/,secondary; last 12 months
+peer_yss_ltm_rev,YSS Revenue,398.41,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/yss/statistics/,secondary; last 12 months
+peer_yss_ev_gp,YSS EV / gross profit,5.3,x,2026-12-24,inference,https://stockanalysis.com/stocks/yss/statistics/,secondary
+peer_krmn_rpo,KRMN remaining performance obligations,1500,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0002040127/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_yss_rpo,YSS remaining performance obligations,581,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0002086587/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_drs_rpo,DRS remaining performance obligations,9381,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001833756/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_mrcy_rpo,MRCY remaining performance obligations,1193,USD M,2026-10-02,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001049521/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_voyg_rpo,VOYG remaining performance obligations,608,USD M,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001788060/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_ktos_rpo,KTOS remaining performance obligations,2650,USD M,2026-09-27,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001069258/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_lhx_rpo,LHX remaining performance obligations,42000,USD M,2026-07-03,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0000202058/us-gaap/RevenueRemainingPerformanceObligation.json,
+peer_avav_rpo,AVAV remaining performance obligations,1969.6,USD M,2026-10-31,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001368622/us-gaap/RevenueRemainingPerformanceObligation.json,
+deal_echodyne,"Shield AI buys Echodyne (radar), up to",5300,USD M,2026-11-05,reported,https://breakingdefense.com/2026/11/shield-ai-acquires-radar-firm-echodyne-in-5-3b-deal/,"secondary; 4,800 at close + 500 earn-out; revenue not given"
+deal_blacksea,"AEVEX buys BlackSea (naval drones), up to",650,USD M,2026-08,reported,https://breakingdefense.com/2026/08/aevex-to-acquire-blacksea-technologies-for-up-to-650m/,secondary; revenue not given
+deal_altamira,"Parsons buys Altamira, price",375,USD M,2026-01,reported,https://corporatefinance.kpmg.com/kpmg-us/content/dam/kpmg/corporatefinance/pdfs/2026/aerospace-defense-government-tech-solutions-1.pdf,secondary; 1.9x sales of 200; 12.8x EBITDA of 29.3
+deal_seemann,"Karman buys Seemann and MSC, price",220,USD M,2026-02-03,reported,https://www.naval-technology.com/news/karman-seemann-msc-deal/,secondary; revenue not given
