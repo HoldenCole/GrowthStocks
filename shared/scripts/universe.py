@@ -62,6 +62,9 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'GENO':('General Oceans', None, 'a/OSL-GENO', 'NOK', 'SPY'),
  'AMPX':('Amprius Technologies', 1899287, 's/AMPX', 'USD', 'ITA'),
  'BLLN':('BillionToOne', 2070849, 's/BLLN', 'USD', 'XBI'),
+ 'LYNX':('Lyntris', 2132582, 's/LYNX', 'USD', 'ITA'),
+ 'BIOA':('BioAge Labs', 1709941, 's/BIOA', 'USD', 'XBI'),
+ 'WVE': ('Wave Life Sciences', 1631574, 's/WVE', 'USD', 'XBI'),
 }
 # currency: (sign before the number, plain name). Rates: Australian dollar from the RBA (rba_fx.csv), the rest from the ECB (ecb_fx.xml); see market.usd
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
