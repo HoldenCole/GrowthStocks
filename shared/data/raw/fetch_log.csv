@@ -1542,3 +1542,19 @@ ust_curve.csv,https://home.treasury.gov/resource-center/data-chart-center/intere
 boc_fx.json,https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5,2026-12-26T09:17:17Z,ok,1183
 rba_fx.csv,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,2026-12-26T09:17:17Z,ok,149058
 ecb_fx.xml,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,2026-12-26T09:17:17Z,ok,1546
+px_FLEXQ.json,https://stockanalysis.com/api/symbol/a/STO-FLEXQ/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,104830
+stats_FLEXQ.html,https://stockanalysis.com/quote/sto/FLEXQ/statistics/,2026-12-26T10:34:14Z,ok,120985
+consensus_FLEXQ.html,https://stockanalysis.com/quote/sto/FLEXQ/forecast/,2026-12-26T10:34:26Z,FAILED https://stockanalysis.com/quote/sto/FLEXQ/forecast/: HTTP Error 404: Not Found,0
+overview_FLEXQ.html,https://stockanalysis.com/quote/sto/FLEXQ/,2026-12-26T10:34:14Z,ok,140802
+px_IWM.json,https://stockanalysis.com/api/symbol/e/IWM/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,127249
+px_SPY.json,https://stockanalysis.com/api/symbol/e/SPY/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,127228
+px_ITA.json,https://stockanalysis.com/api/symbol/e/ITA/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,122825
+px_XBI.json,https://stockanalysis.com/api/symbol/e/XBI/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,121157
+px_XME.json,https://stockanalysis.com/api/symbol/e/XME/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,120772
+px_SOXX.json,https://stockanalysis.com/api/symbol/e/SOXX/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,125710
+px_IHI.json,https://stockanalysis.com/api/symbol/e/IHI/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,119319
+px_NLR.json,https://stockanalysis.com/api/symbol/e/NLR/history?range=5Y&period=Daily,2026-12-26T10:34:14Z,ok,119369
+ust_curve.csv,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&_format=csv,2026-12-26T10:34:14Z,ok,20036
+boc_fx.json,https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5,2026-12-26T10:34:14Z,ok,1183
+rba_fx.csv,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,2026-12-26T10:34:15Z,ok,149058
+ecb_fx.xml,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,2026-12-26T10:34:14Z,ok,1546
