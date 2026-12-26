@@ -9,7 +9,8 @@
  "joint_ventures": {
   "SLX": {"row": "x_rev", "share": 0.51, "usd": true, "why": "Silex owns 51% of the company that would run the Paducah plant. That plant's sales are not in Silex's own revenue, so the growth test adds 51% of them, in the case where the plant is built."}
  },
- "not_frontier": {"140860": "A good maker of microscopes for chip plants, not a frontier company. Its whole market is about $0.5B, so it cannot grow tenfold",
+ "not_frontier": {"FLEXQ": "A cart maker with a real robot and one very good customer, not a frontier company yet",
+  "140860": "A good maker of microscopes for chip plants, not a frontier company. Its whole market is about $0.5B, so it cannot grow tenfold",
   "LYEL": "A better version of a cancer cell treatment that already exists, not a frontier company. Cells made inside the body are the newer way",
   "237690": "A real maker of gene-drug ingredients, not a frontier company. No plan, order or site points to something much bigger than my good case",
   "7777": "A real, profitable gel that stops bleeding, not a frontier company. I found no source for something much bigger than my good case", "PARRO": "A real maker of small army drones, not a frontier company. I found no source for something much bigger than my good case", "NB": "One mine with a dated loan decision, not a frontier company. A full mine grows about 3% a year", "BSL": "A good camera maker at the top of its cycle, not a frontier company. It shows no robot sales, and my bull case grows about 10% a year", "SEYE": "Useful car software, but I found no sourced case for something much bigger than my good case. That good case is already in the value", "PRCT": "A good robot for one common operation, not a frontier company. No trial goes beyond the prostate, and I found no source for something much bigger than my bull case", "KROS": "Cash, a royalty on a blood drug that follows an approach already on sale, and a muscle drug with about one chance in twenty. Not a frontier company, and even my bull case grows 14% a year. The page stays as a cheap special case, because the price is inside my start-buying range", "BIOA": "One inflammation pill and a pile of cash, not a frontier company yet. Its first idea, drugs that slow aging, has no trial behind it and no sourced size. The page stays, because the buying range is still useful if the price falls"},
@@ -44,7 +45,7 @@
   "Quantum": ["QNT","INFQ"],
   "Nuclear and new energy": ["STDN","SLX","FRVO","HYLN", "AMPX"],
   "Critical materials": ["MP","IPX", "5541","NB"],
-  "Self-driving and robots": ["475040","SEYE","BSL", "GENO","098460","PRCT","OUST", "MYO"],
+  "Self-driving and robots": ["475040","SEYE","BSL", "GENO","098460","PRCT","OUST", "MYO", "FLEXQ"],
   "Chips for tiny devices": ["AMBQ", "140860"],
   "Supercomputers": ["DUG"]
  },

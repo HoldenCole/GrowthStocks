@@ -1,0 +1,2239 @@
+{
+ "rows": [
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 21.63,
+   "start": [
+    18.83,
+    27.23
+   ],
+   "key": "now",
+   "label": "Model as it stands",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 29.15,
+   "start": [
+    25.89,
+    34.52
+   ],
+   "key": "idea4",
+   "label": "The big idea counted at 4%",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.43,
+    16.87,
+    84.02
+   ],
+   "weighted": 21.55,
+   "start": [
+    18.74,
+    27.15
+   ],
+   "key": "stop",
+   "label": "Bear, harsher: only the parts of 12 December are delivered, and no service after 2027",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.91,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    81,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    8.54,
+    16.87,
+    84.02
+   ],
+   "weighted": 24.96,
+   "start": [
+    22.02,
+    30.85
+   ],
+   "key": "stay",
+   "label": "Bear, milder: the customer stays, with half a site half a year and its fleet kept",
+   "signal": "Watch",
+   "sales31": [
+    202,
+    371,
+    1113
+   ],
+   "om31": [
+    0.091,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    1.04,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    14.9,
+    42.6,
+    184.8
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    7.41,
+    84.02
+   ],
+   "weighted": 18.41,
+   "start": [
+    15.98,
+    23.28
+   ],
+   "key": "own",
+   "label": "Base: the next phase is the last. The customer uses its own robot from 2028, half of the service goes and costs are cut",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    195,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    -0.059,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.98,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    21.5,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    5.56,
+    16.87,
+    84.02
+   ],
+   "weighted": 23.53,
+   "start": [
+    20.73,
+    29.13
+   ],
+   "key": "bearrec",
+   "label": "The bear lifted to the record: worth 0.31 of today's price in 2031",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    22.7,
+    109.17
+   ],
+   "weighted": 28.14,
+   "start": [
+    24.8,
+    34.81
+   ],
+   "key": "more",
+   "label": "The large customer takes 25% more from 2027, base and bull",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    415,
+    1302
+   ],
+   "om31": [
+    -0.065,
+    0.061,
+    0.15
+   ],
+   "mult": [
+    0.9,
+    2.04,
+    2.86
+   ],
+   "p5": [
+    5.0,
+    52.7,
+    229.6
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    11.25,
+    58.87
+   ],
+   "weighted": 15.19,
+   "start": [
+    12.92,
+    19.73
+   ],
+   "key": "less",
+   "label": "The large customer takes 25% less from 2027, base and bull",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    326,
+    923
+   ],
+   "om31": [
+    -0.065,
+    -0.0,
+    0.087
+   ],
+   "mult": [
+    0.9,
+    1.87,
+    2.61
+   ],
+   "p5": [
+    5.0,
+    32.6,
+    140.1
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    15.52,
+    79.66
+   ],
+   "weighted": 20.39,
+   "start": [
+    17.62,
+    25.92
+   ],
+   "key": "slip",
+   "label": "The next phase slips a year: two thirds of 2027 deliveries move to 2028, and so on, base and bull",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    367,
+    1066
+   ],
+   "om31": [
+    -0.065,
+    0.032,
+    0.117
+   ],
+   "mult": [
+    0.9,
+    1.95,
+    2.83
+   ],
+   "p5": [
+    5.0,
+    40.7,
+    178.5
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    71.1
+   ],
+   "weighted": 19.31,
+   "start": [
+    16.74,
+    24.44
+   ],
+   "key": "nosecond",
+   "label": "Bull without the second large buyer",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1036
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.11
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.59
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    161.9
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    11.03,
+    84.02
+   ],
+   "weighted": 19.64,
+   "start": [
+    17.03,
+    24.88
+   ],
+   "key": "oth0",
+   "label": "Other customers stay at 2027 levels in base",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    327,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    -0.008,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.71,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    31.8,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    24.77,
+    84.02
+   ],
+   "weighted": 24.31,
+   "start": [
+    21.29,
+    30.35
+   ],
+   "key": "othhi",
+   "label": "Other customers grow twice as fast in base",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    409,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.062,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    2.28,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    55.4,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.37,
+    13.09,
+    72.51
+   ],
+   "weighted": 18.16,
+   "start": [
+    15.57,
+    23.34
+   ],
+   "key": "gmlo",
+   "label": "Materials 3 points more of sales, every case",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.092,
+    0.01,
+    0.099
+   ],
+   "mult": [
+    0.87,
+    1.81,
+    2.54
+   ],
+   "p5": [
+    4.8,
+    36.8,
+    166.3
+   ],
+   "need": [
+    43,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    2.63,
+    20.75,
+    95.81
+   ],
+   "weighted": 25.57,
+   "start": [
+    22.54,
+    31.62
+   ],
+   "key": "gmhi",
+   "label": "Materials 3 points less",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.039,
+    0.058,
+    0.149
+   ],
+   "mult": [
+    0.94,
+    2.12,
+    2.98
+   ],
+   "p5": [
+    6.2,
+    48.7,
+    204.4
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.42,
+    12.64,
+    66.01
+   ],
+   "weighted": 16.86,
+   "start": [
+    14.45,
+    21.68
+   ],
+   "key": "svclo",
+   "label": "Service at the low reading: July's orders were one-time parts, and service is half of mine",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    337,
+    995
+   ],
+   "om31": [
+    -0.065,
+    0.009,
+    0.104
+   ],
+   "mult": [
+    0.91,
+    1.86,
+    2.61
+   ],
+   "p5": [
+    5.0,
+    35.1,
+    154.1
+   ],
+   "need": [
+    25,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.85,
+    21.07,
+    98.08
+   ],
+   "weighted": 25.7,
+   "start": [
+    22.58,
+    31.95
+   ],
+   "key": "svchi",
+   "label": "Service at the high reading: over SEK 36M in 2027 from the first two halves alone, and 1.55 times mine after that",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    401,
+    1194
+   ],
+   "om31": [
+    -0.065,
+    0.054,
+    0.136
+   ],
+   "mult": [
+    0.9,
+    2.05,
+    2.87
+   ],
+   "p5": [
+    5.1,
+    49.7,
+    208.0
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    13.75,
+    77.35
+   ],
+   "weighted": 19.37,
+   "start": [
+    16.66,
+    24.78
+   ],
+   "key": "fix",
+   "label": "Fixed costs 10% higher from 2028, base and bull",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.007,
+    0.107
+   ],
+   "mult": [
+    0.9,
+    1.87,
+    2.67
+   ],
+   "p5": [
+    5.0,
+    38.4,
+    176.4
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.42,
+    15.33,
+    78.19
+   ],
+   "weighted": 19.97,
+   "start": [
+    17.21,
+    25.48
+   ],
+   "key": "epd",
+   "label": "Bills to the large customer paid three weeks later, and early payment costs 3%",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.027,
+    0.113
+   ],
+   "mult": [
+    0.9,
+    1.94,
+    2.7
+   ],
+   "p5": [
+    5.0,
+    40.6,
+    177.1
+   ],
+   "need": [
+    22,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.48,
+    16.27,
+    82.3
+   ],
+   "weighted": 21.06,
+   "start": [
+    18.26,
+    26.66
+   ],
+   "key": "prepay",
+   "label": "No advances from the large customer",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.0,
+    182.9
+   ],
+   "need": [
+    17,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.32,
+    11.47,
+    63.91
+   ],
+   "weighted": 16.04,
+   "start": [
+    13.69,
+    20.73
+   ],
+   "key": "fxd",
+   "label": "The dollar falls 10%, to 9.46 kronor",
+   "signal": "Avoid",
+   "sales31": [
+    104,
+    338,
+    1010
+   ],
+   "om31": [
+    -0.093,
+    0.002,
+    0.092
+   ],
+   "mult": [
+    0.89,
+    1.81,
+    2.52
+   ],
+   "p5": [
+    4.6,
+    33.0,
+    149.1
+   ],
+   "need": [
+    41,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.32,
+    11.63,
+    64.54
+   ],
+   "weighted": 16.2,
+   "start": [
+    13.84,
+    20.93
+   ],
+   "key": "fxav",
+   "label": "The dollar goes back to its average of the last four reported quarters, 9.49 kronor",
+   "signal": "Avoid",
+   "sales31": [
+    104,
+    339,
+    1013
+   ],
+   "om31": [
+    -0.092,
+    0.003,
+    0.093
+   ],
+   "mult": [
+    0.89,
+    1.81,
+    2.53
+   ],
+   "p5": [
+    4.6,
+    33.3,
+    150.2
+   ],
+   "need": [
+    40,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.39,
+    14.2,
+    75.57
+   ],
+   "weighted": 19.1,
+   "start": [
+    16.45,
+    24.4
+   ],
+   "key": "tar",
+   "label": "Another 10% duty on parts from Europe, not passed on: 2 points of sales",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.08,
+    0.018,
+    0.106
+   ],
+   "mult": [
+    0.88,
+    1.86,
+    2.59
+   ],
+   "p5": [
+    4.9,
+    38.7,
+    171.2
+   ],
+   "need": [
+    30,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.79,
+    18.5,
+    91.23
+   ],
+   "weighted": 23.57,
+   "start": [
+    20.33,
+    30.06
+   ],
+   "key": "norat",
+   "label": "The formula without the industry ratio",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    1.04,
+    2.27,
+    3.19
+   ],
+   "p5": [
+    5.7,
+    48.4,
+    210.3
+   ],
+   "need": [
+    11,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.62,
+    16.99,
+    84.55
+   ],
+   "weighted": 21.77,
+   "start": [
+    18.94,
+    27.44
+   ],
+   "key": "peer6",
+   "label": "The ratio without Geekplus",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.91,
+    1.98,
+    2.78
+   ],
+   "p5": [
+    5.1,
+    43.0,
+    186.7
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.76,
+    17.29,
+    72.25
+   ],
+   "weighted": 19.73,
+   "start": [
+    17.37,
+    24.45
+   ],
+   "key": "peers",
+   "label": "Base and bull sell at the middle of the seven peers today, 2.04 times sales, the bear at half",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    1.02,
+    2.04,
+    2.04
+   ],
+   "p5": [
+    5.6,
+    44.1,
+    143.2
+   ],
+   "need": [
+    11,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    9.61,
+    71.61
+   ],
+   "weighted": 16.93,
+   "start": [
+    15.19,
+    20.39
+   ],
+   "key": "profit",
+   "label": "Base and bull sell at 16 times operating profit, the middle of the five peers with a real profit",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    0.57,
+    2.0
+   ],
+   "p5": [
+    5.0,
+    16.9,
+    141.0
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.47,
+    15.52,
+    83.18
+   ],
+   "weighted": 20.96,
+   "start": [
+    18.31,
+    26.25
+   ],
+   "key": "second",
+   "label": "The second reader's multiples: 0.8 / 1.7 / 2.7 times sales",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.8,
+    1.7,
+    2.7
+   ],
+   "p5": [
+    4.6,
+    37.8,
+    181.9
+   ],
+   "need": [
+    14,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.44,
+    14.74,
+    64.02
+   ],
+   "weighted": 17.23,
+   "start": [
+    15.43,
+    20.82
+   ],
+   "key": "geek",
+   "label": "Base and bull sell at the Geekplus multiple, 1.55 times sales, the bear at half",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.78,
+    1.55,
+    1.55
+   ],
+   "p5": [
+    4.4,
+    35.1,
+    114.2
+   ],
+   "need": [
+    14,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    2.31,
+    16.87,
+    84.02
+   ],
+   "weighted": 21.97,
+   "start": [
+    19.09,
+    27.73
+   ],
+   "key": "bear8",
+   "label": "The bear takes 0.8 of the formula, not half",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    1.44,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    7.5,
+    42.6,
+    184.8
+   ],
+   "need": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 14.21,
+   "start": [
+    12.33,
+    17.98
+   ],
+   "key": "half8",
+   "label": "The bull at half its odds: 57 / 34 / 9",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 20.87,
+   "start": [
+    18.17,
+    26.26
+   ],
+   "key": "oddc",
+   "label": "Odds of the count without my shift: 53 / 29 / 18",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 24.69,
+   "start": [
+    21.52,
+    31.03
+   ],
+   "key": "odd1",
+   "label": "Odds of all 57 companies: 49 / 28 / 23",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 19.32,
+   "start": [
+    16.81,
+    24.33
+   ],
+   "key": "flipb",
+   "label": "The bear at 54%, not 48%, the others in proportion: 54 / 30 / 16",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    14.44,
+    73.96
+   ],
+   "weighted": 18.99,
+   "start": [
+    16.4,
+    24.17
+   ],
+   "key": "flipc",
+   "label": "The large customer takes 10% less from 2027, base and bull",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    353,
+    1037
+   ],
+   "om31": [
+    -0.065,
+    0.021,
+    0.111
+   ],
+   "mult": [
+    0.9,
+    1.92,
+    2.7
+   ],
+   "p5": [
+    5.0,
+    38.6,
+    166.9
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.37,
+    13.96,
+    73.93
+   ],
+   "weighted": 18.71,
+   "start": [
+    16.14,
+    23.85
+   ],
+   "key": "flipfx",
+   "label": "The dollar falls 5%, to 9.98 kronor",
+   "signal": "Avoid",
+   "sales31": [
+    108,
+    354,
+    1061
+   ],
+   "om31": [
+    -0.078,
+    0.019,
+    0.109
+   ],
+   "mult": [
+    0.89,
+    1.89,
+    2.64
+   ],
+   "p5": [
+    4.8,
+    37.7,
+    166.8
+   ],
+   "need": [
+    28,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 20.96,
+   "start": [
+    18.24,
+    26.39
+   ],
+   "key": "oddr",
+   "label": "Odds of the rough sum: 48 / 35 / 17",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.75,
+    19.02,
+    99.71
+   ],
+   "weighted": 25.26,
+   "start": [
+    22.19,
+    31.39
+   ],
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.9,
+    186.5
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.5,
+    15.21,
+    72.78
+   ],
+   "weighted": 18.99,
+   "start": [
+    16.43,
+    24.12
+   ],
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.4,
+    183.4
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    15.88,
+    81.66
+   ],
+   "weighted": 20.87,
+   "start": [
+    18.48,
+    25.63
+   ],
+   "key": "sh",
+   "label": "More new shares: 1.6 times in base and 1.4 in bull",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    39.1,
+    176.5
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.96,
+    18.11,
+    86.68
+   ],
+   "weighted": 22.7,
+   "start": [
+    19.3,
+    29.5
+   ],
+   "key": "nosell",
+   "label": "No extra shares beyond what cash needs",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    6.3,
+    47.0,
+    194.2
+   ],
+   "need": [
+    30,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.83,
+    16.89,
+    83.26
+   ],
+   "weighted": 21.61,
+   "start": [
+    18.81,
+    27.21
+   ],
+   "key": "sale30",
+   "label": "SEK 30M of new shares in 2027 at 20% under each case's market price",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.8,
+    42.7,
+    182.1
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    2.05,
+    16.9,
+    82.77
+   ],
+   "weighted": 21.63,
+   "start": [
+    18.83,
+    27.23
+   ],
+   "key": "sale50",
+   "label": "SEK 50M of new shares in 2027 at 20% under",
+   "signal": "Watch",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    6.6,
+    42.7,
+    180.4
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    3.05,
+    25.91,
+    106.76
+   ],
+   "weighted": 29.49,
+   "start": [
+    23.89,
+    37.09
+   ],
+   "key": "exit",
+   "label": "The FY31 price alone",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.4,
+    45.8,
+    188.6
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    0.37,
+    9.62,
+    63.42
+   ],
+   "weighted": 14.87,
+   "start": [
+    11.15,
+    14.87
+   ],
+   "key": "dcf",
+   "label": "Cash flows alone",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    40.1,
+    179.7
+   ],
+   "need": [
+    27,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 26.34,
+   "start": [
+    22.95,
+    33.11
+   ],
+   "key": "good",
+   "label": "After a good report on 10 February 2027: odds 39 / 38 / 23",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 16.58,
+   "start": [
+    14.41,
+    20.92
+   ],
+   "key": "weak",
+   "label": "After a weak report: odds 58 / 30 / 13",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    3.24,
+    16.87,
+    84.02
+   ],
+   "weighted": 28.01,
+   "start": [
+    24.48,
+    35.07
+   ],
+   "key": "yes",
+   "label": "After the full order is signed: odds 34 / 42 / 23, and the bear takes the whole phase before it stops",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    7.1,
+    42.6,
+    184.8
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.42,
+    15.52,
+    79.66
+   ],
+   "weighted": 7.19,
+   "start": [
+    6.14,
+    9.27
+   ],
+   "key": "no",
+   "label": "No full order by 30 June 2027: odds 81 / 14 / 5, the bear takes only the parts, base and bull slip a year",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    367,
+    1066
+   ],
+   "om31": [
+    -0.065,
+    0.032,
+    0.117
+   ],
+   "mult": [
+    0.9,
+    1.95,
+    2.83
+   ],
+   "p5": [
+    5.0,
+    40.7,
+    178.5
+   ],
+   "need": [
+    65,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 27.45,
+   "start": [
+    23.92,
+    34.51
+   ],
+   "key": "yes0",
+   "label": "After the full order, odds only",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.6,
+    16.87,
+    84.02
+   ],
+   "weighted": 7.73,
+   "start": [
+    6.68,
+    9.84
+   ],
+   "key": "no0",
+   "label": "After no order, odds only",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.62,
+    17.13,
+    85.31
+   ],
+   "weighted": 26.74,
+   "start": [
+    23.3,
+    33.62
+   ],
+   "key": "goodx",
+   "label": "The same good report, in money of 10 February 2027",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.62,
+    17.13,
+    85.31
+   ],
+   "weighted": 16.83,
+   "start": [
+    14.63,
+    21.24
+   ],
+   "key": "weakx",
+   "label": "The same weak report, in money of 10 February 2027",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    5.0,
+    42.6,
+    184.8
+   ],
+   "need": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    3.44,
+    17.89,
+    89.09
+   ],
+   "weighted": 29.7,
+   "start": [
+    25.96,
+    37.19
+   ],
+   "key": "yesx",
+   "label": "The same signed order, in money of 30 June 2027",
+   "signal": "Start buying",
+   "sales31": [
+    112,
+    371,
+    1113
+   ],
+   "om31": [
+    -0.065,
+    0.034,
+    0.124
+   ],
+   "mult": [
+    0.9,
+    1.96,
+    2.75
+   ],
+   "p5": [
+    7.1,
+    42.6,
+    184.8
+   ],
+   "need": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cases": [
+    1.51,
+    16.46,
+    84.47
+   ],
+   "weighted": 7.62,
+   "start": [
+    6.51,
+    9.83
+   ],
+   "key": "nox",
+   "label": "The same missing order, in money of 30 June 2027",
+   "signal": "Avoid",
+   "sales31": [
+    112,
+    367,
+    1066
+   ],
+   "om31": [
+    -0.065,
+    0.032,
+    0.117
+   ],
+   "mult": [
+    0.9,
+    1.95,
+    2.83
+   ],
+   "p5": [
+    5.0,
+    40.7,
+    178.5
+   ],
+   "need": [
+    65,
+    0,
+    0
+   ]
+  },
+  {
+   "key": "snow",
+   "label": "Stricter test: the large customer, other robots and other carts drawn apart",
+   "cases": [
+    4.05,
+    16.01,
+    65.36
+   ],
+   "weighted": 19.15,
+   "start": [
+    16.52,
+    24.43
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "s_good",
+   "label": "Stricter test after a good report on 10 February 2027",
+   "cases": [
+    4.05,
+    16.01,
+    65.36
+   ],
+   "weighted": 22.68,
+   "start": [
+    19.58,
+    28.87
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "s_weak",
+   "label": "Stricter test after a weak one",
+   "cases": [
+    4.05,
+    16.01,
+    65.36
+   ],
+   "weighted": 15.37,
+   "start": [
+    13.22,
+    19.66
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "s_yes",
+   "label": "Stricter test after the full order",
+   "cases": [
+    4.05,
+    16.01,
+    65.36
+   ],
+   "weighted": 24.09,
+   "start": [
+    20.88,
+    30.51
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "s_no",
+   "label": "Stricter test with no full order by 30 June 2027",
+   "cases": [
+    4.05,
+    16.01,
+    65.36
+   ],
+   "weighted": 8.16,
+   "start": [
+    6.88,
+    10.68
+   ],
+   "signal": "Avoid"
+  }
+ ]
+}

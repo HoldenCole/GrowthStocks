@@ -16,8 +16,8 @@ FlexQube makes bolt-together carts for factories, and a robot, the Navigator, th
 6. **The customer is probably Amazon** (inference). FlexQube named Amazon in [2021](https://mb.cision.com/Main/14828/3372456/1435680.pdf) and [2022](https://mb.cision.com/Main/14828/3594957/1599835.pdf), and says the unnamed customer has bought since 2021. Amazon's own robot, Proteus, already moves carts of close to 400 kg at 25 US sites. A new one, made to work anywhere in a building, reaches Europe in the first half of 2027. [Secondary](https://gcn.com/amazon-unveils-next-gen-proteus-warehouse/20810/)
 7. **Cash is thinner than profit suggests.** Cash was 47.1M, and the 30M overdraft was fully used. Operating cash flow was 9.1M on an operating profit of 52.6M, because 86M of customer advances were used up in the quarter. [Q3 2026](https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf)
 8. **Part of what it sells is bought in.** The tugger trains come from LR Intralogistik, part of KION's STILL. FlexQube has exclusive North American rights. The navigation comes from BlueBotics. [Q2 2025](https://storage.mfn.se/dbc55f59-265c-4a00-bebf-35ff57de9611/q2-2025-report-eng.pdf), [prospectus](https://mb.cision.com/Public/14828/3831924/9f06600207d389b1.pdf)
-9. **Three other suppliers with large Amazon orders did badly.** Gaussin went into receivership. Gilimex lost 83% of its sales in three years. Balyo's large orders never came. Section L.
-10. **Shares have more than doubled in five years,** from 7.4M to 17.2M (inference). The head of the robot unit sold 196,491 shares in March to May 2026 at about SEK 20 to 26. [Register](https://marknadssok.fi.se/publiceringsklient/)
+9. **Three other suppliers with large Amazon orders did badly, two did well.** Gaussin went into receivership. Gilimex lost 83% of its sales in three years. Balyo's large orders never came. Plug Power and Kornit grew. Section L.
+10. **Shares have more than doubled in five years,** 2.1 times, from 8.2M after the sale of December 2021 to 17.2M (inference). The head of the robot unit sold 196,491 shares in March to May 2026 at about SEK 20 to 26. [Register](https://marknadssok.fi.se/publiceringsklient/)
 
 ## What is missing
 
@@ -112,19 +112,22 @@ Links for each quarter are in [quarterly.csv](processed/quarterly.csv). Every li
 
 | Date | Order | What |
 |---|---|---|
-| Aug 2025 to Jan 2026 | about USD 4.9M in seven orders | Pilots. The first was about [USD 0.36M](https://storage.mfn.se/d86ce827-f496-4ac1-8838-6281a6185a8b/flexqube-receives-pilot-order-for-major-potential-project-in-the-u-s.pdf) |
+| Aug 2025 to Jan 2026 | about USD 4.9M in seven orders | Pilots. The company counted the USD 455,000 order of 2 January in the fourth quarter of 2025. The first was about [USD 0.36M](https://storage.mfn.se/d86ce827-f496-4ac1-8838-6281a6185a8b/flexqube-receives-pilot-order-for-major-potential-project-in-the-u-s.pdf) |
 | 26 Feb 2026 | [SEK 9M](https://storage.mfn.se/cdb0a547-69b4-4dd3-9517-88666fdfa87e/flexqube-receives-order-worth-sek-9-million-and-is-in-final-negotiations-for-a-potential-volume-order-worth-approximately-sek-150-million.pdf) | Parts with long lead times |
 | 19 Mar 2026 | [USD 13M, SEK 123M](https://storage.mfn.se/638073e9-4d8f-47af-a424-0c017daa36fa/flexqube-secures-orders-worth-approximately-usd-13-million.pdf) | First volume order: robots and tugger trains for Q3 |
 | 3 and 14 Apr 2026 | [USD 3.9M](https://storage.mfn.se/bbcd3d65-c99f-439e-9262-5861f4bad7a8/flexqube-receives-additional-orders-worth-approximately-usd-3-9-million.pdf) and [2.5M](https://storage.mfn.se/420f4bec-e594-43f0-8da9-4e4a43bb02de/flexqube-receives-additional-orders-worth-approximately-usd-2-5-million.pdf) | Same project, now about USD 19.5M |
 | May and June 2026 | USD 2.3M | Second and third projects. The second "could be scaled" to several hundred robots. [May](https://storage.mfn.se/6133d700-bd54-4e20-bc13-4407f15a0426/flexqube-receives-order-of-approximately-usd-1-million-for-new-amr-project-with-significant-future-potential.pdf), [June](https://storage.mfn.se/a7d5e3c2-b158-4fb7-898a-974de35f30e1/flexqube-receives-follow-up-order-of-approximately-usd-0-9-million.pdf) |
-| 23 and 24 July 2026 | [USD 2.2M](https://storage.mfn.se/53fd461c-aefc-4be7-9a4c-f16cb88c0591/flexqube-receives-another-order-worth-approximately-usd-1-1-million-in-the-united-states.pdf) | Spare parts and service for two sites |
+| 23 and 24 July 2026 | [USD 2.2M](https://storage.mfn.se/53fd461c-aefc-4be7-9a4c-f16cb88c0591/flexqube-receives-another-order-worth-approximately-usd-1-1-million-in-the-united-states.pdf) | The releases say "additional components". The Q3 report calls them spare parts and service for two sites |
 | 23 Sep 2026 | [USD 1.1M](https://storage.mfn.se/db179508-2930-4392-8361-088e4613b866/flexqube-advances-high-potential-amr-project-with-follow-on-order-worth-approximately-1-1-musd.pdf) | Third project. In May the company spoke of USD 5.5M for the autumn |
 | 12 Dec 2026 | [USD 4M, SEK 41M](https://storage.mfn.se/e6b999ac-b353-49b0-be45-072ce512d9da/flexqube-receives-orders-worth-4-musd-ahead-of-next-project-phase-with-a-potential-value-of-approximately-30-musd.pdf) | Long-lead parts for the next phase of the main project |
 
 - **Is it a repeat buyer? Yes, so far.** The next phase covers more at the two sites done in 2026, plus a first phase at a third site. The customer "operates several facilities" that suit it. [Release](https://storage.mfn.se/e6b999ac-b353-49b0-be45-072ce512d9da/flexqube-receives-orders-worth-4-musd-ahead-of-next-project-phase-with-a-potential-value-of-approximately-30-musd.pdf)
 - **What a site is worth, about USD 20M in full (inference).** The first phase brought about USD 19.5M at two sites and was about half of the plan there. The second halves (about 20M) plus a first half at a new site (about 10M) make the 30M.
+- **The company sizes the customer itself.** "If the solutions verified to date are implemented further, we estimate that the aggregate sales potential at the customer over the coming years could amount to several hundred million Swedish kronor. With a broader rollout across additional application areas and facilities, the potential is higher." [Q2 2026](https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf), page 8
 - **The potential so far has held.** In [October 2025](https://storage.mfn.se/ae91c0f2-8c30-4ee6-bead-af904745c2cc/us-customer-extends-pilot-order-with-additional-1-6-musd.pdf) the company spoke of over USD 43M for this project in 2026 and 2027. The first phase (19.5M) and the full next phase (30M) would beat that. The first phase alone does not.
 - **It won against two much larger handling companies.** [Q1 2026](https://storage.mfn.se/a92892a4-19a8-466a-8793-7a79b4dd2a30/q1-2026-report-eng.pdf)
+
+**Two orders from others that were missing here:** carts for a car maker in England, EUR 475,000 (1 April 2026), and a robot pilot of SEK 1.1M to 2M for a large European fashion retailer in Poland (3 December 2025), called successful in the Q3 2026 report, page 6. Both are now in [orders.csv](processed/orders.csv).
 
 **Backlog and the next four quarters.**
 
@@ -139,7 +142,7 @@ Links for each quarter are in [quarterly.csv](processed/quarterly.csv). Every li
 
 So the year to September 2027 would bring about **215M to 250M without the full order**, and up to about 450M to 500M if it is signed early and delivered at once. The last twelve months were 352M. **A fourth quarter like the third is not in the order book.**
 
-**Sales without the large customer (inference).** Orders from others were 34M, 23M, 18M, 53M and 40M in the last five quarters. The spring was the best in six quarters, by the company's own words. [Q2 2026](https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf) About 125M of sales over twelve months, within 110M to 135M. Largest groups: makers of cooling equipment, car makers and their suppliers.
+**Sales without the large customer (inference).** Orders from others were 34M, 18M, 22M, 53M and 40M in the last five quarters. The spring was the best in six quarters, by the company's own words. [Q2 2026](https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf) About 125M of sales over twelve months, within 110M to 135M. Largest groups: makers of cooling equipment, car makers and their suppliers.
 
 ## C. Record against its own goals
 
@@ -152,7 +155,7 @@ So the year to September 2027 would bring about **215M to 250M without the full 
 | February 2026: SEK 150M order in final talks | Came in three parts, March and April. **Met** |
 | May 2026: expanded pilot of USD 5.5M in the autumn | USD 1.1M so far. **Behind** |
 | Cash under pressure until early Q4 2026, then better | Report due 10 February 2027 |
-| 2027 service, support and software from 2026 projects "could exceed" any single quarter of 2025 | Would be SEK 17M to 36M. Open. [Q2 2026](https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf) |
+| 2027 service, support and software from 2026 projects "could exceed" any single quarter of 2025 | Read plainly, over 36M, the best quarter of 2025. Open. [Q2 2026](https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf) |
 
 It has kept its word on the main project. On the rest it has often been too hopeful.
 
@@ -169,7 +172,8 @@ It has kept its word on the main project. On the rest it has often been too hope
 | | | Customer advances | 29.9 |
 | | | Other short and accrued | 38.0 |
 
-- **The swing.** Advances went from 14.9M at the end of 2025 to 115.9M in June and 29.9M in September. The customer paid ahead, and that money is now spent. If the 119M of bills is paid, cash rises. If a new phase starts, advances should rise again.
+- **The swing.** Advances went from 14.9M at the end of 2025 to 115.9M in June and 29.9M in September. These are bills for work not yet done, and not all were paid: in June bills rose "primarily from customer advances invoiced but not recognized as revenue" (Q2 2026 report, page 12). How much was unpaid: MISSING. By September most of it had become sales. If the 119M of bills is paid, cash rises. If a new phase starts, advances should rise again.
+- **The bank cut the overdraft limit** from 40M at the end of 2024 to 30M at the end of 2025. (Annual report 2025, note 20.)
 - **How long cash lasts.** In my bad case, falling working capital carries the first year, and cash reaches a floor of 20M in the third year. That is **about two and a half years**, if the bank renews the overdraft. Without it it would be far shorter: cash less the overdraft is 17M.
 - **Today's price** values the company at 546M, or 535M after cash and debt. That is 1.5 times twelve-month sales, and about 4 times sales without the large customer (inference).
 
@@ -301,7 +305,7 @@ Links in [events.csv](processed/events.csv).
 
 ## L. Odds, counted
 
-**1. Suppliers with one large customer (6 cases, found by search, so not a fair sample).** [Table](processed/one_customer_cases.csv)
+**1. Suppliers with one large customer (8 cases, found by search, so not a fair sample).** [Table](processed/one_customer_cases.csv)
 
 | Supplier | Customer | What followed |
 |---|---|---|
@@ -311,8 +315,10 @@ Links in [events.csv](processed/events.csv).
 | Applied Optoelectronics, US | Amazon | [Orders stopped](https://finance.yahoo.com/news/applied-optoelectronics-disappoints-investors-again-152630314.html) in 2017. Sales halved in two years |
 | FlexQube | Tesla, Oda and others, 2022 | Sales down 44% the next year |
 | Symbotic, US | Walmart | Sales from USD 92M in 2020 to 2.8B in 2026 |
+| Plug Power, US | Amazon, [April 2017](https://www.sec.gov/Archives/edgar/data/0001093691/000110465917021540/a17-10323_18k.htm), warrants tied to up to USD 600M of purchases | [Sales](https://data.sec.gov/api/xbrl/companyfacts/CIK0001093691.json) from USD 103M in 2017 to 701M in 2022 |
+| Kornit, Israel | Amazon, [January 2017](https://www.sec.gov/Archives/edgar/data/0001625791/000121390018003203/f20f2017_kornitdigital.htm), 13% of 2017 sales | [Sales](https://data.sec.gov/api/xbrl/companyfacts/CIK0001625791.json) from USD 114M in 2017 to 322M in 2021, then 272M in 2022 and 208M in 2025 |
 
-**Sales fell sharply in four of the six,** and Balyo's big orders never came. Only Symbotic grew fast. Gilimex's story is its own claim in court. The sales are from data pages.
+**Sales fell sharply in four of the eight,** and Balyo's big orders never came. Symbotic, Plug and Kornit grew. Kornit leaned much less on its buyer (13%). Gilimex's story is its own claim in court. The sales are from data pages.
 
 **2. A count by rule.** US-listed makers of goods, without medical ones, whose yearly sales went from USD 5M to 50M to between two and six times that. 99 cases, 2010 to 2025, from [SEC data](https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2022.json). [Every case](processed/sales_jump_count.csv)
 
