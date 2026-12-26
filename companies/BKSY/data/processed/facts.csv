@@ -1,0 +1,69 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+BK001,Share price,17.8,USD,2026-12-24,reported,https://stockanalysis.com/stocks/bksy/statistics/,close
+BK002,Shares outstanding,41398708,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/R1.htm,
+BK003,Restricted stock units outstanding,2837,thousand shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK004,Options and employee purchase plan shares,1674,thousand shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,2025 year-end average option strike 11.38
+BK005,March 2023 warrants,1433,thousand shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,"strike 17.61, expire 2028-09-08"
+BK006,Penny warrants,221,thousand shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,strike 0.88
+BK007,EpochGeo inducement share plan,565,thousand shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000170/blacksky-sx82026ieip.htm,
+BK008,"Diluted shares at 17.80, notes not converted",45.1,million shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,treasury method; all RSUs counted
+BK009,Diluted market value,802,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK010,"Enterprise value, diluted",797,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,debt at face 226.0 less cash incl. restricted 231.1
+BK011,Convertible notes principal,185,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK012,Convertible notes coupon,8.25,percent,to 2033-08-01,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK013,Convertible notes conversion price,36.78,USD per share,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,5.03M shares; 6.54M at the maximum rate
+BK014,Holder right to sell notes back at par,2030-08-06,date,,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK015,Launch vendor debt,40.95,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,9.12% to 12.6%; secured on substantially all assets
+BK016,Debt due in 2027,16.65,USD million,2027,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK017,Debt due in 2028,13.8,USD million,2028,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK018,"Cash, short-term investments and restricted cash",231.1,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK019,Restricted cash,18.327,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK020,Revenue last twelve months,132.148,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK021,"Cash gross margin last twelve months, before depreciation",73.4,percent,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK022,Gross margin last twelve months after all depreciation and amortization,48.6,percent,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,some D&A is not satellite cost
+BK023,Cash gross margin Q3 2026,78.8,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/R4.htm,
+BK024,Gross margin Q3 2026 after all depreciation and amortization,61.3,percent,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/R4.htm,
+BK025,Operating cash flow last twelve months,-11.6,USD million,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001753539.json,
+BK026,Capital spending last twelve months,59.2,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK027,Free cash flow last twelve months,-70.8,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK028,"Launch costs paid by vendor loans, outside capital spending",24.25,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,12.75 in 9M 2025
+BK029,Backlog,355.0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK030,Backlog due in rest of 2026,45.0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK031,Backlog due in 2027,64.3,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK032,Backlog due in 2028 and later,245.7,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK033,Backlog due in 2026 as seen one year before,56.9,USD million,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353925000107/,
+BK034,US government share of revenue,43,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK035,US government share of revenue,50,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,
+BK036,"Second and third customers, share of revenue",28,percent,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,14% each
+BK037,"Four largest customers, share of revenue",89,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000032/bksy-20251231.htm,
+BK038,2026 revenue guide low,140,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK039,2026 revenue guide high,150,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK040,2026 adjusted EBITDA guide low,18,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK041,2026 adjusted EBITDA guide high,24,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK042,2026 capital spending guide low,50,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK043,2026 capital spending guide high,60,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000154/exhibit991-blackskyq32026e.htm,
+BK044,SBI growth for 2026 that is in hand,50,percent,2026,guidance,https://s21.q4cdn.com/515173672/files/doc_earnings/2026/q3/transcript/Transcript-Q326.pdf,"CEO, 5 Nov 2026"
+BK045,SBI revenue implied for Q4 2026,23.9,USD million,Q4 2026,inference,https://s21.q4cdn.com/515173672/files/doc_earnings/2026/q3/transcript/Transcript-Q326.pdf,65.116 x 1.5 less 73.766
+BK046,Long-term revenue growth target,30,"percent, or more",3 to 5 years,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK047,Long-term adjusted EBITDA margin target,40,"percent, or more",3 to 5 years,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK048,Revenue that 12 Gen-3 satellites should support,500,"USD million, up to",full fleet,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,CFO: not targeting to get there
+BK049,"Target revenue per Gen-3 satellite, mature fleet, low",20,USD million a year,mature fleet,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK050,"Target revenue per Gen-3 satellite, mature fleet, high",25,USD million a year,mature fleet,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK051,"Cost per Gen-3 satellite, company ceiling",30,"USD million, under",2026-12-02,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK052,"Cost per Gen-3 with launch, from the balance sheet",16.5,"USD million, about",9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,satellites gross rose 33.1M while two flew
+BK053,"Cost per Gen-3 the CEO accepted in 2023, low",10,USD million,2023,guidance,https://stockanalysis.com/stocks/bksy/transcripts/54289-q4-2022/,analyst range 10-12; CEO agreed
+BK054,Gen-3 satellites launched,6,satellites,2026-12-14,reported,https://orbitalradar.com/launch/electron-blacksky-gen-3-6,sixth Gen-3 flight; dates in research.md section L
+BK055,Cash still to spend on the 12-satellite fleet after 2026,50,"USD million, about",2027,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,
+BK056,Gen-3 design life,5,years,,guidance,https://stockanalysis.com/stocks/bksy/transcripts/792688-investor-day-2026/,company expects about 7
+BK057,"EOCL ceiling, BlackSky",1021,USD million over 10 years,2022,reported,https://www.cnbc.com/2022/05/25/nro-announces-satellite-imagery-contracts-to-maxar-planet-blacksky.html,read through a search summary
+BK058,"EOCL base award, Maxar (now Vantor)",1500,USD million over 5 years,2022,reported,https://www.sec.gov/Archives/edgar/data/1121142/000155837023001756/maxr-20221231x10k.htm,"firm base; ceiling 3,240"
+BK059,Revenue consensus 2026,145.2,USD million,2026,consensus,"Financial Modeling Prep data service, analyst estimates, read 2026-12-26",8 analysts
+BK060,Revenue consensus 2027,200.0,USD million,2027,consensus,"Financial Modeling Prep data service, analyst estimates, read 2026-12-26","7 analysts, 184-218"
+BK061,Revenue consensus 2028,271.8,USD million,2028,consensus,"Financial Modeling Prep data service, analyst estimates, read 2026-12-26",5 analysts
+BK062,Revenue consensus 2030,436.0,USD million,2030,consensus,"Financial Modeling Prep data service, analyst estimates, read 2026-12-26",2 analysts
+BK063,2027 revenue if bookings convert as in 2026,164,USD million,2027,inference,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,64.3 x 145/56.9
+BK064,Shares sold in the market in 9M 2026,165.0,USD million gross,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/,4.2M shares at 39.41
+BK065,Short interest,17.95,percent of float,2026-12,secondary,https://stockanalysis.com/stocks/bksy/statistics/,
+BK066,US tax losses carried forward,349.1,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1753539/000175353926000032/bksy-20251231.htm,
+BK067,"Reseller price, Gen-3 new picture, low",1100,USD per scene,2026-12-03,secondary,https://eos.com/wp-content/docs/high-resolution-imagery/,EOSDA list; scene about 25 sq km
+BK068,"Reseller price, Gen-3 new picture, high",1800,USD per scene,2026-12-03,secondary,https://eos.com/wp-content/docs/high-resolution-imagery/,EOSDA list
