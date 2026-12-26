@@ -1,0 +1,165 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_ref,Share price close,9.4,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+px_prev,Share price close,9.05,USD,2026-12-23,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+px_hi,Highest close in 12 months,19.29,USD,2026-05-07,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+px_lo,Lowest close in 12 months,7.56,USD,2026-11-13,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+px_hi_id,52-week and 5-year high in the day,19.6,USD,2026-05-08,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+px_lo_id,52-week low in the day,5.46,USD,2026-11-13,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+mv_nov,Move on Q3 results day,-0.371,fraction,2026-11-13,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+mv_jul,Move after FDA letter,-0.1091,fraction,2026-07-29,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+mv_may25,Move on missed trial goal,-0.2839,fraction,2025-05-27,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary
+mv_may26,Move before Q1 2026 results,-0.146,fraction,2026-05-11,reported,https://stockanalysis.com/api/symbol/s/npce/history?range=5Y&period=Daily,secondary; cause not found
+sh_out,Shares outstanding,34451570,shares,2026-11-10,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sh_opt,Options outstanding,2553940,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sh_opt_px,Average option price,8.43,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sh_rsu,Unvested stock units,1154071,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sh_espp,Shares due under staff purchase plan,50509,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sh_full,Shares with every right counted,38210090,shares,2026-11-10,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,sum of the four lines above; option cash not deducted
+sh_pool,Unused award pool,3316436,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+sbc_left,Stock pay still to be charged,20.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,over 2.7 years
+sh_wtd_g,"Weighted shares growth, Q3 2026 v Q3 2025",0.0366,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,34.347M v 33.135M
+sh_wtd_g2,"Weighted shares growth a year, Q3 2024 to Q3 2026",0.08,fraction,2024-2026,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,includes February 2025 share sale
+off_sh,Shares sold in offering,7475000,shares,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+off_px,Offering price,10,USD,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+kck_sh,Shares bought back from KCK,5270845,shares,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+kck_px,Buyback price,9.4,USD,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+mc_basic,"Market value, shares outstanding",323.8,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,34.45M x 9.40
+mc_full,"Market value, every right counted",359.2,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,38.21M x 9.40; gross of 21.5M option cash
+ev_basic,Business value: market value plus debt less cash,333.7,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,323.8 + 59.2 - 49.2; leases left out
+ev_full,"Business value, every right counted",369.1,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,"same, on 359.2"
+evs_basic,Business value over continuing 12-month sales,3.66,times,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,333.7 / 91.2
+evs_full,"Same, every right counted",4.05,times,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,369.1 / 91.2
+evs_site,EV/sales shown by StockAnalysis,3.22,times,2026-12-24,reported,https://stockanalysis.com/stocks/npce/statistics/,secondary; its sales still include the ended DIXI line
+hold_h1,Shares held: Accelmed,4432948,shares,2026-04-09,reported,https://www.sec.gov/Archives/edgar/data/1528287/000114036126015894/ny20064129x1_def14a.htm,
+hold_h2,Shares held: First Light Asset Management,4043931,shares,2026-08-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000199937126019957/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_h3,Shares held: Soleus,2948828,shares,2026-04-09,reported,https://www.sec.gov/Archives/edgar/data/1528287/000114036126015894/ny20064129x1_def14a.htm,
+hold_h4,Shares held: Polar Capital,2878523,shares,2026-04-09,reported,https://www.sec.gov/Archives/edgar/data/1528287/000114036126015894/ny20064129x1_def14a.htm,
+hold_h5,Shares held: Morgan Stanley,2489391,shares,2026-04-09,reported,https://www.sec.gov/Archives/edgar/data/1528287/000114036126015894/ny20064129x1_def14a.htm,
+hold_h6,Shares held: OrbiMed,1505125,shares,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000094787126000802/xslSCHEDULE_13G_X02/primary_doc.xml,
+hold_h7,Shares held: Directors and officers together,6715246,shares,2026-04-09,reported,https://www.sec.gov/Archives/edgar/data/1528287/000114036126015894/ny20064129x1_def14a.htm,
+ins_buy,Shares bought in the market by four insiders,47643,shares,2026-11,reported,https://site.financialmodelingprep.com/,secondary feed of Form 4 filings; about 0.40M USD
+ins_sell,Shares sold by chief medical officer,25000,shares,2025-12-15,reported,https://site.financialmodelingprep.com/,"secondary; at 15.97 USD, filed 2026-03-04"
+g_rev_lo,"2026 total sales guide, low",91,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_rev_hi,"2026 total sales guide, high",92,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_rns_lo,"2026 implant sales guide, low",90,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_rns_hi,"2026 implant sales guide, high",91,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_opex_lo,"2026 operating costs guide before stock pay, low",85,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_opex_hi,"2026 operating costs guide before stock pay, high",86,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_ebitda_lo,"2026 adjusted EBITDA guide, low",-9.5,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_ebitda_hi,"2026 adjusted EBITDA guide, high",-8.5,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,given 2026-11-12
+g_old_lo,"Prior 2026 total sales guide, low",99.5,USD m,2026,guidance,https://stockanalysis.com/stocks/npce/transcripts/666878-q2-2026/,August 2026; secondary
+g_old_hi,"Prior 2026 total sales guide, high",101.5,USD m,2026,guidance,https://stockanalysis.com/stocks/npce/transcripts/666878-q2-2026/,August 2026; secondary
+g_gm_lo,"2026 gross margin guide before stock pay, low",0.83,fraction,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,
+g_gm_hi,"Same, high",0.835,fraction,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,
+g27,"2027 implant sales growth, early view",0.15,fraction,2027,guidance,https://stockanalysis.com/stocks/npce/transcripts/729904-q3-2026/,"about 15%, without the generalized use; first half 10-15%, second half 15-20%; secondary"
+g_lrp,Long-range sales growth goal,0.2,fraction,2025-2027,guidance,https://stockanalysis.com/stocks/npce/transcripts/307242-investor-day-2025/,January 2025; over 20%; secondary
+g_q4,Implant sales growth implied for Q4 2026 at guide middle,0.045,fraction,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,90.5 - 67.114 = 23.4 v 22.374
+g_90,Q4 2026 implant sales needed to pass the 90M loan test,22.886,USD m,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,90 - 67.114; +2.3% on Q4 2025
+rec2023_lo,"First sales guide for 2023, low",50,USD m,2023,guidance,https://stockanalysis.com/stocks/npce/transcripts/44617-q4-2022/,secondary call text
+rec2023_hi,"First sales guide for 2023, high",52,USD m,2023,guidance,https://stockanalysis.com/stocks/npce/transcripts/44617-q4-2022/,secondary call text
+rec2023_act,Sales reached in 2023,65.4,USD m,2023,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828724000005/npce-20231231.htm,
+rec2024_lo,"First sales guide for 2024, low",73,USD m,2024,guidance,https://stockanalysis.com/stocks/npce/transcripts/124314-q4-2023/,secondary call text
+rec2024_hi,"First sales guide for 2024, high",77,USD m,2024,guidance,https://stockanalysis.com/stocks/npce/transcripts/124314-q4-2023/,secondary call text
+rec2024_act,Sales reached in 2024,79.9,USD m,2024,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828725000007/npce-20241231.htm,
+rec2025_lo,"First sales guide for 2025, low",92,USD m,2025,guidance,https://stockanalysis.com/stocks/npce/transcripts/248930-q4-2024/,secondary call text
+rec2025_hi,"First sales guide for 2025, high",96,USD m,2025,guidance,https://stockanalysis.com/stocks/npce/transcripts/248930-q4-2024/,secondary call text
+rec2025_act,Sales reached in 2025,100.0,USD m,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+cons_rev2026,Broker sales estimate 2026,91.3,USD m,2026,consensus,https://stockanalysis.com/stocks/npce/forecast/,8 brokers; secondary
+cons_rev2027,Broker sales estimate 2027,103.4,USD m,2027,consensus,https://site.financialmodelingprep.com/,8 brokers; secondary
+cons_rev2028,Broker sales estimate 2028,123.6,USD m,2028,consensus,https://site.financialmodelingprep.com/,8 brokers; secondary
+cons_rev2029,Broker sales estimate 2029,154.6,USD m,2029,consensus,https://site.financialmodelingprep.com/,6 brokers; secondary
+cons_rev2030,Broker sales estimate 2030,198.4,USD m,2030,consensus,https://site.financialmodelingprep.com/,6 brokers; secondary
+cons_rev27b,"Broker sales estimate 2027, second source",107.5,USD m,2027,consensus,https://stockanalysis.com/stocks/npce/forecast/,secondary
+cons_eps26,Broker EPS 2026,-0.7,USD,2026,consensus,https://site.financialmodelingprep.com/,secondary
+cons_eps27,Broker EPS 2027,-0.63,USD,2027,consensus,https://site.financialmodelingprep.com/,secondary
+cons_eps30,Broker EPS 2030,-0.05,USD,2030,consensus,https://site.financialmodelingprep.com/,secondary
+cons_pt,Average price target,12.33,USD,2026-12,consensus,https://stockanalysis.com/stocks/npce/forecast/,"10 brokers, 8 to 22; secondary"
+cash,Cash and short-term investments,49.231,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,
+debt,"Term loan, carrying value",59.158,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,
+debt_face,"Term loan, face",60,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000119312525134946/d830824d8k.htm,
+debt_spread,Term loan margin over SOFR,0.055,fraction,2025-06-04,reported,https://www.sec.gov/Archives/edgar/data/1528287/000119312525134946/d830824d8k.htm,SOFR floor 2%
+debt_eff,Effective rate,0.108,fraction,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+debt_due,Term loan due,2030,year,2030-06-04,reported,https://www.sec.gov/Archives/edgar/data/1528287/000119312525134946/d830824d8k.htm,all principal at the end
+revolver,"Revolving loan, not yet set up",15,USD m,2026-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,must be set up by 31 Dec 2026
+cov_min,Least cash the loan allows,25,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+cov_thr,Cash level below which a sales test starts,60,USD m,to 2027-06-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+cov_thr2,Same after June 2027,40,USD m,after 2027-06-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,35 if 2026 implant sales reach 90
+cov_rev,"Least 12-month implant sales, at Sep 2026",73.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+cov_rev30,"Same, at March 2030",87.3,USD m,2030-03-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+cov_act,12-month implant sales,89.488,USD m,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,22.374+21.689+22.524+22.901
+ocf_9m,"Cash used by operations, nine months",-12.566,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+ocf_ltm,"Cash used by operations, 12 months",-12.06,USD m,LTM Sep 2026,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,+0.506 in Q4 2025
+fcf_ltm,"Free cash flow, 12 months",-12.415,USD m,LTM Sep 2026,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,after 0.355 of equipment
+nol_fed,Federal tax losses,166.6,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,129.2 never expire
+nol_st,State tax losses,181.5,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+pt_us,US adults with drug-resistant focal epilepsy,575000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,company estimate
+pt_us_all,US people with drug-resistant epilepsy,1200000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,company estimate
+pt_l4_yr,Drug-resistant patients reaching top centers a year,50000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,company estimate
+pt_l4_focal,Of which adults with focal epilepsy,24000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,company estimate
+pt_l4_gen,Of which generalized,20000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,about half idiopathic
+pt_l4_teen,Of which focal under 18,6000,people,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,company estimate
+pt_ige,"US idiopathic generalized, drug-resistant",250000,people,2026-01,guidance,https://stockanalysis.com/stocks/npce/transcripts/536837-44th-annual-j-p-morgan-healthcare-conference/,company claim; secondary
+pt_cum25,"People ever implanted, end 2025",8000,people,2025-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"over 8,000"
+pt_cum24,"People ever implanted, end 2024",6000,people,2024-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828725000007/npce-20241231.htm,"over 6,000; 6,500 said in January 2025"
+pt_cum21,"People ever implanted, end 2021",4000,people,2021-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828722000006/npce-20211231.htm,"nearly 4,000"
+pt_pen,Share of US adult pool ever implanted,0.014,fraction,2025-12-31,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"8,000 / 575,000; some have since died or had it removed"
+impl25,New implants in 2025,1520,implants,2025,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000008/exhibit991_q42025earningsr.htm,"81.7M less 5% replacements, over 51,000 USD; range 1,500 to 2,000"
+pen_yr,Share of adult focal patients reaching top centers a year,0.063,fraction,2025,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"1,520 / 24,000"
+impl_site,New implants a year per top center,7.6,implants,2025,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"1,520 / 200 centers"
+asp,Average price of the implant,50000,USD,2026-09,guidance,https://stockanalysis.com/stocks/npce/transcripts/744375-12th-annual-cantor-fitzgerald-global-healthcare-conference/,"said to be 50,000-plus; secondary"
+asp_g,"Planned yearly price rise, high end",0.02,fraction,2026-09,guidance,https://stockanalysis.com/stocks/npce/transcripts/743260-wells-fargo-21st-annual-healthcare-conference/,1.5% to 2%; secondary
+repl,"Replacements, share of sales",0.05,fraction,Q1 2026,guidance,https://stockanalysis.com/stocks/npce/transcripts/579874-q1-2026/,"under 5% of sales, a little under 10% of units; secondary"
+batt,Battery life,11,years,2025,guidance,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,nearly eleven years
+site2020,Centers doing new implants in 2020,132,centers,2020,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828722000006/npce-20211231.htm,count not given since 2022
+site2021,Centers doing new implants in 2021,150,centers,2021,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828722000006/npce-20211231.htm,count not given since 2022
+site2022,Centers doing new implants in 2022,156,centers,2022,reported,https://stockanalysis.com/stocks/npce/transcripts/44617-q4-2022/,count not given since 2022
+staff,Employees,209,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+na_n,NAUTILUS patients implanted,87,people,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,"44 active, 43 sham; 23 centers"
+na_act,"Median days to second big seizure, active",76,days,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,main goal
+na_sh,"Median days to second big seizure, sham",67,days,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,main goal
+na_hr,Hazard ratio,0.894,ratio,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,95% range 0.532 to 1.504
+na_p,Main goal p value,0.6745,p,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,missed
+na_sae,Serious device events by 12 weeks,0.069,fraction,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,6 of 87; limit 25%
+na_ph,Extra cut v sham in later analysis,0.27,fraction,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,"range 7% to 43%, p=0.011; chosen after the result"
+na_18,Median cut in big seizures at 18 months,0.768,fraction,2025-12,reported,https://www.neuropace.com/wp-content/uploads/2025/12/AES_2025_Poster_Nautilus_18M0.pdf,"against own start, no control"
+na_24,Patients completing 24 months,79,people,2026-12-07,reported,https://www.neurologylive.com/view/thalamic-stimulation-shows-durable-seizure-benefits-24-months-ige,
+foc1,"Median focal seizure cut at 1 year, pivotal trial",0.44,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,long-term figures have no control group
+foc9,Same at 9 years,0.75,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,long-term figures have no control group
+pas6m,"Same at 6 months, post-approval study",0.625,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,long-term figures have no control group
+pas3,"Same at 3 years, post-approval study",0.82,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,long-term figures have no control group
+na_rate2023,"FDA not-approvable letters, original and panel-track filings, FY2023",0.203,fraction,FY2023,reported,https://www.fda.gov/media/194465/download,14 of 69
+na_rate2024,"FDA not-approvable letters, original and panel-track filings, FY2024",0.127,fraction,FY2024,reported,https://www.fda.gov/media/194465/download,8 of 63
+na_rate2025,"FDA not-approvable letters, original and panel-track filings, FY2025",0.082,fraction,FY2025,reported,https://www.fda.gov/media/194465/download,6 of 73
+odds_27,Odds of generalized approval by end 2027,0.38,probability,2027,inference,https://www.fda.gov/media/194465/download,35% to 40%; see section K
+odds_ever,Odds of generalized approval ever,0.52,probability,2032,inference,https://www.raps.org/resource/pma-denials-why-so-few.html,50% to 55%
+ige_sales6,Yearly sales if generalized use reached today's focal share,35,USD m,after approval,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"10,000 x 6.3% x 55,000 USD"
+ige_sales15,Same at 15% share,82.5,USD m,after approval,inference,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,"10,000 x 15% x 55,000 USD"
+drg26,"Medicare inpatient payment, new implant (DRG 023)",58675,USD,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,about
+drg24,"Medicare inpatient payment, brain stimulator of Medtronic (DRG 024)",40655,USD,FY2026,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+vns26,"Medicare outpatient payment, new vagus implant",45000,USD,2026,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,about; APC 1580
+rep25,"Medicare outpatient payment, battery replacement",21444,USD,2025,reported,https://investors.neuropace.com/news/news-details/2025/NeuroPace-Announces-Favorable-Medicare-Reimbursement-Increases-for-RNS-System-Physician-and-Hospital-Outpatient-Services/default.aspx,company release
+rep26,Same,31526,USD,2026,reported,https://investors.neuropace.com/news/news-details/2025/NeuroPace-Announces-Favorable-Medicare-Reimbursement-Increases-for-RNS-System-Physician-and-Hospital-Outpatient-Services/default.aspx,company release
+rep27,Same,35071.57,USD,2027,reported,https://www.entnet.org/news/aao-hns-summary-of-cy-2027-opps-asc-final-rule/,"secondary, APC 5465"
+mix_priv,Private insurance share of patients,0.5,fraction,2026,guidance,https://stockanalysis.com/stocks/npce/transcripts/743260-wells-fargo-21st-annual-healthcare-conference/,about; secondary
+liv_g,LivaNova epilepsy sales growth,0.11,fraction,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm,
+liv_us,LivaNova US epilepsy sales growth,0.1,fraction,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001639691/000163969126000111/a3q2026earningspressrelease.htm,
+cvns36,Vagus nerve: median cut in generalized big seizures at 36 months,0.84,fraction,2025-12-06,reported,https://aesnet.org/abstractslisting/core-vns-study-full-cohort-at-36-months-demonstrates-significant-reduction-in-severe-disabling-seizures,no control group
+dbs7,Medtronic brain stimulator: median cut at 7 years,0.75,fraction,2016,reported,https://aesnet.org/abstractslisting/long-term-outcomes-of-the-sante-trial--7-year-follow-up,50 people
+slate,Laser: free of disabling seizures at 12 months,0.559,fraction,2024-12-07,reported,https://aesnet.org/abstractslisting/stereotactic-laser-ablation-for-mesial-temporal-lobe-epilepsy-slate-study-a-prospective-single--arm-multicenter-study,114 treated
+aze,Azetukalner 25 mg: median focal seizure cut,0.532,fraction,2026-11-17,reported,https://www.neurologylive.com/view/full-x-tole2-data-detail-azetukalner-dose-dependent-profile-focal-epilepsy,placebo 10.4%
+aze15,Azetukalner 15 mg: median focal seizure cut,0.345,fraction,2026-11-17,reported,https://www.neurologylive.com/view/full-x-tole2-data-detail-azetukalner-dose-dependent-profile-focal-epilepsy,placebo 10.4%
+eeg,Brain recordings held,27000000,recordings,2026,guidance,https://stockanalysis.com/stocks/npce/transcripts/579874-q1-2026/,over 27M; secondary
+svc25,"Service sales, mostly data work",2.764,USD m,2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000027/exhibit991_q22026earningsr.htm,
+svc26,Service sales guide,1.0,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,
+svc_left,Service work still to deliver,1.4,USD m,to 2028-06,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000039/npce-20260930.htm,
+svc_share,Service share of nine-month sales,0.012,fraction,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,0.819 / 67.933
+rapp,"Rapport data deal, most it can pay",3.7,USD m,2023-2025,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828725000007/npce-20241231.htm,
+d_ax,Boston Scientific buys Axonics: business value,3300,USD m,2024-11-15,reported,https://www.sec.gov/Archives/edgar/data/885725/000088572524000078/bsx-20241115.htm,about 9x 2023 sales of 366M
+d_nal,Boston Scientific buys Nalu: upfront,600,USD m,2026-01-27,reported,"https://news.bostonscientific.com/2025-10-17-Boston-Scientific-Announces-Agreement-to-Acquire-Nalu-Medical,-Inc",about 10x 2025 sales of over 60M
+d_nev,Globus buys Nevro: equity value,250,USD m,2025-04-03,reported,https://www.sec.gov/Archives/edgar/data/1237831/000119312525071923/d931031d8k.htm,"about 0.6x 2024 sales; page gives 5.85 USD a share, the total is a search extract"
+d_nevs,Nevro sales,408.518,USD m,2024,reported,https://data.sec.gov/api/xbrl/companyconcept/CIK0001444380/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,
+d_ucb,UCB buys Neurona: upfront,650,USD m,2026-06-02,reported,https://www.ucb.com/sites/default/files/press_files/871af391fff43828.pdf,"plus up to 500M; epilepsy cell therapy, no sales"
+pat,US patents issued,98,patents,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828726000011/npce-20251231.htm,
+pat_exp,Last patent end given,2039,year,2021-12-31,reported,https://www.sec.gov/Archives/edgar/data/1528287/000152828722000006/npce-20211231.htm,latest expiry list found; one group ends by Nov 2034
+val_mid,My rough value today,7.47,USD,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,processed/value_check.csv; not the model
+val_appr,My rough value if the generalized use is approved,10.38,USD,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001528287/000152828726000037/exhibit991_q32026earningsr.htm,"20% bear, 40% middle, 40% good"
