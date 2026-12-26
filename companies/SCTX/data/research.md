@@ -276,7 +276,7 @@ Percentages use 18.94m shares. Avoro bought 2,333,333 in the IPO and 57,905 more
 | Lilly buys Beam's rights to the same heart targets, October 2023 | $200m plus $50m of stock, about $300m more possible | See `companies/BEAM/data/research.md` |
 | Epicrispr lists through a shell company, December 2026 | $275m before new money. [Release][epi] | Six people treated, muscle disease |
 
-**What a Verve-size sale means here (inference).** $940m on 21.9m shares with option money is about $44.50 a share, or 3.5 times today's price. On 27m shares after one more stock sale it is about $35. That needs good human data first.
+**What a Verve-size sale means here (inference).** Corrected on 26 December 2026. The $936m bought $497m of Verve's own cash, so the drug and tools fetched $439m. Add Scribe's cash of $174m, or $153m after bills: that is about $27 to $32 a share, on 21.9m or 18.9m shares. An earlier figure of $44.50 gave Scribe holders Verve's cash. It needs good human data first.
 
 **Lilly cuts both ways.** It owns 7.3% of Scribe and knows the tools. But it already owns VERVE-102, so it has less need to buy a second one.
 

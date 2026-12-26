@@ -235,7 +235,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, 24 December 2026 | State |
 |---|---|---|---|
-| Scribe Therapeutics (SCTX, Nasdaq) | Switches off a cholesterol gene without cutting DNA | $12.86 | Research done, model being built |
+| Scribe Therapeutics (SCTX, Nasdaq) | Switches off a cholesterol gene without cutting DNA | $12.86 | **Done: Watch, too close to call.** [Memo](../../companies/SCTX/memo.md). Start buying at $7.65 to $10.38. Good first human data in 2027 (50% odds) would lift that to $10.62 to $15.84. Fails the stricter test |
 | NeuroPace (NPCE, Nasdaq) | A brain implant that senses and stops seizures | $9.40 | Waiting after [research](../../companies/NPCE/data/research.md): worth about $7.50 by my rough estimate. The trial in a second epilepsy type missed its main goal, and debt is above cash. Look again after March results |
 | Joby Aviation (JOBY, NYSE) | Electric air taxi | $3.60 | Research done, model being built |
 | COMPASS Pathways (CMPS, Nasdaq) | Psilocybin for severe depression | $11.51 | Not started: a drug company more than a frontier one. FDA decision by 4 July 2027 |
