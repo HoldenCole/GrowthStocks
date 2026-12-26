@@ -1,0 +1,37 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,0.539,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/hypr/history?range=5Y&period=Daily,
+2,Highest close of 2026,1.87,USD,2026-05-01,reported,https://stockanalysis.com/api/symbol/s/hypr/history?range=5Y&period=Daily,
+3,Lowest close of 2026,0.45,USD,2026-12-11,reported,https://stockanalysis.com/api/symbol/s/hypr/history?range=5Y&period=Daily,reason not found
+4,Shares with share units,112.022659,millions,2026-11-04,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526453604/,see share_count.csv
+5,"Sales, last 12 months",19.06,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,sum of four quarters
+6,Sales 2025,13.563,USD m,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,
+7,Sales Q3 2026,5.96,USD m,Q3 2026,reported,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,up 73%
+8,Gross margin Q3 2026,56.7,%,Q3 2026,reported,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+9,Machines sold Q3 2026,14,machines,Q3 2026,reported,https://stockanalysis.com/stocks/hypr/transcripts/726754-q3-2026/,8 a year before
+10,Device sales per machine Q3 2026,374,USD thousand,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1833769/000119312526453604/R36.htm,"5,243 / 14"
+11,Service sales Q3 2026,0.717,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526453604/R36.htm,up 31%
+12,"Contracted, not yet booked",8.963,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,
+13,Cash,37.872,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,0.78 more is restricted
+14,Loan drawn,15,USD m,2026-03-18,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526113996/d86022d8k.htm,"prime + 4.25%, at least 10.75%; ends 18 March 2031"
+15,Loan left to draw,25,USD m,to 2027-12-31,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526113996/d86022d8k.htm,conditions not disclosed
+16,"Cash used in operations, nine months",22.359,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,
+17,"Costs besides product, last quarter at a yearly pace",42.6,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,"(3,913 + 4,051 + 2,675) x 4 / 1000"
+18,Sales needed to break even at 60% gross margin,71,USD m a year,today's costs,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001833769.json,42.6 / 0.60; 65 without stock pay
+19,"Sales forecast 2026, low",20,USD m,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+20,"Sales forecast 2026, high",22,USD m,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+21,"Gross margin forecast 2026, low",52.5,%,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+22,"Gross margin forecast 2026, high",55,%,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+23,"Cash use forecast 2026, low",26,USD m,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+24,"Cash use forecast 2026, high",28,USD m,2026,guidance,https://stockanalysis.com/news/pr/292722-hyperfine-inc-reports-third-quarter-2026-financial-results/,
+25,Consensus sales 2026,20.4,USD m,2026,consensus,"FMP, data/raw/fmp_estimates.json",3 analysts
+26,Consensus sales 2027,26.8,USD m,2027,consensus,"FMP, data/raw/fmp_estimates.json",3 analysts
+27,Consensus sales 2028,37.95,USD m,2028,consensus,"FMP, data/raw/fmp_estimates.json",2 analysts
+28,Consensus sales 2029,29.4,USD m,2029,consensus,"FMP, data/raw/fmp_estimates.json",1 analyst; not usable
+29,Consensus price target,1.98,USD,2026-12,consensus,FMP,"four targets, 1.40 to 2.50"
+30,"Medicare office payment, brain MRI without contrast",195.4,USD,2026,reported,"https://payerprice.com/medicare-fee-schedule-lookup?codes=70551,70553","secondary; 67.80 reading, 127.59 technical, my reading of the columns"
+31,"Medicare office payment, brain MRI without and with contrast",316.98,USD,2026,reported,"https://payerprice.com/medicare-fee-schedule-lookup?codes=70551,70553",secondary
+32,List price of a machine,590000,USD,2026-12,reported,https://stockanalysis.com/stocks/hypr/transcripts/807323-piper-sandler-38th-annual-healthcare-conference/,"550,000 a year earlier"
+33,Founder votes,78.9,%,2026-04,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526147623/d938990ddef14a.htm,
+34,Staff,102,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526114044/hypr-20251231.htm,
+35,Federal tax losses,222.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1833769/000119312526114044/hypr-20251231.htm,use may be limited
+36,"Median dollars traded a day, 60 days",370265,USD,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/hypr/history?range=5Y&period=Daily,

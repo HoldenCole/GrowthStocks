@@ -1,0 +1,9 @@
+what,number,unit,as_of,source,note
+US hospitals,6100,hospitals,2024 survey,https://www.aha.org/statistics/fast-facts-us-hospitals,
+US certified stroke centers,1825,hospitals,early 2022,https://www.cdc.gov/pcd/issues/2025/24_0429.htm,426 of them advanced
+Company targets: critical care units and emergency departments,9600,sites,2025,https://www.sec.gov/Archives/edgar/data/1833769/000119312526114044/hypr-20251231.htm,"4,000 and 5,600; company count"
+Company targets: neurology offices,2400,sites,2025,https://www.sec.gov/Archives/edgar/data/1833769/000119312526114044/hypr-20251231.htm,company count
+Machines installed,190,"machines, more than",December 2025,https://stockanalysis.com/stocks/hypr/transcripts/422422-piper-sandler-37th-annual-healthcare-conference/,includes places outside the US
+"Machines to sell 2027 to 2031, middle case",450,machines,inference,rough_sum.csv,five years of sales 197 x 80% devices / 350 thousand each
+"Same, good case",675,machines,inference,rough_sum.csv,five years of sales 296
+"Machines a year in 2036, big idea",1100,machines,inference,rough_sum.py,385 of device sales and 115 of service
