@@ -68,6 +68,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'GERN': ('Geron', 886744, 's/GERN', 'USD', 'XBI'),
  '3993': ('PKSHA Technology', None, 'a/TYO-3993', 'JPY', 'SPY'),
  'DUG':  ('DUG Technology', None, 'a/ASX-DUG', 'AUD', 'SPY'),
+ 'PARRO':('Parrot', None, 'a/EPA-PARRO', 'EUR', 'ITA'),
+ '7777': ('3-D Matrix', None, 'a/TYO-7777', 'JPY', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
  'IMCR': ('Immunocore', 1671927, 's/IMCR', 'USD', 'XBI'),
  'PRTA': ('Prothena', 1559053, 's/PRTA', 'USD', 'XBI'),

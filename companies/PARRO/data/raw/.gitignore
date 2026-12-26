@@ -1,0 +1,10 @@
+# Long PDFs, page copies and third-party texts stay on this machine only. Links and hashes are in pdf_manifest.csv.
+*.pdf
+*.html
+*.txt
+pdf/
+pages/
+text/
+peers/
+regulators/
+!peer_list_before_ratios.txt

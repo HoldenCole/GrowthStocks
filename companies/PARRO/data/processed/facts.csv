@@ -1,0 +1,78 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,9.36,EUR,2026-12-24,reported,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,secondary source
+px_52w_high,"52-week high, intraday",13.28,EUR,2026-04,reported,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,secondary source
+px_52w_low,"52-week low, intraday",5.32,EUR,2026-02,reported,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,secondary source
+px_high_close,Highest close in five years,13.2,EUR,2025-07-18,reported,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,secondary source
+px_low_close,Lowest close in five years,1.82,EUR,2024-05-21,reported,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,secondary source
+vol_20d,"Average daily volume, 20 days",43909,shares,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,"sum of daily rows; one venue feed, over half of trading is elsewhere"
+vol_250d_median_eur,"Median daily value traded, 250 days",331332,EUR,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,close times volume
+shares_out,Shares issued,31157845,shares,2026-11-30,reported,https://www.parrot.com/en/corporate/number-shares-and-voting-rights,unchanged since 31 July 2026
+shares_free_unvested,Free shares not yet delivered,422500,shares,2026-07-31,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf,"diluted 31,580,345 less 31,157,845 issued; vest 15 Sept 2027, half depends on 2026 sales"
+shares_diluted,Fully diluted shares,31580345,shares,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,"no options, warrants or convertibles"
+treasury,Shares held in the liquidity contract,27949,shares,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf,not deducted from diluted
+mcap_diluted,"Market value, diluted",295.6,EUR M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,9.36 times diluted shares
+cash_jun26,Cash,18.801,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,"reviewed, not audited"
+cash_dec25,Cash,22.98,EUR M,2025-12-31,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=98,audited
+debt_shareholder,Shareholder loan drawn,5.033,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,matures end February 2028; Euribor 12 months plus 0.40 points
+debt_other,Other financial debt,0.455,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,
+debt_leases,Lease debt,6.428,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,"4.252 long, 2.176 short"
+net_cash_ex_leases,Net cash before leases,13.3,EUR M,2026-06-30,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,18.801 less 5.033 less 0.455
+net_cash_leases,Net cash after leases,6.9,EUR M,2026-06-30,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=14,
+facility_undrawn,Undrawn shareholder credit line,15,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=8,"limit 20, drawn 5"
+liquidity_pf,Pro forma liquidity after June events,35.9,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/Parrot_Euronext-Tech-Leaders_Presentation_EN.pdf#page=21,18.8 cash + 3.4 research credit financing - 1.3 Pix4D shares + 15 undrawn
+ev,Enterprise value before leases,282.3,EUR M,2026-12-24,inference,https://stockanalysis.com/api/symbol/a/epa-parro/history?range=5Y&period=Daily,
+rev_2025,Revenue,79.776,EUR M,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=97,audited
+rev_ltm_sep26,"Revenue, last 12 months",110.1,EUR M,2026-09-30,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf,81.0 nine months + 29.1 in Q4 2025
+ev_sales_ltm,EV over last-12-month sales,2.56,x,2026-09-30,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf,
+ev_sales_2026g,EV over 2026 guided sales,2.45,x,FY2026,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,
+guide_rev_2026,"Revenue forecast, above",115,EUR M,FY2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,raised 10 December from about 110
+guide_rev_2026_old,"Revenue forecast before the raise, about",110,EUR M,FY2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf,28 October
+guide_drones_q4,"Drone revenue forecast, above",27,EUR M,Q4 2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,above 20 on 28 October
+guide_drones_growth_2026,"Drone revenue growth, about",0.8,fraction,FY2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,
+drones_2026_implied,"Implied drone revenue, above",85.7,EUR M,FY2026,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,58.7 nine months + 27
+drones_be_2026,Drone operating result forecast: break even for the year,0,EUR M,FY2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf,no profit forecast for the group
+drones_h1_growth,Drone revenue growth,1.34,fraction,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/PARROT_CP_S1-2026_20260731_EN_DEF.pdf,
+drones_q3_growth,Drone revenue growth,0.68,fraction,Q3 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf,
+drones_h2_growth,"Drone revenue growth forecast, above",0.45,fraction,H2 2026,guidance,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Relevement-CA_20261210_EN_DEF.pdf,was 20% to 30%
+gm_h1_26,Gross margin as printed,0.712,fraction,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,
+gm_2025,Gross margin as printed,0.754,fraction,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=97,
+gm_full_h1_26,Gross margin after production and quality staff,0.672,fraction,H1 2026,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,(40.786 - 2.306) / 57.294
+gm_full_2025,Gross margin after production and quality staff,0.695,fraction,FY2025,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=97,(60.119 - 4.693) / 79.776
+gm_incremental,"Gross margin on the added sales, H1 2026 against H1 2025",0.66,fraction,H1 2026,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,15.661 / 23.709; before production staff
+op_h1_26,Income from ordinary operations,2.603,EUR M,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,after 2.5 of insurance money
+insurance_h1_26,"Insurance money, net",2.5,EUR M,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=7,one-off; sits in research and overhead lines
+op_h1_26_clean,Income from ordinary operations without insurance money,0.1,EUR M,H1 2026,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=7,
+op_ltm_jun26,"Income from ordinary operations, last 12 months",2.8,EUR M,2026-06-30,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=12,-12.657 + 12.891 + 2.603; 0.3 without insurance
+rd_2025,Research and development expense,44.817,EUR M,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=97,after 4.5 of research tax credit; nothing capitalized
+rd_2018_2025,"Research spending, 2018 to 2025, near",325,EUR M,FY2018-FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=11,
+sbc_h1_26,Stock pay charge added back in cash flow,0.878,EUR M,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=15,1.422 with payroll tax
+sbc_2025,Stock pay charge added back in cash flow,0.73,EUR M,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=99,1.683 with payroll tax
+cfo_h1_26,Operating cash flow,-2.2,EUR M,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=15,
+cfo_2025,Operating cash flow,-7.591,EUR M,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=99,
+capex_h1_26,Capital spending,1.453,EUR M,H1 2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=15,
+supplier_orders,Firm orders placed with suppliers,28.472,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=30,7.447 at December 2025; covers 12 to 18 months
+assembler_receivable,"Sundry debtors, mostly the Korean assembler",18.141,EUR M,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=29,6.897 at December 2025
+backlog_apr26,"Drone orders booked for 2026, close to",47.9,EUR M,2026-04-09,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=58,worded as close to 2025 drone revenue; no later figure
+units_2025,"Scouting drones sold, more than",4000,units,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=47,
+rev_per_unit_2025,"Drone revenue per unit sold, at most about",12000,EUR,FY2025,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=47,"47.9 / 4,000; includes spares and services"
+price_anafi_ukr,"ANAFI UKR list price, from",15000,EUR,2026-12,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/Parrot_Euronext-Tech-Leaders_Presentation_EN.pdf#page=32,
+capacity_goal_2027,"Drone output goal, a year",10000,units,2027,guidance,https://www.parrot.com/assets/s3fs-public/media-public/PARROT%20AGM%203%20JUIN%2026_Pr%C3%A9sentation.pdf,"at EUR 12,000 each: about EUR 120M"
+finland,"Finnish order, nearly, with VAT",15,EUR M,2026-02-24,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/Parrot_PR_Finland-tender-win_20260224_EN_DEF.pdf,delivered early 2026
+nov_orders,"European orders delivered in Q4 2026, over",10,EUR M,2026-11-16,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_Nouvelles-commandes-europe%CC%81ennes_20261116_EN_DEF.pdf,contracts of one to three years
+us_army_marketplace,"US Army marketplace orders, about",2,USD M,2026-10-12,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/Parrot_PR_US-GOV-marketplaceorders_20261012_EN_DEF.pdf,since Q3 2026
+dga_max,"French army framework 2021-2026, ceiling",29.9,EUR M,2021-2026,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=175,guaranteed minimum 1.0
+dga_used,"French army framework, billed 2021 to 2025",29.2,EUR M,2021-2025,inference,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=175,6.0 + 7.3 + 5.5 + 8.6 + 1.8
+dga_new_tender,"New French framework for nano, micro and mini drones, ceiling",250,EUR M,2026-04-27,reported,https://www.marchesonline.com/appels-offres/avis/fourniture-de-nano-micro-et-mini-drones-ainsi-que-la/ao-9580612-1,24 months; no firm commitment; winner not found
+us_rev_2025,"United States revenue, whole group",22.243,EUR M,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=113,21.7 in 2021: flat
+usd_sales,Share of sales in US dollars,0.41,fraction,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=132,unhedged
+usd_cogs,Share of cost of sales in US dollars,0.77,fraction,FY2025,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=132,unhedged
+tariff_us,US duty on Korean and EU drones if parts are certified allied,0.15,fraction,2027-02-09,reported,https://public-inspection.federalregister.gov/2026-16979.pdf,100% for thermal-camera drones that fail the test; later start date only for listed products
+fcc_exempt_end,FCC exemption for Blue UAS products ends,2028,year,2028-01-01,reported,https://docs.fcc.gov/public/attachments/DA-26-761A1.txt,1 January 2028
+founder_stake,"Founder holding, on current shares",0.615,fraction,2026-11-30,inference,https://www.parrot.com/en/corporate/ownership-structure-threshold,"19,155,082 of 31,157,845"
+vote_related,"Yes votes on related-party deals, founder excluded",0.5208,fraction,2026-06-03,reported,https://www.parrot.com/assets/s3fs-public/media-public/PARROT%20AGM%203%20JUIN%2026_R%C3%A9sultat%20du%20vote.pdf,
+employees,Staff,469,people,2026-06-30,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_RF_S1-2026_20260731.pdf#page=7,
+nol_france,"French tax losses, main tax group",374.6,EUR M,2025-12-31,reported,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=122,"plus 38.8 Parrot Drones, US$76.1M US, CHF9.7M Pix4D"
+target_cantor,Cantor target price,11,EUR,2026-02-26,consensus,https://www.ideal-investisseur.fr/flash/avis-parrot-cantor-surpond-re-et-vise-11/2429.html,only broker found; price then 8.06
+mkt_small_uav_2030,"Small drone market, MarketsandMarkets, as quoted by Parrot",11.25,USD B,2030,consensus,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=36,6.40 in 2025; civil and military
+mkt_photogrammetry_2030,"Photogrammetry software market, as quoted by Parrot",2.4,USD B,2030,consensus,https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_URD_2025.pdf#page=38,1.3 in 2024
+peer_ratio,Middle ratio of nine peers to the sale-multiple formula,0.72,x,2026-12-26,inference,industry_peers.csv,times 0.89 on the multiple
