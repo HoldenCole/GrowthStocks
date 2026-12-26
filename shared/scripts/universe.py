@@ -80,6 +80,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'BKSY':('BlackSky', 1753539, 's/BKSY', 'USD', 'ITA'),
  'OUST':('Ouster', 1816581, 's/OUST', 'USD', 'SOXX'),
  'HAWK':('HawkEye 360', 1750704, 's/HAWK', 'USD', 'ITA'),
+ 'SMR':('NuScale Power', 1822966, 's/SMR', 'USD', 'NLR'),
+ 'CLPT':('ClearPoint Neuro', 1285550, 's/CLPT', 'USD', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
@@ -99,7 +101,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
  'NOK':('NOK ','Norwegian crowns'),'CHF':('CHF ','Swiss francs'),'PLN':('PLN ','Polish zlotys'),'JPY':('¥','yen'),'KRW':('₩','won')}
 EXTRA_CIK = {'IRDM': 1418819}
-INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME', 'SOXX': 'e/SOXX', 'IHI': 'e/IHI'}
+INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME', 'SOXX': 'e/SOXX', 'IHI': 'e/IHI', 'NLR': 'e/NLR'}
 PEERS = {'FLY':'Firefly Aerospace','RDW':'Redwire','YSS':'York Space Systems','VSAT':'Viasat','GSAT':'Globalstar','ASTS':'AST SpaceMobile','BKSY':'BlackSky','SPIR':'Spire Global','KTOS':'Kratos','AVAV':'AeroVironment','KRMN':'Karman','VOYG':'Voyager Technologies','SPCX':'SpaceX','MRCY':'Mercury Systems','LHX':'L3Harris','LMT':'Lockheed Martin',
  'BEAM':'Beam Therapeutics','NTLA':'Intellia','EDIT':'Editas','VRTX':'Vertex','COHR':'Coherent','IPGP':'IPG Photonics','TDY':'Teledyne','OPTX':'Syntec Optics','LUMN':'Lumen',
  'CW':'Curtiss-Wright','HWM':'Howmet','GEV':'GE Vernova','SMR':'NuScale','OKLO':'Oklo','CCJ':'Cameco','LEU':'Centrus','HII':'Huntington Ingalls','GD':'General Dynamics',
