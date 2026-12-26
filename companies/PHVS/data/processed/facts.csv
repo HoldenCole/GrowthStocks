@@ -1,0 +1,29 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Price,31.04,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/phvs/history?range=5Y&period=Daily,
+2,Shares,70.792,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1830487/000090221926000328/xslSCHEDULE_13G_X02/primary_doc.xml,
+3,"Shares, diluted",74.46,million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_3.htm,treasury method
+4,Dollars per euro,1.0695,USD,2026-12-24,reported,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,
+5,Dollars per euro in Q3 data,1.1356,USD,2026-09-30,inference,https://stockanalysis.com/stocks/phvs/statistics/,321.07 / 282.73
+6,Cash,282.7,EUR m,2026-09-30,reported,https://stockanalysis.com/news/pr/2705-pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update/,
+7,Debt,0,EUR m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_3.htm,
+8,Research cost,97.6,EUR m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_2.htm,
+9,Office and selling cost,47.6,EUR m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_2.htm,
+10,Net loss,175.7,EUR m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm,
+11,Past tax losses,643.0,EUR m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm,
+12,Staff,168,people,2026-12,reported,https://stockanalysis.com/stocks/phvs/statistics/,
+13,Consensus sales 2027,32.6,EUR m,2027,consensus,https://stockanalysis.com/stocks/phvs/forecast/,"10 analysts, FMP data tool"
+14,Consensus sales 2028,231.4,EUR m,2028,consensus,https://stockanalysis.com/stocks/phvs/forecast/,"11 analysts, FMP data tool"
+15,Consensus sales 2029,552.2,EUR m,2029,consensus,https://stockanalysis.com/stocks/phvs/forecast/,"5 analysts, FMP data tool"
+16,Consensus sales 2030,902.0,EUR m,2030,consensus,https://stockanalysis.com/stocks/phvs/forecast/,"5 analysts, range 501 to 1336, FMP data tool"
+17,Average price target,57.35,USD,2026-12,consensus,https://stockanalysis.com/stocks/phvs/forecast/,"15 analysts, 39.30 to 76.96"
+18,Treated or known US patients,7000,people,2025,reported,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm,at least
+19,HAE sales worldwide,2700,USD m,2024,reported,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm,about
+20,"HAE doses for attacks, US",87000,doses,2025,guidance,https://stockanalysis.com/stocks/phvs/transcripts/,company speaker
+21,Orladeyo US patients,1600,people,2026,guidance,https://stockanalysis.com/stocks/phvs/transcripts/,company speaker
+22,"KalVista plan, sales 2031",588,USD m,2031,guidance,https://www.sec.gov/Archives/edgar/data/1348911/000114036126021078/ny20073033x1_sc14d9.htm,buyout filing
+23,"KalVista plan, sales 2036",704,USD m,2036,guidance,https://www.sec.gov/Archives/edgar/data/1348911/000114036126021078/ny20073033x1_sc14d9.htm,buyout filing
+24,"Astria plan, sales 2031",383,USD m,2031,guidance,https://www.sec.gov/Archives/edgar/data/1454789/000114036125046047/ny20061309x1_defm14a.htm,buyout filing
+25,"Astria plan, sales 2036",745,USD m,2036,guidance,https://www.sec.gov/Archives/edgar/data/1454789/000114036125046047/ny20061309x1_defm14a.htm,buyout filing
+26,FDA first refusal rate,27,%,FY2024,reported,https://www.fda.gov/media/194858/download,
+27,"BRAIN royalty, sales milestones sold",92.05,EUR m,2024-09,reported,https://trial.medpath.com/news/fb6d73819efc900b/eqs-adhoc-brain-biotech-ag-concludes-royalty-monetization-deal-for-up-to-eur-128-88,royalty rate MISSING
+28,Royalty rate owed,MISSING,%,,reported,MISSING,"tried filing, BRAIN and Royalty Pharma papers"

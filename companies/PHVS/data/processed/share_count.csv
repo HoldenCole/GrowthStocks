@@ -1,0 +1,14 @@
+item,date,million_shares,price,note,source_url
+Shares,2021-12-31,33.15,,,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm
+Shares,2023-12-31,52.3,,,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm
+Shares,2024-12-31,54.4,,,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm
+Shares,2025-12-31,65.21,,,https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm
+Shares,2026-06-30,70.2,,,https://www.sec.gov/Archives/edgar/data/1830487/000119312526345702/R18.htm
+Shares,2026-09-30,70.792,,as quoted in holder filings,https://www.sec.gov/Archives/edgar/data/1830487/000090221926000328/xslSCHEDULE_13G_X02/primary_doc.xml
+Share awards (RSUs),2026-06-30,1.545,,,https://www.sec.gov/Archives/edgar/data/1830487/000119312526345702/R25.htm
+Options,2026-06-30,4.455,EUR 12.56 as printed,my own sum of the table gives about EUR 15.2; I use that,https://www.sec.gov/Archives/edgar/data/1830487/000119312526345702/R25.htm
+Prepaid warrants,2026-09-30,0,,inference: all exercised,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_3.htm
+Count used in the sum,2026-12-24,74.46,,treasury method at $31.04,rough_sum.py
+Sale,2023-12,11.125,USD 24.00,plus 1.375 prepaid warrants; USD 300 million,https://www.sec.gov/Archives/edgar/data/1830487/000119312523290712/d606452d424b5.htm
+Sale,2025-07,9.5625,USD 20.00,plus 0.5 prepaid warrants; USD 201 million,https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_2.htm
+Sale,2026-05,4.456,USD 29.68,net USD 124.3 million,https://www.sec.gov/Archives/edgar/data/1830487/000119312526214985/d36127d424b5.htm
