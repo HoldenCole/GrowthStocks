@@ -6,7 +6,7 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 
 | | Company | Price | Signal | Start buying | Buy more | Stricter start | Return a year, 5 years |
 |---|---|---|---|---|---|---|---|
-| 1 | [XVIVO Perfusion (XVIVO)](companies/XVIVO/writeup.docx) | SEK 191.20 | Start buying | SEK 152.49 to SEK 203.32 | SEK 116.45 to SEK 152.49 | SEK 147.62 to SEK 196.83 | 10% |
+| 1 | [XVIVO Perfusion (XVIVO)](companies/XVIVO/writeup.docx) | SEK 191.20 | Start buying | SEK 154.22 to SEK 205.63 | SEK 117.85 to SEK 154.22 | SEK 149.48 to SEK 199.31 | 10% |
 | 2 | [Caris Life Sciences (CAI)](companies/CAI/writeup.docx) | $16.93 | Start buying | $11.48 to $16.96 | $8.61 to $11.48 | $9.93 to $14.74 | 13% |
 | 3 | [AIRO Group (AIRO)](companies/AIRO/writeup.docx) | $3.46 | Start buying | $3.24 to $4.97 | $2.43 to $3.24 | $2.92 to $4.47 | 25% |
 | 4 | [Kuros Biosciences (KURN)](companies/KURN/writeup.docx) | CHF 18.77 | Buy more | CHF 19.78 to CHF 26.37 | CHF 15.30 to CHF 19.78 | CHF 18.14 to CHF 24.19 | 16% |
