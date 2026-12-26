@@ -1,0 +1,1010 @@
+{
+ "now": {
+  "label": "As it stands",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 377,
+  "start": [
+   327,
+   476
+  ],
+  "word": "Start buying"
+ },
+ "m39": {
+  "label": "Base 3.9 and bull 5.3 times sales in 2032",
+  "cases": [
+   77,
+   335,
+   780
+  ],
+  "p5": [
+   189,
+   740,
+   1629
+  ],
+  "x5": [
+   2.09,
+   3.9,
+   5.3
+  ],
+  "weighted": 356,
+  "start": [
+   312,
+   445
+  ],
+  "word": "Start buying"
+ },
+ "o225": {
+  "label": "Odds 35 / 42.5 / 22.5",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 365,
+  "start": [
+   317,
+   461
+  ],
+  "word": "Start buying"
+ },
+ "g7": {
+  "label": "Base: US growth ends near 7%, use per hospital back to today's",
+  "cases": [
+   77,
+   443,
+   827
+  ],
+  "p5": [
+   189,
+   973,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.94,
+   5.91
+  ],
+  "weighted": 411,
+  "start": [
+   357,
+   518
+  ],
+  "word": "Buy more"
+ },
+ "nol77": {
+  "label": "Base: 7,700 of old tax losses",
+  "cases": [
+   77,
+   360,
+   827
+  ],
+  "p5": [
+   189,
+   823,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 378,
+  "start": [
+   328,
+   477
+  ],
+  "word": "Start buying"
+ },
+ "add24": {
+  "label": "Base: hospitals join as the first reader has it (240, 160, 110)",
+  "cases": [
+   77,
+   331,
+   827
+  ],
+  "p5": [
+   189,
+   770,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.27,
+   5.91
+  ],
+  "weighted": 366,
+  "start": [
+   318,
+   463
+  ],
+  "word": "Start buying"
+ },
+ "inv25": {
+  "label": "Base: stock falls to 25% of sales",
+  "cases": [
+   77,
+   363,
+   827
+  ],
+  "p5": [
+   189,
+   826,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 379,
+  "start": [
+   329,
+   478
+  ],
+  "word": "Start buying"
+ },
+ "up": {
+  "label": "All three points the readers raised upward",
+  "cases": [
+   77,
+   475,
+   866
+  ],
+  "p5": [
+   189,
+   1082,
+   1929
+  ],
+  "x5": [
+   2.09,
+   4.94,
+   5.91
+  ],
+  "weighted": 434,
+  "start": [
+   372,
+   556
+  ],
+  "word": "Buy more"
+ },
+ "down": {
+  "label": "Multiples 3.9 and 5.3, bull odds 22.5% and the first reader's hospitals",
+  "cases": [
+   77,
+   315,
+   780
+  ],
+  "p5": [
+   189,
+   715,
+   1629
+  ],
+  "x5": [
+   2.09,
+   3.9,
+   5.3
+  ],
+  "weighted": 337,
+  "start": [
+   294,
+   422
+  ],
+  "word": "Start buying"
+ },
+ "peers": {
+  "label": "Nine peers' plain middle, 3.8 times, in base and bull",
+  "cases": [
+   77,
+   331,
+   665
+  ],
+  "p5": [
+   189,
+   725,
+   1227
+  ],
+  "x5": [
+   2.09,
+   3.8,
+   3.8
+  ],
+  "weighted": 326,
+  "start": [
+   289,
+   400
+  ],
+  "word": "Start buying"
+ },
+ "own": {
+  "label": "The stock keeps today's discount to the formula (0.40, in full)",
+  "cases": [
+   77,
+   252,
+   579
+  ],
+  "p5": [
+   189,
+   449,
+   926
+  ],
+  "x5": [
+   2.09,
+   2.01,
+   2.68
+  ],
+  "weighted": 273,
+  "start": [
+   241,
+   321
+  ],
+  "word": "Watch"
+ },
+ "form": {
+  "label": "No industry discount",
+  "cases": [
+   83,
+   383,
+   886
+  ],
+  "p5": [
+   207,
+   908,
+   2000
+  ],
+  "x5": [
+   2.36,
+   5.01,
+   6.69
+  ],
+  "weighted": 404,
+  "start": [
+   348,
+   516
+  ],
+  "word": "Buy more"
+ },
+ "dcf": {
+  "label": "All weight on cash flows",
+  "cases": [
+   47,
+   247,
+   628
+  ],
+  "p5": [
+   181,
+   799,
+   1791
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 272,
+  "start": [
+   204,
+   272
+  ],
+  "word": "Avoid"
+ },
+ "exit": {
+  "label": "All weight on the 2032 sale price",
+  "cases": [
+   113,
+   470,
+   1026
+  ],
+  "p5": [
+   198,
+   822,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 484,
+  "start": [
+   385,
+   589
+  ],
+  "word": "Buy more"
+ },
+ "o1": {
+  "label": "Odds 45 / 40 / 15",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 302,
+  "start": [
+   263,
+   381
+  ],
+  "word": "Start buying"
+ },
+ "o2": {
+  "label": "Odds 35 / 50 / 15",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 330,
+  "start": [
+   287,
+   416
+  ],
+  "word": "Start buying"
+ },
+ "o3": {
+  "label": "Odds 30 / 35 / 35",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 438,
+  "start": [
+   380,
+   554
+  ],
+  "word": "Buy more"
+ },
+ "o4": {
+  "label": "Odds as on the list, 37.5 / 6.3 / 56.3",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 517,
+  "start": [
+   447,
+   655
+  ],
+  "word": "Buy more"
+ },
+ "o5": {
+  "label": "Odds 50 / 40 / 10",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 265,
+  "start": [
+   230,
+   333
+  ],
+  "word": "Watch"
+ },
+ "add-": {
+  "label": "Base: hospitals join at half my pace from FY28",
+  "cases": [
+   77,
+   256,
+   827
+  ],
+  "p5": [
+   189,
+   623,
+   1792
+  ],
+  "x5": [
+   2.09,
+   3.87,
+   5.91
+  ],
+  "weighted": 336,
+  "start": [
+   291,
+   427
+  ],
+  "word": "Start buying"
+ },
+ "add+": {
+  "label": "Base: hospitals join at one and a half times my pace from FY28",
+  "cases": [
+   77,
+   462,
+   827
+  ],
+  "p5": [
+   189,
+   1014,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.9,
+   5.91
+  ],
+  "weighted": 419,
+  "start": [
+   364,
+   527
+  ],
+  "word": "Buy more"
+ },
+ "use-": {
+  "label": "Base: use per hospital falls a further 15% from FY28",
+  "cases": [
+   77,
+   283,
+   827
+  ],
+  "p5": [
+   189,
+   676,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.1,
+   5.91
+  ],
+  "weighted": 347,
+  "start": [
+   301,
+   440
+  ],
+  "word": "Start buying"
+ },
+ "use0": {
+  "label": "Base: use per hospital holds at 142",
+  "cases": [
+   77,
+   409,
+   827
+  ],
+  "p5": [
+   189,
+   920,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.68,
+   5.91
+  ],
+  "weighted": 397,
+  "start": [
+   345,
+   502
+  ],
+  "word": "Buy more"
+ },
+ "plan": {
+  "label": "Base: sales from FY28 as in the company's plan, then my growth",
+  "cases": [
+   77,
+   268,
+   827
+  ],
+  "p5": [
+   189,
+   646,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.02,
+   5.91
+  ],
+  "weighted": 341,
+  "start": [
+   295,
+   433
+  ],
+  "word": "Start buying"
+ },
+ "sh0": {
+  "label": "No needless share sales in base and bull",
+  "cases": [
+   77,
+   381,
+   866
+  ],
+  "p5": [
+   189,
+   901,
+   1929
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 396,
+  "start": [
+   340,
+   509
+  ],
+  "word": "Start buying"
+ },
+ "p-": {
+  "label": "Base: US price falls 4% a year from FY28 to FY32",
+  "cases": [
+   77,
+   250,
+   827
+  ],
+  "p5": [
+   189,
+   615,
+   1792
+  ],
+  "x5": [
+   2.09,
+   3.77,
+   5.91
+  ],
+  "weighted": 334,
+  "start": [
+   289,
+   424
+  ],
+  "word": "Start buying"
+ },
+ "p0": {
+  "label": "Base and bull: price falls 4% a year",
+  "cases": [
+   77,
+   250,
+   524
+  ],
+  "p5": [
+   189,
+   615,
+   1210
+  ],
+  "x5": [
+   2.09,
+   3.77,
+   4.74
+  ],
+  "weighted": 258,
+  "start": [
+   222,
+   330
+  ],
+  "word": "Watch"
+ },
+ "p+": {
+  "label": "Base: price up 1.5% a year",
+  "cases": [
+   77,
+   447,
+   827
+  ],
+  "p5": [
+   189,
+   952,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.92,
+   5.91
+  ],
+  "weighted": 412,
+  "start": [
+   359,
+   518
+  ],
+  "word": "Buy more"
+ },
+ "cost+": {
+  "label": "Fixed selling cost 10% higher in every case",
+  "cases": [
+   59,
+   319,
+   768
+  ],
+  "p5": [
+   167,
+   760,
+   1691
+  ],
+  "x5": [
+   2.09,
+   4.17,
+   5.62
+  ],
+  "weighted": 340,
+  "start": [
+   293,
+   435
+  ],
+  "word": "Start buying"
+ },
+ "cost-": {
+  "label": "Fixed selling cost 10% lower in every case",
+  "cases": [
+   100,
+   397,
+   871
+  ],
+  "p5": [
+   222,
+   880,
+   1883
+  ],
+  "x5": [
+   2.28,
+   4.7,
+   6.16
+  ],
+  "weighted": 412,
+  "start": [
+   359,
+   516
+  ],
+  "word": "Buy more"
+ },
+ "gm-": {
+  "label": "Cost of goods 3 points higher in every case",
+  "cases": [
+   64,
+   323,
+   770
+  ],
+  "p5": [
+   172,
+   767,
+   1694
+  ],
+  "x5": [
+   2.07,
+   4.2,
+   5.63
+  ],
+  "weighted": 344,
+  "start": [
+   297,
+   439
+  ],
+  "word": "Start buying"
+ },
+ "w10": {
+  "label": "Discount rate 10%",
+  "cases": [
+   81,
+   385,
+   902
+  ],
+  "p5": [
+   189,
+   821,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 408,
+  "start": [
+   356,
+   512
+  ],
+  "word": "Buy more"
+ },
+ "w12": {
+  "label": "Discount rate 12%",
+  "cases": [
+   74,
+   335,
+   764
+  ],
+  "p5": [
+   188,
+   818,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 351,
+  "start": [
+   304,
+   446
+  ],
+  "word": "Start buying"
+ },
+ "yen+": {
+  "label": "Yen 10% stronger for good",
+  "cases": [
+   68,
+   312,
+   727
+  ],
+  "p5": [
+   169,
+   724,
+   1583
+  ],
+  "x5": [
+   2.09,
+   4.3,
+   5.76
+  ],
+  "weighted": 330,
+  "start": [
+   286,
+   418
+  ],
+  "word": "Start buying"
+ },
+ "yen-": {
+  "label": "Yen 10% weaker for good",
+  "cases": [
+   88,
+   402,
+   922
+  ],
+  "p5": [
+   213,
+   913,
+   2002
+  ],
+  "x5": [
+   2.15,
+   4.53,
+   6.03
+  ],
+  "weighted": 422,
+  "start": [
+   366,
+   533
+  ],
+  "word": "Buy more"
+ },
+ "sh2": {
+  "label": "Shares grow 2 times in base and bull",
+  "cases": [
+   77,
+   314,
+   677
+  ],
+  "p5": [
+   189,
+   664,
+   1266
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 322,
+  "start": [
+   289,
+   386
+  ],
+  "word": "Start buying"
+ },
+ "inv": {
+  "label": "Stock stays at 35% of sales in every case",
+  "cases": [
+   77,
+   351,
+   808
+  ],
+  "p5": [
+   188,
+   810,
+   1768
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 369,
+  "start": [
+   320,
+   468
+  ],
+  "word": "Start buying"
+ },
+ "nol0": {
+  "label": "No old tax losses can be used",
+  "cases": [
+   74,
+   350,
+   814
+  ],
+  "p5": [
+   184,
+   809,
+   1775
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 369,
+  "start": [
+   320,
+   469
+  ],
+  "word": "Start buying"
+ },
+ "nol+": {
+  "label": "Twice the old tax losses",
+  "cases": [
+   77,
+   366,
+   838
+  ],
+  "p5": [
+   189,
+   831,
+   1809
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 383,
+  "start": [
+   333,
+   482
+  ],
+  "word": "Start buying"
+ },
+ "eu0": {
+  "label": "Base: Europe shrinks 4% a year",
+  "cases": [
+   77,
+   314,
+   827
+  ],
+  "p5": [
+   189,
+   744,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.17,
+   5.91
+  ],
+  "weighted": 360,
+  "start": [
+   312,
+   455
+  ],
+  "word": "Start buying"
+ },
+ "win": {
+  "label": "After good third-quarter results (odds 28 / 42 / 30)",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 420,
+  "start": [
+   365,
+   531
+  ],
+  "word": "Buy more"
+ },
+ "lose": {
+  "label": "After poor third-quarter results (odds 42 / 38 / 20)",
+  "cases": [
+   77,
+   358,
+   827
+  ],
+  "p5": [
+   189,
+   820,
+   1792
+  ],
+  "x5": [
+   2.09,
+   4.43,
+   5.91
+  ],
+  "weighted": 334,
+  "start": [
+   290,
+   422
+  ],
+  "word": "Start buying"
+ }
+}
