@@ -1,0 +1,134 @@
+{
+ "written": "2026-12-26, before any run with the second version of the rule. The industry ratio, and for EOS the development cost, were added later that day, before the run that used them",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales, in every case and for both years. The model now uses sales, not EBITDA",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not the operating margin",
+ "company": "AIRO",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0527,
+    "growth_next_year": 0.0184,
+    "gross_margin_full_cost": 0.3966,
+    "operating_margin_after_stock_pay": -0.3127,
+    "formula_middle": 2.069,
+    "used_times_sales": 1.035,
+    "industry_ratio": 0.793
+   },
+   "y2036": {
+    "growth_this_year": -0.0182,
+    "growth_next_year": -0.0182,
+    "gross_margin_full_cost": 0.393,
+    "operating_margin_after_stock_pay": -0.0551,
+    "formula_middle": 1.835,
+    "used_times_sales": 0.917,
+    "industry_ratio": 0.793,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 0.5,
+   "old_how": "Typed. AIRO 0.6x, AgEagle under 0.1x",
+   "factor": "0.5, the factor for a small company that loses money. It is a close call. Sales of the last twelve months are $117.9M, but $48.3M of that is one quarter that is about to drop out. 2025 had $90.9M, the first nine months of 2026 had $69.6M, and the last quarter runs at $70M a year. So AIRO is nearer the small group. At 0.8 the multiple would be 1.79. The half of the bear that is sold for parts keeps its 0.5 times drone sales",
+   "own_peer_multiple_for_the_test": 0.5,
+   "own_how": "As before"
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.1648,
+    "growth_next_year": 0.1231,
+    "gross_margin_full_cost": 0.5162,
+    "operating_margin_after_stock_pay": -0.0387,
+    "formula_middle": 3.203,
+    "used_times_sales": 3.203,
+    "industry_ratio": 0.793
+   },
+   "y2036": {
+    "growth_this_year": 0.0408,
+    "growth_next_year": 0.0408,
+    "gross_margin_full_cost": 0.5031,
+    "operating_margin_after_stock_pay": 0.0985,
+    "formula_middle": 2.962,
+    "used_times_sales": 2.962,
+    "industry_ratio": 0.793,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 0.789,
+   "old_how": "Middle of 9.8x peer EBITDA and the case's own later cash flows",
+   "factor": "1: the middle",
+   "own_peer_multiple_for_the_test": 0.764,
+   "own_how": "9.8x EBITDA after stock pay and before the extra Danish tax: the middle of CSG 6.56x, Colt CZ 11.07x, Dassault 13.51x, Theon 25.60x and Kongsberg 39.66x (StockAnalysis, 24 December 2026), less 15% for size and 15% for one product"
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.2167,
+    "growth_next_year": 0.1704,
+    "gross_margin_full_cost": 0.5624,
+    "operating_margin_after_stock_pay": 0.1723,
+    "formula_middle": 5.217,
+    "used_times_sales": 5.217,
+    "industry_ratio": 0.793
+   },
+   "y2036": {
+    "growth_this_year": 0.0593,
+    "growth_next_year": 0.0593,
+    "gross_margin_full_cost": 0.5552,
+    "operating_margin_after_stock_pay": 0.23,
+    "formula_middle": 4.214,
+    "used_times_sales": 4.214,
+    "industry_ratio": 0.793,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 2.026,
+   "old_how": "Same",
+   "factor": "1: the middle",
+   "own_peer_multiple_for_the_test": 2.261,
+   "own_how": "9.8x EBITDA after stock pay and before the extra Danish tax: the middle of CSG 6.56x, Colt CZ 11.07x, Dassault 13.51x, Theon 25.60x and Kongsberg 39.66x (StockAnalysis, 24 December 2026), less 15% for size and 15% for one product"
+  }
+ },
+ "exception": {
+  "used": false,
+  "why": "Two drone makers with thin profits test it: AeroVironment sells at 1.03 times the formula and Kratos at 1.00. The other listed drone makers lose money or grew by buying companies. No sign that this kind sells for less than its growth and margins say. Source: stockanalysis.com statistics pages, 26 December 2026"
+ },
+ "industry_ratio": {
+  "value": 0.793,
+  "counts_as": 0.926,
+  "file": "data/processed/industry_peers.csv",
+  "list": "All 14 companies the model named before 26 December, plus one maker of cockpit displays and one pilot trainer for the other two units",
+  "note": "A first run left out ZenaTech, AgEagle, Draganfly and ParaZero because their sales are under $20M. The rule puts named peers first, so they are back. Without them the ratio is 0.95"
+ },
+ "second_reader": {
+  "their_base_multiple": 2.5,
+  "why_not_used": "The project checked the formula on past companies with operating margins of 0% to 5% and growth of 5% to 20%: real prices ran 11% above it. 2.5 is shown as a line in the flip table"
+ },
+ "shares": {
+  "today_m": 31.857,
+  "before": {
+   "Bear": 2.64,
+   "Base": 1.9,
+   "Bull": 1.36
+  },
+  "rule": "1.3 in the base, 1.2 in the bull, at least 1.5 in the bear",
+  "how": "Solved again by path.py. Raised only if it ends under the rule",
+  "price": "26 December 2026, guide point 6. Every sale funds a cash need: market path, even yearly steps from today to the year-five price, amounts net of the 3% fee. Stock pay: the lower of that path and the case's own worth. Moves the weighted value from 3.53 to 3.82, so it was corrected"
+ },
+ "bear_check": {
+  "row": "Loss, sales under $100M: the worst 30% were worth 0.22 of the start after five years on average",
+  "mine_before": 0.1,
+  "split": "The chance of losing half is worked out by shared/scripts/half.py"
+ },
+ "other_fixes_before_the_run": {
+  "buyer_in_2028": "A board does not sell below the market. In each case the buyer now pays my old multiple of drone sales or the case's own market price at the end of 2028, whichever is higher",
+  "odds_of_a_guide_of_125M_or_more": {
+   "by_case": {
+    "Bear": 0.1,
+    "Base": 0.48,
+    "Bull": 0.95
+   },
+   "total": 0.394,
+   "old": 0.2,
+   "for_it": "The 2026 guide of $104.5M to $113.6M had a middle of 73% of a $150M book. On the $200M book that is $146M. In May management said 2027 would grow faster than 2026, which means above about $121M",
+   "against": "On the $150M outside the US the same share gives $109M. The tone fell through 2026, orders slipped, the US part is called opportunities, and my own base has $107M"
+  },
+  "chance_a_guide_misses_the_analysts_158M": 0.85,
+  "sales_growth_over_five_years": "2031 over 2026 is 1.36 times, not 1.56. 1.56 is six years. The 40 companies nearest the base have a middle of 1.50 (quartiles 0.94 and 1.79). My base sits below their middle and inside the quartiles, so I leave the sales input and show the higher one as a line"
+ }
+}

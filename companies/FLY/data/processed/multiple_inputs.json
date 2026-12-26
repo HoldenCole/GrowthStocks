@@ -1,0 +1,154 @@
+{
+ "written": "26 December 2026, before the first run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, points 1 to 8; shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "price": "$19.97, close of 24 December 2026 (the last build used $20.46, 23 December)",
+ "unit": "enterprise value over sales of the last twelve months",
+ "how_old_multiples_were_set": "A blend by business from named companies: SciTec 1.8, Moon 1.1, rockets 4 and AST 1 in the base; 2.7, 2.3, 6 to 7 and 2 in the bull; 1.1 and 0.4 in the bear",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 435.2,
+    "growth": -0.1847,
+    "growth_year_after": -0.0495,
+    "gross_margin_full_cost": 0.1612,
+    "operating_margin_after_stock_pay": -0.121,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 0.7592,
+    "middle": 1.2446,
+    "upper_quartile": 2.0287,
+    "factor": 0.8,
+    "multiple_used": 0.9957,
+    "old_multiple": 0.9
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 459.5,
+    "growth": 0.0305,
+    "growth_year_after": 0.0305,
+    "gross_margin_full_cost": 0.1721,
+    "operating_margin_after_stock_pay": -0.0699,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 1.025,
+    "middle": 1.6803,
+    "upper_quartile": 2.7388,
+    "factor": 0.8,
+    "multiple_used": 1.3442,
+    "old_multiple": 0.8
+   }
+  },
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 1128.8,
+    "growth": 0.0417,
+    "growth_year_after": 0.1511,
+    "gross_margin_full_cost": 0.1548,
+    "operating_margin_after_stock_pay": -0.2083,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 1.2543,
+    "middle": 2.0563,
+    "upper_quartile": 3.3517,
+    "factor": 1,
+    "multiple_used": 2.0563,
+    "old_multiple": 2.4
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 1994.3,
+    "growth": 0.0841,
+    "growth_year_after": 0.0841,
+    "gross_margin_full_cost": 0.283,
+    "operating_margin_after_stock_pay": 0.0497,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 1.4402,
+    "middle": 2.3609,
+    "upper_quartile": 3.8483,
+    "factor": 1,
+    "multiple_used": 2.3609,
+    "old_multiple": 1.8
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 2077.5,
+    "growth": 0.2567,
+    "growth_year_after": 0.2293,
+    "gross_margin_full_cost": 0.2802,
+    "operating_margin_after_stock_pay": 0.0043,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 1.9183,
+    "middle": 3.1448,
+    "upper_quartile": 5.126,
+    "factor": 1,
+    "multiple_used": 3.1448,
+    "old_multiple": 4.2
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 4113.5,
+    "growth": 0.0848,
+    "growth_year_after": 0.0848,
+    "gross_margin_full_cost": 0.4032,
+    "operating_margin_after_stock_pay": 0.2067,
+    "industry_ratio": 1.0227,
+    "lower_quartile": 2.7213,
+    "middle": 3.7278,
+    "upper_quartile": 5.2189,
+    "factor": 1,
+    "multiple_used": 3.7278,
+    "old_multiple": 3.2
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "margins_checked": {
+  "gross_margin": "Full cost. The model charges rocket flights, pads and depreciation to cost of sales. 22.5% in the last twelve months. Base 15.5% in FY31, because the AST licence has ended and Eclipse earns almost nothing. Bull 28%",
+  "operating_margin": "After stock pay and depreciation. -95% in the last twelve months. Base -21%, bull 0.4% in FY31. Neither is kind",
+  "weak_point": "The formula counts a loss as zero. The base still loses a fifth of its sales in FY31 and sells shares until FY33. So the formula is kind to the base here"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "middle": 1.0227,
+  "counts_as": 1.0075,
+  "peers": "The eleven companies on the Comps tab before 26 December 2026, listed before I saw their ratios",
+  "spread": "York Space Systems 0.54, Lockheed Martin 0.89, Redwire 0.90, Intuitive Machines 0.94, L3Harris 1.00, Kratos 1.02, Karman 1.20, Voyager Technologies 1.20, AeroVironment 1.39, SpaceX 3.41, Rocket Lab 6.15",
+  "weak_points": "Rocket Lab and SpaceX are far above the rest. Intuitive Machines grew 345% this year through a purchase; the formula stops growth at 60%. Thin evidence: not precise"
+ },
+ "exception": {
+  "used": false,
+  "why": "Launch companies: Rocket Lab and SpaceX sell at 6 and 3 times the formula, but only two such companies are listed, and the rule asks for three. A fact about one industry belongs in the ratio"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 0.9,
+  "Base": 2.4,
+  "Bull": 4.2,
+  "what": "The old blend by business from named companies"
+ },
+ "bear": {
+  "factor": "0.8: Firefly loses money today on sales of $389M",
+  "break_up": "Half the bear value is a break-up at the end of FY29. It stays",
+  "record_row": "Loss, sales of $100M or more, worst 35%: 0.59 of the start price",
+  "my_bear_before": 0.1167,
+  "sales": "FY31 sales are 1.12 times the last twelve months, against 1.4 in the record. At 1.4 times the bear would still end near 0.16. The start is the reason: 8 times sales, with a third of the shares sold on the way. I leave it"
+ },
+ "shares": {
+  "issued_today_m": 171.8,
+  "before": {
+   "Bear": 1.34,
+   "Base": 1.4073,
+   "Bull": 1.1337
+  },
+  "own_record": "None: listed in August 2025",
+  "target": {
+   "Bear": "at least 1.2",
+   "Base": "at least 1.2",
+   "Bull": 1.2
+  },
+  "how": "Base: already sells shares when cash runs low. They now go at the lower of the price path and what the case is worth. Bull: equal numbers of shares sold in FY28, FY29 and FY30, same price rule. The cash stays in the company"
+ },
+ "big_idea": "Its count is the bull count in FY36 plus 85M, as before. It moves with the bull",
+ "chance_of_losing_half": "About 40%: 62% from my own three cases, 21% from past companies of its kind. shared/scripts/half.py, the same sum for every company",
+ "circle": "None in growth or margins. The multiple moves the price path of each case, and that sets how many shares stock pay and sales create. It does not feed back into the multiple"
+}

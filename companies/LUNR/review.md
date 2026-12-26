@@ -1,6 +1,6 @@
 # Skeptic review of LUNR and what changed
 
-A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the base-case cash flow model and five-year return independently and matched the workbook, then raised 13 objections. Weighted value moved from $3.73 to $3.13 and the buy price from $2.79 to $2.35, or $3.03 with my 5% odds of a Moon-base boom. The verdict stays Avoid.
+A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the base-case cash flow model and five-year return independently and matched the workbook, then raised 13 objections. Weighted value moved from $3.73 to $3.13 and the buy price from $2.79 to $2.35, or $3.03 with my 5% odds of a Moon-base boom. The verdict stays Avoid. (Numbers of 24 December. The last section has the current ones.)
 
 | Value per share | Bear | Base | Bull | Weighted | Buy below |
 |---|---|---|---|---|---|
@@ -32,3 +32,23 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Strongest argument against my verdict, which I accept as unresolved:** the company won $1.77B of work in nine months, its finance chief says revenue is at a new level, and a case close to consensus is worth more than the price. The relay price and the next satellite batch are unknown, and either could move the base by more than a dollar.
 
 **Correction, 24 December.** Fourth-quarter 2026 amortization was entered as a yearly rate ($24.6M) when the model wanted the amount left in the year ($6.1M). Found while reviewing Firefly. FY26 operating margin moves from -18% to -16%. Weighted value moves by a tenth of a cent, and the verdict does not change.
+
+## 26 December 2026: the year-five sale multiple
+
+The project now takes this multiple from past prices of companies with the same growth and margins (`shared/MODEL_GUIDE.md`; inputs in `data/processed/multiple_inputs.json`, written before the run; live in the PastPrices tab). Case odds, sales and margins did not change.
+
+| | Bear | Base | Bull | Weighted | Start buying |
+|---|---|---|---|---|---|
+| 2031 multiple of sales, before | 0.70 | 1.01 | 2.27 | | |
+| 2031 multiple of sales, after | 1.29 | 1.89 | 2.47 | | |
+| Value before | $0.11 | $1.79 | $10.98 | $3.13 | $3.62-4.87 |
+| Value after | $0.20 | $2.94 | $11.20 | $3.77 | $4.12-5.75 |
+| Value with my own named peers, same share rule | $0.04 | $1.81 | $10.74 | $3.06 | $3.56-4.75 |
+
+- **Steps in the weighted value:** new share prices and extra shares -$0.07, new multiples +$0.71.
+- **Gross margin.** The company reports it before depreciation. I take depreciation off for the formula: 25.7% becomes 19.5% in the base, 29.7% becomes 24.6% in the bull. Without that the base multiple would be 2.06.
+- **Shares.** Base 1.37 times today's before, 1.30 after, because new shares sell at a higher price. Bull 1.05 before, 1.20 after. Sales in base and bull only match the record, and like stock pay they get the lower of the market path and the case's own worth. Without them the weighted value would be $3.89. The bear sells because it needs the cash, so it gets the market path less 10% (NewShares tab). That replaced a path I had typed by hand and took $0.05 off the bear.
+- **Bear.** Half of its value is still the break-up. It ends at 5% of today's price, against 53% in the record. I leave it: sales fall 31% below today's because the unnamed customer, the lander program and an engineering contract go.
+- **Range.** With the lower and upper quarter of past prices in base and bull the weighted value is $2.95 and $5.15. The top of the start range is $4.60 and $7.68. The price is above both.
+- **My doubt.** The base multiple looks high. It is 21 times EBITDA before stock pay for a company with no operating profit. York sells at 1.1 times sales and Lanteris was bought at 1.4. With 1.4 the weighted value would be $0.30 lower.
+- **Peers.** All nine listed companies the model already named, none left out. I had seen most of these ratios in another company's file before I fixed the list.

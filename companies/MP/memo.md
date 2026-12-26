@@ -1,6 +1,6 @@
 # MP Materials (MP): a strategic mine at a price that already assumes the good outcome
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that MP becomes the West's main magnet maker. I would start at up to about $22 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of {{date:d}}. On 24 December the stock was indicated about 6% lower after the US and China extended their truce to 10 July 2027.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that MP becomes the West's main magnet maker. I would start at up to about $22 if three things happen first: the notes are converted, mine cost holds under $55 a kilo for two quarters, and Congress funds the floor for more than one year. Confidence: medium that the stock is overpriced, low on the exact value. Prices as of {{date:d}}. With the sale multiples I used before today, it is Avoid too.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -12,9 +12,11 @@
 | Yearly return, 5 years | {{(V('val','Bear')*1.1**3.02/price)**.2-1:p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{(V('val','Bear')*1.1**3.02/price)**.1-1:p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A fair range for the base case alone is $4 to $13, and for the weighted value $10 to $17. The low ends assume that costs stop falling. The high ends assume that management reaches its cost and magnet targets. In the base case the cash flow model gives {{V('dcf','Base'):px}}, and that is a thin remainder: ten years of heavy spending, then a larger value after 2036. The year-five exit gives {{V('pvexit','Base'):px}}. The last column of returns is the return on the weighted price. The plain average of the three five-year returns is {{.25*((V('val','Bear')*1.1**3.02/price)**.2-1)+.5*V('irr5','Base')+.25*V('irr5','Bull'):p}}.
+**How exact is this?** Not very. A fair range for the base case alone is $4 to $13, and for the weighted value $10 to $17. The low ends assume that costs stop falling. The high ends assume that management reaches its cost and magnet targets. In the base case the cash flow model gives {{V('dcf','Base'):px}}, and that is a thin remainder: ten years of heavy spending, then a larger value after 2036. The year-five exit gives {{V('pvexit','Base'):px}}. The plain average of the three five-year returns is {{.25*((V('val','Bear')*1.1**3.02/price)**.2-1)+.5*V('irr5','Base')+.25*V('irr5','Bull'):p}}.
 
-The lowest close of the last five years was $10.49 in August 2024, when MP had no floor and no magnet sales. So do not expect the buy-more range without bad news. That is why I add the trigger above. With those three things in hand I would shift ten points from bear to bull and lift the base to $12. That is worth about $18, or about $21 to $22 counting my odds of the big idea.
+**What changed on 26 December 2026.** One shared formula now sets sale multiples from what past companies with the same growth and margins sold for. It does not fit a mine or a contracted plant like 10X, so here it prices only the first magnet plant. That goes from {{13*(R('mag_eb','Base','FY31')-R('rev_mag','Base','FY31')/R('rev','Base','FY31')*R('co','Base','FY31')):m}} to $700M in the base in 2031, and from $1.6B to $1.3B in the bull. Listed magnet makers sell below the formula, which takes 15% off. The weighted value went from $13.17 to {{V('val','W'):px}} and the start-buying range from $14.56-19.42 to ${{ZV('start',0):n2}}-{{ZV('start',2):n2}}. The price rose from $40.08 to {{price:px2}}.
+
+The lowest close of the last five years was $10.49 in August 2024, when MP had no floor and no magnet sales. So do not expect the buy-more range without bad news. That is why I add the trigger above. With those three things in hand I would shift ten points from bear to bull and lift the base to $12. That is worth about $18, or about $21 counting my odds of the big idea.
 
 The market values MP at about {{mktcap:m}} once every share is counted. Many data sites show about $7B because they miss 58M shares from notes, preferred stock, a warrant and staff awards.
 
@@ -149,11 +151,11 @@ MP has 178.3M common shares. If everything converts there are 244.6M, or 37% mor
 | Government warrant | 11.2M | $30.03, ten years | Net shares when the stock is above that |
 | Staff awards | 2.2M | Unvested stock units | Issued. Part of their cost is also in future stock comp, a small double count |
 
-The stock is 42% above the call price, so MP should use its right. If it never does and the stock falls, the weighted value drops to {{R('w_nc','Base','FY27'):px}} and the bear to {{R('v_nc','Bear','FY27'):px}}. If you deduct the preferred in full in the base case, the weighted value is {{R('w_pf','Base','FY27'):px}}.
+The stock is {{price/28.26-1:p}} above the call price, so MP should use its right. If it never does and the stock falls, the weighted value drops to {{R('w_nc','Base','FY27'):px}} and the bear to {{R('v_nc','Bear','FY27'):px}}. If you deduct the preferred in full in the base case, the weighted value is {{R('w_pf','Base','FY27'):px}}.
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model, with ten more years of fading growth, equally with a year-five exit value. The exit adds three parts: {{K('mx_core'):n}}x EBITDA for the mine and first magnet plant, {{K('mx_tx'):n}}x for 10X, and the floor payments left. Base and bull use the same multiples. They apply to EBITDA before stock comp, so on the after-stock-comp basis that data sites use, 13x is about 15x. Freeport trades at 8x and Albemarle at 6x on that basis. The cash flow model itself implies only {{V('imp','Base'):x}} in the base and {{V('imp','Bull'):x}} in the bull by 2036, so the exit is generous. The discount rate is {{K('wacc'):p}}.
+I weight a ten-year cash flow model, with ten more years of fading growth, equally with a year-five exit value. The exit adds four parts: {{K('mx_core'):n}}x EBITDA for the mine, {{K('mx_tx'):n}}x for 10X, the first magnet plant by the shared formula (2.1x sales in the base, 2.5x in the bull), and the floor payments left. The mine's 13x is over 15x on the basis that data sites use. There Freeport trades at 8x, Southern Copper at 11x and Lynas at 53x. Contracted plants trade at 6x (SunCoke Energy), 8x (Hess Midstream) and 14x (Clearway Energy). At 25x for the mine the weighted value would be $16.87, still Avoid. The cash flow model itself implies only {{V('imp','Base'):x}} in the base and {{V('imp','Bull'):x}} in the bull by 2036, so the exit is generous. The discount rate is {{K('wacc'):p}}.
 
 In the bear case both methods give zero. I use a break-up value instead: the plants are sold at the end of 2029 for 75% of book value and all claims are paid first. At 50% of book, holders get {{R('bk50','Bear','FY27'):px}}. At 100% they get {{R('bk100','Bear','FY27'):px}}.
 
@@ -174,7 +176,7 @@ In the bear case both methods give zero. I use a break-up value instead: the pla
 | Mine cost $5 a kilo lower from 2028 | {{R('v_cl','Base','FY27'):px}} | {{R('w_cl','Base','FY27'):px}} |
 | Mine cost $5 a kilo higher from 2028 | {{R('v_ch','Base','FY27'):px}} | {{R('w_ch','Base','FY27'):px}} |
 
-Jefferies says each $10 is worth about $7 a share. I get about {{R('w_hi','Base','FY27')-V('val','W'):px}}, because the floor and the 30% share absorb much of any change, and I use lower multiples. In separate runs, a price $10 higher, costs $5 lower and 10X on budget together gave a weighted value of about $16. The bull case with Chinese prices at $225 and 10,000 tonnes gave about $52 a share.
+Jefferies says each $10 is worth about $7 a share. I get about {{R('w_hi','Base','FY27')-V('val','W'):px}}, because the floor and the 30% share absorb much of any change. In separate runs, a price $10 higher, costs $5 lower and 10X on budget together gave a weighted value of $15 to $16. The bull case with Chinese prices at $225 and 10,000 tonnes gave about $50 a share. {{HALF}}
 
 ## Catalysts and entry
 
@@ -183,14 +185,14 @@ Jefferies says each $10 is worth about $7 a share. I get about {{R('w_hi','Base'
 - **Mid 2027:** Apple magnet production. **10 July:** the US-China truce ends.
 - **30 September 2027:** the law behind the government deal expires unless Congress renews it.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It bounced from $31.63 on 16 December on trade headlines, and those headlines have now reversed. The trend is down. My buying ranges are far below any support level on the chart.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It bounced from $31.63 on 16 December on trade headlines. The trend is down. My ranges are far below any support level.
 
 ## Main risks to owning it
 
 - **Rare earth prices.** China sets them and can lower them.
-- **Government money.** The floor and 10X both need yearly funding, and a senator has questioned the legal basis.
+- **Government money.** The floor and 10X need yearly funding. A senator questions the legal basis.
 - **Three plants at once.** The heavy circuit, the first magnet plant and 10X are all new to this team.
-- **More claims on the shares.** I expect new borrowing by 2028, and a preferred that is paid before you if things go wrong.
+- **More claims on the shares.** I expect new borrowing by 2028. The preferred is paid before you.
 
 **It is three years on and the stock is down 90%. What happened?** Beijing kept the truce and let output grow. NdPr went back to about {{R('np_q','Bear','FY29'):px}} a kilo. The refinery stayed near {{R('np_t','Bear','FY29'):n}} tonnes. The new administration left the floor out of its budget and stopped 10X with over $1B spent. Cash was down to about {{R('cash','Bear','FY28'):m}} at the end of 2028. The plants were sold, and the government's preferred was paid first.
 
@@ -198,10 +200,9 @@ Jefferies says each $10 is worth about $7 a share. I get about {{R('w_hi','Base'
 
 ## What I could not verify
 
-- **Cost per kilo.** It is not in any filing I read. The figures come from transcripts of conference remarks and my own division. The split into fixed and variable cost is a judgment.
-- **VAT.** The contract is silent, and MP stopped publishing its realised price.
-- **10X economics.** The cost and profit definitions are in schedules that were not filed. Money spent to date is my estimate of $200M. I count $66M of Texas grants and leave out about $135M of tax relief spread over more than ten years.
-- **Magnet margins** at the first plant are my assumption.
-- **Lynas results** come from press summaries, and MP's call remarks from third-party transcripts.
+- **Cost per kilo.** It is in no filing I read. It comes from conference transcripts and my own division.
+- **VAT.** The contract is silent, and MP stopped publishing its realized price.
+- **10X economics.** The cost and profit definitions were not filed. Money spent to date is my estimate of $200M. I count $66M of Texas grants and leave out about $135M of tax relief.
+- **Magnet margins** at the first plant are my assumption. Lynas results come from press summaries.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

@@ -4,7 +4,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
-| By 31 Dec 2026 | Atomiq110 tape-out | Done on time | Slips into 2027 | `a6`; without Atomiq the base value is about $2.30 lower |
+| By 31 Dec 2026 | Atomiq110 tape-out | Done on time | Slips into 2027 | `a6`; without Atomiq the base value is about $2.70 lower |
 | January 2027 | TSMC price rises, up to 10% | 22nm left out | 22nm included | `vc_w` |
 | Q1 2027 | Atomiq110 samples | Outside tests near the best accelerator chips | No outside test, or a poor one | `a6`, bull odds, big idea odds |
 | Early March 2027 (est.) | Q4 results and 10-K | Sales above $44.5M; Garmin back above $7M | Sales outside Whoop under $32M; China above 20% of sales at a lower margin | `g_who`, `g_gar`, `g_chn`; the 10-K may clear up the 2025 customer letters |
@@ -25,4 +25,4 @@ I am negative on the price, so the thesis breaks if:
 2. A second flagship customer moves its main processor to Ambiq, as Garmin did with the Fenix 9 Pro.
 3. Whoop still buys above $7M a quarter at the end of 2027 and its shipments explain it.
 
-None of these alone turns the signal. Even a certain bull case is worth $43, below today's $49.21. On the 25 December build, odds of 20 / 45 / 35 lift the top of the start range to $29.59, and Watch needs $39.37. What would do it is odds of about one in five for the big idea, or a fall in the price to $34.02. The stock moves about 6% on a normal day and fell 61% once since its listing, so a fall of that size can happen.
+None of these alone turns the signal. Even a certain bull case is worth $44, below today's $49.21. On the 26 December build, odds of 20 / 45 / 35 lift the top of the start range to $32.06, and Watch needs $39.37. What would do it is odds of about one in five for the big idea, or a fall in the price to $36.96. The stock moves about 6% on a normal day and fell 61% once since its listing, so a fall of that size can happen.

@@ -485,6 +485,13 @@ For scale, 1.67M cars were fitted in 2024. Cars already signed for 2028 come to 
 
 **Development work.** An average job is worth ₩1.9B for MultiVision, ₩2.2B for FrontVision and ₩4.5B for SurroundVision. Cost per job is not disclosed, but the 12% gross margin of 2022, when all costs of sales were printed, suggests these jobs earn little. [prospectus](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617000171), [2022 audit report](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581)
 
+## What past listings of this kind did when cash ran short (added 26 December 2026)
+
+- **Later share sales:** 171 firms listed on KOSDAQ's technology route in 2021 to 2025, and 27 later sold shares to the public or to all holders. Private sales are not counted. [The Stock](https://www.the-stock.kr/news/articleView.html?idxno=31837), 20 January 2026
+- **Removed:** 5 of 300 since 2005. [Asia Economy](https://view.asiae.co.kr/article/2026090409151204545), 4 September 2026
+- **On the watch list:** 18 of the 72 KOSDAQ firms on it, mostly for losses or lost capital. [Nate](https://news.nate.com/view/20260309n04039), 9 March 2026
+- **Shares under ₩1,000:** in the 90 trading days after a warning, shares may be merged up to 10 for 1, but not if that was done in the year before. [Digital Times](https://www.dt.co.kr/article/12062253), 13 May 2026
+
 ## Accounts: what is in the files and what does not tie
 
 - `accounts.csv` holds the balance sheet, income statement, cash flow and equity changes, line by line. It covers 2021 to 2025 and each 2026 quarter, with 2025 quarters from later comparatives. Year-end 2020 is balance sheet only.

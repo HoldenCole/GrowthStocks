@@ -1,0 +1,161 @@
+{
+ "written": "2026-12-26, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales. Growth and margins from the model as it stood before this change",
+ "company": "HYLN",
+ "circle": "Growth and margins do not depend on the multiple. New shares in the base case do: the price of new shares follows the year-five price, so path.py solves both together",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "sales_m": 11.6,
+    "growth_this_year": 0.3333,
+    "growth_next_year": 0.0,
+    "gross_margin_full_cost": 0.0485,
+    "operating_margin_after_stock_pay": -0.7268,
+    "formula_lower_quartile": 1.23,
+    "formula_middle": 2.02,
+    "formula_upper_quartile": 3.3,
+    "factor": 0.5,
+    "times_sales_without_industry_ratio": 1.01,
+    "industry_factor": 0.963,
+    "used_times_sales": 0.97
+   },
+   "year_ten": {
+    "sales_m": 11.6,
+    "growth_this_year": 0.0,
+    "growth_next_year": 0.0,
+    "gross_margin_full_cost": 0.0627,
+    "operating_margin_after_stock_pay": -0.5845,
+    "formula_lower_quartile": 0.95,
+    "formula_middle": 1.55,
+    "formula_upper_quartile": 2.53,
+    "factor": 0.5,
+    "times_sales_without_industry_ratio": 0.78,
+    "industry_factor": 0.963,
+    "used_times_sales": 0.75,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 0.8,
+   "old_multiple_year_ten": 0.8,
+   "old_how": "Babcock",
+   "own_peer_multiple_for_the_test": 0.8,
+   "own_how": "As before: it came from thirteen named makers of power gear",
+   "shares_year_five_before_m": 234.9,
+   "price_year_five_over_todays_price_before": 0.147
+  },
+  "Base": {
+   "year_five": {
+    "sales_m": 54.6,
+    "growth_this_year": 0.433,
+    "growth_next_year": 0.3562,
+    "gross_margin_full_cost": -0.0451,
+    "operating_margin_after_stock_pay": -0.5477,
+    "formula_lower_quartile": 2.36,
+    "formula_middle": 3.88,
+    "formula_upper_quartile": 6.32,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 3.88,
+    "industry_factor": 0.963,
+    "used_times_sales": 3.73
+   },
+   "year_ten": {
+    "sales_m": 159.4,
+    "growth_this_year": 0.1604,
+    "growth_next_year": 0.1604,
+    "gross_margin_full_cost": 0.1635,
+    "operating_margin_after_stock_pay": -0.0849,
+    "formula_lower_quartile": 1.39,
+    "formula_middle": 2.28,
+    "formula_upper_quartile": 3.71,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.28,
+    "industry_factor": 0.963,
+    "used_times_sales": 2.19,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 2.1,
+   "old_multiple_year_ten": 1.4,
+   "old_how": "Halfway between six weak names and all thirteen",
+   "own_peer_multiple_for_the_test": 2.1,
+   "own_how": "As before: it came from thirteen named makers of power gear",
+   "shares_year_five_before_m": 558.9,
+   "price_year_five_over_todays_price_before": 0.106
+  },
+  "Bull": {
+   "year_five": {
+    "sales_m": 262.3,
+    "growth_this_year": 0.7658,
+    "growth_next_year": 0.5099,
+    "gross_margin_full_cost": 0.2223,
+    "operating_margin_after_stock_pay": -0.1197,
+    "formula_lower_quartile": 3.57,
+    "formula_middle": 5.86,
+    "formula_upper_quartile": 9.55,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 5.86,
+    "industry_factor": 0.963,
+    "used_times_sales": 5.64
+   },
+   "year_ten": {
+    "sales_m": 904.6,
+    "growth_this_year": 0.1381,
+    "growth_next_year": 0.1381,
+    "gross_margin_full_cost": 0.3658,
+    "operating_margin_after_stock_pay": 0.1856,
+    "formula_lower_quartile": 2.8,
+    "formula_middle": 3.83,
+    "formula_upper_quartile": 5.36,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 3.83,
+    "industry_factor": 0.963,
+    "used_times_sales": 3.69,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 4.0,
+   "old_multiple_year_ten": 2.2,
+   "old_how": "Middle of seven power-gear makers that grow or have full order books",
+   "own_peer_multiple_for_the_test": 4.0,
+   "own_how": "As before: it came from thirteen named makers of power gear",
+   "shares_year_five_before_m": 309.3,
+   "price_year_five_over_todays_price_before": 1.584
+  }
+ },
+ "bear_factor": "0.5. Hyliion loses money today on sales of $16M. The 75% of the bear in which the board stops or sells keeps its value. Bear sales in year five are $12M, under the $20M where the past prices begin",
+ "margins": "Gross margin is on full cost: cost per kW counts labor, factory and depreciation. Bull 22.2% in 2031 against 31.8% at Bloom today. The base is at -4.5%. The formula reads any gross margin under 20% as 20%, because it has no such companies, so its base figure is a kind one. Both cases lose money after stock pay in 2031 (-55% and -12%), so the operating margin counts as zero",
+ "band": "Loss-making in year five, so the band is at its widest: half of past companies sold between 0.61 and 1.63 times the middle. Growth is held at 60% in the bull",
+ "exception": {
+  "used": false,
+  "why": "Weak makers of power gear sell far under their formula figure and strong ones at or over it, see industry_peers.csv. The low or high price of a whole field today is not a fact about this company. The price level of the industry now comes in through the industry ratio"
+ },
+ "shares": {
+  "today_m": 178.92,
+  "before": {
+   "Bear": 1.31,
+   "Base": 3.12,
+   "Bull": 1.73
+  },
+  "own_record": "173,313,427 on 4 November 2021 to 178,923,821 on 6 November 2026: 1.03 times, after a buyback (cover pages, https://data.sec.gov/api/xbrl/companyfacts/CIK0001759631.json). The cash in hand covers about two more years, so I do not carry this on",
+  "target": {
+   "Bear": "1.5 for a small loss-maker",
+   "Base": "1.3: met",
+   "Bull": "1.2: met"
+  },
+  "how": "Bear: new shares in 2031 at the year-five price, so they add shares without adding value"
+ },
+ "bear_check": {
+  "row": "Loss, sales under $100M, worst 40%: 0.31 of the start",
+  "reading": "Hyliion sells at 15.7 times sales with all its investments counted as cash. The data site shows 20.2, because it leaves out those that mature later. My bear has 77% odds, so it covers more than the worst 40%"
+ },
+ "chance_of_losing_half": "84% of the bear's 77% = 65%",
+ "industry_ratio": {
+  "added": "26 December 2026, after a message from the project. The other steps were written before it",
+  "ratio": 0.89,
+  "factor": 0.963,
+  "companies": 13,
+  "who": "All thirteen power-gear makers in the multiples table of the model",
+  "file": "data/processed/industry_peers.csv",
+  "disclosure": "I had already looked at most of these ratios when the step was added. So I took the whole list the model named before 26 December and dropped nobody",
+  "year_ten": "The same factor is used for year ten, because the rule uses the same formula there"
+ },
+ "corrected_after_the_run": "bear_check and chance_of_losing_half only: the value over sales first came from a data site that leaves out part of the investments. No multiple, share count or value depends on them"
+}

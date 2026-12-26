@@ -1,21 +1,21 @@
 # Amprius Technologies (AMPX): real growth, but the price needs the best case to be certain
 
-> **Verdict: AVOID at $8.23. It is too dear.** I would start buying at **$1.31 to $1.79** and buy more at **$0.98 to $1.31**. The price would have to fall 78% to reach the top of that range. Even my bull case, in which the company delivers its own plan a year late, is worth $7.77 today. No single dated event would lift the range to the price. Confidence: medium on the word, low on the exact value. Prices as of 24 December 2026.
+> **Verdict: AVOID at $8.23. It is too dear.** I would start buying at **$1.39 to $1.88** and buy more at **$1.04 to $1.39**. The price would have to fall 77% to reach the top of that range. My bull case, in which the company delivers its own plan a year late, is worth $7.57 today. So the price asks for that case to be close to certain, and I give it 7%. No single dated event would lift the range to the price. With my own named peers in place of the project's formula the word is also Avoid, with a top of $1.76. Confidence: medium on the word, low on the exact value. Prices as of 24 December 2026.
 
-**What changed after an independent review.** The word did not: it was Avoid in every run. The top of the range went from $1.55 to $1.79. The reviewer also signs Avoid, with a range of $1.80 to $2.45. My weighted value went from $1.13 (first run) to $1.29 (first draft: share price path +$0.07, a bear sold at even odds +$0.09) to $1.47 now. Up: a true cost gap for clean US cells +$0.14, no second price cut at a ceasefire +$0.07, a new rule for the odds +$0.07, an exit that follows the margin +$0.06, grant cash in a sale +$0.02. Down: the bear sold at 22% odds -$0.11, customers who never pay faster -$0.04, freight -$0.03. The steps add up.
+**What changed on 26 December 2026.** One shared formula now sets every company's sale multiples: what past US companies with the same growth, gross margin and operating margin sold for (1,864 past prices), adjusted for what battery makers fetch today. For 2031 the bear goes from 0.6 to 0.97 times sales, the base from 1.8 to 2.10 and the bull from 3.2 to 3.02. The weighted value went from $1.47 to $1.55 and the top of the range from $1.79 to $1.88. The formula adds $0.27, the adjustment for battery makers takes away $0.22, more new shares take away $0.02, and a buyer who must pay the market price adds $0.04. Without the adjustment the top would be $2.18. The word was Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
+
+The chance of losing half your money in five years is about 45%: 71% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more). My bear is harsher than the record. It ends at 14% of today's price, against 67% for the record's worst two fifths, because its sales end 11% below today's.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 64% | 29% | 7% | |
-| Value per share today | $0.46 | $2.17 | $7.77 | $1.47 |
-| Against price | -94% | -74% | -6% | -82% |
-| Share price in 5 years | $0.93 | $4.84 | $17.88 | $3.25 |
-| Yearly return, 5 years | -35% | -10% | 17% | -17% |
-| Yearly return, 10 years | -19% | -3% | 10% | -7% |
+| Value per share today | $0.52 | $2.37 | $7.57 | $1.55 |
+| Against price | -94% | -71% | -8% | -81% |
+| Share price in 5 years | $1.18 | $5.55 | $16.87 | $3.54 |
+| Yearly return, 5 years | -32% | -8% | 15% | -15% |
+| Yearly return, 10 years | -16% | -1% | 11% | -6% |
 
-**Read the returns with care.** The last column is the return on the average price. The average of the three five-year returns, at their odds, is -24% a year.
-
-**How exact is this?** Not very. The company publishes neither volume nor price per kWh. In the bull case the cash flow model gives $5.52 and the 2031 sale price gives $10.13. In the base case they give $1.51 and $2.74. The gap is wide because buyers pay for sales that do not yet earn much. But the price is so far above all of it that the word does not hang on any one input.
+**How exact is this?** Not very. The company publishes neither volume nor price per kWh. In the bull case the cash flow model gives $5.52 and the 2031 sale price gives $9.55. In the base case they give $1.51 and $3.14. The gap is wide because buyers pay for sales that do not yet earn much. But the price is so far above all of it that the word does not hang on any one input.
 
 ## When to buy: two prices, each a range
 
@@ -23,18 +23,18 @@ The signal today is **too dear**. Start with a small position near fair value. T
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $8.23 | 9.2x | -17% |
-| Start buying | $1.31 to $1.79 | 1.2x in the middle | 13% at the top, 17% in the middle |
-| Buy more | $0.98 to $1.31 | 0.7x in the middle | 24% in the middle |
+| Today | $8.23 | 9.2x | -15% |
+| Start buying | $1.39 to $1.88 | 1.3x in the middle | 13% at the top, 18% in the middle |
+| Buy more | $1.04 to $1.39 | 0.8x in the middle | 25% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
-| Bear | 0.5x | 0.6x | 0.9x |
-| Base | 1.3x | 1.8x | 2.7x |
-| Bull | 2.4x | 3.2x | 4.8x |
-| Fair value per share | $1.31 | $1.47 | $1.79 |
+| Bear | 0.7x | 1.0x | 1.5x |
+| Base | 1.6x | 2.1x | 3.1x |
+| Bull | 2.3x | 3.0x | 4.5x |
+| Fair value per share | $1.39 | $1.55 | $1.88 |
 
-To earn 10% a year from today's price, buyers in FY31 must pay about 8.9x sales in my base case and proportionally more in the bull. I assume 1.8x.
+To earn 10% a year from today's price, buyers in FY31 must pay about 9.8x sales in my base case and proportionally more in the bull. I assume 2.1x.
 
 
 
@@ -42,32 +42,31 @@ To earn 10% a year from today's price, buyers in FY31 must pay about 8.9x sales 
 
 | Change | Weighted value | Top of range | Signal |
 |---|---|---|---|
-| Bull case certain | $7.77 | $9.97 | Start buying |
-| Bull odds of 81% | $6.49 | $8.30 | Start buying, just |
-| Bull odds of 62% | $5.20 | $6.62 | Watch, just |
-| Kinder odds: 30%, 40%, 30% | $3.34 | $4.20 | Avoid |
-| Buyers in 2031 pay 7 times sales | $2.77 | $3.73 | Avoid |
-| US volume grows half as fast again | $2.65 | $3.17 | Avoid |
-| The price premium never erodes | $2.30 | $2.70 | Avoid |
-| **Gross margin +5 points, 19 times EBITDA** | $2.04 | $2.51 | Avoid |
-| Gross margin +5 points, same sales multiple | $1.74 | $2.06 | Avoid |
-| The reviewer's odds: 55%, 35%, 10% | $1.79 | $2.20 | Avoid |
-| No ceasefire before 2037 | $1.59 | $1.93 | Avoid |
-| **My numbers** | $1.47 | $1.79 | **Avoid** |
-| A lasting ceasefire by mid-2027, certain | $1.32 | $1.61 | Avoid |
-| Gross margin -5 points, same sales multiple | $1.22 | $1.53 | Avoid |
-| **Gross margin -5 points, 19 times EBITDA** | $0.96 | $1.15 | Avoid |
-| US volume grows half as fast | $0.88 | $1.09 | Avoid |
+| Bull case certain | $7.57 | $9.53 | Start buying |
+| Bull odds of 85% | $6.60 | $8.29 | Start buying, just |
+| Bull odds of 65% | $5.31 | $6.65 | Watch, just |
+| US volume grows half as fast again | $3.43 | $4.18 | Avoid |
+| Kinder odds: 30%, 40%, 30% | $3.38 | $4.19 | Avoid |
+| Buyers in 2031 pay 7 times sales | $2.98 | $3.84 | Avoid |
+| The price premium never erodes | $2.92 | $3.50 | Avoid |
+| **Gross margin +5 points** | $1.97 | $2.36 | Avoid |
+| The reviewer's odds: 55%, 35%, 10% | $1.87 | $2.29 | Avoid |
+| No ceasefire before 2037 | $1.72 | $2.07 | Avoid |
+| **My numbers** | $1.55 | $1.88 | **Avoid** |
+| My own peers in place of the formula | $1.47 | $1.76 | Avoid |
+| A lasting ceasefire by mid-2027, certain | $1.40 | $1.71 | Avoid |
+| **Gross margin -5 points** | $1.19 | $1.47 | Avoid |
+| US volume grows half as fast | $0.82 | $0.99 | Avoid |
 
-**The margin is the largest hidden bet.** Five points of gross margin move the value by about a sixth if buyers look at sales, and by more than a third if they look at profit. Buyers in 2031 would have to pay 6.5 times my multiples to reach a Watch. The big idea has no odds, so the signal is the same with and without it.
+**The margin counts twice.** Five points of gross margin move the value by about a quarter, because they move both profit and what buyers pay for sales. Buyers in 2031 would have to pay 6 times my multiples to reach a Watch. The big idea has no odds, so the signal is the same with and without it.
 
 **Dated events, and my range after each.**
 
 | Event | When | My odds | Range if it comes | If not |
 |---|---|---|---|---|
-| A first 2027 sales guide of $200M or more | Early March 2027, with the 2026 results (my estimate) | 9% | $4.00 to $5.84 | $1.03 to $1.38 |
-| China brings back export rules for strong cells | From 10 January 2027 | Not guessed | $1.02 to $1.48 | About as now |
-| A ceasefire that holds | By mid-2027 | 15% | $1.17 to $1.61 | Slightly above now |
+| A first 2027 sales guide of $200M or more | Early March 2027, with the 2026 results (my estimate) | 9% | $4.05 to $5.77 | $1.12 to $1.49 |
+| China brings back export rules for strong cells | From 10 January 2027 | Not guessed | $0.99 to $1.40 | About as now |
+| A ceasefire that holds | By mid-2027 | 15% | $1.24 to $1.71 | Slightly above now |
 
 The first line moves only the odds of the cases. The company guides low: its first guide for 2026 was $125M and the year will end near $145M. On that habit my base would first guide about $172M and my bull about $204M. So I give a guide of $200M a chance of 1% in the bear, 15% in the base and 60% in the bull. Even a good guide leaves the range below the price, so there is no event to wait for.
 
@@ -77,7 +76,7 @@ The first line moves only the odds of the cases. The company guides low: its fir
 2. **Orders do not yet back the next jump.** Signed orders in hand fell from $53.3M to $46.0M in a year while sales nearly doubled. That is 3.5 months of sales, down from 7.5. New orders over four quarters were 0.94 of sales.
 3. **It is a hardware business at a 27% gross margin.** Partners make the cells. Freight alone eats 11% of sales. The 2030 goal is only "above 30%".
 4. **The lead is thin.** A rival's June 2026 table shows SES AI at 396 Wh per kilo and Amprius at 395. Enovix and SES AI double and triple their Korean lines by mid-2027.
-5. **The price is not thin.** You pay 9.2x sales. The middle of 16 battery and drone-parts makers is 1.7x. EnerSys is buying Ultralife for 1.7. At the peer middle, today's sales would support about $1.89 a share. Fourteen similar companies were worth 2.8 times their starting sales five years later, or 1.7 without Plug Power (the reviewer's count; I rechecked the three largest). For Amprius that means about $1.60 today, or $1.10 without Plug. The bar is not set too high.
+5. **The price is not thin.** You pay 9.2x sales. The middle of 16 battery and drone-parts makers is 1.7x. EnerSys is buying Ultralife for 1.7. At the peer middle, today's sales would support about $1.89 a share. Fourteen similar companies were worth 2.8 times their starting sales five years later, or 1.7 without Plug Power (the reviewer's count; I rechecked the three largest). For Amprius that means about $1.60 today, or $1.10 without Plug. That is close to my value, so the bar is not set too high.
 
 ![Value per share by scenario against today's price](charts/value.png){5.0}
 
@@ -112,7 +111,7 @@ EBITDA is profit before interest, tax, depreciation and stock pay. My figures fo
 
 ## If the future arrives: the battery of everything that flies
 
-Drones that stay up twice as long, electric aircraft and walking robots all want the lightest battery there is. A firm hired by the company puts five target markets at $35B in 2035. Suppose Amprius sells a tenth of that: $3.5B at a 15% margin. That would be worth $32 a share in ten years, or $10.29 today. Today's price needs 77% odds of it.
+Drones that stay up twice as long, electric aircraft and walking robots all want the lightest battery there is. A firm hired by the company puts five target markets at $35B in 2035. Suppose Amprius sells a tenth of that: $3.5B at a 15% margin. That would be worth $32 a share in ten years, or $10.29 today. Today's price needs 76% odds of it.
 
 **I give it no odds and leave it out.** Sales would have to grow 24 times in ten years. None of the 14 similar companies I counted did that. On a wide list of 121 makers one did: Tesla. The company itself says robots bring "no meaningful revenue". Archer, the air-taxi maker, uses a rival's cells.
 
@@ -136,7 +135,7 @@ Amprius designs lithium cells with silicon in place of graphite. They store more
 
 2025 includes a $22.5M charge for a Colorado plant that was dropped.
 
-**Volume and price are my split, not facts.** Prices are bounded: $350 per kWh is the company's long-run floor for cells, packs sell at $600 to $1,300, and the US line is planned at about $700. An ordinary pack costs $117. I start at 501 on average, which makes 2026 volume about 290 MWh. The range is 207 to 414. With sales held fixed, a start at $350 gives a weighted value of $1.56 and a start at $700 gives $1.41. The split hardly matters. The speed at which the premium erodes does.
+**Volume and price are my split, not facts.** Prices are bounded: $350 per kWh is the company's long-run floor for cells, packs sell at $600 to $1,300, and the US line is planned at about $700. An ordinary pack costs $117. I start at 501 on average, which makes 2026 volume about 290 MWh. The range is 207 to 414. With sales held fixed, a start at $350 gives a weighted value of $1.67 and a start at $700 gives $1.47. The split hardly matters. The speed at which the premium erodes does.
 
 **Sales by region, base case.**
 
@@ -164,8 +163,8 @@ Amprius designs lithium cells with silicon in place of graphite. They store more
 | Sales | 73 | 145 | 199 | 248 | 394 | 551 |
 | Cash gross margin | 12% | 26% | 29% | 31% | 30% | 30% |
 | EBITDA before stock pay | -35 | -7 | 3 | 18 | 50 | 83 |
-| Free cash flow | -36 | -63 | -18 | -0.4 | 31 | 58 |
-| Shares, millions | 131 | 152 | 163 | 167 | 177 | 191 |
+| Free cash flow | -36 | -63 | -18 | -0.3 | 33 | 60 |
+| Shares, millions | 131 | 152 | 163 | 170 | 191 | 202 |
 
 **Past pace beside future pace.** Sales grew 167% in 2024, 202% in 2025 and about 99% in 2026. My base case has 37% in 2027, 24% in 2028 and 13% in 2031. The bull case has 61%, 56% and 24%. Much of the 2025 jump was Ukraine, where sales rose from $6.4M to $33.0M. I do not expect that to repeat.
 
@@ -180,17 +179,17 @@ Amprius designs lithium cells with silicon in place of graphite. They store more
 | | Bear | Base | Bull |
 |---|---|---|---|
 | Shares sold in 2027 | $50M | $50M | $50M |
-| At an average price of | $4.38 | $5.39 | $8.71 |
-| Cash at the end of 2028 | $86M | $87M | $88M |
-| Growth in shares a year, 2026 to 2031 | 5.3% | 3.2% | 1.6% |
+| At an average price of | $4.42 | $5.52 | $8.56 |
+| Cash at the end of 2028 | $86M | $100M | $118M |
+| Growth in shares a year, 2026 to 2031 | 4.7% | 4.7% | 3.0% |
 
-**Why fewer new shares than before.** The count grew about 16% a year from 2022. That paid for the Colorado plan, for yearly operating losses of up to $47M and for the end of old warrants. The plan is gone, partners own the plants and the loss is small. The company filed a new open shelf in October, and the shares have risen 44% in a month. So I assume it sells $50M in 2027 in every case, because the board cannot know which case it is in. After the sale each case has enough cash. Warrants on 10.5M shares end on 14 September 2027. They need $11.50, and no case is there by then.
+**New shares.** The count grew about 16% a year from 2022. That paid for the Colorado plan, for yearly operating losses of up to $47M and for the end of old warrants. The plan is gone, partners own the plants and the loss is small. The company filed a new open shelf in October, and the shares have risen 44% in a month. So I assume it sells $50M in 2027 in every case, because the board cannot know which case it is in. After that sale no case needs cash. But past companies grew their share count about 1.3 times in five years, and this one 1.74 times in four. So base and bull also sell shares in 2028 to 2031, at the price of the case, to reach 1.3 and 1.2 times. The money stays in the company. Warrants on 10.5M shares end on 14 September 2027. They need $11.50, and no case is there by then.
 
 ![Free cash flow and net cash by case](charts/cash.png){5.4}
 
 ## Valuation and scenarios
 
-I value each case three ways: a ten-year cash flow model, a sale price in 2031, and a sale of the company at the end of 2028. The weight of the last is my odds of it. The discount rate is 12%. That is 7 points above the 10-year Treasury: losses, one product and supply from China, but no debt. At 10% the weighted value is $1.71, at 14% it is $1.30.
+I value each case three ways: a ten-year cash flow model, a sale price in 2031, and a sale of the company at the end of 2028. The weight of the last is my odds of it. The discount rate is 12%. That is 7 points above the 10-year Treasury: losses, one product and supply from China, but no debt. At 10% the weighted value is $1.81, at 14% it is $1.36.
 
 | | What happens | Sales 2031 | EBITDA 2031 | Sold by 2028 |
 |---|---|---|---|---|
@@ -198,7 +197,7 @@ I value each case three ways: a ten-year cash flow model, a sale price in 2031, 
 | Base (29%) | Amprius keeps its share of a fast market while prices slide. North America becomes the largest region | $394M | $50M | 15% |
 | Bull (7%) | The company's plan, about a year late. The US line fills in 2028 and 2029, and clean cells stay scarce | $846M | $163M | 5% |
 
-**Why these odds.** I counted. The main list holds the 14 makers of electrical and aircraft hardware in SEC data that had sales of $50M to $300M and grew 40% or more in a year from 2010 to 2020. Bankruptcies and takeovers are in. I add no company by hand.
+**Why these odds.** I counted. The main list holds the 14 makers of electrical and aircraft hardware in SEC data that had sales of $50M to $300M and grew 40% or more in a year from 2010 to 2020. Bankruptcies and takeovers are in.
 
 | Five years later | Rule | Main list | Wide list of 157 | My odds |
 |---|---|---|---|---|
@@ -206,9 +205,9 @@ I value each case three ways: a ten-year cash flow model, a sale price in 2031, 
 | Nearest my base | Sales 1.5 to 3.8 times | 4 (29%) | 26% | 29% |
 | Nearest my bull | Sales 3.8 times or more | 1 (7%) | 8% | 7% |
 
-A company with EBITDA below zero drops one case. I changed the rule once, after the review: the first one filed Tesla and Pure Storage as base. The one bull is Microvast. The nine bears include A123 and Ecotality, both bankrupt, and Plug Power, whose sales grew 3.6 times at a loss. Small moves of the rule give the bull 5% to 12% on the wide list. At 12%, on growth alone, the weighted value is $1.84.
+A company with EBITDA below zero drops one case. The one bull is Microvast. The nine bears include A123 and Ecotality, both bankrupt. Small moves of the rule give the bull 5% to 12% on the wide list. At 12%, on growth alone, the weighted value is $1.90.
 
-**What buyers pay.** In 2031 I use 19 times EBITDA after stock pay, turned into a sales multiple. So the multiple follows from the margin of the case: 1.77 times sales in the base and 3.17 in the bull. Nineteen is the middle of seven profitable names, from EnerSys (8.3) to Kratos (57.5), and about what EnerSys pays for Ultralife. The bear earns almost nothing. It gets 0.6 times sales, the middle of six battery makers in trouble. A sale of the company gets the odds of the lists: 34 of 157 were bought (22%, bear) and 2 of 14 (14%, base).
+**What buyers pay.** In 2031 I use 2.10 times sales in the base and 3.02 in the bull, from the formula. The bear gets 0.8 of its formula figure: 0.97. Base and bull equal 23 and 18 times EBITDA after stock pay. Eleven battery makers sell at half of what the formula says today (middle; from 0.04 for SES AI to 2.1 for Enovix). Part of such a gap lasts, so I take 0.79 of the formula. The evidence for that step is thin. Half of past companies sold between 0.73 and 1.40 times the formula, which gives $1.33 to $1.91. A sale of the company gets the odds of the lists: 34 of 157 were bought (22%, bear) and 2 of 14 (14%, base). The buyer pays at least the share price of the case.
 
 ## Catalysts and entry
 
@@ -218,20 +217,20 @@ A company with EBITDA below zero drops one case. I changed the rule once, after 
 - **Mid-2027:** SES AI and Enovix finish their new Korean lines. Watch prices.
 - **14 September 2027:** all warrants end.
 
-**Chart.** The stock is 66% below its 52-week high and 34% below its 200-day average. It rose 44% in the last month, and a share sale into that strength would be sensible for the company.
+**Chart.** The stock is 66% below its 52-week high and 34% below its 200-day average.
 
 ## Main risks to owning it
 
-- **Price pressure.** If the premium erodes 5 points a year faster, the weighted value falls to $1.04. If China cuts off supply and cells cost 10% more, it falls to $1.17.
+- **Price pressure.** If the premium erodes 5 points a year faster, the weighted value falls to $0.97. If China cuts off supply and cells cost 10% more, it falls to $1.13.
 - **Supply.** There are no published volume promises from the makers or from Berzelius. The former chief executive sits on the board of both Amprius and Berzelius.
 - **Customers.** Three made 49% of sales in the third quarter, and three owe 64% of unpaid bills.
 - **Trust.** A short seller doubts the light-vehicle orders. I found no detailed answer from the company. Sales booked before delivery have been zero since the second quarter.
 
 **It is three years on and the stock is down almost 90%. What happened?** SES AI and Molicel matched the cell at a lower price. The average price fell from 501 to 388 dollars per kWh. A ceasefire cut war orders, and sales fell from $155M in 2027 to $119M in 2029. The company lost $24M in 2027 and $17M in 2028. It still had $86M of cash, and a larger battery maker paid about a dollar a share for it.
 
-**Risks to being out.** The bull case may simply happen. Drone shares can also double on mood. That is a reason not to short it, not a reason to pay.
+**Risks to being out.** The bull case may simply happen. Drone shares can also double on mood.
 
-**What would make me a buyer.** A price inside $1.31 to $1.79 with the facts unchanged. Or a run of proof that would change the odds: four quarters of new orders at 1.3 times sales or more, a gross margin above 32% without grants, and the US line on time.
+**What would make me a buyer.** A price inside $1.39 to $1.88 with the facts unchanged. Or a run of proof that would change the odds: four quarters of new orders at 1.3 times sales or more, a gross margin above 32% without grants, and the US line on time.
 
 **If you own it, I would sell now.** If you hold on anyway, leave on: quarterly sales below $35M, a gross margin below 22%, or new orders below 0.7 of sales for two quarters running. None of these happens in my base case.
 

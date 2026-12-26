@@ -1,0 +1,235 @@
+{
+ "live": {
+  "written": "26 December 2026, after the second review. Inputs in data/spot_check.md part 9, before the run. This block is live; the blocks below it are the record of the two earlier steps",
+  "cases": {
+   "Bear": {
+    "y2031": {
+     "growth_this_year": 0.0018,
+     "growth_next_year": 0.0029,
+     "gross_margin_full_cost": 0.5603,
+     "operating_margin_after_stock_pay": 0.1364,
+     "used_times_sales": 2.59
+    },
+    "y2036": {
+     "growth_this_year": -0.0002,
+     "growth_next_year": -0.0002,
+     "gross_margin_full_cost": 0.5611,
+     "operating_margin_after_stock_pay": 0.1357,
+     "used_times_sales": 2.57
+    }
+   },
+   "Base": {
+    "y2031": {
+     "growth_this_year": 0.0741,
+     "growth_next_year": 0.0747,
+     "gross_margin_full_cost": 0.5955,
+     "operating_margin_after_stock_pay": 0.1796,
+     "used_times_sales": 4.38
+    },
+    "y2036": {
+     "growth_this_year": 0.044,
+     "growth_next_year": 0.044,
+     "gross_margin_full_cost": 0.5929,
+     "operating_margin_after_stock_pay": 0.205,
+     "used_times_sales": 4.23
+    }
+   },
+   "Bull": {
+    "y2031": {
+     "growth_this_year": 0.1691,
+     "growth_next_year": 0.1559,
+     "gross_margin_full_cost": 0.6193,
+     "operating_margin_after_stock_pay": 0.23,
+     "used_times_sales": 6.08
+    },
+    "y2036": {
+     "growth_this_year": 0.0708,
+     "growth_next_year": 0.0708,
+     "gross_margin_full_cost": 0.6327,
+     "operating_margin_after_stock_pay": 0.2696,
+     "used_times_sales": 5.37
+    }
+   }
+  },
+  "industry_ratio": {
+   "peers": 15,
+   "ratio": 0.864,
+   "power_one_third": 0.953,
+   "out": "Integer: bought by KKR on 17 November 2026 (https://stockanalysis.com/stocks/itgr/). Penumbra: trades at Boston Scientific's offer, EU clearance on 18 December 2026 (https://stockanalysis.com/stocks/pen/). It is a fact about their prices, not about their ratios (1.50 and 1.41)"
+  },
+  "own_peer_multiples": [
+   1.59,
+   4.5,
+   6.17
+  ],
+  "share_growth_target": [
+   1.2,
+   1.25,
+   1.2
+  ],
+  "odds": [
+   0.32,
+   0.36,
+   0.32
+  ],
+  "chance_of_losing_half": "shared/scripts/half.py: 15% (16% from my cases, 10% from the record)"
+ },
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "unit": "enterprise value over sales",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": -0.0294,
+    "growth_next_year": -0.0282,
+    "gross_margin_full_cost": 0.5439,
+    "operating_margin_after_stock_pay": 0.0399,
+    "formula_middle": 2.6,
+    "used_times_sales": 1.98,
+    "as_ebitda_after_stock_pay": 16.9,
+    "used_before_the_industry_ratio": 2.08
+   },
+   "y2036": {
+    "growth_this_year": -0.0231,
+    "growth_next_year": -0.0231,
+    "gross_margin_full_cost": 0.5199,
+    "operating_margin_after_stock_pay": 0.0424,
+    "formula_middle": 2.55,
+    "used_times_sales": 1.95,
+    "as_ebitda_after_stock_pay": 16.1,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 2.04
+   },
+   "factor": "0.8: the company earns money today",
+   "old_multiple": 1,
+   "old_how": "Halfway between the case's own later cash flows (0.43 times sales) and three former fast growers (1.59)",
+   "own_peer_multiple_for_the_test": 1.59,
+   "own_how": "Average of Inspire 1.44, Tandem 1.38 and Treace 1.94 times sales",
+   "share_growth_before": 1.413
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0765,
+    "growth_next_year": 0.0786,
+    "gross_margin_full_cost": 0.5954,
+    "operating_margin_after_stock_pay": 0.1983,
+    "formula_middle": 4.78,
+    "used_times_sales": 4.56,
+    "as_ebitda_after_stock_pay": 18.8,
+    "used_before_the_industry_ratio": 4.78
+   },
+   "y2036": {
+    "growth_this_year": 0.046,
+    "growth_next_year": 0.046,
+    "gross_margin_full_cost": 0.5925,
+    "operating_margin_after_stock_pay": 0.228,
+    "formula_middle": 4.65,
+    "used_times_sales": 4.43,
+    "as_ebitda_after_stock_pay": 16.8,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 4.65
+   },
+   "factor": "1: the middle",
+   "old_multiple": 3.65,
+   "old_how": "12.5 times EBITDA before stock pay: halfway between the case's own later cash flows (8.8) and 17 peers (16.0)",
+   "own_peer_multiple_for_the_test": 4.68,
+   "own_how": "17 device makers, losers in: average of the middle EV/EBITDA of those with profits (19.4) and the middle EV/sales of all (4.65) over the case's margin. No cash flow of the model in it",
+   "share_growth_before": 1.078
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1736,
+    "growth_next_year": 0.1606,
+    "gross_margin_full_cost": 0.6189,
+    "operating_margin_after_stock_pay": 0.2589,
+    "formula_middle": 6.79,
+    "used_times_sales": 6.47,
+    "as_ebitda_after_stock_pay": 22.0,
+    "used_before_the_industry_ratio": 6.79
+   },
+   "y2036": {
+    "growth_this_year": 0.0726,
+    "growth_next_year": 0.0726,
+    "gross_margin_full_cost": 0.6325,
+    "operating_margin_after_stock_pay": 0.303,
+    "formula_middle": 5.97,
+    "used_times_sales": 5.69,
+    "as_ebitda_after_stock_pay": 17.3,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 5.97
+   },
+   "factor": "1: the middle",
+   "old_multiple": 6.04,
+   "old_how": "18.0 times EBITDA before stock pay: halfway between own later cash flows (14.2) and the upper quarter of the peers (22.2)",
+   "own_peer_multiple_for_the_test": 7.43,
+   "own_how": "Same with the upper quarter (27.3 and 6.86)",
+   "share_growth_before": 1.147
+  }
+ },
+ "exception": {
+  "used": false,
+  "why": "No fact is left that growth and margins do not show and that three listed companies share. The limit on donors is in growth. Flights at thin margins are in gross margin. The planes are in depreciation, so in operating margin. The bundling ruling is in the bear case and in the flip table"
+ },
+ "margins_checked": {
+  "gross": "Full cost. Cost of revenue in the accounts holds planes, pilots, surgeons, factory staff and their depreciation. Reported: 60% in 2025 and 58.5% in Q3 2026. Base 59.5%",
+  "operating": "After stock pay and depreciation. Reported: 18% in 2025, 11.9% over the last four quarters. Base has 19.8% in 2031, above its best year. The brokers have about 20% for 2029",
+  "record": "US companies outside drugs with a gross margin of 52% to 67%, sales of $0.5B to $3B and growth of 0% to 16% (112 rows, 42 companies, 2013 to 2026): middle operating margin 14.2%, quarters 5.9% and 21.3%. So 30% of them reached 19.8%. For the bull (52% to 70%, growth 10% to 28%, 96 rows, 49 companies): middle 15.2%, and 23% reached 25.9%",
+  "record_source": "The rows behind screen/frontier/multiples.md, section 8 (SEC XBRL frames)",
+  "reading": "Both margins are on the kind side of the record. They stay, because the brief changes multiples only. With 14.2% in base the formula gives 4.34, not 4.78. The effect on value is a what-if in WhatIf"
+ },
+ "circle": "None in the multiple: growth and margins do not depend on it. But two older rules follow the price of the case. (1) Shares are issued at the path through the case's own 2031 and 2036 prices. (2) The notes turn into shares if the case stands above $94 on 1 June 2028. With the higher multiple base passes $94. So its notes become shares, and the second loan of $200M is not needed. That is the rule as written on 25 December",
+ "shares": {
+  "record": {
+   "2021-10-31": 27768313,
+   "2026-11-02": 34733883,
+   "growth": 1.251,
+   "source": "Cover pages of the 10-Qs: https://data.sec.gov/api/xbrl/companyfacts/CIK0001756262.json, copy in shared/data/raw/facts_TMDX.json",
+   "note": "About 3.8M of the 7.0M came between July and October 2022, when it sold stock"
+  },
+  "measure": "Diluted shares at the end of 2031 over diluted shares today (36.25M)",
+  "target": {
+   "Bear": "1.20. Written before the run as \"1.41 already, unchanged\". The first run showed that the higher bear price makes stock pay cost fewer shares: 1.19. So 0.11M shares a year are sold here too",
+   "Base": "1.25, its own record",
+   "Bull": "1.20, the best fifth of past companies: it funds itself"
+  },
+  "how": "What stock pay and the notes do not reach is sold in equal numbers in 2029, 2030 and 2031 at the case's own price. The cash stays in the company"
+ },
+ "bear_check": {
+  "row": "Earning at the start, worst 40%: average worth 0.77 of the start price after five years. All companies: 0.55",
+  "my_estimate": "About 0.26 of the price before the run, with 51 million shares. 0.30 after it, with 43.5 million",
+  "reading": "Far below the record. Bear sales fall by a fifth from 2026 to 2031, while sales in the worst third of the record grew 1.4 times. I leave them, because the case names its causes: fewer donors, a cheaper rival, and the end of the bundle after the court ruling. The size of this choice goes in the memo"
+ },
+ "chance_of_losing_half": "Bear odds of 42% x 23% (it earns money today) = 10%. From the record, not from the model",
+ "industry_ratio": {
+  "added": "26 December 2026, second step, after the first run: the rule gained this input (MODEL_GUIDE, point 3)",
+  "peers": "The 17 US device makers the model named in its ExitCheck tab on 24 December 2026, all of them, in that order: Merit Medical, Integer, LivaNova, Haemonetics, LeMaitre Vascular, Globus Medical, Edwards Lifesciences, Artivion, Penumbra, iRhythm, Inspire Medical, SI-BONE, Tandem Diabetes, Glaukos, Axogen, Treace Medical, Procept BioRobotics",
+  "note": "Listed before I saw any ratio. They are makers of medical devices, not of organ machines: no other US-listed company makes those. XVIVO, Getinge and Terumo were not in the model's list and are not added, because 17 are enough",
+  "ratio": 0.866,
+  "power_one_third": 0.953,
+  "file": "data/processed/industry_peers.csv: StockAnalysis pages, close of 24 December 2026. Growth this year = last 12 months. Growth next year = analysts' next 12 months over the last 12",
+  "multiples_before_this_step": {
+   "y2031": [
+    2.08,
+    4.78,
+    6.79
+   ],
+   "y2036": [
+    2.04,
+    4.65,
+    5.97
+   ]
+  },
+  "multiples_with_it": {
+   "y2031": [
+    1.98,
+    4.56,
+    6.47
+   ],
+   "y2036": [
+    1.95,
+    4.43,
+    5.69
+   ]
+  }
+ }
+}

@@ -39,3 +39,37 @@ A fresh reader attacked the model. Full text: `data/skeptic_raw.md`. The reader 
 **Not confirmed.** What holders of Hyzon got. The cost of a KARNO unit. What AEP pays for the first 190 MW. The Enverus article behind the big idea.
 
 **Strongest argument against my verdict, which I accept as unresolved:** a rival has just sold 190 MW to a utility, buyers are short of power, and one firm order can multiply a small company. If the bull were certain and reached 160 MW in 2031, the shares would be worth $2.62 today. My Avoid says that is unlikely, not impossible.
+
+## 26 December 2026: the year-five sale multiple
+
+A study of 1,864 past prices (`screen/frontier/multiples.md`, section 8) gave one formula for what buyers pay. It now holds for every company outside drugs. I wrote the inputs down before the run (`data/processed/multiple_inputs.json`) and kept what came out. Later the same day the project added one step, an industry ratio. Both runs are shown.
+
+| Per share, US$ | Before today | Formula alone | Formula and industry ratio: now |
+|---|---|---|---|
+| Sale multiple 2031, times sales: bear / base / bull | 0.80 / 2.10 / 4.00 | 1.01 / 3.88 / 5.86 | 0.97 / 3.73 / 5.64 |
+| Same, 2036 | 0.80 / 1.40 / 2.20 | 0.78 / 2.28 / 3.83 | 0.75 / 2.19 / 3.69 |
+| Bear / base / bull value | 0.15 / 0.17 / 1.26 | 0.15 / 0.24 / 1.96 | 0.15 / 0.24 / 1.87 |
+| Weighted value | 0.28 | 0.38 | 0.37 |
+| With the big idea | 0.37 | 0.47 | 0.46 |
+| Start buying | 0.32 to 0.42 | 0.42 to 0.58 | 0.42 to 0.56 |
+| Buy more | 0.26 to 0.32 | 0.32 to 0.42 | 0.31 to 0.42 |
+| Top after a firm order of 5 MW | 1.35 | 2.13 | 2.04 |
+| Signal at $2.06 | Avoid, too dear | Avoid by price; a Watch on that one event | Avoid, too dear |
+
+**The word is close to a change.** A firm order of 5 MW or more by the end of 2027 would bring the top to 2.04, two cents under the price. The rule for a Watch asks that an event lifts the range to the price, so the word stays Avoid. A price of 2.04 or less would make it a Watch on that event. I give the order 12%.
+
+**With my own named peers the word is Avoid:** 0.28 weighted, top of 0.44.
+
+**The industry ratio is 0.89, so the factor is 0.96.** I took all thirteen power-gear makers this model had named and left none out. I had already seen their ratios when the step was added.
+
+**The band is at its widest.** All three cases lose money in 2031. The quarter marks of past companies give 0.26 to 0.54. **I think the base multiple is too high.** The base has a gross margin of -4.5% in 2031, and the formula has no such companies. It hardly matters: with the base back at 2.1 times the weighted value is 0.01 lower. Bear sales in 2031 are $12M, under the $20M where the past prices begin.
+
+**Bear factor 0.5,** because Hyliion loses money on sales of $16M. The 75% of the bear in which the board stops or sells keeps its value. My bear ends at 15% of today's price. The record's worst 40% of small loss-makers ended at 31%. Mine is harsher, because bear sales in 2031 are 0.73 times today's.
+
+**Chance of losing half: about 65%,** which is 84% of the bear's 77%, from the record. The data site shows 20.2 times sales, which would put it at 77%. But that figure leaves out the investments that mature later. With all $121M counted the stock sells at 15.7 times.
+
+**Shares.** The bear now grows 1.5 times: $10M of shares sold in 2031 at that year's price. Base and bull were over the rule. They now sell fewer shares, because the price path is higher: 1.87 and 1.45 times today's count in 2031, not 3.12 and 1.73.
+
+**What follows.** The big idea uses the bull's 2036 count plus 100M. That count fell from 334M to 273M, so the idea now has 373M shares and is worth 5.31 today, not 4.55. This adds 0.02 to the value with the idea.
+
+**The second calculation,** rerun with the new multiples, gives 0.16, 0.26, 1.75 and 0.36 weighted, against 0.15, 0.24, 1.87 and 0.37.

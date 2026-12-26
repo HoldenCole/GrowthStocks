@@ -174,23 +174,47 @@ def peer_tab(m, ws):
     for c in 'BCDE': ws.column_dimensions[c].width = 15
 
 STRESS = [
-    ('As modelled', 8.16, 44.33, 103.01, 47.03),
-    ('Discount rate 9.5%', 8.71, 48.77, 114.63, 51.93),
-    ('Discount rate 12%', 7.51, 39.21, 90.06, 41.45),
-    ('AI revenue 15% lower every year (FY27 at the $100M guide in base)', 7.67, 38.95, 90.85, 41.51),
-    ('All revenue 5% higher every year (FY27 beats guidance by about 9% in base)', 9.25, 49.51, 112.46, 52.04),
-    ('Stock comp three points of revenue higher every year', 7.14, 42.46, 100.56, 45.25),
-    ('Fixed selling and overhead cost grows 8% a year in base after FY27', 8.16, 39.17, 103.01, 44.18),
-    ('Bear exit at 3.0x sales instead of 2.0x', 10.27, 44.33, 103.01, 47.55),
-    ('Four kind changes together: revenue +5%, 9.5% rate, bear at 3.0x, odds 20/50/30', 12.16, 54.3, 124.85, 67.03),]
+    ('As modeled', 8.60, 41.73, 92.35, 43.57),
+    ('Discount rate 9.5%', 9.18, 46.05, 103.50, 48.32),
+    ('Discount rate 12%', 7.92, 36.77, 80.07, 38.22),
+    ('AI revenue 15% lower every year (FY27 at the $100M guide in base)', 8.10, 37.61, 82.62, 39.24),
+    ('All revenue 5% higher every year (FY27 beats guidance by about 9% in base)', 9.71, 45.50, 99.69, 47.39),
+    ('Stock comp three points of revenue higher every year', 7.41, 38.72, 87.69, 40.69),
+    ('Fixed selling and overhead cost grows 8% a year in base after FY27', 8.60, 38.93, 92.42, 42.04),
+    ('Operating margin of zero when the FY31 multiple is set (base 4.46x, bull 5.38x)', 8.60, 39.68, 82.40, 40.45),
+    ('FY31 multiples without the industry ratio (2.23x, 4.18x, 5.86x)', 7.81, 38.59, 85.37, 40.25),
+    ('My own peer multiples from before 26 December 2026 (2.0x, 5.31x, 8.45x)', 7.39, 42.97, 101.38, 45.76),
+    ('Four kind changes together: revenue +5%, 9.5% rate, bear at 3.0x, odds 20/50/30', 10.96, 50.11, 111.51, 60.70),]
 def stress_tab(m, ws):
-    m.title('StressTests', 'One change at a time: value per share', 'Full re-runs of this model on 24 December 2026. Static results: re-run after any change to inputs.')
+    m.title('StressTests', 'One change at a time: value per share', 'Full re-runs of this model on 26 December 2026. Where sales or costs change, the FY31 multiples follow the shared formula again. Static results: re-run after any change to inputs.')
     m.head(ws, 4, ['Change', 'Bear', 'Base', 'Bull', 'Weighted'])
     for i, (lab, *v) in enumerate(STRESS):
         m.put(ws, 5+i, 1, lab)
         for j, x in enumerate(v): m.put(ws, 5+i, 2+j, x, 'px', '0000FF')
     ws.column_dimensions['A'].width = 70
     for c in 'BCDE': ws.column_dimensions[c].width = 13
+
+EXIT_ROWS = [('Bear, FY31', 'Bear', 5, .8, 'exit_s5', 2.0, 'Twist loses money today, on sales over $100M: 0.8 times the middle'), ('Base, FY31', 'Base', 5, 1, 'exit_s5', 5.31, 'Before: 25 times EBITDA before stock pay'), ('Bull, FY31', 'Bull', 5, 1, 'exit_s5', 8.45, 'Before: 30 times EBITDA before stock pay'),
+    ('Bear, FY36', 'Bear', 10, .8, 'exit_s10', 1.8, 'Moves only the ten-year return'), ('Base, FY36', 'Base', 10, 1, 'exit_s10', 5.37, 'Before: 18 times EBITDA'), ('Bull, FY36', 'Bull', 10, 1, 'exit_s10', 7.52, 'Before: 21 times EBITDA')]
+NOTES = ['Industry ratio: eight makers of laboratory tools and DNA sell at 1.70 times their own formula value today, from 0.98 (Bruker) to 3.64 (10x Genomics). It counts to the power one third, because only part of such a gap lasts five years. All multiples rise 19%.', 'Growth in the year after FY36 is the first step of the fade to long-run growth.']
+def exitmult(m, ws):
+    """Year-five and year-ten sale multiples by the shared formula (shared/scripts/fair_multiple.py), worked out live from each case's own growth and margins."""
+    m.title('ExitMultiple', 'How the sale multiples are set', 'Shared rule of 26 December 2026: what past companies sold for with the same growth and margins (screen/frontier/multiples.md, section 8). It explains about a third of the spread, so one multiple can be far off.')
+    m.head(ws, 4, ['Case and year', 'Growth that year', 'Growth the year after', 'Gross margin', 'Operating margin after stock pay', 'Formula, middle', 'Times the industry ratio, to the power one third', 'Part of it used', 'Result', 'Used in the model', 'Before 26 December 2026', 'Note']); r = 4; bad = []; pe = list(csv.reader(open(P/'industry_peers.csv')))[1:]; Q = 4+len(EXIT_ROWS)+2+len(NOTES)+3+len(pe)
+    for lab, n, y, fac, key, old, why in EXIT_ROWS:
+        r += 1; R = lambda k, z: m.ref(n, k, 'fy', z); tg = f"{n}!$D${m.sr['tg']}"; g = f"{R('rev', y)}/{R('rev', y-1)}-1"
+        g2 = f"={R('rev', y+1)}/{R('rev', y)}-1" if y < 10 else f'=EXP(LN(1+{tg})+(LN(1+MIN(0.2,MAX({tg},B{r})))-LN(1+{tg}))*10/11)-1'
+        for j, v, f in ((1, lab, None), (2, '='+g, 'p1'), (3, g2, 'p1'), (4, f"={R('gp', y)}/{R('rev', y)}", 'p1'), (5, f"={R('ebit', y)}/{R('rev', y)}", 'p1'), (6, f'=MIN(12,1.55*EXP(2.4*(MIN(0.6,MAX(-0.2,B{r}))+2*MIN(0.6,MAX(-0.2,C{r})))/3+1.5*(MIN(0.7,MAX(0.2,D{r}))-0.2)+1.75*MIN(0.3,MAX(0,E{r}))))', 'n2'), (7, f'=MIN(12,F{r}*MIN(2,MAX(0.5,$H${Q}))^(1/3))', 'n2'), (8, fac, 'n2'), (9, f'=G{r}*H{r}', 'n2'), (10, f"={n}!$D${m.sr[key]}", 'n2'), (11, old, 'n2'), (12, why, None)): m.put(ws, r, j, v, f)
+        bad.append(f'ABS(I{r}-J{r})')
+    r += 2; m.put(ws, r, 1, 'Largest gap between the rule and the model input'); m.put(ws, r, 9, f"=MAX({','.join(bad)})", 'n2'); m.checks.append(('Sale multiples follow the shared formula (within 0.05)', f'=ExitMultiple!I{r}<0.05'))
+    for x in NOTES: r += 1; m.put(ws, r, 1, x)
+    r += 2; m.head(ws, r, ['Listed peers, December 2026', 'Growth this year', 'Growth next year', 'Gross margin', 'Operating margin after stock pay', 'Formula, middle', 'EV / sales today', 'Ratio of the two', '', '', '', 'Source']); a = r+1
+    for x in pe:
+        r += 1; v = [float(z) for z in x[1:6]]
+        for j, z, f in ((1, x[0], None), (2, v[1], 'p1'), (3, v[2], 'p1'), (4, v[3], 'p1'), (5, v[4], 'p1'), (6, f'=MIN(12,1.55*EXP(2.4*(MIN(0.6,MAX(-0.2,B{r}))+2*MIN(0.6,MAX(-0.2,C{r})))/3+1.5*(MIN(0.7,MAX(0.2,D{r}))-0.2)+1.75*MIN(0.3,MAX(0,E{r}))))', 'n2'), (7, v[0], 'n2'), (8, f'=MIN(40,MAX(0.2,G{r}))/F{r}', 'n2'), (12, x[6]+', '+x[7], None)): m.put(ws, r, j, z, f, '0000FF' if j in (2, 3, 4, 5, 7) else None)
+    r += 1; assert r == Q; m.put(ws, r, 1, 'Industry ratio: the middle one', bold=True); m.put(ws, r, 8, f'=MEDIAN(H{a}:H{r-1})', 'n2', bold=True)
+    ws.column_dimensions['A'].width = 52; ws.column_dimensions['L'].width = 90
+    for c in 'BCDEFGHIJK': ws.column_dimensions[c].width = 15
 
 def config():
     H, src = history(); q = H['Q']['2026-09-30']; date, price = market.close('TWST')
@@ -237,7 +261,8 @@ def config():
     s('dep_core_r', 'Depreciation rate on net plant', '%', 'p', [.235, .235, .235, .23, .23, .23, .23, .23, .23, .23], 'FY26 25.3 over opening plant plus half of capex is 20%. The CFO says new spending adds about 15 a year, a five-year life, so the rate rises', CALL, .20)
     s('amort_d', 'Amortization of intangibles', '$m a year', 'm', [3.483, 3.483, 3.483, 2.866, 2.866, 2.866, 2.866, 2.866, 2.866, 2.866], 'Company schedule after the Invenra licence', '10-K intangible assets note', 1.2)
     s('cash_yield', 'Interest earned on cash', '%', 'p', [.041, .037, .035]+[.033]*7, 'Three-month Treasury bill 4.46% on 23 Dec 2026, less idle cash. The 10-K says one point of yield is worth 5.2 a year', 'US Treasury curve, shared/data/raw/ust_curve.csv')
-    s('px_index', 'Share price path used when shares are issued (multiple of today)', 'x', 'n2', B([.6, .3, .2, .16, .15, .15, .15, .15, .16, .16], [.87, .77, .71, .69, .70, .78, .87, .96, 1.06, 1.17], [1.05, 1.15, 1.28, 1.43, 1.59, 1.77, 1.98, 2.22, 2.49, 2.79]), 'Only affects how many shares stock comp and any raise cost. Set to pass through each case\'s own year-5 and year-10 share price', JUDG)
+    s('px_index', 'Share price path used when shares are issued (multiple of today)', 'x', 'n2', B([0.084, 0.1, 0.12, 0.143, 0.17, 0.177, 0.184, 0.191, 0.199, 0.207], [0.389, 0.442, 0.502, 0.571, 0.65, 0.731, 0.821, 0.924, 1.038, 1.167], [0.849, 0.953, 1.07, 1.202, 1.349, 1.54, 1.757, 2.006, 2.289, 2.612]), 'Sets how many shares stock comp and share sales cost. Each year the lower of two: a path from today to the case\'s own share price in years five and ten, or the case\'s own worth, growing from its value today. So new shares never add value (shared/MODEL_GUIDE.md, point 6)', JUDG)
+    s('eq_raise', 'Planned equity raise', '$m', 'm', B([0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 116.7, 132.7, 150.9, 171.5, 0, 0, 0, 0, 0], [0, 158.4, 177.9, 199.7, 224.2, 0, 0, 0, 0, 0]), ['None. The price is too low and the cash lasts', 'Shares outstanding grew 1.37 times from November 2021 (49.6M) to November 2026 (68.2M). Past companies averaged 1.3 times in five years, so base now reaches 1.3 times by FY31. Equal numbers of shares sold in FY28 to FY31, at the lower of the price path and what the case is worth. The money stays as cash', 'As base, but 1.2 times, the best fifth of past companies'], 'https://data.sec.gov/api/xbrl/companyfacts/CIK0001581280.json (cover pages); screen/frontier/multiples.md')
     for k, lab, v, why, sd in [('ar', 'Receivables and contract assets', [.152, .15, .15, .15, .15, .15, .15, .15, .15, .15], 'FY26 15.3%; large accounts pay slowly', .153), ('inv', 'Inventory', B([.10, .095, .09, .085, .085, .085, .085, .085, .085, .085], [.10, .097, .094, .091, .09, .09, .09, .09, .09, .09], [.10, .097, .094, .09, .088, .086, .085, .085, .085, .085]), 'FY26 10.1%, up from 7.5%: raw materials rose from 20.2 to 35.8. I do not assume a full reversal', .101), ('oca', 'Other current assets', [.06, .057, .055, .053, .05, .05, .05, .05, .05, .05], 'FY26 8.4% includes an insurance claim of about 15 for the lawsuit, which is collected in FY27', .084),
                        ('ap', 'Payables', [.052, .05, .05, .05, .05, .05, .05, .05, .05, .05], 'FY26 5.4%', .054), ('cl', 'Customer advances', [.027]*10, 'FY26 2.8%. Tiny: customers do not fund growth here', .028), ('ocl', 'Other current liabilities', [.162, .158, .154, .15, .146, .142, .14, .138, .136, .134], 'FY26 20.4% includes a 17.1 lawsuit settlement paid in FY27, bonuses and taxes. Falls as pay becomes a smaller share of revenue', .204)]:
         s(k+'_pct', lab+' as % of revenue', '%', 'p', v, why, S10K, sd)
@@ -254,9 +279,9 @@ def config():
         c('min_cash', 'Minimum cash before the model issues shares', '$m', 'm', 100, 'About three months of cash costs'),
         c('nol0', 'Tax losses available at start', '$m', 'm', 1050, 'Federal losses 1,139.2 at 30 September 2026 (938.2 never expire), cut by about 8% for the ownership-change limit, whose size is not disclosed. State losses 709.8 and 46.0 of federal research credits are not counted', S10K),
         c('other_claims', 'Other claims and assets', '$m', 'm', [15, 60, 67.6], 'Private stakes in Atlas (about 53.8) and Invenra (13.8): at book in bull, about 10% off in base, 78% written off in bear. The 15.0 owed to XOMA is counted as debt. Leases of 95.0 left out because rent is in costs', S10K),
-        c('exit_metric', 'Exit multiple basis (1 = EBITDA before stock comp, 2 = sales)', '#', 'i', [2, 1, 1], 'Bear EBITDA is too thin for a multiple; a buyer would pay for customers and plant'),
-        c('exit_eb5', 'Year-5 EV / EBITDA', 'x', 'x', [15, 25, 30], 'Blend by business. Base: AI, about a third of FY31 revenue, at 31x, the rest at 22x like Danaher (22.8x). Bull: AI, about two fifths, at 40x, the rest at 23x. Agilent 23.9x, Thermo Fisher 24.9x, Illumina 31.6x. Those peers are after stock comp; mine is before it, so 25x here equals about 49x on their basis', 'StockAnalysis, see Comps'),
-        c('exit_s5', 'Year-5 EV / sales (bear only)', 'x', 'x', [2.0, 5, 8], 'Twist itself sank to about 1.2x sales on 2 May 2023 (close 11.49, 57.1m shares, 387.7 of cash, 227.8 of trailing sales) while still growing over 20%. Bruker, the cheapest peer today, is at 3.0x but earns a 16% EBITDA margin after stock comp. In this case Twist earns 7% before it. I sit between the two', 'StockAnalysis, see Comps'), c('exit_eb10', 'Year-10 EV / EBITDA', 'x', 'x', [12, 18, 21], 'Base: AI (40% of revenue) at 21x, the rest at 16x. Bull: AI (48%) at 25x, the rest at 17x. Growth is 8% to 10% by then', 'StockAnalysis, see Comps'), c('exit_s10', 'Year-10 EV / sales (bear only)', 'x', 'x', [1.8, 4, 6], 'As year 5, slower growth'),
+        c('exit_metric', 'Exit multiple basis (1 = EBITDA before stock comp, 2 = sales)', '#', 'i', 2, 'The shared rule is stated as value over sales'),
+        c('exit_eb5', 'Year-5 EV / EBITDA (not used)', 'x', 'x', [15, 25, 30], 'Not used since 26 December 2026. My own figures from named peers. Base: AI, about a third of FY31 revenue, at 31x, the rest at 22x like Danaher (22.8x). Bull: AI, about two fifths, at 40x, the rest at 23x. Kept as a test: 5.31 and 8.45 times sales', 'StockAnalysis, see Comps'),
+        c('exit_s5', 'Year-5 EV / sales', 'x', 'n2', [2.66, 4.99, 6.99], 'Shared formula at each case\'s own growth and margins. Bear: 0.8 times the middle. Twist itself sank to about 1.2x sales on 2 May 2023 (close 11.49, 57.1m shares, 387.7 of cash, 227.8 of trailing sales)', 'ExitMultiple tab; data/processed/multiple_inputs.json; screen/frontier/multiples.md, section 8'), c('exit_eb10', 'Year-10 EV / EBITDA (not used)', 'x', 'x', [12, 18, 21], 'Not used since 26 December 2026'), c('exit_s10', 'Year-10 EV / sales', 'x', 'n2', [2.73, 5.68, 7.14], 'Same formula with FY36 growth and margins. It moves only the ten-year return', 'ExitMultiple tab; data/processed/multiple_inputs.json; screen/frontier/multiples.md, section 8'),
         c('div_ps', 'Dividends per share', '$', 'n2', 0, 'None'), c('w_dcf', 'Weight: DCF', '%', 'p', .5, 'Equal weight: the DCF carries the long view, the exit value limits reliance on years beyond ten'), c('w_exit', 'Weight: year-5 exit value', '%', 'p', .5, 'As above'), c('w_cust', 'Weight: company-specific', '%', 'p', 0, 'Not used'),
         c('ai_d', 'Revenue per AI design (for the volume check only)', '$', 'm', AI_PER_GENE, 'Price ladder: about 50 for DNA, 100 prepared DNA, 200 protein, 300 to 500 data. Does not drive revenue', GHC)]
     ph = lambda k, lab, v, why: ('ph_'+k, 'Share of annual revenue: '+lab, '%', 'p', v, why, 'Compare Hist_Q; Q1 guidance 130 to 132')
@@ -284,11 +309,11 @@ def config():
         case_story={'Bear': 'AI demand proves uncontracted and mobile: three of five large accounts stop in FY28 as model building ends and repeat work moves to rivals or in-house labs. One top-ten diagnostics account leaves. Rivals cut DNA prices just as new writers come on line. Management cuts capex and staff.',
             'Base': 'AI doubles in FY27, as management says it can, beating the $100M guide, and passes $350M by FY31. The rest grows about 13% a year, fading to 10%. Gross margin gets close to 60% but only in the mid 2030s. Selling cost falls from over half of revenue to under a third.',
             'Bull': 'Testing every AI design becomes standard. AI revenue passes $680M by FY31, cancer-recurrence tests take off, and Twist earns the margins GenScript earns now.'},
-        val_note='DCF and year-5 exit weighted equally in every case. Bear exit uses sales because its profit is too thin.', verdict='Avoid at this price', extra_tabs={'AI_Stress': ai_tab, 'MarketShare': share_tab, 'GenScript': gs_tab, 'SumOfParts': sotp_tab, 'PeerMultiples': peer_tab, 'BaseRates': base_tab, 'StressTests': stress_tab},
+        val_note='DCF and year-5 exit weighted equally in every case. The exit multiples follow the shared formula (ExitMultiple tab).', verdict='Avoid at this price', extra_tabs={'AI_Stress': ai_tab, 'MarketShare': share_tab, 'GenScript': gs_tab, 'SumOfParts': sotp_tab, 'PeerMultiples': peer_tab, 'BaseRates': base_tab, 'StressTests': stress_tab, 'ExitMultiple': exitmult},
         frontier=dict(title='the test lab for AI-designed biology', story='AI designs medicines, enzymes and materials by the million, and every design must be made and tested. Twist becomes the default place to do it and sells data, not DNA. By 2036 it is as big as the largest outsourced drug-research company is today.',
             rev=6777, rev_why='WuXi AppTec revenue in 2025: RMB 45,456.2m (HKEX annual results, 23 March 2026, and https://www.biospace.com/press-releases/wuxi-apptec-beat-full-year-guidance-and-achieved-record-performance-in-2025) at 0.2139 CAD per yuan and 1.4347 CAD per dollar (Bank of Canada, 22 December 2026). Over twice my bull case and seven times the company estimate of the AI market in 2030',
             margin=.30, margin_why='GenScript life science earned 27.6% after stock comp in H1 2026. WuXi AppTec reported an adjusted net margin of 32.9% in 2025. A data business at this scale could match them',
-            mult=28, mult_why='Judgment: about 36x after-tax profit, a price for a company still growing well above 10% in 2036', my_odds=.05, my_odds_why='Judgment. Only 1% of companies this size grew 25% a year for ten years. Twist starts from 20% to 28% growth with demand it says exceeds capacity, so I go above the base rate', shares=91, shares_why='Base case has about 83m in FY36. A business this size needs more plant and staff, so I add 10%',
+            mult=28, mult_why='Judgment: about 36x after-tax profit, a price for a company still growing well above 10% in 2036', my_odds=.05, my_odds_why='Judgment. Only 1% of companies this size grew 25% a year for ten years. Twist starts from 20% to 28% growth with demand it says exceeds capacity, so I go above the base rate', shares=103, shares_why='Base case has about 94m in FY36. A business this size needs more plant and staff, so I add 10%',
             notes=['Base rate: 21 of 2,051 cases of US filers this size (1%) grew 25% a year or more for ten years (BaseRates tab). This outcome needs about 31%.', 'My own odds are 5%: above the base rate because Twist already grows 20% to 28% and says demand exceeds capacity, but far below what the price needs.']),
         reverse=dict(m0=round((sum(x['ebit_rep'] for x in ttm)+7.205)/459.433, 4), m0_why='FY26 operating loss of 139.5 before 7.2 of net lawsuit cost, over revenue', s2c=4.5, s2c_why='Matches the base case: revenue added from FY26 to FY36 over the rise in net plant and working capital', margins=[.15, .20, .25, .30, .35], verdict=[
             'Is it plausible? At a 25% margin the price needs revenue to grow about 25% to 27% a year for ten years. The higher figure is the solver above, which caps growth at 20% from year 11. Without that cap the answer is about 25%. Neither gives credit for tax losses.',

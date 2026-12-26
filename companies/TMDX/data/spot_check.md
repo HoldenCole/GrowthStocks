@@ -235,3 +235,67 @@ Written in the order it was settled. Part 7.1 was written before the counts it a
 ## 7.4 What the second run gave, and what moved after it
 
 First pass with the old exit multiples: bear 6.91, base 71.63, bull 176.10, weighted 69.52. Then rules 2, 3, 4 and 6 were repeated until they settled: base sold at 12.5 times in 2031 (was 12.0), bear at 1.0 times sales (was 1.1), bear terminal margin 4% (its own 2036 margin is 4.2%). Result: **5.49 / 72.95 / 175.98, weighted 69.34**. No input was changed after that.
+
+---
+
+# 8. Correction of 26 December 2026
+
+Rules 2 and 3 in part 1 (exit multiples halfway between own later cash flows and peers) no longer hold. The multiples follow shared/scripts/fair_multiple.py, with the industry ratio of 17 device makers (0.87, so times 0.95): 1.98 / 4.56 / 6.47 times sales in 2031 and 1.95 / 4.43 / 5.69 in 2036. Rules 4 and 5 stay as written. By rule 5 the base notes now turn into shares, because base stands near $107 on 1 June 2028. Shares sold in 2029 to 2031: 0.04M / 0.80M / 0.64M a year. Inputs and reasons: `data/processed/multiple_inputs.json`. Sizes: review.md, last section. The input tables above show the older values.
+
+---
+
+# 9. Second review, 26 December 2026: everything settled before the one run
+
+Written before the new count was made and before any new value was seen. But I knew the second reader's results for each change ($82.8 for the milder bear, $72.4 for the margins, $81.1 for his odds, $81.6 for all three) and today's word. So this is not blind. What comes out is kept.
+
+## 9.1 Case odds: one count, replacing the average of two in part 7.1
+
+**When each rule was written.** First: 25 December, before any value (35 / 40 / 25). Second, the average of two counts: 25 December, after the first value ($73.60), the reviewer's value and the reviewer's count by sales were known (42 / 34 / 24). This one, the third: 26 December, after all of that and after the second reader's count. Only its result was unseen.
+
+1. **List:** the same starts as in 7.1, but only companies with a gross margin of 40% or more in the start year. TransMedics has 59%. A company that keeps 15 cents of each dollar cannot show what one that keeps 59 can earn. I had named this group as a check on 25 December.
+2. **One number per company.** Sales after five years over sales at the start, times what the sale formula pays for its own yearly growth and its own operating margin in the last year: (1+g)^5 x e^(2.4 x g + 1.75 x margin), the margin held between 0% and 30%. Growth and margin stay together, so a fast grower without profit lands where its worth is.
+3. **The same number for my three cases, and cuts halfway between them.** With the inputs below: bear -0.4% a year and 14.4%, base 9.1% and 18%, bull 18.0% and 23%.
+4. **As before:** bankrupt is bear. A company taken over counts up to its last report. Cash paid for deals over 3 times sales comes off. A company with no operating profit on file in its last year is left out. The 2027 weights stay 15% / 35% / 50%. Rounded to whole points.
+
+## 9.2 Inputs
+
+| Input | Old | New | Reason |
+|---|---|---|---|
+| Bear: liver share | 47.5% falling to 42.5% in 2031 and 37% in 2036 | 46% from 2027 | The second reader is right: the old bear made every bad thing happen at once and kept 0.29 of the price, while the worst part of similar past earners kept 0.5 to 0.65. No sourced fact asks for more. The lawsuit has one claim in discovery and no ruling. The 10-Q gives no loss estimate. The Medicare checks start in October 2028 and no price has moved. Liver sales grew 39% in the third quarter |
+| Bear: product price and cost | 69.2 falling to 62.0, cost 19.7% rising to 23% | The base case's: 69.2, then 67.8 from 2029; cost 19.7% | Same |
+| Bear: flights and surgeons per case | A fifth gone by 2029 | 26.0 to 2027, then 25.7; 24.2 flat | Same. The end of the bundle stays as a line in the flip table |
+| Bear: donors, planes, research, lawsuit $76M | - | Unchanged | Sourced or named in part 2 |
+| Bear: selling and administration after 2031 | 182 falling to 161 | 197, 203, 207, 208, 208 | The cuts belonged to falling sales. With flat sales they would give 20.7% in 2036, above my base case. Now the margin stays near 13.6% |
+| Base margin in 2031 | 19.8% | 18.0%, and 1.8 points lower after that | It earned 18.0% in 2025 on half the sales. Past companies like it earned 14% to 15% in the middle and 21% to 22% at the upper quarter (my count and the second reader's) |
+| Bull margin in 2031 | 25.9% | 23.0%, and 2.9 points lower after that | The same place in the record: between the middle (15% to 17.5%) and the upper quarter (26%) |
+| How | - | Higher selling and administration cost, rising from 2028 to the full gap in 2031 | Prices and cost per case have their own sources |
+| Terminal margin | 4 / 22 / 30% | 13 / 20 / 26% | Rule 6: own 2036 margin rounded down |
+| Peers | 17 | 15 | Integer was bought by KKR on 17 November 2026 and no longer trades. Penumbra trades at Boston Scientific's offer: the EU cleared the deal on 18 December (both: StockAnalysis pages in data/raw). A deal price is not a market price. It is a fact about their prices, not about their ratios |
+| Trial odds | 25/55/77, 18/46/68, 10/50/72 | By rule 9: if the weighted chance is more than one point from 47%, 39% or 38%, all three cases move by the same number of points | Case odds change |
+| Chance of a good guide, by case | 40 / 70 / 95% | 50 / 68 / 85% | At 95% a bull hardly survived a weak guide. But a guide at the brokers' own $906M counts as weak, and a bull could start with that. The company calls its guides conservative |
+| Multiples, share path, new shares, notes | - | By their rules, repeated until they settle | Not choices. Share targets stay 1.20 / 1.25 / 1.20 |
+
+## 9.3 The count, made once, and the trial odds that follow
+
+145 starts by 83 companies. Cuts: 1.94 and 3.96 (the three cases stand at 1.25, 2.64 and 5.28).
+
+| Growth in the next year | Weight | Bear | Base | Bull | Starts |
+|---|---|---|---|---|---|
+| Under 10% | 15% | 66% | 23% | 11% | 64 |
+| 10% to 18% | 35% | 37% | 50% | 13% | 38 |
+| 18% to 30% | 50% | 19% | 30% | 51% | 43 |
+| **With my weights** | | **32%** | **36%** | **32%** | |
+
+**The odds are 32 / 36 / 32.** That is kinder than the 36 / 40 / 24 that the second reader would use. I keep it, as the rule says.
+
+**Checks after the result, which did not change it.** Without 14 drug makers, which the sale formula was not made for: 31 / 38 / 31. Starting margin 5% to 20% and no drug makers: 37 / 31 / 33, on 48 starts. Deals at 2 times sales 32 / 38 / 30, at 4 times 31 / 36 / 33. Weak points: the 18% to 30% group holds 43 starts and decides most of the bull odds, start years overlap, and deals paid in shares are not caught.
+
+**Trial odds by rule 9.** With the new case odds the old figures would weigh to 52%, 44% and 44%. Moved by -5, -5 and -6 points: heart 20 / 50 / 72 (weighted 47%), lung 13 / 41 / 63 (39%), kidney 4 / 44 / 66 (38%).
+
+**Two settings made after the count and before the run.** I saw that the milder bear had a better product price than base from 2029, which makes no sense, so it now takes the base price path and no flight growth. And the trial odds above lower sales a little. Both move the cuts by about 1%, to 1.92 and 3.92, and one start would cross: 32 / 35 / 33. I keep the count as made, 32 / 36 / 32.
+
+## 9.4 What came out, and one check made afterwards
+
+Value $89.25 (26.27 / 77.24 / 165.76), start buying 80.20 to 106.93, strict 73.38 to 97.84. Sale multiples 2031: 2.59 / 4.38 / 6.08 times sales. Notes: base stands at $102.5 on 1 June 2028, so they turn into shares (4.49M). New shares sold a year, 2029 to 2031: 0.87M / 0.70M / 0.64M.
+
+**Check, not used.** The plain average of the number for all 145 starts, with no cases at all and growth held at 20.7% a year as the second reader did, is 3.04. My three cases at 32 / 36 / 32 give 3.04 too. With growth held at 18.1% the average is 2.83; at the reader's 36 / 40 / 24 my cases give 2.77. So the record fits my odds, or odds a little lower.

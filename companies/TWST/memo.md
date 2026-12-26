@@ -11,7 +11,7 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A fair range for the weighted value is about $40 to $60. The last column is the return on the weighted price. The average of the three five-year returns is {{V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull'):p}}.
+**How exact is this?** Not very. A fair range for the weighted value is about $38 to $58. The last column is the return on the weighted price. The average of the three five-year returns is {{V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull'):p}}.
 
 Twist makes DNA on silicon chips and sells it to drug makers, test makers and labs. The business is getting better fast. The share price has run further: up 269% in a year in which sales rose 22%.
 
@@ -29,7 +29,7 @@ Twist makes DNA on silicon chips and sells it to drug makers, test makers and la
 
 ## Where I differ from the market, and why the market may be right
 
-**The market's view.** The average analyst target is about $129. Buyers see AI labs and drug makers designing millions of proteins, each of which has to be made and tested. Leerink called Twist the "single most important beneficiary" of Anthropic's biology push.
+**The market's view.** The average analyst target is about $129. Buyers see AI labs and drug makers designing millions of proteins, each of which has to be made and tested.
 
 **My view.** I am above the market to FY29 and below it after that. My FY27 sales of {{R('rev','Base','FY27'):m}} beat guidance of $550-560M, and FY28 is {{R('rev','Base','FY28')/660.5-1:p}} above consensus. My losses are close to consensus: {{abs(R('ni','Base','FY27')):m}} against $86M in FY27, and {{abs(R('ni','Base','FY28')):m}} against $59M in FY28. For FY31 I have {{R('rev','Base','FY31'):m}} of sales against $1.3B, and {{R('ni','Base','FY31'):m}} of net profit against $152M. Those distant figures rest on four analysts. Even if they are right, today's price is {{price/2.43:n}} times the profit they expect five years from now.
 
@@ -38,7 +38,6 @@ Twist makes DNA on silicon chips and sells it to drug makers, test makers and la
 - **Management is far bolder than its guide.** The chief executive called $100M of AI sales in FY27 "guaranteed", saw "a lot of upside", and was "confident" of triple-digit growth in orders and revenue. That means $118M or more. I now use {{R('rev_ai','Base','FY27'):m}}. They also said AI is "not a demand question. It's a capacity question."
 - **AI work is becoming repeat work** (see "The business").
 - Twist can sell more per design as it moves from DNA (about $50) to protein ($200) to test data ($300-500).
-- The cash is in the bank for enough plant to support over $1B of sales.
 
 ## If the future arrives: the test lab for AI-designed biology
 
@@ -59,7 +58,7 @@ Suppose AI designs medicines, enzymes and materials by the million, every design
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png){4.2}
 
-**Who has done it?** DexCom grew 28% a year from $402M in 2015 to $4.7B in 2025, and earned a 20% operating margin at the end. Illumina grew 19% a year from 2008 to 2018. I counted 2,051 cases of US filers with $300-700M of sales in 2008, 2010, 2012 or 2015. In 56, sales grew 20% a year for ten years. In 21 they grew 25%. Several did it by buying companies.
+**Who has done it?** DexCom grew 28% a year from $402M in 2015 to $4.7B in 2025, and earned a 20% operating margin at the end. Illumina grew 19% a year from 2008 to 2018. I counted 2,051 cases of US filers with $300-700M of sales in 2008, 2010, 2012 or 2015. In 56, sales grew 20% a year for ten years. In 21 they grew 25%.
 
 ## The business
 
@@ -118,7 +117,7 @@ FY26 figures include $7.2M of lawsuit cost, which the company leaves out of adju
 
 - **Each new dollar of sales earns less than claimed.** Management says 75% to 80% drops through to gross profit. In FY26 it was about 60%. New machines cost $15M a year in depreciation, so gross margin is guided to only 52.5-53%.
 - **Stock pay is a real cost.** It was $69.9M, or 15% of sales. Awards in FY26 were valued at about $33 a share. Granting the same number at today's price would cost nearly four times as much. I assume Twist grants far fewer shares, so that stock pay is {{R('sbc','Base','FY27'):m}} in FY27 and falls to {{R('sbc','Base','FY36')/R('rev','Base','FY36'):p}} of sales by FY36. The February 2027 proxy is the first test.
-- **Cash is not a worry.** Twist sold 3.59M shares at $96 in August, raising $345M ($328M after costs), and $97M more at market prices. Both are already in the $582M of cash and in the 68.2M shares. The share count rose 11.5% in a year.
+- **Cash is not a worry.** Twist sold 3.59M shares at $96 in August, raising $345M ($328M after costs), and $97M more at market prices. Both are already in the $582M of cash and in the 68.2M shares. The share count rose 11.5% in a year and 1.37 times in five. So I let it reach 1.3 times by FY31 in the base and 1.2 in the bull, through sales at no more than the shares are worth.
 - **Net debt is not the risk; time is.** After stock pay, my base case shows an operating loss through FY29.
 
 ![Free cash flow and net cash by scenario](charts/cash.png){5.2}
@@ -144,23 +143,28 @@ I weight a ten-year cash flow model, with ten more years of fading growth, equal
 | Cash flow model | {{V('dcf','Bear'):px}} | {{V('dcf','Base'):px}} | {{V('dcf','Bull'):px}} |
 | Year-five exit, discounted | {{V('pvexit','Bear'):px}} | {{V('pvexit','Base'):px}} | {{V('pvexit','Bull'):px}} |
 
-The exit value borrows rich peer multiples: {{K('exit_eb5'):n}} times EBITDA before stock pay in the base case. I reach that by putting 31 times on the AI third and 22 times on the rest. After stock pay it is about {{K('exit_eb5')*R('ebitda_adj','Base','FY31')/R('ebitda','Base','FY31'):n}} times, against 23 to 32 for the large peers. The cash flow model does not assume buyers stay that generous. The bear value is about equal to net cash per share. That is not a floor: losses use up part of the cash, and in May 2023 the stock traded at 1.2 times sales. I use {{K('exit_s5','Bear'):n}} times in the bear case.
+The exit value uses {{K('exit_s5','Base'):n1}} times sales in the base case and {{K('exit_s5','Bull'):n1}} in the bull. Past companies with the same growth and margins sold for 4.2 and 5.9. I add 19%, because makers of laboratory tools sell at 1.7 times what that rule says. The base figure equals about {{K('exit_s5','Base')*R('rev','Base','FY31')/R('ebitda','Base','FY31'):n}} times EBITDA after stock pay, against 23 to 32 for the large peers. The cash flow model does not assume buyers stay that generous. The bear value is about equal to net cash per share. That is not a floor: losses use up part of the cash, and in May 2023 the stock traded at 1.2 times sales. I use {{K('exit_s5','Bear'):n1}} times in the bear case.
 
 **What moves the answer.** These are full re-runs of the model.
 
 | Change | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| Discount rate 9.5% / 12% | $9 / $8 | $49 / $39 | $115 / $90 | $52 / $41 |
-| AI sales 15% lower every year | $8 | $39 | $91 | $42 |
-| All sales 5% higher every year (FY27 at $606M) | $9 | $50 | $112 | $52 |
-| Stock pay three points of sales higher | $7 | $42 | $101 | $45 |
-| Fixed selling cost grows 8% a year in base | $8 | $39 | $103 | $44 |
-| FY31 at today's peer sales multiples (3.0x, 8.5x, 12.6x) | $10 | $58 | $131 | $61 |
-| Four kind changes at once* | $12 | $54 | $125 | $67 |
+| Discount rate 9.5% / 12% | $9 / $8 | $46 / $37 | $104 / $80 | $48 / $38 |
+| AI sales 15% lower every year | $8 | $38 | $83 | $39 |
+| All sales 5% higher every year (FY27 at $606M) | $10 | $46 | $100 | $47 |
+| Stock pay three points of sales higher | $7 | $39 | $88 | $41 |
+| Fixed selling cost grows 8% a year in base | $9 | $39 | $92 | $42 |
+| Operating margin of zero when the FY31 multiple is set | $9 | $40 | $82 | $40 |
+| FY31 at today's peer sales multiples (3.0x, 8.5x, 12.6x) | $9 | $55 | $127 | $58 |
+| Four kind changes at once* | $11 | $50 | $112 | $61 |
 
 _(*Sales 5% higher, 9.5% discount rate, bear at 3.0 times sales, odds of 20/50/30.)_
 
-A stock that moves twice as much as the market could justify a rate well above 12%. No line reaches {{price:px}}.
+A stock that moves twice as much as the market could justify a rate well above 12%. No weighted value reaches {{price:px}}.
+
+**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base went from 5.3 to {{K('exit_s5','Base'):n1}} times, the bull from 8.5 to {{K('exit_s5','Bull'):n1}} and the bear from 2.0 to {{K('exit_s5','Bear'):n1}}. New shares are sold at no more than their worth. The weighted value fell from $47.03 to {{V('val','W'):px2}}. The start range fell from $50.19 to $68.22 down to {{ZV('start',0):px2}} to {{ZV('start',2):px2}}. The word is Avoid before and after, and with my own peer multiples.
+
+**Risk of a large loss.** {{HALF}} Twist sells at {{C('EV / sales'):n}} times sales. Above 20 times, 64% of past companies lost half.
 
 **Market share.** My base case needs {{R('rev','Base','FY30')/13000:p}} of the company's own $13B estimate for 2030, against {{459.433/13000:p1}} if today's sales are set against the same figure. It also needs {{R('rev_ai','Base','FY30')/1000:p}} of the $1B AI portion, and the bull case needs {{R('rev_ai','Bull','FY30')/1000:p}}. Against outside estimates, base sales would be about {{(R('rev_ai','Base','FY30')+R('rev_tx','Base','FY30')+R('rev_ot','Base','FY30'))/5290:p}} of the gene synthesis market and {{(R('rev_dx','Base','FY30')+R('rev_nr','Base','FY30'))/4100:p}} of sequencing preparation in 2030. I saw those estimates in search summaries only. The base case is plausible. The bull case needs the AI market to be much larger than the figure Twist has published. Twist does say later models put it "significantly larger".
 
@@ -180,10 +184,10 @@ A stock that moves twice as much as the market could justify a rate well above 1
 - **AI orders dry up or move.** Better models may need fewer tests, and FY27 capacity may pull demand forward. Large buyers can split orders with GenScript or robot labs.
 - **Price.** Sales per gene fell 8% in FY26. New plant across the industry could make that worse.
 - **A large diagnostics customer leaves.** It has not happened, but one account held back growth in early FY26.
-- **Cost control.** Selling and overhead, with stock pay, grew 22% in FY26, the same as sales. I assume {{R('sga','Base','FY27')/301.2-1:p}} in FY27, about half the pace of sales. FY26 gives no sign of that.
+- **Cost control.** Selling and overhead, with stock pay, grew 22% in FY26, the same as sales. I assume {{R('sga','Base','FY27')/301.2-1:p}} in FY27, about half the pace of sales.
 - **Dilution.** Another $100M of shares can be sold at any time. The 4.4M unvested awards are in my count, less the cost still to be charged on them.
 
-**It is three years on and the stock is down 80%. What happened?** This is my bear case. In 2028 three AI labs finished building their training sets and took their repeat testing in-house. Sales fell from {{R('rev','Bear','FY27'):m}} to {{R('rev','Bear','FY28'):m}} just as the new machines arrived. Gross margin fell to {{R('gp','Bear','FY28')/R('rev','Bear','FY28'):p}}. Twist cut staff and stopped the second half of its building plan. It never ran out of money, with {{R('cash','Bear','FY28'):m}} still in the bank. But buyers who had paid 18 times sales for growth now pay about two.
+**It is three years on and the stock is down 80%. What happened?** This is my bear case. In 2028 three AI labs finished building their training sets and took their repeat testing in-house. Sales fell from {{R('rev','Bear','FY27'):m}} to {{R('rev','Bear','FY28'):m}} just as the new machines arrived. Gross margin fell to {{R('gp','Bear','FY28')/R('rev','Bear','FY28'):p}}. Twist cut staff and stopped the second half of its building plan. It never ran out of money, with {{R('cash','Bear','FY28'):m}} still in the bank. But buyers who had paid 18 times sales for growth now pay under three.
 
 **What would make me change my mind (up).** AI sales above $140M in FY27, with signed volume contracts and disclosed concentration. Or four quarters in which 75% of new sales reaches gross profit while selling cost grows at half the pace of sales. Either would lift my odds of the bull case. A price in my start-buying range with the facts unchanged would also do it.
 
@@ -191,11 +195,9 @@ A stock that moves twice as much as the market could justify a rate well above 1
 
 ## What I could not verify
 
-- **AI sales, accounts and concentration.** The totals come from a third-party call transcript. I read the quotes through a summarising tool, not in the original. The number of accounts and the split between large and small are my estimates.
+- **AI sales, accounts and concentration.** The totals come from a third-party call transcript. I read the quotes through a summarising tool, not in the original. The number and split of accounts are my estimates.
 - **Margins by product.** Twist reports one segment. My variable costs by line are guesses fitted to the total.
 - **Tax losses.** Federal losses are $1.14B. A past ownership change limits some of them, but the amount is not given. I use $1.05B, and give no value to any left after year ten.
-- **Shares sold after 11 November 2026,** and why the share count rose by 0.37M between year end and that date. I assume awards vested.
-- **The short reports,** and whether the court has given final approval to the class action settlement.
 - **A possible bias.** This memo was drafted with an AI model made by Anthropic, which used Twist as a test lab for its protein designs. I give that link no value beyond what is in guidance.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

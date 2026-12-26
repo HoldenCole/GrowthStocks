@@ -1,39 +1,39 @@
 # BioAge Labs (BIOA): below cash, but the cash is being spent
 
-> **Verdict: WATCH at $5.21. The word is thin.** My weighted value is $4.18. I would start buying at **$3.27 to $4.36** and buy more at **$3.02 to $3.27**. The price is 20% above the top of that range, and Watch ends at 25%. Any one of four small changes makes it too dear: a buyer who pays under about $860M after a win, not $950M; eye odds under 19%; heart odds of 10%; or costs 10% higher. The fair changes the other way leave it at Watch: eye odds of 24%, a board certain to stop, or $80M of spending a year. Start buying needs eye odds of 36%, against my 22%. The eye trial, due around the end of January 2028, earns a Watch either way. Confidence: low. Prices as of 24 December 2026.
+> **Verdict: WATCH at $5.21, for one dated event only. On price alone it is too dear.** My weighted value is $3.06. I would start buying at **$2.40 to $3.20** and buy more at **$2.21 to $2.40**. The price is 63% above the top of that range, and Watch by price ends at 25%. The eye trial, due around the end of January 2028, keeps the Watch: a win would lift my range to $5.24 to $6.98. I give that 22%. To be a Watch on price alone, the trial would need odds of 44%, or a buyer would have to pay about $1.1B, twice what I think the company is worth to one. Confidence: low. Prices as of 24 December 2026.
 
 **What this is today.** Not a frontier company yet. It is one inflammation pill and $7.67 a share of cash. The shares look 32% cheap against that cash. But the board plans to spend it, and has given no sign of handing any back.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | What happens | Spend it all and fail twice | Eye trial fails, board stops, cash goes back | Something works in patients | |
-| Probability | 40% | 18% | 43% | |
-| Value per share today | $0.66 | $2.79 | $8.00 | $4.18 |
-| Against price | -87% | -46% | +54% | -20% |
-| Share price in 5 years | $1.07 | $4.20 | $12.50 | $6.51 |
-| Yearly return, 5 years | -27% | -4% | 19% | 5% |
-| Yearly return, 10 years | -11% | 1% | 14% | 6% |
+| Probability | 40% | 18% | 42% | |
+| Value per share today | $0.66 | $2.79 | $5.42 | $3.06 |
+| Against price | -87% | -46% | +4% | -41% |
+| Share price in 5 years | $1.07 | $4.20 | $8.67 | $4.85 |
+| Yearly return, 5 years | -27% | -4% | 11% | -1% |
+| Yearly return, 10 years | -11% | 1% | 10% | 4% |
 
 _(Money paid back to holders is assumed to earn 7% a year after that.)_
 
-**The average hides the shape.** Only 24% of the futures I count are worth more today than the price. Most of those need a buyer.
+**The average hides the shape.** Only 21% of the futures I count are worth more today than the price. All of them need a buyer or a partner.
 
 ## When to buy: two prices, each a range
 
-The signal today is **watch**, a little too dear. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
+The signal today is **watch**, on one dated event only. On price alone it is too dear. Start with a small position near fair value. The top of that range still earns at least 7% a year on my numbers. Buy more about 25% lower, once you have checked that nothing broke.
 
 |  | Price | Return a year if I am right |
 |---|---|---|
-| Today | $5.21 | 5% |
-| Start buying | $3.30 to $4.40 | 8% at the top, 9% in the middle |
-| Buy more | $3.00 to $3.30 | 16% in the middle |
+| Today | $5.21 | -1% |
+| Start buying | $2.40 to $3.20 | 9% at the top, 10% in the middle |
+| Buy more | $2.21 to $2.40 | 16% in the middle |
 
 The range moves the discount rate two points each way. Odds, sales, deal prices and payouts stay the same.
 
 **The stricter test changes nothing here.** For other companies I draw apart the inputs that nothing ties together. This model has no such ties. Its three cases are ends of one tree, and each step already has its own odds. Adding up all 17 ends one by one gives the same value and the same two ranges.
 
 
-**What changed.** I fixed the inputs before I saw a value. The first run gave $4.12 and called the price too dear by three cents. My own fixes made it a Watch at $4.11. That word hung on one of them: I had left the Novartis money out of the later share price, and without it the top of the range was $4.10 and the price too dear. A reviewer then raised 13 points, and the value rose to $4.39. While checking the last one I took a drug that is not an eye drug out of my sales record. That cut it to $4.18. The Novartis fix no longer decides the word. Another change does: a win with no buyer now means a partner or a share sale, not a closure. Without it the top would be $4.01, and too dear. See review.md.
+**What changed.** My first run gave $4.12, too dear by three cents. My own fixes and an outside review took it to $4.18, a thin Watch. On 26 December I corrected the buyer. I had one paying $950M after a win, while my own sum said the company was worth $512M to it. No fact supports the gap, so the buyer now pays the $512M. I also cut the odds of a buyer from 30% to 22%. Together that takes the value to $3.06. See review.md.
 
 ## The case in five points
 
@@ -47,25 +47,24 @@ The range moves the discount rate two points each way. Odds, sales, deal prices 
 
 ## Where I differ from the market, and why the market may be right
 
-**What the price assumes.** If the board closed today, holders would get about $5.34 after closing costs, worth $4.98 now. That is close to the price. So the market treats the cash as almost safe, or it pays for a win. I value the shares at $2.10 if both the eye trial and the rival's heart trial fail. The price is $3.11 above that. Holders therefore pay $143M for those two chances, not "less than nothing".
+**What the price assumes.** If the board closed today, holders would get about $5.34 after closing costs, worth $4.98 now. That is close to the price. So the market treats the cash as almost safe, or it pays for a win. I value the shares at $1.73 if both the eye trial and the rival's heart trial fail. The price is $3.48 above that. Holders therefore pay $160M for those two chances, not "less than nothing".
 
 **What today's price needs.** One change at a time.
 
 | The price is fair if | Needed | Mine |
 |---|---|---|
-| The eye trial's chance of a win is | 39% | 22% |
-| The same, if nothing else can work | 56% | 22% |
-| Or the chance of a buyer after something works is | 51% | 30% |
-| Or a buyer pays, cash included | $1.45B | $950M |
-| Or the company is valued after a win with no buyer at | $490M | $278M |
+| The eye trial's chance of a win is | 73% | 22% |
+| The same, if nothing else can work | 82% | 22% |
+| Or a buyer pays, cash included | $1.91B | $512M |
+| Or the company is valued after a win with no buyer at | $726M | $278M |
 
-No chance that the board stops early is high enough alone. Even certain closure after an eye failure gives $4.69.
+No chance of a buyer is high enough alone, and no chance that the board stops early. Even certain closure after an eye failure gives $3.85.
 
 **Consensus.** Ten brokers have an average target of $26.56 and a middle one of $20. The average holds stale figures. After December's result Citi and Needham said buy at $20, and Morgan Stanley said hold at $20. UBS had cut to $6. For sales in 2030 they expect $41M. I see no product on sale before 2033, so that must be partner money. On losses we agree: $2.64 a share for 2026 against my $2.56.
 
 **Why the market may be right.**
 
-- **Crowds sometimes pay more after such wins.** I found nine listed companies with good mid-stage eye data. A week later they were worth $61M to $1.4B, the middle one $417M, with the hope of a buyer inside. On my numbers BioAge would be worth $460M on that day. If any win made it worth $600M, my value would be $5.64, and the shares would be a buy. At $417M it is $4.25. I do not add a $600M market price on top of my buyer: that would count the buyer twice.
+- **Crowds often pay more after such wins.** I found nine listed companies with good mid-stage eye data. A week later they were worth $61M to $1.4B, the middle one $417M, with the hope of a buyer inside. On my numbers BioAge would be worth $322M that day, which is less. If any win made it worth $417M, my value would be $4.25, still below the price. At $600M it would be $5.64, and the shares would be a buy. This is the best argument against me.
 - **Monte Rosa, a rival with only marker results, trades $252M above its cash.** BioAge trades $113M below.
 - **It happened before.** The shares went from $3.04 to $25.10 in 15 months, from far below cash, on early data.
 - **ZEUS blocked IL-6. This pill acts one step earlier, on IL-1.** A trial of an IL-1 drug, CANTOS, did cut heart events by 15%.
@@ -101,19 +100,19 @@ I use 22%, the average. The reviewer reached the same by another route. All eye 
 
 The pill would be an add-on for people who do badly on injections. It would not replace them: the nearest drug, given alone, gained 3 to 5 letters against 12 for the injection. Sales could start in 2033 and run to the end of 2045, when the last patents end. I cut the price by a quarter from 2042, when Medicare may set it.
 
-**These inputs matter little.** With a price of $5,000 my value is $4.15, and with a final trial that costs a third less $4.19. A buyer or a partner would pay for that trial.
+**These inputs matter little.** With a price of $5,000 my value is $3.02, and with a final trial that costs a third less $3.07. A buyer or a partner would pay for that trial.
 
 ### Heart use: only through someone else
 
-A heart trial would cost $500M, and BioAge has shelved its own. Novo's ARTEMIS, in 8,350 people after a heart attack, has a finish date of 29 January 2027 in the registry, with results in the first half of 2027. I give it 15%. Heart drugs win 55% of final trials, but this very drug has just failed in ZEUS, and a similar idea failed after heart attacks. If ARTEMIS wins, my start range that day is $6.62 to $8.83. If it fails, $2.85 to $3.80, and today's price would be too dear by price alone. After a win a buyer comes 30% of the time, or else a partner half the time. That door has a 10% chance and makes up $1.05 of my value. Without it my value is $3.47.
+A heart trial would cost $500M, and BioAge has shelved its own. Novo's ARTEMIS, in 8,350 people after a heart attack, has a finish date of 29 January 2027 in the registry, with results in the first half of 2027. I give it 15%. Heart drugs win 55% of final trials, but this very drug has just failed in ZEUS, and a similar idea failed after heart attacks. If ARTEMIS wins, my start range that day is $4.16 to $5.54. If it fails, $2.22 to $2.96. After a win a buyer comes 22% of the time, or else a partner half the time. That door has a 9% chance and makes up $0.61 of my value. Without it my value is $2.69.
 
 ### The second use, still unnamed
 
-BioAge will name another disease in the first half of 2027. I give it 25%: inflammation drugs win phase 2 in 31.4%, and one in five unnamed plans never gets a finished trial. The only body disease with a patient count I can source is repeat inflammation of the heart lining: 14,000 US patients a year. Arcalyst already sells over $1B there at roughly $355,000 a patient. Lilly and Kiniksa would come first, so I use $150,000 and at most 20% of patients. This use makes up $0.73 of my value.
+BioAge will name another disease in the first half of 2027. I give it 25%: inflammation drugs win phase 2 in 31.4%, and one in five unnamed plans never gets a finished trial. The only body disease with a patient count I can source is repeat inflammation of the heart lining: 14,000 US patients a year. Arcalyst already sells over $1B there at roughly $355,000 a patient. Lilly and Kiniksa would come first, so I use $150,000 and at most 20% of patients. This use makes up $0.47 of my value.
 
 ### The ageing database
 
-Novartis has brought in $14.5M so far, of up to $21M, and could owe up to $530M later. No target is named and nothing is in a trial. I give the later payments odds of 20% for the first steps, 6% in trials and 1% for approval and sales. That is worth $11M, or $0.24 a share. I give nothing for the obesity pill, which has not entered people. If it were worth $30M, my value would be $4.77.
+Novartis has brought in $14.5M so far, of up to $21M, and could owe up to $530M later. No target is named and nothing is in a trial. I give the later payments odds of 20% for the first steps, 6% in trials and 1% for approval and sales. That is worth $11M, or $0.24 a share. I give nothing for the obesity pill, which has not entered people. If it were worth $30M, my value would be $3.65.
 
 ### Rivals
 
@@ -131,26 +130,23 @@ No NLRP3 pill has yet shown in a controlled trial that patients do better. Halia
 
 ## Would a buyer come, and what would it pay?
 
-I use one chance, once: 30% after something works. Over the whole tree that makes 14%. Five of 34 similar companies were bought, or 15%.
+**The odds: 22%, counted once, after something works.** Of 141 drug companies with a first approval, 31 were bought within two years: 22%. My own short list of eye companies with a win gives 2 of 10. Over the whole tree that makes 11%.
 
-**The price: $950M, cash included.** Two things pull apart.
+**The price: $512M, cash included.** That is what the company would be worth to a large buyer after an eye win. A buyer has no second head office, a sales force already, sales abroad and cheaper money, and I count all of that. After a win in the second use it is $462M. No one knows the launch size on that day, so both are averages. For the heart use I have no sum of my own, so I use $512M there too.
 
-- **What buyers paid.** I listed 19 companies bought since 2023 with an eye or immune drug that had mid-stage results and no final ones. Prices run from $75M to $10.9B. The middle is $1.8B. The six eye deals have a middle of only $375M.
-- **What the pill is worth to a large buyer.** It has no second head office, a sales force already, sales abroad and cheaper money. I count all that and get $512M, cash included, and $462M after a win in the second use. No one knows the launch size on that day, so this is an average.
-
-They do not meet. I set the rule before I saw the sums: the middle of the two on a ratio scale. That gives $950M, and $900M after a second-use win. So my price rests on deals more than on worth. **If a buyer pays only what the pill is worth, my value is $3.20 and the price is too dear.** Buyers paid about seven months after the result on average. I count eight.
+**Why not more?** I listed 19 companies bought since 2023 with an eye or immune drug that had mid-stage results. The middle price is $1.8B. But those were other drugs. The six eye deals have a middle of only $375M. Lilly paid $1.2B for Ventyx and a pill like this one, but before ZEUS failed. If a buyer paid that after an ARTEMIS win, my value would be $3.42. I know of no bid for BioAge. Buyers paid about seven months after the result on average. I count eight.
 
 ## Growth, margins and cash
 
 **Growth.** Sales are $8.6M over the last year, all from Novartis, and they are shrinking. If the eye pill won every step and BioAge sold it alone, sales would go from $31M in 2033 to $271M in 2036. US sales would peak near $419M in 2041. That beats the 15% growth floor for this list by far, but it starts from nothing in seven years, and the chance of approval is 8%.
 
-**Cash.** The company says its cash lasts "through 2029". At last quarter's pace it ends in mid-2029. My plan spends $130M in 2027 and $100M a year after that, and gets to the end of 2029 with about $19M. Is $100M too much after a failure? At eight companies that went on, the middle one spent as much the next year as in the year of the failure. BioAge itself went from $52M to $82M. At $80M my value is $4.31.
+**Cash.** The company says its cash lasts "through 2029". At last quarter's pace it ends in mid-2029. My plan spends $130M in 2027 and $100M a year after that, and gets to the end of 2029 with about $19M. Is $100M too much after a failure? At eight companies that went on, the middle one spent as much the next year as in the year of the failure. BioAge itself went from $52M to $82M. At $80M my value is $3.20.
 
 ![Cash if the company spends on and nothing works](charts/cashleft.png){5.2}
 
 **New shares.** The eye result is funded. A final trial is not. Alone, BioAge would need $233M by the result of that trial. In every win with no partner I take off a tenth of that for discount and fees.
 
-**Options.** There are 9.1M options at an average of $10.19. I count each group once, at the share value on the day of each outcome. Staff get 3% new shares a year on top, which costs $0.19 of value.
+**Options.** There are 9.1M options at an average of $10.19. I count each group once, at the share value on the day of each outcome. Staff get 3% new shares a year on top, which costs $0.14 of value.
 
 ## Valuation and scenarios
 
@@ -158,14 +154,14 @@ I value a tree, not three moods. Each step has its own odds, and each chance is 
 
 | End of the tree | Odds | Value today |
 |---|---|---|
-| Heart trial wins, and a buyer or partner comes | 10% | $10.76 |
-| Eye trial wins | 20% | $8.31 |
-| Eye trial fails, second use wins | 13% | $5.50 |
-| **Bull: those three together** | 43% | $8.00 |
+| Heart trial wins, and a buyer or partner comes | 9% | $6.68 |
+| Eye trial wins | 20% | $6.09 |
+| Eye trial fails, second use wins | 13% | $3.54 |
+| **Bull: those three together** | 42% | $5.42 |
 | **Base: eye trial fails, board stops** | 18% | $2.79 |
 | **Bear: goes on and fails again** | 40% | $0.66 |
 
-An eye win splits in three. With a buyer it pays $17.99 a share, eight months later. With a partner it is worth $7.86 on the day: $130M up front and an 11% royalty. With neither, $3.62: the cash, less the cost of selling shares. Unity, which won in this very disease with no partner, traded near its cash a week later.
+An eye win splits in three. With a buyer it pays $10.18 a share, eight months later. With a partner it is worth $7.86 on the day: $130M up front and an 11% royalty. With neither, $3.62: the cash, less the cost of selling shares. Unity, which won in this very disease with no partner, traded near its cash a week later.
 
 **What happens to companies priced below cash.** I set the rule first: US drug companies in June 2022, valued at 45% to 80% of their cash, with $150M to $700M of it. BioAge stood at 62% on that measure. Thirty-four fit, and I followed them to December 2026.
 
@@ -177,53 +173,59 @@ An eye win splits in three. With a buyer it pays $17.99 a share, eight months la
 | Stopped or merged with 40% or more of the cash left | 4 | 12% |
 | Spent on and lost at least half | 11 | 32% |
 
-**Does this record say cheap?** Of these, 32% were bought or at least doubled. In my tree 15% of the futures are worth twice the price. But biotech shares as a whole rose 2.1 times over the same years, so a doubling only kept up. The record says fair, not cheap.
+**Does this record say cheap?** Of these, 32% were bought or at least doubled. In my tree almost none of the futures are worth twice the price today, so I am stricter than the record. But biotech shares as a whole rose 2.1 times over the same years, so a doubling only kept up. The record says fair, not cheap, and it is a point against my low value.
 
 **How often boards stop.** Of the 15 that did not work out, 4 stopped early: 27%. If I move the line, it is 30% on a tighter one and 21% on a wider one with 58 companies. I use 25%. BioAge has already gone on once, after its first drug failed. When boards did stop, holders got 71% of the last cash on average. When the money was spent first, they got 45% of what was left.
 
-**Going on after a failure costs holders money.** Stopping is worth $2.79 today, and going on $1.87.
+**Going on after a failure costs holders money.** Stopping is worth $2.79 today, and going on $1.38.
 
 **What flips the signal.** One change to the whole model at a time. The last column looks at price alone. The dated event keeps a Watch until April 2028 in any case where a win still lifts the range to the price.
 
 | Change | Weighted | Top of start range | By price alone |
 |---|---|---|---|
-| Eye trial certain to win | $8.80 | $9.12 | Start buying |
-| Four good things: eye 35.5%, final trial 51.2%, buyer 40% at $1.25B | $6.62 | $6.88 | Start buying |
-| Buyer pays $1.8B, the middle of the 19 deals | $5.99 | $6.24 | Start buying |
+| Four good things: eye 35.5%, final trial 51.2%, buyer 40% at $1.25B | $6.58 | $6.84 | Start buying |
+| Eye trial certain to win | $6.35 | $6.60 | Start buying |
 | Any win makes the company worth $600M | $5.64 | $5.77 | Start buying |
-| Eye trial 35.5%, as for all eye drugs | $4.98 | $5.18 | Watch |
-| Heart trial 30% | $4.89 | $5.08 | Watch |
-| Board certain to stop after a failure | $4.69 | $4.84 | Watch |
-| Buyer 40% of the time | $4.68 | $4.88 | Watch |
-| Discount rate 9% | $4.36 | $4.59 | Watch |
-| **As modelled** | **$4.18** | **$4.36** | **Watch** |
-| Discount rate 13% | $4.02 | $4.18 | Watch |
-| Eye trial 19%, the record alone | $4.00 | $4.17 | Watch |
-| Costs 10% higher | $3.98 | $4.16 | Too dear |
-| Heart trial 10% | $3.94 | $4.12 | Too dear |
-| Buyer pays $800M | $3.86 | $4.03 | Too dear |
-| Buyer 20% of the time | $3.66 | $3.83 | Too dear |
-| No second use | $3.50 | $3.62 | Too dear |
-| Buyer pays only what the pill is worth | $3.20 | $3.34 | Too dear |
-| Eye trial certain to fail, heart door still open | $2.87 | $3.01 | Too dear |
+| Buyer pays $1.8B, the middle of the 19 deals | $5.11 | $5.33 | Start buying |
+| Any win makes the company worth $417M | $4.25 | $4.35 | Watch |
+| The old buyer: $950M, 30% of the time | $4.18 | $4.36 | Watch |
+| Eye trial 45%: the pill surely acts like an injection | $4.03 | $4.21 | Watch |
+| Board certain to stop after a failure | $3.85 | $3.98 | Too dear |
+| Buyer pays $950M | $3.76 | $3.93 | Too dear |
+| Eye trial 35.5%, as for all eye drugs | $3.63 | $3.79 | Too dear |
+| Buyer 40% of the time | $3.43 | $3.57 | Too dear |
+| Heart trial 30% | $3.42 | $3.57 | Too dear |
+| Buyer 30% of the time | $3.22 | $3.37 | Too dear |
+| Discount rate 9% | $3.20 | $3.41 | Too dear |
+| Spending of $80M a year after a failure | $3.20 | $3.35 | Too dear |
+| **As modelled** | **$3.06** | **$3.20** | **Too dear** |
+| Discount rate 13% | $2.94 | $3.06 | Too dear |
+| Eye trial 19%, the record alone | $2.93 | $3.07 | Too dear |
+| Costs 10% higher | $2.85 | $2.99 | Too dear |
+| Buyer pays $375M, the middle of the six eye deals | $2.84 | $2.98 | Too dear |
+| Buyer 10% of the time | $2.80 | $2.95 | Too dear |
+| No second use | $2.65 | $2.74 | Too dear |
+| Eye trial certain to fail, heart door still open | $2.13 | $2.25 | Too dear |
 
-I also drew eight inputs apart, each low, middle or high. In eight mixes of ten the value lies between $3.01 and $6.24. It is above the price in 23% of them.
+I also drew eight inputs apart, each low, middle or high. In eight mixes of ten the value lies between $2.52 and $4.01. It is above the price in under 1% of them.
 
 ## Catalysts and entry
 
 | When | What | What it could change |
 |---|---|---|
 | January 2027 | Lilly's pill in heart-lining inflammation | Shows whether this class helps that disease, with Lilly ahead |
-| First half of 2027 | **ARTEMIS** | My value that day: $8.66 after a win, $3.66 after a failure |
+| First half of 2027 | **ARTEMIS** | My value that day: $5.41 after a win, $2.84 after a failure |
 | First half of 2027 | BioAge names the second use | The market wanted this in December |
 | By July 2027 | FDA ruling on Roche's IL-6 eye injection | Shows whether this path is accepted in the eye |
-| **Second half of 2027 (company), end of January 2028 (my plan)** | **Eye trial** | My value that day: $9.32 or $2.36 |
+| **Second half of 2027 (company), end of January 2028 (my plan)** | **Eye trial** | My value that day: $6.84 or $1.94 |
 
 The registry has the last sight test in November 2027. I allow two months to clean the data and holidays. The trial already slipped once, from mid-2027.
 
-**What to do.** Nothing at this price. If the shares fall to $4.36 with the facts unchanged, a small first position makes sense. It must be small enough to lose. A win is no promise of a bargain either, because the shares would jump before you could buy.
+**What to do.** Nothing at this price, and no need to hurry before the eye result. If the shares fall to $3.20 with the facts unchanged, a small first position makes sense. It must be small enough to lose. A win is no promise of a bargain either, because the shares would jump before you could buy.
 
 ## Main risks
+
+The chance of losing half your money in five years is about 50%: 45% from my own three cases, 52% from past companies of its kind (drug developer that loses money).
 
 **If I am wrong, this is how.** It is February 2028. The pill added five letters and was found in eye fluid. The company is worth $700M and two drugmakers are bidding. I leaned too hard on five old pills that hit other targets, and I ignored what crowds pay for a win.
 
@@ -231,8 +233,8 @@ The registry has the last sight test in November 2027. I allow two months to cle
 
 **What would change my mind.**
 
-- Proof that the pill reaches the human retina. From 36% odds the shares would be a buy.
-- A board promise to return cash if the eye trial fails. It would help, but certain closure lifts my value only to $4.69.
+- Proof that the pill reaches the human retina. At 45% odds my value would be $4.03: a Watch on price, not yet a buy.
+- A board promise to return cash if the eye trial fails. It would help, but certain closure lifts my value only to $3.85.
 - A partner that pays for the eye work up front.
 
 **If you own it, sell** if the eye trial misses and the board starts another trial, if the company sells more than $50M of new shares below $6 before the result, or if no result has come by the end of April 2028. If the eye trial wins and the market values the company above about $600M, sell some. Two such winners, Ophthotech and Opthea, both failed later.

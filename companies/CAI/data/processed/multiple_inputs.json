@@ -1,0 +1,152 @@
+{
+ "written": "2026-12-26, before any valuation run with the new costs and the industry ratio. Costs, peers and the rule for the bear odds: cost_and_peers.json, written first",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, with the industry ratio of point 3; screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "Enterprise value over sales. Growth and margins from the model with the new cost per test",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not operating margin",
+ "company": "CAI",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": -0.0693,
+    "growth_next_year": -0.0592,
+    "gross_margin": 0.5239,
+    "operating_margin_after_stock_pay": 0.0186,
+    "formula_middle": 2.48,
+    "used_times_sales": 1.98,
+    "as_ebitda_before_stock_pay": 21.13,
+    "formula_without_ratio": 2.24
+   },
+   "y2036": {
+    "growth_this_year": 0.0025,
+    "growth_next_year": 0.0025,
+    "gross_margin": 0.469,
+    "operating_margin_after_stock_pay": -0.0011,
+    "formula_middle": 2.59,
+    "used_times_sales": 2.07,
+    "as_ebitda_before_stock_pay": 32.83,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 2.33
+   },
+   "old_multiple": 1.0,
+   "old_how": "Peers: Myriad 0.8x, Castle 2.2x",
+   "own_peer_multiple_for_the_test": 1.0,
+   "own_how": "The same",
+   "factor": "0.8: the company earns money today"
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0928,
+    "growth_next_year": 0.0826,
+    "gross_margin": 0.5994,
+    "operating_margin_after_stock_pay": 0.0453,
+    "formula_middle": 4.16,
+    "used_times_sales": 4.16,
+    "as_ebitda_before_stock_pay": 31.3,
+    "formula_without_ratio": 3.75
+   },
+   "y2036": {
+    "growth_this_year": 0.0475,
+    "growth_next_year": 0.0475,
+    "gross_margin": 0.5864,
+    "operating_margin_after_stock_pay": 0.0558,
+    "formula_middle": 3.79,
+    "used_times_sales": 3.79,
+    "as_ebitda_before_stock_pay": 27.55,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 3.42
+   },
+   "old_multiple": 2.43,
+   "old_how": "13x EBITDA before stock pay, from Quest, Labcorp and NeoGenomics",
+   "own_peer_multiple_for_the_test": 2.43,
+   "own_how": "The same",
+   "factor": "1: the middle"
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1569,
+    "growth_next_year": 0.1332,
+    "gross_margin": 0.6533,
+    "operating_margin_after_stock_pay": 0.1491,
+    "formula_middle": 6.17,
+    "used_times_sales": 6.17,
+    "as_ebitda_before_stock_pay": 26.45,
+    "formula_without_ratio": 5.57
+   },
+   "y2036": {
+    "growth_this_year": 0.0698,
+    "growth_next_year": 0.0698,
+    "gross_margin": 0.6808,
+    "operating_margin_after_stock_pay": 0.171,
+    "formula_middle": 5.63,
+    "used_times_sales": 5.63,
+    "as_ebitda_before_stock_pay": 22.46,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 5.08
+   },
+   "old_multiple": 4.71,
+   "old_how": "18x EBITDA before stock pay, as Veracyte",
+   "own_peer_multiple_for_the_test": 4.71,
+   "own_how": "The same",
+   "factor": "1: the middle"
+  }
+ },
+ "exception": {
+  "used": false,
+  "why": "The industry ratio stands in its place"
+ },
+ "shares": {
+  "today_issued_m": 286.785,
+  "before": {
+   "Bear": 1.11,
+   "Base": 1.11,
+   "Bull": 1.08
+  },
+  "now": {
+   "Bear": 1.2,
+   "Base": 1.2,
+   "Bull": 1.2
+  },
+  "reason": "The guide asks for at least 1.2 in the bear. Base and bull: no five-year record as a listed company. Since the listing 1.6% a year. About 1.23 times from the end of 2022 to September 2026 with preferred shares converted, new money and the listing included (my sum). So 1.20, the best fifth of past companies, not 1.3",
+  "how": "New shares sold in equal numbers in 2029, 2030 and 2031. Price: the lower of the market path and what the case says a share is worth then (its value today grown at 10.5% a year), so a sale creates no value. The cash stays in",
+  "own_source": "SEC XBRL, shared/data/raw/facts_CAI.json; data/research.md, section D"
+ },
+ "bear_check": {
+  "row": "Larger companies that lose money at the start, worst 30%: average worth 0.53 of the start price. Earners: 0.68",
+  "my_estimate": "0.51 of today, read from the run",
+  "reading": "The factor 0.8 is kept by the rule whatever comes out"
+ },
+ "chance_of_losing_half": {
+  "value": 0.14,
+  "how": "30% x 48%, the share of the worst third that lost half among larger companies that lost money at the start",
+  "why": "Caris reported an operating profit of 139.9 over four quarters, but about 141 of that came from payments for older tests. Without them it breaks even, so it does not count as an earner. An earner would give 7%",
+  "with_other_bear_odds": "Bear odds x 48%"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "ratio": 1.358,
+  "counts_as": 1.107,
+  "peers": {
+   "Myriad Genetics": 0.32,
+   "Castle Biosciences": 0.51,
+   "Veracyte": 0.81,
+   "Labcorp": 1.04,
+   "Quest Diagnostics": 1.05,
+   "NeoGenomics": 1.18,
+   "Tempus": 1.54,
+   "CareDx": 1.57,
+   "Guardant": 2.72,
+   "Natera": 2.76,
+   "Adaptive Biotechnologies": 4.86,
+   "GRAIL": 5.72
+  },
+  "doubt": "Unsure. The ten named before 26 December give 1.12; CareDx and Adaptive lift the middle to 1.36. With the machine makers Illumina and Agilent 1.50. Medical laboratories of the past sold at 0.76 of the formula (second reader). At 1.0 the formula stands alone. Each is shown as a test"
+ },
+ "long_run_margin": {
+  "rule": "Unchanged. Bear and bull keep their own margin of 2036, base adds one point; never under 4%, the floor odds.py already had",
+  "Bear": 0.04,
+  "Base": 0.066,
+  "Bull": 0.171
+ },
+ "reader_multiples": "1.8, 4.0 and 5.8 (second reader): shown as a test, not used",
+ "bear_odds": "30%, unchanged: the event tree, the stated method before, matches 28.7%"
+}

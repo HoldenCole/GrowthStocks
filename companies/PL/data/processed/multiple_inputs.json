@@ -1,0 +1,153 @@
+{
+ "written": "26 December 2026. Growth, margins, shares and the no to an exception were written before the first run of the changed model. The industry ratio and the lower share-sale price came in later that day, when the shared rule gained both; the peers are the ten this model already named, listed before I saw their ratios",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples points 1 to 8; shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "price": "$12.57, close of 24 December 2026 (the last build used $12.82, 23 December)",
+ "unit": "enterprise value over sales of the last twelve months",
+ "how_old_multiples_were_set": "Bear: Planet's own 1.5 times sales of April to October 2024. Base 11 and bull 17 times EBITDA before stock pay: blended by segment from named peers (22 and 28 on data, 12 and 15 on sovereign capacity, 8 and 10 on satellites sold), after stock pay. That was 2.83 and 5.52 times sales",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "fiscal_year": "FY32",
+    "sales_m": 457.6,
+    "growth": 0.0112,
+    "growth_year_after": 0.0108,
+    "gross_margin_full_cost": 0.4923,
+    "operating_margin_after_stock_pay": -0.0313,
+    "lower_quartile": 1.5049,
+    "formula_middle_before_industry_ratio": 2.4671,
+    "industry_ratio": 1.01,
+    "upper_quartile": 4.0213,
+    "factor": 0.8,
+    "multiple_used": 1.9802,
+    "old_multiple_ev_sales": 1.5
+   },
+   "year_ten": {
+    "fiscal_year": "FY37",
+    "sales_m": 452.9,
+    "growth": 0.0257,
+    "growth_year_after": 0.0257,
+    "gross_margin_full_cost": 0.4977,
+    "operating_margin_after_stock_pay": -0.0625,
+    "lower_quartile": 1.5716,
+    "formula_middle_before_industry_ratio": 2.5763,
+    "industry_ratio": 1.01,
+    "upper_quartile": 4.1994,
+    "factor": 0.8,
+    "multiple_used": 2.0679
+   }
+  },
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY32",
+    "sales_m": 971.6,
+    "growth": 0.0989,
+    "growth_year_after": 0.0871,
+    "gross_margin_full_cost": 0.5362,
+    "operating_margin_after_stock_pay": 0.0172,
+    "lower_quartile": 2.0072,
+    "formula_middle_before_industry_ratio": 3.2905,
+    "industry_ratio": 1.01,
+    "upper_quartile": 5.3634,
+    "factor": 1,
+    "multiple_used": 3.3014,
+    "old_multiple_ev_sales": 2.8306
+   },
+   "year_ten": {
+    "fiscal_year": "FY37",
+    "sales_m": 1476.0,
+    "growth": 0.0835,
+    "growth_year_after": 0.0835,
+    "gross_margin_full_cost": 0.5479,
+    "operating_margin_after_stock_pay": 0.1231,
+    "lower_quartile": 2.8897,
+    "formula_middle_before_industry_ratio": 3.9585,
+    "industry_ratio": 1.01,
+    "upper_quartile": 5.5419,
+    "factor": 1,
+    "multiple_used": 3.9716
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY32",
+    "sales_m": 1458.4,
+    "growth": 0.1709,
+    "growth_year_after": 0.1466,
+    "gross_margin_full_cost": 0.5832,
+    "operating_margin_after_stock_pay": 0.1158,
+    "lower_quartile": 3.5693,
+    "formula_middle_before_industry_ratio": 4.8895,
+    "industry_ratio": 1.01,
+    "upper_quartile": 6.8453,
+    "factor": 1,
+    "multiple_used": 4.9057,
+    "old_multiple_ev_sales": 5.5208
+   },
+   "year_ten": {
+    "fiscal_year": "FY37",
+    "sales_m": 2818.5,
+    "growth": 0.1215,
+    "growth_year_after": 0.1215,
+    "gross_margin_full_cost": 0.6009,
+    "operating_margin_after_stock_pay": 0.227,
+    "lower_quartile": 4.1112,
+    "formula_middle_before_industry_ratio": 5.6317,
+    "industry_ratio": 1.01,
+    "upper_quartile": 7.8844,
+    "factor": 1,
+    "multiple_used": 5.6504
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "bear": {
+  "factor": "0.8: Planet loses money today, but on sales of $404M",
+  "takeover_half": "Half the bear value is a takeover at the end of FY30 at 2.0 times sales. It stays. The formula at the bear's FY30 numbers gives 0.8 x 2.40 = 1.92, so the two agree",
+  "record_row": "Loss, sales of $100M or more, worst 30%: 0.53 of the start price. Over 20 times sales, worst 30%: 0.08. Planet starts at 10.7 times",
+  "worth_before": 0.149,
+  "sales": "FY32 sales are 1.13 times the last twelve months, against 1.4 in the record. At 1.4 times the bear would end near 0.23 of today's price, so sales are not the reason. The reason is that Planet starts at 10.7 times sales. I leave it"
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost. Cost of revenue in the filings includes staff, hosting, ground stations, satellite depreciation and stock pay, and the model books 80% of depreciation and 11% of stock pay there. 55.9% in the last four quarters. Base 53.6% in FY32, lower because satellites for governments carry depreciation. Bull 58.3%",
+  "operating_margin": "After stock pay (9.3% of sales in base FY32) and depreciation (15%). -21.7% in the last four quarters. Base 1.7%, bull 11.6%. Base EBITDA before stock pay is 25.7% of sales, the company's own long-term target of 25% or more. So no kind margin is counted twice"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "peers": "The ten companies on the Comps tab before 26 December 2026",
+  "middle": 1.01,
+  "counts_as": "1.01 to the power one third = 1.00",
+  "spread": "0.54 (York Space Systems) to 6.15 (Rocket Lab). BlackSky, the closest, 0.72. Spire 1.01",
+  "planet_itself_today": "1.75 with the growth analysts expect this year and next, 1.43 with last year's. Part of such a premium fades. The WhatIf tab shows the value if all of it stays",
+  "warning": "Thin evidence: not precise"
+ },
+ "exception": {
+  "used": false,
+  "why": "I know no fact about Planet itself, shown by three named companies, that growth and margins miss. DigitalGlobe, the listed image company before Planet, sold at 0.51, 0.94, 1.25 and 0.68 times the formula in March 2013 to 2016 (SEC filings; rows behind multiples.md, section 8)"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 1.5,
+  "Base": 2.8306,
+  "Bull": 5.5208,
+  "what": "The old multiples: named peers by segment"
+ },
+ "shares": {
+  "issued_today_m": 367.103909,
+  "five_years_ago_m": 260.091568,
+  "own_record": "260,091,568 at the merger closing on 7 December 2021 to 367,103,909 on 7 December 2026: 1.41 times, earnout shares included",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001836833.json (shared/data/raw/facts_PL.json); cover of the 10-Q of December 2026",
+  "before": {
+   "Bear": 1.288,
+   "Base": 1.19,
+   "Bull": 1.239
+  },
+  "target": {
+   "Bear": "at least 1.2",
+   "Base": 1.3,
+   "Bull": "at least 1.2"
+  },
+  "how": "Base: equal numbers of shares sold in FY29, FY30 and FY31 at the lower of the price path and what the case is worth, inside the $1,378M still open under its share-sale program. The cash stays in the company"
+ },
+ "big_idea": "520M shares were the bull count in FY37 plus 10%. The new bull count is 482M, so 520M is now 8% more. Left as it was",
+ "chance_of_losing_half": "About 35%: 48% from my own three cases, 21% from past companies of its kind. shared/scripts/half.py, the same sum for every company",
+ "circle": "None in growth or margins. The multiple moves the price path of each case, and that sets how many shares stock pay and sales create, and whether the notes turn into shares at $11.95 in October 2030. It does not feed back into the multiple"
+}

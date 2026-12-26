@@ -1,6 +1,6 @@
 # Planet Labs (PL): real demand, a hardware-heavy future, and a price ahead of both
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of the big future described below. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what it earns on sovereign contracts, and in the base case all of the cash flow value comes after year 10. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of the big future described below. With my own peers instead of the shared formula the word is Avoid too. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what sovereign contracts earn, and all of the base case's cash flow value comes after year 10. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $3 to $6. In the base case my cash flow model gives {{V('dcf','Base'):px}} and the year-five exit method gives {{V('pvexit','Base'):px}}. Adding up the pieces at today's peer multiples gives {{(1.5*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+538)/367.1:px}} at the low end, {{(3.6*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+1069)/367.6:px}} in the middle and {{(5.6*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+1790)/379.2:px}} at the high end. None of these reaches {{price:px}}. The yearly return on the weighted price above is {{V('irr5','W'):p}}. The plain average of the three cases' returns is worse, at {{V('irr5avg','W'):p}}.
+**How exact is this?** Not very. A reasonable range for the weighted value is $3 to $6. In the base case my cash flow model gives {{V('dcf','Base'):px}} and the year-five exit method gives {{V('pvexit','Base'):px}}. Adding up the pieces at today's peer multiples gives {{(1.5*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+538)/367.1:px}} at the low end, {{(3.6*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+1069)/367.6:px}} in the middle and {{(5.6*(HQ('Revenue: Data licences and analytics','2026-01-31')+HQ('Revenue: Data licences and analytics','2026-04-30')+HQ('Revenue: Data licences and analytics','2026-07-31')+HQ('Revenue: Data licences and analytics','2026-10-31'))+1790)/379.2:px}} at the high end. None of these reaches {{price:px}}. The yearly return on the weighted price above is {{V('irr5','W'):p}}.
 
 Counting every share, Planet is worth {{mktcap:m}} in the market. Take off net cash and buyers pay {{ev:m}}, or {{ev/ttm:x}} the last twelve months of revenue.
 
@@ -35,14 +35,13 @@ Planet's fiscal year ends on 31 January. FY27 means the year to January 2027.
 
 **My view on revenue.** For the current year I match consensus. For FY28 I have {{R('rev','Base','FY28'):m}} against $571M. After that I fall behind: {{R('rev','Base','FY29'):m}} against $733M in FY29 and {{R('rev','Base','FY30'):m}} against $843M in FY30. Data adds about $32M a year and the November contract about $26M in FY29. The rest of what analysts expect must come from programmes nobody has signed yet.
 
-**My view on profit.** I have EBITDA before stock compensation of {{R('ebitda_adj','Base','FY28'):m}} in FY28 and {{R('ebitda_adj','Base','FY30'):m}} in FY30. The data provider's averages are $72M and $179M, so we agree. I would not lean on that feed: it shows $48M for FY27, twice the company's guidance of $23-28M. Where I differ is what that profit is worth. After stock pay and depreciation I still show an operating loss of {{abs(R('ebit','Base','FY30')):m}} in FY30.
+**My view on profit.** I have EBITDA before stock compensation of {{R('ebitda_adj','Base','FY28'):m}} in FY28 and {{R('ebitda_adj','Base','FY30'):m}} in FY30. The data provider's averages are $72M and $179M, so we agree. Where I differ is what that profit is worth. After stock pay and depreciation I still show an operating loss of {{abs(R('ebit','Base','FY30')):m}} in FY30.
 
 **Why the market may be right.**
 
 - Europe is rearming, and few suppliers can offer satellites already in orbit. Planet has signed five programmes in 23 months, worth about $1.1B together.
 - Next year is well covered. Twelve-month backlog plus the November contract supports my FY28 revenue with less new business than two of the last three years needed.
-- Non-GAAP gross margin recovered from 56% to 61% in two quarters, even as sovereign work grew.
-- Awards come in single jumps, and Planet is early in computing in orbit. Someone who waits for proof may pay much more for it.
+- Awards come in single jumps, and Planet is early in computing in orbit.
 
 ## If the future arrives: the operating system for watching the Earth
 
@@ -59,7 +58,7 @@ Suppose artificial intelligence turns a daily picture of the planet into answers
 
 **This is the real bet.** Today's price needs roughly a {{FR('odds'):p}} chance of this future. I would give it about {{FR('me'):p}}. A Credit Suisse study of large listed companies from 1950 to 2015 is my starting point. Among companies of Planet's size (under $325M of sales in 2015 dollars), 12% grew faster than 25% a year after inflation for ten years, and 8% grew faster than 30%. This case needs about 28%, and a margin Planet has never come near. My odds lift the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. At 10% it is {{FR('v10'):px}}, and at 20% it is {{FR('v20'):px}}. Bought near {{ZV('start'):r}}, the same dream would pay {{(FR('px')/ZV('start')):n}} times your money.
 
-**The science is real and early.** In September Planet launched the first test satellite for Google's Project Suncatcher, which aims to put computing in orbit. It ran a first basic test of Google's AI chips in space. Separately, a Pelican ran an outside company's AI model in orbit and had the answer on the ground in under eight minutes. Planet opened its AI app to everyone in November. The company discloses no revenue from any of this. Google's $9.7M in nine months is booked as lower research cost. I leave computing in orbit out of the table because I found no published market size or price.
+**The science is real and early.** In September Planet launched the first test satellite for Google's Project Suncatcher, which aims to put computing in orbit. It ran a first basic test of Google's AI chips in space. A Pelican ran an outside company's AI model in orbit. The company discloses no revenue from any of this. I leave it out of the table because I found no published market size.
 
 **What would raise my odds by 2029.** Google orders a paid fleet. Plain data growth passes 20% with AI products named as the reason. Planet signs more than $1B of programmes in one year and discloses a margin on them.
 
@@ -77,7 +76,7 @@ Planet says it runs the largest Earth observation fleet, with more than 700 sate
 
 The first two rows are my estimate. I treat revenue in Asia and Europe above its level before the big contracts as sovereign. The last row is what the company reports as earned at a point in time.
 
-**Governments are the customer.** Defence, intelligence and civil agencies were 83% of third-quarter revenue. Two customers were 27%. **Ukraine alone was $35.9M in FY26, or 12% of revenue.** That figure is in a footnote to the annual report. The filing does not say who pays for it or for how long.
+**Governments are the customer.** Defence, intelligence and civil agencies were 83% of third-quarter revenue. **Ukraine alone was $35.9M in FY26, or 12% of revenue.** That figure is in a footnote to the annual report.
 
 **North America has slowed.** Revenue there grew 8% in the third quarter from a year earlier. Europe grew 47% and Asia 68%.
 
@@ -85,7 +84,7 @@ The first two rows are my estimate. I treat revenue in Asia and Europe above its
 
 **Competition.** BlackSky is smaller. Its adjusted EBITDA margin was 30% last quarter, but its EBITDA was near zero over twelve months. It trades at half of Planet's sales multiple. ICEYE and Airbus are European, which matters when a European ministry picks a supplier. Vantor (formerly Maxar) leads in sharp images for US agencies.
 
-**Management.** The two co-founders and a stable finance chief run the company. Class B shares carry 20 votes, so their holders control about 58% of votes. Insiders sold about $44M of stock in twelve months. I found no open-market purchases. Two of the finance chief's sales were not marked as pre-planned.
+**Management.** The two co-founders and a stable finance chief run the company. Class B shares carry 20 votes, so their holders control about 58% of votes. Insiders sold about $44M of stock in twelve months. I found no open-market purchases.
 
 ## Growth, margins and cash
 
@@ -93,7 +92,7 @@ The first two rows are my estimate. I treat revenue in Asia and Europe above its
 
 - **Third-quarter revenue fell 8% from the second quarter.** The second quarter held $14.1M of one-off satellite handovers. Without handovers, revenue rose 4%.
 - **Customers financed FY26.** Free cash flow was {{HA('Free cash flow (CFO less capex)','2026-01-31'):m}} that year because customers paid early. In nine months of FY27 it was about -$51M. Management hopes for a nine-figure year on its own measure, which needs about $135M in one quarter. I assume about two thirds of that arrives.
-- **Growth needs satellites.** I have capital spending of {{R('capex','Base','FY28'):m}} in FY28 and about {{R('capex','Base','FY37')/R('rev','Base','FY37'):p}} of revenue ten years out. The company's long-term target is 5-8% before growth projects.
+- **Growth needs satellites.** I have capital spending of {{R('capex','Base','FY28'):m}} in FY28 and about {{R('capex','Base','FY37')/R('rev','Base','FY37'):p}} of revenue ten years out.
 - **Stock pay is a real cost.** It was 15% of third-quarter revenue. Adjusted EBITDA leaves it out.
 
 | Base case, US$ | FY26 actual | FY27 | FY28 | FY29 | FY32 | FY37 |
@@ -108,11 +107,11 @@ EBITDA here is after litigation costs. The company's own figure adds them back, 
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model equally with a year-five exit value. In the base case the exit method gives about twice as much, and the reason matters. It pays {{K('exit_eb5'):n}} times EBITDA before stock pay. That is about 18 times after stock pay: 22 for data, 12 for sovereign capacity and 8 for satellites sold. Viasat, which also needs heavy spending, trades at 10 and L3Harris at 14. But in FY32 capital spending uses {{R('capex','Base','FY32')/R('ebitda_adj','Base','FY32'):p}} of EBITDA and stock pay another {{R('sbc','Base','FY32')/R('ebitda_adj','Base','FY32'):p}}, so nothing is left for owners that year. My own later cash flows support only about 5.6 times. Read the two methods as a range: the cash flow model is what the business earns, and the exit is what a hopeful market might pay.
+I weight a ten-year cash flow model equally with a year-five sale value. The sale multiple is what past companies with the same growth and margins sold for: {{K('exit_s5'):x}} sales in the base case and {{K('exit_s5','Bull'):x}} in the bull. That formula explains about a third of the spread, so it can be far off. Ten space and defense peers sell at 1.01 times what it gives them, so I adjust for the industry by almost nothing. The sale method gives about twice the cash flow method. In FY32 capital spending uses {{R('capex','Base','FY32')/R('ebitda_adj','Base','FY32'):p}} of EBITDA and stock pay another {{R('sbc','Base','FY32')/R('ebitda_adj','Base','FY32'):p}}, so nothing is left for owners that year. Read the two as a range: what the business earns, and what a buyer might pay.
 
 The base operating margin reaches {{R('ebit','Base','FY37')/R('rev','Base','FY37'):p}} in FY37. I then let it climb in even steps to 16% by year 20. The first ten years of cash flow are worth {{(1-V('tvs','Base'))*V('ev','Base'):m}}, so all of the value depends on what comes after.
 
-In the bear case the cash flow model says the shares are worth nothing, so I use the exit value and a takeover value. The bear exit is 1.5 times sales. Planet itself traded at about that level from April to October 2024. The discount rate is {{K('wacc'):p}}, six points over the 10-year Treasury.
+In the bear case the cash flow model says the shares are worth nothing, so I use the exit value and a takeover value. The bear sale multiple is {{K('exit_s5','Bear'):x}} sales. Planet itself traded at about 1.5 from April to October 2024. The discount rate is {{K('wacc'):p}}, six points over the 10-year Treasury.
 
 | | What happens | Sovereign value signed a year | Revenue FY32 | EBITDA FY32 | $460M notes in October 2030 |
 |---|---|---|---|---|---|
@@ -122,47 +121,50 @@ In the bear case the cash flow model says the shares are worth nothing, so I use
 
 **Why these odds.** In the study above, 22% of companies this size grew less than 5% a year after inflation and 18% grew more than 20%. Bear at {{V('prob','Bear'):p}} is above that because Planet loses money and one country at war was 12% of sales. Bull at {{V('prob','Bull'):p}} needs management to deliver its 20% growth target on time for ten years. Base, at about 11% after inflation, is a little above the middle company's 9.8%. With 30% bull and 20% bear the weighted value is still under half the price.
 
-**What one change does.** Each line is a full rebuild run on 24 December 2026.
+**What it would take to reach today's price.** To earn 7% a year from {{price:px}}, the shares must be worth $17.75 in January 2032. That is a company worth $7.8B before its cash, or 8 times my base sales for that year. The formula gives 3.3 times. At 3.3 times, sales would have to reach $2.4B, which is growth of 40% a year. At the bull's 4.9 times they would have to reach $1.6B, or 30% a year. My base has {{R('rev','Base','FY32'):m}} and my bull {{R('rev','Bull','FY32'):m}}. In my own model the word turns to Start buying only if one of these holds alone: sale multiples three times higher, a bull case that is certain, or a 32% chance of the big future.
 
-| Change in the base case | Base value | Weighted value |
-|---|---|---|
-| As modelled | $3.29 | $4.22 |
-| Satellites cost 13% of contract value, not 22% | $3.80 | $4.47 |
-| Satellites cost 30% | $2.84 | $3.99 |
-| Data grows 5 points slower | $1.38 | $3.26 |
-| Data grows 4 points faster | $5.10 | $5.12 |
-| $550M of new awards in FY28, not $442M | $3.92 | $4.53 |
+**What one change does.** Each line is a full rebuild run on 26 December 2026.
+
+| Change | Base value | Weighted value | Top of start range |
+|---|---|---|---|
+| As modelled | $3.53 | $4.26 | $6.91 |
+| Buyers keep all of today's premium for Planet (multiples 1.75 times higher) | $5.01 | $5.81 | $9.08 |
+| Satellites cost 13% of contract value in the base case, not 22% | $4.16 | $4.57 | $7.24 |
+| Satellites cost 30% | $2.98 | $3.98 | $6.63 |
+| Data grows 5 points slower in the base case | $1.84 | $3.41 | $6.03 |
+| Data grows 4 points faster | $5.42 | $5.20 | $7.95 |
+| $550M of new awards in FY28, not $442M | $4.07 | $4.53 | $7.22 |
+
+**What changed on 26 December 2026.** My weighted value went from $4.22 to {{V('val','W'):px}} and the top of the range from $6.88 to {{ZV('start',2):px}}. The word stays Avoid. A shared formula now sets every company's sale multiples: bear from 1.5 to {{K('exit_s5','Bear'):x}} sales, base from 2.8 to {{K('exit_s5'):x}}, bull from 5.5 to {{K('exit_s5','Bull'):x}}. The base also sells new shares now, which takes $0.09 off it. The price moved from $12.82 to {{price:px}}.
+
+**What could go wrong with the money.** {{HALF}} My bear ends at {{V('p5','Bear')/price:p}} of today's price. The worst cases among past loss-makers of this size kept about half. Planet starts at {{ev/ttm:x}} sales, and companies that started above 20 times sales kept 8%.
 
 **How the convertible works in the model.** The notes convert at $11.95, just under today's price. In each case the model looks at that case's own share price in October 2030. Above $11.95 the notes become shares, and a capped call Planet bought hands some back up to $18.04. Below it, Planet repays $460M in cash. In the bear case that takes cash down to {{R('cash','Bear','FY31'):m}}.
 
-**Dilution.** The count of {{shares:n}}M shares includes both share classes, options, stock units and the convertible. The 22.9M merger earnout shares were issued in January and February 2026, so they are already in it. Planet may still sell up to $1.38B of new stock. At today's price that would add about {{1377.6/price:n}}M shares, or {{1377.6/price/367.1:p}}. I assume no sales in the bear and base cases. It last sold at about $32, and stopped as the price fell.
+**Dilution.** The count of {{shares:n}}M shares includes both share classes, options, stock units and the convertible. The 22.9M merger earnout shares were issued in January and February 2026, so they are already in it. Planet may still sell up to $1.38B of new stock. At today's price that would add about {{1377.6/price:n}}M shares, or {{1377.6/price/367.1:p}}. The base sells 43.5M shares in FY29 to FY31 and the bull $250M of stock. The share count then grows about 1.3 times in five years. It grew 1.4 times in the last five.
 
 ![Free cash flow and net cash by scenario](charts/cash.png)
 
-**Peers.** The median space and defence peer trades at {{C('EV / sales','peer'):x}} sales. Planet trades at {{C('EV / sales'):x}}. The closest peers are BlackSky at 5.6 and Spire at 3.6. At {{C('EV / sales','peer'):x}} Planet would be worth about {{(C('EV / sales','peer')*ttm+HQ('Cash, restricted cash and marketable securities','2026-10-31')-460)/367.1:px}} a share.
-
-**Why my fair value is below the middle sum of the parts.** The sum of the parts ignores central costs and gives no weight to the bear case.
+**Peers.** The median space and defence peer trades at {{C('EV / sales','peer'):x}} sales. Planet trades at {{C('EV / sales'):x}}. The closest peers are BlackSky at 5.7 and Spire at 3.7. At {{C('EV / sales','peer'):x}} Planet would be worth about {{(C('EV / sales','peer')*ttm+HQ('Cash, restricted cash and marketable securities','2026-10-31')-460)/367.1:px}} a share.
 
 ## Catalysts and entry
 
 - **About March 2027:** fourth-quarter results and the first FY28 guidance. The test is backlog above $1B, positive free cash flow for the year, and FY28 revenue near $570M.
 - **2027:** more than 60 satellites due to launch. The Owl test satellite is overdue; I found no report of a launch.
-- **2027:** any change in Ukraine funding, or a ceasefire.
 - **January 2028:** the Google hosting contract ends. It is a minimum of $33.4M in FY28 and resets either way.
 
-**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average and has bounced from $9.71 in November to just above its 50-day average. That is a downtrend with a bounce in it. The chart gives no reason to hurry.
+**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average and has bounced from $9.71 in November to about its 50-day average. The chart gives no reason to hurry.
 
 ## Main risks to owning it
 
-- **Contract timing.** One signature moved backlog by more than half. A year without a large award would show quickly.
-- **Undisclosed margins.** Nobody outside can check whether sovereign contracts earn their cost of capital.
+- **Contract timing.** One signature moved backlog by more than half.
+- **Undisclosed margins.** Nobody outside can check what sovereign contracts earn.
 - **Budgets and politics.** Ukraine, NASA and the US intelligence agencies all matter.
-- **Dilution.** Management filed to sell $1.5B of stock the day after results in June.
 - **Being wrong on the upside.** Two large awards in one quarter could lift the stock sharply. It moves about {{T['atr_pct']:p}} on an average day.
 
-**It is three years on and the stock is down 70%. What happened?** Ukraine's funder stopped paying in 2027 and US agencies trimmed again, so data revenue slipped to {{R('rev_data','Bear','FY30'):m}}. European ministries split the next awards between ICEYE and Airbus. The November contract started late. Revenue sat near {{R('rev','Bear','FY30'):m}} and the market went back to the sales multiple it paid in 2024. Planet had {{R('cash','Bear','FY30'):m}} of cash, but $460M of notes were due within a year and the share price was far too low for holders to convert. Nothing on that list is exotic.
+**It is three years on and the stock is down 70%. What happened?** Ukraine's funder stopped paying in 2027 and US agencies trimmed again, so data revenue slipped to {{R('rev_data','Bear','FY30'):m}}. European ministries split the next awards between ICEYE and Airbus. The November contract started late. Revenue sat near {{R('rev','Bear','FY30'):m}} and the market went back to the sales multiple it paid in 2024. Planet had {{R('cash','Bear','FY30'):m}} of cash, but $460M of notes were due within a year and the share price was far too low for holders to convert.
 
-**What would make me change my mind (up).** Two more programmes above $150M within a year, together with disclosed sovereign margins above 50%, and a price near $6 or lower. Or plain data growth back above 15% without Ukraine.
+**What would make me change my mind (up).** Two more programmes above $150M within a year, together with disclosed sovereign margins above 50%, and a price near $7 or lower. Or plain data growth back above 15% without Ukraine.
 
 **What I would sell on, if I owned it.** Backlog under $1B at January 2027. Free cash flow for FY27 below zero. North American revenue falling from a year earlier. New share sales below $15.
 
@@ -170,9 +172,9 @@ In the bear case the cash flow model says the shares are worth nothing, so I use
 
 - **The revenue split is my estimate.** If ordinary data revenue in Asia and Europe grew 0% or 19% instead of my 10%, third-quarter sovereign revenue would be $27M or $19M instead of $23M.
 - **Costs and capital spending per contract are not disclosed.** I assume satellites cost 22% of contract value. Weak evidence.
-- **Who owns the Japanese satellites.** A trade report calls the fleet the customer's own. Planet's releases do not say. If the customer owns them, Planet's later capital spending is lower than I have it.
+- **Who owns the Japanese satellites.** A trade report calls the fleet the customer's own. Planet's releases do not say. If the customer does, later capital spending is lower.
 - **The Swedish contract value** is only described as "low nine figures". I assume $120M.
-- **I could not read the management discussion in the latest quarterly report.** The text cut off before it. Comments from calls come from third-party transcripts.
+- **I could not read the management discussion in the latest quarterly report.** Comments from calls come from third-party transcripts.
 - **The November customer is unnamed,** and the company's two descriptions of the original deal do not match.
 - **Euro contracts are converted at 1.0676.** The euro was near 1.10 when the November contract was signed, so its dollar value has already fallen about 3%.
 

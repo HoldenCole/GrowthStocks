@@ -45,3 +45,26 @@ The new inputs were written with their evidence in `data/spot_check.md`, section
 **Not confirmed.** Cars shipped, the fee, the one-off part and the currency split of sales and costs are my estimates. The company publishes none of them. The seven-quarter line uses two half-years split evenly.
 
 **Strongest argument against my verdict, which I accept as unresolved:** car software tripled in a year, and a rival under the same law ships two million cars a quarter. If nothing in the third quarter was one-off and the good signs come, the top of my range is 39 and the word is Watch.
+
+## 26 December 2026: sale multiples by one rule
+
+The project now sets every company's sale multiples with one formula, fitted on past prices, times an industry ratio (`shared/MODEL_GUIDE.md`). The inputs were written in `data/processed/multiple_inputs.json` before the run. The tables above keep the older numbers.
+
+| SEK a share | Before | After |
+|---|---|---|
+| Sale in 2031, times sales: base / bull | 1.47 / 3.32 (8.5 and 13 times EBITDA) | 3.25 / 4.61 |
+| Bear | forced sale, 1.04 times sales on average | the same |
+| Value: bear / base / bull | 2.3 / 14.2 / 57.9 | 2.3 / 22.4 / 67.2 |
+| Weighted value | 17.7 | 23.0 |
+| Start buying | 14.8 to 23.6 | 19.2 to 31.0 |
+| Buy more | 11.1 to 14.8 | 14.4 to 19.2 |
+| Shares in 2031 against today: base / bull | 1.07 / 1.05 | 1.30 / 1.20 |
+| Word | Avoid | Avoid |
+
+- **Margin.** All development is expensed. The write-down of development capitalized in earlier years is added back, as the guide says, because US accounts would show neither. The write-down of bought technology stays (43% of the total, by balance sheet). With every write-down counted, the weighted value would be 21.7.
+- **Industry ratio.** Ten peers sell at 0.50 of their own formula value. That cuts all multiples by 21%. Without it the weighted value would be 26.7 and the word Watch.
+- **New shares.** They take 1.3 off the weighted value.
+- **Bear kept.** The bonds cannot be renewed, so it is a forced sale. At a tenth of today's price in five years it is far harsher than the record of small loss-makers (0.26 to 0.31).
+- **Test with my own peers' multiples:** weighted value 17.1, range 14.7 to 22.4. Avoid.
+
+**Where I think the rule is wrong here.** It looks too high for the base. Base sales grow 1% to 3% a year by 2031, and listed firms of this kind sell at about 1.3 times sales today. At 1.3 times in both cases the weighted value is 13.7 and the top of the range 15.2. I kept the rule and changed nothing for this.

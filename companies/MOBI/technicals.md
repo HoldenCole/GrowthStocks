@@ -33,7 +33,7 @@ Support and resistance are averages of clustered swing highs and lows over the l
 
 **Trend: up sharply, on a short record.** The stock has traded for about 160 days, so there is no 200-day average yet. It closed at $11.75 on its first day in May, fell to $8.03 on 19 October, and reached $20.67 on 18 December. At $18.66 it is about 35% above its 50-day average and has more than doubled in three months. It has beaten small caps and biotech by a wide margin since October.
 
-**What matters for entry.** The rise began after the third-quarter results on 5 November, days after the lock-up ended. Buyers absorbed the first wave of possible selling. Support sits near $14.60, then $12.70 and $12.10. My start-buying range tops out at about the first of these. A quiet fall back to the $12 to $14 area would bring chart and value together. A drop on news about payers would not: check the facts first.
+**What matters for entry.** The rise began after the third-quarter results on 5 November, days after the lock-up ended. Buyers absorbed the first wave of possible selling. Support sits near $14.60, then $12.70 and $12.10. My start-buying range tops out at $13.70, between the first two of these. A quiet fall back to the $12 to $14 area would bring chart and value together. A drop on news about payers would not: check the facts first.
 
 **Risk sizing.** The stock moves almost 9% on an average day. About $3M to $6M trades daily, so even a modest position takes time to sell. Six holders own about 55%. A share sale by them or by the company could come at any time and would weigh on the price for some weeks.
 

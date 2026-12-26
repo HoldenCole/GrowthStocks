@@ -4,110 +4,110 @@
    "base",
    "As modelled",
    [
-    0.0956,
-    0.59,
-    2.3395,
-    0.7668
+    0.1025,
+    0.581,
+    2.1465,
+    0.7266
    ]
   ],
   [
    "mc0",
    "Medicare final price stays at $543: no Medicare units, private insurers and VA pay less",
    [
-    0.0956,
-    0.5889,
-    2.1624,
-    0.7309
+    0.1025,
+    0.5798,
+    1.9922,
+    0.6952
    ]
   ],
   [
    "mc1",
    "Medicare pays a workable price for certain",
    [
-    0.0965,
-    0.5986,
-    2.5618,
-    0.8155
+    0.1036,
+    0.59,
+    2.4182,
+    0.7854
    ]
   ],
   [
    "win",
    "ARC-IM wins its trial and is approved, for certain",
    [
-    0.1565,
-    1.1128,
-    3.5885,
-    1.2732
+    0.1678,
+    1.0958,
+    3.2801,
+    1.2079
    ]
   ],
   [
    "lose",
    "ARC-IM fails, for certain",
    [
-    0.069,
-    0.1758,
-    0.3694,
-    0.1772
+    0.074,
+    0.1731,
+    0.3585,
+    0.1755
    ]
   ],
   [
    "br",
    "Chance of approval at the industry rate, 61%, in every case",
    [
-    0.1223,
-    0.7465,
-    2.3298,
-    0.8447
+    0.1337,
+    0.7453,
+    2.1373,
+    0.8096
    ]
   ],
   [
    "buy",
    "A buyer always comes at approval, at the price in each case",
    [
-    0.1875,
-    1.4145,
-    3.7476,
-    1.4517
+    0.2114,
+    1.4624,
+    3.738,
+    1.4797
    ]
   ],
   [
    "nob",
    "No buyer comes at approval, ever",
    [
-    0.0794,
-    0.2366,
-    0.9313,
-    0.3205
+    0.0839,
+    0.2195,
+    0.6042,
+    0.249
    ]
   ],
   [
    "b400",
    "A buyer always comes at approval and pays EUR 400m in every case",
    [
-    0.8015,
-    1.4559,
-    2.1489,
-    1.3654
+    0.9878,
+    1.5062,
+    2.0831,
+    1.4401
    ]
   ],
   [
    "endo",
    "A buyer always comes at approval and pays what Edwards paid for Endotronix",
    [
-    1.4526,
-    2.5689,
-    3.7476,
-    2.4139
+    1.8136,
+    2.721,
+    3.738,
+    2.6068
    ]
   ],
   [
    "up",
    "Buyers pay only the up-front part of past deals",
    [
-    0.0956,
-    0.498,
-    2.3395,
-    0.7255
+    0.1025,
+    0.4854,
+    2.1465,
+    0.6836
    ]
   ],
   [
@@ -115,9 +115,9 @@
    "No new shares at all: new money arrives as a gift",
    [
     0.174,
-    0.9427,
-    3.8257,
-    1.2503
+    0.9917,
+    3.6642,
+    1.24
    ]
   ],
   [
@@ -126,8 +126,8 @@
    [
     0.1077,
     0.5225,
-    1.8464,
-    0.6421
+    1.7433,
+    0.6215
    ]
   ],
   [
@@ -136,233 +136,253 @@
    [
     0.1377,
     0.6826,
-    2.487,
-    0.8528
+    2.3452,
+    0.8244
    ]
   ],
   [
-   "own",
-   "2027 share sale at each case's own value, not at the market's price",
+   "mkt",
+   "2027 share sale near the market's price, as before 26 December 2026 (0.50, 0.90 and 1.25 times today)",
    [
-    0.009,
-    0.1743,
-    2.333,
-    0.5482
+    0.0956,
+    0.59,
+    2.2067,
+    0.7403
+   ]
+  ],
+  [
+   "ownp",
+   "Sale multiples before 26 December 2026, from my own peers (2.0, 2.8 and 5.0 in 2031, and 9 from a buyer)",
+   [
+    0.1025,
+    0.5809,
+    2.283,
+    0.7539
+   ]
+  ],
+  [
+   "b9",
+   "A buyer in 2031 pays 9 times sales, as for Axonics and Nalu",
+   [
+    0.1025,
+    0.5809,
+    2.3191,
+    0.7611
    ]
   ],
   [
    "cp2",
    "Loan converts at EUR 2.00",
    [
-    0.0956,
-    0.5785,
-    2.2816,
-    0.7501
+    0.1025,
+    0.5694,
+    2.0908,
+    0.7103
    ]
   ],
   [
    "cp3",
    "Loan converts at EUR 3.00",
    [
-    0.0956,
-    0.5867,
-    2.3217,
-    0.7618
+    0.1025,
+    0.5778,
+    2.1289,
+    0.7217
    ]
   ],
   [
    "war",
    "Lender also has 0.3m warrants at no cost to it",
    [
-    0.0953,
-    0.5882,
-    2.3324,
-    0.7645
+    0.1022,
+    0.5791,
+    2.1399,
+    0.7243
    ]
   ],
   [
    "imx",
    "Twice the implants a year",
    [
-    0.0956,
-    0.59,
-    2.8142,
-    0.8618
+    0.1025,
+    0.5809,
+    2.5832,
+    0.8139
    ]
   ],
   [
    "imh",
    "Half the implants a year",
    [
-    0.0956,
-    0.59,
-    2.0889,
-    0.7167
+    0.1025,
+    0.5809,
+    2.0016,
+    0.6976
    ]
   ],
   [
    "late",
    "ARC-IM launch one year later",
    [
-    0.0956,
-    0.59,
-    2.1123,
-    0.7214
+    0.1025,
+    0.5809,
+    2.0016,
+    0.6976
    ]
   ],
   [
    "im15",
    "ARC-IM launch team costs 50% more",
    [
-    0.0943,
-    0.5853,
-    2.1989,
-    0.7362
+    0.101,
+    0.576,
+    2.0025,
+    0.6951
    ]
   ],
   [
    "nopay",
    "No extra Medicare payment for the implant in any case",
    [
-    0.0956,
-    0.59,
-    2.2293,
-    0.7448
+    0.1025,
+    0.5809,
+    2.0473,
+    0.7068
    ]
   ],
   [
    "pay",
    "Extra Medicare payment for the implant, for certain",
    [
-    0.0956,
-    0.59,
-    2.3395,
-    0.7668
+    0.1025,
+    0.5809,
+    2.1465,
+    0.7266
    ]
   ],
   [
    "oldpx",
    "Implant prices of EUR 33,000, 40,000 and 47,000, as in my first version",
    [
-    0.0956,
-    0.59,
-    2.5145,
-    0.8018
+    0.1025,
+    0.5809,
+    2.3053,
+    0.7584
    ]
   ],
   [
    "ex2",
    "Twice the ARC-EX units from 2027",
    [
-    0.1129,
-    0.6513,
-    3.1881,
-    0.9702
+    0.1227,
+    0.6451,
+    3.0651,
+    0.9462
    ]
   ],
   [
    "rep",
    "Repeat income of EUR 1,000 a year for every ARC-EX in use",
    [
-    0.0978,
-    0.5943,
-    2.4198,
-    0.7856
+    0.1051,
+    0.5855,
+    2.22,
+    0.7442
    ]
   ],
   [
    "cst",
    "Running costs one fifth lower from 2028",
    [
-    0.1052,
-    0.6155,
-    2.5429,
-    0.8224
+    0.1137,
+    0.6076,
+    2.3724,
+    0.7877
    ]
   ],
   [
    "cl",
    "After a failure the company closes at once, always",
    [
-    0.1116,
-    0.6166,
-    2.3567,
-    0.7878
+    0.1211,
+    0.6087,
+    2.164,
+    0.7491
    ]
   ],
   [
    "dr",
    "After a failure the company always waits a year before it closes",
    [
-    0.0476,
-    0.5103,
-    2.2879,
-    0.7039
+    0.0482,
+    0.4982,
+    2.0941,
+    0.6599
    ]
   ],
   [
    "r10",
    "Discount rate 10%",
    [
-    0.0989,
-    0.6115,
-    2.4734,
-    0.8045
+    0.1061,
+    0.6021,
+    2.2651,
+    0.7611
    ]
   ],
   [
    "r14",
    "Discount rate 14%",
    [
-    0.0924,
-    0.5696,
-    2.2213,
-    0.7329
+    0.0992,
+    0.5609,
+    2.0422,
+    0.6955
    ]
   ],
   [
    "ml",
    "Deal prices and market multiples 25% lower",
    [
-    0.0784,
-    0.4583,
-    1.7058,
-    0.5749
+    0.0828,
+    0.4443,
+    1.5362,
+    0.5362
    ]
   ],
   [
    "mh",
    "Deal prices and market multiples 50% higher",
    [
-    0.1299,
-    0.8442,
-    3.6016,
-    1.1457
+    0.1427,
+    0.8485,
+    3.3869,
+    1.1092
    ]
   ],
   [
    "all",
    "All at once: approval certain, twice the implants, 50% higher deal prices and multiples",
    [
-    0.26,
-    1.6606,
-    6.6058,
-    2.1594
+    0.2855,
+    1.669,
+    6.1877,
+    2.0885
    ]
   ]
  ],
  "need": {
-  "im": 8.714077471841577,
-  "im_win": 4.958139527317304,
-  "bp": 607.5949092752614,
-  "bp61": 436.9539460324367,
-  "bp_win": 276.6066147103749,
-  "bp_mine": 1781.2716114174991
+  "im": 9.192749407237564,
+  "im_win": 5.2696727419373595,
+  "bp": 564.6426449626251,
+  "bp61": 396.90767830843237,
+  "bp_win": 262.3040151318291,
+  "bp_mine": 1727.068850314704
  },
  "after": {
-  "low": 1.263436322050305,
-  "mid": 1.6565336157051367,
-  "top": 1.79090638254766,
+  "low": 1.20111634775162,
+  "mid": 1.5724632073960234,
+  "top": 1.6938539615555592,
   "odds": 0.05964214711729622
  }
 }

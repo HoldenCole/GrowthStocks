@@ -1,0 +1,126 @@
+{
+ "written": "26 December 2026, before the run with the industry ratio (guide point 3)",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md section 8",
+ "price": "SEK 191.20, close of 23 December 2026",
+ "how_old_multiples_were_set": "Bear typed near LifePort (2.2 times sales, 2016) and Getinge (2.6). Base 18.5 and bull 22 times EBITDA after stock pay and all development, from eight named device makers (ExitMultiple tab, stockanalysis.com, December 2026)",
+ "year_five": "FY31",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "growth": 0.0247,
+    "growth_year_after": 0.029,
+    "gross_margin_full_cost": 0.7014,
+    "gross_margin_reported": 0.7014,
+    "operating_margin": 0.0404,
+    "lower_quartile": 2.2275,
+    "formula_middle": 3.6516,
+    "upper_quartile": 5.952,
+    "factor": 0.8,
+    "multiple_used": 2.9212,
+    "old_multiple": 1.7,
+    "operating_margin_reported": 0.0492
+   },
+   "year_ten": {
+    "growth": 0.0185,
+    "growth_year_after": 0.0185,
+    "gross_margin_full_cost": 0.6987,
+    "gross_margin_reported": 0.6987,
+    "operating_margin": 0.0618,
+    "lower_quartile": 2.7028,
+    "formula_middle": 3.7024,
+    "upper_quartile": 5.1834,
+    "factor": 0.8,
+    "multiple_used": 2.9619,
+    "operating_margin_reported": 0.0618
+   }
+  },
+  "Base": {
+   "year_five": {
+    "growth": 0.1096,
+    "growth_year_after": 0.0961,
+    "gross_margin_full_cost": 0.7008,
+    "gross_margin_reported": 0.7008,
+    "operating_margin": 0.1322,
+    "lower_quartile": 3.7294,
+    "formula_middle": 5.1088,
+    "upper_quartile": 7.1523,
+    "factor": 1,
+    "multiple_used": 5.1088,
+    "old_multiple": 3.13,
+    "operating_margin_reported": 0.1471
+   },
+   "year_ten": {
+    "growth": 0.0671,
+    "growth_year_after": 0.0671,
+    "gross_margin_full_cost": 0.7152,
+    "gross_margin_reported": 0.7152,
+    "operating_margin": 0.1983,
+    "lower_quartile": 3.8633,
+    "formula_middle": 5.2922,
+    "upper_quartile": 7.4091,
+    "factor": 1,
+    "multiple_used": 5.2922,
+    "operating_margin_reported": 0.2034
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "growth": 0.1784,
+    "growth_year_after": 0.1246,
+    "gross_margin_full_cost": 0.7369,
+    "gross_margin_reported": 0.7369,
+    "operating_margin": 0.2327,
+    "lower_quartile": 4.9185,
+    "formula_middle": 6.7376,
+    "upper_quartile": 9.4327,
+    "factor": 1,
+    "multiple_used": 6.7376,
+    "old_multiple": 6.07,
+    "operating_margin_reported": 0.2499
+   },
+   "year_ten": {
+    "growth": 0.0801,
+    "growth_year_after": 0.0801,
+    "gross_margin_full_cost": 0.7571,
+    "gross_margin_reported": 0.7571,
+    "operating_margin": 0.3055,
+    "lower_quartile": 4.7623,
+    "formula_middle": 6.5237,
+    "upper_quartile": 9.1331,
+    "factor": 1,
+    "multiple_used": 6.5237,
+    "operating_margin_reported": 0.3141
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "bear_factor": "0.8: the company earns money today",
+ "exception": "None. I looked at one product line (XVIVO sells for four organs) and capitalized development. Development is already in the operating margin through its write-off: with all of it expensed the middle would be 3% lower. Neither is a fact with three sourced companies",
+ "own_peer_multiples_for_the_test": {
+  "Base": 3.12834,
+  "Bull": 6.0724
+ },
+ "shares": "Base and bull 1.0955 times: the own five-year record, 28,752,397 shares in September 2021 to 31,499,470 in September 2026 (interim reports, links in model.py). Bear 1.2 times, the guide's minimum",
+ "share_growth_target": {
+  "Bear": 1.2,
+  "Base": 1.0955,
+  "Bull": 1.0955
+ },
+ "bear_check": {
+  "record_row": "Earning, worst 40% (my odds 39%)",
+  "record_worth": 0.77,
+  "bear_worth_before_todays_changes": 0.292,
+  "note": "Worth in five years over today's price. The value after the run is in review.md"
+ },
+ "circle": "None. Growth and margins do not depend on the multiple. New shares change interest only, not operating margin",
+ "industry_ratio": {
+  "ratio": 0.914,
+  "factor": 0.9705,
+  "peers": 10,
+  "list": "industry_peers.csv. Every peer the model named before 26 December, written down before any ratio was computed, except United Therapeutics: it sells drugs and the formula is not for drug companies",
+  "rules": "Growth and margins from StockAnalysis, opened 26 December 2026. Net capitalized development taken off the operating margin. Materials-only reporters cut to full cost"
+ },
+ "new_share_rule": "New shares sell at the lower of the price path and the case's own worth: value today grown at the discount rate",
+ "operating_margin_basis": "As US accounts would show it: reported margin less development put on the balance sheet, plus the write-off of old development",
+ "bull_margin": "25% in 2031 (was 26.7%). The two best device peers with a gross margin above 70% earn 25% to 26% (Bonesupport 25.5%, LeMaitre 25.7%, StockAnalysis, 26 December 2026). Set before the run. Done with more fixed selling cost: 1.7% of sales from 2031"
+}

@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-26, before any peer ratio was looked up in this pass and before the model run",
+ "cost_per_test": {
+  "question": "Reported lab cost per test rose 10% from Q3 2025 to Q3 2026 (1,319 to 1,450). How much is mix and how much is like for like?",
+  "filing_facts": [
+   {
+    "fact": "First half of 2026 against first half of 2025: blood laboratory cost up 19.0 ($m), of which materials 16.8, labor 1.9, rent and overhead 1.6; tissue laboratory cost up 8.8, of which materials 4.2, labor 6.2",
+    "source": "https://www.sec.gov/Archives/edgar/data/2019410/000201941026000055/0002019410-26-000055.txt",
+    "read": "2026-12-26"
+   },
+   {
+    "fact": "Same periods, second quarter only: blood up 10.4, tissue up 5.5",
+    "source": "https://www.sec.gov/Archives/edgar/data/2019410/000201941026000055/0002019410-26-000055.txt",
+    "read": "2026-12-26"
+   },
+   {
+    "fact": "Third quarter 2026: cost of tests 89.2, up 22.2 (33%); materials 17.0, labor 3.4, rent and overhead 1.4. No split between blood and tissue in this report. Tests 61,500 against 50,800",
+    "source": "https://www.sec.gov/Archives/edgar/data/2019410/000201941026000069/0002019410-26-000069.txt",
+    "read": "2026-12-26"
+   },
+   {
+    "fact": "CFO, third-quarter call: deeper version of the blood test since September; could have improved the margin but chose depth; cost has room to come down in 2027 and beyond, no number given; gross margin near 66% guided for Q4",
+    "source": "https://stockanalysis.com/stocks/cai/transcripts/725315-q3-2026/ (secondary)",
+    "read": "2026-12-26"
+   }
+  ],
+  "sums": {
+   "added_cost_per_added_blood_test_H1": 2714,
+   "of_which_materials": 2400,
+   "added_cost_per_added_tissue_test_H1": 989,
+   "fit_7_quarters_Q3_24_to_Q2_26_reported": {
+    "tissue": 1146,
+    "blood": 2372,
+    "largest_miss": "2.6%"
+   },
+   "fit_leaves_a_trend": "Seven quarters cannot separate mix from a rising cost: a fit with a free trend gives a cheaper blood test and a cost that climbs. The laboratory split in the filings settles it, since it shows blood cost directly.",
+   "Q3_25_to_Q3_26": {
+    "reported": "+9.9%",
+    "mix": "+3.7% (blood from about 15% to about 19% of tests; my split for Q3 2026)",
+    "like_for_like": "+6%, almost all in the last quarter, when the deeper blood test began"
+   }
+  },
+  "conclusion": "Under half of the rise is mix. The rest is like for like. From Q3 2024 to Q2 2026 like-for-like cost was flat: no savings in the record. Management points to savings without a number.",
+  "error_found": "The model put blood at 1,850 a test. Filings show materials alone at about 2,400 for each added blood test. The start is now split by the fit (blood 2.07 times tissue), with the same total for Q4 2026 as before (1,364 cash a test, in line with the 66% gross margin guide): tissue 1,135, blood 2,345.",
+  "decision": {
+   "base": "flat in dollars from the Q4 2026 guide level to 2036, which already needs savings that offset wage rises",
+   "bull": "the savings the base case used to have, in percent: tissue 7% and blood 19% by 2031, then on",
+   "bear": "flat; the old 14% cut for blood is dropped"
+  },
+  "test_lines": [
+   "old savings in the base case",
+   "half of them",
+   "cost up 5% like for like"
+  ]
+ },
+ "peers": {
+  "rule": "Test laboratories only. First those the model named before 26 December: Tempus, Guardant, Natera, GRAIL, Veracyte, NeoGenomics, Castle, Myriad, Quest, Labcorp. Then the two closest: CareDx, Adaptive Biotechnologies. None is dropped for being slow or fast.",
+  "left_out": "Illumina and Agilent were named before too, but sell machines and supplies, not tests. A line shows the ratio with them.",
+  "known_before": "The second reader had already published 1.36 for these twelve, so this list was not blind."
+ },
+ "bear_odds": {
+  "before": "The event tree in odds.py was the stated method: its 29% was rounded to 30% (review.md, point 3)",
+  "rule_now": "Rerun the tree with the same event chances. Bear odds = its matching weight rounded to the nearest 5 points. The difference goes to or from the base case, as last time. Bull stays 20%."
+ }
+}

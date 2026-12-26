@@ -1,6 +1,6 @@
 # Voyager Technologies (VOYG): growth it bought, a station nobody has funded, $862M of notes
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. Two of my three cases are worth almost nothing, and most of the value sits in one good case. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. Two of my three cases are worth little, and most of the value sits in one good case. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,13 +11,17 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $5 to $13. The {{V('irr5','W'):p}} a year in the last column is the return on the average price. The average of the three returns is {{V('irr5avg','W'):p}}.
+**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times {{1.0227**(1/3):n2}} for what eleven space and defense peers fetch today. Without the station, the bear goes from 0.90 to {{K('ex5_core','Bear'):n2}} times sales and the base from 1.12 to {{K('ex5_core','Base'):n2}}. The bull goes from 2.78 to {{K('ex5_core','Bull'):n2}}. The weighted value went from $7.38 to {{V('val','W'):px}}, and the start-buying range from $8.59-11.45 to ${{ZV('start',0):n2}}-{{ZV('start',2):n2}}. The multiples add $0.84. New shares take away $0.31, because they now sell along an even path from today's price to the 2031 price of each case, less 10%. With the multiples of my own peers the value would be $7.07. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
 
-**The base case rests on one judgment.** The cash flows do not cover the notes, so all of the base value is what a buyer pays in 2031. I use 15x EBITDA before stock pay, on the average of the 2031 and 2036 margins. That equals {{K('ex5_core','Base'):x}} sales, or 1.3x with the station. At 15x the EBITDA of 2031 alone, the base is worth $0.25 and the weighted value is $6.84. At 1.75x sales, my first choice, $1.91 and $8.27.
+{{HALF}} My bear is harsher than the record. It ends at almost nothing, against 59% of today's price in the record, because the notes rank ahead of the shares.
+
+**How exact is this?** Not very. Half of past companies sold inside a range of multiples that puts the weighted value at $6 to $11. The changes I tested below give $4 to $15. The {{V('irr5','W'):p}} a year in the last column is the return on the average price. The average of the three returns is {{V('irr5avg','W'):p}}.
+
+**The base case rests on one judgment.** The cash flows do not cover the notes, so all of the base value is what a buyer pays in 2031. That is {{K('ex5_core','Base'):n2}} times sales, for a business with {{R('rev','Base','FY31')/R('rev','Base','FY30')-1:p}} growth and no operating profit. At 1.12 times sales the base is worth $0.33. At a half more than my multiples it is worth $5.66.
 
 **Why avoid and not watch?** The price must fall {{1-ZV('start',2)/price:p}} to reach even the top of my start-buying range. NASA's station award, expected about 15 April 2027, could change the picture, but a second contest then decides who builds.
 
-**One share count, used everywhere.** I use {{shares:n1}}M shares and a market value of {{mktcap:m}}. The legal count is 62.1M. I take off 4.7M shares that Voyager has already paid for and gets back by November 2030, and add options and stock units. The $862.5M of notes are debt, less {{508.3:m}} of cash outside the station.
+**One share count, used everywhere.** I use {{shares:n1}}M shares and a market value of {{mktcap:m}}. The legal count is 62.1M. I take off 4.7M shares that Voyager has already paid for and gets back by November 2030, and add options and stock units.
 
 {{BUYZONE}}
 
@@ -25,7 +29,7 @@
 
 1. **Most of the growth was bought.** Third-quarter sales rose 124%. Without the Moon lander maker Astrobotic they rose 45%. Without two other purchases they rose about 13%, and over nine months they fell about 10%. The last two figures are my estimates.
 2. **Sales barely cover their direct cost.** Gross margin was {{HQ('Gross profit','2026-09-30')/HQ('Total revenue','2026-09-30'):p1}} in the third quarter, against guidance of about 17%. The fourth-quarter guide went from the mid-20s to the mid-teens in six months.
-3. **Orders are the good news.** Defence and space orders were $329M in twelve months, against about $192M of sales without Astrobotic. Firm contracts due in 2027 are $335M. But only {{390.3:m}} of the {{HQ('Backlog','2026-09-30'):m}} backlog is funded.
+3. **Orders are the good news.** Defense and space orders were $329M in twelve months, against about $192M of sales without Astrobotic. Firm contracts due in 2027 are $335M. But only {{390.3:m}} of the {{HQ('Backlog','2026-09-30'):m}} backlog is funded.
 4. **The station needs about $2.4B to $2.9B more.** It costs $2.8B to $3.3B, and about $370M has been spent. NASA wrote in March 2026 that it "cannot even afford one" station.
 5. **The notes come due before the profits.** $460M falls due in November 2030. In my base case EBITDA before stock pay has only just turned positive by then.
 
@@ -33,7 +37,7 @@
 
 ## Where I differ from the market, and why the market may be right
 
-**The market's view.** The average analyst target is $39. Buyers see missile defence orders, Moon landers and a private space station.
+**The market's view.** The average analyst target is $39. Buyers see missile defense orders, Moon landers and a private space station.
 
 | | Consensus | My base | My bull |
 |---|---|---|---|
@@ -44,7 +48,7 @@
 | Operating profit 2027 | -$91M | {{R('ebit','Base','FY27'):m}} | {{R('ebit','Bull','FY27'):m}} |
 | Operating profit 2030 | $192M | {{R('ebit','Base','FY30'):m}} | {{R('ebit','Bull','FY30'):m}} |
 
-**Part of the gap is not a real disagreement.** The company's own plan is about $550M of revenue in 2030 without Astrobotic or the station. Consensus is four times that. It must include the station or more purchases. I keep the station out of these lines and value it separately. Only three to seven analysts forecast 2028 and later. The EBITDA figure is weak evidence: the data service does not say if it includes the station or is before stock pay.
+**Part of the gap is not a real disagreement.** The company's own plan is about $550M of revenue in 2030 without Astrobotic or the station. Consensus is four times that. It must include the station or more purchases. I keep the station out of these lines and value it separately. Only three to seven analysts forecast 2028 and later.
 
 **The real gaps are three.**
 
@@ -62,13 +66,13 @@
 
 ![Revenue in my three cases against analyst consensus](charts/scenarios.png){2.5}
 
-**What the price needs.** At a 20% operating margin, sales must grow about {{REV(4)['g']:p}} a year for ten years, to {{REV(4)['rev']:m}}. At a good defence contractor's margin of 10% to 12.5% they must grow {{REV(2)['g']:p}} to {{REV(1)['g']:p}}. Fewer than one in thirteen US companies this small has grown that fast. My base value of the station is already taken off the price here.
+**What the price needs.** At a 20% operating margin, sales must grow about {{REV(4)['g']:p}} a year for ten years, to {{REV(4)['rev']:m}}. At a good defense contractor's margin of 10% to 12.5% they must grow {{REV(2)['g']:p}} to {{REV(1)['g']:p}}. Fewer than one in thirteen US companies this small has grown that fast. My base value of the station is already taken off the price here.
 
 ## If the future arrives: the arsenal and the outpost
 
 Suppose three things happen by 2036. America builds interceptors by the thousand, and Voyager makes their motors and steering. Its landers fly to a Moon base about once a month. Starlab has replaced the present station and is full. I count {{FR('rev'):m}} of revenue:
 
-- **Defence and space, $2.6B.** About 1.7 times my bull case.
+- **Defense and space, $2.6B.** About 1.7 times my bull case.
 - **Moon, $2.0B.** A tenth of a market of about $20B a year, the same market I use for Intuitive Machines and Firefly.
 - **Station, $1.4B.** The company's $4B a year, times the 35% I expect Voyager to own after raising the money.
 
@@ -86,13 +90,11 @@ Suppose three things happen by 2036. America builds interceptors by the thousand
 
 | Business | Q3 2026 sales | What it is | Quality |
 |---|---|---|---|
-| Defence and space | {{HQ('Revenue: Defence and space technology, without Astrobotic','2026-09-30'):m}} | Small rocket motors and steering for interceptors, electric thrusters for satellites, space hardware | Strong orders. Many fixed-price contracts, and $16M of cost overruns in nine months |
+| Defense and space | {{HQ('Revenue: Defense and space technology, without Astrobotic','2026-09-30'):m}} | Small rocket motors and steering for interceptors, electric thrusters for satellites, space hardware | Strong orders. Many fixed-price contracts, and $16M of cost overruns in nine months |
 | Moon landers | {{HQ('Revenue: Moon landers: Astrobotic (from 10 July 2026)','2026-09-30'):m}} | Astrobotic, bought in July 2026 for about $275M | Its only flight failed in January 2024. Came with $54M of expected contract losses |
 | Starlab | none | 61.1% of a planned private space station | Not built. Launch planned for 2029, slipped from 2027 |
 
-**Defence.** The largest programme is the Next Generation Interceptor, built by Lockheed Martin. It brought about $47M of sales in 2025 and is flat in 2026. First fielding has moved to about 2030. The new growth comes from space-based interceptors and other missile motors. Voyager won $84M of Golden Dome work in the second quarter alone, about 60% of it for space-based interceptors. The Space Force gave twelve prime awards for these interceptors, worth up to $3.2B together ([list](https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/)). Voyager is not on the list. Its five Golden Dome customers are not named. I treat it as a supplier to some of the twelve, and I expect few of them to be kept.
-
-**I count about 60% of management's hope of $1B from the big interceptor.** A 2021 estimate put the whole production phase near $2.3B.
+**Defense.** The largest program is the Next Generation Interceptor, built by Lockheed Martin. It brought about $47M of sales in 2025 and is flat in 2026. First fielding has moved to about 2030. The new growth comes from space-based interceptors and other missile motors. Voyager won $84M of Golden Dome work in the second quarter alone, about 60% of it for space-based interceptors. The Space Force gave twelve prime awards for these interceptors, worth up to $3.2B together ([list](https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/)). Voyager is not on the list. Its five Golden Dome customers are not named. I treat it as a supplier to some of the twelve, and I expect few of them to be kept.
 
 **Moon.** Signed work was $347M in September, and NASA added a $160M lander on 21 December. I have {{R('rev_lun','Base','FY27'):m}} in 2027, against $150M to $200M from the company. After that I assume {{R('aw_n','Base','FY29'):n}} new delivery a year, slightly below Firefly and Intuitive Machines, because Astrobotic has not landed yet. Its lander margin reaches only {{1-R('ln_c','Base','FY31'):p}} in 2031, the same as my figure for Intuitive Machines.
 
@@ -137,7 +139,7 @@ I take the station out of every other number here. Partners own 38.9% of it, its
 
 **What outside investors paid.** Outsiders bought small stakes for $82M in 2025, $7M in the first quarter of 2026, $12M in the second and $2M in the third. The filings give no price, so this is my arithmetic from the change in Voyager's stake. The 2025 money valued the venture near $630M, or about $8 per Voyager share. The second-quarter money valued it near $1.2B, or about $13. That was after NASA's March paper, so the paper did not scare these buyers. All the money together averages about $9 per Voyager share.
 
-**I give that price a weight of {{K('sl_w','Base'):p}} in the base case.** It is the only outside price there is. But only $14M came after March, against $2.4B or more still needed. The terms are not public, and some buyers are also suppliers or customers. At full weight in the base case, the weighted value of the stock would be $8.02. With my odds and this weight, the station is worth {{(.35*(K('other_claims','Bear')-K('oc_core','Bear'))+.45*(K('other_claims','Base')-K('oc_core','Base'))+.2*(K('other_claims','Bull')-K('oc_core','Bull')))/shares:px}} a share, weighted.
+**I give that price a weight of {{K('sl_w','Base'):p}} in the base case.** It is the only outside price there is. But only $14M came after March, against $2.4B or more still needed. The terms are not public, and some buyers are also suppliers or customers. At full weight in the base case, the weighted value of the stock would be $9.31. With my odds and this weight, the station is worth {{(.35*(K('other_claims','Bear')-K('oc_core','Bear'))+.45*(K('other_claims','Base')-K('oc_core','Base'))+.2*(K('other_claims','Bull')-K('oc_core','Bull')))/shares:px}} a share, weighted.
 
 **Who shares the cost and the value.** New investors must put in about $1.9B in my base case, which cuts Voyager's 61.1% to about 22% at the high price. Voyager's own risk is small: it backs the venture with up to $10M.
 
@@ -160,7 +162,7 @@ History includes the station; my forecast does not. That alone improves EBITDA b
 
 **Cash.** Outside the station the company holds {{508.3:m}}. A bank covenant locks up at least $100M of it. The rest covers about two years at my 2027 burn of {{-R('fcf','Base','FY27'):m}}. The unused $250M credit line helps little: drawing it does not loosen the covenant, and it ends in May 2029.
 
-**The notes.** The capped calls Voyager bought are useful. Up to $59.58 a share for the 2030 notes and $78.50 for the 2032 notes, conversion costs it no more than face value. So I count the notes as debt up to those prices, not up to $30.98 and $40.82. The earn-out for Astrobotic comes on top: up to $59M is still owed, and I count all of it, once. In the base case I let new notes refinance {{R('draw_new','Base','FY30'):m}} in 2030, which is generous for a company earning about {{R('ebitda_adj','Base','FY30'):m}} of EBITDA. New shares cover the rest, and the count reaches {{R('sh','Base','FY31'):n}}M in 2031.
+**The notes.** The capped calls Voyager bought are useful. Up to $59.58 a share for the 2030 notes and $78.50 for the 2032 notes, conversion costs it no more than face value. So I count the notes as debt up to those prices, not up to $30.98 and $40.82. The earn-out for Astrobotic comes on top: up to $59M is still owed, and I count all of it, once. In the base case I let new notes refinance {{R('draw_new','Base','FY30'):m}} in 2030, which is generous for a company earning about {{R('ebitda_adj','Base','FY30'):m}} of EBITDA. New shares cover the rest, at about $7 to $11 each, and the count reaches {{R('sh','Base','FY31'):n}}M in 2031.
 
 ![Free cash flow and net cash by scenario](charts/cash.png){2.9}
 
@@ -173,49 +175,33 @@ I weight a ten-year cash flow model equally with a year-five exit value. The dis
 | Cash flow model | {{V('dcf','Bear'):px}} | {{V('dcf','Base'):px}} | {{V('dcf','Bull'):px}} |
 | Year-five exit, discounted | {{V('pvexit','Bear'):px}} | {{V('pvexit','Base'):px}} | {{V('pvexit','Bull'):px}} |
 
-**One cent means nothing left.** In bear and base, the cash flows do not cover the notes, so the cash flow value is really below zero. The exit value is above zero because a buyer pays for the business as it stands in 2031. The bull case uses 18x EBITDA on the same average margin, or {{K('ex5_core','Bull'):x}} sales. L3Harris trades at 13.9x and Lockheed at 16.0x trailing EBITDA. For 2031, my Firefly model uses 1.8x sales for defence software and 1.1x for landers.
+**One cent means nothing left.** In bear and base, the cash flows do not cover the notes, so the cash flow value is really below zero. The exit value is above zero because a buyer pays for the business as it stands in 2031. The bull multiple of {{K('ex5_core','Bull'):n2}} times sales is above Lockheed (2.0) and L3Harris (2.5) today, and below Kratos (3.1).
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
 | Bear ({{V('prob','Bear'):p}}) | Griffin-1 is lost. NASA picks another station. Interceptor design work goes to rivals. No lender helps in 2030 | {{R('rev','Bear','FY31'):m}} | {{R('ebitda_adj','Bear','FY31'):m}} |
 | Base ({{V('prob','Base'):p}}) | Orders grow and Pueblo opens. Margins improve slowly. Griffin-1 lands. Starlab has one chance in three of being picked to build | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
-| Bull ({{V('prob','Bull'):p}}) | The company keeps most of its promises: core growth above 25% a year, EBITDA break-even at the end of 2027, and defence gross margin above 30% before depreciation. NASA picks Starlab | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
+| Bull ({{V('prob','Bull'):p}}) | The company keeps most of its promises: core growth above 25% a year, EBITDA break-even at the end of 2027, and defense gross margin above 30% before depreciation. NASA picks Starlab | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
 **Why these odds.** Bear at {{V('prob','Bear'):p}}: the company missed its margin guide in the third quarter and cut the next one, missed on 2025 EBITDA, and owns a lander maker that has lost its only mission. Bull at {{V('prob','Bull'):p}}: it needs margins, interceptor production, a Moon landing and the station to go right together.
 
-**What moves the value.** I ran each change separately on 24 December (tab Stress).
+**What moves the value.** I ran each change separately on 26 December (tab Stress). The sale multiple moves with the margins, and the price of new shares with the value.
 
 | One change | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| As it stands | $0.01 | $0.89 | $35 | $7.38 |
-| 2031 value on that year's EBITDA only | $0.01 | $0.25 | $34 | $6.84 |
-| Station worth nothing, in any case | $0.01 | $0.34 | $20 | $4.13 |
-| Base station at the full price outsiders paid | $0.01 | $2.31 | $35 | $8.02 |
-| NASA pays only what it can afford | $0.01 | $0.80 | $26 | $5.49 |
-| Orders as in the bull case (base) | $0.01 | $8.51 | $35 | $10.81 |
-| Kinder base: orders, margins, overhead | $0.01 | $14.92 | $35 | $13.69 |
-| Big interceptor slips past 2031 (base) | $0.01 | $0.14 | $35 | $7.04 |
-| Griffin-1 fails (base) | $0.01 | $0.35 | $35 | $7.14 |
+| As it stands | $0.01 | $2.24 | $35 | $7.91 |
+| 2031 multiples of my own peers | $0.01 | $0.33 | $35 | $7.07 |
+| Station worth nothing, in any case | $0.01 | $1.08 | $19 | $4.30 |
+| Base station at the full price outsiders paid | $0.01 | $5.32 | $35 | $9.31 |
+| NASA pays only what it can afford | $0.01 | $2.05 | $25 | $5.94 |
+| Orders as in the bull case (base) | $0.01 | $11.31 | $35 | $12.00 |
+| Kinder base: orders, margins, overhead | $0.01 | $17.84 | $35 | $14.94 |
+| Big interceptor slips past 2031 (base) | $0.01 | $1.11 | $35 | $7.41 |
+| Griffin-1 fails (base) | $0.01 | $0.96 | $35 | $7.34 |
 
-Nothing here brings the weighted value near the price. Orders matter most in the base case. A discount rate of 10% or 13% gives $7.99 or $6.48.
+Nothing here brings the weighted value near the price. Orders matter most in the base case. A discount rate of 10% or 13% gives $8.65 or $6.79.
 
-**What I changed, step by step.** The first full run gave {{10.91:px2}}. I published $8.70. After an outside review it is {{V('val','W'):px2}}. Each figure is the weighted value after that step, in the order I made them.
-
-| First version | Value | After the review | Value |
-|---|---|---|---|
-| First full run | $10.91 | As published | $8.70 |
-| Base and bear costs cut, base margin up | $11.08 | Earn-out counted in full | $8.66 |
-| Bull costs cut to break even in 2027 | $11.63 | 2027 sales cover the firm contracts | $8.65 |
-| Final margins cut (base 7.5%, bull 13%) | $11.42 | 2031 multiple tied to the margin | $7.77 |
-| Base 2031 multiple 1.75x sales, not 2.1x | $11.01 | Bull Moon awards fit the NASA ceiling | $7.39 |
-| Bull station price $350M, not $420M | $9.89 | Base lander margin cut to 10% | $7.23 |
-| Station running cost $150M higher | $8.98 | Station funding odds follow the price | $7.24 |
-| Bull odds of the high price 70%, not 80% | $8.72 | Outside investors' price gets a quarter | $7.53 |
-| Working capital and new-share prices | $8.70 | New shares sold at the lower prices | $7.38 |
-
-Three station judgments took $2.29 off the first version, more than all the other steps. The verdict was Avoid throughout. The reviewer's own estimate is $10 to $12, which is also Avoid.
-
-**Sum of the parts.** At 2.5 times next year's sales for defence and the price paid for Astrobotic, plus my station value, less net debt and the losses to break-even, the parts come to about $4 a share. High multiples and my bull station value give about $31. Low ones give nothing. At today's price you pay about $1.1B beyond the middle figure. Voyager trades at {{C('EV / sales'):x}} trailing sales, against a peer median of {{C('EV / sales','peer'):x}}. Kratos trades at 3.1x.
+**Sum of the parts.** At 2.5 times next year's sales for defense and the price paid for Astrobotic, plus my station value, less net debt and the losses to break-even, the parts come to about $4 a share. High multiples and my bull station value give about $31. Low ones give nothing. At today's price you pay about $1.1B beyond the middle figure. Voyager trades at {{C('EV / sales'):x}} trailing sales, against a peer median of {{C('EV / sales','peer'):x}}. Kratos trades at 3.1x.
 
 ## Catalysts and entry
 
@@ -224,7 +210,7 @@ Three station judgments took $2.29 off the first version, more than all the othe
 - **About 15 April 2027:** NASA's first station awards.
 - **2027:** first units from the Pueblo plant in the spring, then Griffin-1 to the Moon.
 
-**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average and close to its 50-day average of {{T['sma50']:px}}. The low this year was {{T['lo52']:px}}. My start-buying range is below that low.
+**Chart.** The stock is {{abs(T['price']/T['sma200']-1):p}} below its 200-day average and close to its 50-day average of {{T['sma50']:px}}. My start-buying range is below this year's low of {{T['lo52']:px}}.
 
 ## Main risks to owning it
 
@@ -233,7 +219,7 @@ Three station judgments took $2.29 off the first version, more than all the othe
 - **One customer.** About 88% of sales come from the US government.
 - **Betting against it is risky too.** 24% of the free float is short. The stock rose 19% on 18 December.
 
-**It is three years on and the stock is down more than 80%. What happened?** Griffin-1 was lost in 2027. In April NASA gave Starlab a first award, the stock jumped, and then NASA chose another builder. Interceptor design work ended without production. Revenue stuck near {{R('rev','Bear','FY28'):m}}, and gross margin stayed below 10% through 2029. Free cash flow was {{R('fcf','Bear','FY27'):m}} in 2027 and {{R('fcf','Bear','FY28'):m}} in 2028. By the end of 2029 the company was selling shares at under $4, with $460M due in a year. In my bear case it raises {{R('raise_x','Bear','FY30'):m}} in 2030, mostly to repay the notes, and the share count passes {{300:n}}M.
+**It is three years on and the stock has lost almost all its value. What happened?** Griffin-1 was lost in 2027. In April NASA gave Starlab a first award, the stock jumped, and then NASA chose another builder. Interceptor design work ended without production. Revenue stuck near {{R('rev','Bear','FY28'):m}}, and gross margin stayed below 10% through 2029. Free cash flow was {{R('fcf','Bear','FY27'):m}} in 2027 and {{R('fcf','Bear','FY28'):m}} in 2028. By the end of 2029 the shares were near $0.20, with $460M due in a year. In my bear case it must raise {{R('raise_x','Bear','FY30'):m}} in 2030, mostly to repay the notes. That would take billions of new shares, so in practice the note holders get the company.
 
 **What would change my mind (up).** Two quarters of gross margin above 20%. A signed interceptor production contract of $100M a year or more. NASA names Starlab to build and signs a price. Griffin-1 lands upright. Any two would move weight from bear to base.
 

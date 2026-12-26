@@ -3,7 +3,7 @@ The rule in one sentence: a lab is a bear if it failed or grew less than 10% a y
 List: US labs that sell specialist tests (genetic, cancer or special blood panels). Out: general labs, drug tests, slide-reading practices, covid tests.
 Start: the first fiscal year with sales of at least 100 and growth of at least 20%. If the first year ever published is already above 100, it counts as the start.
 End: five fiscal years later, or the last report before a sale, or the last year filed if at least three years have passed. Shorter runs are listed but not counted. Cash paid for deals in those years, divided by 3 times sales, comes off the last sales.
-Labs without XBRL accounts: same line of 100, known from a filing or a press report I could find. Failed is bear. Sold with no later year of sales public: the price decides, under 2.5 times sales is bear, over 5 is bull (half way between the multiples of my cases, 1.5, 3.5 and 6.6).
+Labs without XBRL accounts: same line of 100, known from a filing or a press report I could find. Failed is bear. Sold with no later year of sales public: the price decides, under 2.5 times sales is bear, over 5 is bull (half way between the multiples of my cases when the rule was written, 1.5, 3.5 and 6.6. The cuts stayed when the multiples changed on 26 December 2026: with cuts at 4.6 and 7.8 the odds would be 40 / 41 / 19).
 The first version (24 December) moved every loss maker down one case, so labs growing 14% to 19% became bears. The review was right that a loss is a reason to deny the bull, not to call a bear."""
 import csv, sys
 from pathlib import Path

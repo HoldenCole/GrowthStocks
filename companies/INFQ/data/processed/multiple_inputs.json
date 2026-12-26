@@ -1,0 +1,164 @@
+{
+ "written": "2026-12-26, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales. Growth and margins from the model as it stood before this change",
+ "company": "INFQ",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not the operating margin",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "sales_m": 33.3,
+    "growth_this_year": 0.115,
+    "growth_next_year": 0.0721,
+    "gross_margin_full_cost": 0.088,
+    "operating_margin_after_stock_pay": -1.5078,
+    "formula_lower_quartile": 1.16,
+    "formula_middle": 1.91,
+    "formula_upper_quartile": 3.11,
+    "factor": 0.5,
+    "times_sales_without_industry_ratio": 0.95,
+    "industry_factor": 1.26,
+    "used_times_sales": 1.2
+   },
+   "year_ten": {
+    "sales_m": 45.5,
+    "growth_this_year": 0.052,
+    "growth_next_year": 0.052,
+    "gross_margin_full_cost": 0.1768,
+    "operating_margin_after_stock_pay": -0.9721,
+    "formula_lower_quartile": 1.07,
+    "formula_middle": 1.76,
+    "formula_upper_quartile": 2.86,
+    "factor": 0.5,
+    "times_sales_without_industry_ratio": 0.88,
+    "industry_factor": 1.26,
+    "used_times_sales": 1.11,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 1.2,
+   "old_multiple_year_ten": 1,
+   "old_how": "Blend by business",
+   "own_peer_multiple_for_the_test": 1.2,
+   "own_how": "As before: the blend by business, from Teledyne, Mercury Systems, nLIGHT and what IonQ paid for Vector Atomic",
+   "shares_year_five_before_m": 308.0,
+   "price_year_five_over_todays_price_before": 0.097
+  },
+  "Base": {
+   "year_five": {
+    "sales_m": 124.8,
+    "growth_this_year": 0.3187,
+    "growth_next_year": 0.2892,
+    "gross_margin_full_cost": 0.3055,
+    "operating_margin_after_stock_pay": -0.6103,
+    "formula_lower_quartile": 2.27,
+    "formula_middle": 3.72,
+    "formula_upper_quartile": 6.07,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 3.72,
+    "industry_factor": 1.26,
+    "used_times_sales": 4.69
+   },
+   "year_ten": {
+    "sales_m": 304.0,
+    "growth_this_year": 0.1104,
+    "growth_next_year": 0.1104,
+    "gross_margin_full_cost": 0.4221,
+    "operating_margin_after_stock_pay": -0.0623,
+    "formula_lower_quartile": 1.72,
+    "formula_middle": 2.82,
+    "formula_upper_quartile": 4.59,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.82,
+    "industry_factor": 1.26,
+    "used_times_sales": 3.55,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 3.8,
+   "old_multiple_year_ten": 3,
+   "old_how": "Blend by business: clocks and sensors 4, research 1, computers 5",
+   "own_peer_multiple_for_the_test": 3.8,
+   "own_how": "As before: the blend by business, from Teledyne, Mercury Systems, nLIGHT and what IonQ paid for Vector Atomic",
+   "shares_year_five_before_m": 307.3,
+   "price_year_five_over_todays_price_before": 0.26
+  },
+  "Bull": {
+   "year_five": {
+    "sales_m": 325.2,
+    "growth_this_year": 0.4652,
+    "growth_next_year": 0.4139,
+    "gross_margin_full_cost": 0.4185,
+    "operating_margin_after_stock_pay": -0.302,
+    "formula_lower_quartile": 3.69,
+    "formula_middle": 6.05,
+    "formula_upper_quartile": 9.86,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 6.05,
+    "industry_factor": 1.26,
+    "used_times_sales": 7.62
+   },
+   "year_ten": {
+    "sales_m": 1114.9,
+    "growth_this_year": 0.1522,
+    "growth_next_year": 0.1522,
+    "gross_margin_full_cost": 0.506,
+    "operating_margin_after_stock_pay": 0.1343,
+    "formula_lower_quartile": 3.26,
+    "formula_middle": 4.47,
+    "formula_upper_quartile": 6.26,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 4.47,
+    "industry_factor": 1.26,
+    "used_times_sales": 5.63,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 7.9,
+   "old_multiple_year_ten": 4.5,
+   "old_how": "Blend by business: 7, 2 and 10",
+   "own_peer_multiple_for_the_test": 7.9,
+   "own_how": "As before: the blend by business, from Teledyne, Mercury Systems, nLIGHT and what IonQ paid for Vector Atomic",
+   "shares_year_five_before_m": 290.4,
+   "price_year_five_over_todays_price_before": 1.039
+  }
+ },
+ "bear_factor": "0.5. Infleqtion loses money today on sales of $44M. The sale at the end of 2028 and the break-up at the end of 2030 keep their values. Bear sales in year five are $33M",
+ "margins": "Gross margin is on full cost: direct cost, shared production cost, depreciation and a share of stock pay are in it. Base 30.5% and bull 41.8% in 2031, against 17% in the last twelve months, IonQ 25%, Rigetti 40%, Frequency Electronics 43% and Teledyne 44%. Both cases lose money after stock pay in 2031 (-61% and -30%), so the operating margin counts as zero",
+ "band": "Loss-making in year five, so the band is at its widest: half of past companies sold between 0.61 and 1.63 times the middle",
+ "exception": {
+  "used": false,
+  "why": "Quantum companies sell at more than 4 times their own formula figure today. That is hoped-for growth, which the formula already counts. The low or high price of a whole field today is not a fact about this company. The price level of the industry now comes in through the industry ratio"
+ },
+ "shares": {
+  "today_m": 226.247,
+  "before": {
+   "Bear": 1.36,
+   "Base": 1.36,
+   "Bull": 1.28
+  },
+  "own_record": "Listed in February 2026, so no five-year record",
+  "target": {
+   "Bear": "1.5 for a small loss-maker",
+   "Base": "1.3: met",
+   "Bull": "1.2: met"
+  },
+  "how": "Bear: new shares in 2031 at the year-five price, so they add shares without adding value. The company has cash and would not need them"
+ },
+ "bear_check": {
+  "row": "Value over 20 times sales, worst 40%: 0.16 of the start",
+  "reading": "Infleqtion sells at 42 times sales. The other row, loss-makers under $100M of sales, says 0.31"
+ },
+ "chance_of_losing_half": "All of the bear's 40%, because Infleqtion sells above 20 times sales. My base case also ends far below half of today's price",
+ "follows": [
+  "The table by business on SumOfParts no longer sets the multiple. It stays as my own peers for the test",
+  "The price path for new shares follows the new year-five and year-ten prices"
+ ],
+ "industry_ratio": {
+  "added": "26 December 2026, after a message from the project. The other steps were written before it",
+  "ratio": 4.08,
+  "factor": 1.26,
+  "companies": 11,
+  "who": "All eleven names in the peer table of the model: six quantum companies and five makers of clocks, lasers, sensors and defence electronics. Either group alone gives nearly the same factor (1.25 and 1.26)",
+  "file": "data/processed/industry_peers.csv",
+  "disclosure": "I had already looked at most of these ratios when the step was added. So I took the whole list the model named before 26 December and dropped nobody",
+  "year_ten": "The same factor is used for year ten, because the rule uses the same formula there"
+ }
+}

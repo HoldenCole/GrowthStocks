@@ -46,3 +46,50 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Strongest argument against my verdict, which I accept as unresolved:** growth is rising, the high tissue price is backed by what private insurers really paid, and the stock has halved on news that may prove small. If cases grow 3.5 points a year faster than I assume to 2031, today's price is already inside the start range. The opposite is just as easy: 2.5 points slower and the verdict is Avoid. The signal is a close call, not a firm one.
 
 **Later change, 24 December.** The shared range formula was corrected: the 7% test now uses my own 2031 share price forecast. Start buying moved from $11.24-14.98 to $11.45-15.36 and buy more from $8.59-11.24 to $8.59-11.45. Both return figures now use that forecast, so objection 12 is settled at the source.
+
+## Correction of 26 December 2026: sale multiples, share count, cost per test
+
+All models now take the year-five sale multiple from one formula, fitted on 1,864 past prices (screen/frontier/multiples.md, section 8), adjusted by a third for what companies of the same trade sell at today. Two earlier versions were tried the same day and replaced. A second reader then valued Caris from scratch and checked the model: `data/skeptic2_raw.md`. This part answers that review. The table compares with the state before today.
+
+| US dollars a share | Before | After |
+|---|---|---|
+| Price | 17.18 (23 December) | 16.93 (24 December) |
+| Sale multiples 2031, times sales, bear / base / bull | 1.00 / 2.43 / 4.71 | 1.98 / 4.16 / 6.17 |
+| The same, times EBITDA before stock pay, base / bull | 13 / 18 | 31.30 / 26.45 |
+| Sale multiples 2036, times sales, bear / base / bull | 1.00 / 2.71 / 4.27 | 2.07 / 3.79 / 5.63 |
+| Cash cost per test in 2031, base: tissue / blood | 1,160 / 1,490 | 1,135 / 2,345 |
+| Operating margin 2031 after stock pay, base | 9.9% | 4.5% |
+| Shares in 2031 against today, bear / base / bull | 1.11 / 1.11 / 1.08 | 1.20 / 1.20 / 1.20 |
+| Bear / base / bull value | 2.97 / 11.12 / 26.52 | 3.55 / 11.45 / 28.26 |
+| Weighted value, without and with the big idea | 11.75 / 12.76 | 12.44 / 13.31 |
+| Start buying | 11.45 to 15.36 | 11.48 to 16.96 |
+| Buy more | 8.59 to 11.45 | 8.61 to 11.48 |
+| Stricter test, start buying | 9.49 to 12.65 (Avoid) | 9.93 to 14.74 (Watch, by 15%) |
+| Chance of losing half in five years | 30%, from the bear point | 14%, from the record |
+| Word | Watch | Start buying, by 3 cents |
+
+Multiples by the formula and shares add $2.92, the industry ratio $0.86, the new costs take off $3.09. Costs, peers and the rule for the odds were written down before the run (`data/processed/cost_and_peers.json`, `multiple_inputs.json`). There was one run and I kept it.
+
+| The second reader said | Answer |
+|---|---|
+| From scratch $17.0, within $14.3 to $19.5 | Stated on page one. The price sits almost on the reader's middle value |
+| The cost cuts have no support: 7% tissue, 19% blood | Right, and the start was wrong too. The June report gives the split: the blood laboratory cost $19.0M more on about 7,000 more tests in half a year, $2,400 a test in materials alone. I had $1,850 in all. Now $2,345, with tissue at $1,135 and the same total. Of the 10% rise in cost per test, about 4 points are mix and 6 like for like. Base and bear are flat. The bull keeps the old savings. Old savings in the base: $14.25. Half: $13.36. None in the bull either: $11.43, Watch |
+| Fair multiples 1.8, 4.0 and 5.8 | Not used, since the rule must be the same for every company. Shown as a line: $12.04, range to $16.38, Watch |
+| Test makers sell at 1.36 times the formula today, past laboratories at 0.76 | The twelve were listed before I looked up their ratios in this pass, though I knew the reader's figure. Result 1.36. My ten earlier names alone give 1.12 (range to $16.26, Watch), 1.0 gives $15.86 (Watch), 0.76 gives $14.98 (Watch), and with Illumina and Agilent 1.50 gives $17.34 (Start). This input decides the word |
+| The "listed labs" test is one-sided | Right. It used Quest, Labcorp and NeoGenomics only. Now named as the three slow labs. It gives $9.76, range to $13.06, Avoid |
+| Margin tests should let the multiple follow | Done. In every test the multiple, the long-run margin and the price of new shares now follow |
+| Without late payments Caris breaks even | Right. It counts as a loss-maker: 30% times 48% is 14% |
+| New shares must not create value | They now sell at the lower of the market path and what the case is worth. New shares a year: 6.5, 10.4 and 12.0 million |
+| Bear odds | The event tree was the stated method before today: its 29% became my 30%. I reran it with the same chances. All states average $12.55, which matches 28.7%, so 30% stays |
+| Not reached: late payments, Justice Department | Both now read in the September report: "$17.2 million" of revenue for earlier tests, and a demand that is "in too early a stage to assess potential outcomes" |
+| Not reached: final 2027 rates, the bill, the data theft | Still unconfirmed. Medicare's page showed no final rates on 26 December. The site of Congress refused the request. Caris has filed no report on the theft claim. I opened no rate file behind a licence page |
+
+**Is the rule right here? I think it is still high for the base case.** Base sells at 31 times EBITDA before stock pay and 57 times after it, with an operating margin of 4.5%. The formula gives little weight to profit. By 2036 growth is 4.8% and the margin 5.6%, close to the zone where the guide warns it runs high. The cash flow half values the base at $5.05, the sale at $17.85. The stricter test, the ratio at 1.0 and the reader's multiples all say Watch.
+
+**The other way.** Base profit now grows by 14 cents on each new dollar of sales, against 18 in the last year. Management expects savings, and I count none. The reader's own value is $17.0.
+
+**The bear against the record.** Its 2031 price is 0.51 of today's. The row for larger loss-makers at 30% odds says 0.53.
+
+**Bear and long-run margin.** With flat costs the bear only breaks even in 2036. Its long-run margin is held at 4%, the floor `odds.py` already used, since owners would close tests that lose money.
+
+Tables in the parts above show older numbers on purpose.

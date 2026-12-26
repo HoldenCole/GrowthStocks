@@ -1,22 +1,22 @@
 # TransMedics catalysts, next 24 months
 
-Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, with the start-buying range in brackets, from the WhatIf tab. Today it is $69 (62 to 83).
+Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, with the start-buying range in brackets, from the WhatIf tab. Today it is $89 (80 to 107): Start buying, after the second review of 26 December 2026. A top below $98.80 means Watch, and below $79 Avoid.
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
-| 7 Jan 2027 | US safety rules on pumping blood inside the donor, first phase | Fewer centres use it. $72 (64 to 85) if base liver share reaches 65% | No effect. $64 (57 to 76) if it stops at 50% | `lv_s` |
-| Late Feb 2027 (est.) | Fourth-quarter results, 2026 case count, first 2027 guide | Middle of the guide at $924M or more: $92 (83 to 110). My chance: 63% | Below that: $30 (27 to 36), for all weaker guides together | Case odds move to 26 / 38 / 36 or 69 / 28 / 3. Reasons in `data/spot_check.md` part 7.3 |
-| Q1 2027 | Heart trial (ENHANCE B) and lung trial (DENOVO) start | First patients by March | Both approvals two years later: $66 (59 to 78) | `ht_t`, `lg_t`, `ht_u`, `lg_u` |
-| H1 2027 | Service opens in Italy, the Netherlands and Belgium | More than 140 cases a quarter outside the US by the end of 2027. Twice my cases: $74 (66 to 88) | Volume stays near 95 a quarter: $58 (52 to 69) | `eu_n` |
+| 7 Jan 2027 | US safety rules on pumping blood inside the donor, first phase | Fewer centres use it. $93 (84 to 111) if base liver share reaches 65% | No effect. $84 (76 to 101) if it stops at 50% | `lv_s` |
+| Late Feb 2027 (est.) | Fourth-quarter results, 2026 case count, first 2027 guide | Middle of the guide at $924M or more: $101 (90 to 121). My chance: 68% | Below that: $65 (59 to 78), for all weaker guides together | Case odds move to 24 / 36 / 40 or 50 / 36 / 15. Reasons in `data/spot_check.md` parts 7.3 and 9.2 |
+| Q1 2027 | Heart trial (ENHANCE B) and lung trial (DENOVO) start | First patients by March | Both approvals two years later: $84 (75 to 100) | `ht_t`, `lg_t`, `ht_u`, `lg_u` |
+| H1 2027 | Service opens in Italy, the Netherlands and Belgium | More than 140 cases a quarter outside the US by the end of 2027. Twice my cases: $95 (85 to 113) | Volume stays near 95 a quarter: $75 (68 to 90): Watch | `eu_n` |
 | About May 2027 | First data on longer heart storage (ENHANCE A) | Filing in 2027 | Data are weak or late | `ht_s`. Small effect |
 | July 2027 | Bank loan ends, $55M | Replaced by a larger, cheaper loan | A costly loan | `draw_nl`, `rate_nl` |
-| 2027 (est.) | Yearly donor count for 2026 | Growth of 3% a year from 2028: $74 (66 to 88) | Falls of 3% a year: $63 (56 to 75) | `don` |
-| H2 2027 | Cold box (CHOPS) decision, first kidney patients | Kidney certain: $72 (64 to 85) | No kidney: $64 (58 to 78) | `p_kd` |
-| 31 Dec 2027 | Fixed price for the headquarters ends, $374.6M | Bought from cash and a loan | Fitting out costs $50M more: $68 (61 to 82) | `repay_hq`, `capex_core_d` |
-| 2028 | Heart trial results, then the FDA | Win: $71 (64 to 85) | Fails: $66 (59 to 79) | `p_ht` |
-| 1 June 2028 | $460M of notes fall due | Shares above $94: they become shares, $69 (62 to 82) in base | Below $94: cash, with a $200M loan. This is my base case | `conv_cv`, `repay_cv` |
-| 1 Oct 2028 | Medicare starts to check agency charges for hearts, livers and lungs | Price holds | Product price 10% lower: $61 (54 to 72) | `p_pr` |
-| Any time | Securities lawsuit, now in discovery | Settled by insurers, the bundle stays | $100M more: $68 (61 to 81). If the bundle ends and 30% of flight and surgeon sales per case go: $59 (53 to 71) | `leg`, `p_fl`, `p_su` |
+| 2027 (est.) | Yearly donor count for 2026 | Growth of 3% a year from 2028: $95 (86 to 114) | Falls of 3% a year: $82 (74 to 99) | `don` |
+| H2 2027 | Cold box (CHOPS) decision, first kidney patients | Kidney certain: $95 (85 to 114) | No kidney: $81 (73 to 97) | `p_kd` |
+| 31 Dec 2027 | Fixed price for the headquarters ends, $374.6M | Bought from cash and a loan | Fitting out costs $50M more: $88 (79 to 105) | `repay_hq`, `capex_core_d` |
+| 2028 | Heart trial results, then the FDA | Win: $92 (83 to 111) | Fails: $84 (75 to 101) | `p_ht` |
+| 1 June 2028 | $460M of notes fall due | Shares above $94: they become shares. This is my base case | Below $94: cash, with a $200M loan, $90 (81 to 108) | `conv_cv`, `repay_cv` |
+| 1 Oct 2028 | Medicare starts to check agency charges for hearts, livers and lungs | Price holds | Product price 10% lower: $80 (71 to 96) | `p_pr` |
+| Any time | Securities lawsuit, now in discovery | Settled by insurers, the bundle stays | $100M more: $88 (79 to 105). If the bundle ends and 30% of flight and surgeon sales per case go: $78 (70 to 95) | `leg`, `p_fl`, `p_su` |
 
 ## What would break the thesis
 

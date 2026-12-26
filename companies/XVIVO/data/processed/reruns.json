@@ -4,794 +4,29 @@
    "key": "now",
    "label": "Model as it stands",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    40.9,
+    168.6,
+    378.9
    ],
-   "weighted": 149.5,
-   "fair": 150.1,
+   "weighted": 170.7,
+   "fair": 171.3,
    "start": [
-    132.2,
-    176.3
+    152.5,
+    203.3
    ],
    "cap": false,
-   "signal": "Watch"
+   "signal": "Start buying or better"
   },
   {
    "key": "hlose0",
    "label": "No US heart ever, case odds unchanged",
    "cases": [
-    29.0,
-    116.5,
-    303.0
-   ],
-   "weighted": 128.4,
-   "fair": 129.1,
-   "start": [
-    111.0,
-    148.0
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "cgone",
-   "label": "The largest customer buys nothing after 2027, all cases",
-   "cases": [
-    27.5,
-    119.7,
-    351.2
-   ],
-   "weighted": 140.9,
-   "fair": 141.5,
-   "start": [
-    124.0,
-    165.3
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "cstay",
-   "label": "The largest customer never leaves and grows 3% a year, all cases",
-   "cases": [
-    44.4,
-    151.4,
-    388.6
-   ],
-   "weighted": 168.3,
-   "fair": 168.9,
-   "start": [
-    148.6,
-    198.2
-   ],
-   "cap": false,
-   "signal": "Start buying or better"
-  },
-  {
-   "key": "lt_lo",
-   "label": "Lung testing outside that customer stays at 6.5% of lungs, base case",
-   "cases": [
-    29.1,
-    114.5,
-    369.3
-   ],
-   "weighted": 144.1,
-   "fair": 144.8,
-   "start": [
-    127.6,
-    170.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "lt_hi",
-   "label": "Lung testing outside that customer as before the second review (8.8% in 2027, 10.7% by 2031), base case",
-   "cases": [
-    29.1,
-    142.3,
-    369.3
-   ],
-   "weighted": 154.3,
-   "fair": 154.9,
-   "start": [
-    136.5,
-    181.9
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "lt_all",
-   "label": "The same in all three cases",
-   "cases": [
-    30.3,
-    142.3,
-    402.2
-   ],
-   "weighted": 162.8,
-   "fair": 163.4,
-   "start": [
-    144.1,
-    192.2
-   ],
-   "cap": false,
-   "signal": "Start buying or better"
-  },
-  {
-   "key": "don0",
-   "label": "US donors, hearts, livers and lungs as before the link to donors",
-   "cases": [
-    31.6,
-    137.8,
-    380.7
-   ],
-   "weighted": 156.4,
-   "fair": 157.0,
-   "start": [
-    138.2,
-    184.3
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "dontwo",
-   "label": "The donor change also taken off the lung sales of 2026 and 2027 (counted twice)",
-   "cases": [
-    27.3,
-    124.4,
-    361.2
-   ],
-   "weighted": 145.0,
-   "fair": 145.6,
-   "start": [
-    128.3,
-    171.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "donbear",
-   "label": "US donors, hearts, livers and lungs of the bear case in all three cases",
-   "cases": [
-    29.1,
-    113.7,
-    307.1
-   ],
-   "weighted": 128.5,
-   "fair": 129.1,
-   "start": [
-    113.6,
-    151.5
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "lt_px",
-   "label": "Prices for lung testing 20% lower from 2027, all cases",
-   "cases": [
-    25.3,
-    118.8,
-    346.9
-   ],
-   "weighted": 138.7,
-   "fair": 139.3,
-   "start": [
-    122.3,
-    163.1
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "lt_dn",
-   "label": "Price per tested lung falls 2% a year from 2027, base case",
-   "cases": [
-    29.1,
-    123.9,
-    369.3
-   ],
-   "weighted": 147.6,
-   "fair": 148.2,
-   "start": [
-    130.6,
-    174.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "hx_lo",
-   "label": "Heart outside the US reaches half my share, all cases",
-   "cases": [
-    25.4,
-    107.7,
-    314.0
-   ],
-   "weighted": 126.6,
-   "fair": 127.2,
-   "start": [
-    110.0,
-    146.6
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "hx25",
-   "label": "Heart outside the US 25% under my share, all cases",
-   "cases": [
-    27.3,
-    118.5,
-    341.8
-   ],
-   "weighted": 138.1,
-   "fair": 138.7,
-   "start": [
-    121.7,
-    162.2
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "hp25",
-   "label": "Heart prices 25% lower everywhere from 2027",
-   "cases": [
-    26.7,
-    111.8,
-    318.5
-   ],
-   "weighted": 129.7,
-   "fair": 130.3,
-   "start": [
-    112.5,
-    150.0
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "hp25u",
-   "label": "Heart prices 25% higher everywhere from 2027",
-   "cases": [
-    31.5,
-    146.2,
-    419.4
-   ],
-   "weighted": 168.9,
-   "fair": 169.5,
-   "start": [
-    149.7,
-    199.6
-   ],
-   "cap": false,
-   "signal": "Start buying or better"
-  },
-  {
-   "key": "hfee",
-   "label": "Hearts sell at the US trial fee everywhere: US$32,000, SEK 306,000",
-   "cases": [
-    28.7,
-    117.0,
-    292.7
-   ],
-   "weighted": 126.0,
-   "fair": 126.6,
-   "start": [
-    107.5,
-    143.3
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "hpold",
-   "label": "Both heart prices as they were before the first review: abroad 300, US 32 falling to 29 in base",
-   "cases": [
-    27.9,
-    113.5,
-    303.5
-   ],
-   "weighted": 127.0,
-   "fair": 127.7,
-   "start": [
-    108.5,
-    144.7
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "hpoldx",
-   "label": "Only the heart price abroad as before the first review",
-   "cases": [
-    27.9,
-    118.8,
-    329.5
-   ],
-   "weighted": 135.4,
-   "fair": 136.0,
-   "start": [
-    118.3,
-    157.7
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "hpoldu",
-   "label": "Only the US heart price as before the first review",
-   "cases": [
-    29.1,
-    123.9,
-    343.7
-   ],
-   "weighted": 141.2,
-   "fair": 141.8,
-   "start": [
-    123.5,
-    164.7
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "hp500",
-   "label": "Heart price abroad SEK 500,000 in base and 550,000 in bull",
-   "cases": [
-    29.1,
-    139.7,
-    380.3
-   ],
-   "weighted": 156.0,
-   "fair": 156.6,
-   "start": [
-    138.1,
-    184.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "hp500s",
-   "label": "The same, with 20% fewer hearts in base and bull",
-   "cases": [
-    29.1,
-    129.1,
-    356.1
-   ],
-   "weighted": 146.2,
-   "fair": 146.8,
-   "start": [
-    129.3,
-    172.4
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "late",
-   "label": "US heart launch a year later in base and bull",
-   "cases": [
-    29.1,
-    126.6,
-    360.2
-   ],
-   "weighted": 146.3,
-   "fair": 146.9,
-   "start": [
-    129.2,
-    172.2
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "early",
-   "label": "US heart launch a year earlier in base",
-   "cases": [
-    29.1,
-    130.8,
-    369.3
-   ],
-   "weighted": 150.1,
-   "fair": 150.7,
-   "start": [
-    132.8,
-    177.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "hush",
-   "label": "US heart share half as high once approved",
-   "cases": [
-    28.0,
-    115.8,
-    323.0
-   ],
-   "weighted": 132.7,
-   "fair": 133.4,
-   "start": [
-    115.0,
-    153.3
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "noliv",
-   "label": "No US liver launch",
-   "cases": [
-    28.3,
-    118.2,
-    337.6
-   ],
-   "weighted": 137.4,
-   "fair": 138.0,
-   "start": [
-    121.2,
-    161.6
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "usd",
-   "label": "Dollar and euro at their 2026 averages, 9.57 and 10.96 kronor",
-   "cases": [
-    24.6,
-    114.6,
-    337.9
-   ],
-   "weighted": 134.7,
-   "fair": 135.3,
-   "start": [
-    118.2,
-    157.6
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "usd8",
-   "label": "Dollar 10% weaker than today from 2027",
-   "cases": [
-    25.4,
-    116.6,
-    341.5
-   ],
-   "weighted": 136.6,
-   "fair": 137.2,
-   "start": [
-    120.1,
-    160.1
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "sga",
-   "label": "Selling and administration 10% higher from 2027",
-   "cases": [
-    24.3,
-    115.4,
-    346.5
-   ],
-   "weighted": 137.0,
-   "fair": 137.6,
-   "start": [
-    119.7,
-    159.6
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "capd",
-   "label": "Development on the balance sheet 25% higher from 2027",
-   "cases": [
-    25.7,
-    123.7,
-    363.6
-   ],
-   "weighted": 144.7,
-   "fair": 145.4,
-   "start": [
-    128.7,
-    171.6
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "launch",
-   "label": "Launch team twice as large",
-   "cases": [
-    26.3,
-    114.8,
-    342.4
-   ],
-   "weighted": 136.5,
-   "fair": 137.1,
-   "start": [
-    118.6,
-    158.1
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "r9",
-   "label": "Discount rate 9%",
-   "cases": [
-    30.8,
-    141.1,
-    404.1
-   ],
-   "weighted": 163.1,
-   "fair": 163.8,
-   "start": [
-    133.3,
-    177.8
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "r11",
-   "label": "Discount rate 11%",
-   "cases": [
-    27.7,
-    119.6,
-    341.7
-   ],
-   "weighted": 138.6,
-   "fair": 139.1,
-   "start": [
-    123.2,
-    164.2
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "r12",
-   "label": "Discount rate 12%",
-   "cases": [
-    26.3,
-    111.7,
-    318.8
-   ],
-   "weighted": 129.6,
-   "fair": 130.1,
-   "start": [
-    115.5,
-    154.0
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "r13",
-   "label": "Discount rate 13%",
-   "cases": [
-    25.2,
-    105.0,
-    299.5
-   ],
-   "weighted": 121.9,
-   "fair": 122.3,
-   "start": [
-    109.0,
-    145.3
-   ],
-   "cap": false,
-   "signal": "Avoid"
-  },
-  {
-   "key": "p67",
-   "label": "Heart approval odds back at 76%, the first-decision rate",
-   "cases": [
-    29.1,
-    128.6,
-    368.7
-   ],
-   "weighted": 149.1,
-   "fair": 149.7,
-   "start": [
-    131.9,
-    175.9
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "cu5",
-   "label": "The largest customer cuts only 5% of group sales, as the broker SB1 expects, base case",
-   "cases": [
-    29.1,
-    137.9,
-    369.3
-   ],
-   "weighted": 152.6,
-   "fair": 153.3,
-   "start": [
-    135.1,
-    180.1
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "dcfo",
-   "label": "Cash flow alone: no sale price in 2031, no buyer",
-   "cases": [
-    15.3,
-    100.4,
-    323.0
-   ],
-   "weighted": 122.2,
-   "fair": 122.8,
-   "start": [
-    92.1,
-    122.8
-   ],
-   "cap": false,
-   "signal": "Avoid"
-  },
-  {
-   "key": "bsale",
-   "label": "Bear sells at 2.2 times sales, as LifePort's maker did",
-   "cases": [
-    34.8,
-    129.1,
-    369.3
-   ],
-   "weighted": 151.7,
-   "fair": 152.3,
-   "start": [
-    134.5,
-    179.3
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "m_lo",
-   "label": "Exit multiples 25% lower, both years",
-   "cases": [
-    24.3,
-    111.7,
-    319.2
-   ],
-   "weighted": 128.9,
-   "fair": 129.5,
-   "start": [
-    102.3,
-    136.4
-   ],
-   "cap": true,
-   "signal": "Avoid"
-  },
-  {
-   "key": "m_hi",
-   "label": "Exit multiples 25% higher, both years",
-   "cases": [
-    34.0,
-    146.0,
-    417.8
-   ],
-   "weighted": 169.5,
-   "fair": 170.1,
-   "start": [
-    152.2,
-    202.9
-   ],
-   "cap": false,
-   "signal": "Start buying or better"
-  },
-  {
-   "key": "nosale",
-   "label": "No buyer in any case",
-   "cases": [
-    24.9,
-    110.4,
-    357.6
-   ],
-   "weighted": 138.1,
-   "fair": 138.8,
-   "start": [
-    121.0,
-    174.4
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "sale33",
-   "label": "A sale at the pace of the record, 33% in every case",
-   "cases": [
-    36.6,
-    138.7,
-    370.6
-   ],
-   "weighted": 156.2,
-   "fair": 156.8,
-   "start": [
-    133.3,
-    177.7
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "sale1",
-   "label": "A sale is certain in every case",
-   "cases": [
-    59.9,
-    195.5,
-    396.8
-   ],
-   "weighted": 192.3,
-   "fair": 192.9,
-   "start": [
-    133.3,
-    177.7
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "odds1",
-   "label": "Case odds 30/50/20, as in my first version",
-   "cases": [
-    29.2,
-    129.1,
-    369.4
-   ],
-   "weighted": 147.2,
-   "fair": 147.8,
-   "start": [
-    129.0,
-    171.9
-   ],
-   "cap": true,
-   "signal": "Watch"
-  },
-  {
-   "key": "odds2",
-   "label": "Case odds 39.6/40.6/19.8, as before the second review: dropouts left out",
-   "cases": [
-    29.2,
-    129.1,
-    369.4
-   ],
-   "weighted": 137.1,
-   "fair": 137.7,
-   "start": [
-    121.4,
-    161.8
-   ],
-   "cap": false,
-   "signal": "Watch"
-  },
-  {
-   "key": "odds3",
-   "label": "Case odds 38/39/23: dropouts left out, at the new cuts",
-   "cases": [
-    29.2,
-    129.1,
-    369.4
-   ],
-   "weighted": 147.7,
-   "fair": 148.3,
+    40.0,
+    151.9,
+    308.4
+   ],
+   "weighted": 146.9,
+   "fair": 147.5,
    "start": [
     130.6,
     174.2
@@ -800,66 +35,219 @@
    "signal": "Watch"
   },
   {
-   "key": "odds6",
-   "label": "Case odds 40.1/35.9/24.0, as before the link to donors",
+   "key": "cgone",
+   "label": "The largest customer buys nothing after 2027, all cases",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    38.8,
+    156.7,
+    359.8
    ],
-   "weighted": 146.7,
-   "fair": 147.3,
+   "weighted": 160.9,
+   "fair": 161.5,
    "start": [
-    129.8,
-    173.1
+    143.6,
+    191.5
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "cstay",
+   "label": "The largest customer never leaves and grows 3% a year, all cases",
+   "cases": [
+    59.1,
+    197.5,
+    399.5
+   ],
+   "weighted": 193.4,
+   "fair": 193.9,
+   "start": [
+    172.9,
+    230.5
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "lt_lo",
+   "label": "Lung testing outside that customer stays at 6.5% of lungs, base case",
+   "cases": [
+    40.8,
+    150.0,
+    378.9
+   ],
+   "weighted": 163.9,
+   "fair": 164.5,
+   "start": [
+    146.3,
+    195.1
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "lt_hi",
+   "label": "Lung testing outside that customer as before the second review (8.8% in 2027, 10.7% by 2031), base case",
+   "cases": [
+    40.8,
+    185.4,
+    378.9
+   ],
+   "weighted": 176.8,
+   "fair": 177.3,
+   "start": [
+    158.1,
+    210.7
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "lt_all",
+   "label": "The same in all three cases",
+   "cases": [
+    42.2,
+    185.4,
+    413.7
+   ],
+   "weighted": 185.9,
+   "fair": 186.5,
+   "start": [
+    166.3,
+    221.7
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "don0",
+   "label": "US donors, hearts, livers and lungs as before the link to donors",
+   "cases": [
+    43.8,
+    179.6,
+    390.9
+   ],
+   "weighted": 178.8,
+   "fair": 179.4,
+   "start": [
+    159.8,
+    213.0
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "dontwo",
+   "label": "The donor change also taken off the lung sales of 2026 and 2027 (counted twice)",
+   "cases": [
+    38.6,
+    162.5,
+    370.3
+   ],
+   "weighted": 165.5,
+   "fair": 166.1,
+   "start": [
+    147.8,
+    197.1
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "donbear",
+   "label": "US donors, hearts, livers and lungs of the bear case in all three cases",
+   "cases": [
+    40.8,
+    148.9,
+    313.3
+   ],
+   "weighted": 147.3,
+   "fair": 147.9,
+   "start": [
+    131.5,
+    175.3
    ],
    "cap": false,
    "signal": "Watch"
   },
   {
-   "key": "odds4",
-   "label": "Case odds 44/34/23: the 22 companies that never reported again count as slow growers",
+   "key": "lt_px",
+   "label": "Prices for lung testing 20% lower from 2027, all cases",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    36.3,
+    155.4,
+    355.2
    ],
-   "weighted": 140.4,
-   "fair": 141.0,
+   "weighted": 158.3,
+   "fair": 158.9,
    "start": [
-    124.3,
-    165.8
+    141.3,
+    188.4
    ],
    "cap": false,
    "signal": "Watch"
   },
   {
-   "key": "odds5",
-   "label": "Case odds 36/44/21: medical and drug companies only (39), cuts of 6.4% and 20.3%, the second reader's count",
+   "key": "lt_dn",
+   "label": "Price per tested lung falls 2% a year from 2027, base case",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    40.8,
+    162.0,
+    378.9
    ],
-   "weighted": 142.5,
-   "fair": 143.1,
+   "weighted": 168.3,
+   "fair": 168.8,
    "start": [
-    125.8,
-    167.7
+    150.3,
+    200.4
    ],
-   "cap": true,
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "hx_lo",
+   "label": "Heart outside the US reaches half my share, all cases",
+   "cases": [
+    36.1,
+    141.1,
+    320.2
+   ],
+   "weighted": 144.4,
+   "fair": 145.0,
+   "start": [
+    128.6,
+    171.5
+   ],
+   "cap": false,
    "signal": "Watch"
   },
   {
-   "key": "me0",
-   "label": "No odds on the big idea",
+   "key": "hx25",
+   "label": "Heart outside the US 25% under my share, all cases",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    38.5,
+    154.9,
+    349.7
    ],
-   "weighted": 149.5,
-   "fair": 149.5,
+   "weighted": 157.6,
+   "fair": 158.2,
+   "start": [
+    140.6,
+    187.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "hp25",
+   "label": "Heart prices 25% lower everywhere from 2027",
+   "cases": [
+    37.7,
+    146.1,
+    324.9
+   ],
+   "weighted": 148.0,
+   "fair": 148.6,
    "start": [
     131.8,
     175.7
@@ -868,52 +256,817 @@
    "signal": "Watch"
   },
   {
-   "key": "me13",
-   "label": "Big idea at 1.3%: my rule as first written, sales instead of sales per share",
+   "key": "hp25u",
+   "label": "Heart prices 25% higher everywhere from 2027",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    43.8,
+    190.7,
+    432.1
    ],
-   "weighted": 149.5,
-   "fair": 157.5,
+   "weighted": 193.0,
+   "fair": 193.6,
    "start": [
-    137.6,
-    183.4
+    172.9,
+    230.6
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "hfee",
+   "label": "Hearts sell at the US trial fee everywhere: US$32,000, SEK 306,000",
+   "cases": [
+    40.3,
+    152.7,
+    297.5
+   ],
+   "weighted": 144.7,
+   "fair": 145.2,
+   "start": [
+    128.7,
+    171.6
    ],
    "cap": false,
    "signal": "Watch"
+  },
+  {
+   "key": "hpold",
+   "label": "Both heart prices as they were before the first review: abroad 300, US 32 falling to 29 in base",
+   "cases": [
+    39.2,
+    148.2,
+    308.9
+   ],
+   "weighted": 145.4,
+   "fair": 146.0,
+   "start": [
+    129.3,
+    172.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "hpoldx",
+   "label": "Only the heart price abroad as before the first review",
+   "cases": [
+    39.2,
+    155.3,
+    336.7
+   ],
+   "weighted": 154.8,
+   "fair": 155.4,
+   "start": [
+    138.0,
+    184.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "hpoldu",
+   "label": "Only the US heart price as before the first review",
+   "cases": [
+    40.8,
+    161.6,
+    351.5
+   ],
+   "weighted": 161.4,
+   "fair": 161.9,
+   "start": [
+    143.8,
+    191.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "hp500",
+   "label": "Heart price abroad SEK 500,000 in base and 550,000 in bull",
+   "cases": [
+    40.8,
+    182.2,
+    390.5
+   ],
+   "weighted": 178.5,
+   "fair": 179.0,
+   "start": [
+    159.6,
+    212.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "hp500s",
+   "label": "The same, with 20% fewer hearts in base and bull",
+   "cases": [
+    40.8,
+    168.6,
+    364.9
+   ],
+   "weighted": 167.2,
+   "fair": 167.8,
+   "start": [
+    149.3,
+    199.1
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "late",
+   "label": "US heart launch a year later in base and bull",
+   "cases": [
+    40.8,
+    165.2,
+    369.2
+   ],
+   "weighted": 167.1,
+   "fair": 167.6,
+   "start": [
+    149.1,
+    198.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "early",
+   "label": "US heart launch a year earlier in base",
+   "cases": [
+    40.8,
+    170.8,
+    378.9
+   ],
+   "weighted": 171.5,
+   "fair": 172.0,
+   "start": [
+    153.2,
+    204.3
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "hush",
+   "label": "US heart share half as high once approved",
+   "cases": [
+    39.2,
+    151.2,
+    329.5
+   ],
+   "weighted": 151.6,
+   "fair": 152.1,
+   "start": [
+    134.9,
+    179.8
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "noliv",
+   "label": "No US liver launch",
+   "cases": [
+    39.7,
+    154.4,
+    345.3
+   ],
+   "weighted": 156.8,
+   "fair": 157.4,
+   "start": [
+    139.8,
+    186.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "usd",
+   "label": "Dollar and euro at their 2026 averages, 9.57 and 10.96 kronor",
+   "cases": [
+    35.4,
+    150.0,
+    345.5
+   ],
+   "weighted": 153.6,
+   "fair": 154.2,
+   "start": [
+    137.0,
+    182.7
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "usd8",
+   "label": "Dollar 10% weaker than today from 2027",
+   "cases": [
+    36.2,
+    152.6,
+    349.3
+   ],
+   "weighted": 155.8,
+   "fair": 156.4,
+   "start": [
+    139.0,
+    185.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "sga",
+   "label": "Selling and administration 10% higher from 2027",
+   "cases": [
+    35.6,
+    151.0,
+    353.3
+   ],
+   "weighted": 155.9,
+   "fair": 156.5,
+   "start": [
+    139.1,
+    185.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "capd",
+   "label": "Development on the balance sheet 25% higher from 2027",
+   "cases": [
+    37.1,
+    163.2,
+    373.3
+   ],
+   "weighted": 165.9,
+   "fair": 166.5,
+   "start": [
+    148.8,
+    198.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "launch",
+   "label": "Launch team twice as large",
+   "cases": [
+    37.8,
+    150.0,
+    350.1
+   ],
+   "weighted": 155.7,
+   "fair": 156.2,
+   "start": [
+    138.7,
+    185.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    43.1,
+    182.7,
+    414.0
+   ],
+   "weighted": 185.4,
+   "fair": 186.0,
+   "start": [
+    164.7,
+    219.6
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    38.7,
+    157.1,
+    350.9
+   ],
+   "weighted": 158.8,
+   "fair": 159.3,
+   "start": [
+    142.4,
+    189.8
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r12",
+   "label": "Discount rate 12%",
+   "cases": [
+    36.8,
+    147.4,
+    327.7
+   ],
+   "weighted": 148.8,
+   "fair": 149.3,
+   "start": [
+    133.8,
+    178.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "r13",
+   "label": "Discount rate 13%",
+   "cases": [
+    35.0,
+    139.1,
+    308.1
+   ],
+   "weighted": 140.2,
+   "fair": 140.7,
+   "start": [
+    126.4,
+    168.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "p67",
+   "label": "Heart approval odds back at 76%, the first-decision rate",
+   "cases": [
+    40.6,
+    167.8,
+    378.2
+   ],
+   "weighted": 170.2,
+   "fair": 170.7,
+   "start": [
+    152.0,
+    202.6
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "cu5",
+   "label": "The largest customer cuts only 5% of group sales, as the broker SB1 expects, base case",
+   "cases": [
+    40.8,
+    180.1,
+    378.9
+   ],
+   "weighted": 174.9,
+   "fair": 175.4,
+   "start": [
+    156.4,
+    208.5
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no sale price in 2031, no buyer",
+   "cases": [
+    15.3,
+    100.4,
+    316.8
+   ],
+   "weighted": 120.6,
+   "fair": 121.3,
+   "start": [
+    90.9,
+    121.3
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "bsale",
+   "label": "Bear sells at 2.2 times sales, as LifePort's maker did",
+   "cases": [
+    32.8,
+    168.6,
+    378.9
+   ],
+   "weighted": 167.6,
+   "fair": 168.1,
+   "start": [
+    149.4,
+    199.2
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "m_lo",
+   "label": "Exit multiples 25% lower, both years",
+   "cases": [
+    32.7,
+    142.6,
+    326.4
+   ],
+   "weighted": 145.1,
+   "fair": 145.7,
+   "start": [
+    126.1,
+    168.1
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_hi",
+   "label": "Exit multiples 25% higher, both years",
+   "cases": [
+    48.9,
+    194.0,
+    430.0
+   ],
+   "weighted": 195.7,
+   "fair": 196.2,
+   "start": [
+    176.0,
+    236.7
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "m_own",
+   "label": "Test with my own peers: base 3.1 and bull 6.1 times sales in 2031 in place of the shared formula",
+   "cases": [
+    40.8,
+    128.0,
+    349.2
+   ],
+   "weighted": 148.6,
+   "fair": 149.2,
+   "start": [
+    130.5,
+    174.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_old",
+   "label": "Sale multiples of 2031 as before 26 December 2026 (bear 1.7, base 3.1, bull 6.1 times sales)",
+   "cases": [
+    27.4,
+    128.0,
+    349.2
+   ],
+   "weighted": 143.4,
+   "fair": 144.0,
+   "start": [
+    124.7,
+    166.2
+   ],
+   "cap": true,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_41",
+   "label": "Base sold at 4.1 times sales in 2031, the 23 past prices with the same growth last year",
+   "cases": [
+    40.8,
+    148.1,
+    378.9
+   ],
+   "weighted": 163.3,
+   "fair": 163.8,
+   "start": [
+    145.0,
+    193.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "m_own11",
+   "label": "My own peers, with the three left out for thin margins or high growth: base 23 times EBITDA after all development (3.9 times sales)",
+   "cases": [
+    40.8,
+    143.8,
+    349.2
+   ],
+   "weighted": 154.4,
+   "fair": 154.9,
+   "start": [
+    136.2,
+    181.6
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "noind",
+   "label": "Without the industry ratio",
+   "cases": [
+    41.8,
+    171.7,
+    385.2
+   ],
+   "weighted": 173.8,
+   "fair": 174.3,
+   "start": [
+    155.5,
+    207.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "m_bold",
+   "label": "Only the base multiple as before",
+   "cases": [
+    40.8,
+    128.0,
+    378.9
+   ],
+   "weighted": 155.9,
+   "fair": 156.5,
+   "start": [
+    137.8,
+    183.7
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_beold",
+   "label": "Only the bear multiple as before",
+   "cases": [
+    27.4,
+    168.6,
+    378.9
+   ],
+   "weighted": 165.5,
+   "fair": 166.0,
+   "start": [
+    147.3,
+    196.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "noiss",
+   "label": "No new shares sold",
+   "cases": [
+    43.1,
+    171.1,
+    387.7
+   ],
+   "weighted": 174.7,
+   "fair": 175.2,
+   "start": [
+    157.6,
+    210.1
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "issdil",
+   "label": "The same share counts in 2031, but no money comes in for the new shares",
+   "cases": [
+    39.5,
+    166.0,
+    376.8
+   ],
+   "weighted": 168.7,
+   "fair": 169.3,
+   "start": [
+    151.1,
+    201.4
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "nosale",
+   "label": "No buyer in any case",
+   "cases": [
+    33.0,
+    142.9,
+    365.5
+   ],
+   "weighted": 155.1,
+   "fair": 155.6,
+   "start": [
+    134.3,
+    198.2
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "sale33",
+   "label": "A sale at the pace of the record, 33% in every case",
+   "cases": [
+    54.8,
+    181.7,
+    380.4
+   ],
+   "weighted": 181.3,
+   "fair": 181.8,
+   "start": [
+    158.0,
+    210.6
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "sale1",
+   "label": "A sale is certain in every case",
+   "cases": [
+    98.6,
+    256.5,
+    410.1
+   ],
+   "weighted": 232.8,
+   "fair": 233.3,
+   "start": [
+    167.0,
+    222.7
+   ],
+   "cap": true,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "odds1",
+   "label": "Case odds 30/50/20, as in my first version",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 172.3,
+   "fair": 172.9,
+   "start": [
+    154.1,
+    205.5
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "odds2",
+   "label": "Case odds 39.6/40.6/19.8, as before the second review: dropouts left out",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 159.7,
+   "fair": 160.2,
+   "start": [
+    142.9,
+    190.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "odds3",
+   "label": "Case odds 38/39/23: dropouts left out, at the new cuts",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 169.7,
+   "fair": 170.3,
+   "start": [
+    151.7,
+    202.2
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "odds6",
+   "label": "Case odds 40.1/35.9/24.0, as before the link to donors",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 167.9,
+   "fair": 168.4,
+   "start": [
+    150.0,
+    200.0
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "odds4",
+   "label": "Case odds 44/34/23: the 22 companies that never reported again count as slow growers",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 160.9,
+   "fair": 161.5,
+   "start": [
+    143.9,
+    191.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "odds5",
+   "label": "Case odds 36/44/21: medical and drug companies only (39), cuts of 6.4% and 20.3%, the second reader's count",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 165.9,
+   "fair": 166.4,
+   "start": [
+    148.4,
+    197.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "me0",
+   "label": "No odds on the big idea",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 170.7,
+   "fair": 170.7,
+   "start": [
+    152.1,
+    202.8
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "me13",
+   "label": "Big idea at 1.3%: my rule as first written, sales instead of sales per share",
+   "cases": [
+    40.9,
+    168.6,
+    378.9
+   ],
+   "weighted": 170.7,
+   "fair": 177.9,
+   "start": [
+    157.2,
+    209.6
+   ],
+   "cap": false,
+   "signal": "Start buying or better"
   },
   {
    "key": "me2",
    "label": "Big idea at 2%, the odds before the second review",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    40.9,
+    168.6,
+    378.9
    ],
-   "weighted": 149.5,
-   "fair": 161.8,
+   "weighted": 170.7,
+   "fair": 181.8,
    "start": [
-    140.7,
-    187.5
+    159.9,
+    213.2
    ],
    "cap": false,
-   "signal": "Watch"
+   "signal": "Start buying or better"
   },
   {
    "key": "me5",
    "label": "Big idea at 5%",
    "cases": [
-    29.2,
-    129.1,
-    369.4
+    40.9,
+    168.6,
+    378.9
    ],
-   "weighted": 149.5,
-   "fair": 180.3,
+   "weighted": 170.7,
+   "fair": 198.3,
    "start": [
-    153.9,
-    205.2
+    171.6,
+    228.8
    ],
    "cap": false,
    "signal": "Start buying or better"
@@ -922,85 +1075,85 @@
    "key": "snow",
    "label": "Stricter test: each product group at its own odds. Case columns are by heart case",
    "cases": [
-    93.2,
-    122.6,
-    225.3
+    119.2,
+    154.6,
+    252.4
    ],
-   "weighted": 136.5,
-   "fair": 136.5,
+   "weighted": 164.9,
+   "fair": 164.9,
    "start": [
-    115.3,
-    153.7
+    147.6,
+    196.8
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying or better"
   },
   {
    "key": "snoi",
    "label": "Stricter test, no odds on the big idea",
    "cases": [
-    93.2,
-    122.6,
-    225.3
+    119.2,
+    154.6,
+    252.4
    ],
-   "weighted": 136.5,
-   "fair": 136.5,
+   "weighted": 164.9,
+   "fair": 164.9,
    "start": [
-    114.8,
-    153.0
+    147.2,
+    196.3
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying or better"
   },
   {
    "key": "snme13",
    "label": "Stricter test, big idea at 1.3%",
    "cases": [
-    93.2,
-    122.6,
-    225.3
+    119.2,
+    154.6,
+    252.4
    ],
-   "weighted": 136.5,
-   "fair": 136.5,
+   "weighted": 164.9,
+   "fair": 164.9,
    "start": [
-    121.9,
-    162.5
+    152.4,
+    203.2
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying or better"
   },
   {
    "key": "hwin",
    "label": "Stricter test, US heart approved: only heart odds move",
    "cases": [
-    92.2,
-    123.7,
-    226.6
+    118.1,
+    155.4,
+    253.3
    ],
-   "weighted": 144.0,
-   "fair": 144.0,
+   "weighted": 172.4,
+   "fair": 172.4,
    "start": [
-    122.9,
-    163.9
+    154.5,
+    205.9
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying or better"
   },
   {
    "key": "hlose",
    "label": "Stricter test, US heart refused: only heart odds move",
    "cases": [
-    94.9,
-    112.1,
-    163.3
+    121.1,
+    144.1,
+    201.9
    ],
-   "weighted": 100.4,
-   "fair": 100.4,
+   "weighted": 128.2,
+   "fair": 128.2,
    "start": [
-    79.2,
-    105.6
+    114.1,
+    152.2
    ],
-   "cap": true,
+   "cap": false,
    "signal": "Avoid"
   }
  ]

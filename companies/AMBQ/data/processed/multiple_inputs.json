@@ -1,0 +1,180 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, second version; formula: shared/scripts/fair_multiple.py",
+ "year_five": "FY31 (December 2031)",
+ "margins_checked": "Gross margin counts the chips bought from TSMC, the fixed cost of sales, and the share of stock pay and depreciation that belongs there. It was 46.7% in Q3 2026 on the same basis. Operating margin is after all stock pay and depreciation. Ambiq has never earned an operating profit in a year I could read. The base stays at a loss in 2031 and the bull at 2.5%, so no kind margin feeds the formula",
+ "cases": {
+  "Bear": {
+   "growth_y5": -0.0043,
+   "growth_y6": -0.004,
+   "gross_margin": 0.4086,
+   "operating_margin": -0.5419,
+   "old_multiple": 0.8,
+   "how_old_was_set": "Lowest of 26 chip takeovers, 2014 to 2019 (Cowen)",
+   "formula_middle": 2.1,
+   "factor": 0.8,
+   "why_factor": "Ambiq loses money today on sales of $117.8M in twelve months, so above the $100M line",
+   "rule_result": 1.68,
+   "own_multiple": 0.8,
+   "own_how": "The old one. It rests on named deals, not on the model's cash flows",
+   "not_a_wind_up": "The company still trades in 2031 with about $188M of cash"
+  },
+  "Base": {
+   "growth_y5": 0.1463,
+   "growth_y6": 0.0785,
+   "gross_margin": 0.4992,
+   "operating_margin": -0.0324,
+   "old_multiple": 1.4,
+   "how_old_was_set": "65% of the case's OWN later cash flows, 35% of the chance of a sale at 2.9 times sales. The first part is what the guide forbids",
+   "formula_middle": 3.09,
+   "exception_used": false,
+   "rule_result": 3.09,
+   "own_multiple": 4.47,
+   "own_how": "8.95 times gross profit, the middle of nine listed peers, on this case's gross margin. It has no model cash flow in it. The middle of their value over sales gives the same, 4.46. The peers earn more than Ambiq does here"
+  },
+  "Bull": {
+   "growth_y5": 0.1917,
+   "growth_y6": 0.1335,
+   "gross_margin": 0.5371,
+   "operating_margin": 0.0247,
+   "old_multiple": 3.5,
+   "how_old_was_set": "Same mix as the base, with a sale at 5.7 times sales",
+   "formula_middle": 3.87,
+   "exception_used": false,
+   "rule_result": 3.87,
+   "own_multiple": 5.13,
+   "own_how": "9.56 times gross profit, the upper quarter of the same nine peers, on this case's gross margin"
+  }
+ },
+ "exception": "Not used. Customers that leave together are a real fact about Ambiq, but the nine peers sell above the formula's middle, not below it, so the three-company test fails",
+ "own_peers": [
+  {
+   "company": "Nordic Semiconductor",
+   "ev_sales": 4.75,
+   "ev_gross_profit": 8.95,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/quote/osl/NOD/statistics/"
+  },
+  {
+   "company": "NXP",
+   "ev_sales": 5.4,
+   "ev_gross_profit": 9.56,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/nxpi/statistics/"
+  },
+  {
+   "company": "Microchip",
+   "ev_sales": 7.45,
+   "ev_gross_profit": 11.89,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/mchp/statistics/"
+  },
+  {
+   "company": "STMicro",
+   "ev_sales": 2.8,
+   "ev_gross_profit": 7.87,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/stm/statistics/"
+  },
+  {
+   "company": "Silicon Labs (under offer)",
+   "ev_sales": 7.84,
+   "ev_gross_profit": 12.78,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/slab/statistics/"
+  },
+  {
+   "company": "Synaptics (under offer)",
+   "ev_sales": 4.31,
+   "ev_gross_profit": 9.38,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/syna/statistics/"
+  },
+  {
+   "company": "Ambarella",
+   "ev_sales": 2.83,
+   "ev_gross_profit": 4.87,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/amba/statistics/"
+  },
+  {
+   "company": "CEVA",
+   "ev_sales": 4.46,
+   "ev_gross_profit": 5.14,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/ceva/statistics/"
+  },
+  {
+   "company": "Himax",
+   "ev_sales": 1.94,
+   "ev_gross_profit": 6.03,
+   "date": "24 December 2026",
+   "link": "https://stockanalysis.com/stocks/himx/statistics/"
+  }
+ ],
+ "own_peers_left_out": "SiTime, Lattice, Impinj, QuickLogic (12 to 34 times sales) and MaxLinear (mostly data centers), as before. indie Semiconductor (2.8 times) was never in the nine",
+ "shares": {
+  "basis": "shares in 2031, options and stock units in, over the 24.517M issued on 30 September 2026. The record counts issued shares too",
+  "before": {
+   "Bear": 1.25,
+   "Base": 1.22,
+   "Bull": 1.16
+  },
+  "past_companies": 1.3,
+  "best_fifth": 1.2,
+  "own_record": "None that helps. Ambiq listed in July 2025",
+  "rule_result": {
+   "Bear": "stays, above 1.2",
+   "Base": 1.3,
+   "Bull": 1.2
+  },
+  "how": "Extra shares sold in 2028, 2029 and 2030 in equal numbers at the case's own price. The cash stays in the company",
+  "price_rule": "Second step: new shares sell at the lower of the market price path and the case's own worth that year (MODEL_GUIDE point 6), so that they create no value"
+ },
+ "bear_against_record": {
+  "record_row": "Loss, sales of $100M or more, worst 25% to 30%: worth 0.46 to 0.53 of the start after five years",
+  "before": 0.16,
+  "expected_after": "about 0.19",
+  "sales": "Bear sales in 2031 are 0.55 of the last twelve months. The record's worst third had 1.4. The middle of my own bear group of 11 chip makers shrank 9% a year from its start; my case shrinks 14% a year from 2026",
+  "left_because": "The brief changes multiples, bear multiple and shares only. The bear rests on named events: Google leaves, Whoop works off stock, China leaves. I report the size of a milder one"
+ },
+ "year_ten": {
+  "Bear": "0.8 x 2.18 = 1.75 (before 0.8)",
+  "Base": "3.11 (before 1.5): growth 4.9% and 4.7%, gross margin 52.4%, operating margin 5.5%",
+  "Bull": "3.98 (before 3.0): growth 5.8% and 5.5%, gross margin 55.1%, operating margin 16.1%",
+  "note": "It feeds only the ten-year price and return"
+ },
+ "circle": "None. The multiple moves the share price path, and that only moves the number of shares. Growth and margins do not depend on it",
+ "price_path": "Solved again, same rule as before: bear and base follow what a buyer pays at the end of 2028, then each case's own year-five and year-ten price",
+ "chance_of_losing_half": "48% of the bear's 27.5% = 13%. From the record, row for loss-makers with sales over $100M",
+ "not_changed": "What a buyer pays at the end of 2028 (0.8, 2.9 and 5.7 times sales) and the odds of a sale. The rule covers the year-five sale only",
+ "industry_ratio": {
+  "added": "26 December 2026, second step, before the run that uses it (MODEL_GUIDE point 3)",
+  "file": "data/processed/industry_peers.csv",
+  "list_chosen_how": "The nine peers that set my old multiples. SiTime, Lattice, Impinj, QuickLogic, MaxLinear and indie were named in the model too, but left out before today for reasons given in the memo. With all fifteen the ratio is 1.00",
+  "ratios": {
+   "Himax": 0.74,
+   "STMicro": 0.76,
+   "NXP": 0.86,
+   "Ambarella": 0.97,
+   "Nordic Semiconductor": 0.99,
+   "CEVA": 1.0,
+   "Microchip": 1.02,
+   "Synaptics": 1.36,
+   "Silicon Labs": 1.76
+  },
+  "middle": 0.993,
+  "factor": 0.998,
+  "final_multiple_2031": {
+   "Bear": 1.68,
+   "Base": 3.08,
+   "Bull": 3.86
+  },
+  "final_multiple_year_ten": {
+   "Bear": 1.75,
+   "Base": 3.1,
+   "Bull": 3.97
+  },
+  "warning": "Thin evidence. For some peers no forecast exists, so last year's growth stands in for both years (see the file)"
+ }
+}

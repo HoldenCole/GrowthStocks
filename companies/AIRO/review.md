@@ -61,3 +61,48 @@ Each effect is found by undoing that one change in the final model. They do not 
 - The chance of a good guide in my base case is a judgment. Above about 46% the news would no longer lift the range to the price, and the signal would be Avoid.
 
 **Strongest argument against my verdict, which I accept as unresolved.** The list may be the wrong crowd. Most names make communications gear or instruments in quiet years, and AIRO sells scouts while Europe rearms. Of the 13 counted companies that started in 2020, three reached the bull, which is 23%. At 20% bull odds the stock would be a Start. From the other side: Watch rests on one sales guide with a 20% chance, and the share price will probably jump on the same day. A reader who calls this Avoid is not wrong.
+
+
+## 26 December 2026: the year-five sale multiple
+
+A study of 1,864 past prices (`screen/frontier/multiples.md`, section 8) gave one formula for what buyers pay. It now holds for every company. I wrote the inputs down before the run (`data/processed/multiple_inputs.json`), ran once and kept what came out. A first version of the rule, used for a few hours on this day, ignored operating margins and is withdrawn.
+
+| Per share, US$ | Before today | Now |
+|---|---|---|
+| Sale multiple 2031, times sales: bear / base / bull | 0.50 / 0.79 / 2.03 | 1.04 / 3.20 / 5.22 |
+| Bear / base / bull value | 0.23 / 1.39 / 11.39 | 0.62 / 3.88 / 19.15 |
+| Weighted value | 1.64 | 3.82 |
+| Start buying | 1.43 to 1.90 | 3.24 to 4.97 |
+| Buy more | 1.13 to 1.43 | 2.43 to 3.24 |
+| Start buying, stricter test | 1.06 to 1.41, too dear | 2.92 to 4.47, Start buying |
+| Start buying after a good 2027 guide / a lower one | 3.70 to 4.94 / 0.86 to 1.14 | 4.94 to 7.64 / 2.14 to 3.23 |
+| Signal | Watch, on one event only | Start buying |
+
+**With my own named peers the word is Avoid, too dear.** 0.76 and 2.26 times sales, with the bear at the formula's half, give a weighted value of 1.92 and a top of 2.23. So the word rests on the formula. With the bull left at 5.22, the base multiple can fall to about 1.47 before Start buying becomes Watch.
+
+**Bear factor 0.5.** AIRO loses money. Sales of the last twelve months are $117.9M, just over the $100M line, but $48.3M of that is one quarter about to drop out. 2025 had $90.9M and the last quarter runs at $70M a year. At 0.8 the weighted value is 3.85 and the top 5.02, so the choice does not move the word. My bear is worth 0.34 of today's price after five years. The record's worst 30% of small loss-makers were worth 0.22.
+
+**Chance of losing half.** Now worked out by `shared/scripts/half.py`, the same sum for every company. The memo shows the result.
+
+**Shares.** 1.34 times today's in the base by 2031 and 1.22 in the bull (were 1.90 and 1.36), 1.58 in the bear. The rule asks for 1.3, 1.2 and 1.5. They fall because new shares sell at a higher price path.
+
+**Price of new shares, corrected.** The rule now separates sales that fund a cash need from shares added for the record and stock pay. All of AIRO's sales fund a need, so they go at the market path: even yearly steps from today's price to the case's price in 2031. The amounts are already net of the plan's 3% fee. I had held them down to the case's own worth. The bear then sold at $0.42 in 2027 and raised $3M. Now it sells at $2.79 and raises the $18M it plans. The base sells at $4.39 and $5.58, not $3.46 and $4.54, and the bull at $5.94, not $3.46. Stock pay stays at the lower of the path and the case's worth. This adds 0.29, or 8%, to the weighted value, 3.53 to 3.82. About a sixth of that comes through the buyer in 2028, who follows the same path. On the other side, the bull's stock pay in 2028 was priced at $15.26, above the path of $10.19. It came down.
+
+**Industry ratio 0.79.** The rule's last addition. `data/processed/industry_peers.csv` holds all 14 companies the model named before today, plus one maker of cockpit displays (Innovative Aerosystems) and one pilot trainer (CAE) for the other two units. It counts to the power one third, so it takes 7% off the multiples and about 0.2 off the weighted value. My first run left out ZenaTech, AgEagle, Draganfly and ParaZero, because their sales are under $20M, below what the formula was fitted on. That was a choice made after I knew they were cheap, and the rule puts named peers first, so they are back. Without them the ratio is 0.95, the value 3.98 and the top 5.21.
+
+**Fixed apart from the rule.** The buyer in 2028 paid a third less than the market price of the base case at that date. A board would not accept that. Now the base buyer pays the market price, 2.1 times drone sales, not 1.1. The bull buyer still pays 2.7, which is above the market path. That adds 0.18 to the weighted value and to the top.
+
+## The second reader, 26 December 2026
+
+The full text is in `data/skeptic2_raw.md`. The reader first valued AIRO blind, at 5.2 (3.3 to 7.4), then read the first version of this change. Their word: Start buying, very small, about 60% sure.
+
+| What they said | What I did |
+|---|---|
+| The base multiple should be about 2.5 times sales. 72 past prices of companies with thin or no profit had a middle of 2.57 | Kept the formula. The project checked it on past companies with operating margins of 0% to 5% and growth of 5% to 20%: real prices ran 11% above it. At 2.5 the value is 3.40 and the top 4.36, still Start buying. It is a line in the memo's flip table |
+| Error: 1.56 times base sales growth covers six years, not five | Right. Over five years it is 1.36 times, against 1.50 for the 40 companies nearest my base (middle half 0.94 to 1.79). I corrected the text and left the sales input, which sits inside that range. At 1.5 times the value is 4.24 and the top 5.51 |
+| Error: "2027 growth faster than 2026" was said in May, not August | Right. I opened the [May call](https://stockanalysis.com/stocks/airo/transcripts/629055-q1-2026/). Fixed in the memo and in `data/research.md` |
+| The 2028 buyer pays a third below the market | Fixed, see above |
+| A good 2027 guide is 40% likely, not 20% | Now 39%, written before the run. The 2026 guide was about 73% of a $150M book. The same share gives $146M on $200M and $109M on the part outside the US. Against: the tone fell through 2026 and orders slipped |
+| A guide under the analysts' $158M is about 85% likely | Agreed, and now in the memo beside the event |
+| Bull odds of 6% and bear odds of 30% both look low. They had 17% and 40% | Kept, because mine are counted from 63 companies. At 40%, 52% and 8% the value is 3.80 and the top 4.93. At their own 40%, 43% and 17% it is 5.17 and 6.72 |
+| The price fell from 2031 to 2036 | Gone. 2036 now uses the same formula |

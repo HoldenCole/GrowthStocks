@@ -45,3 +45,26 @@ Every input was written down with its reason in `data/spot_check.md` before the 
 **Not confirmed.** The original teardown behind $2.67. Omdia's own page for Whoop's 0.7M bands. The third-quarter call, which I read only as a third-party transcript. Current energy tests of Ambiq's newest chips. Why Whoop buys so much.
 
 **Strongest argument against my verdict, which I accept as unresolved:** sales doubled, every guide I collected was beaten, and buyers have paid far more for rivals this year than the older deals I lean on. At the 9.6 times sales paid for Silicon Labs, my base is worth about $32. My Avoid is a view that Ambiq will not earn a margin that supports such a price. Still, analysts' sales, my first-draft multiples and a 10% discount rate together are needed to reach Watch.
+
+## Correction of 26 December 2026: what the shares sell for in 2031
+
+Not a new review. A study of 1,864 past prices ([multiples.md](../../screen/frontier/multiples.md), section 8) gave every company one formula for the year-five sale multiple. My old ones were 65% the model's own later cash flows and 35% the chance of a sale. That counted the cash flows twice. The inputs were written before the run, in `data/processed/multiple_inputs.json`. Nothing in sales, costs, margins or odds moved.
+
+| Per share, $ | Before | First run | Second run |
+|---|---|---|---|
+| Sale multiple 2031, times sales, bear / base / bull | 0.80 / 1.40 / 3.50 | 1.68 / 3.09 / 3.87 | 1.68 / 3.08 / 3.86 |
+| Shares in 2031 against the 24.5M issued today | 1.25 / 1.22 / 1.16 | 1.24 / 1.30 / 1.20 | 1.24 / 1.30 / 1.20 |
+| Bear / base / bull value | 6.93 / 18.20 / 43.07 | 7.49 / 21.43 / 44.22 | 7.49 / 20.97 / 44.06 |
+| Weighted value, without / with the big idea | 21.93 / 25.09 | 23.82 / 26.93 | 23.58 / 26.69 |
+| Start buying | 20.41 to 27.21 | 22.36 to 29.81 | 22.18 to 29.57 |
+| Buy more | 18.02 to 20.41 | 19.12 to 22.36 | 18.94 to 22.18 |
+| Signal at $49.21 | Avoid | Avoid. Watch at $37.27 | Avoid. Watch at $36.96 |
+
+- **Why a second run.** The rule got one more input that day, an industry ratio. The nine peers I had named before sell at 0.99 of the formula: Himax 0.74, STMicro 0.76, NXP 0.86, Ambarella 0.97, Nordic 0.99, CEVA 1.00, Microchip 1.02, Synaptics 1.36, Silicon Labs 1.76. That takes off 0.2%, about $0.03 a share. With all fifteen chip firms in the model the ratio is 1.00. The rest of the change is a fault of my first run: base and bull sold new shares above what each case says they are worth. They now sell at the lower price.
+- **Margins that feed the formula.** Gross margin counts chips, fixed cost, stock pay and depreciation. Operating margin is after all stock pay: -3% in the base, 2% in the bull. Neither is kind, so nothing counts twice.
+- **Shares.** Ambiq listed in 2025, so it has no five-year record. Base and bull sell 1.8M and 1.0M extra shares from 2028 to 2030. That costs $0.09.
+- **My own peers, for the test.** The nine in the memo, at 8.95 times gross profit in the base and 9.56 in the bull: 4.47 and 5.13 times sales. Bear 0.8, the cheapest takeover in my list. Top of the start range $32.46, still Avoid.
+- **Bear.** Its 2031 price is 0.20 of today's. The record has 0.46 to 0.53 for the worst 25% to 30% of loss-makers with sales over $100M. The multiple is not the cause, sales are: they fall 14% a year from 2026, and the middle of my own 11 shrinking chip makers fell 9%. With half the shrinkage from 2028 the bear is worth $8.05 and the top is $29.76. I left it.
+- **Chance of losing half:** about 30%, by the one sum for all companies (`shared/scripts/half.py`): 41% from my three cases, 21% from past companies of its kind. The 13% I first gave counted only the bear.
+- **Price of new shares, checked again under the last rule.** Nothing to correct. No case needs money: cash never falls below $188M to 2031. All the extra shares only match the record, so they stay at the lower of the market path and the case's worth.
+- **Where the rule may be wrong here.** The formula says 3.1 times sales for a base that earns nothing. My own cash flows support 0.8. Nine better earners sell for 4.5. All three give an Avoid.

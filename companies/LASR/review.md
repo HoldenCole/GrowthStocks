@@ -30,3 +30,27 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **The reader's own range** was $20 to $23 weighted and a buy price of $15 to $17. I land just under both. I did not close the gap, because no evidence supports a further change.
 
 **Strongest argument against my verdict, which I accept as unresolved:** only two vendors were chosen, nLIGHT holds 74% of the ceiling, the Pentagon talks of fielding in 2028, and the Army is closing its rival programme. If production orders come in 2028, the stock could rise long before cash flow shows it. It closed near $85 in May on less. Avoid means do not own it at this price. It does not mean short it.
+
+## 26 December 2026: sale multiples by one rule
+
+The rule is in `shared/MODEL_GUIDE.md`. The inputs are in `data/processed/multiple_inputs.json`, written before the run. The ExitMultiple tab works them out live.
+
+| EV / sales | Bear 2031 | Bear sale, end 2028 | Base 2031 | Bull 2031 |
+|---|---|---|---|---|
+| Before | 1.0 | 1.0 | 3.67 (16x EBITDA) | 5.21 (22x EBITDA) |
+| Formula alone | 1.51 | 1.03 | 2.88 | 3.99 |
+| With the industry ratio (1.02) | 1.52 | 1.04 | 2.90 | 4.02 |
+
+| Per share | Bear | Base | Bull | Weighted | Start buying | Buy more | Word |
+|---|---|---|---|---|---|---|---|
+| Before, at $42.95 | $6.56 | $19.59 | $50.90 | $19.73 | $21.11 to $28.15 | $16.54 to $21.11 | Avoid |
+| Without the industry ratio, at $42.23 | $6.57 | $17.22 | $44.16 | $17.53 | $18.56 to $24.74 | $15.20 to $18.56 | Avoid |
+| Now, at $42.23 | $6.60 | $17.26 | $44.32 | $17.59 | $18.61 to $24.82 | $15.24 to $18.61 | Avoid |
+| Test: my own peer multiples | $5.95 | $19.11 | $50.55 | $19.22 | $20.28 to $27.04 | $16.11 to $20.28 | Avoid |
+
+- **Margins.** Gross margin counts the full cost: labor, plant depreciation and stock pay. The base operating margin is 13% after stock pay in 2031. Today it is about -3% before restructuring. A kind margin counts twice, in profit and in the multiple. At zero in the formula the base multiple falls to 2.3 and the base value by $1.20.
+- **Shares.** My base grew the count 1.15 times in five years. nLIGHT's own record is 1.33 times. The base now reaches 1.3 times and the bull 1.2. New shares, stock pay included, go out at no more than the case is worth. That lowers the bear and the base by about $0.60 each.
+- **Bear against the record.** The bear is worth about 0.24 of today's price in five years. The worst third of past loss-makers of this size kept 0.59. I leave it: nLIGHT's own sales fell 26% from 2021 to 2024, and the shares start at over seven times sales.
+- **Chance of losing half: about 35%.** From `shared/scripts/half.py`: 47% from my three cases, 21% from past companies of this kind.
+- **Peers.** The eleven are all the names in the Comps tab. I had seen rough ratios for nine of them before I fixed the list, so I took them all.
+- **Price of new shares, checked later the same day.** The guide now lets shares that fund a need sell on the market path. No case here needs money. I added the sales only to match the record of share growth, so they stay at the lower of that path and the case's worth. No change.

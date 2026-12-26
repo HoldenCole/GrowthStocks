@@ -1,0 +1,127 @@
+{
+ "written": "26 December 2026, before the run with the industry ratio (guide point 3)",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md section 8",
+ "price": "CZK 558, close of 23 December 2026",
+ "how_old_multiples_were_set": "Bear typed under Drone Volt (1.2 times sales). Base and bull 10 times EBITDA: 13.5, the middle of five European defence makers where most shares do not trade freely, less 15% for size and 15% for one product (stockanalysis.com, 24 December 2026)",
+ "year_five": "FY31",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "growth": 0.1446,
+    "growth_year_after": 0.0177,
+    "gross_margin_full_cost": 0.3006,
+    "gross_margin_reported": 0.4944,
+    "operating_margin": 0.0652,
+    "lower_quartile": 1.6832,
+    "formula_middle": 2.3057,
+    "upper_quartile": 3.228,
+    "factor": 0.8,
+    "multiple_used": 1.8446,
+    "old_multiple": 0.5,
+    "operating_margin_reported": 0.0652
+   },
+   "year_ten": {
+    "growth": 0.0192,
+    "growth_year_after": 0.0192,
+    "gross_margin_full_cost": 0.3342,
+    "gross_margin_reported": 0.4936,
+    "operating_margin": 0.128,
+    "lower_quartile": 1.7918,
+    "formula_middle": 2.4546,
+    "upper_quartile": 3.4364,
+    "factor": 0.8,
+    "multiple_used": 1.9637,
+    "operating_margin_reported": 0.128
+   }
+  },
+  "Base": {
+   "year_five": {
+    "growth": 0.0346,
+    "growth_year_after": -0.0971,
+    "gross_margin_full_cost": 0.3663,
+    "gross_margin_reported": 0.5071,
+    "operating_margin": 0.1934,
+    "lower_quartile": 1.7717,
+    "formula_middle": 2.427,
+    "upper_quartile": 3.3978,
+    "factor": 1,
+    "multiple_used": 2.427,
+    "old_multiple": 2.46,
+    "operating_margin_reported": 0.1934
+   },
+   "year_ten": {
+    "growth": 0.0653,
+    "growth_year_after": 0.0653,
+    "gross_margin_full_cost": 0.3651,
+    "gross_margin_reported": 0.512,
+    "operating_margin": 0.1838,
+    "lower_quartile": 2.3112,
+    "formula_middle": 3.166,
+    "upper_quartile": 4.4325,
+    "factor": 1,
+    "multiple_used": 3.166,
+    "operating_margin_reported": 0.1838
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "growth": 0.0289,
+    "growth_year_after": -0.0721,
+    "gross_margin_full_cost": 0.4394,
+    "gross_margin_reported": 0.5249,
+    "operating_margin": 0.3046,
+    "lower_quartile": 2.4683,
+    "formula_middle": 3.3812,
+    "upper_quartile": 4.7337,
+    "factor": 1,
+    "multiple_used": 3.3812,
+    "old_multiple": 3.34,
+    "operating_margin_reported": 0.3046
+   },
+   "year_ten": {
+    "growth": 0.095,
+    "growth_year_after": 0.095,
+    "gross_margin_full_cost": 0.4519,
+    "gross_margin_reported": 0.5328,
+    "operating_margin": 0.3204,
+    "lower_quartile": 3.4641,
+    "formula_middle": 4.7454,
+    "upper_quartile": 6.6435,
+    "factor": 1,
+    "multiple_used": 4.7454,
+    "operating_margin_reported": 0.3204
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "bear_factor": "0.8: Primoco earns money today. The break-up value, a third of this case, stays as it is",
+ "exception": "None. Decided before the run. CSG (1.70), Dassault Aviation (2.11) and Colt CZ (2.45) sell for less than growth and margins say, and are of the same kind. But the fact I named was lumpy orders that run out, and the formula now reads the fall of 2032 itself. Using both would count it twice. The one part left, a 50.5% holder, is not enough: Theon and Kongsberg also have few free shares and sell at 6.77 and 9.03",
+ "own_peer_multiples_for_the_test": {
+  "Base": 2.4607,
+  "Bull": 3.3362
+ },
+ "shares": "Base and bull 1.00 times: the own five-year record, 4,708,910 shares since May 2021 (commercial register, ares.gov.cz). Bear 1.2 times, the guide's minimum: the chair told the June 2026 meeting that new shares are possible for the plant",
+ "share_growth_target": {
+  "Bear": 1.2,
+  "Base": 1.0,
+  "Bull": 1.0
+ },
+ "bear_check": {
+  "record_row": "Earning, 4 to 8 times sales, worst 35%, 202 cases",
+  "record_worth": "0.64 to 0.72",
+  "bear_worth_before_todays_changes": 0.077,
+  "note": "Worth in five years over today's price. The value after the run is in review.md"
+ },
+ "circle": "None. Growth and margins do not depend on the multiple. New shares change interest only, not operating margin",
+ "gross_margin_note": "Primoco reports materials only. I add factory staff, depreciation of works and plant, and the plant's running cost. Factory staff is 25 of 41 people (company answers of June 2025: \"more than 25 production workers and aircraft mechanics\", https://media.uavonline.cz/primoco-cms/PRIMOCO_odpovedi_ke_zverejneni_060625_final_bf98d4a3ea.pdf ; annual report 2025, note 27: 41 on average, https://media.uavonline.cz/primoco-cms/anglicka_verze_kompletovana_signed_49d78340e3.pdf ; both opened 26 December 2026) times 78.5 of staff cost in 117 of fixed cost, or 41% of fixed cost. By head count, so a little high if factory pay is under the average",
+ "industry_ratio": {
+  "ratio": 0.965,
+  "factor": 0.9882,
+  "peers": 13,
+  "list": "industry_peers.csv. Every peer the model named before 26 December, written down before any ratio was computed",
+  "rules": "Growth and margins from StockAnalysis, opened 26 December 2026. Net capitalized development taken off the operating margin. Materials-only reporters cut to full cost as for Primoco"
+ },
+ "new_share_rule": "New shares sell at the lower of the price path and the case's own worth: value today grown at the discount rate",
+ "operating_margin_basis": "As reported. The half-year report to June 2026 shows no additions to capitalized development",
+ "bear_review": "Bear inputs reviewed line by line, list fixed 26 December 2026, 02:28 UTC, before the run (review.md). Growth, margins and multiples of the bear follow from it"
+}

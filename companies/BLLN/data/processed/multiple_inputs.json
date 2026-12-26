@@ -1,0 +1,237 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "unit": "enterprise value over sales",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0363,
+    "growth_next_year": 0.0181,
+    "gross_margin_full_cost": 0.5882,
+    "operating_margin_after_stock_pay": 0.0605,
+    "formula_middle": 3.27,
+    "used_times_sales": 2.76,
+    "as_ebitda_after_stock_pay": 33.0,
+    "used_before_the_industry_ratio": 2.61
+   },
+   "y2036": {
+    "growth_this_year": 0.0069,
+    "growth_next_year": 0.0069,
+    "gross_margin_full_cost": 0.5848,
+    "operating_margin_after_stock_pay": 0.054,
+    "formula_middle": 3.08,
+    "used_times_sales": 2.61,
+    "as_ebitda_after_stock_pay": 35.2,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 2.47
+   },
+   "factor": "0.8: the company earns money today",
+   "old_multiple": 1.5,
+   "old_how": "A line through Myriad (0.8 times sales, falling) and NeoGenomics with Castle (2.8, growing about 10%), read at the case's own growth",
+   "own_peer_multiple_for_the_test": 1.5,
+   "own_how": "The old multiple. It came from listed labs only, never from my own cash flows",
+   "share_growth_before": 1.139,
+   "bear_test": "26 December 2026: bear sales and margins after the bear test (review.md). Before: 2.70 and 2.55 times sales"
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.1559,
+    "growth_next_year": 0.1164,
+    "gross_margin_full_cost": 0.7003,
+    "operating_margin_after_stock_pay": 0.1904,
+    "formula_middle": 6.25,
+    "used_times_sales": 6.6,
+    "as_ebitda_after_stock_pay": 30.8,
+    "used_before_the_industry_ratio": 6.25
+   },
+   "y2036": {
+    "growth_this_year": 0.0494,
+    "growth_next_year": 0.0494,
+    "gross_margin_full_cost": 0.7294,
+    "operating_margin_after_stock_pay": 0.2542,
+    "formula_middle": 5.76,
+    "used_times_sales": 6.09,
+    "as_ebitda_after_stock_pay": 21.9,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 5.76
+   },
+   "factor": "1: the middle",
+   "old_multiple": 4.0,
+   "old_how": "14.5 times EBITDA before stock pay: a line from Quest and Labcorp (15 to 16 times after stock pay) to Veracyte (23), placed by growth in the next year",
+   "own_peer_multiple_for_the_test": 4.0,
+   "own_how": "The old multiple. It came from listed labs only, never from my own cash flows",
+   "share_growth_before": 1.065
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.2107,
+    "growth_next_year": 0.1655,
+    "gross_margin_full_cost": 0.7549,
+    "operating_margin_after_stock_pay": 0.301,
+    "formula_middle": 8.56,
+    "used_times_sales": 9.03,
+    "as_ebitda_after_stock_pay": 27.7,
+    "used_before_the_industry_ratio": 8.56
+   },
+   "y2036": {
+    "growth_this_year": 0.0718,
+    "growth_next_year": 0.0718,
+    "gross_margin_full_cost": 0.7916,
+    "operating_margin_after_stock_pay": 0.3345,
+    "formula_middle": 6.59,
+    "used_times_sales": 6.96,
+    "as_ebitda_after_stock_pay": 19.3,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too",
+    "used_before_the_industry_ratio": 6.59
+   },
+   "factor": "1: the middle",
+   "old_multiple": 7.3,
+   "old_how": "19.0 times EBITDA before stock pay, by the same line",
+   "own_peer_multiple_for_the_test": 7.29,
+   "own_how": "The old multiple. It came from listed labs only, never from my own cash flows",
+   "share_growth_before": 1.035
+  }
+ },
+ "exception": {
+  "used": false,
+  "why": "I asked if test labs as a kind sell below the formula, because insurers set their prices. They do not. Of 11 listed labs the middle one sells at 1.05 times its own formula result. Shrinking or loss-making ones sell below (Myriad 0.3, Castle 0.5), fast ones far above (Natera and Guardant 3). The three with real profit sit at 0.9 to 1.05. The Medicaid claims and the Illumina suit are in the cases, not in the multiple",
+  "peers": [
+   {
+    "company": "Quest",
+    "ev_sales": 3.0,
+    "formula_middle": 2.85,
+    "ratio": 1.05,
+    "link": "https://stockanalysis.com/stocks/dgx/statistics/"
+   },
+   {
+    "company": "Labcorp",
+    "ev_sales": 2.57,
+    "formula_middle": 2.5,
+    "ratio": 1.03,
+    "link": "https://stockanalysis.com/stocks/lh/statistics/"
+   },
+   {
+    "company": "Veracyte",
+    "ev_sales": 4.26,
+    "formula_middle": 4.8,
+    "ratio": 0.89,
+    "link": "https://stockanalysis.com/stocks/vcyt/statistics/"
+   },
+   {
+    "company": "NeoGenomics",
+    "ev_sales": 3.4,
+    "formula_middle": 2.87,
+    "ratio": 1.18,
+    "link": "https://stockanalysis.com/stocks/neo/statistics/"
+   },
+   {
+    "company": "Castle Biosciences",
+    "ev_sales": 2.23,
+    "formula_middle": 4.46,
+    "ratio": 0.5,
+    "link": "https://stockanalysis.com/stocks/cstl/statistics/"
+   },
+   {
+    "company": "Myriad Genetics",
+    "ev_sales": 0.82,
+    "formula_middle": 2.56,
+    "ratio": 0.32,
+    "link": "https://stockanalysis.com/stocks/mygn/statistics/"
+   },
+   {
+    "company": "Caris",
+    "ev_sales": 4.33,
+    "formula_middle": 5.66,
+    "ratio": 0.77,
+    "link": "https://stockanalysis.com/stocks/cai/statistics/"
+   },
+   {
+    "company": "CareDx",
+    "ev_sales": 8.28,
+    "formula_middle": 4.45,
+    "ratio": 1.86,
+    "link": "https://stockanalysis.com/stocks/cdna/statistics/"
+   },
+   {
+    "company": "Natera",
+    "ev_sales": 15.35,
+    "formula_middle": 4.91,
+    "ratio": 3.13,
+    "link": "https://stockanalysis.com/stocks/ntra/statistics/"
+   },
+   {
+    "company": "Guardant",
+    "ev_sales": 19.17,
+    "formula_middle": 6.36,
+    "ratio": 3.01,
+    "link": "https://stockanalysis.com/stocks/gh/statistics/"
+   },
+   {
+    "company": "Tempus",
+    "ev_sales": 8.42,
+    "formula_middle": 5.48,
+    "ratio": 1.54,
+    "link": "https://stockanalysis.com/stocks/tem/statistics/"
+   }
+  ],
+  "source": "StockAnalysis statistics pages saved on 24 December 2026 in companies/BLLN/data/raw and companies/CAI/data/raw. Forecast growth stands for both years"
+ },
+ "margins_checked": {
+  "gross": "Full cost: lab staff, materials, courier, royalties and stock pay of the lab are in cost of revenue. Reported 70.9% in Q3 2026 with late money for old tests, 69.0% without. Base 70.0% in 2031, bull 75.5% (the formula counts 70% at most)",
+  "operating": "After stock pay and depreciation. About 10% over the last four quarters, 4% without late money. Base has 19.0% in 2031, bull 30.1%. No late money in 2031",
+  "record": "US companies outside drugs with similar gross margin, size and growth, 2013 to 2026. Base (77 rows, 38 companies): middle operating margin 9.0%, upper quarter 21.3%, and 30% reached 19%. Bull: middle 16.9%, and 12% reached 30.1%",
+  "record_source": "The rows behind screen/frontier/multiples.md, section 8 (SEC XBRL frames)",
+  "reading": "Both margins are on the kind side of the record, the bull more so. They stay, because the brief changes multiples only. The effect of the middle margins is a what-if in WhatIf"
+ },
+ "circle": "One link, not a circle. The case odds count 25 labs. Three of them (Counsyl 2.9, Dianon 3.2, Athena 6.7 times sales) have no later sales, so the price paid places them. The cuts, 2.5 and 5 times sales, were half way between my old multiples. Half way between the new ones is 4.6 and 7.8 (4.4 and 7.4 before the industry ratio). Then Counsyl and Dianon become bears and Athena a base case, and the odds go from 32/45/23 to 40/41/19. I leave the odds as they are, for two reasons. Dianon grew from 125.7 to about 186 of sales in the year or so before its sale, so a cut that calls it a bear is wrong on its face. And the task is multiples, bear and shares only. The value at 40/41/19 is a what-if and goes in the first paragraph of the memo if the word depends on it",
+ "shares": {
+  "record": "None over five years: listed in November 2025. Diluted shares went from 53.03M in Q1 2026 to 53.73M in Q3 2026",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002070849.json, copy in shared/data/raw/facts_BLLN.json",
+  "measure": "Diluted shares at the end of 2031 over diluted shares today (53.5M)",
+  "target": {
+   "Bear": "1.20",
+   "Base": "1.20",
+   "Bull": "1.20"
+  },
+  "why": "The best fifth of past companies, not the middle 1.3: it earns money and holds $562M of cash. The same choice as for Caris, a lab listed in the same year. 1.3 is a what-if",
+  "how": "What stock pay does not reach is sold in equal numbers in 2029, 2030 and 2031 at the case's own price. The cash stays in the company"
+ },
+ "bear_check": {
+  "row": "Earned money and sold at 8 to 20 times sales, worst 35% of 86 cases: 0.62 of the start price in the average, 0.73 in the middle (screen/frontier/multiples.md)",
+  "model": "0.41 of the price (0.37 before the bear test)",
+  "reading": "Bear sales in 2031 are 1.42 times the last twelve months, against 1.4 in the record. What keeps it below the row: lost Medicaid payments, a settlement, unpaid receivables and the Illumina suit, each with a sourced fact in review.md"
+ },
+ "chance_of_losing_half": "15%: the middle of 22% (my cases, each with the spread of past companies) and 10% (past companies that earn money), rounded to 5%. From shared/scripts/half.py. The old 7% was only the bear odds times 23%",
+ "industry_ratio": {
+  "added": "26 December 2026, second step, after the first run: the rule gained this input (MODEL_GUIDE, point 3)",
+  "peers": "The 13 US test labs the model named in its Comps tab before 26 December 2026, all of them: Natera, Guardant, Tempus, Caris, GRAIL, Veracyte, NeoGenomics, Castle, Myriad, Quest, Labcorp, CareDx, Adaptive. Illumina is in that tab too but sells machines, so it is left out",
+  "note": "The list is the model's, not a new choice. But I had already seen rough ratios for 11 of them, when I asked whether labs need an exception (middle 1.05 for 11). So this list is not blind. Narrower lists give less: the eight slower labs of the ExitCheck tab 0.92 (times 0.97), the 11 without GRAIL and Adaptive 1.03 (times 1.01). The wide list is the higher one. The rule asks for the peers the model named, so I use it and show the word without it",
+  "ratio": 1.177,
+  "power_one_third": 1.056,
+  "file": "data/processed/industry_peers.csv: StockAnalysis pages, close of 24 December 2026. Growth this year = last 12 months. Growth next year = analysts' next 12 months over the last 12",
+  "multiples_before_this_step": {
+   "y2031": [
+    2.56,
+    6.25,
+    8.56
+   ],
+   "y2036": [
+    2.41,
+    5.76,
+    6.59
+   ]
+  },
+  "multiples_with_it": {
+   "y2031": [
+    2.76,
+    6.6,
+    9.03
+   ],
+   "y2036": [
+    2.61,
+    6.09,
+    6.96
+   ]
+  }
+ }
+}

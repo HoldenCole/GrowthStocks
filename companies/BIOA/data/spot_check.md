@@ -194,4 +194,22 @@ Middle 0.99. My plan already falls from 130 to 100, a ratio of 0.77. $80m would 
 
 **8. The check on a win, all in.** Market value within a week of good mid-stage eye data, by FMP: Unity 61, Clearside 94, Adverum 129, Iveric 155, Oculis 417, Opthea 560, Ophthotech 662 (listing), EyePoint 850, 4D 1,411. Middle 417. This includes the hope of a buyer. I compare my number with it and do not use it as an input.
 
-**9. One input changed after the second run.** The reviewer noted that Uplizna, one of my eight eye launches, is not an eye drug. Its label covers nerve, muscle and immune diseases. I had written it off as harmless. When I tested that, it was not: it was one of only two large launches. I decided to take it out before I saw the full effect, because the list is meant to hold eye drugs. That leaves seven: three small, three middle, one large (Tepezza). My rule for the buyer's price then gives a lower worth: 512 after an eye win and 462 after a second-use win. Root of 1,800 x 512 = 960, so **$950m**. Root of 1,800 x 462 = 912, so **$900m**. The value fell from 4.39 to 4.18, and the top of the range from 4.61 to 4.36.
+**9. One input changed after the second run.** The reviewer noted that Uplizna, one of my eight eye launches, is not an eye drug. Its label covers nerve, muscle and immune diseases. I had written it off as harmless. When I tested that, it was not: it was one of only two large launches. I decided to take it out before I saw the full effect, because the list is meant to hold eye drugs. That leaves seven: three small, three middle, one large (Tepezza). My rule for the buyer's price then gives a lower worth: 512 after an eye win and 462 after a second-use win. Root of 1,800 x 512 = 960, so **$950m**. Root of 1,800 x 462 = 912, so **$900m** (both replaced on 26 December, see below). The value fell from 4.39 to 4.18, and the top of the range from 4.61 to 4.36.
+
+## The buyer after a win, settled again on 26 December 2026
+
+Written before the run. An audit of all the drug models (`screen/frontier/buyouts.md`) found that my buyer paid $950m while my own sum of the worth to a buyer was $512m. The rule is now the same for every drug model: count the buyer once, after a win, at what the company is worth to a buyer, with no premium on top.
+
+**Does a sourced fact support more than my own worth? No.**
+
+- BioAge has no bid and no sale process that I know of.
+- Ventyx ($1.2bn) had a pill like this one, but Lilly bought it before ZEUS failed, and it had more than one drug.
+- Halia ($1.8bn) came after ZEUS, but its pill had helped patients, in blood cancer.
+- The other deals were for other drugs. They say what those were worth. The six eye deals have a middle of $375m, below my worth.
+- So the middle on a ratio scale put a premium on top with no fact behind it. It is out.
+
+**Price: $512m after an eye win and $462m after a second-use win, cash included.** Both are the worth sums above, for the average of my three launches. That sum already leans to the buyer: it uses the published phase 3 odds (51.2%), not my 40%. I add nothing more. After an ARTEMIS win I have no worth sum of my own for the heart use, so I use the eye figure there too. A what-if puts Ventyx's $1.2bn in that place.
+
+**Odds: 22%, not 30%.** The study counts 31 of 141 companies bought within two years of a first approval. My own list of eye companies with a win gives 2 of 10, which is the same within its error. My other count, 5 of 11 that worked, cannot carry more: being bought is one of the ways I marked a company as having worked, and it runs over four and a half years. So my own lists do not say otherwise.
+
+**Unchanged:** paid eight months after the result; a partner half of the time when no buyer comes. I do not add the 3% a year before the main result. That is a separate proposal and was not asked for.

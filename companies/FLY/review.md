@@ -1,5 +1,40 @@
 # Skeptic review of FLY and what changed
 
+**Where it stands: Avoid.** The price of $19.97 (24 December 2026) is 108% above the top of my start-buying range. With my own named peers it is Avoid too. The newest change is first. The older section stands as it was written then.
+
+# Year-five sale multiples, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs: the middle of what past companies sold for, by growth, gross margin and operating margin (`screen/frontier/multiples.md`, section 8). The inputs are in `data/processed/multiple_inputs.json`.
+
+| US$ per share, price 19.97 | Before | After | Test: my own peers |
+|---|---|---|---|
+| Sale multiple in FY31, times sales: bear / base / bull | 0.9 / 2.4 / 4.2 | 1.0 / 2.1 / 3.1 | 0.9 / 2.4 / 4.2 |
+| Bear / base / bull value | 1.87 / 3.98 / 25.05 | 1.93 / 3.16 / 21.63 | 1.88 / 3.57 / 24.71 |
+| Weighted value | 7.45 | 6.43 | 7.21 |
+| Start buying / buy more | 8.17 to 11.18 / 6.13 to 8.17 | 7.20 to 9.60 / 5.53 to 7.20 | 7.93 to 10.72 / 5.95 to 7.93 |
+| Shares in five years, bear / base / bull | 1.34 / 1.41 / 1.13 times | 1.33 / 1.60 / 1.20 times | as after |
+| Signal | Avoid | **Avoid** | **Avoid** |
+
+| Formula inputs, FY31 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, FY31 / FY32 | -18.5% / -4.9% | 4.2% / 15.1% | 25.7% / 22.9% |
+| Gross margin / operating margin after stock pay | 16% / -12% | 16% / -21% | 28% / 0% |
+| Lower quartile / middle / upper quartile | 0.8 / 1.2 / 2.0 | 1.3 / 2.1 / 3.4 | 1.9 / 3.1 / 5.1 |
+
+**Margins checked, because the formula counts them again.** Gross margin holds the full cost of flights, pads and depreciation. It was 23% in the last four quarters. Operating margin is after stock pay. I found no kind margin. The kindness is in the formula: it counts a loss as zero, so it does not see that the base still loses a fifth of its sales in FY31.
+
+**Industry ratio: 1.02, which counts as 1.01.** The eleven peers this model already named sell at 0.54 to 6.15 times the formula (`data/processed/industry_peers.csv`). Rocket Lab (6.15) and SpaceX (3.41) are the only two launch companies, and an exception needs three, so I made none. Without this step the weighted value is $6.40 and the top of the range $9.57. The word was Avoid before this step and is Avoid after it. The evidence behind the ratio is thin.
+
+**Shares.** The base runs out of cash and sells $396M of shares in FY30 to FY33. They used to go at the price path, about $9 to $16. Now they go at what the case is worth, $4.90 to $6.80. The bull sells $283M in FY28 to FY30, so that its count grows 1.2 times. Its value does not move by more than 4 cents. Together this takes the weighted value from $6.60 to $6.43. The big idea starts from the bull's count, so it now has 301M shares, not 290M. Firefly listed in August 2025, so it has no five-year record of its own.
+
+**The bear against the record.** My bear ends at 13% of today's price in five years. The record's worst 35% of loss-makers of this size kept 59%. Half of my bear is a break-up in 2029, which I kept. Bear sales are 1.12 times today's, against 1.4 in the record. At 1.4 times it would still end near 16%. The gap comes from the start: 8 times sales. I leave it. The chance that this stock loses half or more in five years is about 40% (`shared/scripts/half.py`): 62% from my own cases, 21% from past companies of its kind.
+
+**Is the range too low?** Firefly sells today at 1.19 times what the formula gives. If buyers keep that premium, the weighted value is $7.02 and the top of the range $10.45. With all multiples doubled the top is $14.06, still Avoid. Tripled it is $18.52, which would be Watch. If analysts are right on sales and profit, the formula gives about 3.1 times FY31 sales, or about $21 today: the price is then fair.
+
+**Also moved:** the price, from $20.46 (23 December) to $19.97. All lines on the Stress tab were run again. The line that put the Moon and SciTec at 1.0 times sales is gone, because the blend by business no longer sets the multiple.
+
+# First review, 24 December 2026
+
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader raised 15 objections and would sign Avoid once five of them were fixed. I reopened AST's filings and both November calls for objections 4, 9 and 14, compared the figures with companies/RKLB, companies/LUNR and companies/ASTS, and ran 24 versions of the model (tab Stress). The verdict stays Avoid. The main sentence of the memo was wrong and is rewritten.
 
 | | Before | After |

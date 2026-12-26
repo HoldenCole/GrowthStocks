@@ -1,6 +1,6 @@
 """Second calculation of the ONWD value in plain Python, separate from the workbook formulas. Also runs the what-if tests and writes data/processed/reruns.json.
 model.py types those results into the WhatIf tab and checks that the unchanged run equals the workbook.
-Shares sold after the trial result are priced at the case's own value, so their cost to holders is simply the money raised plus the discount: no share price has to be typed in."""
+Shares sold after today are priced at the case's own value, so their cost to holders is simply the money raised plus the discount. Only the 2027 sale is different: it gets the market path (own()), which is typed in inputs.py as px27."""
 import copy, datetime as dt, json, math, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -57,7 +57,16 @@ def case(n, ser=I.SERIES, sca=I.SCAL, P=None, mult=1, free=False, n0=I.N0):
 def allc(change=None, key='val', **k):
     se, sc = copy.deepcopy(I.SERIES), copy.deepcopy(I.SCAL)
     if change: change(se, sc)
+    if sc['px27'] == I.SCAL['px27'] and (change or k): sc['px27'] = [own(n, se, sc, **{a: b for a, b in k.items() if a != 'free'}) for n in CASES]   # the sale price follows each run
     o = [case(n, se, sc, **k)[key] for n in CASES]; return o+[sum(p*v for p, v in zip(sc['prob'], o))]
+def own(n, ser, sca, P=None, mult=1, n0=I.N0):
+    """Price of the 2027 share sale over today's, before the discount: the first of five even yearly steps from today's price to the case's 2031 price (at least EUR 0.01). Solved by repeating."""
+    i = CASES.index(n); sca = copy.deepcopy(sca); w = sca['wacc'][i]; x = 1.25; P = None if P in (0, 1) else P
+    for _ in range(300):
+        sca['px27'][i] = x; o = case(n, ser, sca, P=P, mult=mult, n0=n0); t = (max(o['p5'], .01)/2)**.2
+        if abs(t-x) < 1e-6: break
+        x = (x+t)/2
+    return x
 def sset(k, v): return lambda S, C: C.__setitem__(k, list(v) if isinstance(v, (list, tuple)) else [v]*3)
 def mul(keys, f, frm=0):
     def g(S, C):
@@ -68,8 +77,6 @@ def late(S, C):
     for k in ('im_us', 'im_eu'):
         for n in CASES: S[k][n] = [0]+S[k][n][:-1]
 def p27(px): return lambda S, C: C.__setitem__('px27', [px/2/(1-d) for d in C['disc']])
-def own27(S, C):
-    for _ in range(40): C['px27'] = [max(.02, case(n, S, C)['val']*1.12**.5/2) for n in CASES]
 def ipx(v): return sset('q_pay', [(x-I.IM_LO)/(I.IM_HI-I.IM_LO) for x in v])
 COST = ('rd_s', 'ga_s', 'mk_s', 'rd_f', 'ga_f', 'mk_f', 'im_fx'); IM = ('im_us', 'im_eu')
 def both(*f): return lambda S, C: [x(S, C) for x in f]
@@ -79,7 +86,9 @@ RUNS = [('base', 'As modelled', None, {}),
  ('win', 'ARC-IM wins its trial and is approved, for certain', None, dict(P=1)), ('lose', 'ARC-IM fails, for certain', None, dict(P=0)), ('br', 'Chance of approval at the industry rate, 61%, in every case', None, dict(P=.609)),
  ('buy', 'A buyer always comes at approval, at the price in each case', sset('q_to', 1), {}), ('nob', 'No buyer comes at approval, ever', sset('q_to', 0), {}), ('b400', 'A buyer always comes at approval and pays EUR 400m in every case', sure(400), {}), ('endo', 'A buyer always comes at approval and pays what Edwards paid for Endotronix', sure(I.EVB[2]), {}), ('up', 'Buyers pay only the up-front part of past deals', sset('bp', [I.EVB[0], (173/.81+344/.81)/2/I.FX, I.EVB[2]]), {}),
  ('free', 'No new shares at all: new money arrives as a gift', None, dict(free=True)), ('p1', '2027 share sale at EUR 1.00 net in every case', p27(1), {}), ('p3', '2027 share sale at EUR 3.00 net in every case', p27(3), {}),
- ('own', "2027 share sale at each case's own value, not at the market's price", own27, {}),
+ ('mkt', "2027 share sale near the market's price, as before 26 December 2026 (0.50, 0.90 and 1.25 times today)", sset('px27', [.5, .9, 1.25]), {}),
+ ('ownp', 'Sale multiples before 26 December 2026, from my own peers (2.0, 2.8 and 5.0 in 2031, and 9 from a buyer)', both(sset('x_m', [2, 2.8, 5]), sset('x_b', 9), sset('ms_s', [1.5, 2.8, 3.5]), sset('ms_f', [.4, .6, 1.0])), {}),
+ ('b9', 'A buyer in 2031 pays 9 times sales, as for Axonics and Nalu', sset('x_b', 9), {}),
  ('cp2', 'Loan converts at EUR 2.00', sset('cp', 2), {}), ('cp3', 'Loan converts at EUR 3.00', sset('cp', 3), {}), ('war', 'Lender also has 0.3m warrants at no cost to it', None, dict(n0=I.N0+.3)),
  ('imx', 'Twice the implants a year', mul(IM, 2), {}), ('imh', 'Half the implants a year', mul(IM, .5), {}), ('late', 'ARC-IM launch one year later', late, {}), ('im15', 'ARC-IM launch team costs 50% more', mul(('im_fx',), 1.5), {}),
  ('nopay', 'No extra Medicare payment for the implant in any case', sset('q_pay', 0), {}), ('pay', 'Extra Medicare payment for the implant, for certain', sset('q_pay', 1), {}), ('oldpx', 'Implant prices of EUR 33,000, 40,000 and 47,000, as in my first version', ipx([33, 40, 47]), {}),

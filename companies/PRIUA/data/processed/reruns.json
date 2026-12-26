@@ -4,32 +4,32 @@
    "key": "now",
    "label": "Model as it stands",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 316.2,
-   "fair": 365.6,
+   "weighted": 333.9,
+   "fair": 382.4,
    "start": [
-    327.6,
-    436.8
+    342.2,
+    456.3
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "signed",
    "label": "Deal A is signed: certain in base and bull, odds 10/50/40, plant built in full",
    "cases": [
-    34.4,
-    405.7,
-    961.8
+    83.6,
+    402.7,
+    968.0
    ],
-   "weighted": 591.0,
-   "fair": 626.7,
+   "weighted": 596.9,
+   "fair": 632.3,
    "start": [
-    552.2,
-    775.7
+    557.2,
+    782.4
    ],
    "cap": false,
    "signal": "Start buying or better"
@@ -38,15 +38,15 @@
    "key": "silence",
    "label": "No order above 20 aircraft by the end of 2027: odds 60/35/5",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 155.7,
-   "fair": 213.1,
+   "weighted": 184.9,
+   "fair": 240.9,
    "start": [
-    184.2,
-    245.6
+    208.1,
+    277.5
    ],
    "cap": false,
    "signal": "Avoid"
@@ -55,15 +55,15 @@
    "key": "nolarge",
    "label": "No large deal in any case",
    "cases": [
-    34.4,
-    170.7,
-    661.1
+    83.6,
+    169.6,
+    665.0
    ],
-   "weighted": 221.1,
-   "fair": 275.2,
+   "weighted": 238.6,
+   "fair": 291.9,
    "start": [
-    239.9,
-    319.9
+    254.4,
+    339.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -72,15 +72,15 @@
    "key": "odds1",
    "label": "Bull odds 25%, bear 30%",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 362.6,
-   "fair": 409.6,
+   "weighted": 378.1,
+   "fair": 424.4,
    "start": [
-    368.5,
-    491.8
+    381.8,
+    509.1
    ],
    "cap": false,
    "signal": "Watch"
@@ -89,15 +89,15 @@
    "key": "odds2",
    "label": "Bull odds 15%, bear 40%",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 269.8,
-   "fair": 321.5,
+   "weighted": 289.7,
+   "fair": 340.4,
    "start": [
-    286.3,
-    381.7
+    302.6,
+    403.4
    ],
    "cap": false,
    "signal": "Avoid"
@@ -106,15 +106,15 @@
    "key": "rate_lo",
    "label": "Large deals at 12% of the claim, the low end of the record: odds 40/48/12, deals 10% and 3% in the base case",
    "cases": [
-    34.4,
-    214.8,
-    961.8
+    83.6,
+    213.4,
+    968.0
    ],
-   "weighted": 232.3,
-   "fair": 285.8,
+   "weighted": 252.0,
+   "fair": 304.6,
    "start": [
-    252.1,
-    336.2
+    268.3,
+    357.8
    ],
    "cap": false,
    "signal": "Avoid"
@@ -123,15 +123,15 @@
    "key": "rate_hi",
    "label": "Large deals at 31% of the claim, the high end: odds 28/42/30, deals 30% and 10% in the base case",
    "cases": [
-    34.4,
-    290.8,
-    961.8
+    83.6,
+    288.7,
+    968.0
    ],
-   "weighted": 420.3,
-   "fair": 464.5,
+   "weighted": 435.1,
+   "fair": 478.5,
    "start": [
-    415.9,
-    561.5
+    428.8,
+    578.0
    ],
    "cap": false,
    "signal": "Start buying or better"
@@ -140,15 +140,15 @@
    "key": "aid0",
    "label": "Aid ends and nothing replaces it, all cases",
    "cases": [
-    30.9,
-    151.8,
-    774.7
+    79.8,
+    150.7,
+    779.9
    ],
-   "weighted": 234.0,
-   "fair": 287.5,
+   "weighted": 251.7,
+   "fair": 304.3,
    "start": [
-    256.2,
-    341.6
+    270.8,
+    361.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -157,15 +157,15 @@
    "key": "aid14",
    "label": "Aid returns to its 2022 to 2024 pace of 14 a year in base and bull",
    "cases": [
-    34.4,
-    427.6,
-    1109.3
+    83.6,
+    424.8,
+    1116.4
    ],
-   "weighted": 426.3,
-   "fair": 470.2,
+   "weighted": 443.7,
+   "fair": 486.7,
    "start": [
-    422.9,
-    563.9
+    437.2,
+    583.0
    ],
    "cap": false,
    "signal": "Start buying or better"
@@ -174,15 +174,15 @@
    "key": "oth10",
    "label": "Non-aid orders stay at 10 a year in the base case",
    "cases": [
-    34.4,
-    154.3,
-    961.8
+    83.6,
+    153.2,
+    968.0
    ],
-   "weighted": 273.8,
-   "fair": 325.3,
+   "weighted": 291.8,
+   "fair": 342.4,
    "start": [
-    290.5,
-    387.4
+    305.5,
+    407.3
    ],
    "cap": false,
    "signal": "Avoid"
@@ -191,15 +191,15 @@
    "key": "oth26",
    "label": "Non-aid orders rise to 26 a year in the base case, my first version",
    "cases": [
-    34.4,
-    326.7,
-    961.8
+    83.6,
+    324.5,
+    968.0
    ],
-   "weighted": 351.4,
-   "fair": 399.0,
+   "weighted": 368.9,
+   "fair": 415.6,
    "start": [
-    358.1,
-    477.5
+    372.6,
+    496.7
    ],
    "cap": false,
    "signal": "Watch"
@@ -208,15 +208,15 @@
    "key": "ord+5",
    "label": "Five more ordinary aircraft a year in the base case",
    "cases": [
-    34.4,
-    347.0,
-    961.8
+    83.6,
+    344.7,
+    968.0
    ],
-   "weighted": 360.5,
-   "fair": 407.7,
+   "weighted": 378.0,
+   "fair": 424.3,
    "start": [
-    366.1,
-    488.2
+    380.5,
+    507.3
    ],
    "cap": false,
    "signal": "Watch"
@@ -225,15 +225,15 @@
    "key": "ord-5",
    "label": "Five fewer ordinary aircraft a year in the base case",
    "cases": [
-    34.4,
-    149.9,
-    961.8
+    83.6,
+    148.9,
+    968.0
    ],
-   "weighted": 271.9,
-   "fair": 323.5,
+   "weighted": 289.8,
+   "fair": 340.6,
    "start": [
-    289.0,
-    385.3
+    303.9,
+    405.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -242,15 +242,15 @@
    "key": "plant",
    "label": "Management builds the whole plant with no large order, base case",
    "cases": [
-    34.4,
-    184.4,
-    961.8
+    83.6,
+    183.1,
+    968.0
    ],
-   "weighted": 287.3,
-   "fair": 338.2,
+   "weighted": 305.2,
+   "fair": 355.2,
    "start": [
-    303.4,
-    407.8
+    319.0,
+    427.6
    ],
    "cap": false,
    "signal": "Avoid"
@@ -259,15 +259,15 @@
    "key": "noplant",
    "label": "The plant is not built without a large order, base case",
    "cases": [
-    34.4,
-    313.6,
-    961.8
+    83.6,
+    311.9,
+    968.0
    ],
-   "weighted": 345.5,
-   "fair": 393.4,
+   "weighted": 363.2,
+   "fair": 410.2,
    "start": [
-    349.2,
-    465.5
+    363.8,
+    485.1
    ],
    "cap": false,
    "signal": "Watch"
@@ -276,32 +276,32 @@
    "key": "slip",
    "label": "The four December aircraft slip into 2027 in the base case",
    "cases": [
-    34.4,
-    248.9,
-    961.8
+    83.6,
+    247.2,
+    968.0
    ],
-   "weighted": 316.4,
-   "fair": 365.8,
+   "weighted": 334.1,
+   "fair": 382.6,
    "start": [
-    327.7,
-    436.9
+    342.3,
+    456.5
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "price-10",
    "label": "Price of every new aircraft 10% lower, same parts cost",
    "cases": [
-    21.9,
-    157.6,
-    709.5
+    64.9,
+    156.5,
+    714.1
    ],
-   "weighted": 220.5,
-   "fair": 274.7,
+   "weighted": 236.0,
+   "fair": 289.4,
    "start": [
-    243.6,
-    324.8
+    256.4,
+    341.9
    ],
    "cap": false,
    "signal": "Avoid"
@@ -310,15 +310,15 @@
    "key": "mat46",
    "label": "Materials 46% of ordinary sales in the base case, the average of the clean batches",
    "cases": [
-    34.4,
-    271.6,
-    961.8
+    83.6,
+    269.8,
+    968.0
    ],
-   "weighted": 326.6,
-   "fair": 375.5,
+   "weighted": 344.3,
+   "fair": 392.3,
    "start": [
-    336.7,
-    448.9
+    351.3,
+    468.4
    ],
    "cap": false,
    "signal": "Watch"
@@ -327,15 +327,15 @@
    "key": "mat51",
    "label": "Materials 51% of ordinary sales in base and bull, the latest batch",
    "cases": [
-    34.4,
-    233.1,
-    885.2
+    83.6,
+    231.5,
+    891.0
    ],
-   "weighted": 294.0,
-   "fair": 344.5,
+   "weighted": 311.6,
+   "fair": 361.2,
    "start": [
-    308.0,
-    410.6
+    322.6,
+    430.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -344,15 +344,15 @@
    "key": "opex+15",
    "label": "Fixed cost 15% higher from 2027",
    "cases": [
-    23.2,
-    215.4,
-    901.9
+    71.3,
+    214.0,
+    907.7
    ],
-   "weighted": 285.4,
-   "fair": 336.4,
+   "weighted": 302.8,
+   "fair": 352.8,
    "start": [
-    301.1,
-    401.4
+    315.4,
+    420.6
    ],
    "cap": false,
    "signal": "Avoid"
@@ -361,15 +361,15 @@
    "key": "opex-15",
    "label": "Fixed cost 15% lower from 2027",
    "cases": [
-    46.1,
-    281.5,
-    1021.7
+    95.2,
+    279.6,
+    1028.3
    ],
-   "weighted": 347.2,
-   "fair": 395.0,
+   "weighted": 364.8,
+   "fair": 411.8,
    "start": [
-    354.1,
-    472.2
+    368.8,
+    491.7
    ],
    "cap": false,
    "signal": "Watch"
@@ -378,15 +378,15 @@
    "key": "r10",
    "label": "Discount rate 10%",
    "cases": [
-    36.3,
-    290.2,
-    1133.5
+    92.9,
+    288.4,
+    1140.3
    ],
-   "weighted": 370.0,
-   "fair": 429.6,
+   "weighted": 390.3,
+   "fair": 448.9,
    "start": [
-    380.6,
-    507.5
+    397.3,
+    529.8
    ],
    "cap": false,
    "signal": "Watch"
@@ -395,32 +395,168 @@
    "key": "r14",
    "label": "Discount rate 14%",
    "cases": [
-    32.8,
-    218.4,
-    839.0
+    76.5,
+    216.9,
+    844.8
    ],
-   "weighted": 277.6,
-   "fair": 318.3,
+   "weighted": 293.3,
+   "fair": 333.3,
    "start": [
-    285.8,
-    383.4
+    299.5,
+    400.8
    ],
    "cap": false,
    "signal": "Avoid"
   },
   {
+   "key": "own10",
+   "label": "Test with my own peers: buyers pay 10x EBITDA (base 2.5x, bull 3.3x sales) in place of the shared formula",
+   "cases": [
+    83.6,
+    248.5,
+    961.8
+   ],
+   "weighted": 333.4,
+   "fair": 382.0,
+   "start": [
+    341.7,
+    455.6
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "noind",
+   "label": "Without the industry ratio",
+   "cases": [
+    83.8,
+    248.2,
+    973.7
+   ],
+   "weighted": 335.8,
+   "fair": 384.2,
+   "start": [
+    344.2,
+    458.9
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "gmrep",
+   "label": "Shared formula with gross margin as reported, materials only: bear 2.5x, base 3.0x, bull 3.8x sales",
+   "cases": [
+    90.7,
+    275.0,
+    1033.0
+   ],
+   "weighted": 362.1,
+   "fair": 409.2,
+   "start": [
+    365.6,
+    496.4
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "oldbear",
+   "label": "Buyers pay 0.5x sales in the bear case, my first figure",
+   "cases": [
+    68.5,
+    246.8,
+    968.0
+   ],
+   "weighted": 328.6,
+   "fair": 377.4,
+   "start": [
+    336.7,
+    449.0
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "bearwas",
+   "label": "The bear before its review of 26 December 2026: 7 aircraft in 2031, flat price, stock written down",
+   "cases": [
+    38.5,
+    246.8,
+    968.0
+   ],
+   "weighted": 318.1,
+   "fair": 367.4,
+   "start": [
+    329.6,
+    439.5
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "bear7",
+   "label": "Bear stays at 7 aircraft a year in 2031, all else as now",
+   "cases": [
+    62.8,
+    246.8,
+    968.0
+   ],
+   "weighted": 326.6,
+   "fair": 375.5,
+   "start": [
+    336.1,
+    448.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "bearrec",
+   "label": "Bear at the record of past earners at this price level (0.64 to 0.72): 18 aircraft in 2031",
+   "cases": [
+    152.2,
+    246.8,
+    968.0
+   ],
+   "weighted": 358.0,
+   "fair": 405.3,
+   "start": [
+    363.0,
+    484.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "noraise",
+   "label": "No new shares in the bear case",
+   "cases": [
+    84.4,
+    246.8,
+    968.0
+   ],
+   "weighted": 334.2,
+   "fair": 382.7,
+   "start": [
+    342.9,
+    457.2
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
    "key": "csg",
    "label": "Buyers pay 6.6x EBITDA in 2031, as for CSG, in base and bull",
    "cases": [
-    34.4,
+    83.6,
     207.1,
     802.5
    ],
-   "weighted": 265.7,
-   "fair": 317.7,
+   "weighted": 283.0,
+   "fair": 334.0,
    "start": [
-    273.6,
-    364.8
+    287.8,
+    383.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -429,15 +565,15 @@
    "key": "czech",
    "label": "Buyers pay 8x and 9x, my first version",
    "cases": [
-    34.4,
+    83.6,
     224.2,
     914.9
    ],
-   "weighted": 295.9,
-   "fair": 346.3,
+   "weighted": 313.1,
+   "fair": 362.7,
    "start": [
-    305.8,
-    407.8
+    320.0,
+    426.6
    ],
    "cap": false,
    "signal": "Avoid"
@@ -446,15 +582,15 @@
    "key": "ctrl",
    "label": "Buyers pay 13.5x, the middle of the controlled peers, no cuts",
    "cases": [
-    34.4,
+    83.6,
     291.1,
     1125.7
    ],
-   "weighted": 368.2,
-   "fair": 414.9,
+   "weighted": 385.4,
+   "fair": 431.3,
    "start": [
-    367.0,
-    510.8
+    382.2,
+    529.6
    ],
    "cap": false,
    "signal": "Watch"
@@ -463,15 +599,15 @@
    "key": "all13",
    "label": "Buyers pay 22.7x, the middle of all 13 European peers, no cuts",
    "cases": [
-    34.4,
+    83.6,
     403.0,
     1556.6
    ],
-   "weighted": 504.7,
-   "fair": 544.7,
+   "weighted": 521.9,
+   "fair": 561.0,
    "start": [
-    464.3,
-    705.4
+    479.5,
+    724.2
    ],
    "cap": false,
    "signal": "Start buying or better"
@@ -480,15 +616,15 @@
    "key": "halfcash",
    "label": "Buyers in 2031 count only half of the cash that has piled up",
    "cases": [
-    32.3,
-    237.3,
-    925.4
+    77.5,
+    235.6,
+    931.7
    ],
-   "weighted": 303.2,
-   "fair": 353.2,
+   "weighted": 319.5,
+   "fair": 368.7,
    "start": [
-    317.7,
-    424.4
+    331.8,
+    442.6
    ],
    "cap": false,
    "signal": "Avoid"
@@ -497,15 +633,15 @@
    "key": "me0",
    "label": "No odds on the big idea",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 316.2,
-   "fair": 316.2,
+   "weighted": 333.9,
+   "fair": 333.9,
    "start": [
-    278.8,
-    391.1
+    295.0,
+    411.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -514,15 +650,15 @@
    "key": "me15",
    "label": "Big idea at 15%, as on the first-look page",
    "cases": [
-    34.4,
-    248.5,
-    961.8
+    83.6,
+    246.8,
+    968.0
    ],
-   "weighted": 316.2,
-   "fair": 464.4,
+   "weighted": 333.9,
+   "fair": 479.4,
    "start": [
-    396.0,
-    528.0
+    409.1,
+    545.5
    ],
    "cap": false,
    "signal": "Watch"

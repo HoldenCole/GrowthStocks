@@ -1,6 +1,6 @@
 # DUG Technology (ASX: DUG): a real switch to rented tools, at a price near the top of my range
 
-> **Verdict: START BUYING at {{price:px2}}, small, by two cents.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The evidence cannot separate Start buying from Watch: my values are far less exact than two cents. The stricter test below says Watch. So do my own peer multiples (top of the range A$1.42). The big idea counts for nothing here. Confidence: medium on the next two years, low on the value. All prices are Australian dollars, {{date:d}}. The accounts are in US dollars, at [A$1 = US$0.6519](https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv).
+> **Verdict: START BUYING at {{price:px2}}, small, by seven cents.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The evidence cannot separate Start buying from Watch: my values are far less exact than seven cents. The stricter test below says Watch. So do my own peer multiples (top of the range A$1.48). The big idea counts for nothing here. Confidence: medium on the next two years, low on the value. All prices are Australian dollars, {{date:d}}. The accounts are in US dollars, at [A$1 = US$0.6519](https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv).
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -13,16 +13,16 @@
 
 **Two ways to state the return.** {{V('irr5','W'):p}} a year is what you earn if the average price comes true. The average of the three returns is only {{V('irr5avg','W'):p}}, because the bear case loses {{-V('irr5','Bear'):p}} a year.
 
-**What turns the word.** The top of my range is A$1.72 today.
+**What turns the word.** The top of my range is A$1.77 today. {{HALF}}
 
 | Toward Watch | Top | Toward a clearer Start buying | Top |
 |---|---|---|---|
-| Buyers in 2031 pay oil-service prices for profit (Avoid) | A$1.27 | Buyers ignore the oil-service discount | A$1.93 |
-| Imaging share of orders stays at the FY26 low | A$1.45 | Imaging share returns to the FY25 level | A$2.03 |
-| A poor report in February | A$1.51 | A good report in February | A$1.97 |
-| Surveys cost 30% of their sales up front, not 15% | A$1.60 | Surveys cost nothing up front | A$1.83 |
+| 2031 buyers price profit (Avoid) | A$1.32 | No industry discount in 2031 | A$1.98 |
+| Imaging share stays at 5.2% | A$1.49 | Imaging share back to 8.4% | A$2.09 |
+| A poor report in February | A$1.57 | A good report in February | A$2.01 |
+| Surveys cost 30% up front | A$1.65 | Surveys cost nothing up front | A$1.88 |
 
-**A rule changed late, and it matters.** The project's rule for 2031 sale prices changed after my earlier runs. The last run before it said Start buying, with a top of A$1.73. I then fixed three errors, two of which cost value. Under the old rule those fixes alone would have made the word Watch, with a top of A$1.55. The new rule brought it back to A$1.72.
+**Two rules changed late, and they matter.** Before them the word was Start buying, with a top of A$1.73. I then fixed three errors, two of which cost value: alone they made it Watch. A new project rule for 2031 sale prices brought it back to Start buying, with a top of A$1.72. A second one, on the price of new shares, lifted the top to A$1.77. With the old rule for sale prices it would be A$1.60 today, which is Watch.
 
 {{BUYZONE}}
 
@@ -60,7 +60,7 @@
 
 **How I got there.** Oil imaging US$120M, shared surveys US$80M, software and rented computing US$160M, and carbon, heat and ore US$90M. One research firm puts seismic checks of carbon stores at about [US$1.07B in 2025](https://dataintelo.com/report/co2-storage-monitoring-and-verification-market). I found no such figure for ore or hot rock.
 
-**My odds are about 2%, and they stay out of the value.** DUG has no contract outside oil worth more than A$0.5M that I could find. TGS expects its own new-energy unit to [shrink in 2026](https://www.tgs.com/hubfs/Financial%20Reports/Annual%20Reports/2025%20Annual%20Report/TGS%202025%20Annual%20Report.pdf). At 2% the idea would add eight cents to the value and lift the top of the range to A$1.79. I had it in at first and took it out after a run in which it alone made the word Start buying. That is why it stays out: an idea with no source must never decide. Today the word is Start buying without it.
+**My odds are about 2%, and they stay out of the value.** DUG has no contract outside oil worth more than A$0.5M that I could find. TGS expects its own new-energy unit to [shrink in 2026](https://www.tgs.com/hubfs/Financial%20Reports/Annual%20Reports/2025%20Annual%20Report/TGS%202025%20Annual%20Report.pdf). At 2% the idea would add eight cents to the value and lift the top of the range to A$1.84. I had it in at first and took it out after a run in which it alone made the word Start buying. That is why it stays out: an idea with no source must never decide. Today the word is Start buying without it.
 
 **Ore is the nearer step.** Academics have used the same kind of method on real echoes from an [iron ore field in Sweden](https://se.copernicus.org/articles/13/1065/2022/) and got a sharper picture down to about 1,000 meters. That is not a DUG project.
 
@@ -83,7 +83,7 @@ DUG turns echoes from the ground into pictures of the rock, so oil companies kno
 
 **The big contract is smaller than it looks.** PETRONAS signed for US$43.3M over three years. DUG's partner Cegal gets US$13.2M of it. I count Cegal's part as a cost, so US$30.1M is DUG's. Outsiders also own 51% of the Malaysian unit. Their share of its FY26 profit was about US$1.0M, and I take ten times that off the value.
 
-**Shared surveys: my largest guess.** DUG does not say what a survey costs, who bought, or what repeats. I assume 15% of survey sales is spent up front and another 25% goes to the owners of the data. I had 30% at first. But the staff who make the surveys are already in my costs, and the [FY26 accounts](https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf) show no survey asset. At nothing up front the weighted value is A$1.42 and the top of the range A$1.83. At 30% they are A$1.21 and A$1.60, which is Watch. TGS spends about [half of its sales](https://www.tgs.com/press-releases/tgs-announces-q4-2025-results), but it records new data at sea. 
+**Shared surveys: my largest guess.** DUG does not say what a survey costs, who bought, or what repeats. I assume 15% of survey sales is spent up front and another 25% goes to the owners of the data. I had 30% at first. But the staff who make the surveys are already in my costs, and the [FY26 accounts](https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf) show no survey asset. At nothing up front the weighted value is A$1.46 and the top of the range A$1.88. At 30% they are A$1.25 and A$1.65, which is Watch. TGS spends about [half of its sales](https://www.tgs.com/press-releases/tgs-announces-q4-2025-results), but it records new data at sea. 
 
 **Rivals now have a like method**, TGS and SLB. DUG's lead looks like months.
 
@@ -92,9 +92,9 @@ DUG turns echoes from the ground into pictures of the rock, so oil companies kno
 | Price of outside imaging work | Falls 4% a year in the bust | Falls 1% a year | Holds |
 | DUG's share of new orders, FY27 to FY36 | 6.0% to 5.5% | 6.6% to 6.4% | 7.2% to 9.0% |
 
-If rivals cut prices 4% a year for five years, the weighted value falls to A$1.16.
+If rivals cut prices 4% a year for five years, the weighted value falls to A$1.20.
 
-**Does my share of orders allow for the 22% fall?** Yes. New orders from July to 12 November ran at about US$52M a year, or 6.6% of the market. The fall is already in that. In FY25 the share was 8.4%, in FY26 5.2%. At 5.2% the weighted value is A$1.09 and the word Watch.
+**Does my share of orders allow for the 22% fall?** Yes. New orders from July to 12 November ran at about US$52M a year, or 6.6% of the market. The fall is already in that. In FY25 the share was 8.4%, in FY26 5.2%. At 5.2% the weighted value is A$1.12 and the word Watch.
 
 ## Growth, margins and cash
 
@@ -102,11 +102,11 @@ If rivals cut prices 4% a year for five years, the weighted value falls to A$1.1
 
 ![Revenue by segment in the base case](charts/revenue.png)
 
-**Cash runway.** DUG had US$17.7M on 12 November. My base case ends FY27 with US$9M and earns little after machines until FY29. It gets through without new shares. **I put the chance of new shares within two years at about 60%**, because DUG sold shares in 2020, 2021 and 2024. In the bear case it must: A$15M at about A$1.26 in FY27 and A$35M in FY28. In the base and bull cases I count 38.5% odds of a sale in FY28, of A$30M and A$40M.
+**Cash runway.** DUG had US$17.7M on 12 November. My base case ends FY27 with US$9M and earns little after machines until FY29. It gets through without new shares. **I put the chance of new shares within two years at about 60%**, because DUG sold shares in 2020, 2021 and 2024. In the bear case it must: A$15M at about A$1.22 in FY27 and A$35M at about A$1.01 in FY28. In the base and bull cases I count 38.5% odds of a sale in FY28, of A$30M and A$40M.
 
-**Shares repeat DUG's own record.** The count grew from [99.5 million in June 2021](https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf) to [135.5 million in June 2026](https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf), or 1.36 times. The sales of 2021 added 18.6 million and those of 2024 16.5 million. My base and bull cases do the same again and reach 184.6 million in June 2031. That takes a second sale in FY30, of A$52M in base and A$161M in bull, more than the bull needs. New shares must not make old holders richer, so I sell them at the market price less 13% or at the case's own worth, whichever is lower. In base that is A$1.39 and A$1.71, in bull A$2.63 and A$4.68. Without any new shares the weighted value would be A$1.41.
+**Shares repeat DUG's own record.** The count grew from [99.5 million in June 2021](https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf) to [135.5 million in June 2026](https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf), or 1.36 times. The sales of 2021 added 18.6 million and those of 2024 16.5 million. My base and bull cases do the same again and reach 184.6 million in June 2031. That takes a second sale in FY30, of A$49M in base and A$161M in bull, more than either needs. Neither case needs new shares to keep its cash up. So those shares must not make old holders richer: I sell them at the market price less 13% or at the case's own worth, whichever is lower. In base that is A$1.38 and A$1.70, in bull A$2.63 and A$4.68. Without any new shares in base and bull the weighted value would be A$1.45.
 
-**Tax.** DUG has US$41.9M of tax assets it does not show as an asset, about US$140M of losses. They sit in certain countries, so I count half in the base case. Australian losses last [without end, and the source names no yearly cap](https://taxsummaries.pwc.com/australia/corporate/deductions), but the owners or the business must stay the same. The US limit of 80% is not used. Later I tax profit at 28%: the [30% rate](https://taxsummaries.pwc.com/australia/corporate/taxes-on-corporate-income), less the part of the [research offset](https://taxsummaries.pwc.com/australia/corporate/tax-credits-and-incentives) that stays. If no loss can be used, the weighted value falls to A$1.22.
+**Tax.** DUG has US$41.9M of tax assets it does not show as an asset, about US$140M of losses. They sit in certain countries, so I count half in the base case. Australian losses last [without end, and the source names no yearly cap](https://taxsummaries.pwc.com/australia/corporate/deductions), but the owners or the business must stay the same. The US limit of 80% is not used. Later I tax profit at 28%: the [30% rate](https://taxsummaries.pwc.com/australia/corporate/taxes-on-corporate-income), less the part of the [research offset](https://taxsummaries.pwc.com/australia/corporate/tax-credits-and-incentives) that stays. If no loss can be used, the weighted value falls to A$1.26.
 
 | Base case, A$ | FY26 actual | FY27 | FY28 | FY29 | FY31 | FY36 |
 |---|---|---|---|---|---|---|
@@ -131,16 +131,16 @@ FY26 debt includes the US$12.9M of computers that DUG had received but not paid 
 
 **What buyers pay in 2031.** The project's formula turns growth and margins into a sale price. It gives 2.9 times sales in the base case and 4.3 in the bull. Then it asks what companies of the same business sell for today, as a share of the formula on their own numbers. Eight oil-service names sell at 0.66 in the middle: TGS 0.46, Core Lab 0.50, Computer Modelling Group 0.61, Halliburton 0.64, Viridien 0.67, Baker Hughes 0.83, SLB 0.90 and Pulse 1.18. Five that rent out computing sell at 0.75: CoreWeave 0.63, OVHcloud 0.74, IONOS 0.75, DigitalOcean 0.78 and Rackspace 0.79. Computing is a quarter of my base sales for 2031, so together 0.68.
 
-Past prices say only about a third of such a gap lasts five years, so the ratio lowers the formula by 12%, not 32%. The evidence for that is thin. The formula leaves out building leases, which I count as debt, so I add them back. About 2% of the sales belong to Cegal and get no price. The result is {{K('exit_s5','Base'):n2}} times all sales in base and {{K('exit_s5','Bull'):n2}} in bull. The bear gets 0.8 times the formula with the same ratio, or {{K('exit_s5','Bear'):n2}}. The peers' figures come from [StockAnalysis](https://stockanalysis.com/quote/epa/OVH/statistics/), 26 December 2026; each link is in industry_peers.csv. Counting all 13 names alike gives 0.74 and a top of A$1.76.
+Past prices say only about a third of such a gap lasts five years, so the ratio lowers the formula by 12%, not 32%. The evidence for that is thin. The formula leaves out building leases, which I count as debt, so I add them back. About 2% of the sales belong to Cegal and get no price. The result is {{K('exit_s5','Base'):n2}} times all sales in base and {{K('exit_s5','Bull'):n2}} in bull. The bear gets 0.8 times the formula with the same ratio, or {{K('exit_s5','Bear'):n2}}. The peers' figures come from [StockAnalysis](https://stockanalysis.com/quote/epa/OVH/statistics/), 26 December 2026; each link is in industry_peers.csv. Counting all 13 names alike gives 0.74 and a top of A$1.81.
 
 | Other readings of the same evidence | Base | Bull | Weighted value | Top of range | Word |
 |---|---|---|---|---|---|
-| **Mine** | **2.65x** | **3.85x** | **A$1.32** | **A$1.72** | **Start buying** |
-| No industry discount | 3.00x | 4.37x | A$1.46 | A$1.93 | Start buying |
-| The rule before the change | 2.50x | 3.02x | A$1.21 | A$1.55 | Watch |
-| My own peer multiples | 2.24x | 2.79x | A$1.12 | A$1.42 | Watch |
-| The whole discount lasts | 2.09x | 3.00x | A$1.09 | A$1.38 | Watch |
-| Peers' price for operating profit, 14.1 times | 1.58x | 2.86x | A$1.02 | A$1.27 | Avoid |
+| **Mine** | **2.65x** | **3.85x** | **A$1.35** | **A$1.77** | **Start buying** |
+| No industry discount | 3.00x | 4.37x | A$1.50 | A$1.98 | Start buying |
+| The rule before the change | 2.50x | 3.02x | A$1.25 | A$1.60 | Watch |
+| My own peer multiples | 2.24x | 2.79x | A$1.16 | A$1.48 | Watch |
+| The whole discount lasts | 2.09x | 3.00x | A$1.13 | A$1.44 | Watch |
+| Peers' price for operating profit, 14.1 times | 1.58x | 2.86x | A$1.06 | A$1.32 | Avoid |
 
 **My two methods disagree, and you should know it.** Cash flows alone give {{V('dcf','Base'):px}} a share in the base case. The 2031 sale price gives {{V('pvexit','Base'):px}}. That price is about 8 times EBITDA, but 24 times operating profit, where the eight oil peers sell for 14. Cash after machines would be only about 3% of it. I weight the two equally. If buyers in 2031 look at profit or cash and not at sales, the shares are worth less than I say.
 
@@ -158,35 +158,33 @@ I size it from two real ones. CGG's imaging arm lost [42% of its sales](https://
 | Net debt over EBITDA | {{(R('debt','Bear','FY27')-R('cash','Bear','FY27'))/R('ebitda_adj','Bear','FY27'):x}} | {{(R('debt','Bear','FY28')-R('cash','Bear','FY28'))/R('ebitda_adj','Bear','FY28'):x}} | {{(R('debt','Bear','FY29')-R('cash','Bear','FY29'))/R('ebitda_adj','Bear','FY29'):x}} | {{(R('debt','Bear','FY30')-R('cash','Bear','FY30'))/R('ebitda_adj','Bear','FY30'):x}} | {{(R('debt','Bear','FY31')-R('cash','Bear','FY31'))/R('ebitda_adj','Bear','FY31'):x}} |
 | Shares, millions | {{R('sh','Bear','FY27'):n}} | {{R('sh','Bear','FY28'):n}} | {{R('sh','Bear','FY29'):n}} | {{R('sh','Bear','FY30'):n}} | {{R('sh','Bear','FY31'):n}} |
 
-**Yes, it would need new shares.** DUG raises A$50M in this case, and without it the cash would run out. The second sale, of A$35M, is made at the bear's own worth of about 21 cents, so the share count more than doubles. In FY29 lease payments are still larger than EBITDA, even after a cut of 12% in fixed costs and with a third of PETRONAS kept. I give a 30% chance within the bear case that a buyer takes the company in 2029, at about {{V('cust','Bear')*100:n}} cents in today's money. Six of eight listed seismic firms I could trace ended in a debt failure. Most of them owned ships, and DUG does not.
+**Yes, it would need new shares.** DUG raises A$50M in this case, and without it the cash would run out. Both sales fill a gap in its own cash plan, so they go at the market price less 13%, while the price falls in even yearly steps toward A$0.65. The share count grows 1.5 times. In FY29 lease payments are still larger than EBITDA, even after a cut of 12% in fixed costs and with a third of PETRONAS kept. I give a 30% chance within the bear case that a buyer takes the company in 2029, at about {{V('cust','Bear')*100:n}} cents in today's money. Six of eight listed seismic firms I could trace ended in a debt failure. Most of them owned ships, and DUG does not.
 
-**Is the bear dark enough, or too dark?** The project's record of 923 companies has two rows that fit. In the worst 35%, companies that earned money kept 73% of their price after five years, and small loss-makers 26%. DUG earned US$2.6M in FY26, so by today it belongs in the first row. But it lost money in four of the last seven years: FY20, FY21, FY22 and FY25. I weight the loss-maker row four sevenths. That gives 46%. My bear keeps {{V('p5','Bear')/price:p}}, so it is darker than the record. The reason is the second share sale, at 21 cents. At the market price of about 81 cents the bear would be worth A$0.31 and the top of my range A$1.77. I leave it, because selling new shares above their worth would hand old holders a gift. If buyers priced the bear as a loss-maker, the top would be A$1.66 and the word Watch.
-
-**Chance of losing half your money in five years: 20%.** It comes from the same record and the same weights, not from my model.
+**Is the bear dark enough, or too dark?** The project's record of 923 companies has two rows that fit. In the worst 35%, companies that earned money kept 73% of their price after five years, and small loss-makers 26%. DUG earned US$2.6M in FY26, so by today it belongs in the first row. But it lost money in four of the last seven years: FY20, FY21, FY22 and FY25. I weight the loss-maker row four sevenths. That gives 46%. My bear keeps {{V('p5','Bear')/price:p}}, a little darker than the record. If buyers priced it as a loss-maker, the top of my range would be A$1.71. If its two share sales went at its own worth and not at the market price, the top would be A$1.67 and the word Watch.
 
 ### What flips the word
 
-If the price rises two cents, or the top of my range falls two, the word is Watch. Machine replacement is new buying each year against the average of the last five.
+If the price rises seven cents, or the top of my range falls seven, the word is Watch. Machine replacement is new buying each year against the average of the last five.
 
 | One change at a time | Weighted value | Top of start range | Word |
 |---|---|---|---|
-| **As it stands** | **A$1.32** | **A$1.72** | **Start buying** |
-| Machine replacement 1.0, not 0.75 | A$1.06 | A$1.44 | Watch |
-| Bull 15%, bear 45% | A$1.10 | A$1.44 | Watch |
-| Survey sales half of mine from FY28 | A$1.08 | A$1.43 | Watch |
-| PETRONAS leaves in 2028 in base | A$1.20 | A$1.58 | Watch |
-| Malaysian owners owed twice as much | A$1.24 | A$1.63 | Watch |
-| Discount rate 12%, not 11% | A$1.20 | A$1.58 | Watch |
-| A$ 10% stronger | A$1.19 | A$1.55 | Watch |
-| All weight on cash flows, base and bull | A$0.86 | A$0.88 | Avoid |
+| **As it stands** | **A$1.35** | **A$1.77** | **Start buying** |
+| Machine replacement 1.0, not 0.75 | A$1.10 | A$1.49 | Watch |
+| Bull 15%, bear 45% | A$1.15 | A$1.50 | Watch |
+| Survey sales half of mine from FY28 | A$1.11 | A$1.48 | Watch |
+| PETRONAS leaves in 2028 in base | A$1.24 | A$1.63 | Watch |
+| Malaysian owners owed twice as much | A$1.28 | A$1.68 | Watch |
+| Discount rate 12%, not 11% | A$1.24 | A$1.63 | Watch |
+| A$ 10% stronger | A$1.23 | A$1.60 | Watch |
+| All weight on cash flows, base and bull | A$0.90 | A$0.93 | Avoid |
 
-**How the word moved.** The first run and the draft that went to review said Watch (top A$1.55). After the review it was Start buying by three cents, and after today's run by two. Sizes are in review.md.
+**How the word moved.** The first run and the draft that went to review said Watch (top A$1.55). After the review it was Start buying by three cents, then by two, and now by seven. Sizes are in review.md.
 
 ## Catalysts and entry
 
 **What would show in the next two half years that the switch works:**
 
-- **Half year to December 2026, due about 25 February 2027** (a website's date). Imaging sales of US$25M or more, against US$23.6M in my base case. Imaging orders of US$38M or more. Survey sales of US$9M or more, which would mean new sales after October. I give all this together 45%. After a good report my start range would be A$1.28 to A$1.97. After a poor one, A$0.98 to A$1.51, and the word would be Watch.
+- **Half year to December 2026, due about 25 February 2027** (a website's date). Imaging sales of US$25M or more, against US$23.6M in my base case. Imaging orders of US$38M or more. Survey sales of US$9M or more, which would mean new sales after October. I give all this together 45%. After a good report my start range would be A$1.31 to A$2.01. After a poor one, A$1.02 to A$1.57, and the word would be Watch.
 - **Half year to June 2027, due August 2027.** Cash after leases and machines at zero or better. A second survey half above US$6M. A new hosted contract without a new pile of machines.
 
 **Chart.** The price is {{abs(T['dd_high']):p}} below its high of May and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It is in a downtrend. Only about A$0.3M trades on an average day, so use limit orders and go slowly.
@@ -198,7 +196,7 @@ If the price rises two cents, or the top of my range falls two, the word is Watc
 - **Machines age fast** and cost 9.65% a year to finance. A lost contract leaves the debt behind.
 - **Kinder numbers.** DUG now leaves cloud rent out of its adjusted profit, and quarterly reports have stopped. The finance chief is still "acting" after 28 months.
 
-**It is three years on and the shares are down about 65%. What happened?** Oil fell hard in 2028. PETRONAS took most of its work in-house. Survey buyers stopped paying in advance. Sales fell to {{R('rev','Bear','FY29'):m}}, while lease payments were still {{(R('repay_hpc','Bear','FY29')+R('repay_prop','Bear','FY29')+R('int_exp','Bear','FY29')):m}}. DUG had already sold shares twice.
+**It is three years on and the shares are down about 45%. What happened?** Oil fell hard in 2028. PETRONAS took most of its work in-house. Survey buyers stopped paying in advance. Sales fell to {{R('rev','Bear','FY29'):m}}, while lease payments were still {{(R('repay_hpc','Bear','FY29')+R('repay_prop','Bear','FY29')+R('int_exp','Bear','FY29')):m}}. DUG had already sold shares twice.
 
 **What would make me buy more.** A price at or below {{ZV('more',2):px2}}, or two half years of cash left after leases and machines. **What I would sell on, if I owned it.** Imaging orders below US$30M at any report. Imaging sales below US$20M in a half year. PETRONAS not renewing. Shares sold below A$1.30 within a year.
 

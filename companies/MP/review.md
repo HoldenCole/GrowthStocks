@@ -1,5 +1,54 @@
 # Skeptic review of MP and what changed
 
+**Where it stands: Avoid.** The price of $41.56 (24 December 2026) is 116% above the top of my start-buying range. With the sale multiples I used before, it is Avoid too. The newest change is first. The older section stands as it was written then.
+
+# Year-five sale multiples, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs (`screen/frontier/multiples.md`, section 8). Miners and others priced on plant do not use it. The inputs are in `data/processed/multiple_inputs.json`, written before the run.
+
+**Which part of MP can the formula judge?** Only the first magnet plant. All multiples below are EV/EBITDA from StockAnalysis, read 26 December 2026.
+
+| Part | Method | Named companies | Used |
+|---|---|---|---|
+| Mine | EBITDA multiple | Freeport 8.0, Albemarle 5.8, Southern Copper 11.1, BHP 7.0, Rio Tinto 6.7, Lynas 52.7 | 13x, as before |
+| 10X: one buyer, cost plus a fixed sum, ten years | EBITDA multiple | SunCoke Energy 5.8, Hess Midstream 8.2, Clearway Energy 13.7 | 8x, as before |
+| First magnet plant: sells to GM and Apple | The formula | Nine listed magnet makers for the industry ratio | 2.1x sales in base, 2.5x in bull |
+| Floor payments | Present value | None needed | As before |
+
+| US$ per share, price 41.56 | Before | After | Test: my old multiples, 13x for mine and plant |
+|---|---|---|---|
+| First magnet plant in FY31, base / bull | $763M / $1,614M | $700M / $1,252M | $763M / $1,614M |
+| All of MP in FY31, times sales, base / bull | 2.6 / 5.5 | 2.5 / 5.4 | 2.6 / 5.5 |
+| Bear / base / bull value | 4.02 / 7.95 / 32.74 | 4.02 / 7.89 / 32.27 | 4.02 / 7.97 / 32.72 |
+| Weighted value | 13.17 | 13.02 | 13.17 |
+| Start buying / buy more | 14.56 to 19.42 / 11.34 to 14.56 | 14.41 to 19.22 / 11.26 to 14.41 | 14.57 to 19.42 / 11.34 to 14.57 |
+| Signal | Avoid | **Avoid** | **Avoid** |
+
+| Formula inputs for the first magnet plant, FY31 | Base | Bull |
+|---|---|---|
+| Sales with its own NdPr | $339M | $492M |
+| Sales growth, FY31 / FY32 | 20% / 10% | 6% / 12% |
+| Gross margin / operating margin after stock pay | 21% / 6% | 29% / 16% |
+| Lower quartile / middle / upper quartile, times sales | 1.5 / 2.1 / 2.9 | 1.9 / 2.5 / 3.6 |
+
+**Margins checked, because the formula counts them again.** The plant's own EBITDA margin looks high (28% in the base) because MP reports its sales without the metal. Listed magnet makers buy their metal and count it. So I put the metal in sales and in cost, and took off depreciation, stock pay and a share of the head office. That is why the operating margin is only 6%. The profit on the metal stays with the mine.
+
+**Industry ratio: 0.61, which counts as 0.85.** USA Rare Earth was already named. I listed eight more magnet makers before I saw their ratios. They sell at 0.36 (Neo Performance) to 1.18 times the formula, and USA Rare Earth at 6.1. Five have no forecast, so their growth of the last twelve months stands in. With only the four that have one, there would be too few to adjust: the weighted value would be $13.16. The word was Avoid before this step and is Avoid after it. The evidence is thin.
+
+**Shares.** No change. The count in FY31 is 1.38 to 1.40 times the shares issued today, because the notes, the preferred stock and the warrant are counted from day one. MP's issued count did not grow in the last five years.
+
+**The bear against the record.** The bear is a break-up in 2029, so I kept it. It pays $5.36 then, or 13% of today's price. The record's worst quarter kept 7% where the start was above 20 times sales, and 46% for other large loss-makers. MP starts at 21.5 times.
+
+**The chance of losing half** is about 65% (`shared/scripts/half.py`, the same sum for every company): 62% from my own cases, 64% from past companies that sold above 20 times sales.
+
+**A check on the whole company.** If the formula judged all of MP, it would give 2.65 times sales in the base and 4.79 in the bull, and a weighted value of $12.70. So the two ways agree.
+
+**What would it take to reach today's price?** Buyers would have to pay for scarcity for good. At 30 times EBITDA for the mine the top of the range is $26.58. With the bull case certain it is $40.83, still just under the price.
+
+**Also moved:** the price, from $40.08 (23 December) to $41.56.
+
+# First review, 24 December 2026
+
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the base case independently and matched the workbook, then raised 14 objections. I re-opened the sources for every one called an error. Weighted value moved from $11.36 to $13.17 and the buy price from $8.52 to $9.87. The verdict stays Avoid.
 
 | Value per share | Bear | Base | Bull | Weighted | Buy below |

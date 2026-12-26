@@ -4,13 +4,20 @@ import sys, tempfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]; sys.path.insert(0,str(ROOT/'shared/scripts'))
 import importlib.util
-from modelkit import Model; from recalc import recalc; from openpyxl import load_workbook
+from modelkit import Model; from recalc import recalc; from openpyxl import load_workbook; from fair_multiple import look,peers
 D=tempfile.mkdtemp()+'/'
 def cfg():
     sp=importlib.util.spec_from_file_location('m',ROOT/'companies/LASR/model.py'); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m.config()
-def run(name,f):
-    c=cfg(); f(c); m=Model(c); p=D+'t.xlsx'; meta=m.build(p); recalc(p); w=load_workbook(p,data_only=True)['Valuation']; r=meta['V']['val']
-    print(f'{name:55}',[round(w.cell(r,k).value,2) for k in (2,3,4,5)],'buy',round(w.cell(meta['V']['buy'],2).value,2),flush=True)
+N=('Bear','Base','Bull'); Q=peers(Path(__file__).parent/'data/processed/industry_peers.csv')[0]
+def rule(c):
+    """Sets the sale multiples again by the shared formula, at the growth and margins of this what-if."""
+    m=Model(c); p=D+'r.xlsx'; m.build(p); recalc(p); b=load_workbook(p,data_only=True); g=lambda n,k,y: b[n].cell(m.R[k],m.col['fy',y]).value
+    f=lambda n,y: round(look(g(n,'rev',y)/g(n,'rev',y-1)-1,g(n,'rev',y+1)/g(n,'rev',y)-1,g(n,'gp',y)/g(n,'rev',y),g(n,'ebit',y)/g(n,'rev',y),Q)['middle']*(.8 if n=='Bear' else 1),2)
+    x=[f(n,5) for n in N]; sc('exit_s5',lambda v:x)(c); sc('bu_x',lambda v:[f('Bear',2)]*3)(c); return x
+def run(name,f,fixed=False):
+    """The multiples follow the shared formula in every row, unless the row sets them itself (fixed)."""
+    c=cfg(); f(c); x='' if fixed else rule(c); m=Model(c); p=D+'t.xlsx'; meta=m.build(p); recalc(p); b=load_workbook(p,data_only=True); w=b['Valuation']; r=meta['V']['val']; z=b['BuyZone']; q=meta['zone']['start']
+    print(f'{name:55}',[round(w.cell(r,k).value,2) for k in (2,3,4,5)],'start',[round(z[f'{a}{q}'].value,2) for a in 'BCD'],x,flush=True)
 def sc(k,v):
     def f(c):
         for i,x in enumerate(c['scalars']):
@@ -49,10 +56,11 @@ run('Production two years earlier (base)',early)
 run('All JLWS options exercised (base)',sc('jl_ex',lambda v:[v[0],1,1]))
 run('All JLWS options and certain production (base)',both(sc('jl_ex',lambda v:[v[0],1,1]),sc('por_pr',lambda v:[0,1,1])))
 run('Base revenue at consensus to FY30',cons)
-run('Exit 12x base, 16x bull',sc('exit_eb5',lambda v:[v[0],12,16]))
-run('Exit 20x base, 28x bull',sc('exit_eb5',lambda v:[v[0],20,28]))
+own=sc('exit_s5',lambda v:[1.0,3.67,5.21]); X=[x[4] for x in cfg()['scalars'] if x[0]=='exit_s5'][0]
+run('My own peer multiples (1.0, 3.67, 5.21 times sales)',own,True); run('Multiples one turn higher, base and bull',sc('exit_s5',lambda v:[v[0],v[1]+1,v[2]+1]),True); run('Multiples one turn lower, base and bull',sc('exit_s5',lambda v:[v[0],v[1]-1,v[2]-1]),True)
+run('Base operating margin of zero in the formula',sc('exit_s5',lambda v:[v[0],2.31,v[2]]),True)
 run('Discount rate 10%',sc('wacc',lambda v:[.10]*3))
-run('Consensus revenue, exit 20x and 28x, 10% rate',both(cons,sc('exit_eb5',lambda v:[v[0],20,28]),sc('wacc',lambda v:[.10]*3)))
+run('Consensus revenue, my own peer multiples, 10% rate',both(cons,own,sc('wacc',lambda v:[.10]*3)),True)
 run('Stock comp never below 8% of revenue',se('sbc_pct',lambda a:max(a,.08)))
 run('Bull odds 20%, base 45%',sc('prob',lambda v:[.35,.45,.20]))
 run('Bull odds 30%, bear 25%, base 45%',sc('prob',lambda v:[.25,.45,.30]))

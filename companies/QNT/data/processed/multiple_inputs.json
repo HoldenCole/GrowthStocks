@@ -1,0 +1,171 @@
+{
+ "written": "2026-12-26, before any run under the second version of the rule. An earlier file followed the first version, which was withdrawn the same day; it was run in scratch and in the model but never reached the memo.",
+ "cases": {
+  "Bear": {
+   "year_five_growth": 0.032,
+   "year_six_growth": 0.031,
+   "gross_margin_full_cost": 0.307,
+   "operating_margin_after_stock_pay": -2.791,
+   "sales_year_five_m": 80.2,
+   "old_multiple": 2,
+   "old_how": "Slow growth, no profit",
+   "formula": {
+    "lower": 1.2,
+    "middle": 1.96,
+    "upper": 3.2,
+    "used": true
+   },
+   "new_multiple": 1.24,
+   "year_ten": {
+    "growth": 0.027,
+    "next_growth": 0.027,
+    "gross_margin": 0.415,
+    "operating_margin": -1.653,
+    "old": 1.5,
+    "new": 1.44
+   },
+   "share_growth_five_years": 1.232,
+   "five_year_worth_over_price": 0.019,
+   "new_multiple_without_industry_ratio": 0.98
+  },
+  "Base": {
+   "year_five_growth": 0.243,
+   "year_six_growth": 0.635,
+   "gross_margin_full_cost": 0.488,
+   "operating_margin_after_stock_pay": -1.573,
+   "sales_year_five_m": 278.8,
+   "old_multiple": 18,
+   "old_how": "Half of IonQ today (35.8)",
+   "formula": {
+    "lower": 4.62,
+    "middle": 7.58,
+    "upper": 12.35,
+    "used": true
+   },
+   "new_multiple": 9.54,
+   "year_ten": {
+    "growth": 0.488,
+    "next_growth": 0.477,
+    "gross_margin": 0.564,
+    "operating_margin": -0.039,
+    "old": 6,
+    "new": 10.69
+   },
+   "share_growth_five_years": 1.29,
+   "five_year_worth_over_price": 0.259,
+   "new_multiple_without_industry_ratio": 7.58
+  },
+  "Bull": {
+   "year_five_growth": 0.407,
+   "year_six_growth": 0.431,
+   "gross_margin_full_cost": 0.581,
+   "operating_margin_after_stock_pay": -0.367,
+   "sales_year_five_m": 1228.0,
+   "old_multiple": 24,
+   "old_how": "Two thirds of IonQ today",
+   "formula": {
+    "lower": 4.62,
+    "middle": 7.57,
+    "upper": 12.34,
+    "used": true
+   },
+   "new_multiple": 9.54,
+   "year_ten": {
+    "growth": 0.435,
+    "next_growth": 0.297,
+    "gross_margin": 0.622,
+    "operating_margin": 0.204,
+    "old": 7.5,
+    "new": 11.97
+   },
+   "share_growth_five_years": 1.165,
+   "five_year_worth_over_price": 1.584,
+   "new_multiple_without_industry_ratio": 7.57
+  }
+ },
+ "rule_used": "Formula with industry ratio. Base and bull are 9.54, not capped. Year-six growth in the base (64%) counts as 60%. The big idea is capped at 12.",
+ "band": "Loss-making in 2031 in both cases, so the band is at its widest: 5.8 to 15.6 times sales for half of past companies, the average 13.7.",
+ "exception": {
+  "used": false,
+  "why": "IonQ 35.8, IQM 59.7 and Infleqtion 37.5 times sales are priced on hoped-for growth. The formula already counts growth, so that is not a separate fact."
+ },
+ "own_peer_test": {
+  "Bear": 2,
+  "Base": 18,
+  "Bull": 24,
+  "peers": [
+   {
+    "name": "IonQ",
+    "ticker": "IONQ",
+    "ev_m": 13610,
+    "sales_m": 380.44,
+    "ev_to_sales": 35.8,
+    "link": "https://stockanalysis.com/stocks/ionq/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "IQM",
+    "ticker": "IQMX",
+    "ev_m": 2520,
+    "sales_m": 42.19,
+    "ev_to_sales": 59.7,
+    "link": "https://stockanalysis.com/stocks/iqmx/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "Infleqtion",
+    "ticker": "INFQ",
+    "ev_m": 1660,
+    "sales_m": 44.3,
+    "ev_to_sales": 37.5,
+    "link": "https://stockanalysis.com/stocks/infq/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "ASML",
+    "ticker": "ASML",
+    "ev_m": 500310,
+    "sales_m": 44980,
+    "ev_to_sales": 11.1,
+    "link": "https://stockanalysis.com/stocks/asml/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "Nvidia",
+    "ticker": "NVDA",
+    "ev_m": 3400000,
+    "sales_m": 361810,
+    "ev_to_sales": 9.4,
+    "link": "https://stockanalysis.com/stocks/nvda/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "IBM",
+    "ticker": "IBM",
+    "ev_m": 325740,
+    "sales_m": 69870,
+    "ev_to_sales": 4.7,
+    "link": "https://stockanalysis.com/stocks/ibm/statistics/",
+    "date": "2026-12-24"
+   }
+  ],
+  "how": "The sale price of the company goes back to $4.0B in this test"
+ },
+ "follows": [
+  "Price paid in a sale of the company at the end of 2028 (base): 9.54 x 278.8 taken back three years at 12%, plus 12% = $2,121M, rounded to $2,100M. It was $4.0B at 18 times.",
+  "Big idea: 12 times (the cap) in year five and year ten, at its own growth and margins."
+ ],
+ "bear": "Half the bear is a sale of the company at the end of 2029, which keeps its value.",
+ "shares": "The record counts shares on filing covers, so I compare the year-five count with the shares outstanding today, before options and unvested awards. Listed in 2026, so no five-year record of its own. Targets: 1.3 base, 1.2 bull, 1.5 bear (loses money today on sales under $100M). A planned share sale fills any gap that is left after the share price path follows the new year-five price: in FY28 in base and bull, at that year's price; in FY31 in the bear, at the year-five price, so that it adds shares without adding value.",
+ "price_path": "The share price path follows each case's own year-five and year-ten price, as before: old path x k^(year/5) to year five, then moving to the year-ten price by year ten. In the bear only the year-five end is moved, because its year-ten price is near zero.",
+ "bear_against_record": "Record: all three companies sell at more than 20 times sales today. In that row the worst 35% were worth 0.08 of the start five years later, and all of them lost half.",
+ "circle": "No circle: growth and margins do not depend on the multiple. ",
+ "share_sales": "Added after the first run under the second version: a planned share sale is priced at the lower of the share price path and the case's own worth per share that year (between value today and the year-five price).",
+ "industry_ratio": {
+  "added": "Last step, after one run without it",
+  "ratio": 4.56,
+  "factor": 1.26,
+  "file": "data/processed/industry_peers.csv",
+  "peers_chosen": "The five quantum computer companies the model named before 26 December. IBM, ASML and Nvidia were named too, but quantum is not their business. Listed before their ratios were computed."
+ }
+}

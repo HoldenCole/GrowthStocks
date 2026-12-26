@@ -1,0 +1,155 @@
+{
+ "written": "2026-12-26, before any run with the industry ratio",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, with the industry ratio of point 3; screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales. Growth and margins from the model as it stood before 26 December 2026; the change does not touch them",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not operating margin",
+ "company": "KURN",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0284,
+    "growth_next_year": 0.0322,
+    "gross_margin": 0.8626,
+    "operating_margin_after_stock_pay": 0.0817,
+    "formula_middle": 3.31,
+    "used_times_sales": 2.65,
+    "as_ebitda_before_stock_pay": 19.78,
+    "formula_without_ratio": 4.08
+   },
+   "y2036": {
+    "growth_this_year": 0.022,
+    "growth_next_year": 0.022,
+    "gross_margin": 0.8664,
+    "operating_margin_after_stock_pay": 0.098,
+    "formula_middle": 3.33,
+    "used_times_sales": 2.67,
+    "as_ebitda_before_stock_pay": 18.65,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 4.11
+   },
+   "old_multiple": 1.16,
+   "old_how": "Halfway between own later cash flows and six slow peers",
+   "own_peer_multiple_for_the_test": 1.49,
+   "own_how": "Middle of six slow peers: Bioventus 1.95, Treace 1.94, Integra 1.69, Enovis 1.30, Orthofix 0.51, Xtant 0.40",
+   "factor": "0.8: the company earns money today"
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0999,
+    "growth_next_year": 0.082,
+    "gross_margin": 0.8875,
+    "operating_margin_after_stock_pay": 0.1636,
+    "formula_middle": 4.38,
+    "used_times_sales": 4.38,
+    "as_ebitda_before_stock_pay": 21.51,
+    "formula_without_ratio": 5.4
+   },
+   "y2036": {
+    "growth_this_year": 0.0431,
+    "growth_next_year": 0.0431,
+    "gross_margin": 0.8939,
+    "operating_margin_after_stock_pay": 0.1948,
+    "formula_middle": 4.15,
+    "used_times_sales": 4.15,
+    "as_ebitda_before_stock_pay": 17.83,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 5.12
+   },
+   "old_multiple": 2.22,
+   "old_how": "10.9x EBITDA before share pay: halfway between own later cash flows and peers",
+   "own_peer_multiple_for_the_test": 2.22,
+   "own_how": "10.9x EBITDA before share pay: average of the middle EV/EBITDA of nine peers (13.1x) and the middle EV/sales of twelve (2.03x)",
+   "factor": "1: the middle"
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1389,
+    "growth_next_year": 0.1307,
+    "gross_margin": 0.901,
+    "operating_margin_after_stock_pay": 0.2149,
+    "formula_middle": 5.34,
+    "used_times_sales": 5.34,
+    "as_ebitda_before_stock_pay": 21.44,
+    "formula_without_ratio": 6.58
+   },
+   "y2036": {
+    "growth_this_year": 0.0688,
+    "growth_next_year": 0.0688,
+    "gross_margin": 0.9062,
+    "operating_margin_after_stock_pay": 0.2605,
+    "formula_middle": 4.95,
+    "used_times_sales": 4.95,
+    "as_ebitda_before_stock_pay": 16.96,
+    "note": "No year eleven in the model, so its own growth stands for the next year too",
+    "formula_without_ratio": 6.11
+   },
+   "old_multiple": 3.89,
+   "old_how": "15.6x EBITDA before share pay: the same way",
+   "own_peer_multiple_for_the_test": 3.86,
+   "own_how": "15.5x: upper quarter of the same peers",
+   "factor": "1: the middle"
+  }
+ },
+ "exception": {
+  "used": false,
+  "why": "The industry ratio stands in its place. No fact about Kuros itself is left that growth and margins do not show: the pay of agents is already in the operating margin"
+ },
+ "shares": {
+  "today_issued_m": 39.83217,
+  "source": "SIX Swiss Exchange reference data, NumberInIssue 39,832,170, https://www.six-group.com/fqs/ref.json?select=ShortName,ISIN,NumberInIssue&where=ValorSymbol=KURN, read 26 December 2026. StockAnalysis shows the same 39.83 million",
+  "was": "39.458787 million, the count of 30 June 2026 (39,154,928 + 303,859)",
+  "difference": "373,383 shares since June. They came from staff options and units already in my count: SIX notices show insiders used options for 76,024 shares (17 September, CHF 1.52 on average) and 59,496 (19 October, CHF 4.75). So I take 373,383 off the options, or they would count twice. The split of the other 237,863 is my estimate: cheap options. The strike money, about CHF 0.8 million or 2 centimes a share, is left out",
+  "before": {
+   "Bear": 1.1,
+   "Base": 1.1,
+   "Bull": 1.08
+  },
+  "now": {
+   "Bear": 1.2,
+   "Base": 1.2,
+   "Bull": 1.2
+  },
+  "reason": "The guide asks for at least 1.2 in the bear. Base and bull: own record of 1.19 times in five years (32,811,378 at the end of 2020, 39,154,928 at the end of 2025), so 1.20, not 1.3",
+  "how": "New shares sold in equal numbers in 2028, 2029 and 2030. Price: the lower of the market path and what the case says a share is worth then (its value today grown at 10% a year), so a sale creates no value. The cash stays in"
+ },
+ "bear_check": {
+  "row": "Earning at the start, worst 30%: average worth 0.68 of the start price",
+  "my_estimate": "0.66 of today's price (filled in after the run)",
+  "reading": "The factor 0.8 is kept by the rule whatever comes out"
+ },
+ "chance_of_losing_half": {
+  "value": 0.07,
+  "how": "Bear odds 30% x 23%, the share of the worst third that lost half among companies that earned money at the start",
+  "why_earner": "Kuros made an operating profit in 2025 (6.1% of sales) and in H1 2026 (5.6%). The larger loss-makers would give 14%"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "ratio": 0.534,
+  "counts_as": 0.811,
+  "how": "Middle of the twelve bone companies named here before the ratio existed, each EV/sales over its own formula. To the power one third, in every case. No company added or dropped after the ratios were seen",
+  "peers": {
+   "Orthofix": 0.16,
+   "Xtant Medical": 0.16,
+   "Enovis": 0.38,
+   "Bioventus": 0.44,
+   "Alphatec": 0.47,
+   "Integra": 0.52,
+   "Treace Medical": 0.55,
+   "Globus Medical": 0.56,
+   "Medtronic": 0.8,
+   "Stryker": 0.87,
+   "SI-BONE": 0.99,
+   "Bonesupport": 1.24
+  },
+  "accounts": "Kuros and Bonesupport use IFRS. Kuros put US$13,000 of intangibles on its balance sheet in 2025 and none in H1 2026 (2025 report, H1 2026 report), so nothing comes off its margin. Bonesupport buys about 0.2% of sales a year; taken off its margin. The other ten use US accounts",
+  "wider_list_as_a_test": {
+   "who": "31 companies: these twelve plus 19 device and tissue makers the second reader picked by hand",
+   "ratio": 0.76,
+   "counts_as": 0.913,
+   "by_growth": "over 12%: 14 companies, 1.04; 5% to 12%: 7, 0.52; under 5%: 10, 0.46",
+   "use": "Shown, not used"
+  },
+  "doubt": "Thin evidence: seven industry groups, and the gain in accuracy is about 1%. The twelve are mostly slow growers. Fast ones sell at about the formula, so the ratio may be too low for the bull"
+ },
+ "own_peer_test": "1.49, 2.22 and 3.86 times sales, as set before 26 December 2026 rules: shown, not used"
+}

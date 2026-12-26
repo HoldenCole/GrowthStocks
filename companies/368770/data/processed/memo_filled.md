@@ -1,19 +1,19 @@
 # Fiberpro (368770): good motion sensors, priced as if a test gear boom were the sensors
 
-> **Verdict: AVOID. Too dear at ₩12,240.** Start buying at **₩6,140 to ₩8,185** and buy more at **₩4,635 to ₩6,140**. The price would have to fall 33% to reach the top of the first range. No single report I can date would bring the range up to the price. For the price to be fair, the big idea below needs odds of 24%. I give it 3%. Confidence: medium that it is too dear, low on the exact value. Prices are the close of 24 December 2026.
+> **Verdict: AVOID. Too dear at ₩12,240.** Start buying at **₩5,665 to ₩7,555** and buy more at **₩4,465 to ₩5,665**. The price would have to fall 38% to reach the top of the first range. No single report I can date would bring the range up to the price. For the price to be fair, the big idea below needs odds of 29%. I give it 3%. With my own peers instead of the shared formula the word is Avoid too. Confidence: medium that it is too dear, low on the exact value. Prices are the close of 24 December 2026.
 
-**What changed since the first draft.** The first draft said Watch, with a weighted value of ₩5,868 and a start range of ₩5,971 to ₩7,962. An outside reader then checked it. The value moved little, to ₩6,089. Better margins, home sales and test gear added about ₩460. Lower odds for the bull took away about ₩240. The word moved because the first draft leaned on one report in August 2027. That report reached the price only with the big idea counted in, and the record of similar companies does not support the odds I gave it.
+**What changed on 26 December 2026.** My weighted value fell from ₩6,089 to ₩5,812, and the top of the range from ₩8,184 to ₩7,554. The word stays Avoid. A shared formula now sets every company's sale multiples in 2031, from what past companies with the same growth and margins sold for. By chance it gives what I had for the bear and the base, 1.8 and 3.5 times sales. The bull goes from 5.4 to 4.9x. All three cases now also sell new shares, which takes off about ₩112.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Odds | 25% | 50% | 25% | |
-| Value per share today | ₩1,382 | ₩4,984 | ₩13,007 | ₩6,089 |
-| Against price | -89% | -59% | +6% | -50% |
-| Share price in 5 years | ₩2,525 | ₩8,966 | ₩24,837 | ₩11,323 |
-| Yearly return, 5 years | -27% | -6% | 15% | -2% |
-| Yearly return, 10 years | -13% | 0% | 12% | 3% |
+| Value per share today | ₩1,355 | ₩4,882 | ₩12,131 | ₩5,812 |
+| Against price | -89% | -60% | -1% | -53% |
+| Share price in 5 years | ₩2,433 | ₩8,626 | ₩21,715 | ₩10,350 |
+| Yearly return, 5 years | -28% | -7% | 12% | -3% |
+| Yearly return, 10 years | -13% | -1% | 9% | 1% |
 
-With the big idea counted, the weighted value is ₩6,846. My very first run gave ₩5,290 and "too dear". A second calculation, written apart from the workbook, gives ₩6,036, 1% lower. It gives ₩1,341, ₩4,940 and ₩12,922 by case.
+With the big idea counted, the weighted value is ₩6,486. A second calculation, written apart from the workbook, gives ₩5,759, 1% lower. It gives ₩1,329, ₩4,842 and ₩12,020 by case.
 
 ## When to buy: two prices, each a range
 
@@ -21,18 +21,18 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | ₩12,240 | 6.7x | 0% |
-| Start buying | ₩6,140 to ₩8,185 | 3.8x in the middle | 9% at the top, 13% in the middle |
-| Buy more | ₩4,635 to ₩6,140 | 2.8x in the middle | 19% in the middle |
+| Today | ₩12,240 | 6.7x | -1% |
+| Start buying | ₩5,665 to ₩7,555 | 3.6x in the middle | 9% at the top, 12% in the middle |
+| Buy more | ₩4,465 to ₩5,665 | 2.7x in the middle | 19% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
 | Bear | 1.4x | 1.8x | 2.7x |
-| Base | 2.6x | 3.5x | 5.2x |
-| Bull | 4.0x | 5.4x | 8.1x |
-| Fair value per share | ₩6,175 | ₩6,845 | ₩8,185 |
+| Base | 2.6x | 3.5x | 5.3x |
+| Bull | 3.7x | 4.9x | 7.3x |
+| Fair value per share | ₩5,950 | ₩6,485 | ₩7,555 |
 
-To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 6.5x sales in my base case and proportionally more in the bull. I assume 3.5x.
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 7.7x sales in my base case and proportionally more in the bull. I assume 3.5x.
 
 
 
@@ -42,7 +42,7 @@ To earn 10% a year from today's price without the big idea, buyers in FY31 must 
 2. **The boom is mostly test gear, not motion sensors.** Test gear for light-based data links gave 69% of the growth. Most of it seems to go to one Japanese buyer that serves AI data centers. Fiberpro's test gear sales fell 56% in 2023 and 56% again in 2025.
 3. **The missile business at home stands still.** The customer that fits Hanwha bought ₩12.0B in 2024, ₩10.8B in 2025 and ₩9.8B in nine months. It can build the finished unit itself. The won order book fell from ₩44B to ₩33B in two years.
 4. **Direct exports are the hope.** Halcon, a missile maker in the UAE, ordered $4.18M of units in July 2026 and the same again in December. That is two orders, not yet a trend.
-5. **The price needs the bull case.** At ₩12,240 the company costs 6.7x sales and 24 times record operating profit. My bull case is worth ₩13,007, only a little above the price.
+5. **The price needs more than the bull case.** At ₩12,240 the company costs 6.7x sales and 24 times record operating profit. My bull case is worth ₩12,131, a little below the price.
 
 ![Value per share by scenario against today's price](charts/value.png){4.8}
 
@@ -68,7 +68,7 @@ Few brokers follow the company. The only forecast I found is on Naver, and it co
 - **War has changed demand.** Jamming makes satellite signals useless, and Gulf states want more guided weapons.
 - **Buyers pay up.** Thales is paying about 8.1 times 2025 sales for Exail, the French leader ([Thales](https://www.thalesgroup.com/en/news-centre/press-releases/thales-acquire-gorge-familys-stake-exailwith-view-launching-tender-offer)).
 
-If test gear never fell in the base case, the weighted value would be ₩6,186. That is still half the price.
+If test gear never fell in the base case, the weighted value would be ₩5,870. That is still under half the price.
 
 ## If the future arrives: the motion sensor in everything that must work without satellites
 
@@ -79,15 +79,15 @@ If test gear never fell in the base case, the weighted value would be ₩6,186. 
 | Sales | ₩683.2B, or 11.5 times today |
 | Growth this needs | 28% a year |
 | Operating margin and price paid | 22%, at 20 times operating profit |
-| Share price then | ₩81,247, or 6.6 times your money |
-| Worth today | ₩31,324 |
-| Odds the price needs / my odds | 24% / 3% |
+| Share price then | ₩73,320, or 6.0 times your money |
+| Worth today | ₩28,268 |
+| Odds the price needs / my odds | 29% / 3% |
 
 - **For it.** Foreign weapon and drone makers have placed $19.7M of large orders since November 2024. Exail's sales nearly quadrupled in four years, helped by a merger ([figures](https://stockanalysis.com/quote/epa/EXA/financials/)).
 - **Against it.** For robots, cars and sea use I found only talk. Chip-type sensors cost about half to two thirds as much and are getting better. Fiberpro's sales in 2025 were 6% of Exail's.
 - **Why 3%.** One of 21 similar companies grew tenfold after a strong year. That was Rocket Lab, with large share sales and bought companies. I count it only here, not in the odds of the cases. None of the seven with ten years of data passed four times.
 
-The idea is larger than my bull case, which ends at ₩197.9B of sales in 2036, and is not in it. Without the idea my start range is ₩5,399 to ₩7,468. With odds of 8% it is ₩7,032 to ₩9,376. The signal is "too dear" each time. It would take odds of 10% to make it a Watch, and 20% to start buying.
+The idea is larger than my bull case, which ends at ₩197.9B of sales in 2036, and is not in it. Without the idea my start range is ₩5,185 to ₩6,914. With odds of 8% it is ₩6,466 to ₩8,622. The signal is "too dear" each time. It would take odds of 13% to make it a Watch, and 25% to start buying.
 
 **Growth test for the list: passes, narrowly.** The bull case grows 16.3% a year from 2026, a record year, to 2031. From 2025 it is 21.4% a year. I ask for 15%. If bull sales in 2031 were 6% lower, it would fail.
 
@@ -106,9 +106,9 @@ Fiberpro makes sensors that use light in a coil of glass fiber to measure turnin
 
 | If the match is wrong | Weighted value | Signal on price |
 |---|---|---|
-| C is not Santec, so test gear falls by less | ₩6,147 | Too dear |
-| A is not Hanwha, so no rival inside the customer | ₩6,322 | Too dear |
-| B is another buyer that keeps ordering | ₩6,507 | Too dear |
+| C is not Santec, so test gear falls by less | ₩5,861 | Too dear |
+| A is not Hanwha, so no rival inside the customer | ₩6,089 | Too dear |
+| B is another buyer that keeps ordering | ₩6,253 | Too dear |
 
 ### Test gear: how the boom ends
 
@@ -117,7 +117,7 @@ EXFO, a maker of fiber test gear, lost 58% of its sales in the two years after 2
 ### Navigation: who comes back
 
 - **Home.** Orders for the UAE, Saudi and Iraqi versions of one air-defense missile are dated by delivery year to 2030. The largest slipped to February 2029. Fiberpro was paid about ₩1.8B per battery on the UAE deal, ₩0.8B on the Saudi one and ₩0.6B on the Iraqi one. Newer orders are for parts inside Hanwha's own unit. Home sales reach ₩20.5B in 2031. New orders since 2023 add to about ₩18.5B a year, but large ones fell to about ₩6.3B a year in 2025 and 2026.
-- **The Gulf buyer.** I give a third order of the same size by the end of 2027 about 73%. Halcon's notice says it had bought the same kind of goods before July 2026. With no third order in any case, the weighted value is ₩4,949.
+- **The Gulf buyer.** I give a third order of the same size by the end of 2027 about 73%. Halcon's notice says it had bought the same kind of goods before July 2026. With no third order in any case, the weighted value is ₩4,609.
 - **The American buyer.** It faded. Customer B bought ₩5.6B in the first half of 2026 and ₩0.2B in the third quarter. VIAVI also has its own chip-type unit. I assume about 150 units in 2027.
 - **How others fared.** KVH's fiber sensor sales fell 44% in 2011, when one US Army program slowed. Beijing Navigation lost 93% of its sales in two years when one army customer paused. Civitanavi of Italy grew 34% a year for three years and was bought.
 
@@ -137,15 +137,15 @@ Signed orders for 2027 come to about ₩16B to ₩22B, or about a third of base 
 | Gross margin | 43% | 47% | 43% | 40% | 42% | 43% | 43% |
 | Operating profit | ₩10.1B | ₩18.0B | ₩11.4B | ₩7.8B | ₩11.8B | ₩16.6B | ₩20.1B |
 | Operating margin | 23% | 29% | 20% | 15% | 20% | 23% | 23% |
-| Free cash flow | -₩555M | -₩4.0B | ₩7.0B | ₩6.7B | ₩7.1B | ₩11.7B | ₩16.1B |
+| Free cash flow | -₩555M | -₩4.0B | ₩7.0B | ₩6.8B | ₩7.3B | ₩12.3B | ₩16.8B |
 
 **Past pace beside the forecast.** Sales grew 31% a year from 2021 to 2025, in jumps of 28%, 3%, 70% and 32%. My base case grows 9% a year from 2025 to 2031, nearly all of it already earned in 2026.
 
 **Why profit did not become cash.** Fiberpro earned ₩31.4B of net profit since 2021. Free cash before dividends was minus ₩6.6B, of which ₩5.65B went into a second site. Of every ₩100 of profit, stock and unpaid customer bills took ₩92. New plant and research, less what was written off, took another ₩63. Parts from Japan and the US have long waits, and sensors take months to build. Raw materials doubled in 2026. I carry the reason on: stock stays near 40% of sales, against 40% in September. Cash improves in 2027 and 2028 mainly because sales fall.
 
-**The second site.** Land and building are paid. No figure for fitting it out is published. I add about ₩4B over 2027 and 2028. If all spending on plant were half as large again, the weighted value would be ₩5,532.
+**The second site.** Land and building are paid. No figure for fitting it out is published. I add about ₩4B over 2027 and 2028. If all spending on plant were half as large again, the weighted value would be ₩5,389.
 
-**The balance sheet is sound but not rich.** Cash and deposits are ₩14.8B, loans and leases ₩13.8B. No share has been sold for cash since the 2022 listing, and there are no convertible bonds. No case needs new shares.
+**The balance sheet is sound but not rich.** Cash and deposits are ₩14.8B, loans and leases ₩13.8B. No share has been sold for cash since the 2022 listing, and there are no convertible bonds. No case needs new shares. I still let the count grow 1.2 times in five years, as at the best fifth of past companies. Fiberpro's own count grew 1.21 times since December 2021, all through its listing.
 
 **A 15.7% holder is selling.** Interbest, a venture investor, sold about ₩14B of shares in 2026. That can press on the price and give a better entry. It does not change the value.
 
@@ -154,9 +154,9 @@ Signed orders for 2027 come to about ₩16B to ₩22B, or about a third of base 
 | Value per share today | Bear | Base | Bull |
 |---|---|---|---|
 | Cash flows (45%) | ₩1,131 | ₩4,151 | ₩10,646 |
-| Sold on the market in 2031 (45%) | ₩1,565 | ₩5,557 | ₩15,395 |
-| Company sold (10%) | ₩1,690 | ₩6,150 | ₩12,884 |
-| Price paid in 2031, times sales | 1.8 | 3.5 | 5.4 |
+| Sold on the market in 2031 (45%) | ₩1,508 | ₩5,347 | ₩13,459 |
+| Company sold (10%) | ₩1,674 | ₩6,079 | ₩12,842 |
+| Price paid in 2031, times sales | 1.8x | 3.5x | 4.9x |
 | Long-run operating margin | 12% | 22% | 27% |
 | Sales in 2031 | ₩33.8B | ₩72.1B | ₩139.2B |
 
@@ -164,13 +164,15 @@ Signed orders for 2027 come to about ₩16B to ₩22B, or about a third of base 
 - **Base: one more cycle.** Test gear halves and comes back. Gulf orders of about $6M a year repeat. Sales pass the 2026 level in 2030.
 - **Bull: a second home in the Gulf.** Units sold abroad more than triple, from about 700 in 2026 to 2,330 in 2031. Other weapon makers follow Halcon. The fall in test gear is short.
 
-**The market price in 2031 gives 34% more than the cash flows in the base case.** Listed peers are dear today. For the base and bull I set each multiple halfway between what the later cash flows are worth and what peers cost. The bear gets the lower quarter of peers. The middle of 25 profitable peers is 27 times operating profit, and the lower quarter is 15 times. The base comes out at 15 times. On cash flows alone the weighted value is ₩5,019. On peer prices alone it is ₩6,977.
+**The market price in 2031 gives 29% more than the cash flows in the base case.** The multiple comes from the shared formula. It explains about a third of the spread, so one multiple can be far off. Fourteen peers I had already named sell at 0.85 times what it gives them, so I take 5% off. That evidence is thin. Research put on the balance sheet comes off the margin first, and old write-offs of it go back on. On cash flows alone the weighted value is ₩5,019. With my own peers, at 15 to 27 times operating profit, it is ₩6,691 and the range ends at ₩8,832.
 
-**Past deals.** Buyers paid 0.9 times sales for EMCORE, 1.5 for KVH's sensor unit, 4.4 for Civitanavi, about 4.8 for Inertial Labs and 8.1 for Exail. If a buyer paid the Exail multiple in both the base and the bull, the weighted value would be ₩6,450. A simple sum of the parts gives ₩6,650, or ₩10,624 with the Exail multiple on all navigation sales.
+**What could go wrong with the money.** The chance of losing half your money in five years is about 25%: 38% from my own three cases, 10% from past companies of its kind (earns money). My bear keeps 20% of today's price, and the record's worst quarter of earners kept 64%. I leave it, because test gear halved twice before and the bear loses the home missile part too.
 
-**Odds.** I fixed the rule before counting. The list has 20 US-listed makers of sensors, optics, test gear and defense parts, with sales up 30% or more in a year. After five years, 7 of 28 cases had shrunk by more than 4% a year, and 7 had grown by more than 9% a year, without bought sales. So the odds are 25%, 50% and 25%. The first draft had 28% for the bull. I took out two companies in other businesses, and Rocket Lab. Moving the lines gives the bull 20% to 36%. The weighted value then runs from ₩5,605 to ₩7,077, always too dear. Of 11 cases with an operating margin of 10% or more, 6 shrank and 1 grew fast. I do not use this small group, but it warns against higher odds.
+**Past deals.** Buyers paid 0.9 times sales for EMCORE, 1.5 for KVH's sensor unit, 4.4 for Civitanavi, about 4.8 for Inertial Labs and 8.1 for Exail. If a buyer paid the Exail multiple in both the base and the bull, the weighted value would be ₩6,153. A simple sum of the parts gives ₩6,650, or ₩10,624 with the Exail multiple on all navigation sales.
 
-**Discount rate: 10%.** The two other Korean companies I cover, 475040 and 304360, use 12% because they lose money. Fiberpro earns a steady profit. At 12% the weighted value would be ₩5,066. All values are in won. A dollar 10% stronger lifts the weighted value to ₩7,546, and one 10% weaker cuts it to ₩4,629.
+**Odds.** I fixed the rule before counting. The list has 20 US-listed makers of sensors, optics, test gear and defense parts, with sales up 30% or more in a year. After five years, 7 of 28 cases had shrunk by more than 4% a year, and 7 had grown by more than 9% a year, without bought sales. So the odds are 25%, 50% and 25%. Moving the lines gives the bull 20% to 36%. The weighted value then runs from ₩5,363 to ₩6,715, always too dear. Of 11 cases with an operating margin of 10% or more, 6 shrank and 1 grew fast. I do not use this small group, but it warns against higher odds.
+
+**Discount rate: 10%.** The two other Korean companies I cover, 475040 and 304360, use 12% because they lose money. Fiberpro earns a steady profit. At 12% the weighted value would be ₩4,991. All values are in won. A dollar 10% stronger lifts the weighted value to ₩6,937, and one 10% weaker cuts it to ₩4,671.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png){3.7}
 
@@ -178,37 +180,36 @@ Signed orders for 2027 come to about ₩16B to ₩22B, or about a third of base 
 
 ## What flips the signal
 
-On price alone, the price has to fall to ₩8,184 for Start buying, or to ₩10,229 for Watch. At today's price, these single changes do it:
+On price alone, the price has to fall to ₩7,554 for Start buying, or to ₩9,443 for Watch. At today's price, these single changes do it:
 
 | | In the model | Watch on price | Start buying |
 |---|---|---|---|
-| Bull odds, the rest in proportion | 25% | 39% | 61% |
-| Units sold abroad, every case | 860 in base 2031 | +41% | +104% |
-| Margin for good, every case | 12 / 22 / 27% | +5 points | +13 points |
-| What peers cost | 15 to 27 times | +58% | +147% |
-| Discount rate | 10% | 7.8% | 5.7% |
-| Won per dollar | 1,335 | +9% | +23% |
-| Odds of the big idea | 3% | 10% | 20% |
+| Bull odds, the rest in proportion | 25% | 48% | 73% |
+| Units sold abroad, every case | 860 in base 2031 | +55% | +118% |
+| Margin for good, every case | 12 / 22 / 27% | +11 points | +25 points |
+| Sale multiples in 2031 | 1.8 / 3.5 / 4.9 times sales | +70% | +146% |
+| Won per dollar | 1,335 | +18% | +40% |
+| Odds of the big idea | 3% | 13% | 25% |
+
+No discount rate above 5.5% does it.
 
 | What if | Weighted value | Start buying from |
 |---|---|---|
-| Hanwha makes the part itself in the base too | ₩5,652 | ₩5,752 to ₩7,669 |
-| Test gear never recovers in the base | ₩5,596 | ₩5,707 to ₩7,610 |
-| Base sales grow 5% a year from 2026 | ₩6,558 | ₩6,524 to ₩8,698 |
-| Base keeps the 28% margin of 2026 | ₩6,763 | ₩6,732 to ₩8,976 |
-| Export price 15% lower | ₩4,716 | ₩4,897 to ₩6,529 |
-| Third Gulf order by the end of 2027 (73%) | ₩7,217 | ₩7,137 to ₩9,546 |
-| No third Gulf order (27%) | ₩3,039 | ₩3,374 to ₩4,499 |
-| Good first half of 2027, odds 20/50/30 | ₩6,670 | ₩6,666 to ₩8,888 |
+| Hanwha makes the part itself in the base too | ₩5,356 | ₩5,257 to ₩7,009 |
+| Test gear never recovers in the base | ₩5,285 | ₩5,194 to ₩6,926 |
+| Base sales grow 5% a year from 2026 | ₩6,263 | ₩6,038 to ₩8,050 |
+| Base keeps the 28% margin of 2026 | ₩6,345 | ₩6,110 to ₩8,147 |
+| Export price 15% lower | ₩4,744 | ₩4,752 to ₩6,336 |
+| Third Gulf order by the end of 2027 (73%) | ₩6,867 | ₩6,587 to ₩8,783 |
+| No third Gulf order (27%) | ₩2,960 | ₩3,174 to ₩4,231 |
+| Good first half of 2027, odds 20/50/30 | ₩6,351 | ₩6,137 to ₩8,183 |
 
-**Why the August 2027 report does not make this a Watch.** Two fair methods give different answers, so I say it openly.
+**Why the August 2027 report does not make this a Watch.** I read a good half in two ways, and neither brings the range up to the price.
 
-- **The record.** I took the ten cases in my list with the best second year. Two shrank, six stayed level and two grew fast. That is no better than the whole list. The outside reader counted three fast growers on the uncorrected list. Even that gives a range that ends at ₩8,888.
-- **My first method.** It asks how far a half-year can stray by chance. It gives the bull 54% to 62% after exports of ₩11.6B or more. With the big idea left out, the range then ends between ₩11,394 and ₩12,292, against a price of ₩12,240. It passes only if I assume the lowest noise, by ₩52.
+- **The record.** I took the ten cases in my list with the best second year. Two shrank, six stayed level and two grew fast. That is no better than the whole list. The outside reader counted three fast growers. Even that gives a range that ends at ₩8,183.
+- **How far a half-year can stray by chance.** This gives the bull 54% to 62% after exports of ₩11.6B or more. Without the big idea, the range then ends between ₩10,403 and ₩11,185, against a price of ₩12,240.
 
-I use the record, because it is the plainer method and needs no guess about noise. With the big idea counted in, the first method passes more easily, but one long shot should not decide the word.
-
-**What would make me look again.** The price near ₩10,230, a third Gulf order together with a new foreign buyer, or test gear that holds its 2026 level through 2027. **What would make the case worse.** No new Gulf order by the end of September 2027, or navigation exports under ₩6B in the first half. My base case has ₩8.9B, so it does not fire if things go as I expect.
+**What would make me look again.** The price near ₩9,440, a third Gulf order together with a new foreign buyer, or test gear that holds its 2026 level through 2027. **What would make the case worse.** No new Gulf order by the end of September 2027, or navigation exports under ₩6B in the first half. My base case has ₩8.9B, so it does not fire if things go as I expect.
 
 ## What I am unsure about
 

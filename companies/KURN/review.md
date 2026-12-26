@@ -89,3 +89,45 @@ A second fresh reader, full text in `data/skeptic2_raw.md`. They found the arith
 **Where I differ.** The bull is 33.5 here and 31.4 there. The reviewer lowers sales per hospital in the bull and leaves new hospitals alone. I treat both cases alike. If spine sales per hospital in base kept falling as fast as in the first half of 2026, the value would be 15.99 and the top 17.20: also Watch.
 
 **How firm the word is.** Not very. Of 33 tests that change one thing, 25 say Watch, five Avoid and three Start buying. Without my 10-point shift in the odds, or with a 3% chance for the big idea, it would be Start buying.
+
+## Correction of 26 December 2026: what a buyer pays in 2031
+
+All models now take the year-five sale multiple from one formula, fitted on 1,864 past prices (screen/frontier/multiples.md, section 8), times an industry ratio. My old multiples sat halfway between peers and my own later cash flows, which counted the cash flows twice. Two earlier versions of the rule were tried the same day and replaced. A second reader then valued Kuros again from scratch (end of `data/skeptic2_raw.md`). All inputs were written before the run, in `data/processed/multiple_inputs.json`. None moved after it.
+
+| Swiss francs a share | Before 26 December | Now |
+|---|---|---|
+| Sale multiples 2031, times sales, bear / base / bull | 1.16 / 2.22 / 3.89 | 2.65 / 4.38 / 5.34 |
+| Sale multiples 2036, times sales, bear / base / bull | 1.11 / 2.17 / 3.27 | 2.67 / 4.15 / 4.95 |
+| Shares in 2031 against today, bear / base / bull | 1.10 / 1.10 / 1.08 | 1.20 / 1.20 / 1.20 |
+| Shares issued today, millions | 39.46 | 39.83 |
+| Bear / base / bull value | 3.87 / 14.50 / 33.54 | 6.38 / 21.30 / 39.85 |
+| Weighted value | 17.02 | 22.39 |
+| Start buying | 13.73 to 18.31 | 19.78 to 26.37 |
+| Buy more | 11.75 to 13.73 | 15.30 to 19.78 |
+| Stricter test, start buying | 11.86 to 15.81 (Watch) | 18.14 to 24.19 (Start buying) |
+| Good / weak result in March, start buying | 18.62 to 24.82 / 7.25 to 9.67 | 25.90 to 34.53 / 11.66 to 15.55 |
+| Chance of losing half in five years | 30%, from the bear point | 7%, from the record |
+| Word at CHF 18.77 | Watch | Buy more, by 5% |
+
+**The reader's own value, written before opening the model: CHF 19.1, range 16 to 22.5.** That is 3.3 lower than mine. They used 16 times EBITDA for the base. After reading the rule they would sign Buy more with the ratio in and a small position until 3 March, 55% sure against Start buying.
+
+| # | Point | Verdict | What I did | Effect |
+|---|---|---|---|---|
+| 1 | Industry ratio missing | Right | Twelve bone companies, named before the ratio existed: 0.53, so times 0.81. None added or dropped | About -3.3 on the value |
+| 2 | "36 of 43" and 23% are gone | Right | Buy more holds by 5%. Of 50 tests, 27 say Buy more, 19 Start buying, four Watch. The word turns to Start buying with multiples 8% lower and to Watch at 36% lower | Wording |
+| 3 | March results | Right | Run again: good 29.40, Buy more. Weak 13.10, price 21% above the range, Watch | event.json |
+| 4 | Multiples held fixed in margin tests | Right | Every test now works out the multiple from its own growth and margins. A failed trial is 14.79, a recall 18.12 | Tests only |
+| 5 | Fast peers sell at the formula, so the bull is cut too hard | Fair, not acted on | The rule wants one ratio for all cases. The wider list (31 companies, 0.76) is a test: 24.16 (21.48 to 28.64), Buy more | +1.77 if used |
+| 6 | Bear multiple is kind | Fair, not acted on | The factor 0.8 is the rule. At 1.49 times sales in the bear: 21.79 (19.20 to 25.60) | -0.60 if used |
+| 7 | "The best paid 4.7 times sales" | Right, my error | LifeCell 8.4 (1.7bn less 97.9M of cash and securities on 191.1M), Kyphon 7.3 (4,203M on twice 289M), Wright 5.9 (5.4bn on 910.4M, four quarters to September 2019; the reader had 5.8 on guidance) and Osiris 4.6 added. Middle of ten: 4.3. LifeCell and Osiris mostly sold skin tissue | None |
+| 8 | 39.83M shares, not 39.46M | Right | SIX lists 39,832,170. The 373,383 new ones since June came from options: insiders used 135,520 by SIX notices. Taken off the option count | About 0 |
+| 9 | "Buy more" beside "start small" | Right | First sentence of the memo: a first position until 3 March, then Watch or Buy more | Wording |
+| 10 | Chance of losing half | One figure: 7% | 30% times 23%. Kuros earned an operating profit in 2025 and in the first half of 2026, so the row for earners applies. For a loss-maker 14% | None |
+
+**New shares.** They now sell at the lower of the market path and what the case says a share is worth, so they create no value. Before, they sold at the market path.
+
+**The bear against the record.** Its 2031 price is 0.66 of today's. The row for companies that earn money, at 30% odds, says 0.68.
+
+**Test with my own peers** (1.49, 2.22 and 3.86 times sales): 16.96 (13.65 to 18.20). Watch. The word differs by two steps.
+
+**What I still doubt.** The ratio rests on seven industry groups and adds about 1% of accuracy. In 2031 the base sells at 21.5 times EBITDA before share pay; the middle peer sells at 13.1. A dollar 10% weaker gives 20.37 and Start buying.

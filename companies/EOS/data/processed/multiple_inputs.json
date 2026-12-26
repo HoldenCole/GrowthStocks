@@ -1,0 +1,322 @@
+{
+ "written": "2026-12-26, before any run with the second version of the rule. The industry ratio, and for EOS the development cost, were added later that day, before the run that used them",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales, in every case and for both years. The model now uses sales, not EBITDA",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not the operating margin",
+ "company": "EOS",
+ "full_cost": {
+  "problem": "EOS counts only materials in its cost of sales. Staff, administration and depreciation sit below that line",
+  "share_of_other_costs_that_is_production": 0.56,
+  "how": "In the first half of 2026 the costs other than materials were staff 53.3, administration 25.1 and depreciation and amortization 10.3 (A$M): 60%, 28% and 12%. Hensoldt has 83% of its staff in production, research and service (6,843 of 8,291 without apprentices). 60% x 83% = 50%, plus half of the depreciation, 6%, gives 56%. The same share is taken off in every case and year",
+  "sources": [
+   "EOS half-year report, 25 August 2026: https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129388",
+   "Hensoldt annual report 2025, note 31: https://www.edrmagazine.eu/wp-content/uploads/2026/03/2025-Q4-Hensoldt.pdf (opened 26 December 2026)"
+  ],
+  "checks": "Saab shows both views. In 2025 materials and bought services were 33.1 of 79.1 billion kronor of sales, so 58% was left after them, but its gross margin was 21.7%: 75% of its other costs sit in cost of sales (annual report 2025, income statement and note 5: https://www.saab.com/globalassets/corporate/investor-relations/annual-report/2026/saab-ar25-eng.pdf). At 75% the EOS base margin would be 20% at most and the multiple 2.39. Elbit, Leonardo DRS, Hensoldt and Saab report 22% to 25%. My 27% for the base is a little above them"
+ },
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0138,
+    "growth_next_year": 0.0205,
+    "gross_margin_full_cost": 0.1858,
+    "operating_margin_after_stock_pay": -0.0423,
+    "formula_middle": 1.616,
+    "used_times_sales": 1.293,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0032,
+    "margin_after_materials_as_reported": 0.472,
+    "formula_middle_on_materials_only": 2.43
+   },
+   "y2036": {
+    "growth_this_year": 0.0341,
+    "growth_next_year": 0.0341,
+    "gross_margin_full_cost": 0.209,
+    "operating_margin_after_stock_pay": 0.0041,
+    "formula_middle": 1.714,
+    "used_times_sales": 1.371,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0009,
+    "margin_after_materials_as_reported": 0.4687,
+    "formula_middle_on_materials_only": 2.53,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 0.7,
+   "old_how": "Typed, from Huntington Ingalls 1.1x, IPG Photonics 1.7x and Red Cat 1.6x",
+   "factor": "0.8. EOS loses money today on sales of A$253M in the last twelve months, about US$165M, so it is in the larger group. The bear is a cash squeeze with share sales, not a wind-up. The break-up value keeps its own weight",
+   "own_peer_multiple_for_the_test": 0.7,
+   "own_how": "As before"
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.1219,
+    "growth_next_year": 0.1065,
+    "gross_margin_full_cost": 0.2704,
+    "operating_margin_after_stock_pay": 0.0848,
+    "formula_middle": 2.607,
+    "used_times_sales": 2.607,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0072,
+    "margin_after_materials_as_reported": 0.4974,
+    "formula_middle_on_materials_only": 3.66
+   },
+   "y2036": {
+    "growth_this_year": 0.0584,
+    "growth_next_year": 0.0584,
+    "gross_margin_full_cost": 0.2797,
+    "operating_margin_after_stock_pay": 0.1006,
+    "formula_middle": 2.392,
+    "used_times_sales": 2.392,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0041,
+    "margin_after_materials_as_reported": 0.5025,
+    "formula_middle_on_materials_only": 3.34,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 2.146,
+   "old_how": "14x EBITDA before stock pay, from Lockheed, L3Harris, General Dynamics, Leonardo DRS and Huntington Ingalls",
+   "factor": "1: the middle",
+   "own_peer_multiple_for_the_test": 2.146,
+   "own_how": "As before: it came from named peers"
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1751,
+    "growth_next_year": 0.1387,
+    "gross_margin_full_cost": 0.3062,
+    "operating_margin_after_stock_pay": 0.1226,
+    "formula_middle": 3.228,
+    "used_times_sales": 3.228,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0087,
+    "margin_after_materials_as_reported": 0.5286,
+    "formula_middle_on_materials_only": 4.51
+   },
+   "y2036": {
+    "growth_this_year": 0.0605,
+    "growth_next_year": 0.0605,
+    "gross_margin_full_cost": 0.3085,
+    "operating_margin_after_stock_pay": 0.1282,
+    "formula_middle": 2.634,
+    "used_times_sales": 2.634,
+    "industry_ratio": 0.994,
+    "development_put_on_the_balance_sheet_less_its_write_off_taken_off_the_margin": 0.0044,
+    "margin_after_materials_as_reported": 0.5324,
+    "formula_middle_on_materials_only": 3.69,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple": 3.055,
+   "old_how": "17x, same firms, faster growth",
+   "factor": "1: the middle",
+   "own_peer_multiple_for_the_test": 3.055,
+   "own_how": "As before"
+  }
+ },
+ "industry_ratio": {
+  "value": 0.994,
+  "counts_as": 0.998,
+  "file": "data/processed/industry_peers.csv",
+  "list": "The 17 weapon makers of the exception test. I had seen their ratios before this step. Mercury, Karman, Ondas and Red Cat were also named by the model before 26 December; with them the ratio is the same, 0.99",
+  "footing": "Hensoldt and Saab: capitalized development less its write-off taken off, from their annual reports. The other six on IFRS are not adjusted; at 3% of sales each, more than a net figure should be, the ratio would still be 1.00",
+  "development": "EOS follows Australian standards and puts development on its balance sheet. That amount less the write-off of earlier development (A$5M less 4M, 15M less 9M and 30M less 15M in 2031) comes off the operating margin first. The write-off of the A$25M already on the books in June 2026 is not split out in the model and not added back; it would lift the multiple by about 0.5%"
+ },
+ "exception": {
+  "used": false,
+  "question": "Weapon makers sell to a few governments at capped margins. Does the formula already carry that?",
+  "why": "Yes. I put 17 weapon makers through the formula with their own growth, next growth and margins. The middle of price over formula is 0.99. For the 12 that grow 2% to 22% it is 0.97. They sell for less because they grow slowly and earn thin margins, and the formula sees both. A second cut would count it twice. Decided before the run",
+  "makers": [
+   {
+    "name": "Leonardo",
+    "ev_sales": 1.87,
+    "growth_last_12m": 0.119,
+    "growth_forecast_3y": 0.1149,
+    "gross_margin": 0.3821,
+    "operating_margin": 0.1016,
+    "formula": 2.64,
+    "price_over_formula": 0.71
+   },
+   {
+    "name": "Thales",
+    "ev_sales": 2.57,
+    "growth_last_12m": 0.069,
+    "growth_forecast_3y": 0.08779999999999999,
+    "gross_margin": 0.2686,
+    "operating_margin": 0.10400000000000001,
+    "formula": 2.51,
+    "price_over_formula": 1.03
+   },
+   {
+    "name": "Rheinmetall",
+    "ev_sales": 3.44,
+    "growth_last_12m": 0.633,
+    "growth_forecast_3y": 0.3071,
+    "gross_margin": 0.5197999999999999,
+    "operating_margin": 0.16940000000000002,
+    "formula": 5.94,
+    "price_over_formula": 0.58
+   },
+   {
+    "name": "AeroVironment",
+    "ev_sales": 3.47,
+    "growth_last_12m": 0.518,
+    "growth_forecast_3y": 0.1552,
+    "gross_margin": 0.2771,
+    "operating_margin": 0.0012,
+    "formula": 3.38,
+    "price_over_formula": 1.03
+   },
+   {
+    "name": "Saab",
+    "ev_sales": 4.36,
+    "growth_last_12m": 0.284,
+    "growth_forecast_3y": 0.2167,
+    "gross_margin": 0.2217,
+    "operating_margin": 0.1025,
+    "formula": 3.4,
+    "price_over_formula": 1.28
+   },
+   {
+    "name": "Kongsberg",
+    "ev_sales": 9.03,
+    "growth_last_12m": 0.40990000000000004,
+    "growth_forecast_3y": 0.40990000000000004,
+    "gross_margin": 0.5277000000000001,
+    "operating_margin": 0.16519999999999999,
+    "formula": 5.97,
+    "price_over_formula": 1.51
+   },
+   {
+    "name": "Huntington Ingalls",
+    "ev_sales": 1.13,
+    "growth_last_12m": 0.126,
+    "growth_forecast_3y": 0.07339999999999999,
+    "gross_margin": 0.1272,
+    "operating_margin": 0.0683,
+    "formula": 2.17,
+    "price_over_formula": 0.52
+   },
+   {
+    "name": "QinetiQ",
+    "ev_sales": 1.57,
+    "growth_last_12m": 0.032,
+    "growth_forecast_3y": 0.0263,
+    "gross_margin": 0.17579999999999998,
+    "operating_margin": 0.1255,
+    "formula": 2.07,
+    "price_over_formula": 0.76
+   },
+   {
+    "name": "General Dynamics",
+    "ev_sales": 1.9,
+    "growth_last_12m": 0.097,
+    "growth_forecast_3y": 0.0625,
+    "gross_margin": 0.1542,
+    "operating_margin": 0.1039,
+    "formula": 2.22,
+    "price_over_formula": 0.86
+   },
+   {
+    "name": "Lockheed Martin",
+    "ev_sales": 2.01,
+    "growth_last_12m": 0.079,
+    "growth_forecast_3y": 0.0732,
+    "gross_margin": 0.1173,
+    "operating_margin": 0.10830000000000001,
+    "formula": 2.24,
+    "price_over_formula": 0.9
+   },
+   {
+    "name": "Northrop Grumman",
+    "ev_sales": 2.2,
+    "growth_last_12m": 0.065,
+    "growth_forecast_3y": 0.060700000000000004,
+    "gross_margin": 0.2002,
+    "operating_margin": 0.1328,
+    "formula": 2.27,
+    "price_over_formula": 0.97
+   },
+   {
+    "name": "BAE Systems",
+    "ev_sales": 2.26,
+    "growth_last_12m": 0.072,
+    "growth_forecast_3y": 0.11449999999999999,
+    "gross_margin": 0.1332,
+    "operating_margin": 0.09910000000000001,
+    "formula": 2.35,
+    "price_over_formula": 0.96
+   },
+   {
+    "name": "L3Harris",
+    "ev_sales": 2.53,
+    "growth_last_12m": 0.073,
+    "growth_forecast_3y": 0.0766,
+    "gross_margin": 0.2555,
+    "operating_margin": 0.1325,
+    "formula": 2.55,
+    "price_over_formula": 0.99
+   },
+   {
+    "name": "Leonardo DRS",
+    "ev_sales": 2.59,
+    "growth_last_12m": 0.089,
+    "growth_forecast_3y": 0.0823,
+    "gross_margin": 0.2525,
+    "operating_margin": 0.10859999999999999,
+    "formula": 2.48,
+    "price_over_formula": 1.04
+   },
+   {
+    "name": "Kratos",
+    "ev_sales": 3.14,
+    "growth_last_12m": 0.282,
+    "growth_forecast_3y": 0.2658,
+    "gross_margin": 0.2302,
+    "operating_margin": 0.0079,
+    "formula": 3.15,
+    "price_over_formula": 1.0
+   },
+   {
+    "name": "Elbit",
+    "ev_sales": 4.32,
+    "growth_last_12m": 0.15,
+    "growth_forecast_3y": 0.14550000000000002,
+    "gross_margin": 0.2514,
+    "operating_margin": 0.0974,
+    "formula": 2.83,
+    "price_over_formula": 1.53
+   },
+   {
+    "name": "Hensoldt",
+    "ev_sales": 4.39,
+    "growth_last_12m": 0.16,
+    "growth_forecast_3y": 0.17550000000000002,
+    "gross_margin": 0.2214,
+    "operating_margin": 0.1075,
+    "formula": 2.91,
+    "price_over_formula": 1.51
+   }
+  ],
+  "source": "stockanalysis.com statistics pages, opened 26 December 2026. Leonardo, Rheinmetall and Kongsberg report materials only, so 25% stands for their gross margin"
+ },
+ "shares": {
+  "today_m": 244.99,
+  "before": {
+   "Bear": 1.68,
+   "Base": 1.114,
+   "Bull": 1.097
+  },
+  "rule": "1.3 in the base, 1.2 in the bull, at least 1.2 in the bear",
+  "own_record": "139 million in 2021, 245 million now: 1.76 times",
+  "set_to": {
+   "Base": "318.5M",
+   "Bull": "294.0M"
+  },
+  "how": "A planned sale in 2028 at the case's own price, cash counted",
+  "price_check": "26 December 2026, guide point 6. Bear: sales for a need (57.9M, 249.2M, 1.0M), market path less 9.3%, the discount of May 2026. Base: 20.1M of the 2028 sale is a need, the rest only matches the record. Bull: all of it only matches the record. Pricing them so moves the weighted value by -1.2%, under the 2% line, so nothing was changed. It would turn the strict word from Watch to Avoid"
+ },
+ "bear_check": {
+  "row": "Loss, sales $100M or more: the worst 30% were worth 0.53 of the start after five years on average",
+  "mine_before": 0.11,
+  "split": "The chance of losing half is worked out by shared/scripts/half.py"
+ }
+}

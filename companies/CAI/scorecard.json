@@ -1,5 +1,22 @@
-{"size":"Mid (about $5B fully diluted)","confidence":"Medium (a little above fair value), low (exact value)",
-"ranks":{"business":{"score":4,"why":"Reads whole genes and gene activity for over a million patients and has just turned a profit, but grows more slowly than Tempus, Guardant and Natera and earns almost nothing once older payments and stock pay are removed"},
-"runway":{"score":4,"why":"Only about 35% of patients who could use treatment tests get one; relapse, screening and drug data are large but unproven, and GRAIL won FDA approval first"},
-"balance":{"score":4,"why":"About $769M of cash and securities against a $400M loan due 2031; free cash flow swings, and a Justice Department case has no reserve"},
-"valuation":{"score":2,"why":"The price is about 12% above the top of the start-buying range and 35% above fair value; it needs about 16% growth a year for ten years at a 17% margin"}}}
+{
+ "size": "Mid (about $5B fully diluted)",
+ "confidence": "Low: the word turns on 3 cents and on one unsure input",
+ "ranks": {
+  "business": {
+   "score": 4,
+   "why": "Reads whole genes and gene activity for over a million patients, but grows more slowly than Tempus, Guardant and Natera, earns almost nothing once older payments and stock pay are removed, and its cost per test rose 10% in a year"
+  },
+  "runway": {
+   "score": 4,
+   "why": "Only about 35% of patients who could use treatment tests get one; relapse, screening and drug data are large but unproven, and GRAIL won FDA approval first"
+  },
+  "balance": {
+   "score": 4,
+   "why": "About $769M of cash and securities against a $400M loan due 2031; free cash flow swings, and a Justice Department case has no reserve"
+  },
+  "valuation": {
+   "score": 3,
+   "why": "The price is 3 cents inside the start-buying range and 36% above the weighted value of $12.44; without the prices test makers fetch today it is 7% above the range, and the stricter test puts it 15% above; it needs about 16% growth a year for ten years at a 17% margin"
+  }
+ }
+}

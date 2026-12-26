@@ -35,3 +35,25 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Also changed.** The memo now says plainly that Illumina is a mature company kept as a yardstick, not a frontier idea. The reverse DCF names three growth records instead of two. Only the bull case has management reaching its 2027 aim on time, with 10% growth, and the memo says so.
 
 **Strongest argument against my verdict, which I accept as unresolved:** about 360 machines placed in the last year are still filling up, and the drag from the switch is fading. If use per machine holds at $1.3M in 2027, growth reaches 8% or more and my base is too low for every later year. The reader tested a much kinder set of numbers and still got a value below the price. The size of the gap is less certain than its direction.
+
+## 26 December 2026: sale multiples by one rule
+
+The project now sets every company's sale multiples with one formula, fitted on past prices, times an industry ratio (`shared/MODEL_GUIDE.md`). The inputs were written in `data/processed/multiple_inputs.json` before the run. The tables above keep the older numbers.
+
+| | Before (price $231.91) | After (price $232.75) |
+|---|---|---|
+| Sale in 2031, times sales: bear / base / bull | 2.35 / 5.93 / 7.89 (8.5, 15.5 and 19 times EBITDA) | 4.04 / 7.87 / 8.83 |
+| Value: bear / base / bull | $40 / $152 / $245 | $53 / $176 / $259 |
+| Weighted value | $136.85 | $155.67 |
+| Start buying | $118 to $175 | $133 to $200 |
+| Buy more | $89 to $118 | $100 to $133 |
+| Shares in 2031 against today: bear / base / bull | 0.95 / 0.89 / 0.90 | 0.97 / 0.97 / 0.97 |
+| Word | Avoid | Watch |
+| Stricter test (`strict_test.py`) | not run | $130 to $197, Watch |
+
+- **Industry ratio.** Ten makers of laboratory tools and tests sell at 2.7 times their own formula value. The rule counts no more than 2, to the power one third, so all multiples rise 26%. Without it the top of the range would be $173: Avoid. With the ratio used for Twist (1.70) it would be $194: Watch.
+- **Shares.** The count fell from 156.3M to 151.2M in five years (cover pages). The old model had it fall 11% in the next five. Buybacks are cut to match the record. That takes $0.70 off.
+- **Bear.** Its price in five years is 48% of today's, against 68% for past earners at these odds. Harsher than the record. Bear sales fall 20%, on a stated price war. I leave it.
+- **Test with my own peers' multiples:** weighted $136.54, range $119 to $172. Avoid. So the word depends on the rule.
+
+**Where I think the rule is kind here.** The base margin in 2031 (28.7%) equals the best of the last eight years and counts twice, in profit and in the multiple. If base and bull margins ended 5.5 points lower, the weighted value would be $145 and the top $187, still Watch. The base multiple equals what Danaher, Agilent and Thermo Fisher fetch today. I changed nothing for this.

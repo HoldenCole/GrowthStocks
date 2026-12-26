@@ -1,4 +1,4 @@
-"""One change at a time, on the workbook's own formulas. Each case's share price path is reset to fit its new year-five and year-ten prices, and planned sales are made at the lower of that path less 13% and the case's own worth. Planned sales keep their size in A$. Writes data/processed/whatif.json. Run after a build."""
+"""One change at a time, on the workbook's own formulas. Each case's share price path is reset to fit its new year-five and year-ten prices, and new shares follow point 6 of the guide: sales that fund a need go at that path less 13%, other sales and stock pay at no more than the case's own worth. Planned sales keep their size in A$. Writes data/processed/whatif.json. Run after a build."""
 import json, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'companies/DUG'), str(R/'shared/strict')]
@@ -7,7 +7,7 @@ FX0 = .6519; SALE = [[0, 1], [1, 3, 8], [1, 3]]; ODDS = np.array([.35, .45, .20]
 
 COUNT = 135.505172*135.505172/99.473544   # shares in June 2031 if the last five years repeat, millions
 
-def go(w, ch=None, odds=ODDS, fx=FX0, me=0., rounds=60, own=(0, 1, 2), solve=0, full=False, first=True):
+def go(w, ch=None, odds=ODDS, fx=FX0, me=0., rounds=60, need=((0, 0), (0, 1)), old_rule=False, solve=0, full=False):
     """ch: {key: number, list of three, or function(old value, case number)}"""
     cell = w.m.wb['Inputs']['E15']
     if cell.value != fx: cell.value = fx; w.code = {}
@@ -25,8 +25,14 @@ def go(w, ch=None, odds=ODDS, fx=FX0, me=0., rounds=60, own=(0, 1, 2), solve=0, 
         w.run(sc, sr, 3); worth = np.array(w.value('val'))/w.price; p5, p10 = np.maximum(w.value('p5'), .05)/w.price, np.maximum(w.value('p10'), .05)/w.price; px = np.ones((11, 3))
         for i in range(3):
             a, b = p5[i], p10[i]; v = [a**(j/5) for j in range(1, 6)]+[a*(b/a)**(j/5) for j in range(1, 6)]
-            if i == 0: v[:5] = [.85, .55, min(.55, (.55*a)**.5), a, a]
-            for j in SALE[i]: v[j] = v[j]*.87 if i not in own or (first and (i, j) == (0, 0)) else min(v[j]*.87, worth[i]*(1+sc['wacc'][i])**j)   # own worth, grown to the middle of that year. The next sale, months away, follows the market
+            if i == 0 and old_rule: v[:5] = [.85, .55, min(.55, (.55*a)**.5), a, a]
+            for j in range(10):
+                own = worth[i]*(1+sc['wacc'][i])**j; sale = v[j]*.87; pay = min(v[j], own); S, G = float(w.row('raise_s', j+1)[i]+w.row('raise_x', j+1)[i]), float(w.row('sbc', j+1)[i])   # own worth, grown to the middle of that year
+                if old_rule:
+                    if j in SALE[i]: v[j] = sale if (i, j) == (0, 0) else min(sale, own)
+                    continue
+                if (i, j) not in need: sale = min(sale, own)
+                v[j] = (S+G)/(S/sale+G/pay)     # one price that gives the right number of shares
             px[1:, i] = v
         if on:                                  # the FY30 sale is sized so that base and bull reach the count
             for i in (1, 2): sr['eq_raise'][4, i] = max(0, sr['eq_raise'][4, i]+(solve[i]-w.row('sh', 5)[i])*px[4, i]*w.price)
@@ -44,8 +50,7 @@ M = lambda b, m, u: dict(exit_s5=[b, m, u], sale_x=b)   # year-five multiples, a
 T = [('now', 'Model as it stands', {}, {}), ('idea', 'Big idea counted at 2%', {}, dict(me=.02)),
  ('own', 'Year-five multiples: my own first ones from peers (2.3x and 2.85x, Cegal out)', M(1.72, 2.244, 2.792), {}), ('form', 'Formula without the industry ratio', M(1.92, 3.00, 4.37), {}), ('all13', 'Industry ratio from all 13 names alike (0.74)', M(1.76, 2.72, 3.96), {}), ('gap', 'The whole industry gap lasts (ratio in full, not to the power one third)', M(1.39, 2.09, 3.00), {}),
  ('ebit', 'Base and bull at the peers\' 14.07 times operating profit', dict(exit_s5=[1.72, 1.577, 2.858]), {}), ('peer', 'Middle of the eight oil-service names only (2.14x)', dict(exit_s5=[1.72, 2.135, 2.135]), {}),
- ('r_ratio', 'BACK OUT: the old rule, square root with the oil peers', M(1.92, 2.50, 3.02), {}), ('r_look', 'BACK OUT: the old lookup', M(1.72, 2.53, 3.71), {}), ('r_claim', 'BACK OUT: outside owners as before (US$8.0M in base)', dict(other_claims=[-1/FX0, -5.5/FX0, -9.5/FX0]), {}), ('r_count', 'BACK OUT: FY30 sales as before', dict(eq_raise=lambda v, i: np.r_[v[:4], [v[4], 11.55, 17.3][i], v[5:]]), {}),
- ('r_price', 'BACK OUT: sales at the market path in all cases', {}, dict(own=())), ('r_pbear', 'BACK OUT: sales at the market path in the bear only', {}, dict(own=(1, 2))), ('r_pbase', 'BACK OUT: sales at the market path in base and bull', {}, dict(own=(0,))), ('first', 'The bear\'s first sale at its own worth too', {}, dict(first=False)),
+ ('r_rule', 'BACK OUT: the price of new shares as in the run before', {}, dict(old_rule=True)), ('needs', 'The first sale in base and bull counted as a need too', {}, dict(need=((0, 0), (0, 1), (1, 1), (2, 1)))), ('noneed', 'No sale counted as a need', {}, dict(need=())),
  ('guide', 'Shares grow 1.3 times in base and 1.2 in bull, the guide\'s figures', {}, dict(solve=[0, 1.3*135.505172, 1.2*135.505172])), ('bull12', 'Bull shares grow 1.2 times, base as mine', {}, dict(solve=[0, COUNT, 1.2*135.505172])), ('sale1', 'The first sale is certain, same share count in 2031', dict(eq_raise=only([1, 2], lambda v: np.r_[v[:2], v[2]/.385, v[3:]])), dict(solve=COUNT)),
  ('up0', 'Shared surveys cost nothing up front', dict(mc_up=0.), {}), ('up30', 'Shared surveys: 30% up front', dict(mc_up=.30), {}), ('up50', 'Shared surveys: half of their sales, as at TGS', dict(mc_up=.5), {}),
  ('claim2', 'Claim of the outside owners in Malaysia twice as large', dict(other_claims=[-6.3/FX0, -17.9/FX0, -27.3/FX0]), {}), ('mbear', 'Bear multiple 0.5 times the formula (loss-maker), 1.18x', M(1.18, 2.65, 3.85), {}), ('dcf', 'All weight on cash flows, base and bull', dict(w_dcf=only([1, 2], lambda v: 1.), w_exit=only([1, 2], lambda v: 0.)), {}), ('exit', 'All weight on the 2031 sale price, base and bull', dict(w_dcf=only([1, 2], lambda v: 0.), w_exit=only([1, 2], lambda v: 1.)), {}),

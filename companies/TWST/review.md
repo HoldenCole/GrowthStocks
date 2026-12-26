@@ -28,3 +28,27 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Also added:** the "If the future arrives" section and Frontier tab. If Twist becomes as large as WuXi AppTec was in 2025, the shares would be worth about $626 in 2036, or $230 today. Today's price needs a 42% chance of that. I give it 5%, which lifts weighted value to $56 and the buy price to $42.
 
 **Strongest argument against my verdict, which I accept as unresolved:** management says demand exceeds capacity, the largest accounts have moved to repeat work, and the capacity is funded. If FY31 buyers pay GenScript's present sales multiple in the bull case, the stock returns about 19% a year from here.
+
+## 26 December 2026: sale multiples by one rule
+
+The rule is in `shared/MODEL_GUIDE.md`. The inputs are in `data/processed/multiple_inputs.json`, written before the run. The ExitMultiple tab works them out live.
+
+| EV / sales in FY31 | Bear | Base | Bull |
+|---|---|---|---|
+| Before | 2.0 | 5.31 (25x EBITDA) | 8.45 (30x EBITDA) |
+| Formula alone | 2.23 | 4.18 | 5.86 |
+| With the industry ratio (1.70, so 1.19 times) | 2.66 | 4.99 | 6.99 |
+
+| Per share | Bear | Base | Bull | Weighted | Start buying | Buy more | Word |
+|---|---|---|---|---|---|---|---|
+| Before, at $124.91 | $8.16 | $44.33 | $103.01 | $47.03 | $50.19 to $68.22 | $37.64 to $50.19 | Avoid |
+| Without the industry ratio, at $122.13 | $7.61 | $38.09 | $84.68 | $39.79 | $42.09 to $56.12 | $32.93 to $42.09 | Avoid |
+| Now, at $122.13 | $8.60 | $41.73 | $92.35 | $43.57 | $45.98 to $61.31 | $35.03 to $45.98 | Avoid |
+| Test: my own peer multiples | $7.08 | $43.17 | $102.27 | $45.97 | $48.45 to $64.60 | $36.36 to $48.45 | Avoid |
+
+- **Margins.** Gross margin counts the full cost: labor, depreciation and stock pay. The base operating margin is 6% after stock pay in FY31, against -30% in FY26. It needs selling and overhead to fall from 66% to 42% of sales, stock pay included. Twist has never done that. A kind margin counts twice, in profit and in the multiple. At zero in the formula the base value falls by $2 and the bull by $10.
+- **Peers.** Eight makers of laboratory tools and DNA, all from the Comps tab. Left out: Natera, Guardant Health and Tempus AI, which sell tests to patients. I had seen rough ratios for most of these names before I fixed the list. The middle hangs between two names: without GenScript it is 1.53, not 1.70, and the lift is 15%, not 19%.
+- **Shares.** My base grew the count 1.14 times in five years. Twist's own record is 1.37 times. The base now reaches 1.3 times and the bull 1.2. New shares, stock pay included, go out at no more than the case is worth. That lowers the bear by about $1.10 and the base by about $1.45.
+- **Bear against the record.** The bear is worth about 0.17 of today's price in five years. The worst quarter of past loss-makers this size kept 0.46, and of those above 20 times sales 0.07. Twist starts at 18 times.
+- **Chance of losing half: about 35%.** From `shared/scripts/half.py`: 46% from my three cases, 21% from past companies of this kind. Above 20 times sales the record is 64%, and Twist is at 18.
+- **Price of new shares, checked later the same day.** The guide now lets shares that fund a need sell on the market path. No case here needs money. I added the sales only to match the record of share growth, so they stay at the lower of that path and the case's worth. No change.

@@ -4,7 +4,7 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` sections 
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
-| Any time | Someone bids for the whole company | A price well above $4B plus cash | None. A bid triggers an immediate payment under the tax agreement | `sale_p`, `bu_t`, `tra_p` |
+| Any time | Someone bids for the whole company | A price well above $2.1B plus cash | None. A bid triggers an immediate payment under the tax agreement | `sale_p`, `bu_t`, `tra_p` |
 | 31 Dec 2026 | About 600,000 staff shares vest | Small sales | None of note | `buyback` (cash tax on the vest) |
 | Early 2027 | Honeywell sets out its plan for 124.6M shares | One block sale to long-term holders, or a spin-off | Repeated large sales, or Cambridge Quantum (82.9M shares at the listing) sells too | Nothing in value. It could bring the price down |
 | No date | US defence programme (DARPA) decides on its last stage, worth up to $300M | Admitted | Left in Stage B while more rivals move up | `cl_r`; odds of the bull case |

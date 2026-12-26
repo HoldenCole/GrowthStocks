@@ -11,11 +11,11 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is ¥350 to ¥1,000. The return on the weighted price above is {{V('irr5','W'):p}} a year. The plain average of the three cases' returns is worse, at {{V('irr5avg','W'):p}}.
+**How exact is this?** Not very. A reasonable range for the weighted value is ¥350 to ¥1,000. The return on the weighted price above is {{V('irr5','W'):p}} a year. The plain average of the three cases' returns is worse, at {{V('irr5avg','W'):p}}. {{HALF}}
 
-**This is a second version.** A skeptic attacked the first on 25 December, and I corrected it. My very first draft gave a Watch, the published version an Avoid. The valuation section says what changed, and the review file has the full list.
+**What changed on 26 December 2026.** My 2032 sale price came from the model's own later cash flows, so it counted them twice. It now uses what past companies with the same growth and margins sold for. That takes base from 2.1 to 2.0 times sales and bull from 5.0 to 4.2. I also let the share count grow as it does at most companies. The weighted value went from ¥646 to {{V('val','W'):px}}, and the top of my start range from ¥894 to {{ZV('start',2):px}}. It stays an Avoid. With prices of named satellite firms instead (4.0 and 6.4 times), the top is ¥1,033. That is also an Avoid, but only just.
 
-The market pays {{mktcap:m}} for all shares. Take off net cash and the business costs {{ev:m}}. That is {{ev/ttm:x}} the last twelve months of sales, and 5.2 times my sales for calendar 2027.
+The market pays {{mktcap:m}} for all shares. Take off net cash and the business costs {{ev:m}}. That is {{ev/ttm:x}} the last twelve months of sales, and 5.1 times my sales for calendar 2027.
 
 {{BUYZONE}}
 
@@ -42,7 +42,7 @@ The market pays {{mktcap:m}} for all shares. Take off net cash and the business 
 **Why the market may be right.**
 
 - Japan is rearming, and the new plan runs to March 2032. A certain renewal half again as large would put today's price inside my start range.
-- **Peers say it is cheap.** On calendar 2027 sales, Synspective sells for 8.4 times, Planet 7.6, Satellogic 5.8, BlackSky 3.8 and Spire 2.5. QPS sells for 5.2 on my sales and 4.6 on the analysts'. The middle peer would put QPS at about ¥1,470 to ¥1,650. My first version wrongly compared different years.
+- **Peers say it is cheap.** On calendar 2027 sales, Synspective sells for 8.4 times, Planet 7.6, Satellogic 5.8, BlackSky 3.8 and Spire 2.5. QPS sells for 5.1 on my sales and 4.5 on the analysts'. The middle peer would put QPS at about ¥1,480 to ¥1,650.
 - All 15 satellites that reached orbit since 2021 have sent images. The last 12 still run.
 - The fleet is mostly idle. I estimate that QPS sold about 5% of the images it could take last year. One large foreign order would be almost all profit.
 - JSAT and a large insurer paid ¥2,088 a share in March.
@@ -98,11 +98,11 @@ The split is my estimate, because the company gives it only in some quarters.
 
 | Value per share | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| Renewed, for certain (odds 71 / 29) | | ¥520 | ¥1,562 | ¥818 |
+| Renewed, for certain (odds 71 / 29) | | ¥495 | ¥1,400 | ¥754 |
 | As modelled | {{V('val','Bear'):px}} (lost) | {{V('val','Base'):px}} (renewed) | {{V('val','Bull'):px}} (renewed) | {{V('val','W'):px}} |
-| Lost in every case | ¥246 | ¥328 | ¥254 | ¥288 |
+| Lost in every case | ¥246 | ¥327 | ¥254 | ¥288 |
 
-The lines tie: 70% x ¥818 plus 30% x ¥246 is ¥646. The bull is worth less than the base after a loss, because it has built more satellites for a contract that goes away.
+The lines tie: 70% x ¥754 plus 30% x ¥246 is ¥601. The bull is worth less than the base after a loss, because it has built more satellites for a contract that goes away.
 
 **My odds: 70% renewed, 30% lost or shrunk to little.** The US record holds five decisions on an image supplier already in place. In 2010 both kept their contracts, for ten years. In 2012 one of the two was cut. In 2022 Maxar stayed, though the work was split among three. That is one loss in five. I add ten points, because QPS has the least sharp images of its rivals and the new plan asks for a constellation "more capable than the present one".
 
@@ -110,7 +110,7 @@ The lines tie: 70% x ¥818 plus 30% x ¥246 is ¥646. The bull is worth less tha
 
 **My terms.** Base: the last yearly rate of {{K('rn_run'):m}}, then up 1.5% a year. QPS gets none of the new plan's growth. Bull: half as much again, then up 4% a year. If the contract is lost, the board stops launching and lets the fleet run off.
 
-**The fee needs a fleet.** The company plans 24 satellites when full service starts. The ministry's papers allow no fewer than 80% of the number needed, so I take 19.2. Below that the fee falls in step. The base holds 20 to 23. The bear holds 16 and loses a sixth of the fee. The true number is secret. If all 24 are needed, my weighted value is ¥450.
+**The fee needs a fleet.** The company plans 24 satellites when full service starts. The ministry's papers allow no fewer than 80% of the number needed, so I take 19.2. Below that the fee falls in step. The base holds 20 to 23. The bear holds 16 and loses a sixth of the fee. The true number is secret. If all 24 are needed, my weighted value is ¥457.
 
 ## Growth, margins and cash
 
@@ -132,11 +132,11 @@ The lines tie: 70% x ¥818 plus 30% x ¥246 is ¥646. The bull is worth less tha
 - **Wear.** A satellite works 4.5 years at most in my base, and 7% a year fail before that. QPS lost two in 16.5 satellite-years. Synspective lost none in 11, but will retire two of ten early. Later QPS satellites look better, but 14 clean satellite-years cannot prove it. In FY32 that is {{R('dep_sat','Base','FY32'):m}} against {{R('ebitda_adj','Base','FY32'):m}} of EBITDA.
 - **The growth test for this list: passed.** The bull case grows {{(R('rev','Bull','FY32')/R('rev','Bull','FY27'))**0.2-1:p}} a year from FY27 to FY32. The bar is 15%. The base case grows {{(R('rev','Base','FY32')/R('rev','Base','FY27'))**0.2-1:p}}.
 
-**Cash.** The reported free cash flow of -¥20.0B for FY26 includes ¥13.0B moved into deposits. The true figure was about -¥7.0B. QPS has ¥19.0B of cash and deposits and ¥6.3B of loans, at about 6%. The SMBC loan falls due by October 2028 and the Mizuho one in March 2031. In the base case cash falls to {{R('cash','Base','FY31'):m}} in FY31 without a share sale. That works only if about ¥16B of new grant money arrives. In the bull case a larger fleet needs about ¥7.4B of new shares in FY30 and FY31. Past sales were costly: moving-price warrants in 2025 went at an average ¥865. No warrants or convertibles are left. Foreign holders must stay under a third of the votes, so buyers of new shares must be mostly Japanese.
+**Cash.** The reported free cash flow of -¥20.0B for FY26 includes ¥13.0B moved into deposits. The true figure was about -¥7.0B. QPS has ¥19.0B of cash and deposits and ¥6.3B of loans, at about 6%. The SMBC loan falls due by October 2028 and the Mizuho one in March 2031. The share count grew 1.54 times in under three years. In the base case I let it reach 1.3 times today's by FY32, the usual figure for past companies, and in the bull case 1.2 times. That is about ¥11B of new shares in base, from FY29 to FY31, sold for no more than this case is worth, and the cash stays in the company. Without it base cash would fall to ¥5.3B in FY31, and even that needs about ¥16B of new grants. Past sales were costly: moving-price warrants in 2025 went at an average ¥865. No warrants or convertibles are left. Foreign holders must stay under a third of the votes, so buyers of new shares must be mostly Japanese.
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model equally with a sale of the business in 2032. Both use the same cash flows, after satellites are replaced. I ask {{K('wacc'):p}} a year. The buyer in 2032 or 2037 accepts 8%. JSAT, the profitable Japanese satellite owner, sells for 14.0 times operating profit, which implies about 6%. FY32 is a trough, because grants have ended and the first big batches wear out. So the 2032 price rests on the settled years after it, brought back.
+I weight a ten-year cash flow model equally with a sale of the business in 2032. I ask {{K('wacc'):p}} a year. The 2032 price is sales times a multiple. The multiple is the middle of what past companies sold for with this case's growth, gross margin and operating margin (PastPrices tab). Seven satellite firms sell at a middle of 0.95 of that formula today, which takes 2% off. That evidence is thin. Both margins are after satellites are written off. FY32 is a trough: grants have ended and the first big batches wear out. So the base margin is {{R('ebit','Base','FY32')/R('rev','Base','FY32'):p}} that year, against {{R('ebit','Base','FY37')/R('rev','Base','FY37'):p}} in FY37.
 
 | | What happens | Sales FY32 | Operating profit FY32 / FY37 | Satellites FY32 |
 |---|---|---|---|---|
@@ -144,43 +144,42 @@ I weight a ten-year cash flow model equally with a sale of the business in 2032.
 | Base ({{V('prob','Base'):p}}) | Two thirds of the launch plan. Renewed at the same fee. Foreign sales start in FY28 and grow slowly | {{R('rev','Base','FY32'):m}} | {{R('ebit','Base','FY32'):m}} / {{R('ebit','Base','FY37'):m}} | {{R('sats','Base','FY32'):n}} |
 | Bull ({{V('prob','Bull'):p}}) | Launches a year late. Renewed for half as much again. Image sales reach Capella's pace in five years. Satellites get cheaper | {{R('rev','Bull','FY32'):m}} | {{R('ebit','Bull','FY32'):m}} / {{R('ebit','Bull','FY37'):m}} | {{R('sats','Bull','FY32'):n}} |
 
-**The two methods.** Base: {{V('dcf','Base'):px}} by cash flow and {{V('pvexit','Base'):px}} by the 2032 sale. Bull: {{V('dcf','Bull'):px}} and {{V('pvexit','Bull'):px}}. The whole gap is the buyer's 8% against my 10%. If the buyer also wants 10%, the weighted value is ¥572. If he accepts 6%, it is ¥804.
+**The two methods.** Base: {{V('dcf','Base'):px}} by cash flow and {{V('pvexit','Base'):px}} by the 2032 sale. Bull: {{V('dcf','Bull'):px}} and {{V('pvexit','Bull'):px}}.
 
-**Is the 2032 price fair?** It is 2.1 times sales in base and 5.0 in bull, or 11 and 13 times a normal year's operating profit. I found eleven prices for such businesses. Winners: ICEYE's private round at about 40 times sales, Capella at 9.4 (7.1 when announced), Spire's shipping data 5.8, Maxar 4.0 and CLS 4.0. Losers: Terran Orbital 3.4, BlackSky and Spire at the end of 2023 2.6, GeoEye 2.1 after it lost its contract, and Planet 1.0 at its low. The middle is 4.0.
+**Is the 2032 price fair?** It is {{K('exit_s5'):n1}} times sales in base and {{K('exit_s5','Bull'):n1}} in bull, or between 10 and 11 times a normal year's operating profit. The bear keeps 0.5 times, because its fleet runs off. My own later cash flows, at a buyer's 8%, would give 2.1 and 5.0. I found eleven prices for such businesses, and use them only as a test. Winners: ICEYE's private round at about 40 times sales, Capella at 9.4 (7.1 when announced), Spire's shipping data 5.8, Maxar 4.0 and CLS 4.0. Losers: Terran Orbital 3.4, BlackSky and Spire at the end of 2023 2.6, GeoEye 2.1 after it lost its contract, and Planet 1.0 at its low. The middle is 4.0.
 
-**What moves the signal.** Each line is a full rerun on 25 December. "Weighted" includes the big idea. The price is ¥1,350, and a Watch needs a top of about ¥1,080. The rows carry their costs. "Contract renewed" is certain success. A larger renewal needs more satellites and overhead. ¥3B of foreign sales needs one more satellite a year and ¥0.3B of sales staff. A shorter life means buying more.
+**What moves the signal.** Each line is a full rerun on 26 December. "Weighted" includes the big idea. The price is ¥1,328, and a Watch needs a top of about ¥1,062. A larger renewal needs more satellites and overhead. ¥3B of foreign sales needs one more satellite a year and ¥0.3B of sales staff. A shorter life means buying more.
 
 | One change | Bear | Base | Bull | Weighted | Top of start range | Signal |
 |---|---|---|---|---|---|---|
-| As it stands | ¥246 | ¥520 | ¥1,562 | ¥757 | ¥894 | Avoid |
-| Contract lost, for certain | ¥246 | ¥328 | ¥254 | ¥413 | ¥407 | Avoid |
-| **Contract renewed** | ¥246 | ¥520 | ¥1,562 | ¥921 | ¥1,117 | Watch |
-| Renewed, base half larger | ¥246 | ¥788 | ¥1,562 | ¥1,105 | ¥1,359 | Start buying |
-| Base renewed 10% lower | ¥246 | ¥353 | ¥1,562 | ¥676 | ¥793 | Avoid |
-| Full fee needs all 24 | ¥150 | ¥290 | ¥1,301 | ¥568 | ¥667 | Avoid |
-| Full fee needs only 15 | ¥327 | ¥742 | ¥1,640 | ¥901 | ¥1,059 | Avoid |
-| Satellites last 3.5 years | ¥214 | ¥180 | ¥863 | ¥450 | ¥522 | Avoid |
-| Satellites last 6 years | ¥313 | ¥848 | ¥1,736 | ¥966 | ¥1,141 | Watch |
-| Satellites cost 20% less | ¥323 | ¥837 | ¥1,840 | ¥984 | ¥1,154 | Watch |
-| Satellites cost 15% more | ¥188 | ¥295 | ¥1,244 | ¥571 | ¥673 | Avoid |
-| Image price holds in base | ¥246 | ¥607 | ¥1,562 | ¥798 | ¥947 | Avoid |
-| All buyers pay US$950 | ¥233 | ¥295 | ¥792 | ¥497 | ¥569 | Avoid |
-| No other images sold | ¥214 | ¥163 | ¥290 | ¥331 | ¥371 | Avoid |
-| Half the images | ¥246 | ¥296 | ¥896 | ¥521 | ¥598 | Avoid |
-| Twice the images | ¥277 | ¥979 | ¥2,516 | ¥1,169 | ¥1,411 | Start buying |
-| ¥3B more foreign sales | ¥246 | ¥624 | ¥1,763 | ¥845 | ¥1,009 | Avoid |
-| No grants after FY27 | ¥136 | ¥386 | ¥1,349 | ¥619 | ¥740 | Avoid |
-| Discount rate 9% | ¥255 | ¥569 | ¥1,751 | ¥832 | ¥958 | Avoid |
-| Discount rate 12% | ¥230 | ¥447 | ¥1,289 | ¥642 | ¥767 | Avoid |
-| Odds 40 / 45 / 15 | ¥246 | ¥520 | ¥1,562 | ¥680 | ¥792 | Avoid |
-| Odds 25 / 45 / 30 | ¥246 | ¥520 | ¥1,562 | ¥870 | ¥1,043 | Avoid |
-| Big idea at 10%, not 4% | ¥246 | ¥520 | ¥1,562 | ¥922 | ¥1,051 | Avoid |
+| As it stands | ¥246 | ¥495 | ¥1,400 | ¥713 | ¥815 | Avoid |
+| Contract lost, for certain | ¥246 | ¥327 | ¥254 | ¥413 | ¥406 | Avoid |
+| **Contract renewed** | ¥246 | ¥495 | ¥1,400 | ¥860 | ¥1,004 | Avoid |
+| Renewed, base half larger | ¥246 | ¥914 | ¥1,400 | ¥1,147 | ¥1,415 | Start buying |
+| Base renewed 10% lower | ¥246 | ¥374 | ¥1,400 | ¥655 | ¥747 | Avoid |
+| Full fee needs all 24 | ¥150 | ¥346 | ¥1,194 | ¥575 | ¥663 | Avoid |
+| Full fee needs only 15 | ¥327 | ¥658 | ¥1,533 | ¥841 | ¥953 | Avoid |
+| Satellites last 3.5 years | ¥214 | ¥242 | ¥787 | ¥465 | ¥542 | Avoid |
+| Satellites last 6 years | ¥313 | ¥729 | ¥1,604 | ¥884 | ¥1,004 | Avoid |
+| Satellites cost 20% less | ¥323 | ¥769 | ¥1,789 | ¥942 | ¥1,077 | Watch |
+| Satellites cost 15% more | ¥188 | ¥312 | ¥1,085 | ¥548 | ¥634 | Avoid |
+| Image price holds in base | ¥246 | ¥558 | ¥1,400 | ¥743 | ¥850 | Avoid |
+| All buyers pay US$950 | ¥233 | ¥343 | ¥784 | ¥518 | ¥588 | Avoid |
+| No other images sold | ¥214 | ¥221 | ¥392 | ¥379 | ¥433 | Avoid |
+| Half the images | ¥246 | ¥343 | ¥867 | ¥538 | ¥611 | Avoid |
+| Twice the images | ¥277 | ¥836 | ¥2,374 | ¥1,073 | ¥1,251 | Watch |
+| ¥3B more foreign sales | ¥246 | ¥594 | ¥1,586 | ¥796 | ¥922 | Avoid |
+| No grants after FY27 | ¥136 | ¥356 | ¥1,214 | ¥579 | ¥677 | Avoid |
+| Prices of named satellite firms | ¥246 | ¥664 | ¥1,734 | ¥858 | ¥1,033 | Avoid |
+| Discount rate 9% | ¥255 | ¥542 | ¥1,581 | ¥786 | ¥849 | Avoid |
+| Discount rate 12% | ¥230 | ¥424 | ¥1,142 | ¥603 | ¥695 | Avoid |
+| Odds 40 / 45 / 15 | ¥246 | ¥495 | ¥1,400 | ¥646 | ¥729 | Avoid |
+| Odds 25 / 45 / 30 | ¥246 | ¥495 | ¥1,400 | ¥812 | ¥940 | Avoid |
+| Big idea at 10%, not 4% | ¥246 | ¥495 | ¥1,400 | ¥881 | ¥977 | Avoid |
 
-**Three things matter most:** images sold outside defence, what a satellite costs and how long it lasts, and the size of the renewal.
+**Earlier versions.** The first full run gave ¥938 with the big idea and a **Watch**. After a skeptic's attack I cut image volumes, tied overhead to sales and shortened satellite life. The bull's FY37 margin is {{R('ebit','Bull','FY37')/R('rev','Bull','FY37'):p}}, but only {{K('tm','Bull'):p}} is assumed after that. If you believe in my first, larger image sales, this is a Watch.
 
-**What changed since my first draft.** The first full run gave ¥938 with the big idea and a **Watch**. Its bull earned a 47% margin and sold at 8 times sales. I raised the bull's overhead, cut its prices, volumes and exit multiple, and published ¥816 and an Avoid. The skeptic found the overhead fitted to a margin and the deal list short of the radar deals. Both were fair. Overhead now grows with sales, and the exit follows the cash flows. The bull's FY37 margin is {{R('ebit','Bull','FY37')/R('rev','Bull','FY37'):p}}, but only {{K('tm','Bull'):p}} is assumed after that. I wrote every new input down with its reason before the run. **One changed after I saw the result.** The chance of an early stop had cut the fee for good while every satellite was still bought. It is now a small chance of selling the fleet. That raised the value from ¥692 to {{FR('vme'):px}}, an Avoid both ways. If you believe in my first, larger image sales, this is a Watch.
-
-**Adding up the parts (weighted, per share).** Net cash ¥225. The chance of a renewal ¥358. Images outside defence ¥443. Development work ¥32. Grants after this year ¥143. The signed contract, less all satellites and overhead, takes away ¥555. The total is ¥646. The price rests on what is not signed.
+**Adding up the parts (weighted, per share).** Net cash ¥225. The chance of a renewal ¥313. Images outside defence ¥348. Development work ¥28. Grants after this year ¥140. The signed contract, less all satellites and overhead, takes away ¥454. The total, before rounding, is ¥601. The price rests on what is not signed.
 
 ## Catalysts and entry
 
@@ -190,9 +189,9 @@ I weight a ten-year cash flow model equally with a sale of the business in 2032.
 - **August 2027:** the next budget request, the first to show how the ¥0.9 trillion is spent.
 - **31 March 2028:** full defence service starts.
 
-**Why no dated event makes this a Watch.** A Watch may rest on a dated event that could move my range up to the price. There is none. The five-year plan is already out, and the shares rose from ¥1,112 to ¥1,333 in the two trading days after it. It names no supplier. No tender for service after March 2031 has a date. The last one ran from a tender in July 2025 to a contract in February 2026, for service from April 2026. On that pattern the next would come in 2030, or earlier if the ministry adds a second constellation. A certain renewal at my terms lifts my range only to ¥1,117.
+**Why no dated event makes this a Watch.** A Watch may rest on a dated event that could move my range up to the price. There is none. The five-year plan is already out, and the shares rose from ¥1,112 to ¥1,333 in the two trading days after it. It names no supplier. No tender for service after March 2031 has a date. The last one ran from a tender in July 2025 to a contract in February 2026, for service from April 2026. On that pattern the next would come in 2030, or earlier if the ministry adds a second constellation. A certain renewal at my terms lifts my range only to ¥1,004.
 
-**Chart.** The shares are {{abs(T['price']/T['hi52']-1):p}} below their May high and {{T['price']/T['lo52']-1:p}} above their November low of {{T['lo52']:px}}. My start range ends just below that low. One lot costs about ¥135,000.
+**Chart.** The shares are {{abs(T['price']/T['hi52']-1):p}} below their May high and {{T['price']/T['lo52']-1:p}} above their November low of {{T['lo52']:px}}. My start range ends about 13% below that low. One lot costs about ¥133,000.
 
 ## Main risks to owning it
 
@@ -203,7 +202,7 @@ I weight a ten-year cash flow model equally with a sale of the business in 2032.
 
 **It is three years on and the stock is down two thirds. What happened?** Two satellites failed in 2028 and three launches slipped. The ministry cut the service fee. The Italian reseller sold a few hundred images. Grants ended in 2029 and operating profit turned negative. In 2030 the ministry invited new bids, and ICEYE's Japanese venture offered sharper images for less. QPS had cash, but nothing to fill its fleet.
 
-**What would change my mind (up).** A foreign government signs for ¥3B a year or more. The ministry signs an early extension at a higher fee. Nos. 7 and 8 pass four years in 2028 with full images, and the next ones follow. The cost of a satellite falls below ¥1.7B. On my numbers a certain renewal, six years of life or the lower cost would each make this a Watch. The ¥3B alone would not quite do it.
+**What would change my mind (up).** A foreign government signs for ¥3B a year or more. The ministry signs an early extension at a higher fee. Nos. 7 and 8 pass four years in 2028 with full images, and the next ones follow. The cost of a satellite falls below ¥1.7B. On my numbers only the lower cost would do it alone and make this a Watch. A certain renewal or six years of life would come close.
 
 **What I would sell on, if I owned it.** Defence sales below ¥3.0B in any half of FY27. Fewer than four launches in FY28. Two satellites lost in orbit in one year. FY28 sales guidance below ¥12B.
 

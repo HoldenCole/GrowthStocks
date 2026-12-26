@@ -44,3 +44,26 @@ Sizes below are changes in the weighted value, one at a time. They do not add up
 **Still open.** Radiant's tonnes, option price and end date are my guesses, and they supply most of the options used. So are the cost of a plant and the uranium per core. I found no source that explains the 2028 consensus. Mark-1's fuel supplier rests on one secondary source that quotes Antares' chief executive.
 
 **Strongest argument against my verdict, which I accept as unresolved.** Most of my fair value comes from the bull and Frontier cases, and their odds are judgment. The product runs in a reactor, cash is $223M, and firm orders rose 15 times in six months. A third firm customer above $40M a tonne would show that both price and volume here are too low. If the price never fell and a third more reactors were built, the weighted value would be $6.70. That is still below $7.81.
+
+## 26 December 2026: year-five sale prices from outside evidence
+
+The project changed one rule for every company. Year-five prices now come from a formula fitted on 1,864 past prices, moved by a third of the gap at which the industry sells today.
+
+| | Before | After |
+|---|---|---|
+| Year-five multiple of sales, bear / base / bull | 0.7 / 5 / 8 | 0.90 / 3.35 / 8.54 |
+| Bear / base / bull value | $0.29 / $1.39 / $8.43 | $0.29 / $1.15 / $8.66 |
+| Weighted value | $2.41 | $2.35 |
+| With my 5% odds of the frontier idea | $3.17 | $3.11 |
+| Start buying | $2.74 to $3.66 | $2.67 to $3.57 |
+| Buy more | $2.20 to $2.74 | $2.17 to $2.67 |
+| Shares in 2031 against today, bear / base / bull | 1.21 / 1.23 / 1.18 | 1.50 / 1.30 / 1.20 |
+| Verdict | Avoid | Avoid |
+
+- **Industry step.** Without it the multiples are 0.77, 2.87 and 7.31, the weighted value $2.22 and the start range $2.53 to $3.38. The verdict is the same before and after this step. The six companies are BWXT, Curtiss-Wright, GE Vernova, Cameco, Centrus and X-energy, all named in this model before today. Curtiss-Wright and GE Vernova do much besides nuclear.
+- **Year-ten multiples** follow the same formula: 1.03, 4.62 and 7.96, from 0.5, 3 and 4.5. They move only the ten-year return.
+- **Old reasoning dropped.** The old 5 and 8 were partly checked against my own later cash flows. That is no longer allowed.
+- **New shares:** small planned sales bring the counts to what past companies show. In a sale year the price is never above the case's own worth per share.
+- **Test with my own peer multiples of 5 and 8:** weighted value $2.40, same verdict.
+- **Chance of losing half.** The stock sells above 20 times sales. In the worst third of past cases like that, all lost half. So the record gives 35%, all of my bear odds. In my own cases the base also ends below half of today's price, which makes it 80%.
+- **Bear check:** the bear's price in five years is 0.05 of today's, against 0.08 in the record. I left it: half of the bear is a wind-up that pays out its cash.

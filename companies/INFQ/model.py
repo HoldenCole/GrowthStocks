@@ -1,11 +1,13 @@
 """Infleqtion (INFQ) model configuration. All money in US$ millions. Sources: data/research.md, data/processed/facts.csv.
 History is built by hand: the XBRL file mixes the shell company (Churchill Capital Corp X) with the operating company, so standard() cannot be used."""
-import csv, sys
+import csv, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]/'shared/scripts'))
 from modelkit import Row, CASES, L, F
 import market
-P = Path(__file__).parent/'data/processed'
+P = Path(__file__).parent/'data/processed'; BLUE = '0000FF'
+EX = json.loads((P/'exit.json').read_text())      # sales multiples by the formula, share price path and the bear's share sale in 2031, all set by path.py
+PX0 = dict(zip(('Bear', 'Base', 'Bull'), ([1, .6, .35, .22, .15, .10, .08, .07, .06, .05, .04], [1, .85, .60, .42, .32, .265, .28, .295, .31, .33, .345], [1, .85, .85, .90, .97, 1.03, 1.17, 1.33, 1.52, 1.72, 1.95])))      # price path typed before 26 December 2026. path.py bends it to the new 2031 price
 FACT = {r['id']: r for r in csv.DictReader(open(P/'facts.csv'))}
 fv = lambda k: float(FACT[k]['value'])
 Q10 = 'https://www.sec.gov/Archives/edgar/data/2007825/000162828026074188/'
@@ -144,8 +146,32 @@ def two(m, ws):
     ws.column_dimensions['A'].width = 66
     for j in range(2, 13): ws.column_dimensions[L(j)].width = 11
 
+def rule_x(m, n, y, fac=1, ind='1'):
+    """The project's formula (shared/scripts/fair_multiple.py) as a live cell: what past companies with this growth and these margins sold for, over sales. ind = cell with the industry factor"""
+    x = lambda k, i: m.ref(n, k, 'fy', i); g = lambda i: f"MIN(0.6,MAX(-0.2,{x('rev',i)}/{x('rev',i-1)}-1))"; y2 = min(y+1, m.Y-1)
+    return f"={fac}*MIN(12,{ind}*MIN(12,1.55*EXP(2.4*({g(y)}+2*{g(y2)})/3+1.5*(MIN(0.7,MAX(0.2,{x('gp',y)}/{x('rev',y)}))-0.2)+1.75*MIN(0.3,MAX(0,{x('ebit',y)}/{x('rev',y)})))))"
+def industry(m, ws, r):
+    """The industry ratio: every company of the same business that this model named before 26 December 2026, none left out. Returns the cell with the factor"""
+    X = list(csv.reader((P/'industry_peers.csv').open()))[1:]; a, b = r+1, r+len(X); c = lambda v, lo, hi: f'MIN({hi},MAX({lo},{v}))'
+    m.head(ws, r, ['Industry ratio: all companies of the same business that I had named before', 'EV / sales', 'Growth, last 12 months', 'Growth, forecast', 'Gross margin', 'Operating margin', 'Formula', 'Price over formula'])
+    for q, x in enumerate(X, a):
+        m.put(ws, q, 1, x[0]); [m.put(ws, q, 2+i, float(v), 'n2' if i == 0 else 'p', BLUE) for i, v in enumerate(x[1:6])]
+        m.put(ws, q, 7, f"=MIN(12,1.55*EXP(2.4*({c(f'C{q}',-.2,.6)}+2*{c(f'D{q}',-.2,.6)})/3+1.5*({c(f'E{q}',.2,.7)}-0.2)+1.75*{c(f'F{q}',0,.3)}))", 'n2'); m.put(ws, q, 8, f'={c(f"B{q}",.2,40)}/G{q}', 'n2')
+    m.put(ws, b+1, 1, 'Middle ratio'); m.put(ws, b+1, 8, f'=MEDIAN(H{a}:H{b})', 'n2', bold=True); m.put(ws, b+2, 1, 'Factor: the ratio, held to 0.5 to 2, to the power one third'); m.put(ws, b+2, 8, f'={c(f"H{b+1}",.5,2)}^(1/3)', 'n2', bold=True)
+    m.put(ws, b+3, 1, 'StockAnalysis, 24 to 26 December 2026, links and dates in data/processed/industry_peers.csv. On the past record a third of such a gap lasted five years. The evidence is thin: seven industry groups, and a gain in accuracy of about 1%.'); return f'$H${b+2}'
+def multiples(m, ws):
+    m.title('Multiples', 'What a buyer pays in 2031 and 2036', 'Enterprise value / sales by the project formula: what past US companies with the same growth and margins sold for. path.py sets the numbers on Inputs.')
+    ind = industry(m, ws, 11); m.head(ws, 4, ['Growth, gross margin, operating margin after stock pay, and the industry ratio below', '2031, formula', '2031, used', '2036, formula', '2036, used', 'My own peers, 2031 (test only)'])
+    for i, (n, fac) in enumerate((('Bear', .5), ('Base', 1), ('Bull', 1))):
+        q = 5+i; m.put(ws, q, 1, n+(': half of the middle, because it loses money today on sales under $100M' if i == 0 else ': the middle')); [m.put(ws, q, c, rule_x(m, n, y, fac, ind), 'n2') for c, y in ((2, 5), (4, 10))]
+        [m.put(ws, q, c, f"={n}!$D${m.sr[k]}", 'n2', bold=True) for c, k in ((3, 'exit_s5'), (5, 'exit_s10'))]; m.put(ws, q, 6, f'=SumOfParts!{L(2+i)}{m.blend}', 'n2')
+    m.put(ws, 8, 1, 'Fitted on 1,864 past prices, 2013 to 2025. It explains about a third of the spread. Every case still loses money in 2031, where half of the past companies sold between 0.61 and 1.63 times the middle. So the band is at its widest here.')
+    m.checks.append(('Multiples: the formula gives the multiples used', '=MAX('+','.join(f'ABS(Multiples!{a}{q}-Multiples!{b}{q})' for q in (5, 6, 7) for a, b in (('B', 'C'), ('D', 'E')))+')<0.011'))
+    ws.column_dimensions['A'].width = 88
+    for c in 'BCDEFGH': ws.column_dimensions[c].width = 15
+
 def sotp(m, ws):
-    m.title('SumOfParts', 'What are you paying for the computer business?', 'Two views. First, today at prices buyers have paid or paper values. Second, the year-5 multiple by business. The first view is a cross-check with zero weight.')
+    m.title('SumOfParts', 'What are you paying for the computer business?', 'Two views. First, today at prices buyers have paid or paper values. Second, the year-5 multiple by business, which is now only a test: the formula on Multiples sets the number. Both have zero weight.')
     m.head(ws, 4, ['Today', 'Low', 'Middle', 'High', 'Why'])
     q = lambda k: m.ref('Base', k, 'fy', 1); sh = m.named['sh_fd']
     rows = [('Clocks and sensors: revenue in 2027, base', [f"={q('rev_sens')}"]*3, 'm', ''),
@@ -170,7 +196,7 @@ def sotp(m, ws):
     r += 1; m.put(ws, r, 1, 'Blend, weighted by revenue', bold=True)
     for j, n in enumerate(CASES):
         g = lambda k: m.ref(n, k, 'fy', 5); c = L(2+j); m.put(ws, r, 2+j, f"=({c}{r0+1}*{g('rev_sens')}+{c}{r0+2}*{g('rev_gov')}+{c}{r0+3}*{g('rev_comp')})/{g('rev')}", 'x', bold=True)
-        m.checks.append((f'{n}: year-5 multiple on Inputs matches the blend by business', f"=ABS(SumOfParts!{c}{r}/{n}!$D${m.sr['exit_s5']}-1)<=0.08"))
+        m.blend = r
     ws.column_dimensions['A'].width = 62; ws.column_dimensions['E'].width = 120
     for c in 'BCD': ws.column_dimensions[c].width = 13
 
@@ -188,34 +214,10 @@ def mkt(m, ws):
     ws.column_dimensions['A'].width = 60; ws.column_dimensions['E'].width = 120
     for c in 'BCD': ws.column_dimensions[c].width = 13
 
-WHATIF = [('As modelled', 0.72, 1.11, 4.3, 1.53, 1.88, 2.18),
-    ('R&D and administration 20% lower by FY29 (base and bull)', 0.72, 1.33, 4.79, 1.71, 2.06, 2.36),
-    ('R&D and administration 20% higher by FY29 (base and bull)', 0.72, 0.9, 3.8, 1.35, 1.71, 2.0),
-    ('No cost review after 2028 (base)', 0.72, 1.05, 4.3, 1.5, 1.86, 2.16),
-    ('Stock pay 40% higher from 2028 (base)', 0.72, 0.99, 4.3, 1.48, 1.83, 2.13),
-    ('Twice as many further computers sold (base and bull)', 0.72, 1.34, 7.0, 2.11, 2.46, 2.85),
-    ('Twice as many clocks sold (base and bull)', 0.72, 1.28, 5.32, 1.78, 2.14, 2.48),
-    ('NASA never ends: 14 a year for good (base)', 0.72, 1.15, 4.3, 1.54, 1.9, 2.2),
-    ('Direct cost 8 points of revenue lower in all three businesses (base and bull)', 0.72, 1.22, 4.7, 1.65, 2.0, 2.3),
-    ('No sale of the company', 0.54, 0.85, 4.3, 1.35, 1.71, 2.03),
-    ('Chance of a sale 50%, not 25%', 0.9, 1.36, 4.3, 1.71, 2.06, 2.33),
-    ('Sale price for the business 600 in base and 300 in bear', 0.83, 1.33, 4.3, 1.67, 2.02, 2.31),
-    ('Year-5 multiple in base 5.2x, as before the review', 0.72, 1.23, 4.3, 1.58, 1.93, 2.25),
-    ('Year-5 multiples of sales 10x base, 15x bull', 0.72, 1.64, 6.55, 2.16, 2.5, 3.1),
-    ('Final operating margin in base 8%, not 15%', 0.72, 0.99, 4.3, 1.48, 1.84, 2.13),
-    ('Discount rate 10%', 0.77, 1.26, 5.64, 1.85, 2.28, 2.6),
-    ('Discount rate 14%', 0.68, 1.01, 3.49, 1.33, 1.62, 1.89),
-    ('No Commerce share sale (base and bull)', 0.72, 1.03, 4.31, 1.5, 1.85, 2.16),
-    ('Rydberg costs 60, not 30', 0.68, 1.05, 4.24, 1.48, 1.83, 2.13),
-    ('Odds 25 / 45 / 30', 0.72, 1.11, 4.3, 1.97, 2.32, 2.76),
-    ('Odds 50 / 40 / 10, nearer the historical record', 0.72, 1.11, 4.3, 1.23, 1.6, 1.79),
-    ('Odds 40 / 40 / 20, as before the review', 0.72, 1.11, 4.3, 1.59, 1.95, 2.26),
-    ('Big idea at 4%, as before the review (moves fair value only)', 0.72, 1.11, 4.3, 1.53, 2.24, 2.53),
-    ('Everything kind together: costs 20% lower, twice the computers, 10x and 15x sales, 10% rate, odds 25/45/30, sale at 50% and twice the price', 1.18, 2.8, 13.09, 5.48, 5.84, 6.7)]
 def whatif(m, ws):
-    m.title('WhatIf', 'What one change does to the value per share', 'STATIC: each line is a full rebuild run on 24 December 2026 at a price of 9.11 (companies/INFQ/sensitivity.py). A refresh does not update it. To repeat a line, change the input on Inputs.')
+    m.title('WhatIf', 'What one change does to the value per share', 'STATIC: each line is a full rebuild run on 26 December 2026 at a price of 9.11 (companies/INFQ/sensitivity.py). A refresh does not update it. The sales multiple follows the formula at the new growth and margins, unless the line sets it.')
     m.head(ws, 4, ['One change at a time', *CASES, 'Weighted', 'Fair value with the big idea', 'Top of the start-buying range'])
-    for i, x in enumerate(WHATIF):
+    for i, x in enumerate(json.loads((P/'reruns.json').read_text()) if (P/'reruns.json').exists() else []):
         for j, v in enumerate(x): m.put(ws, 5+i, 1+j, v, 'px' if j else None)
     ws.column_dimensions['A'].width = 96
     for c in 'BCDEFG': ws.column_dimensions[c].width = 13
@@ -309,8 +311,8 @@ def config():
     s('dep_core_r', 'Depreciation rate', '%', 'p', [.36, .32, .28, .26, .25, .24, .23, .22, .22, .22, .22], 'Q3 was 1.1 on about 11 of assets, or 39% a year. Falls as buildings are added', QT)
     s('amort_d', 'Amortization of intangibles', '$m a year', 'm', [0]*11, 'None on the balance sheet; the Rydberg price is all put in goodwill', R2)
     s('cash_yield', 'Interest earned on cash', '%', 'p', [.037, .037, .036, .035, .035, .035, .035, .035, .035, .035, .035], 'Q3 earned 5.3 on about 571 on average: 3.7% a year', R4)
-    s('eq_raise', 'Commerce Department share purchase', '$m', 'm', B([0]*11, [0, 40, 20, 20, 20]+[0]*6, [0, 40, 20, 20, 20]+[0]*6), ['The letter is never turned into a contract', 'Letter of intent for up to 100, unsigned seven months later. The release says part is paid up front and the rest on milestones; it does not give the split, so 40 up front is my assumption. It counts in the share price paths and the sale value, not in the cash flow value. The release says all shares are issued on the award date. The engine issues them with the cash, so base has about 21m new shares, not the 12.9m that 100 buys at 85% of today\'s price. That costs base about 0.01 a share', 'As base'], COMM)
-    s('px_index', 'Share price path used when shares are issued (multiple of today)', 'x', 'n2', B([1, .6, .35, .22, .15, .10, .08, .07, .06, .05, .04], [1, .85, .60, .42, .32, .265, .28, .295, .31, .33, .345], [1, .85, .85, .90, .97, 1.03, 1.17, 1.33, 1.52, 1.72, 1.95]), '2027 is 85% of today in base and bull so that the Commerce shares come in at the agreed discount. After that it follows each case\'s own year-5 and year-10 prices', COMM)
+    s('eq_raise', 'Share sales: Commerce Department, and the bear in 2031', '$m', 'm', B([0]*5+[EX['raise_bear_2031']]+[0]*5, [0, 40, 20, 20, 20]+[0]*6, [0, 40, 20, 20, 20]+[0]*6), ['The letter is never turned into a contract. The sum in 2031 is a share sale at that year\'s price, so that the count grows 1.5 times in five years, as at past small loss-makers. It adds no value a share', 'Letter of intent for up to 100, unsigned seven months later. The release says part is paid up front and the rest on milestones; it does not give the split, so 40 up front is my assumption. It counts in the share price paths and the sale value, not in the cash flow value. The release says all shares are issued on the award date. The engine issues them with the cash, so base has about 21m new shares, not the 12.9m that 100 buys at 85% of today\'s price. That costs base about 0.01 a share', 'As base'], COMM)
+    s('px_index', 'Share price path used when shares are issued (multiple of today)', 'x', 'n2', EX['px'], '2027 is 85% of today in base and bull so that the Commerce shares come in at the agreed discount. After that it moves to each case\'s own year-5 and year-10 prices. Set by path.py', COMM)
     for k, lab, v, why in [('ar', 'Receivables and unbilled work', [.28, .26, .25, .25, .24, .24, .23, .23, .22, .22, .22], 'Now 30%; one customer is 80% of it'), ('inv', 'Inventory', [.17, .16, .16, .16, .15, .15, .15, .15, .15, .15, .15], 'Now 18%'), ('oca', 'Other current assets', [.16, .13, .11, .10, .09, .08, .08, .07, .07, .07, .07], 'Now 18%, mostly prepaid cost and interest due'),
                            ('ap', 'Payables and accrued (without the withheld tax)', [.47, .36, .31, .28, .25, .22, .20, .19, .18, .17, .17], 'Now 52% because revenue is so small; includes 3.3 still owed on an old deal'), ('cl', 'Contract liabilities (customer money in advance)', [.17, .16, .15, .14, .13, .13, .12, .12, .12, .12, .12], 'Now 17%'), ('ocl', 'Other current liabilities', [.012]*11, 'The 28.3 of withheld tax is paid in Q4 2026. Management said it would be paid in Q3 and it was not')]:
         s(k+'_pct', lab+' as % of revenue', '%', 'p', v, why, R2)
@@ -329,8 +331,8 @@ def config():
         c('tax_pay', 'Withheld payroll tax not yet paid over', '$m', 'm', TAXW, 'Taken off cash in the enterprise value on ReverseDCF, Comps and BuyZone. The cash flow model pays it in Q4 2026', QT),
         c('other_claims', 'Other claims and assets', '$m', 'm', 12.7, 'The Oratomic stake at its marked value. It cost 3.0 in May 2026, so this could be too high. Leases of 16.9 are left out because rent is in cost', QT),
         c('exit_metric', 'Exit multiple basis (1 = EBITDA before stock comp, 2 = sales)', '#', 'i', [2, 2, 2], 'No case has a normal EBITDA margin by year 5'),
-        c('exit_s5', 'Year-5 EV / sales', 'x', 'x', [1.2, 3.8, 7.9], 'Blend by business, see SumOfParts. Base: clocks and sensors 4x, government research 1x, computers 5x. It was 5.2x before the review. At 5.2x a buyer in 2031 would earn about 1% a year to 2036 on my own numbers; the multiple that gives them 12% is about 2.3x. 3.8x sits between that and the 5x to 7x that Teledyne, Mercury Systems and nLIGHT fetch today, and leaves them about 5%. Bull: 7x, 2x and 10x; there a 2031 buyer does earn about 13% a year', 'StockAnalysis, see Comps; '+VA), c('exit_eb5', 'Year-5 EV / EBITDA (not used)', 'x', 'x', 0, 'Not used'),
-        c('exit_s10', 'Year-10 EV / sales', 'x', 'x', [1.0, 3.0, 4.5], 'Growth has slowed to about 15%. Teledyne trades at 5.0 times sales with a 25% EBITDA margin; base earns about half of that', 'StockAnalysis, see Comps'), c('exit_eb10', 'Year-10 EV / EBITDA (not used)', 'x', 'x', 0, 'Not used'),
+        c('exit_s5', 'Year-5 EV / sales', 'x', 'n2', EX['five'], 'The project formula at each case\'s own growth, gross margin and operating margin, times 1.26 because peers sell above it today. Bear: half of it. See Multiples. My own blend by business (SumOfParts) gives 1.2, 3.8 and 7.9', 'shared/scripts/fair_multiple.py ; screen/frontier/multiples.md, section 8'), c('exit_eb5', 'Year-5 EV / EBITDA (not used)', 'x', 'x', 0, 'Not used'),
+        c('exit_s10', 'Year-10 EV / sales', 'x', 'n2', EX['ten'], 'Same formula with that year\'s growth and margins. Teledyne trades at 5.0 times sales', 'shared/scripts/fair_multiple.py'), c('exit_eb10', 'Year-10 EV / EBITDA (not used)', 'x', 'x', 0, 'Not used'),
         c('div_ps', 'Dividends per share', '$', 'n2', 0, 'None'), c('w_dcf', 'Weight: DCF', '%', 'p', [0, .375, .5], 'If the company is not sold: equal weight with the year-5 exit in base and bull. Not used in the bear case: nobody would run the company for ten years of losses'), c('w_exit', 'Weight: year-5 exit value', '%', 'p', [.375, .375, .5], 'Half of what is left after the chance of a sale'),
         c('w_cust', 'Weight: sale of the whole company, and break-up (bear)', '%', 'p', [.625, .25, 0], 'Base: the 25% chance of a sale. Bear: the 25% chance of a sale plus 37.5% for the break-up. The two are different outcomes and never both paid. Bull: none, because a sale there would be at about the bull value'),
         c('sale_p', 'Chance the whole company is sold by 2031', '%', 'p', [.25, .25, 0], 'About 5% of US listed companies are bought in a typical year, or 23% over five years. Buyers in this field are active, which argues for more. Their shares are far below the prices they paid with, and Infleqtion at today\'s price costs more than any of the targets did, which argues for less. I found no report of a bid', MA),
@@ -369,7 +371,7 @@ def config():
             'Base': 'Clocks and radio sensors grow from research tools into a small instrument business. A follow-on programme fills part of the NASA gap. After the 2028 qubit goal the board cuts computing research by about 30% and administration by 15%. Three computers every two years go to national laboratories by 2031. It covers its cash running costs from about 2034 and lives on the cash it has plus the Commerce share sale. There is a 25% chance that a larger company buys it around the end of 2028.',
             'Bull': 'A defence programme fields the clock in 2027 and 2028. 100 logical qubits arrive about a year late, the UK moves to its next phase, and larger machines sell. Sales pass 300 in 2031 and 1,000 in 2036.'},
         val_note='Base: 25% sale of the company, the rest split equally between the cash flow model and the year-5 exit. Bull: cash flow model and exit equally. Bear: 25% sale, the rest split equally between year-5 exit and break-up. The year-5 prices and returns shown leave the sale out. The exit uses sales because no case earns a normal margin by 2031. SumOfParts is a cross-check.', verdict='Avoid at this price', custom_note='Sale of the company at end FY28 (base); sale and break-up at end FY30 weighted by their odds (bear). See the Sale tab', custom_value=sale_or_breakup,
-        extra_tabs={'TwoBusinesses': two, 'Sale': sale_tab, 'SumOfParts': sotp, 'Contracts': contracts, 'Split': split, 'MarketCheck': mkt, 'WhatIf': whatif},
+        extra_tabs={'TwoBusinesses': two, 'Sale': sale_tab, 'SumOfParts': sotp, 'Multiples': multiples, 'Contracts': contracts, 'Split': split, 'MarketCheck': mkt, 'WhatIf': whatif},
         frontier=dict(title='atoms that keep time, steer ships and compute', story='Optical clocks and quantum sensors go into ships, aircraft and data centres as GPS becomes unreliable, and neutral atoms become one of the two or three kinds of quantum computer that work. Infleqtion holds a real share of both.',
             rev=3850, rev_why='5% of a 57bn quantum computing market in 2035 (middle of McKinsey\'s 43bn to 71bn) = 2,850, plus 10% of the 10bn upper figure for quantum sensing = 1,000. That sensing figure is the top of the range and the company itself quotes it. Sources: '+MCK+' ; '+RYD, margin=.25, margin_why='Judgment. Instrument leaders such as Teledyne earn high teens; a leader in a new kind of computer should earn more',
             mult=25, mult_why='Judgment: about 32 times after-tax profit, for a business still growing fast', shares=400, shares_why='Bull has about 325m in FY36. Building at this scale needs more capital than the bull case, so I add about a quarter', my_odds=.02, my_odds_why='Judgment, checked against history. About one chance in four that quantum computing is a market of this size by 2036: no machine does useful work better than a normal computer yet. Then about one in twelve that this company holds 5% of it AND 10% of sensing, with a dozen funded rivals and several further ahead on error correction. History says the same: 2.1% of companies this size grew faster than 45% a year for ten years after inflation, counting survivors and bought growth, and this needs 57%. It was 4% before the review',

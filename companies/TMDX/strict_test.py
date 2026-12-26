@@ -8,7 +8,7 @@ S.COMPANIES['TMDX'] = dict(main='core', why='TransMedics\' share and price in th
     trials='ht_t ht_u lg_t lg_u p_ht p_lg',                               # one machine, one cold box and one trial team
     kidney='kd_n kd_p p_kd cp_kd', europe='eu_n eu_p cp_eu'),             # another machine and approval; other payers
     overhead='sg rd', size='capex_core_d sbc_pct', weights=True, funding=True)       # funding: how the notes and the building are paid comes as one package from the nearest case
-FUND = {'draw_nl', 'repay_nl', 'repay_cv', 'conv_cv', 'cp_cv', 'repay_hq', 'draw_hq', 'rate_hq', 'rate_nl', 'other_claims'}
+FUND = {'draw_nl', 'repay_nl', 'repay_cv', 'conv_cv', 'cp_cv', 'repay_hq', 'draw_hq', 'rate_hq', 'rate_nl', 'other_claims', 'eq_raise'}
 _init = S.Mixer.__init__
 def init(s, t): _init(s, t); s.pub.setdefault('frontier', {'me': 0.0, 'pv': 0.0})        # no big idea in the range: strict.py expects the entry
 S.Mixer.__init__ = init

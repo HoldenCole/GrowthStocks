@@ -1,5 +1,44 @@
 # Skeptic review of Fiberpro and what changed
 
+**Where it stands: Avoid.** The price of ₩12,240 (24 December 2026) is 62% above the top of my start-buying range. With my own named peers it is Avoid too. The newest change is first. The older section stands as it was written then.
+
+# Year-five sale multiples, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs: the middle of what past companies sold for, by growth, gross margin and operating margin (`screen/frontier/multiples.md`, section 8). I wrote the inputs in `data/processed/multiple_inputs.json` first, then ran. **It lowers my weighted value by ₩277. The word stays Avoid.**
+
+| ₩ per share, price 12,240 | Before | After | Test: my own peers |
+|---|---|---|---|
+| Sale multiple in 2031, times sales: bear / base / bull | 1.8 / 3.5 / 5.4 | 1.8 / 3.5 / 4.9 | 1.8 / 4.6 / 7.3 |
+| Bear / base / bull value | 1,382 / 4,984 / 13,007 | 1,355 / 4,882 / 12,131 | 1,354 / 5,452 / 14,504 |
+| Weighted value / with the idea | 6,089 / 6,846 | 5,812 / 6,486 | 6,691 |
+| Start buying / buy more | 6,138 to 8,184 / 4,633 to 6,138 | 5,666 to 7,554 / 4,464 to 5,666 | 6,591 to 8,832 |
+| Shares in five years, all cases | 1.01 to 1.02 times | 1.20 times | 1.20 times |
+| Signal | Avoid | **Avoid** | **Avoid** |
+
+| Formula inputs, 2031 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, 2031 / 2032 | 5.6% / 0.4% | 8.1% / 4.3% | 15.7% / 9.0% |
+| Gross margin / operating margin after all research | 34% / 10% | 43% / 22% | 50% / 28% |
+| Lower quartile / middle / upper quartile, industry included | 1.6 / 2.3 / 3.2 | 2.6 / 3.5 / 4.9 | 3.6 / 4.9 / 6.8 |
+
+**Margins checked, because the formula counts them again.** Gross margin holds plant staff, materials and write-offs. The base operating margin of 23% is the level of 2025 and below the record of 2026. It is above the average of about 20% since 2020.
+
+**Research on the balance sheet.** The formula rests on US accounts. So the research Fiberpro capitalizes that year comes off the margin first: 1.5B won in the base. The write-off of older research, 0.9B, goes back on, because US accounts show neither. The two lower the multiple by 0% to 2%.
+
+**Industry ratio: 0.85, so 5% off.** Fourteen of the sixteen companies on the Comps tab sell at 0.42 (Anritsu) to 1.68 times (Satrec Initiative) the formula (`data/processed/industry_peers.csv`). Without this step the weighted value is ₩5,936 and the range ends at ₩7,733. The word was Avoid before and is Avoid after. The evidence behind the ratio is thin.
+
+**Shares.** Fiberpro's count grew 1.21 times in five years, all through the listing by merger in March 2022. Since then it grew 1.02 times. My cases had 1.02. They now sell shares in 2028 to 2030, at the lower of the price path and what the case is worth (NewShares tab). That takes off ₩112. The big idea goes from 37M to 41M shares, to stay above the bull. That takes about ₩90 off the start range's middle.
+
+**The old rule is gone.** Base and bull took half of their multiple from my own later cash flows. The shared rule does not allow that. The ExitTest tab stays as a test.
+
+**The bear against the record.** My bear keeps 19% of today's price in five years. The record's worst quarter of earners kept 64%. Bear sales in 2031 are 0.57 times today's, because test gear stays low and Hanwha makes the part itself. That is much harsher than the record. I leave it and say so. If the bear were worth the record's 64% in five years, the weighted value would rise by about ₩870 and the word would still be Avoid.
+
+**The chance of losing half** comes from `shared/scripts/half.py`, the same sum for every company: about 25%. My own cases say 38%, past companies that earn money say 10%.
+
+**Does the rule give a wrong answer here?** I see no sign of it. The word is Avoid at the lower quartile, the middle and the upper quartile.
+
+# First review
+
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader nearly signed the start range but not the word Watch. I checked each point at source. The value moved little. The word moves from Watch to **Avoid**.
 
 | Per share, ₩ | Before | After |

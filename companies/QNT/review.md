@@ -42,3 +42,29 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Still unverified.** The tax payment rate: the filing gives no amount, and the $3.0B at $54 a share is second hand. The price a buyer would pay. What McKinsey's market figure counts.
 
 **Strongest argument against my verdict, which I accept as unresolved:** Quantinuum has the best published error rates, $1.9B of cash and a record of keeping its technical promises. IBM alone talks of $30B a year from quantum. If Sol works in 2027, my one in four could double within a year, and the share price will not wait for revenue. It is also fair to say that my new range is below every price that real investors have paid since late 2025, from $26.77 to $60.
+
+## 26 December 2026: year-five sale prices from outside evidence
+
+The project changed one rule for every company. Year-five prices now come from a formula fitted on 1,864 past prices, moved by a third of the gap at which the industry sells today.
+
+| | Before | After |
+|---|---|---|
+| Year-five multiple of sales, bear / base / bull | 2 / 18 / 24 | 1.24 / 9.54 / 9.54 |
+| Bear / base / bull value | $1.81 / $7.87 / $42.06 | $1.68 / $4.69 / $24.15 |
+| Weighted value | $8.26 | $5.13 |
+| Big idea: value today | $73 | $53 |
+| With my 5% odds of the big idea | $11.51 | $7.53 |
+| Start buying | $10.06 to $13.41 | $5.91 to $7.88 |
+| Buy more | $7.92 to $10.06 | $5.39 to $5.91 |
+| Price in a sale of the company, base | $4.0B | $2.1B |
+| Shares in 2031 against today, bear / base / bull | 1.23 / 1.29 / 1.17 | 1.50 / 1.79 / 1.36 |
+| Verdict | Avoid | Avoid |
+
+- **Industry step.** Without it the multiples are 0.98, 7.58 and 7.57 and the weighted value $4.90. The verdict is the same before and after this step. The five companies are IonQ, IQM, D-Wave, Rigetti and Infleqtion. IBM, ASML and Nvidia were named here too, but quantum is not their business. D-Wave and Rigetti have only $13M of sales each.
+- **The band is very wide.** Quantinuum still loses money in 2031 in both cases. Half of past companies like that sold between 5.8 and 15.6 times sales. That moves the weighted value from about $4.25 to $6.65.
+- **What follows from it.** The price in a sale of the company is my own 2031 value taken back three years plus 12%, as before, so it falls too. With $4.0B kept, the weighted value would be about $5.60. The big idea now sells at 12 times sales in year five, the formula's cap.
+- **Year-ten multiples** follow the same formula: 1.44, 10.69 and 11.97, from 1.5, 6 and 7.5. They move only the ten-year return. My own cash flows after 2036 support about 4 times.
+- **New shares.** In a sale year the price is never above the case's own worth per share. That raises the count most in the base, where $900M is sold in 2029.
+- **Test with my own peer multiples of 18 and 24:** weighted value about $8.00, start range $9.79 to $13.06, same verdict.
+- **Chance of losing half.** The stock sells above 20 times sales. In the worst third of past cases like that, all lost half. So the record gives 50%, all of my bear odds. In my own cases the base also ends below half of today's price, which makes it 90%.
+- **Bear check:** the bear's price in five years is 0.01 of today's, or 0.06 if the company is sold in 2029. The record says 0.08 for the worst 35%. I left it, because half the bear's weight is that sale.

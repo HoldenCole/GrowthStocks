@@ -1,0 +1,125 @@
+{
+ "written": "26 December 2026, before any run of the changed model. Inputs are from the last run of the old model (24 December 2026); the ExitMultiple tab works them out live",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs. The multiple moves the share price path and so the share count, which does not feed back",
+ "cases": {
+  "Bear FY31": {
+   "growth_that_year": 0.0016,
+   "growth_next_year": 0.0083,
+   "gross_margin": 0.6259,
+   "operating_margin_after_stock_pay": 0.1694,
+   "formula_middle_before_industry_ratio": 4.01,
+   "with_industry_ratio": 5.05,
+   "bear_factor": 0.8,
+   "rule_result": 4.04,
+   "old_multiple_ev_sales": 2.35
+  },
+  "Base FY31": {
+   "growth_that_year": 0.063,
+   "growth_next_year": 0.0574,
+   "gross_margin": 0.7136,
+   "operating_margin_after_stock_pay": 0.2866,
+   "formula_middle_before_industry_ratio": 6.25,
+   "with_industry_ratio": 7.87,
+   "bear_factor": 1,
+   "rule_result": 7.87,
+   "old_multiple_ev_sales": 5.93
+  },
+  "Bull FY31": {
+   "growth_that_year": 0.1055,
+   "growth_next_year": 0.0935,
+   "gross_margin": 0.73,
+   "operating_margin_after_stock_pay": 0.3242,
+   "formula_middle_before_industry_ratio": 7.01,
+   "with_industry_ratio": 8.83,
+   "bear_factor": 1,
+   "rule_result": 8.83,
+   "old_multiple_ev_sales": 7.89
+  },
+  "Bear FY36": {
+   "growth_that_year": 0.0155,
+   "growth_next_year": 0.02,
+   "gross_margin": 0.6375,
+   "operating_margin_after_stock_pay": 0.1774,
+   "formula_middle_before_industry_ratio": 4.26,
+   "with_industry_ratio": 5.37,
+   "bear_factor": 0.8,
+   "rule_result": 4.29,
+   "old_multiple_ev_sales": 2.17
+  },
+  "Base FY36": {
+   "growth_that_year": 0.0541,
+   "growth_next_year": 0.0524,
+   "gross_margin": 0.7272,
+   "operating_margin_after_stock_pay": 0.3054,
+   "formula_middle_before_industry_ratio": 6.3,
+   "with_industry_ratio": 7.94,
+   "bear_factor": 1,
+   "rule_result": 7.94,
+   "old_multiple_ev_sales": 5.52
+  },
+  "Bull FY36": {
+   "growth_that_year": 0.0798,
+   "growth_next_year": 0.0757,
+   "gross_margin": 0.7451,
+   "operating_margin_after_stock_pay": 0.3295,
+   "formula_middle_before_industry_ratio": 6.67,
+   "with_industry_ratio": 8.41,
+   "bear_factor": 1,
+   "rule_result": 8.41,
+   "old_multiple_ev_sales": 6.81
+  }
+ },
+ "how_old_was_set": {
+  "Bear": "8.5 times EBITDA before stock pay (about 11 after it)",
+  "Base": "15.5 times (18 after stock pay), a fifth below Danaher, Agilent and Thermo Fisher",
+  "Bull": "19 times (22 after stock pay), the peer level"
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost, by US accounts: depreciation, amortization of bought technology and stock pay are in cost of sales. Base 71% in 2031 against 66.6% in 2026 without refunds. The formula counts no more than 70%",
+  "operating_margin": "After stock pay (5.7% of sales) and depreciation. Base 28.7% in 2031 against 21.7% in 2026 without refunds; the best of the last eight years was about 28% (2019). So the base already assumes a return to the best year. That is kind, and it counts twice: in profit and in the multiple. Bull 32% is above any year on record; the formula counts no more than 30%"
+ },
+ "bear": "0.8 times. Illumina earns money today",
+ "exception": {
+  "used": false,
+  "why": "High prices of laboratory tools are a fact about the industry, and the industry ratio has them"
+ },
+ "industry_ratio": {
+  "ratio": 2.7246,
+  "held_at": 2,
+  "factor_to_the_power_one_third": 1.26,
+  "peers": 10,
+  "file": "industry_peers.csv",
+  "how_chosen": "All ten in the Comps tab before 26 December: laboratory tools, sequencing, and two test makers that use it",
+  "when_chosen": "2026-12-26T01:54:19Z, before growth forecasts were fetched and before any ratio was computed. I had seen their EV/sales, because the model already listed them",
+  "notes": "Leases left out of enterprise value, as in the model's own debt. Without the two test makers the ratio is about 2.3, still held at 2. TWST and other tool makers on the list used a set with a ratio of 1.70, which would give 1.19 and not 1.26"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 2.35,
+  "Base": 5.93,
+  "Bull": 7.89,
+  "as_ebitda_before_stock_pay": [
+   8.5,
+   15.5,
+   19
+  ]
+ },
+ "shares": {
+  "counted_today_m": 155.0,
+  "before": {
+   "Bear": 0.947,
+   "Base": 0.888,
+   "Bull": 0.899
+  },
+  "own_five_year_record": "156.3M on 29 October 2021 to 151.2M on 23 October 2026 (cover pages, data.sec.gov): 0.97 times",
+  "change": "Buybacks cut in every case until the count in 2031 is 0.97 times today's, its own record. The money not spent stays as cash. Buybacks and stock awards stay priced on the path from today to each case's own share price: Illumina is a net buyer, so the higher path is the careful one",
+  "bear": "0.97, not 1.2: Illumina earns money in the bear and has 3B of cash in it, so it has no need to sell shares"
+ },
+ "bear_against_the_record": {
+  "row": "Earns money, worst 30%: 0.68 of the start price",
+  "mine_before": 0.31,
+  "reading": "Harsh. Bear sales fall 20% in five years. The rule's higher multiple brings it closer"
+ },
+ "chance_of_losing_half": "Worked out by shared/scripts/half.py, the same sum for every company"
+}

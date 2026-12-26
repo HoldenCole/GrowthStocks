@@ -1,5 +1,7 @@
 # Sceptic review of BIOA and what changed
 
+**Latest: 26 December 2026.** The buyer now pays what the company is worth to it. Value $4.18 to $3.06. The last section says why. The tables below show the round before it.
+
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. I checked each point at source, wrote the new inputs down with their evidence (`data/spot_check.md`, "After the review"), changed them together and ran the model once. That run gave 4.39. Then I changed one more input, the launch record (row 13), and it fell to 4.18. The signal stays Watch.
 
 | Per share, US$ | First run | Before the review | After | The reviewer |
@@ -36,6 +38,29 @@ Each effect is that change alone, taken out of the final model. They do not add 
 
 **The change that raised the value most** is the partner route. With the old closure the value would be 3.88 and the top of the range 4.01, so the price test would say too dear. This change now sets the price word.
 
-**The weakest number is the buyer's price.** The worth sum already flatters the pill: published odds, cheap money, sales abroad. Even so the price is 86% above it. It rests on what buyers have paid, and the list surely misses small private sales. Under about $860M the price test says too dear.
+**The weakest number was the buyer's price** (replaced on 26 December, see below)**.** The worth sum already flatters the pill: published odds, cheap money, sales abroad. Even so the price is 86% above it. It rests on what buyers have paid, and the list surely misses small private sales. Under about $860M the price test says too dear.
 
 **Sources corrected in `data/research.md`.** The "90% power, 4 letters" claim comes from the Jefferies call, not the 8-K. Two deals of 10 December 2026 are added.
+
+## 26 December 2026: the buyer after a win
+
+An audit of all the drug models found that my buyer paid $950M while my own sum of the worth to a buyer was $512M. That was right, and my error: I had put a premium on top with no fact behind it. I settled two inputs first (`data/spot_check.md`, last section), then ran once and kept the result.
+
+- **Price: $512M after an eye win, $462M after a second-use win.** No sourced fact supports more. BioAge has no bid. Ventyx was bought before ZEUS failed, Halia's pill had helped patients, and the six eye deals have a middle of $375M.
+- **Odds: 22%, from 30%.** 31 of 141 companies were bought within two years of a first approval. My own eye list gives 2 of 10.
+
+| Per share, US$ | Before | After |
+|---|---|---|
+| Bear / base / bull | 0.66 / 2.79 / 8.00 | 0.66 / 2.79 / 5.42 |
+| Weighted value | 4.18 | 3.06 |
+| Start buying | 3.27 to 4.36 | 2.40 to 3.20 |
+| Buy more | 3.02 to 3.27 | 2.21 to 2.40 |
+| Watch by price ends at | 5.45 | 4.00 |
+| Range after an eye win | 7.12 to 9.49 | 5.24 to 6.98 |
+| Range after an eye failure | 1.84 to 2.45 | 1.52 to 2.03 |
+| Word on price alone | Watch | Too dear |
+| Word | Watch | Watch, on the eye trial only |
+
+The price does most of it. With 22% and the old price the value would be 3.76. With 30% and the new price it would be 3.22.
+
+**What speaks against the new number.** Nine listed companies were worth a middle of $417M a week after a good mid-stage eye result. My tree gives BioAge about $322M that day. At $417M my value would be 4.25. That is still under the price.

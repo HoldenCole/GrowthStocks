@@ -15,16 +15,16 @@ Dates marked (est.) are estimates or press reports, not company commitments. Sou
 | About 17 May and 17 Nov 2027 | More of Firefly's AST shares can be sold | Absorbed | Overhang | Price only |
 | 2027 | First second-generation SpaceX phone satellites | Late, or not much better | On time and fast indoors | `us_ac`, `us_net` |
 | First half of 2028 (press) | SpaceX opens its own US mobile service | Carriers turn to AST as the friendly supplier | It takes customers, or signs T-Mobile again | `us_ac` |
-| Late 2028 (company), 2030 (mine) | Blacklift's first flight | Flies by 2029 | Dropped after about $900M of spending, Firefly licence included | `bl`, `lp` |
+| Late 2028 (company), 2030 (mine) | Blacklift's first flight | Flies by 2029 | Dropped after about $900M of spending, Firefly license included | `bl`, `lp` |
 | 31 Mar 2029 | Japan service due | Met, and the grant is paid | Grant cut | `grant` |
-| 2 Aug 2030 | FCC deadline: 124 satellites working (248 by 2 Aug 2033) | Met or extended | Licence cut to the satellites in use, bond lost | `fl`. My base case has 104 at the end of 2030, so it misses the date and needs an extension. Holding the base fleet near 100 would hardly change my value |
+| 2 Aug 2030 | FCC deadline: 124 satellites working (248 by 2 Aug 2033) | Met or extended | License cut to the satellites in use, bond lost | `fl`. My base case has 104 at the end of 2030, so it misses the date and needs an extension. Holding the base fleet near 100 would hardly change my value |
 
 ## What would break the thesis
 
 I am negative on the price, so the thesis breaks if:
 
-1. The carrier venture agrees to pay about **$6 or more per active US user a month** (I have $2.10 in 2030), or adds fixed payments **on top of** usage that lift 2030 revenue towards $3.2B. That would put my base near consensus, make it worth about $37 a share, and bring today's price to the top of my start-buying range. About 155M users in 2030 at my price would do the same (I have 50M), but AST would need about twice the satellites.
-   A fixed **minimum** alone does not do this. $500M a year adds about 1 cent to my weighted value and $1B a year adds 12 cents, because usage in my base already passes $500M in 2029. An earlier version of this file said otherwise and was wrong.
+1. The carrier venture agrees to pay about **$5.65 or more per active US user a month** (I have $2.10 in 2030), or adds fixed payments **on top of** usage that lift 2030 revenue towards $3.05B. That would put my base near consensus, make it worth about $38 a share, and bring today's price to the top of my start-buying range. About 155M users in 2030 at my price would do the same (I have 50M), but AST would need about twice the satellites.
+   A fixed **minimum** alone does not do this. $1B a year adds about 15 cents to my weighted value, because usage in my base already passes $500M in 2029. An earlier version of this file said otherwise and was wrong.
 2. AST puts 30 or more satellites up in the twelve months to December 2027 **and** the accounts show a full cost under $30M each. That would shift odds from bear to bull.
 3. Ordinary use grows: 10% of phones on a partner network use AST every month within a year of constant service, without heavy discounts.
-4. The stock falls into the start-buying range on the BuyZone tab (about $7.60 to $10.70) with the fleet still growing and the cash intact.
+4. The stock falls into the start-buying range on the BuyZone tab (about $6.60 to $9.20) with the fleet still growing and the cash intact.

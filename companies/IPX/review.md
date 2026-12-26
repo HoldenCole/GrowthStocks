@@ -44,3 +44,40 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **Not confirmed.** The price paid for Coburn, and the first Toliara study value, come from the press. The 70% for a share sale is judgment.
 
 **Strongest argument against my verdict, which I accept as unresolved:** brokers expect sales near $84M in FY28. If that comes true with bull costs, the shares are worth about $36 today. A 30% chance of it would make the price fair.
+
+## 26 December 2026: the year-five sale multiple
+
+A study of 1,864 past prices (`screen/frontier/multiples.md`, section 8) gave one formula for what buyers pay. It now holds for every company outside drugs that sells on growth and margins. I wrote the inputs down before the run (`data/processed/multiple_inputs.json`) and kept what came out. Later the same day the project added one step, an industry ratio. Both runs are shown.
+
+| Per ADS, US$ | Before today | Formula alone | Formula and industry ratio: now |
+|---|---|---|---|
+| Sale multiple FY31, times sales: base / bull | 5.00 / 6.00 | 4.94 / 5.59 | 6.17 / 6.98 |
+| Same, FY36 | 2.00 / 3.30 | 2.68 / 3.97 | 3.34 / 4.95 |
+| Bear / base / bull value | 0.59 / 1.38 / 9.79 | 0.59 / 1.36 / 9.20 | 0.59 / 1.87 / 11.17 |
+| Weighted value | 1.91 | 1.83 | 2.25 |
+| With the big idea | 2.44 | 2.40 | 2.80 |
+| Start buying | 2.20 to 2.93 | 2.14 to 2.85 | 2.49 to 3.43 |
+| Buy more | 1.65 to 2.20 | 1.63 to 2.14 | 1.87 to 2.49 |
+| Signal at $12.33 | Avoid, too dear | Avoid, too dear | Avoid, too dear |
+
+**With my own named peers the word is Avoid:** 1.91 weighted, 2.22 to 2.96.
+
+**May the formula judge this company?** The metal plant, yes. The Titan mine, no. Twelve makers of titanium and similar metal went through the formula before the run. Their prices spread 1.8 times around the middle of price over formula, and 2.8 times around the middle of value over plant. Without Tekna, which shows little plant, it is 1.9 and 2.1. That is a narrow win. Four slow makers (Osaka, Toho, Baoji, Oerlikon) sit close together at 2.8 to 4.4 times plant. IperionX still grows fast in FY31 in both cases, so it does not look like them. The list with sources is in `multiple_inputs.json`. Titan is not in sales, and it keeps 3%, 10% and 22% of a study value of $436M.
+
+**The industry ratio is 1.95, so the factor is 1.25.** I took all eleven metal makers in the model's peer table and left none out. I had already seen most of their ratios when the step was added. The factor adds 0.42 to the weighted value, and it rests on a price level that may not last until 2031.
+
+**The band is at its widest.** The base loses money in FY31 and the bull earns 4% of sales. The quarter marks of past companies give 1.49 to 3.50. The word is Avoid at both ends.
+
+**A kind margin counts twice.** Gross margin is on full cost: metal, power, plant staff, the idle plant and four fifths of depreciation. Base 12.8%. Bull 38.9%, above every full maker on the list. At Carpenter's 31% the bull multiple would be 6.2, the bull 10.09 and the weighted value 2.13. I did not change it.
+
+**The bear keeps its value,** because it is a stop. **Chance of losing half: about 50%,** the whole bear, because the stock has almost no sales. My base also ends below half of today's price.
+
+**Shares.** Base 1.96 and bull 1.38 times today's count in FY31, over the rule of 1.3 and 1.2. They were 2.29 and 1.43. New shares sell at a higher price now. The own record is 2.58 times in four and a half years.
+
+**What follows.** The big idea uses the bull's FY36 count plus 14M ADS. That count fell from 56M to 53M, so the idea now has 67M ADS, not 70M. This adds 0.03 to the value with the idea.
+
+**The second calculation** still ties: 0.60, 1.86, 10.85 and 2.22 weighted, against 0.59, 1.87, 11.17 and 2.25.
+
+**The strongest argument against my verdict is stronger now.** If broker sales come true with bull costs, the shares are worth $52, not $36. A 20% chance of it would make the price fair, not 30%. With the bull multiple held at 6.98 it is $40 and 27%.
+
+**A slip in the memo, fixed.** It said large makers trade at 2.3 to 10.6 times sales. Oerlikon, in the model's own table, trades at 1.5. No value moves.

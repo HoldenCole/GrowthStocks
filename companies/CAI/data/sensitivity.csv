@@ -1,32 +1,51 @@
-change,bear,base,bull,weighted,start_from,start_middle,start_to,more_from,more_middle,more_to,signal
-As built,2.97,11.12,26.52,11.75,11.45,12.76,15.36,8.59,9.57,11.45,Too dear
-"Odds: bear 5 points lower, bull 5 higher",2.97,11.12,26.52,12.93,12.45,13.91,16.82,9.34,10.43,12.45,Too dear
-"Odds: bear 5 points lower, base 5 higher",2.97,11.12,26.52,12.16,11.81,13.15,15.85,8.85,9.87,11.81,Too dear
-"Odds: bear 5 points higher, base 5 lower",2.97,11.12,26.52,11.35,11.1,12.36,14.87,8.32,9.27,11.1,Too dear
-"Odds: bear 5 points higher, bull 5 lower",2.97,11.12,26.52,10.58,10.43,11.6,13.9,7.84,8.7,10.43,Too dear
-"Odds: 20% bear, 50% base, 30% bull",2.97,11.12,26.52,14.11,13.45,15.06,18.28,10.09,11.3,13.45,Start buying
-Big idea: odds 0%,2.97,11.12,26.52,11.75,10.42,11.75,14.41,7.82,8.82,10.42,Too dear
-Big idea: odds 5%,2.97,11.12,26.52,11.75,12.59,14.26,16.78,9.75,10.69,12.59,Too dear
-Big idea: odds 6%,2.97,11.12,26.52,11.75,12.94,14.76,17.26,10.13,11.07,12.94,Start buying
-Cases grow 3.5 points a year faster to FY31 (base),2.97,15.55,26.52,13.97,13.31,14.92,18.16,9.98,11.19,13.31,Start buying
-"2027 cases +18%, not +21% (base)",2.97,10.33,26.52,11.36,11.11,12.37,14.88,8.34,9.28,11.11,Too dear
-Cases grow 2.5 points a year faster to FY31 (base),2.97,14.24,26.52,13.31,12.76,14.28,17.33,9.57,10.71,12.76,Start buying
-Cases grow 2.5 points a year slower to FY31 (base),2.97,8.2,26.52,10.3,10.15,11.33,13.54,7.67,8.5,10.15,Too dear
-Tissue price up 2 points a year more (base),2.97,14.67,26.52,13.53,12.98,14.5,17.54,9.73,10.87,12.98,Start buying
-Tissue price 2 points a year less (base),2.97,7.73,26.52,10.06,9.98,11.1,13.3,7.49,8.32,9.98,Too dear
-Prices 10% higher from 2027 (base),2.97,15.45,26.52,13.92,13.31,14.88,18.02,9.98,11.16,13.31,Start buying
-"Blood price stays at 2,500 (base)",2.97,9.13,26.52,10.76,10.6,11.78,14.13,7.95,8.83,10.6,Too dear
-"Every payer follows the blood rate, 3,580 (base)",2.97,12.64,26.52,12.51,12.1,13.5,16.3,9.07,10.12,12.1,Too dear
-Running costs 5% lower by FY30 (base),2.97,12.2,26.52,12.3,11.91,13.29,16.04,8.93,9.97,11.91,Too dear
-Running costs 5% higher by FY30 (base),2.97,10.02,26.52,11.21,10.99,12.22,14.68,8.24,9.16,10.99,Too dear
-Stock pay stays at 6.7% of sales (all),2.77,10.98,26.23,11.57,11.28,12.57,15.16,8.46,9.43,11.28,Too dear
-"Stock pay falls to 4.1% by FY36, as first modelled (base)",2.97,11.35,26.52,11.87,11.56,12.87,15.49,8.67,9.65,11.56,Too dear
-"2031 multiples 10% higher (base, bull)",2.97,11.59,27.86,12.26,11.82,13.25,16.1,8.87,9.94,11.82,Too dear
-"2031 multiples 10% lower (base, bull)",2.97,10.65,25.18,11.25,10.97,12.26,14.62,8.31,9.2,10.97,Too dear
-"Exit value only, no cash flow model",3.44,12.07,31.13,13.29,11.65,14.26,16.76,8.74,10.7,11.65,Too dear
-Cash flow model only,2.5,10.17,21.91,10.22,8.44,11.25,11.25,8.44,8.44,8.44,Too dear
-Discount rate 9%,3.21,12.82,30.93,13.56,12.65,14.71,16.87,9.98,11.03,12.65,Too dear
-Discount rate 12%,2.77,9.86,23.4,10.44,10.1,11.32,13.75,7.57,8.49,10.1,Too dear
-No tax losses usable (all),2.86,10.62,25.79,11.32,11.03,12.33,14.94,8.27,9.25,11.03,Too dear
-Justice Department settlement of 300 (base),2.97,10.43,26.52,11.41,11.11,12.42,15.02,8.34,9.31,11.11,Too dear
-No relapse or screening tests at all (base),2.97,10.41,26.52,11.4,11.14,12.41,14.95,8.35,9.31,11.14,Too dear
+change,bear,base,bull,weighted,start_from,start_middle,start_to,more_from,more_middle,more_to,signal,multiple_bear,multiple_base,multiple_bull
+As built,3.55,11.45,28.26,12.44,11.48,13.31,16.96,8.61,9.98,11.48,Start buying,1.98,4.16,6.17
+"Odds: bear 5 points lower, bull 5 higher",3.55,11.45,28.26,13.68,12.53,14.52,18.51,9.39,10.89,12.53,Start buying,1.98,4.16,6.17
+"Odds: bear 5 points lower, base 5 higher",3.55,11.45,28.26,12.84,11.8,13.7,17.48,8.85,10.27,11.8,Start buying,1.98,4.16,6.17
+"Odds: bear 5 points higher, base 5 lower",3.55,11.45,28.26,12.05,11.17,12.92,16.43,8.38,9.69,11.17,Watch,1.98,4.16,6.17
+"Odds: bear 5 points higher, bull 5 lower",3.55,11.45,28.26,11.21,10.45,12.1,15.4,7.83,9.07,10.45,Watch,1.98,4.16,6.17
+"Odds: 20% bear, 50% base, 30% bull",3.55,11.45,28.26,14.92,13.56,15.73,20.06,10.17,11.8,13.56,Start buying,1.98,4.16,6.17
+Big idea: odds 0%,3.55,11.45,28.26,12.44,10.58,12.44,16.17,7.94,9.33,10.58,Watch,1.98,4.16,6.17
+Big idea: odds 5%,3.55,11.45,28.26,12.44,12.84,14.61,18.14,9.63,10.96,12.84,Start buying,1.98,4.16,6.17
+Big idea: odds 6%,3.55,11.45,28.26,12.44,13.29,15.04,18.54,9.97,11.28,13.29,Start buying,1.98,4.16,6.17
+Cases grow 3.5 points a year faster to FY31 (base),3.55,16.84,28.26,15.13,13.83,15.95,20.17,10.37,11.96,13.83,Start buying,1.98,4.79,6.17
+"2027 cases +18%, not +21% (base)",3.55,10.53,28.26,11.98,11.07,12.86,16.43,8.31,9.64,11.07,Watch,1.98,4.07,6.17
+Cases grow 2.5 points a year faster to FY31 (base),3.55,15.24,28.26,14.34,13.14,15.17,19.22,9.86,11.37,13.14,Start buying,1.98,4.61,6.17
+Cases grow 2.5 points a year slower to FY31 (base),3.55,8.48,28.26,10.96,10.19,11.85,15.18,7.64,8.89,10.19,Watch,1.98,3.78,6.17
+Tissue price up 2 points a year more (base),3.55,17.39,28.26,15.41,14.15,16.22,20.35,10.61,12.16,14.15,Start buying,1.98,4.93,6.17
+Tissue price 2 points a year less (base),3.55,7.81,28.26,10.62,9.87,11.52,14.82,7.41,8.64,9.87,Watch,1.98,3.59,6.17
+Prices 10% higher from 2027 (base),3.55,17.18,28.26,15.31,14.04,16.12,20.28,10.53,12.09,14.04,Start buying,1.98,4.92,6.17
+"Blood price stays at 2,500 (base)",3.55,8.97,28.26,11.2,10.38,12.09,15.51,7.79,9.07,10.38,Watch,1.98,3.78,6.17
+"Every payer follows the blood rate, 3,580 (base)",3.55,13.61,28.26,13.52,12.45,14.36,18.2,9.34,10.77,12.45,Start buying,1.98,4.45,6.17
+Running costs 5% lower by FY30 (base),3.55,12.8,28.26,13.11,12.1,13.97,17.69,9.08,10.48,12.1,Start buying,1.98,4.34,6.17
+Running costs 5% higher by FY30 (base),3.55,10.13,28.26,11.78,10.88,12.66,16.24,8.16,9.5,10.88,Watch,1.98,3.99,6.17
+Stock pay stays at 6.7% of sales (all),3.28,10.96,27.16,11.9,10.99,12.77,16.34,8.24,9.58,10.99,Watch,1.92,4.11,6.06
+"Stock pay falls to 4.1% by FY36, as first modelled (base)",3.55,12.16,28.26,12.8,11.81,13.66,17.35,8.85,10.24,11.81,Start buying,1.98,4.24,6.17
+"Cost per test: old savings back in the base, 7% tissue and 19% blood",3.55,15.07,28.26,14.25,13.12,15.08,19.0,9.84,11.31,13.12,Start buying,1.98,4.78,6.17
+Cost per test: half of the old savings (base),3.55,13.29,28.26,13.36,12.32,14.21,17.99,9.24,10.66,12.32,Start buying,1.98,4.46,6.17
+"Cost per test: flat in every case, bull too",3.55,11.45,23.18,11.43,10.58,12.31,15.78,7.93,9.23,10.58,Watch,1.98,4.16,5.46
+Cost per test: up 5% by 2027 and flat after (base),3.55,10.27,28.26,11.85,10.96,12.73,16.28,8.22,9.55,10.96,Watch,1.98,3.94,6.17
+"Blood test starts at 2,140 and tissue at 1,183, same total (base, bull)",3.55,11.96,28.83,12.81,11.81,13.67,17.38,8.86,10.25,11.81,Start buying,1.98,4.25,6.27
+"As first split, blood 1,850 and tissue 1,250, flat (base)",3.55,12.71,28.26,13.07,12.05,13.93,17.68,9.04,10.44,12.05,Start buying,1.98,4.39,6.17
+Industry ratio 1.0,3.37,10.68,26.65,11.68,10.92,12.56,15.86,8.19,9.42,10.92,Watch,1.79,3.75,5.57
+"Industry ratio 1.12, the ten named before",3.43,10.97,27.24,11.96,11.13,12.84,16.26,8.34,9.63,11.13,Watch,1.86,3.9,5.79
+"Industry ratio 1.50, with Illumina and Agilent",3.61,11.72,28.82,12.71,11.68,13.57,17.34,8.76,10.18,11.68,Start buying,2.05,4.3,6.38
+"Industry ratio 0.76, past medical laboratories",3.23,10.08,25.33,11.08,10.47,11.97,14.98,7.85,8.98,10.47,Watch,1.64,3.43,5.08
+"The second reader's multiples: 1.8, 4.0 and 5.8 times sales",3.38,11.15,27.27,12.04,11.19,12.92,16.38,8.39,9.69,11.19,Watch,1.8,4,5.8
+"Quest, Labcorp and NeoGenomics for the base: 1.0, 2.43 and 4.71 times sales",2.63,8.2,24.34,9.76,9.48,10.68,13.06,7.11,8.01,9.48,Avoid,1,2.43,4.71
+Base alone at 2.43 times sales,3.55,8.2,28.26,10.82,10.27,11.72,14.6,7.71,8.79,10.27,Watch,1.98,2.43,6.17
+2031 multiples 10% higher (all),3.73,12.23,29.9,13.22,12.06,14.07,18.08,9.05,10.55,12.06,Start buying,2.18,4.57,6.79
+2031 multiples 5% higher (all),3.64,11.84,29.09,12.83,11.77,13.69,17.52,8.83,10.27,11.77,Start buying,2.08,4.37,6.48
+2031 multiples 5% lower (all),3.45,11.06,27.43,12.05,11.19,12.93,16.39,8.4,9.69,11.19,Watch,1.88,3.95,5.86
+2031 multiples 10% lower (all),3.36,10.67,26.6,11.66,10.9,12.55,15.83,8.18,9.41,10.9,Watch,1.78,3.74,5.55
+2031 multiples 25% lower (all),3.08,9.5,24.11,10.5,10.03,11.4,14.14,7.52,8.55,10.03,Watch,1.49,3.12,4.63
+Bear alone at 1.0 times sales,2.63,11.45,28.26,12.17,11.28,13.04,16.55,8.46,9.78,11.28,Watch,1,4.16,6.17
+No new shares sold,3.6,11.81,28.94,12.77,11.62,13.63,17.66,8.71,10.22,11.62,Start buying,1.98,4.16,6.17
+"The same new shares, nothing received",3.45,10.97,26.88,11.9,10.95,12.77,16.42,8.21,9.58,10.95,Watch,1.98,4.16,6.17
+"Exit value only, no cash flow model",5.27,18.37,38.45,18.46,15.55,19.2,22.57,11.66,14.4,15.55,Start buying,1.98,4.16,6.17
+Cash flow model only,1.91,5.05,18.6,6.82,5.85,7.8,7.8,4.38,5.85,5.85,Avoid,1.98,4.16,6.17
+Discount rate 9%,3.82,12.67,32.46,13.97,13.02,14.97,18.88,9.76,11.23,13.02,Start buying,1.98,4.16,6.17
+Discount rate 12%,3.32,10.49,25.2,11.28,10.32,12.03,15.44,7.74,9.02,10.32,Watch,1.98,4.16,6.17
+No tax losses usable (all),3.51,11.11,27.55,12.12,11.17,12.99,16.64,8.38,9.74,11.17,Watch,1.98,4.16,6.17
+Justice Department settlement of 300 (base),3.55,10.69,28.26,12.06,11.11,12.93,16.58,8.33,9.7,11.11,Watch,1.98,4.16,6.17
+No relapse or screening tests at all (base),3.55,10.23,28.26,11.83,10.94,12.71,16.25,8.21,9.53,10.94,Watch,1.98,4.13,6.17

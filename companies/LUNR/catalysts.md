@@ -10,7 +10,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | 19 Mar 2027 | Temporary US government funding ends | Full-year NASA budget | Shutdown or cuts | `cv_b`, `ld_n` |
 | Mar or Apr 2027 | IM-3 launch with the first relay satellite; relay service 60 to 90 days after arrival | Upright landing, relay works | Third failed landing, relay lost | `ld_n`, `ld_c`, `rl_m`. A failure takes bear odds to about 45% |
 | 30 Apr 2027 | Unused $40M revolver matures | Replaced by a larger line | Not replaced | Minimum cash |
-| 2027 (no date) | Full authorisation of the three-satellite programme ($587M of backlog; $45M authorised at booking) | Named customer, full approval | Cancelled or cut | `pg_r`. Small effect on value, large effect on 2027 and 2028 consensus |
+| 2027 (no date) | Full authorization of the three-satellite program ($587M of backlog; $45M authorized at booking) | Named customer, full approval | Canceled or cut | `pg_r`. Small effect on value, large effect on 2027 and 2028 consensus |
 | 2027 | First orders under NASA's new lunar delivery contract | Two or more | None | `ld_n` |
 | Aug 2027 | $79.7M option on the IM-5 mission | Exercised | Dropped | `ld_n` for FY27 |
 | 2027 | Next missile-tracking satellite awards | 30 or more in the year, and a second prime customer (I assume 20) | L3Harris uses another supplier | `ns_n`, the largest value driver I can track |
@@ -23,6 +23,6 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 
 I am negative on the price, so the thesis breaks if:
 
-1. The three-satellite programme gets full authorisation **and** gross margin holds above 22% for two quarters without one-time gains **and** overhead falls below $33M a quarter (I assume $37M to $38M in 2027). The bull case would then become my base case, and it is worth slightly more than today's price.
+1. The three-satellite program gets full authorization **and** gross margin holds above 22% for two quarters without one-time gains **and** overhead falls below $33M a quarter (I assume $37M to $38M in 2027). The bull case would then become my base case, and it is worth slightly more than today's price.
 2. A strategic buyer pays for the group or for Lanteris at more than two times sales. The board has a Strategic Review committee.
 3. NASA signs a multi-year relay contract that discloses a price per minute well above my estimate of $155, or minutes well above NASA's minimum of 0.5 million a year.

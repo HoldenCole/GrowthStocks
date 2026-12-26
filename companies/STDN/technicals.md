@@ -1,31 +1,31 @@
 # STDN technicals
 
-Data: daily prices to 2026-12-23 (StockAnalysis). Currency USD. Technicals here only inform entry timing. They say nothing about whether the business is good.
+Data: daily prices to 2026-12-24 (StockAnalysis). Currency USD. Technicals here only inform entry timing. They say nothing about whether the business is good.
 
 ![chart](charts/technicals.png)
 
 | Measure | Value |
 |---|---|
-| Close | 7.81 |
+| Close | 7.68 |
 | Trend | too newly listed to say |
-| 50-day average | 9.88 (-21% price vs average; average -17% over the last month) |
+| 50-day average | 9.80 (-22% price vs average; average -18% over the last month) |
 | 200-day average | n/a: fewer than 200 trading days |
 | 52-week high / low | 17.34 on 2026-09-01 / 6.35 on 2026-12-10 |
-| Drawdown from 52-week high | -55% |
+| Drawdown from 52-week high | -56% |
 | Worst drawdown in 5 years | -61% |
-| Annualised volatility, 60 days / 1 year | 91% / 107% |
-| Average daily range (14-day) | 8.7% of price |
-| RSI (14-day) | 45 |
+| Annualised volatility, 60 days / 1 year | 91% / 106% |
+| Average daily range (14-day) | 8.6% of price |
+| RSI (14-day) | 44 |
 | Beta to US small caps (1 year) | 1.6 |
-| Average daily value traded (20 days) | USD 4.0m, volume 0.8x its one-year average |
+| Average daily value traded (20 days) | USD 3.9m, volume 0.8x its one-year average |
 | Support | none below in the last 300 sessions |
 | Resistance | 11.64, 12.95, 15.19 |
 
 | Return | 1 month | 3 months | 6 months | 12 months |
 |---|---|---|---|---|
-| STDN | -9% | -36% | n/a | n/a |
-| Relative to IWM | -9% | -33% | n/a | n/a |
-| Relative to ITA | -17% | -40% | n/a | n/a |
+| STDN | +0% | -38% | n/a | n/a |
+| Relative to IWM | -0% | -35% | n/a | n/a |
+| Relative to ITA | -10% | -42% | n/a | n/a |
 
 Support and resistance are averages of clustered swing highs and lows over the last 300 sessions, not precise levels.
 

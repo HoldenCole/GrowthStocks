@@ -15,9 +15,9 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | 2027 | Elytra demonstration for the Defense Innovation Unit | Follow-on order | One-off | `mn_o` |
 | 2027 | First orders under NASA's new lunar contract | One or more | None | `aw_n` |
 | 2027 | Next phase of the space-based interceptor programme | SciTec among the few chosen | Dropped | `sc_gp`, `sc_g` |
-| Not disclosed | AST's top-up of 0 to 4.0M shares, set by an average price | Near 4.0M | None | `AST_N`: about $0.17 of weighted value up or down |
+| Not disclosed | AST's top-up of 0 to 4.0M shares, set by an average price | Near 4.0M | None | `AST_N`: about $0.16 of weighted value up or down |
 | About 17 Nov 2027 | Second AST unlock | As above | As above | As above |
-| 2027 or 2028 | Eclipse first flight ("no earlier than 2027") | In orbit by mid-2028 | Slips to 2029 or fails | `ec_n`, `rd_e`. The largest value driver in the bull case: about $11 of its $25 |
+| 2027 or 2028 | Eclipse first flight ("no earlier than 2027") | In orbit by mid-2028 | Slips to 2029 or fails | `ec_n`, `rd_e`. The largest value driver in the bull case: about $9 of its $22 |
 | 2028 | Three Moon missions; AST's own rocket late in the year | On time | Slip a year | Mission shares; `as_e` |
 
 ## What would break the thesis

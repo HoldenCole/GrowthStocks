@@ -16,7 +16,7 @@
 | 9 | [Standard Nuclear](../ideas/STDN.md) (STDN) | Fuel for small reactors | $7.81 | about 61% | not given | Model and review done. Lock-up ends about 12 January |
 | 10 | [Voyager](../ideas/VOYG.md) (VOYG) | A private space station | $22.93 | 50-73% | not given | Model and review done |
 | 13 | [Precision Bio](../ideas/DTIL.md) (DTIL) | Editing out hepatitis B | $8.00 | about 23% | not given | Model and review done: a narrow Watch at $7.52, waiting for trial data in the second half of 2027 |
-| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Model and review done: Avoid at $18.66, 50 cents above the Watch limit |
+| 14 | [MOBI](../ideas/MOBI.md) (MOBI) | Nerve implant after stroke | $17.73 | about 70% | not given | Model and review done: Too dear at $18.66; range $8.66 to $13.70 (26 December, corrected sale multiples) |
 
 Values, signals and shared risks for the modelled names are in [summary.md](../../summary.md).
 
@@ -40,7 +40,7 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [Primoco UAV](../ideas/PRIUA.md) (PRIUA, Prague) | Certified patrol drones | CZK 558 | 49% | 15% | Model and review done: a narrow Avoid. The full model needs 24% and gives 5% for the big idea |
+| [Primoco UAV](../ideas/PRIUA.md) (PRIUA, Prague) | Certified patrol drones | CZK 558 | 49% | 15% | Model and review done: Watch, 22% above my range of CZK 342 to 456 (26 December, corrected sale multiples) |
 | ONWARD Medical (ONWD, Brussels) | Spinal implants after paralysis | €2.00 | 49% | 8% | Model and review done: Avoid. The full model needs 53% and gives 3% for the big idea |
 | [Innovacell](../ideas/504A.md) (504A, Tokyo) | Own muscle cells restore bowel control | ¥404 | 36% | 13% | Model and review done: Avoid at ¥420, a close call. A trial win in mid-2028 would lift my range to ¥310 to ¥413 |
 | [S.Biomedics](../ideas/304360.md) (304360, KOSDAQ) | New nerve cells for Parkinson's | ₩20,350 | 33% | 10% | Model and review done: Avoid at ₩20,100. Twelve patients so far; I give the drug a 9.5% chance |
@@ -50,7 +50,7 @@ Same day, four more studies, and this time one method for all of them ([brief](.
 | ProQR (PRQR, Nasdaq) | RNA editing | $0.79 | 17% | 4% | Too early. Data due in early January |
 | [Oculis](../ideas/OCS.md) (OCS, Nasdaq) | Saving nerve cells in the eye | $8.42 | 56% | 12% | Model and two reviews done: Watch at $8.34, only for the PIONEER-1 trial result. Too dear on price |
 | [StradVision](../ideas/475040.md) (475040, KOSDAQ) | Cameras that let cars see | ₩3,090 | 86% | 15% | Model and review done: Avoid at ₩3,090. The growth is mostly one contract with its largest owner |
-| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Model and two reviews done: Watch at SEK 191.20, 8% above my range of SEK 132 to 176, after I moved it to the donor numbers used for TransMedics |
+| [XVIVO](../ideas/XVIVO.md) (XVIVO, Stockholm) | Donor organs kept alive in transport | SEK 191.20 | 105% | 15% | Model and two reviews done: Start buying at SEK 191.20; range SEK 152 to 203, close to its top (26 December, corrected sale multiples) |
 | [Immatics](../ideas/IMTX.md) (IMTX, Nasdaq) | Reprogrammed T-cells | $6.37 | 160% | 15% | Model and review done: Avoid by 11 cents at $6.44. A trial win due in the first half of 2027 would lift my range to $4.74 to $6.33 |
 
 **Two lessons.** Japan publishes the peak sales it expects for each new treatment, and for the exciting cell and gene names they are tiny. South Korean small companies often sell bonds and preferred shares that turn into more shares when the price falls; that happened at five of them between August and November 2026.
@@ -78,7 +78,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 
 | Company | The big idea | Price | Odds the price needs | My odds | State |
 |---|---|---|---|---|---|
-| [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Model and review done: Watch at $3.46, only for the 2027 sales guide in late March. Far too dear on price |
+| [AIRO Group](../ideas/AIRO.md) (AIRO, Nasdaq) | Scouting drones used in Ukraine | $3.27 | 60% | 12% | Model and review done: Start buying at $3.46, very small position; range $3.24 to $4.97 (26 December, corrected sale multiples). Too dear by its own peers. Next: 2027 sales guide in late March |
 | [NioCorp](../ideas/NB.md) (NB, Nasdaq) | US mine for scandium, niobium and magnet metals | $2.45 | 64% | 12% | Model and review done, then left off: one mine, not a frontier company. Avoid at $2.47; look again when the US export bank decides |
 | Hyliion (HYLN) | Printed heat generators | see page | 64% | 8% | Watch: needs a paid commercial order |
 | SES AI (SES) | Lithium batteries | see page | 30% | 4% | Passed over: sales falling |
@@ -90,7 +90,7 @@ Same method ([brief](../US_AU_BRIEF.md)). All three are done.
 | [Allogene](../ideas/ALLO.md) (ALLO, Nasdaq) | Ready-made immune cells against lymphoma | $0.73 | 45% | 16% | Model done, two reviews: Watch at $0.747, one cent above my range of $0.55 to $0.74. One trial decides, and the cash may not last until its result |
 | [4D Molecular](../ideas/FDMT.md) (FDMT, Nasdaq) | One injection instead of years of eye needles | $9.39 | 64% | 18% | Model and review done: Watch at $9.48, for one trial result only (second quarter of 2027). On price alone it is too dear: my range is $4.78 to $6.37 |
 | [Cartesian](../ideas/RNAC.md) (RNAC, Nasdaq) | RNA cell therapy for muscle weakness | $5.55 | 43% | 11% | Model and review done: Avoid at $5.62, my range is $1.91 to $2.68. The deciding trial reports in early 2027, and even a win leaves my range under the price |
-| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model and review done: Watch at $98.80, 16% above my range of $62 to $83. The first 2027 sales guide in late February decides |
+| [TransMedics](../ideas/TMDX.md) (TMDX, Nasdaq) | Donor organs kept working | $98.64 | 138% | 30% | Model and review done: Start buying at $98.80, close to a coin toss; range $80 to $107 (26 December, corrected sale multiples). The first 2027 sales guide in late February decides |
 | [Perspective](../ideas/CATX.md) (CATX, Nasdaq) | Lead-212 cancer drugs | $0.75 | 1% | 4% | Not trusted: the score rewards its cash, which it will spend |
 
 No listed company makes only brain links.
@@ -101,8 +101,8 @@ No listed company makes only brain links.
 
 | Company | The product | Price | Sales growth | My return guess | State |
 |---|---|---|---|---|---|
-| [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Model and two reviews done: Watch at CHF 18.77, 2.5% above my range of CHF 13.73 to 18.31. Both reviewers turned down Start buying. Next test: results due 3 March 2027 |
-| [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Modelled and reviewed, then left off: Avoid on price (I would start buying at SEK 15 to 24), and no sourced case for something much bigger |
+| [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Model and two reviews done: Buy more at CHF 18.77 by the rule, first position only until the results; start range CHF 19.78 to 26.37, more CHF 15.30 to 19.78 (26 December, corrected sale multiples). Next test: results due 3 March 2027 |
+| [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Modelled and reviewed, then left off: Avoid on price (I would start buying at SEK 19 to 31), and no sourced case for something much bigger |
 | [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Modelled, not independently reviewed, then left off the dashboard: good company, but at the top of its cycle and with no robot sales. Watch on price at €23.55, my range is €15 to €20 |
 | [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Researched, then left off: AI servers made 71% of the growth, the last two booms ended in falls of about a quarter, and the surgery robot is under 4% of sales. Look again if robot shipments pass about 30 a year |
 
@@ -118,7 +118,7 @@ No listed company makes only brain links.
 | Eledon (ELDN, Nasdaq) | Safer drug after kidney transplants | $1.25 | 30% | 10% | Too early: money lasts into the second quarter of 2027 |
 | [Varjo](../ideas/VARJO.md) (VARJO, Helsinki) | Human-eye headsets for military training | €13.82 | 107% | 12% | Waiting for its results on 26 February 2027. It listed on 4 December, and its bank may support the price until about 28 December |
 
-Two names from the first shortlist are also back in the queue, because they fit the frontier brief and sales are growing fast: [Amprius](../ideas/AMPX.md) (AMPX, light silicon batteries for drones) and [BillionToOne](../ideas/BLLN.md) (BLLN, blood tests that count single DNA molecules). Amprius is done: Avoid at $8.23 after a review, start buying at $1.31 to $1.79. BillionToOne is done: Watch at $94.37 by a hair after a review, start buying at $55 to $77; the stricter test says Avoid.
+Two names from the first shortlist are also back in the queue, because they fit the frontier brief and sales are growing fast: [Amprius](../ideas/AMPX.md) (AMPX, light silicon batteries for drones) and [BillionToOne](../ideas/BLLN.md) (BLLN, blood tests that count single DNA molecules). Amprius is done: Avoid at $8.23 after a review, start buying at $1.39 to $1.88. BillionToOne is done: Watch at $94.37 by a hair after a review, start buying at $55 to $77; the stricter test says Avoid.
 
 After these two searches I also took three near misses from earlier pages for full research: [Lyntris](../ideas/LYNX.md) (LYNX, sensors and satellite payloads for missile defence), BioAge (BIOA, a pill against inflammation found by studying ageing, priced below its cash) and Wave Life Sciences (WVE, the first RNA editing shown in patients).
 
@@ -196,7 +196,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, December 2026 | Result | State |
 |---|---|---|---|---|
-| [DUG Technology](../ideas/DUG.md) (DUG, Sydney) | Software and supercomputers that picture rock deep underground | A$1.70 | About 12% a year if the average price comes true | On the dashboard, asked for by you: [write-up](../../companies/DUG/writeup.docx). Start buying at A$1.11 to 1.72, by two cents, so the evidence cannot separate it from Watch. My doubts: its customers are oil companies, and leases eat the cash |
+| [DUG Technology](../ideas/DUG.md) (DUG, Sydney) | Software and supercomputers that picture rock deep underground | A$1.70 | About 12% a year if the average price comes true | On the dashboard, asked for by you: [write-up](../../companies/DUG/writeup.docx). Start buying at A$1.15 to 1.77, by seven cents, so the evidence cannot separate it from Watch. My doubts: its customers are oil companies, and leases eat the cash |
 | Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | About 8% a year | Near miss, no page: thin profit |
 | STAAR (STAA) | Lens placed inside the eye | $25.09 | About 8% a year | Near miss, no page: 47% of last quarter's sales were in China |
 | Syndax (SNDX) | First drug to block menin in leukemia | $8.01 | About 4% a year | Near miss: rival drugs look stronger |

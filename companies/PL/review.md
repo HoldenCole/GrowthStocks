@@ -1,5 +1,42 @@
 # Skeptic review of PL and what changed
 
+**Where it stands: Avoid.** The price of $12.57 (24 December 2026) is 82% above the top of my start-buying range. With my own named peers it is Avoid too. The newest change is first. The older section stands as it was written then.
+
+# Year-five sale multiples, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs: the middle of what past companies sold for, by growth, gross margin and operating margin (`screen/frontier/multiples.md`, section 8). The inputs are in `data/processed/multiple_inputs.json`.
+
+| US$ per share, price 12.57 | Before | After | Test: my own peers |
+|---|---|---|---|
+| Sale multiple in FY32, times sales: bear / base / bull | 1.5 / 2.8 / 5.5 | 2.0 / 3.3 / 4.9 | 1.5 / 2.8 / 5.5 |
+| Bear / base / bull value | 1.43 / 3.29 / 10.71 | 1.59 / 3.53 / 10.06 | 1.45 / 3.25 / 10.64 |
+| Weighted value | 4.22 | 4.26 | 4.19 |
+| Start buying / buy more | 5.16 to 6.88 / 4.07 to 5.16 | 5.18 to 6.91 / 4.10 to 5.18 | 5.11 to 6.82 / 4.07 to 5.11 |
+| Shares in five years, bear / base / bull | 1.29 / 1.19 / 1.24 times | 1.25 / 1.30 / 1.25 times | as after |
+| Signal | Avoid | **Avoid** | **Avoid** |
+
+| Formula inputs, FY32 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, FY32 / FY33 | 1.1% / 1.1% | 9.9% / 8.7% | 17.1% / 14.7% |
+| Gross margin / operating margin after stock pay | 49% / -3% | 54% / 2% | 58% / 12% |
+| Lower quartile / middle / upper quartile | 1.5 / 2.5 / 4.0 | 2.0 / 3.3 / 5.4 | 3.6 / 4.9 / 6.8 |
+
+**Margins checked, because the formula counts them again.** Gross margin holds the full cost: staff, ground stations, satellite depreciation and stock pay. It was 56% in the last four quarters. Operating margin was -22%. The base gives 2% after stock pay of 9% and depreciation of 15% of sales. EBITDA before stock pay is then 26%, the company's own long-term target. I found no kind margin.
+
+**Industry ratio: 1.01, so no real change.** The ten peers this model already named sell at 0.54 to 6.15 times the formula (`data/processed/industry_peers.csv`). BlackSky, the closest, sells at 0.72 and Spire at 1.01. The word was Avoid before this step and is Avoid after it. The evidence behind the ratio is thin.
+
+**Shares.** The base now sells 43.5M shares in FY29 to FY31, at the lower of the price path and what the case is worth (NewShares tab). That takes the base from $3.62 to $3.53. Planet's own count grew 1.41 times in the last five years.
+
+**The bear against the record.** My bear ends at 19% of today's price in five years. The record's worst 30% of loss-makers of this size kept 53%. Bear sales are 1.13 times today's, against 1.4 in the record. At 1.4 times it would still end near 23%. The gap comes from the start: 11 times sales. I leave it.
+
+**The chance of losing half** is about 35% (`shared/scripts/half.py`, the same sum for every company): 48% from my own cases, 21% from past companies of its kind.
+
+**Is the range too low?** The owner once said so. Planet sells today at 1.75 times what the formula gives with the growth analysts expect. If buyers keep all of that premium for five years, the top of the range is $9.08, still Avoid. Multiples would have to be about three times the formula's to reach $12.57. DigitalGlobe, the listed image company before Planet, sold at 0.51 to 1.25 times the formula in 2013 to 2016. So I do not think the rule is wrong here. The price asks for sales my bull case does not reach: about $2.4B in FY32 at the base multiple.
+
+**Also moved:** the price, from $12.82 (23 December) to $12.57. The model now takes sale multiples on sales in every case. The old multiples of EBITDA stay on the SumOfParts tab as a test.
+
+# First review, 24 December 2026
+
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the base cash flow model independently and matched the workbook ($1.69 against $1.68), then raised 14 objections. Weighted value moved from $4.45 to $4.22 and the buy price from $3.34 to $3.16. With my 7% odds of the frontier case the figures are $5.91 and $4.43. The verdict stays Avoid.
 
 | Value per share | Bear | Base | Bull | Weighted | Buy below |

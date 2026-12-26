@@ -50,3 +50,26 @@ Every input was written down with its evidence in `data/spot_check.md` before th
 **Not confirmed.** The two Airbus price lists: I saw them only in search extracts, and the later one has no date. The number of satellites the contract needs is secret. QPS does not publish its image volumes. Capella's yearly sales are my sum from under six months. The final defence budget for April 2027 on was not out in my searches.
 
 **Strongest argument against my verdict, which I accept as unresolved:** the lower image volumes alone decide between Avoid and Watch. They rest on one rival's half-year and on one other's words, because QPS publishes nothing. The new plan also puts three times the present money into image satellites. If a renewal were certain and QPS kept about a quarter of that growth in base, a fee half again as large, today's price would be inside my start range.
+
+## 26 December 2026: the sale multiple no longer comes from the model's own cash flows
+
+A fault shared by several companies on the list. The 2032 and 2037 sale multiples were this model's own later cash flows, valued at a buyer's 8%. So the "sale" was the cash flow method a second time, at a lower discount rate. The rule for every company is now the same: the middle of what past companies sold for with this case's growth, gross margin and operating margin (PastPrices tab, live), times a small industry ratio. The inputs were written down before the run, in `data/processed/multiple_inputs.json`. It took two runs, because the industry ratio was added to the rule after the first.
+
+| Per share, ¥ | 25 December, price 1,350 | First run, price 1,328: past prices | Second run: industry ratio and price of new shares |
+|---|---|---|---|
+| Sale multiple 2032, base / bull | 2.13 / 5.01 | 2.03 / 4.28 | 1.99 / 4.22 |
+| Bear / base / bull value | 246 / 520 / 1,562 | 246 / 526 / 1,413 | 246 / 495 / 1,400 |
+| Weighted value | 646 | 620 | 601 |
+| Weighted value with my 4% odds of the big idea | 757 | 731 | 713 |
+| Top of the start range | 894 | 834 | 815 |
+| Signal | Avoid | Avoid | Avoid |
+
+- **Multiples.** Bear 0.5 before and after: its fleet runs off, and the formula is not made for that. For 2037 the base goes from 1.80 to 3.45 and the bull from 3.91 to 5.39. These move only the ten-year return.
+- **Industry ratio.** Seven satellite firms against the formula: Axelspace 0.51, BlackSky 0.71, JSAT 0.88, Satellogic 0.95, Spire 1.01, Planet 1.75, Synspective 5.27. The middle, 0.95, takes 2% off, or about ¥3 a share. The evidence is thin.
+- **Margins checked.** Satellite wear, ground stations and staff are all in the gross margin. Operating margin is after stock pay. No grants are left. The base margin of 4% is a trough, so it is low rather than kind.
+- **Shares.** 1.01 times today's in base and 1.06 in bull was too few. QPS grew its count 1.54 times in under three years. Now 1.30 and 1.20. **A fault of my first run:** the base sold those shares at the market path, about ¥1,080, while the case itself says a share is worth about ¥700 by then. That made ¥28 of value from nothing. They now sell at the lower of the two. The bear sells nothing.
+- **My own named prices, for the test.** Four times sales in base and 6.4 in bull, the middle and the upper quarter of the eleven deals and low prices on the Exit tab. Top of the range 1,033. Still an Avoid, but a Watch needs only 1,062.
+- **The bear.** Its 2032 price is 0.24 of today's. The worst 30% of past small loss-makers came to 0.22 on average, and of past earners to 0.68. I keep it, because the case is a lost contract.
+- **Chance of losing half.** About 25%, by the one sum for all companies (`shared/scripts/half.py`): 44% from my three cases, 10% from past companies that earn money. I think that is low. QPS counts as an earner only because of grants. As a loss-maker with sales under $100M the record would be 52%, and the answer nearer 50%.
+- **Price of new shares, checked again under the last rule.** The base needs no money: without new shares its cash is lowest at ¥5.3B, above the ¥3B floor. The bull needs about ¥7.4B in FY30 and FY31. There its own worth held the price 1% and 5% below the market path. Undoing that adds about ¥0.5 to the weighted value, less than 0.1%. So I left the model.
+- **Is the rule wrong here?** Not by much. The case's own cash flows give nearly the same as the rule in base. Named deals give twice as much, but they include a private round at 40 times sales and buyers who paid in their own shares.

@@ -1,0 +1,152 @@
+{
+ "written": "26 December 2026, 02:03 UTC, before any run of the changed workbook",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version, point 3 as of 26 December 2026)",
+ "unit": "enterprise value over sales of the business without the station. The Starlab tab adds the station on its own, as before. \"old_multiple_ev_sales\" counts the station inside; \"own_peer_multiple_for_the_test\" is the old multiple without it",
+ "how_old_multiples_were_set": "Bear 0.9 times sales, a break-up. Base 15 and bull 18 times EBITDA before stock pay, on the average margin of FY31 and FY36: 1.12 and 2.78 times sales. That average came from the later years of the model itself, which the rule no longer allows",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 317.6,
+    "growth": -0.0274,
+    "growth_year_after": -0.0154,
+    "gross_margin_full_cost": 0.112,
+    "operating_margin_after_stock_pay": -0.1647,
+    "formula_middle_without_industry": 1.48,
+    "formula_middle": 1.491,
+    "lower_quartile": 0.909,
+    "upper_quartile": 2.43,
+    "factor": 0.8,
+    "multiple_used": 1.19,
+    "old_multiple_ev_sales": 0.878,
+    "own_peer_multiple_for_the_test": 0.9
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 309.9,
+    "growth": 0.028,
+    "growth_year_after": 0.028,
+    "gross_margin_full_cost": 0.1398,
+    "operating_margin_after_stock_pay": -0.1214,
+    "formula_middle_without_industry": 1.658,
+    "formula_middle": 1.67,
+    "lower_quartile": 1.019,
+    "upper_quartile": 2.722,
+    "factor": 0.8,
+    "multiple_used": 1.34,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 5.352,
+   "sales_y5_over_last_12_months": 1.2,
+   "five_year_worth_before": 0.0
+  },
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 747.5,
+    "growth": 0.0959,
+    "growth_year_after": 0.0744,
+    "gross_margin_full_cost": 0.213,
+    "operating_margin_after_stock_pay": -0.058,
+    "formula_middle_without_industry": 1.922,
+    "formula_middle": 1.937,
+    "lower_quartile": 1.181,
+    "upper_quartile": 3.157,
+    "factor": 1,
+    "multiple_used": 1.94,
+    "old_multiple_ev_sales": 1.261,
+    "own_peer_multiple_for_the_test": 1.121
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 1090.4,
+    "growth": 0.0659,
+    "growth_year_after": 0.0659,
+    "gross_margin_full_cost": 0.2399,
+    "operating_margin_after_stock_pay": 0.0275,
+    "formula_middle_without_industry": 2.022,
+    "formula_middle": 2.038,
+    "lower_quartile": 1.243,
+    "upper_quartile": 3.321,
+    "factor": 1,
+    "multiple_used": 2.04,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 2.31,
+   "sales_y5_over_last_12_months": 2.83,
+   "five_year_worth_before": 0.13
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 1216.9,
+    "growth": 0.1404,
+    "growth_year_after": 0.1581,
+    "gross_margin_full_cost": 0.2754,
+    "operating_margin_after_stock_pay": 0.0528,
+    "formula_middle_without_industry": 2.743,
+    "formula_middle": 2.763,
+    "lower_quartile": 2.017,
+    "upper_quartile": 3.869,
+    "factor": 1,
+    "multiple_used": 2.76,
+    "old_multiple_ev_sales": 3.331,
+    "own_peer_multiple_for_the_test": 2.777
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 2089.0,
+    "growth": 0.0838,
+    "growth_year_after": 0.0838,
+    "gross_margin_full_cost": 0.2892,
+    "operating_margin_after_stock_pay": 0.099,
+    "formula_middle_without_industry": 2.576,
+    "formula_middle": 2.596,
+    "lower_quartile": 1.895,
+    "upper_quartile": 3.634,
+    "factor": 1,
+    "multiple_used": 2.6,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 1.197,
+   "sales_y5_over_last_12_months": 4.61,
+   "five_year_worth_before": 3.123
+  }
+ },
+ "industry_ratio": {
+  "value": 1.023,
+  "counts_as": 1.008,
+  "file": "data/processed/industry_peers.csv",
+  "list": "All eleven listed peers the model named before 26 December 2026, none left out. The list was fixed before I worked out a ratio. I had already seen most of these ratios in the Planet Labs file, so the full old list is the safeguard, not my ignorance"
+ },
+ "exception": {
+  "used": false,
+  "why": "No fact about Voyager alone that three named companies share. The station is valued on its own"
+ },
+ "margins_checked": {
+  "gross_margin": "After stock pay in cost of sales and after 70% of depreciation. The other 30% (offices) sits in overhead. With all of it in cost of sales the base would be 20.2%, not 21.3%, and its multiple 1.91, not 1.94",
+  "operating_margin": "After stock pay, depreciation, amortization and all research. Nothing is capitalized as development. Base -5.8%, bull 5.3%. Station spending is outside the forecast"
+ },
+ "bear": {
+  "factor": "0.8: the company loses money, on sales of $223M in the last twelve months ($264M with Astrobotic)",
+  "record_row": "Loss, sales of $100M or more, worst 35%: worth 0.59 of the start after five years",
+  "worth_before": 0.0,
+  "sales": "FY31 sales are 1.2 times the last twelve months. The bear ends near zero because $862.5M of notes ranks ahead of the shares, not because of the multiple. At 1.19 times sales the whole business is worth about $380M. I leave it"
+ },
+ "shares": {
+  "today_m": 59.2,
+  "before": {
+   "Bear": 5.352,
+   "Base": 2.31,
+   "Bull": 1.197
+  },
+  "how_first_run": "Base and bull already have at least 1.3 and 1.2 times the shares, so no sales are added. From FY28 every new share is priced at the lower of the market path (equal yearly steps from today to the year-five price) and the own worth of the case today grown at 11% a year. The old path used only the market path",
+  "second_run_written": "26 December 2026, 02:24 UTC, before the second run (guide point 6 as changed that day)",
+  "price_rule": "(a) Shares sold for a need in the case's own cash plan: the market path, equal yearly steps from today's price to the case's year-five price, then to its year-ten price, less 10%. (b) Stock pay, and shares added to match the record: the lower of that path and the case's own worth today grown at the discount rate. Stock pay alone keeps a floor of 3.5% of today's price. The path makes a floor needless for share sales, but stock pay at the worth of a case that is worth cents would multiply the share count without end",
+  "discount": "10% for discount and fees is my judgment. nLIGHT sold 12% below the last sale in February 2026 and paid 5% in fees (companies/LASR/data/research.md). ONWARD sold 4.8% to 25% below, average 14%. Intuitive Machines sold at 15.12 on 25 February 2026, 5% below that day's close of 15.89 and 20% below the day before. Sales drip by drip cost up to 3%",
+  "which": "All sales are for needs (a)",
+  "from_year": "2027 in every case, bear included"
+ },
+ "chance_of_losing_half": "shared/scripts/half.py",
+ "circle": "None. Growth and margins do not depend on the multiple. The multiple moves the price of new shares, and so the share count"
+}

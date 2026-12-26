@@ -1,0 +1,174 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, second version; formula: shared/scripts/fair_multiple.py",
+ "year_five": "2031. Year six is 2032",
+ "margins_checked": "The company prints no cost of sales, so the model's gross margin of 94% leaves out the staff who do the work. That is too kind, and a kind margin counts twice. The last printed gross margins, with staff in them, were 11.7% in 2022 and 25.5% in 2021 (https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230403003581), when nearly all sales were development work. For the formula I add the staff that follows the number of jobs (the model's own line, half of the team at a full load), with its share of rent and equipment wear. That gives 61% in base and 56% in bull. The other half of the team stays in research and overhead. The operating margin counts every cost, rent and stock pay in it (3.0% of sales in base, 2.5% in bull)",
+ "cases": {
+  "Bear": {
+   "old_multiple": "0.8 times sales",
+   "rule_result": "0.8, kept, and it never counts",
+   "why": "The bear is a sale or a closing in every route (weight 100%), which the guide exempts. Its value is what a buyer pays for the software and the cash left"
+  },
+  "Base": {
+   "growth_y": 0.142,
+   "growth_next": 0.1148,
+   "gross_margin_full_cost": 0.6055,
+   "gross_margin_as_printed": 0.9384,
+   "operating_margin": 0.0207,
+   "formula_middle": 3.97,
+   "formula_on_printed_margin": 4.58,
+   "old_multiple": "12 times EBITDA after rent, which is 1.53 times sales",
+   "how_old_was_set": "My judgment: the same 12 times in base and bull, checked against six named firms",
+   "exception_used": false,
+   "rule_result": 3.97,
+   "own_multiple": 3.2,
+   "own_how": "Middle of the six named firms on the PeerSets tab"
+  },
+  "Bull": {
+   "growth_y": 0.1903,
+   "growth_next": 0.1612,
+   "gross_margin_full_cost": 0.5624,
+   "gross_margin_as_printed": 0.9341,
+   "operating_margin": 0.1656,
+   "formula_middle": 5.38,
+   "formula_on_printed_margin": 6.61,
+   "old_multiple": "12 times EBITDA after rent, which is 3.05 times sales",
+   "how_old_was_set": "As the base",
+   "exception_used": false,
+   "rule_result": 5.38,
+   "own_multiple": 7.55,
+   "own_how": "Upper quarter of the same six"
+  }
+ },
+ "exception": {
+  "question": "Do firms that sell sensing chips or software to carmakers sell for less than growth and margins say?",
+  "test_written_first": "At least three named companies, and the middle of the whole kind must sit clearly on one side of the formula. The formula is run on each one's own last twelve months, with last year's growth for both years. All are counted as making no operating profit, and a missing gross margin as the lowest the formula takes",
+  "companies": [
+   {
+    "company": "Mobileye",
+    "ev_sales": 1.33,
+    "formula": 2.61,
+    "link": "https://stockanalysis.com/stocks/mbly/statistics/"
+   },
+   {
+    "company": "Horizon Robotics",
+    "ev_sales": 10.12,
+    "formula": 8.43,
+    "link": "https://stockanalysis.com/quote/hkg/9660/statistics/"
+   },
+   {
+    "company": "Ambarella",
+    "ev_sales": 2.83,
+    "formula": 3.78,
+    "link": "https://stockanalysis.com/stocks/amba/statistics/"
+   },
+   {
+    "company": "Hesai",
+    "ev_sales": 3.56,
+    "formula": 4.51,
+    "link": "https://stockanalysis.com/stocks/hsai/statistics/"
+   },
+   {
+    "company": "Arbe",
+    "ev_sales": 8.88,
+    "formula": 6.54,
+    "link": "https://stockanalysis.com/stocks/arbe/statistics/"
+   },
+   {
+    "company": "Innoviz",
+    "ev_sales": 0.23,
+    "formula": 1.67,
+    "link": "https://stockanalysis.com/stocks/invz/statistics/"
+   }
+  ],
+  "date": "24 December 2026",
+  "result": "Not met. Two above, four below, middle ratio 0.77"
+ },
+ "shares": {
+  "basis": "shares in 2031 over the 53.851M in issue on 30 September 2026",
+  "before": {
+   "Bear": 1.05,
+   "Base": 25.4,
+   "Bull": 1.31
+  },
+  "past_companies": 1.3,
+  "best_fifth": 1.2,
+  "rule_result": "Left as they are. Both cases already sell more shares than the usual figure, because the company runs out of money. New shares sell at what each case is worth, less 20%, so the base count falls when its multiple rises",
+  "own_source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000012"
+ },
+ "bear_against_record": {
+  "record_row": "Loss-maker with sales under $100M, worst 35%: 0.26 of today's price in five years",
+  "mine": 0.16,
+  "reading": "Below the record. The case is a stop, with one buyer or none"
+ },
+ "chance_of_losing_half": {
+  "stated": "about 50%, from shared/scripts/half.py",
+  "replaces": "my own 70%, and before that 30%"
+ },
+ "year_ten": {
+  "Base": {
+   "growth_y": -0.0377,
+   "growth_next": 0.025,
+   "gross_margin_full_cost": 0.6404,
+   "gross_margin_as_printed": 0.9423,
+   "operating_margin": 0.1071,
+   "formula_middle": 3.65,
+   "formula_on_printed_margin": 4.0
+  },
+  "Bull": {
+   "growth_y": -0.0088,
+   "growth_next": 0.025,
+   "gross_margin_full_cost": 0.6434,
+   "gross_margin_as_printed": 0.9444,
+   "operating_margin": 0.3175,
+   "formula_middle": 5.27,
+   "formula_on_printed_margin": 5.73
+  },
+  "old": "10 times EBITDA after rent"
+ },
+ "circle": "None in the multiple: growth and margins do not depend on it. It moves the price at which new shares are sold, and so the share count. sensitivity.py --path settles that",
+ "odds_of_routes": {
+  "written": "26 December 2026, second round, before any run with new odds. The first text (55% kept, because new shares would sell below the 100 won par value) is replaced: that reason is gone, since they now sell near 260 won",
+  "question": "Base case. The company is still running in 2027 and needs money. How often does the money fail to come?",
+  "cash_against_burn": "70.2B won on 30 September 2026, 5.3B of it for a bond, 15.5B used in the third quarter: about four quarters. The base needs 35B in 2027 and about 52B by 2030, a fifth and a third of today's market value. So it must raise. It cannot wait",
+  "par_value": "Par is 100 won. Today's price is 3,090 and the price in the base is about 260. The par rule stops nothing at either price",
+  "under_1000_won": "Since July 2026 a share under 1,000 won for 30 trading days is put on watch, and is removed if it does not recover within 90. One merger of shares, up to 10 for 1, is allowed in that time if none was done in the year before. At 260 won that lifts the price above 1,000. So the rule makes money harder to get, but it does not end the company. https://www.dt.co.kr/article/12062253 (13 May 2026)",
+  "past_listings_that_raised": "171 firms listed on KOSDAQ's technology route in 2021 to 2025. 27 of them later sold shares to the public or to all holders. Private sales are not counted, so the true number is higher. Some sales were 40% to 60% of the shares. https://www.the-stock.kr/news/articleView.html?idxno=31837 (20 January 2026)",
+  "past_listings_that_ended": "300 firms listed on that route since 2005 and 5 were removed. https://view.asiae.co.kr/article/2026090409151204545 (4 September 2026). 18 were on the exchange's watch list in March 2026, mostly for losses or lost capital. https://news.nate.com/view/20260309n04039 (9 March 2026)",
+  "found_no_case": "I found no firm on this route that chose to close and pay out its holders",
+  "small_loss_makers": "Record: 36% lost half in five years and 19% lost 80% (screen/frontier/multiples.md, section 8). They mostly fell. They did not mostly close",
+  "for_and_against": "For: Aptiv holds 36%, is locked to June 2029 and builds its next camera on this software. Against: Mobile Appliance, in the same business, could not close a sale of shares and a convertible in October 2026",
+  "sum": "Low: 5 ended against 27 that raised, 5/32 = 16%. High: count all 18 on the watch list as ended too, 23/50 = 46%. Middle 31%. The periods differ and the lists may overlap, so this is a guide, not a measurement. For and against roughly cancel, so I add nothing",
+  "set": "The board stops at the end of 2026: 15%, unchanged, its reason was never the price of new shares. Of the 85% left, 31% fail: 26%, rounded to 25% for a stop at the end of 2027 (was 55%). Carry on with new shares: 60% (was 30%)",
+  "known_before_the_run": "An earlier rerun showed that the two routes are worth nearly the same (294 and 293 won), so I knew that the value would hardly move. The start range moves a little, because more of the value then rests on the 2031 multiple",
+  "bear_and_bull": "Not changed. In the bear Aptiv, the natural buyer of new shares, is gone",
+  "later_the_same_day": "New shares now sell on the market price path, about 2,440 won in 2027, not 260. The odds did not use that price and stay"
+ },
+ "industry_ratio": {
+  "added": "26 December 2026, second step, before the run that uses it (MODEL_GUIDE point 3)",
+  "file": "data/processed/industry_peers.csv",
+  "list_chosen_how": "The six driver-assistance firms on the PeerSets tab. Nothing added or dropped",
+  "ratios": {
+   "Innoviz": 0.14,
+   "Mobileye": 0.47,
+   "Hesai": 0.85,
+   "Ambarella": 0.97,
+   "Horizon Robotics": 0.99,
+   "Arbe": 1.32
+  },
+  "middle": 0.91,
+  "factor": 0.969,
+  "final_multiple_2031": {
+   "Bear": 0.8,
+   "Base": 3.85,
+   "Bull": 5.21
+  },
+  "final_multiple_year_ten": {
+   "Bear": 0.8,
+   "Base": 3.54,
+   "Bull": 5.11
+  },
+  "warning": "Thin evidence. For some peers no forecast exists, so last year's growth stands in for both years (see the file)"
+ },
+ "price_of_new_shares": "Kind (a), shares that fund a need: base 52B, bull 20B and a 20B convertible. Market path in even yearly percentage steps to the case's own 2031 price if it carries on, less 20%. Stock pay at the lower of path and worth"
+}

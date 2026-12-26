@@ -32,7 +32,7 @@ def run(job, full=False):
         return g('val'), lc, g('pvexit')
 SCR = sys.argv[1] if len(sys.argv) > 1 else None
 # The big idea run like the other cases: the bull's costs, dates and market (57B in 2036, the size Infleqtion's memo uses), with a 25% share instead of 14%. The only other change is the price at which shares are sold.
-IDEA = dict(ft_sh=.25, px_index=[1, 1.1, 1.3, 1.7, 2.3, 3.0, 3.3, 3.6, 3.9, 4.2, 4.5])
+IDEA = dict(ft_sh=.25, exit_s5=12, exit_s10=12, px_index=[1, .899, .868, .927, 1.024, 1.092, 1.664, 2.517, 3.780, 5.642, 8.380])
 if len(sys.argv) > 2 and sys.argv[2] == 'idea':
     for nm, ch in (('idea', IDEA), ('idea, margin allowed to reach 35%', dict(IDEA, tm=.35, cm=.42)), ('idea at a 71B market', dict(IDEA, fm_cap=145))): print(nm, run(('Bull', ch), True))
     sys.exit()
@@ -44,7 +44,7 @@ if __name__ == '__main__':
     for s in shs:
         for k in caps: J['b', s, k] = ('Bull', dict(arr=2030, ft_sh=s, fm_cap=k))
     one = [('Base case as published', {}), ('Machines pay two years sooner (2030)', dict(arr=2030)), ('Machines pay two years later (2034)', dict(arr=2034)), ('Market half as big', dict(fm_cap=35)), ('Market 65% bigger', dict(fm_cap=115)), ('Share 5% instead of 10%', dict(ft_sh=.05)), ('Share 20% instead of 10%', dict(ft_sh=.20)),
-           ('Kept from each extra dollar after 2036: 5 points less', dict(cm=.28)), ('Kept from each extra dollar after 2036: 5 points more', dict(cm=.38)), ('Mature operating margin 30% instead of 22% (little effect: the margin only reaches about 22%)', dict(tm=.30)), ('Fixed R&D 20% lower', dict(rd=('x', .8))), ('Fixed R&D 20% higher', dict(rd=('x', 1.2))), ('Twice as many Helios and Sol orders', dict(pre_n=('x', 2))), ('Discount rate 11%', dict(wacc=.11)), ('Discount rate 13%', dict(wacc=.13)), ('Year-5 multiple 9x sales', dict(exit_s5=9)), ('Year-5 multiple 27x sales', dict(exit_s5=27))]
+           ('Kept from each extra dollar after 2036: 5 points less', dict(cm=.28)), ('Kept from each extra dollar after 2036: 5 points more', dict(cm=.38)), ('Mature operating margin 30% instead of 22% (little effect: the margin only reaches about 22%)', dict(tm=.30)), ('Fixed R&D 20% lower', dict(rd=('x', .8))), ('Fixed R&D 20% higher', dict(rd=('x', 1.2))), ('Twice as many Helios and Sol orders', dict(pre_n=('x', 2))), ('Discount rate 11%', dict(wacc=.11)), ('Discount rate 13%', dict(wacc=.13)), ('Year-5 multiple 5.82x sales, the lower quartile', dict(exit_s5=5.82)), ('Year-5 multiple 15.55x sales, the upper quartile', dict(exit_s5=15.55)), ('Year-5 multiple 18x sales, my own before 26 December', dict(exit_s5=18))]
     for a, d in one: J['o', a] = ('Base', d)
     for w in (.10, .11, .13): J['w', w] = (None, dict(wacc=w))
     with ProcessPoolExecutor(1) as ex: O = dict(zip(J, ex.map(run, J.values())))

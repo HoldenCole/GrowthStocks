@@ -1,6 +1,6 @@
 # Mobia Medical (MOBI): real growth, bought at a loss, with payers who can stop it
 
-> **Verdict: AVOID at {{price:px2}}, by {{(price-1.25*ZV('start',2))*100:n}} cents.** Too dear, but worth following. Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the implant becomes part of normal stroke care. Look again after the first 2027 sales guide in February and Medicare's payment proposal in July. Confidence: medium that the price is too high, low on the exact value, because the company does not say who pays or how often insurers approve. Prices as of {{date:d}}.
+> **Verdict: AVOID at {{price:px2}}, by {{price-1.25*ZV('start',2):px2}}.** Too dear, but worth following. Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds that the implant becomes part of normal stroke care. Look again after the first 2027 sales guide in February and Medicare's payment proposal in July. Confidence: medium that the price is too high, low on the exact value, because the company does not say who pays or how often insurers approve. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -12,33 +12,37 @@
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 | Sales growth a year to 2031 | -1% | 27% | 41% | |
 
-**Why not buy?** Only one of my three cases pays more than today's price. The weighted return is about {{V('irr5','W'):p}} a year over five years, against 4.9% on a five-year Treasury bond. There is a {{V('prob','Bear'):p}} chance of losing nearly nine tenths of the money. The shares have about doubled in three months.
+**Why not buy?** Even my bull case is worth slightly less than today's price. The weighted return is about {{V('irr5','W'):p}} a year over five years, against 4.9% on a five-year Treasury bond. The bear case, at {{V('prob','Bear'):p}}, is worth {{V('val','Bear'):px2}}. {{HALF}} The shares have about doubled in three months.
 
-**How sure is that signal? It sits near a line.** Watch means up to 25% above the top of my start range, so up to {{1.25*ZV('start',2):px2}}. At {{price:px2}} the shares are just past it. Two dollars either way does not change the advice, which is not to buy. The rows in bold below would change the word.
+**How sure is that signal?** Watch means up to 25% above the top of my start range, so up to {{1.25*ZV('start',2):px2}}. At {{price:px2}} the shares are past it. The rows in bold below would change the word.
 
 | One change at a time | Weighted value | Start buying | Verdict |
 |---|---|---|---|
 | **As built** | {{V('val','W'):px2}} | {{ZV('start',0):px2}} to {{ZV('start',2):px2}} | Avoid |
-| Bull case certain | $23.37 | $18.24 to $33.62 | **Start** |
-| All private plans approve 80% from 2028, base and bull | $11.54 | $10.29 to $16.49 | **Watch** |
-| Analysts are right on sales to 2030, base case | $11.23 | $10.03 to $16.02 | **Watch** |
-| Bull 5 points higher, bear 5 lower | $10.90 | $9.58 to $16.05 | **Watch** |
-| Profit margin of the big idea 28%, not 20% | $9.85 | $9.26 to $14.99 | **Watch** |
-| The 2027 share sale is done at today's price, base case | $10.15 | $9.03 to $14.96 | **Watch** |
-| Medicare keeps its rate for good, every case | $10.15 | $9.05 to $14.92 | Avoid |
-| Territories get no busier than today, base case | $9.59 | $8.59 to $14.19 | Avoid |
-| Base sales multiple of 1.4x, like Inspire today | $9.32 | $8.41 to $13.76 | Avoid |
-| Discount rate 14%, not 12% | $8.83 | $7.79 to $13.03 | Avoid |
-| Medicare cuts its rate in 2028, every case | $8.60 | $7.81 to $12.87 | Avoid |
-| Bull sales multiple of 5.0x, not 6.5x | $8.24 | $7.63 to $12.19 | Avoid |
-| Base case certain | $3.91 | $3.05 to $5.64 | Avoid |
-| Bear case certain | $2.21 | under $1 | Avoid |
+| Bull case certain | $18.51 | $14.59 to $26.36 | **Start** |
+| Analysts are right on sales to 2030, base case | $12.21 | $10.89 to $17.04 | **Watch** |
+| Bull sales multiple of 6.2x, not 5.2x | $10.51 | $9.41 to $15.19 | **Watch** |
+| Odds of the big idea 10%, not 3% | $9.50 | $10.78 to $15.46 | **Watch** |
+| All private plans approve 80% from 2028, base and bull | $10.70 | $9.81 to $14.79 | Avoid |
+| Bull 5 points higher, bear 5 lower | $10.24 | $9.20 to $14.81 | Avoid |
+| Medicare keeps its rate for good, every case | $9.89 | $9.01 to $14.18 | Avoid |
+| The 2027 share sale is done at today's price, base case | $9.75 | $8.86 to $14.07 | Avoid |
+| Bear sale at 0.6x sales, like Nevro, not 1.5x | $9.00 | $8.19 to $13.23 | Avoid |
+| Territories get no busier than today, base case | $8.97 | $8.27 to $12.85 | Avoid |
+| Medicare cuts its rate in 2028, every case | $8.72 | $7.98 to $12.82 | Avoid |
+| Discount rate 14%, not 12% | $8.55 | $7.71 to $12.33 | Avoid |
+| Bull sales multiple of 4.2x, not 5.2x | $8.47 | $7.92 to $12.04 | Avoid |
+| Base sales multiple of 1.4x, like Inspire today | $8.38 | $7.85 to $11.89 | Avoid |
+| Base case certain | $6.72 | $5.19 to $9.79 | Avoid |
+| Bear case certain | $3.62 | about $1 | Avoid |
 
-Each row changes one input. My odds and the price of new shares stay as built, unless the row says otherwise.
+Each row changes one input. My odds and the price of new shares stay as built, unless the row says otherwise. The sale multiple follows the rule again if growth or margins change.
 
-**A stricter test agrees.** It draws patients and insurers together, but Medicare's rate and the device price apart, so that not everything goes wrong or right at once. It gives a weighted value of $8.30 and a start range of $7.56 to $12.51.
+**A stricter test agrees.** It draws patients and insurers together, but Medicare's rate and the device price apart, so that not everything goes wrong or right at once. It gives a weighted value of $8.31 and a start range of $7.68 to $12.23.
 
-**What you should know about my first draft.** It said Watch at $17.73, by 16 cents. After I saw that result I cut two profit margins, the one in the big idea from 28% to 24% and the bull's from 22% to 20%. The first cut alone turned Watch into Avoid. I then put both back and did not say so. An outside review caught it. This version uses 20% for both, the only figure I can source. I wrote down every input before running it, and changed none after.
+**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base rose from 3.4 to {{K('exit_s5','Base'):n1}} times and the bear sale from 0.6 to {{K('sale_x'):n1}}. The bull fell from 6.5 to {{K('exit_s5','Bull'):n1}}. That already takes off 6%, because my fourteen listed peers sell below the rule. The weighted value fell from $9.85 to {{V('val','W'):px2}} and the start range from $8.80 to $14.53 down to {{ZV('start',0):px2}} to {{ZV('start',2):px2}}. The word is Avoid before and after, and with my own peer multiples.
+
+**What you should know about my first draft.** It said Watch, by 16 cents. After I saw that, I cut two profit margins, then put both back and did not say so. An outside review caught it (review.md).
 
 The market values the company at about {{mktcap:m}}, or {{ev:m}} after its net cash. I count {{shares:n1}}M shares, with options by the accounting method. Counting every award in full gives 40.8M.
 
@@ -86,7 +90,7 @@ If the rate fell, the device price would have to drop 25% to make such a hospita
 - **For falling.** Mobia's prospectus says these groups normally last two to three years. Medicare refused again to create a higher permanent group. And from 2028 it can count Mobia's claims without the sleep-apnoea implants.
 - **The record.** I can source seven yearly reviews of these devices. One brought a cut, of about $10,000. That is one in seven.
 
-If the cut comes, Mobia gives back half the hospital's shortfall in price, and some hospitals stop. I weight this by its chance. If it came in 2028 in every case, the weighted value would fall from {{V('val','W'):px2}} to $8.60. If it never came, it would be $10.15.
+If the cut comes, Mobia gives back half the hospital's shortfall in price, and some hospitals stop. I weight this by its chance. If it came in 2028 in every case, the weighted value would fall from {{V('val','W'):px2}} to $8.72. If it never came, it would be $9.89.
 
 ## Payers, one by one
 
@@ -119,7 +123,7 @@ I looked at every US device maker in SEC data that first passed $40M to $80M of 
 
 **The closest match is a point between NeuroPace and Silk Road, with the CVRx risk on top.** It is not Inspire yet. Like for like, over a full year and on year-end territories, Mobia sells $1.23M per territory against Inspire's $1.10M in 2018. But it spends $2.4M per territory where Inspire spent $1.2M.
 
-**CVRx, checked.** The shares closed at $0.44 on 24 December. With 28.5M shares, $58.7M of cash and $58.7M of debt, the whole business is valued at about $13M, or 0.2 times sales of $60M. Part of that is fear about its loan, so it is not a clean guide to what a stalled Mobia would fetch. Mobia has far more cash than debt. In my bear case the board sells for 0.6 times sales plus its cash, which is what Globus paid for Nevro.
+**CVRx, checked.** The shares closed at $0.44 on 24 December. With 28.5M shares, $58.7M of cash and $58.7M of debt, the whole business is valued at about $13M, or 0.2 times sales of $60M. Part of that is fear about its loan, so it is not a clean guide to what a stalled Mobia would fetch. Mobia has far more cash than debt. In my bear case the board sells for {{K('sale_x'):n1}} times sales plus its cash. That is kinder than the 0.6 times Globus paid for Nevro.
 
 ## Where I differ from the market
 
@@ -170,7 +174,7 @@ Mobia sells one product in one country. Vivistim is a small generator in the che
 
 **Safety reporting.** In March 2026 the FDA faulted Mobia for late reports of injuries. The database shows 15 reports from 2023 to 2025 and 66 in 2026. Late filing may explain part of that jump.
 
-**Patents.** Twelve licensed US patents expire from 2029 to 2032. One owned patent on the wire runs to 2039. Mobia has asked for up to 1,359 extra days on one core patent, which would take it from January 2032 to about October 2035. The patent office lists the request but no decision, as of September 2026. A copy still needs its own trial and approval, so I assume prices slip 1% a year from 2033, not a collapse. If copies cut the price by a fifth by 2036, the weighted value falls to $9.48.
+**Patents.** Twelve licensed US patents expire from 2029 to 2032. One owned patent on the wire runs to 2039. Mobia has asked for up to 1,359 extra days on one core patent, which would take it from January 2032 to about October 2035. The patent office lists the request but no decision, as of September 2026. A copy still needs its own trial and approval, so I assume prices slip 1% a year from 2033, not a collapse. If copies cut the price by a fifth by 2036, the weighted value falls to $9.14.
 
 **Who can really use it?**
 
@@ -209,7 +213,7 @@ Growth alone is not enough. This table sets sales beside costs.
 
 - **Busier territories are the key forecast.** Past pace: sales per territory rose about 6% a year. I have implants per territory rising from about 40 to {{R('ipt','Base','FY31'):n}} by 2031 and {{R('ipt','Base','FY36'):n}} by 2036, about 5% a year at first. Three reasons. Fewer of them will be new. A better system and registry papers are due. And Inspire went from $1.1M of sales per territory in 2018 to $1.8M in 2021 and $2.9M in 2025.
 - **Break-even is far off.** At $2.4M of sales per territory the base case covers its costs, in 2034. Inspire first made an operating profit in 2024, on $803M of sales. Nevro made one in a single year out of thirteen. No analyst year through 2030 shows a profit for Mobia.
-- **More shares are coming.** Mobia holds {{HQ('Cash, restricted cash and marketable securities','2026-09-30'):m}} and burned $61M over the last year. My base case burns about $247M from 2027 on and sells $190M of new shares, in 2027 and 2030. The share count goes from {{shares:n}}M to {{R('sh','Base','FY31'):n}}M by 2031. That is a lot, because I price new shares at what the case is worth: {{R('px','Base','FY27'):px2}} in 2027. I found no source that says buyers would pay more. If Mobia sold $100M at today's price instead, the base case would be worth $5.10, not {{V('val','Base'):px2}}.
+- **More shares are coming.** Mobia holds {{HQ('Cash, restricted cash and marketable securities','2026-09-30'):m}} and burned $61M over the last year. My base case burns about $247M from 2027 on and sells $190M of new shares, in 2027 and 2030. The share count goes from {{shares:n}}M to {{R('sh','Base','FY31'):n}}M by 2031. That is a lot, because I price new shares at what the case is worth: {{R('px','Base','FY27'):px2}} in 2027. I found no source that says buyers would pay more. If Mobia sold $100M at today's price instead, the base case would be worth $7.72, not {{V('val','Base'):px2}}.
 - **Debt is small.** The $7.5M loan costs at least 12.25%. Repayments start in January 2028 and end by January 2029. The filings describe limits on new debt, dividends, buybacks and deals. I found no minimum cash or sales test in the notes, but I did not open the loan agreement.
 - **The lock-up is over.** It ended about 3 November. Six investors hold about 55%, and holders of 21.9M shares can ask the company to register them for sale. I found no insider sales so far. The price has gone from $9.97 that day to {{price:px2}}, so some funds will want to sell. A sale of stock by holders or the company in 2027 is likely.
 - **Growth test for your list: pass.** Sales grow 41% a year for five years in the bull case, against a hurdle of 15%.
@@ -222,11 +226,11 @@ In the base and bull cases, three quarters of the value is what the market or a 
 
 | Case | Odds | What happens | 2031 sales | Multiple of sales |
 |---|---|---|---|---|
-| Bear | {{V('prob','Bear'):p}} | Private Medicare plans refuse from 2027. The board stops hiring and sells at the end of 2027 | {{R('rev','Bear','FY27'):m}} in 2027 | {{ZV('sBear',1):x}} |
+| Bear | {{V('prob','Bear'):p}} | Private Medicare plans refuse from 2027. The board stops hiring and sells at the end of 2027 | {{R('rev','Bear','FY27'):m}} in 2027 | {{K('sale_x'):x}} |
 | Base | {{V('prob','Base'):p}} | Growth slows step by step. The chance of a Medicare cut builds up. Territories get busier | {{R('rev','Base','FY31'):m}} | {{ZV('sBase',1):x}} |
 | Bull | {{V('prob','Bull'):p}} | Two or three national insurers cover it by 2029. Medicare most likely keeps its rate | {{R('rev','Bull','FY31'):m}} | {{ZV('sBull',1):x}} |
 
-**Will someone buy it, and at what price?** Of the 31 companies, 11 were later bought, about one in three. At least three went bankrupt. Prices for implant makers ran from bad to good: Nevro at 0.6 times sales, Silk Road at 6.4, Axonics at 9.3 and Nalu a little under 10. The bull uses their average, 6.5x. The base uses the middle of my 14 listed peers plus Nevro, 3.4x. The bear uses the Nevro price. I add nothing for the hope of a takeover.
+**Will someone buy it, and at what price?** Of the 31 companies, 11 were later bought, about one in three. At least three went bankrupt. Prices for implant makers ran from bad to good: Nevro at 0.6 times sales, Silk Road at 6.4, Axonics at 9.3 and Nalu a little under 10. I no longer set my multiples from these few deals. The rule asks what past companies with the same growth and margins sold for. The bear gets half of that, because small loss-makers in trouble sold there. I add nothing for the hope of a takeover.
 
 | | Growth | EV / sales |
 |---|---|---|
@@ -238,9 +242,9 @@ In the base and bull cases, three quarters of the value is what the market or a 
 | **My base case in 2031** | {{R('rev','Base','FY31')/R('rev','Base','FY30')-1:p}} | {{ZV('sBase',1):x}} |
 | **My bull case in 2031** | {{R('rev','Bull','FY31')/R('rev','Bull','FY30')-1:p}} | {{ZV('sBull',1):x}} |
 
-My base case still loses about a fifth of its sales in 2031, so I stay near NeuroPace and below PROCEPT.
+My base case still loses about a fifth of its sales in 2031, yet its multiple now matches PROCEPT's. That is not strict. At NeuroPace's 3.2x the base would be worth about $4.80.
 
-**Why the bear sells in 2027.** Medicare publishes its 2028 rate in November 2027. By then the board has also seen a year of refusals. A sale at the end of 2027 is worth {{V('val','Bear'):px2}} today. A year later it is worth $1.11, because the cash is burning. At CVRx's 0.2 times sales it would be $1.70. The five-year price in the first table shows the company if the board did not sell.
+**Why the bear sells in 2027.** Medicare publishes its 2028 rate in November 2027. By then the board has also seen a year of refusals. A sale at the end of 2027 is worth {{V('val','Bear'):px2}} today. A year later it is worth about $2.10, because the cash is burning. At Nevro's 0.6 times sales it would be $2.40, and at CVRx's 0.2 times $1.85. The five-year price in the first table shows the company if the board did not sell.
 
 ## Catalysts and the chart
 
@@ -253,7 +257,7 @@ My base case still loses about a fifth of its sales in 2031, so I stay near Neur
 | 2027 | First paper from the patient registry | Independent scoring, enough people |
 | 15 December 2027 | Cigna's next review | Any change of wording |
 
-The shares are {{T['price']/T['sma50']-1:p}} above their 50-day average, after more than doubling in three months. There is no 200-day average yet. Nearest support is about $14.60, at the top of my start range. The stock moves about 9% on an average day.
+The shares are {{T['price']/T['sma50']-1:p}} above their 50-day average, after more than doubling in three months. There is no 200-day average yet. Nearest support is about $14.60, just above my start range. The stock moves about 9% on an average day.
 
 ## Risks, and what would change my mind
 
@@ -261,7 +265,7 @@ The shares are {{T['price']/T['sma50']-1:p}} above their 50-day average, after m
 
 **What would move my start range up toward this price**
 
-No single dated event does it. If Cigna covered the implant at its review in December 2027, the top of the range would be $15.01. If every private plan approved 80% from 2028, it would be $16.49. It takes several of these together:
+No single dated event does it. If Cigna covered the implant at its review in December 2027, the top of the range would be $14.10. If every private plan approved 80% from 2028, it would be $14.79. It takes several of these together:
 
 - A written approval policy from UnitedHealthcare, Cigna, Aetna or Humana.
 - Medicare proposes in July 2027 to keep the $45,000 group, and sales per territory pass $430,000 a quarter for two quarters.

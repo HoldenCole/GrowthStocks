@@ -1,6 +1,6 @@
 # Skeptic review of ONWD and what changed
 
-A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader traced the price, shares, debt and filed figures to the sources and they match. They then raised 15 objections, most of them about the logic of what happens after the trial. I checked each one at source. The verdict stays Avoid, but it is a closer call than before.
+A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader traced the price, shares, debt and filed figures to the sources and they match. They then raised 15 objections, most of them about the logic of what happens after the trial. I checked each one at source. The verdict stays Avoid, but it is a closer call than before. (Numbers of 24 December. The last section has the current ones.)
 
 | Per share, € | Before | After |
 |---|---|---|
@@ -44,3 +44,26 @@ Values, odds and prices below were written down with their evidence before the f
 **Not confirmed.** The price of Relievant, and Respicardia's approval date. The loan's conversion price is still not published.
 
 **Strongest argument against my verdict, which I accept as unresolved:** the shares are a bet on December 2027. If a trial win takes them back to January's high of €4.79, that bet is worth €2.22 today, more than the price. And a buyer who is certain to come at about €608M, less than Edwards paid for Endotronix, makes today's price fair. My Avoid is a view that such a buyer is unlikely.
+
+## 26 December 2026: the year-five sale multiple and the price of new shares
+
+The project now takes sale multiples from past prices of companies with the same growth and margins (`shared/MODEL_GUIDE.md`; inputs in `data/processed/multiple_inputs.json`, written before the run; live in the PastPrices tab). Units, prices, odds, costs and deal prices did not change.
+
+| Per share, € | Bear | Base | Bull | Weighted | Start buying | Buy more |
+|---|---|---|---|---|---|---|
+| 2031 multiple of sales if it goes on alone, before | 2.0 | 2.8 | 5.0, and 9 from a buyer | | | |
+| The same, after | 3.12 | 5.67 | 6.33, also from a buyer | | | |
+| 2036 multiple after a win, before / after | 1.5 / 1.50 | 2.8 / 3.03 | 3.5 / 3.13 | | | |
+| Value before | 0.10 | 0.59 | 2.34 | 0.77 | 0.65 to 0.94 | 0.49 to 0.65 |
+| Value after | 0.10 | 0.58 | 2.15 | 0.73 | 0.61 to 0.90 | 0.46 to 0.61 |
+| My old multiples, new share rule | 0.10 | 0.58 | 2.28 | 0.75 | Avoid | |
+
+- **Bear and base stay a sale or a closing.** They cannot go on alone, even at the higher multiple, so the rule keeps those values. The four deals at approval are named events and stay too.
+- **Bull.** The old value took 9 times sales half the time and 5 times sales averaged with later earnings the other half. That was a mix of my own. Both now use 6.33. Keeping 9 for the buyer gives 0.76 weighted.
+- **New shares.** The 2027 sale used 1.00, 1.80 and 2.50 a share by judgment. It now uses the first of five even yearly steps from today's price to the 2031 price of each case: 1.20, 1.70 and 2.22, before the discount and fees of 28%, 18% and 12% that I had already taken from ONWARD's own four sales. No floor is needed. This takes 0.01 off the value and the multiples 0.03. In a first run of the day the shares sold at what each case was worth, a few cents in the bear. That gave 0.51 weighted, and the guide was changed. After the trial result the price is what the case is worth, as before.
+- **Peers.** Six device makers sell at 0.41 of the formula, held at 0.5, which counts as 0.79. Without it the weighted value is 0.76.
+- **Margins.** Unit cost is the full cost, because outside firms make the devices. All development is expensed, so nothing is capitalized. Every case loses money in 2031 after stock pay, so profit adds nothing to the multiple.
+- **Bear against the record.** Small loss-makers in the worst 35% kept 26% of their price on average. My bear keeps 8%. I leave it: a win leads to a cheap sale or a closing.
+- **How wide.** The lower and upper quarter of past multiples give 0.70 and 0.81. The trial matters far more: 0.18 after a failure, 1.21 after a win and approval.
+- **Day-of-win bet.** The company value it needs now uses the bull case's share count, because in that bet the 2027 shares are sold near the market price.
+- **Second calculation.** `independent_check.py` solves the 2027 price itself and still equals the workbook in every case.

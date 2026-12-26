@@ -1,6 +1,61 @@
 # Skeptic reviews of XVIVO and what changed
 
-**Where it stands: Watch.** The price of 191.20 is 8% above the top of my start-buying range. The newest change is first. Older sections stand as they were written then.
+**Where it stands: Start buying, by 6%.** The price of 191.20 (23 December 2026) is 6% under the top of my start-buying range. With my own named peers, or at the average exchange rates of 2026, it is Watch. The newest change is first. Older sections stand as they were written then.
+
+# Year-five sale multiples and a second reader, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs: the middle of what past companies sold for, by growth, gross margin and operating margin, times an industry ratio (`screen/frontier/multiples.md`, section 8). I wrote the inputs in `data/processed/multiple_inputs.json` first, then ran. Earlier versions of the same day, a table with quartiles and a formula without the industry ratio, are withdrawn. **My weighted value rises by 21 and the top of the range by 28. The word goes from Watch to Start buying.**
+
+| SEK per share, price 191.20 | Before | After | Without the industry ratio | Test: my own peers |
+|---|---|---|---|---|
+| Sale price in 2031, times sales: bear / base / bull | 1.7 / 3.1 / 6.1 | 2.9 / 5.1 / 6.7 | 3.0 / 5.3 / 6.9 | 2.9 / 3.1 / 5.7 |
+| Bear / base / bull value | 29 / 129 / 369 | 41 / 169 / 379 | 42 / 172 / 385 | 41 / 128 / 349 |
+| Weighted value / with the idea | 149 / 150 | 171 / 171 | 174 / 174 | 149 / 149 |
+| Start buying | 132 to 176 | 152 to 203 | 155 to 207 | 130 to 174 |
+| Buy more | 103 to 132 | 116 to 152 | | |
+| Stricter test: weighted value | 136 | 165 | | |
+| Stricter test: start buying / buy more | 115 to 154 / 94 to 115 | 148 to 197 / 112 to 148 | | |
+| US heart approved / refused (stricter test) | 144 / 100 | 172 / 128 | | |
+| Shares in five years, bear / base / bull | 1.02 / 1.02 / 1.02 times | 1.20 / 1.10 / 1.10 times | same | same |
+| Signal (the stricter test gives the same word) | Watch | **Start buying** | Start buying | **Watch** |
+
+| Formula inputs, 2031 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, 2031 / 2032 | 2.5% / 2.9% | 11.0% / 9.6% | 17.8% / 12.5% |
+| Gross margin (counts up to 70%) | 70% | 70% | 74% |
+| Operating margin, reported / all development expensed | 4.9% / 4.0% | 14.7% / 13.2% | 25.0% / 23.3% |
+| Middle, with the industry ratio | 3.7 | 5.1 | 6.7 |
+
+**Industry ratio 0.91, so times 0.97.** Ten device makers, every one this file named before today, written down before I computed a ratio: Getinge 0.76, Ambu 0.83, LeMaitre 0.87, iRhythm 0.88, Terumo 0.89, TransMedics 0.93, Vitrolife 1.21, Bonesupport 1.24, CellaVision 1.30, Penumbra 1.46. I left out United Therapeutics: it sells drugs. Figures and links are in the IndustryPeers tab. I had seen the peers' EV/sales in earlier work, so the list is fixed but not blind.
+
+**Development.** The formula rests on US accounts, which expense development. I take off what goes on the balance sheet and add back the write-off of old development, for XVIVO and for the peers. Taking off the whole amount without adding back the write-off would count it twice. That reading gives 162 and a top of 191.3, still Start buying by a few hundredths of a krona.
+
+**What each change is worth, one put back at a time:** base multiple 15, bull multiple 7, bear multiple 5, new shares -4, bull margin -1.
+
+**New shares.** They now sell at the lower of the price path and what the case itself is worth: about SEK 50 in the bear, 204 in base and 315 in bull. My first run today sold them above that in bear and base, which made value from nothing.
+
+**Which kind of sale (guide, point 6, as corrected on 26 December 2026).** Shares sold to fund a need in the cash plan go at the market path. Shares added only to match the record go at the lower of that path and the case's worth. I took the sales out and looked at cash: the lowest year-end is about 200M in the bear, 153M in base and 214M in the bull, against a minimum of 75M. No case needs the money. So every sale is of the second kind and the model stays as it is. At the market path the weighted value would be 172.5, 1% higher, and still Start buying. Stock pay should now follow the lower price too. I left it at the market path: the change is under 0.1%.
+
+## The second reader (`data/skeptic2_raw.md`)
+
+| Point | My answer | What I did | Effect |
+|---|---|---|---|
+| The bull's 27% operating margin is above every close peer | Right | 25% in 2031. LeMaitre earns 25.7% and Bonesupport 25.5%, the two best peers with a gross margin above 70% (StockAnalysis, opened 26 December 2026). Done with more selling cost: 1.7% of sales from 2031 | -1 on value and top |
+| "At 4.1 times, 175 and 207" was wrong | Right, my error | I had left the price path of a buyer at the higher multiple. Redrawn on today's model: 163 and 193, Start buying by 1% | Wording |
+| Operating margin should be on the US basis | Right | Done, see above | -4 on value, with the reader's first point |
+| New shares add value in bear and base | Right | Fixed, with a check in the MultipleCheck tab | -2 |
+| Chance of losing half is 9% to 33%, not 9% | Right | One figure: 15%, by the shared script, see below | None |
+| "Has not grown for three quarters" is too harsh | Right | The third-quarter report says warm lung work is slower in summer, and calls the year-ago quarter weak. Clean sales rose about 45% on it. The forecast does not change: it starts from the clean year | Wording |
+| Say on page one what the 2026 average currencies do | Right | Done: 154 and a top of 183. On today's numbers that is Watch, not Start buying | Wording |
+| My own-peer test leaves out peers with thin margins | Partly right | Shown: with all eleven peers base is 3.9 times and the top 182, still Watch. The test keeps the eight I named before | Wording |
+
+**Chance of losing half: about 15%.** The shared script `half.py` takes the middle of 24% from my three cases and 10% from past earners. It replaces the 9% and 19% I worked out by hand today. With all development expensed XVIVO would show a loss of about 37M. As a loss-maker with sales of US$100M or more the same sum gives about 25%. The memo states 15% and says this beside it.
+
+**Bear against the record.** The bear ends 2031 at 85, or 0.44 of today's price. The worst 40% of past earners ended at 0.77, of larger loss-makers at 0.67. My bear is harsher because its sales in 2031 are 0.95 times today's: the largest customer (16% of sales) leaves. I leave it.
+
+**What I did not change.** The bull's margin still climbs to 31% by 2036, above every peer. Held at 25% for good, the value is 166 and the top 199, still Start buying. The bear uses the 0.8 factor of a company that earns money, because XVIVO reports a profit. With the factor and share count of a small loss-maker (0.5 and 1.5 times) the top is 196, still Start buying.
+
+**No exception, and no other plain errors found.**
 
 # One donor path with the TransMedics file, 25 December 2026
 

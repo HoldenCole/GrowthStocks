@@ -16,7 +16,7 @@ def ends(i, w=None):
         drug_win('eye', p*i['p_eye'], add); f = p*(1-i['p_eye']); out.append((f*i['q_stop'], d['v'][1]+add)); go = f*(1-i['q_stop'])
         drug_win('sec', go*i['p_sec'], add); out.append((go*(1-i['p_sec']), d['v'][0]+add))
     a = i['p_art']; out.append((a*i['q_to'], d['to_a'])); part = a*(1-i['q_to'])*i['q_part']; rest(part, i['lic']/(C.X.SHARES*(1+i['staff']))/g); rest(1-a*i['q_to']-part); return out
-MOVES = {'p_eye': (.13, .22, .355), 'p_art': (.05, .15, .25), 'p_sec': (.15, .25, .314), 'q_stop': (.21, .25, .30), 'q_to': (.20, .30, .40), 'to': (500, 950, 1800), 'pay': (.51, .71, .87), 'cost': (.9, 1.0, 1.1)}
+MOVES = {'p_eye': (.13, .22, .355), 'p_art': (.05, .15, .25), 'p_sec': (.15, .25, .314), 'q_stop': (.21, .25, .30), 'q_to': (.15, .22, .31), 'to': (375, 512, 950), 'pay': (.51, .71, .87), 'cost': (.9, 1.0, 1.1)}
 def mixes():
     v = []
     for m in itertools.product(range(3), repeat=len(MOVES)):

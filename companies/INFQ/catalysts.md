@@ -16,7 +16,7 @@ Dates marked (est.) are my estimate. Sources are in `data/research.md` sections 
 | By end 2027 | Illinois computer delivered | About $10M booked in 2027 | Slips to 2028 | `il` |
 | 30 Dec 2027 | NASA contract ends | Follow-on already signed | Revenue falls in 2028 | Bear case starts here |
 | 2028 | 100 logical qubits (company goal) | Reached with error correction | Missed | `qc_n`, `qc_p`; bear cuts computing |
-| Any time | A larger company makes an offer | A bid above $9.11. I give a sale by 2031 a 25% chance, most likely at far less | No interest while cash falls | `sale_p`, `sale_v` |
+| Any time | A larger company makes an offer | A bid above $9.36. I give a sale by 2031 a 25% chance, most likely at far less | No interest while cash falls | `sale_p`, `sale_v` |
 
 ## What would break the thesis
 

@@ -1,4 +1,48 @@
-# Skeptic review of LPTH and what changed
+# Reviews of LPTH and what changed
+
+**Where it stands: Watch.** The price of $7.13 (close of 24 December 2026) is 15% above the top of my start-buying range. On the stricter test it is 26% above, one point into Avoid. The newest change is first.
+
+# Year-five sale multiples, 26 December 2026
+
+One formula now sets the sale multiples of every company outside drugs: the middle of what past companies sold for, by growth, gross margin and operating margin, times an industry ratio (`screen/frontier/multiples.md`, section 8). I wrote the inputs in `data/processed/multiple_inputs.json` first, then ran. Earlier versions of the same day are withdrawn: a table with quartiles, a formula without the industry ratio, and new shares sold above what the case is worth. **My weighted value rises by $0.17 and the top of the range by $0.16. The word stays Watch, also without the industry ratio and with my own peers.**
+
+| $ per share | Before (price $7.00, 23 December) | After (price $7.13, 24 December) | Without the industry ratio | Test: my own peers |
+|---|---|---|---|---|
+| Sale price in FY32, times sales: bear / base / bull | 1.0 / 2.2 / 4.4 | 1.0 / 3.2 / 4.6 | 1.0 / 3.2 / 4.5 | 1.0 / 2.2 / 4.4 |
+| Bear / base / bull value | 0.79 / 3.64 / 10.98 | 0.76 / 4.13 / 10.81 | 0.76 / 4.11 / 10.76 | 0.76 / 3.50 / 10.60 |
+| Weighted value / with the idea | 4.11 / 5.09 | 4.28 / 5.26 | 4.27 / 5.24 | 3.96 / 4.95 |
+| Start buying | 4.54 to 6.05 | 4.66 to 6.21 | 4.64 to 6.19 | 4.32 to 5.76 |
+| Buy more | 3.46 to 4.54 | 3.58 to 4.66 | 3.58 to 4.64 | 3.41 to 4.32 |
+| Stricter test: weighted value | 3.58 | 3.82 | 3.80 | |
+| Stricter test: start buying / buy more | 4.06 to 5.41 / 3.14 to 4.06 | 4.24 to 5.66 / 3.30 to 4.24 | 4.23 to 5.63 / 3.29 to 4.23 | |
+| Shares in five years, bear / base / bull | 1.09 / 1.08 / 1.05 times | 1.50 / 1.30 / 1.20 times | same | same |
+| Signal | Watch (stricter test: Avoid) | **Watch** (stricter test: Avoid, 26%) | Watch (stricter test: Avoid, 27%) | **Watch** |
+
+| Formula inputs, FY32 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, FY32 / FY33 | 2.2% / 1.9% | 7.4% / 9.1% | 15.5% / 13.3% |
+| Gross margin / operating margin | 35% / -1% | 42% / 10% | 46% / 20% |
+| Middle, with the industry ratio | 2.1 | 3.2 | 4.5 |
+
+**Industry ratio 1.02, so times 1.01.** Twelve optics and defence companies, every one this file named before today, written down before I computed a ratio: Red Cat 0.30, IPG Photonics 0.62, Ondas 0.84, Coherent 0.87, L3Harris 1.00, Kratos 1.02, Leonardo DRS 1.03, Karman 1.20, Teledyne 1.33, Mercury 2.21, nLIGHT 2.34, Syntec Optics 3.18. The spread is wide, so the middle says little. Figures and links are in the IndustryPeers tab. I had seen the peers' EV/sales in earlier work, so the list is fixed but not blind.
+
+**New shares, a plain error corrected.** My first run today sold the bear's new shares at up to $3.80 when that case was worth about $0.90. That added $0.11 to the bear from nothing. New shares now sell at the lower of the price path and what the case is worth, in every case: from about $0.90 in the bear and $4.87 in base in FY28. A check in the MultipleCheck tab guards it. It takes $0.12 off the weighted value.
+
+**Which kind of sale (guide, point 6, as corrected on 26 December 2026).** Shares sold to fund a need in the cash plan go at the market path. Shares added only to match the record go at the lower of that path and the case's worth. I took the sales out and looked at cash: the lowest year-end is about $62M in the bear, $72M in base and $73M in the bull, against a minimum of $20M. No case needs the money. So every sale is of the second kind and the model stays as it is. At the market path the weighted value would be $4.40, 2.8% higher, and still Watch. Stock pay should now follow the lower price too. I left it at the market path: the change is -0.7% ($4.26) and still Watch.
+
+**What each change is worth, one put back at a time:** base multiple +0.29, bull multiple +0.05, bear multiple 0.00, new shares -0.18.
+
+**Bear factor 0.5.** LightPath loses money today on sales of $77M, under $100M. The result, 1.03, is almost my old 1.0.
+
+**Shares.** The count grew 2.6 times from September 2021 (27.0M) to November 2026 (70.1M), so I have no reason to be under the record. New shares are sold in four equal amounts, FY28 to FY31, and the money stays as cash.
+
+**Bear against the record.** The bear ends FY32 at $1.59, or 0.22 of today's price. The record's worst 35% of small loss-makers ended at 0.26. That is close.
+
+**Chance of losing half: about 45%.** The shared script `half.py` takes the middle of 38% from my three cases and 52% from past loss-makers with sales under $100M. It replaces the 29% I worked out by hand, which counted only the bear.
+
+**No exception, and no other plain errors found.** LightPath reports under US accounts, which expense development, so nothing is taken off the margin. The what-if figures in the memo were rerun.
+
+# First skeptic review, 24 December 2026
 
 A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the base-case DCF and five-year price independently and matched the workbook, then raised 15 objections. I reopened the sources behind objections 2, 4, 9, 11, 12 and 15 and reran the model for the ones with numbers. The verdict stays Avoid.
 

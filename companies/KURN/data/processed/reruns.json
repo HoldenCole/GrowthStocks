@@ -4,809 +4,562 @@
    "key": "now",
    "label": "Model as it stands",
    "cases": [
-    3.87,
-    14.5,
-    33.54
+    6.38,
+    21.3,
+    39.85
    ],
-   "weighted": 17.02,
+   "weighted": 22.39,
    "start": [
-    13.73,
-    18.31
+    19.78,
+    26.37
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "q4",
    "label": "Fourth quarter of 2026 at US$52m, not 57, in base and bull; later years as before",
    "cases": [
-    3.87,
-    14.47,
-    33.52
+    6.37,
+    21.27,
+    39.82
    ],
-   "weighted": 17.0,
+   "weighted": 22.37,
    "start": [
-    13.72,
-    18.29
+    19.76,
+    26.34
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "y27",
    "label": "The same miss, and it never comes back: spine sales per account 5% lower in every later year in base and bull",
    "cases": [
-    3.87,
-    13.04,
-    31.06
+    6.37,
+    19.72,
+    37.47
    ],
-   "weighted": 15.7,
+   "weighted": 21.04,
    "start": [
-    12.65,
-    16.86
+    18.62,
+    24.83
    ],
-   "cap": true,
+   "cap": false,
    "y27": 228.4,
    "y31": 385.0,
    "om31": 0.151,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "acc",
    "label": "New US accounts come 25% slower from 2027 in base and bull",
    "cases": [
-    3.87,
-    11.69,
-    27.69
+    6.37,
+    18.02,
+    33.76
    ],
-   "weighted": 14.15,
+   "weighted": 19.25,
    "start": [
-    11.52,
-    15.36
+    17.06,
+    22.75
    ],
-   "cap": true,
+   "cap": false,
    "y27": 234.4,
    "y31": 370.1,
    "om31": 0.139,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "spa",
    "label": "Spine sales per account stay at the 2026 rate of US$260,000 in base",
    "cases": [
-    3.87,
-    17.54,
-    33.54
+    6.37,
+    24.66,
+    39.85
    ],
-   "weighted": 18.24,
+   "weighted": 23.73,
    "start": [
-    14.79,
-    19.72
+    20.95,
+    27.93
    ],
-   "cap": true,
+   "cap": false,
    "y27": 248.5,
    "y31": 438.5,
    "om31": 0.19,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
    "key": "mdt",
    "label": "Medtronic contract ends in 2030 and half its sales go, in base and bull too",
    "cases": [
-    3.87,
-    12.84,
-    30.77
+    6.37,
+    19.52,
+    37.25
    ],
-   "weighted": 15.53,
+   "weighted": 20.89,
    "start": [
-    12.46,
-    16.61
+    18.47,
+    24.63
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 379.2,
    "om31": 0.147,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "mdt28",
    "label": "Half the Medtronic sales go from 2028, in base and bull too",
    "cases": [
-    3.87,
-    12.65,
-    30.54
+    6.37,
+    19.33,
+    37.01
    ],
-   "weighted": 15.38,
+   "weighted": 20.75,
    "start": [
-    12.35,
-    16.47
+    18.36,
+    24.48
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 379.2,
    "om31": 0.147,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "fade32",
    "label": "Spine sales per account fall as fast as in the first half of 2026: 0.32% for each 1% more hospitals until 2031, in base",
    "cases": [
-    3.87,
-    11.91,
-    33.54
+    6.37,
+    18.37,
+    39.85
    ],
-   "weighted": 15.99,
+   "weighted": 21.21,
    "start": [
-    12.9,
-    17.2
+    18.75,
+    25.01
    ],
-   "cap": true,
+   "cap": false,
    "y27": 230.1,
    "y31": 370.7,
    "om31": 0.139,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "noadd",
    "label": "Without my 10% more new hospitals, in base and bull",
    "cases": [
-    3.87,
-    13.48,
-    31.42
+    6.37,
+    20.1,
+    37.62
    ],
-   "weighted": 15.98,
+   "weighted": 21.24,
    "start": [
-    12.93,
-    17.24
+    18.78,
+    25.04
    ],
-   "cap": true,
+   "cap": false,
    "y27": 237.4,
    "y31": 389.4,
    "om31": 0.155,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "fa0",
    "label": "Foot, ankle and trauma stop growing after 2027 in base and bull",
    "cases": [
-    3.87,
-    11.29,
-    24.47
+    6.37,
+    17.34,
+    29.71
    ],
-   "weighted": 13.02,
+   "weighted": 17.76,
    "start": [
-    10.92,
-    14.56
+    15.78,
+    21.04
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 366.5,
    "om31": 0.136,
-   "signal": "Avoid"
+   "signal": "Start buying"
   },
   {
    "key": "fa2",
    "label": "Foot, ankle and trauma as in the bull, in base too",
    "cases": [
-    3.87,
-    18.87,
-    33.54
+    6.37,
+    26.96,
+    39.85
    ],
-   "weighted": 18.77,
+   "weighted": 24.65,
    "start": [
-    14.77,
-    19.7
+    21.72,
+    28.96
    ],
-   "cap": true,
+   "cap": false,
    "y27": 242.8,
    "y31": 439.5,
    "om31": 0.191,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
    "key": "com",
    "label": "Commissions stay at 42.4% of sales in base and bull",
    "cases": [
-    3.87,
-    13.41,
-    30.95
+    6.37,
+    20.35,
+    37.73
    ],
-   "weighted": 15.81,
+   "weighted": 21.37,
    "start": [
-    12.88,
-    17.18
+    18.94,
+    25.25
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.151,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "tar",
    "label": "Tariffs stay at 3.5% of sales in base and bull",
    "cases": [
-    3.87,
-    12.91,
-    29.87
+    6.37,
+    19.93,
+    36.94
    ],
-   "weighted": 15.29,
+   "weighted": 20.97,
    "start": [
-    12.38,
-    16.51
+    18.6,
+    24.8
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.144,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "cog",
    "label": "Making and shipping costs 2 points more of sales in every case",
    "cases": [
-    3.39,
-    12.87,
-    30.67
+    5.73,
+    19.9,
+    37.56
    ],
-   "weighted": 15.37,
+   "weighted": 20.95,
    "start": [
-    12.47,
-    16.63
+    18.59,
+    24.78
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.144,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "lev",
    "label": "Selling, research and general costs 20% higher from 2028 in base and bull: base operating margin about 5 points lower in 2031",
    "cases": [
-    3.87,
-    10.19,
-    26.69
+    6.37,
+    17.68,
+    34.57
    ],
-   "weighted": 13.25,
+   "weighted": 19.35,
    "start": [
-    10.65,
-    14.2
+    17.25,
+    23.0
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.107,
-   "signal": "Avoid"
+   "signal": "Start buying"
   },
   {
    "key": "int",
    "label": "Sales abroad stay at 2027 level in every case",
    "cases": [
-    3.79,
-    13.48,
-    31.0
+    6.23,
+    20.02,
+    36.97
    ],
-   "weighted": 15.83,
+   "weighted": 20.97,
    "start": [
-    12.91,
-    17.21
+    18.55,
+    24.73
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 390.2,
    "om31": 0.156,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "cem",
    "label": "The new cement never sells",
    "cases": [
-    3.69,
-    12.43,
-    28.36
+    6.06,
+    18.69,
+    34.02
    ],
-   "weighted": 14.59,
+   "weighted": 19.5,
    "start": [
-    12.04,
-    16.05
+    17.28,
+    23.04
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 379.0,
    "om31": 0.146,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "ntap",
    "label": "Rivals' extra Medicare pay costs base and bull as much as the bear",
    "cases": [
-    3.87,
-    13.16,
-    31.13
+    6.37,
+    19.75,
+    37.53
    ],
-   "weighted": 15.76,
+   "weighted": 21.07,
    "start": [
-    12.69,
-    16.93
+    18.64,
+    24.85
    ],
-   "cap": true,
+   "cap": false,
    "y27": 234.8,
    "y31": 385.3,
    "om31": 0.152,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "recall",
    "label": "Recall in 2027 in base and bull: a quarter of that year's US sales lost, half won back, US$10m of cost",
    "cases": [
-    3.87,
-    10.02,
-    25.64
+    6.37,
+    16.43,
+    32.13
    ],
-   "weighted": 12.86,
+   "weighted": 18.12,
    "start": [
-    10.39,
-    13.86
+    16.14,
+    21.51
    ],
-   "cap": true,
+   "cap": false,
    "y27": 180.9,
    "y31": 355.1,
    "om31": 0.125,
-   "signal": "Avoid"
+   "signal": "Start buying"
   },
   {
    "key": "recall10",
    "label": "A 10% chance of that recall inside base and bull",
    "cases": [
-    3.87,
-    14.05,
-    32.75
+    6.38,
+    20.81,
+    39.08
    ],
-   "weighted": 16.6,
+   "weighted": 21.96,
    "start": [
-    13.4,
-    17.86
+    19.42,
+    25.88
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "trial",
    "label": "The next spine trial fails or stays unpublished in base and bull: US spine sales fall 31% in two years, as Infuse's did, and do not come back",
    "cases": [
-    3.87,
-    6.39,
-    19.25
+    6.37,
+    12.51,
+    26.26
    ],
-   "weighted": 9.49,
+   "weighted": 14.79,
    "start": [
-    7.51,
-    10.01
+    13.22,
+    17.63
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 306.5,
    "om31": 0.071,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "trial15",
    "label": "A 15% chance of that failed trial inside base and bull",
    "cases": [
-    3.87,
-    13.28,
-    31.4
+    6.38,
+    19.98,
+    37.81
    ],
-   "weighted": 15.89,
+   "weighted": 21.25,
    "start": [
-    12.8,
-    17.06
+    18.8,
+    25.06
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "prem_",
    "label": "A buyer pays no premium",
    "cases": [
-    3.64,
-    13.69,
-    31.67
+    5.89,
+    19.79,
+    37.25
    ],
-   "weighted": 16.07,
+   "weighted": 20.86,
    "start": [
-    13.73,
-    18.31
+    18.63,
+    24.84
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "px",
    "label": "Price per case 5% lower from 2027 in every case",
    "cases": [
-    3.2,
-    12.42,
-    29.87
+    5.4,
+    19.11,
+    36.37
    ],
-   "weighted": 14.89,
+   "weighted": 20.18,
    "start": [
-    12.06,
-    16.08
+    17.89,
+    23.86
    ],
-   "cap": true,
+   "cap": false,
    "y27": 227.5,
    "y31": 382.3,
    "om31": 0.144,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "bridge",
    "label": "The US$9.9m rise in cash in the third quarter was borrowed",
    "cases": [
-    3.71,
-    14.33,
-    33.38
+    6.21,
+    21.13,
+    39.68
    ],
-   "weighted": 16.86,
+   "weighted": 22.22,
    "start": [
-    13.62,
-    18.16
+    19.65,
+    26.2
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "r11",
    "label": "Discount rate 11%",
    "cases": [
-    3.64,
-    13.42,
-    30.81
+    6.04,
+    19.93,
+    36.75
    ],
-   "weighted": 15.7,
+   "weighted": 20.81,
    "start": [
-    13.71,
-    18.29
+    18.46,
+    24.61
    ],
    "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "r9",
    "label": "Discount rate 9%",
    "cases": [
-    4.15,
-    15.82,
-    37.02
+    6.76,
+    22.96,
+    43.64
    ],
-   "weighted": 18.68,
+   "weighted": 24.3,
    "start": [
-    13.73,
-    18.31
+    20.8,
+    27.74
    ],
    "cap": true,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "m_lo",
    "label": "Exit multiples 25% lower, both years",
    "cases": [
-    3.35,
-    12.63,
-    28.94
+    5.24,
+    17.8,
+    33.7
    ],
-   "weighted": 14.74,
+   "weighted": 18.8,
    "start": [
-    10.75,
-    14.33
+    16.06,
+    21.41
    ],
    "cap": true,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Avoid"
+   "signal": "Start buying"
   },
   {
    "key": "m_hi",
    "label": "Exit multiples 25% higher, both years",
    "cases": [
-    4.39,
-    16.36,
-    38.16
+    7.51,
+    24.8,
+    45.86
    ],
-   "weighted": 19.31,
+   "weighted": 25.93,
    "start": [
-    16.72,
-    22.29
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Start buying"
-  },
-  {
-   "key": "peer",
-   "label": "Exit at peer multiples in full, no weight on own cash flows",
-   "cases": [
-    4.46,
-    14.51,
-    33.47
-   ],
-   "weighted": 17.18,
-   "start": [
-    13.94,
-    18.59
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "msal",
-   "label": "Base at the middle peer sales multiple, 2.03x, in 2031 and 2036",
-   "cases": [
-    3.87,
-    13.87,
-    33.54
-   ],
-   "weighted": 16.77,
-   "start": [
-    13.4,
-    17.87
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "draftx",
-   "label": "Exit multiples of the first draft",
-   "cases": [
-    3.62,
-    14.22,
-    32.6
-   ],
-   "weighted": 16.55,
-   "start": [
-    13.12,
-    17.49
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "dcfo",
-   "label": "Cash flow alone: no sale price in 2031, no buyer",
-   "cases": [
-    3.23,
-    14.04,
-    32.27
-   ],
-   "weighted": 16.27,
-   "start": [
-    12.2,
-    16.27
+    23.19,
+    30.92
    ],
    "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
-   "key": "nosale",
-   "label": "No buyer",
+   "key": "own",
+   "label": "My own multiples from peers in place of the formula: 1.49x, 2.22x and 3.86x sales in 2031",
    "cases": [
-    3.57,
-    13.75,
-    31.77
+    4.39,
+    14.33,
+    33.03
    ],
-   "weighted": 16.1,
-   "start": [
-    13.73,
-    18.31
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "o_raw",
-   "label": "Case odds 20/40/40: the count without my shift",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 19.99,
-   "start": [
-    16.09,
-    21.45
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Start buying"
-  },
-  {
-   "key": "o_one",
-   "label": "Case odds 23/38/39: makers with one main product only, middle of the three lines",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 19.48,
-   "start": [
-    15.69,
-    20.92
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Start buying"
-  },
-  {
-   "key": "o_all",
-   "label": "Case odds 19/36/45: all makers, middle of the three lines",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 21.05,
-   "start": [
-    16.94,
-    22.58
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Start buying"
-  },
-  {
-   "key": "o_mid",
-   "label": "Case odds 30/45/25: 5 points from bull to base",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 16.07,
-   "start": [
-    12.96,
-    17.28
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "o_rev",
-   "label": "Case odds 32/42/26: the first reviewer",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 16.05,
-   "start": [
-    12.95,
-    17.27
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "o_cons",
-   "label": "Case odds 35/40/25: 5 points from bull to bear",
-   "cases": [
-    3.87,
-    14.5,
-    33.54
-   ],
-   "weighted": 15.54,
-   "start": [
-    12.55,
-    16.74
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.164,
-   "signal": "Watch"
-  },
-  {
-   "key": "d_com",
-   "label": "As in the first draft: base commissions fall to 40.5% in 2031 and 40.0% in 2036",
-   "cases": [
-    3.87,
-    14.92,
-    33.54
-   ],
-   "weighted": 17.19,
-   "start": [
-    13.87,
-    18.49
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.17,
-   "signal": "Watch"
-  },
-  {
-   "key": "d_own",
-   "label": "As in the first draft: own costs of base and bull 2% to 5% lower",
-   "cases": [
-    3.87,
-    15.22,
-    34.0
-   ],
-   "weighted": 17.45,
-   "start": [
-    14.2,
-    18.93
-   ],
-   "cap": true,
-   "y27": 239.1,
-   "y31": 400.4,
-   "om31": 0.174,
-   "signal": "Start buying"
-  },
-  {
-   "key": "d_bear",
-   "label": "As in the first draft: no cost cuts in the bear",
-   "cases": [
-    3.2,
-    14.5,
-    33.54
-   ],
-   "weighted": 16.82,
+   "weighted": 16.96,
    "start": [
     13.65,
     18.2
@@ -818,166 +571,489 @@
    "signal": "Watch"
   },
   {
-   "key": "d_mdt",
-   "label": "As in the first draft: the bear loses Medtronic sales from 2030, not 2028",
+   "key": "wide",
+   "label": "Industry ratio of 31 device and tissue companies, 0.76, not 0.53",
    "cases": [
-    4.01,
-    14.5,
-    33.54
+    6.94,
+    23.05,
+    42.85
    ],
-   "weighted": 17.06,
+   "weighted": 24.16,
    "start": [
-    13.76,
-    18.35
+    21.48,
+    28.64
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "norat",
+   "label": "The formula without an industry ratio",
+   "cases": [
+    7.43,
+    24.56,
+    45.44
+   ],
+   "weighted": 25.68,
+   "start": [
+    22.95,
+    30.6
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "bear5",
+   "label": "Bear at the slow peers in 2031, 1.49x sales",
+   "cases": [
+    4.39,
+    21.3,
+    39.85
+   ],
+   "weighted": 21.79,
+   "start": [
+    19.2,
+    25.6
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "prev",
+   "label": "Multiples before 26 December 2026: 1.16x, 2.22x and 3.89x sales",
+   "cases": [
+    3.82,
+    14.33,
+    33.14
+   ],
+   "weighted": 16.82,
+   "start": [
+    13.48,
+    17.97
    ],
    "cap": true,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
    "signal": "Watch"
+  },
+  {
+   "key": "shold",
+   "label": "No new shares sold: about 1.07 to 1.10 times today's count in 2031, not 1.20",
+   "cases": [
+    6.52,
+    21.74,
+    40.42
+   ],
+   "weighted": 22.78,
+   "start": [
+    20.42,
+    27.22
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "nocash",
+   "label": "The same new shares, but nothing received for them",
+   "cases": [
+    6.06,
+    20.08,
+    37.44
+   ],
+   "weighted": 21.08,
+   "start": [
+    18.79,
+    25.05
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "dcfo",
+   "label": "Cash flow alone: no sale price in 2031, no buyer",
+   "cases": [
+    3.21,
+    14.02,
+    32.25
+   ],
+   "weighted": 16.25,
+   "start": [
+    12.19,
+    16.25
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Watch"
+  },
+  {
+   "key": "nosale",
+   "label": "No buyer",
+   "cases": [
+    5.43,
+    18.79,
+    36.38
+   ],
+   "weighted": 20.06,
+   "start": [
+    17.57,
+    25.03
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Start buying"
+  },
+  {
+   "key": "o_raw",
+   "label": "Case odds 20/40/40: the count without my shift",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 25.74,
+   "start": [
+    22.7,
+    30.26
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "o_one",
+   "label": "Case odds 23/38/39: makers with one main product only, middle of the three lines",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 25.1,
+   "start": [
+    22.14,
+    29.52
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "o_all",
+   "label": "Case odds 19/36/45: all makers, middle of the three lines",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 26.81,
+   "start": [
+    23.63,
+    31.51
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "o_mid",
+   "label": "Case odds 30/45/25: 5 points from bull to base",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 21.46,
+   "start": [
+    18.97,
+    25.3
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "o_rev",
+   "label": "Case odds 32/42/26: the first reviewer",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 21.35,
+   "start": [
+    18.87,
+    25.16
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "o_cons",
+   "label": "Case odds 35/40/25: 5 points from bull to bear",
+   "cases": [
+    6.38,
+    21.3,
+    39.85
+   ],
+   "weighted": 20.72,
+   "start": [
+    18.32,
+    24.42
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Start buying"
+  },
+  {
+   "key": "d_com",
+   "label": "As in the first draft: base commissions fall to 40.5% in 2031 and 40.0% in 2036",
+   "cases": [
+    6.37,
+    21.66,
+    39.85
+   ],
+   "weighted": 22.53,
+   "start": [
+    19.89,
+    26.52
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.17,
+   "signal": "Buy more"
+  },
+  {
+   "key": "d_own",
+   "label": "As in the first draft: own costs of base and bull 2% to 5% lower",
+   "cases": [
+    6.37,
+    21.91,
+    40.12
+   ],
+   "weighted": 22.71,
+   "start": [
+    20.05,
+    26.74
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.174,
+   "signal": "Buy more"
+  },
+  {
+   "key": "d_bear",
+   "label": "As in the first draft: no cost cuts in the bear",
+   "cases": [
+    5.41,
+    21.3,
+    39.85
+   ],
+   "weighted": 22.1,
+   "start": [
+    19.54,
+    26.05
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
+  },
+  {
+   "key": "d_mdt",
+   "label": "As in the first draft: the bear loses Medtronic sales from 2030, not 2028",
+   "cases": [
+    6.51,
+    21.3,
+    39.85
+   ],
+   "weighted": 22.43,
+   "start": [
+    19.8,
+    26.4
+   ],
+   "cap": false,
+   "y27": 239.1,
+   "y31": 400.4,
+   "om31": 0.164,
+   "signal": "Buy more"
   },
   {
    "key": "u_com",
    "label": "As before the second review: bull commissions 1.2 points lower for better terms",
    "cases": [
-    3.87,
-    14.5,
-    35.32
+    6.37,
+    21.3,
+    41.29
    ],
-   "weighted": 17.56,
+   "weighted": 22.82,
    "start": [
-    14.14,
-    18.85
+    20.13,
+    26.84
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
    "key": "u_hosp",
    "label": "As before the second review: fewer hospitals and more sales in each, in base and bull",
    "cases": [
-    3.87,
-    14.77,
-    33.44
+    6.37,
+    21.6,
+    39.8
    ],
-   "weighted": 17.1,
+   "weighted": 22.49,
    "start": [
-    13.86,
-    18.48
+    19.88,
+    26.51
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.9,
    "y31": 404.6,
    "om31": 0.167,
-   "signal": "Watch"
+   "signal": "Buy more"
   },
   {
    "key": "idea",
    "label": "The big idea counted at 3%, taken out of the bull",
    "cases": [
-    3.87,
-    14.5,
-    33.54
+    6.38,
+    21.3,
+    39.85
    ],
-   "weighted": 18.05,
+   "weighted": 23.09,
    "start": [
-    14.67,
-    19.56
+    20.15,
+    26.87
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
    "key": "gd_hi",
    "label": "March 2027 good: case odds move to 8/42/50",
    "cases": [
-    3.87,
-    14.5,
-    33.54
+    6.38,
+    21.3,
+    39.85
    ],
-   "weighted": 23.18,
+   "weighted": 29.4,
    "start": [
-    18.62,
-    24.82
+    25.9,
+    34.53
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
    "key": "gd_lo",
    "label": "March 2027 weak: case odds move to 59/37/3",
    "cases": [
-    3.87,
-    14.5,
-    33.54
+    6.38,
+    21.3,
+    39.85
    ],
-   "weighted": 8.86,
+   "weighted": 13.1,
    "start": [
-    7.25,
-    9.67
+    11.66,
+    15.55
    ],
-   "cap": true,
+   "cap": false,
    "y27": 239.1,
    "y31": 400.4,
    "om31": 0.164,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "snow",
    "label": "Stricter test: each group at its own odds. Case columns are by spine case",
    "cases": [
-    6.46,
-    14.31,
-    23.94
+    9.79,
+    20.56,
+    31.22
    ],
-   "weighted": 14.84,
+   "weighted": 20.53,
    "start": [
-    11.86,
-    15.81
+    18.14,
+    24.19
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying"
   },
   {
    "key": "s_hi",
    "label": "Stricter test after a good March 2027",
    "cases": [
-    6.46,
-    14.31,
-    23.94
+    9.79,
+    20.56,
+    31.22
    ],
-   "weighted": 18.5,
+   "weighted": 25.04,
    "start": [
-    14.78,
-    19.71
+    22.07,
+    29.43
    ],
-   "cap": true,
-   "signal": "Start buying"
+   "cap": false,
+   "signal": "Buy more"
   },
   {
    "key": "s_lo",
    "label": "Stricter test after a weak March 2027",
    "cases": [
-    6.46,
-    14.31,
-    23.94
+    9.79,
+    20.56,
+    31.22
    ],
-   "weighted": 9.99,
+   "weighted": 14.54,
    "start": [
-    7.98,
-    10.65
+    12.93,
+    17.24
    ],
-   "cap": true,
-   "signal": "Avoid"
+   "cap": false,
+   "signal": "Watch"
   }
  ]
 }

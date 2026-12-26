@@ -11,9 +11,11 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A reasonable range for the weighted value is $12 to $20. My cash flow model gives {{V('dcf','Base'):px}} for the base case and the year-five exit method gives {{V('pvexit','Base'):px}}. Priced at today's peer multiples, the businesses that already have revenue are worth about $14 a share at the low end and $22 in the middle, with nothing for Neutron. No version gets near {{price:px}}.
+**What changed on 26 December 2026.** The weighted value fell from $14.70 to {{V('val','W'):px2}}, and the start range from $17.0-22.6 to {{ZN('start')}}. The word stays Avoid. One shared formula now sets every company's sale multiples, from what past companies with the same growth and margins sold for. For 2031 the bear goes from 1.9 to {{K('exit_s5','Bear'):n1}} times sales, the base from 4.3 to {{K('exit_s5'):n1}} and the bull from 8.0 to {{K('exit_s5','Bull'):n1}}. Each case also counts more new shares. With my own peers' multiples, as before, the top of the range would be $20, also Avoid. {{HALF}}
 
-The market values the company at about {{mktcap:m}} once every share is counted, not the smaller figure many data sites show. They miss the chief executive's preferred shares and the shares issued for Iridium on 17 December. That also puts it well above the small and mid cap size you asked for.
+**How exact is this?** Not very. A reasonable range for the weighted value is $10 to $16. My cash flow model gives {{V('dcf','Base'):px}} for the base case and the year-five exit method gives {{V('pvexit','Base'):px}}. Priced at today's peer multiples, the businesses that already have revenue are worth about $14 a share at the low end and $22 in the middle, with nothing for Neutron. No version gets near {{price:px}}.
+
+The market values the company at about {{mktcap:m}} once every share is counted, not the smaller figure many data sites show. They miss the chief executive's preferred shares and the shares issued for Iridium on 17 December.
 
 {{BUYZONE}}
 
@@ -36,7 +38,7 @@ The market values the company at about {{mktcap:m}} once every share is counted,
 **Why the market may be right.**
 
 - Launch supply is tight. SpaceX is reported to be winding down Falcon 9 for Starship, and Blue Origin's New Glenn exploded in a ground test in May 2026. Neutron's list price has gone up, from $50-55M to $70M, while its date slipped.
-- Management has built Electron from nothing to a flight every eight working days. Few teams have done that.
+- Management has built Electron from nothing to a flight every eight working days.
 - My model gives little value to ideas not yet announced, such as phone services on Iridium spectrum. Rocket Lab has a habit of adding businesses.
 
 My three cases leave out the outcome most buyers are hoping for, so here it is on its own.
@@ -54,7 +56,7 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 | Worth today | {{FR('pv'):px}} |
 | Chance the current price needs | {{FR('odds'):p}} |
 
-**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. Even at 10% it is {{FR('v10'):px}}. If you believe the odds are far better than that, this is the number to argue with. The same dream bought near {{ZV('start'):r}} would pay {{(FR('px')/ZV('start')):n}} times your money.
+**This is the real bet.** At today's price you need roughly a {{FR('odds'):p}} chance of a second SpaceX, not a small one. I would give it about {{FR('me'):p}}, which lifts the weighted value from {{V('val','W'):px}} to {{FR('vme'):px}}. Even at 10% it is {{FR('v10'):px}}. The same dream bought near {{ZV('start'):r}} would pay {{(FR('px')/ZV('start')):n}} times your money.
 
 ![Growth needed to justify today's price at different final margins](charts/reverse.png)
 
@@ -84,8 +86,8 @@ Suppose Neutron flies weekly and is reused, a bigger rocket follows, and Rocket 
 
 - **Growth is partly bought.** Third-quarter revenue rose 73%. Adjusted for acquisitions, it rose about 49%.
 - **Margins are slipping.** Launch gross margin fell in each of the last three quarters: 47.5%, 44.3%, 42.9%, 35.3%. Management has booked losses on the second Neutron flight without giving the amount.
-- **It has not funded itself.** Free cash flow was {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} in 2025. Share sales raised $3.9B gross in the first nine months of 2026, some near the $150 peak. That was excellent timing for the company and poor timing for buyers.
-- **Share count is up 23% in a year** including Iridium. My base case has no further raise. A failed Neutron flight, or an early start on the next Iridium network, would change that: the bear case issues shares from 2030.
+- **It has not funded itself.** Free cash flow was {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} in 2025. Share sales raised $3.9B gross in the first nine months of 2026, some near the $150 peak.
+- **Share count is up 23% in a year** including Iridium. It rose 1.4 times in five years before Iridium. So my base and bull cases sell shares from 2028 to 2031, until the count is 1.3 and 1.2 times today's. The bear case must sell them from 2030, at very low prices.
 - **Balance sheet after the deal.** I estimate {{R('cash','Base','FY26'):m}} of cash and {{R('debt','Base','FY26'):m}} of debt at year end. The Iridium term loan costs about 7% now that its rate cap has lapsed.
 
 | Base case, US$ | FY25 actual | FY26 | FY27 | FY28 | FY31 | FY36 |
@@ -102,7 +104,7 @@ FY26 includes about $160M of one-off deal costs (my estimate) and only 15 days o
 
 ## Valuation and scenarios
 
-I weight a ten-year cash flow model (with ten more years of fading growth) equally with a year-five exit value. The exit multiple in the base case is {{K('exit_eb5'):x}} EBITDA: 8x for Iridium, in line with other satellite operators, and 22x for the rest. In the bear case the cash flow model says the shares are worth nothing. I use a break-up value instead, since buyers would want Iridium and the satellite business. The multiples apply before stock compensation; on the basis used for peers the base case is about {{K('exit_eb5')*R('ebitda_adj','Base','FY31')/R('ebitda','Base','FY31'):n}}x, which is generous. The cash flow model counts stock compensation as a real cost. The discount rate is {{K('wacc'):p1}}, about 5.5 points over the 10-year Treasury.
+I weight a ten-year cash flow model (with ten more years of fading growth) equally with a year-five exit value. The exit multiple is {{K('exit_s5'):n1}} times sales in the base case and {{K('exit_s5','Bull'):n1}} in the bull (ExitMultiple tab). It includes 5% extra, because space and defense firms sell a little above the formula today. In the base that equals {{K('exit_s5')*R('rev','Base','FY31')/R('ebitda','Base','FY31'):n}}x EBITDA after stock compensation. Iridium is about half of that EBITDA and other satellite operators sell at 6x to 10x, so it is not harsh. In the bear case the cash flow model says the shares are worth nothing. I use a break-up value for half of it, since buyers would want Iridium and the satellite business. The cash flow model counts stock compensation as a real cost. The discount rate is {{K('wacc'):p1}}, about 5.5 points over the 10-year Treasury.
 
 | | What happens | Neutron flights 2031 | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|---|
@@ -118,7 +120,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 
 **What moves the answer.** In the base case, one point on the discount rate moves the cash flow value by about a quarter. No reasonable change to one input gets the base case near {{price:px}}.
 
-**Peers.** The median EV to sales multiple of listed space and defence peers is {{C('EV / sales','peer'):x}}. Rocket Lab trades at {{C('EV / sales'):x}}, including Iridium's revenue. SpaceX trades higher, which is the comparison holders lean on.
+**Peers.** The median EV to sales multiple of listed space and defence peers is {{C('EV / sales','peer'):x}}. Rocket Lab trades at {{C('EV / sales'):x}}, including Iridium's revenue.
 
 ## Catalysts and entry
 
@@ -127,7 +129,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **March 2027:** Iridium's government airtime contract ($110.5M a year) reaches the end of its extension with no signed successor.
 - **2027:** Neutron's first flight; 18 military satellites due to launch.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. That is a downtrend with a rally in it. The chart gives no reason to hurry, and my buying ranges are far below any support level on it.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its May high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. It has bounced from $42 in November and sits just above its 50-day average. My buying ranges are far below any support level on it.
 
 ## Main risks to owning it
 
@@ -137,9 +139,9 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **Integration.** Iridium is several times larger than anything Rocket Lab has bought, and laser-maker Mynaric already loses about $14M a quarter.
 - **Dilution.** The company sells stock whenever the price is strong.
 
-**It is three years on and the stock is down 70%. What happened?** Neutron flew in early 2028 and lost its second stage. The stand-down lasted a year. The Space Development Agency split its next award among cheaper bidders. Iridium's government contract was renewed at a lower price while phones talked to Starlink directly. Cash was down to about {{R('cash','Bear','FY29'):m}}, with a new satellite network still to fund, so the market priced in a large share sale at a low price. Nothing on that list is exotic.
+**It is three years on and the stock is down 70%. What happened?** Neutron flew in early 2028 and lost its second stage. The Space Development Agency split its next award among cheaper bidders. Iridium's government contract was renewed at a lower price while phones talked to Starlink directly. Cash was down to about {{R('cash','Bear','FY29'):m}}, with a new satellite network still to fund, so the market priced in a large share sale at a low price.
 
-**What would make me change my mind (up).** A successful Neutron orbital flight and a recovered booster with gross margins disclosed, together with a price below about $25. Or a signed anchor contract for several years of Neutron flights at $70M that is paid even if flights slip.
+**What would make me change my mind (up).** A successful Neutron orbital flight and a recovered booster with gross margins disclosed, together with a price below about $22. Or a signed anchor contract for several years of Neutron flights at $70M that is paid even if flights slip.
 
 **What I would sell on, if I owned it.** A third Neutron structural failure. A first flight slipping past the first half of 2028. Launch gross margin below 30% for two quarters. A new share sale within twelve months. Iridium's government contract cut by more than 20%.
 
@@ -148,7 +150,7 @@ I weight a ten-year cash flow model (with ten more years of fading growth) equal
 - **No combined accounts exist yet.** Closing balances use Iridium's 30 September figures and preliminary purchase accounting. Actual shares issued and cash paid at closing are not disclosed.
 - **Neutron economics are guesswork.** Spending to date, remaining spending, cost per flight and the size of the booked loss are not disclosed in the filings I read. My costs are fitted to the company's 50% margin ambition.
 - **The next Iridium network has no published cost or date.** My figure is inferred from cash flow projections. Iridium has also said its current satellites may last well into the 2030s, which would push the bill out.
-- **Launch and space backlog split, and several margin comments,** come from third-party call transcripts.
-- **Consensus appears to exclude Iridium.** The data providers do not say so. If some analysts include it, the gap between my forecast and theirs is wider than shown.
+- **The backlog split and several margin comments** come from third-party call transcripts.
+- **Consensus appears to exclude Iridium.** The data providers do not say so.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx and in data/research.md. This is research, not personal financial advice.)_

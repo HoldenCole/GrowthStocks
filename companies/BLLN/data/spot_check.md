@@ -161,3 +161,15 @@ Written on 25 December 2026 with no new value seen. "Before" is the first draft.
 - One reason I gave no longer holds exactly. With 19,000 cancer tests the base case keeps 28 cents of each new dollar of sales from 2027 to 2030, not 24. The middle of the listed labs is 24. I saw this after the rerun, with the word already at Watch, so I did not change the cost line. WhatIf shows it: costs 3.5% higher give $61.0 and a top of $75.5, a few cents inside Watch.
 - One choice is close enough to decide the word. I keep total cancer cost as in the first draft (more tests, each cheaper). The review let cost per test rise with the price. That gives $60.6 and a top of $75.0, which is Avoid.
 - Added after the rerun, with no change to any input: the count with True Health (35/44/22) and the two cost rows in WhatIf.
+
+## Correction of 26 December 2026
+
+The sale multiples no longer follow the line through listed labs. They follow shared/scripts/fair_multiple.py, with the industry ratio of 13 listed labs (1.18, so times 1.06): 2.70 / 6.60 / 9.03 times sales in 2031 and 2.55 / 6.09 / 6.96 in 2036. New shares sold in 2029 to 2031: 1.90M / 2.77M / 3.00M a year, which takes the count to 1.20 times today's. The odds and all other inputs stay. Inputs and reasons: `data/processed/multiple_inputs.json`. Sizes: review.md, last section. The input lists above show the older values.
+
+## The bear test of 26 December 2026
+
+Only the bear moved. Reasons and the list fixed before the run: review.md, last section.
+
+- `md_f` (private insurers cut price) and `md_v` (tests lost) are zero in the bear. Base and bull keep the old rows for the what-if.
+- Selling and administration, bear, $m, 2026 (fourth quarter) to 2036: 51 226 223 222 224 227 230 233 237 242 246. Research: 19.5 79 69 64 63 64 65 66 67 68 69. They keep the operating margin before legal cost of the old bear in every year.
+- By rule: sale multiples 2.76 and 2.61, share price path 0.41 and 0.46 of today's price, new shares 1.96M a year.

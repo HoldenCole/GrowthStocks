@@ -34,3 +34,31 @@
 **What I did not take.** The reviewer's odds of 10% for the bull: the lists give 7% and 8%. Their slower erosion of the premium: SES AI triples and Enovix doubles its line by mid-2027, and I found nothing new against it. With their odds my cases give 1.79 and a top of 2.20.
 
 **Where the gap to the reviewer lies.** A little over half is odds (1.47 becomes 1.79 with theirs). The rest is slower erosion, faster US volume and a slightly higher bull multiple.
+
+## 26 December 2026: the year-five sale multiple
+
+A study of 1,864 past prices (`screen/frontier/multiples.md`, section 8) gave one formula for what buyers pay. It now holds for every company outside drugs. I wrote the inputs down before the run (`data/processed/multiple_inputs.json`) and kept what came out. Later the same day the project added one step, an industry ratio. I ran the model once more with only that added.
+
+| Per share, US$ | Before today | Formula alone | Formula and industry ratio: now |
+|---|---|---|---|
+| Sale multiple 2031, times sales: bear / base / bull | 0.60 / 1.77 / 3.17 | 1.22 / 2.64 / 3.80 | 0.97 / 2.10 / 3.02 |
+| Same, 2036 | 0.60 / 1.30 / 2.00 | 1.37 / 2.36 / 2.80 | 1.09 / 1.87 / 2.22 |
+| Bear / base / bull value | 0.46 / 2.17 / 7.77 | 0.56 / 2.75 / 8.76 | 0.52 / 2.37 / 7.57 |
+| Weighted value | 1.47 | 1.77 | 1.55 |
+| Start buying | 1.31 to 1.79 | 1.56 to 2.18 | 1.39 to 1.88 |
+| Buy more | 0.98 to 1.31 | 1.17 to 1.56 | 1.04 to 1.39 |
+| Signal | Avoid, too dear | Avoid, too dear | Avoid, too dear |
+
+**With my own named peers the word is also Avoid:** 1.47, and 1.32 to 1.76.
+
+**The industry ratio is 0.50, so the factor is 0.79.** I took all eleven battery makers this model had named before today and left none out. I had already seen most of their ratios when the step was added, so the fixed list is the safeguard, not my ignorance. CBAK, KULR and Ultralife have no forecast, so their last twelve months stand for both years.
+
+**Bear factor 0.8.** Amprius loses money, on sales of $127M, over the $100M line.
+
+**Bear against the record.** My bear ends at 14% of today's price. The record's worst 40% of larger loss-makers ended at 67%, and of companies above 20 times sales at 16%. Amprius sells at 9 times. Bear sales in 2031 are 0.89 times today's, against 1.4 times in the record's worst third. I left them, because Ukraine is a large part of sales and the bear ends that.
+
+**Chance of losing half: about 31%.** That is 48% of the bear's 64%, from the record.
+
+**Shares.** The count was to grow 1.21 times in the base and 1.12 in the bull. It now grows 1.3 and 1.2 times. Its own record is 1.74 times in four years. Shares are sold in 2028 to 2031 at the price of the case, and the money stays as cash. Effect -0.02.
+
+**Fixed apart from the rule.** The buyer in 2028 paid less than the market price of the bull case at that date. A board would not accept that. The buyer now pays at least the share price of the case. Effect +0.04.

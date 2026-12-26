@@ -1,0 +1,124 @@
+{
+ "written": "26 December 2026, before the run with the industry ratio (guide point 3)",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md section 8",
+ "price": "USD 7.13, close of 24 December 2026. The numbers before today's changes used 7.00, close of 23 December",
+ "how_old_multiples_were_set": "Bear typed near IPG Photonics (1.7) with a cut. Base 15 and bull 18.5 times EBITDA after stock pay, from named peers by product line (stockanalysis.com, December 2026)",
+ "year_five": "FY32",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "growth": 0.0221,
+    "growth_year_after": 0.0188,
+    "gross_margin_full_cost": 0.3506,
+    "gross_margin_reported": 0.3506,
+    "operating_margin": -0.0071,
+    "lower_quartile": 1.2534,
+    "formula_middle": 2.0547,
+    "upper_quartile": 3.3492,
+    "factor": 0.5,
+    "multiple_used": 1.0274,
+    "old_multiple": 1.0,
+    "operating_margin_reported": -0.0071
+   },
+   "year_ten": {
+    "growth": 0.0144,
+    "growth_year_after": 0.0144,
+    "gross_margin_full_cost": 0.3643,
+    "gross_margin_reported": 0.3643,
+    "operating_margin": 0.028,
+    "lower_quartile": 1.3261,
+    "formula_middle": 2.1739,
+    "upper_quartile": 3.5435,
+    "factor": 0.5,
+    "multiple_used": 1.087,
+    "operating_margin_reported": 0.028
+   }
+  },
+  "Base": {
+   "year_five": {
+    "growth": 0.0743,
+    "growth_year_after": 0.0912,
+    "gross_margin_full_cost": 0.4215,
+    "gross_margin_reported": 0.4215,
+    "operating_margin": 0.0986,
+    "lower_quartile": 2.321,
+    "formula_middle": 3.1795,
+    "upper_quartile": 4.4513,
+    "factor": 1,
+    "multiple_used": 3.1795,
+    "old_multiple": 2.24,
+    "operating_margin_reported": 0.0986
+   },
+   "year_ten": {
+    "growth": 0.0707,
+    "growth_year_after": 0.0707,
+    "gross_margin_full_cost": 0.4321,
+    "gross_margin_reported": 0.4321,
+    "operating_margin": 0.1401,
+    "lower_quartile": 2.4467,
+    "formula_middle": 3.3517,
+    "upper_quartile": 4.6924,
+    "factor": 1,
+    "multiple_used": 3.3517,
+    "operating_margin_reported": 0.1401
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "growth": 0.1553,
+    "growth_year_after": 0.1325,
+    "gross_margin_full_cost": 0.4582,
+    "gross_margin_reported": 0.4582,
+    "operating_margin": 0.1973,
+    "lower_quartile": 3.3215,
+    "formula_middle": 4.5501,
+    "upper_quartile": 6.3701,
+    "factor": 1,
+    "multiple_used": 4.5501,
+    "old_multiple": 4.4,
+    "operating_margin_reported": 0.1973
+   },
+   "year_ten": {
+    "growth": 0.0712,
+    "growth_year_after": 0.0712,
+    "gross_margin_full_cost": 0.4553,
+    "gross_margin_reported": 0.4553,
+    "operating_margin": 0.1944,
+    "lower_quartile": 2.7894,
+    "formula_middle": 3.8211,
+    "upper_quartile": 5.3496,
+    "factor": 1,
+    "multiple_used": 3.8211,
+    "operating_margin_reported": 0.1944
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "bear_factor": "0.5: LightPath loses money today on sales of $77M, under $100M",
+ "exception": "None. My four defence peers that grew under 10% (Leonardo DRS 2.56, L3Harris 2.53, Teledyne 4.95, Mercury 5.57 times sales) have a middle of 3.75, above the formula's figure. They show no discount",
+ "own_peer_multiples_for_the_test": {
+  "Base": 2.23576,
+  "Bull": 4.3956
+ },
+ "shares": "Own record is 2.60 times (26,994,534 on 7 September 2021, 70,088,026 on 6 November 2026, data.sec.gov company facts), so no reason to be under the average. Base 1.3, bull 1.2, bear 1.5 times (small loss-maker)",
+ "share_growth_target": {
+  "Bear": 1.5,
+  "Base": 1.3,
+  "Bull": 1.2
+ },
+ "bear_check": {
+  "record_row": "Loss, sales under $100M, worst 35%",
+  "record_worth": 0.26,
+  "bear_worth_before_todays_changes": 0.245,
+  "note": "Worth in five years over today's price. The value after the run is in review.md"
+ },
+ "circle": "None. Growth and margins do not depend on the multiple. New shares change interest only, not operating margin",
+ "industry_ratio": {
+  "ratio": 1.025,
+  "factor": 1.0083,
+  "peers": 12,
+  "list": "industry_peers.csv. Every peer the model named before 26 December, written down before any ratio was computed",
+  "rules": "Growth and margins from StockAnalysis, opened 26 December 2026. Net capitalized development taken off the operating margin. Materials-only reporters cut to full cost"
+ },
+ "new_share_rule": "New shares sell at the lower of the price path and the case's own worth: value today grown at the discount rate"
+}

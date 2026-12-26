@@ -21,3 +21,25 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 | 15 | Pre-mortem and a multiple did not match the model | Right | Both rewritten from model numbers |
 
 **Strongest argument against my verdict, which I accept as unresolved:** almost everything depends on margins after year ten and a launch rate nobody can know. Buyers are paying for an outcome I give no weight to.
+
+## 26 December 2026: sale multiples by one rule
+
+The project now sets every company's sale multiples with one formula, fitted on past prices, times an industry ratio (`shared/MODEL_GUIDE.md`). The inputs were written in `data/processed/multiple_inputs.json` before the run. The table above keeps the older numbers.
+
+| | Before (price $57.40) | After (price $56.44) |
+|---|---|---|
+| Sale in 2031, times sales: bear / base / bull | 1.92 / 4.26 / 8.03 (8, 15 and 22 times EBITDA) | 1.66 / 3.37 / 6.06 |
+| Value: bear / base / bull | $2.86 / $12.67 / $39.97 | $1.96 / $10.88 / $34.18 |
+| Weighted, and with 5% odds of a second SpaceX | $14.70, $18.88 | $12.42, $15.65 |
+| Start buying | $16.96 to $22.62 | $13.45 to $17.93 |
+| Buy more | $12.76 to $16.96 | $10.85 to $13.45 |
+| Shares in 2031 against today: bear / base / bull | 1.09 / 1.03 / 1.02 | 1.57 / 1.30 / 1.20 |
+| Word | Avoid | Avoid |
+
+- **Industry ratio.** Thirteen space, satellite and defense firms sell at 1.17 times their own formula value. That adds 5%.
+- **New shares** are priced at the lower of the market path and the case's own worth. In base and bull they take about $0.10 off the weighted value.
+- **Bear.** Stock pay and share sales now fetch about $2 a share, so the count rises 1.57 times. That takes $0.25 off the weighted value. The bear's price in five years is 4% of today's, against 8% for past stocks that started above 20 times sales. A little harsh. I leave it.
+- **Big idea.** Its share count follows the base case plus 15%, as before: 1,150M, not 900M. It is now worth $77 a share today, not $98.
+- **Test with my own peers' multiples:** weighted $14.16, or $17.30 with the big idea; range $15.29 to $20.39. Avoid.
+
+**A doubt I did not act on.** Iridium's network must be replaced after 2031, and the formula cannot see that bill. Valuing Iridium at 8 times EBITDA would not change the word.

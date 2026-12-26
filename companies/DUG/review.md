@@ -1,6 +1,28 @@
-# DUG: the last run, and the skeptic review before it
+# DUG: the last two runs, and the skeptic review before them
 
-## The last run, 26 December 2026
+## The last run: the price of new shares, 26 December 2026
+
+The guide now says at what price a case sells shares. Sales that fund a need in the case's own cash plan go at the market path less 13%. Shares added only to match the record, and stock pay, go at no more than the case's own worth. I wrote the inputs down in `data/processed/final_inputs.json`, ran once and kept it. **The word stays Start buying, now by seven cents. The evidence still cannot separate it from Watch.**
+
+| Per share, A$ | Run before | Now |
+|---|---|---|
+| Bear / base / bull value | 0.19 / 1.25 / 3.45 | 0.30 / 1.24 / 3.44 |
+| Weighted value | 1.32 | 1.35 |
+| Start buying | 1.11 to 1.72 | 1.15 to 1.77 |
+| Buy more | 0.84 to 1.11 | 0.86 to 1.15 |
+| Stricter test: value, start range, word | 1.18, 0.99 to 1.56, Watch | 1.20, 1.01 to 1.58, Watch |
+| Return a year, 5 years: on the average price / average of the three | 12% / 3% | 13% / 6% |
+| Chance of losing half | 20%, by hand | 20%, from half.py: 26% from my cases, 10% from past companies that earn money |
+
+- **Which sales fund a need.** I took every planned sale out. The bear's cash falls to A$0.1M in FY27 and minus 11 in FY28, so both its sales fund a need. Base never falls below 13.4 and bull never below 18.9, so theirs only match the record. Counting their first sale as a need would add one cent.
+- **The bear's path.** Its hand-made early drop is gone. The price now falls in even yearly steps to A$0.65. Its sales go at A$1.22 and A$1.01, and its shares grow 1.5 times. It keeps 38% of today's price; the record gives 46%.
+- **What the change was worth:** +0.03 on the value, +0.05 on the top, all from the bear. Stock pay at own worth takes about half a cent off base.
+- **If the bear sold at its own worth** the top would be 1.67 and the word Watch.
+- **Under the old rule for sale prices** (square root with the oil peers) the value would be 1.25, the top 1.60 and the word Watch. That rule change still decides the word.
+
+---
+
+## The run before: three fixes and the industry ratio, 26 December 2026
 
 Four changes, written down in `data/processed/final_inputs.json` and `industry_peers.csv` before the run, made together, one run, nothing changed after. **The word stays Start buying, by two cents. The evidence cannot separate it from Watch.**
 
@@ -28,7 +50,7 @@ Sizes are measured by taking each change back out of the final model.
 
 Points a reader should know:
 
-- **The bear is now darker than the record.** It keeps 23% of today's price in five years; the record gives 46%. Its second sale, A$35M at its own worth of 21 cents, takes the count to 2.5 times. If the bear sold at the market path, the bear would be 0.31, the value 1.36 and the top 1.77. If its first sale were also held to its own worth, the top would be 1.68, Watch.
+- **The bear was then darker than the record** (settled in the last run). It kept 23% of today's price in five years; the record gives 46%. Its second sale, A$35M at its own worth of 21 cents, takes the count to 2.5 times. If the bear sold at the market path, the bear would be 0.31, the value 1.36 and the top 1.77. If its first sale were also held to its own worth, the top would be 1.68, Watch.
 - **The bear priced as a loss-maker** (0.5 times the formula) is a judgment and stays out: value 1.27, top 1.66, Watch.
 - **The bull sells A$161M of shares in FY30**, more than it needs. It is there only to repeat the count. With 1.2 times in the bull the top is 1.77. With the guide's 1.3 in base and 1.2 in bull it is 1.78.
 - **Peers' margins are as published.** TGS, Pulse and the computing hosts leave wear on machines or surveys out of cost of sales, which makes their ratio look lower. The source does not split out capitalized development for OVHcloud and IONOS. Pulse has no forecast, so I took flat sales next year.
@@ -38,7 +60,7 @@ What turns the word is in the memo, on the first page and in "What flips the wor
 
 ---
 
-## Skeptic review of DUG and what changed then (the run before)
+## Skeptic review of DUG and what changed then (two runs back)
 
 A fresh reader attacked the draft in both directions. Full text: `data/skeptic_raw.md`. They found the leases, the unpaid machines, the tax rule and the costs sound. They raised nine points. I checked each at source, wrote every input down in `data/processed/revision_inputs.json`, and then ran once. **The word goes from Watch to Start buying, by three cents.** I kept it as it came. The reader's own word is Watch, by four cents.
 

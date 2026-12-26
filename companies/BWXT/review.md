@@ -37,3 +37,25 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 - **Buy price (5).** One rule for every company keeps the list comparable. The memo gives the softer figure beside it.
 
 **Strongest argument against my verdict, which I accept as unresolved:** management has met its guidance for two years, and the customer cannot go elsewhere. If the 2030 plan is met and growth carries on, a buyer at today's price earns about 10% to 12% a year. That is a decent result for a business this safe.
+
+## 26 December 2026: sale multiples by one rule
+
+The project now sets every company's sale multiples with one formula, fitted on past prices, times an industry ratio (`shared/MODEL_GUIDE.md`). The inputs were written in `data/processed/multiple_inputs.json` before the run. The tables above keep the older numbers.
+
+| | Before (price $141.30) | After (price $141.05) |
+|---|---|---|
+| Sale in 2031, times sales: bear / base / bull | 1.49 / 3.00 / 3.99 (9.9, 14.4 and 17.4 times EBITDA) | 1.61 / 2.77 / 3.31 |
+| Value: bear / base / bull | $34 / $113 / $208 | $36 / $109 / $190 |
+| Weighted value | $112.43 | $106.65 |
+| Start buying | $97 to $131 | $89 to $119 |
+| Buy more | $73 to $97 | $70 to $89 |
+| Word | Watch | Watch |
+| Stricter test (`strict_test.py`) | not run | $88 to $118, Watch |
+
+- **Industry ratio.** Ten defense and nuclear peers sell at 1.16 times their own formula value, which lifts all multiples 5%. Without it the top would be $113: still Watch.
+- **Shares.** No change. The model has the count at 0.98 to 1.01 times today's in 2031. Its own record is 0.99 times over five years (92.2M to 91.6M, cover pages).
+- **Bear.** Its price in five years is 43% of today's, against 64% for past earners at these odds. Harsher than the record. Bear revenue still grows. The harm comes from a 9.5% margin and from a start at 30 times earnings. I leave it.
+- **Plan met.** Run again: $129 (was $134), or $140 with stronger growth after 2030 (was $150).
+- **Test with my own peers' multiples:** weighted $112.47, range $97 to $131. Watch.
+
+**Is the rule fair here?** Yes, I think. The base equals 17 times operating profit, a little under the big defense builders. One point against it: the margin includes joint venture profit, which has no sales behind it and is re-bid. Without that the multiples would be 4% lower and the top $114.

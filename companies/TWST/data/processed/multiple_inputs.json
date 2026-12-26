@@ -1,0 +1,208 @@
+{
+ "written": "26 December 2026, before any run of the changed model. The industry ratio was added to the rule later that day; I added it here before the one run that uses it",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs above the interest line. The multiple moves only the share price path, and so the share count. That does not feed back into growth or margins",
+ "year_five": "FY31 (September 2031)",
+ "cases": {
+  "Bear": {
+   "year": "FY31",
+   "growth_y5": 0.0586,
+   "growth_next_year": 0.0501,
+   "gross_margin": 0.5072,
+   "operating_margin_after_stock_pay": -0.0944,
+   "formula_middle": 2.79,
+   "formula_quartiles": [
+    1.7,
+    4.55
+   ],
+   "old_multiple_ev_sales": 2.0,
+   "how_old_was_set": "Typed. Twist itself sank to about 1.2 times in May 2023, Bruker is at 3.0",
+   "rule_result": 2.66,
+   "step": "0.8 x 2.79. Twist loses money today, but on sales of $459M, so 0.8 and not 0.5",
+   "rule_result_before_industry_ratio": 2.23
+  },
+  "Base": {
+   "year": "FY31",
+   "growth_y5": 0.1403,
+   "growth_next_year": 0.1225,
+   "gross_margin": 0.5824,
+   "operating_margin_after_stock_pay": 0.0625,
+   "formula_middle": 4.18,
+   "formula_quartiles": [
+    3.05,
+    5.85
+   ],
+   "old_multiple_ev_sales": 5.31,
+   "how_old_was_set": "25 times EBITDA before stock pay: 31 on the AI third, 22 on the rest. Not from the model's own cash flows",
+   "rule_result": 4.99,
+   "step": "The middle",
+   "rule_result_before_industry_ratio": 4.18
+  },
+  "Bull": {
+   "year": "FY31",
+   "growth_y5": 0.2111,
+   "growth_next_year": 0.1747,
+   "gross_margin": 0.6133,
+   "operating_margin_after_stock_pay": 0.1498,
+   "formula_middle": 5.86,
+   "formula_quartiles": [
+    4.28,
+    8.21
+   ],
+   "old_multiple_ev_sales": 8.45,
+   "how_old_was_set": "30 times EBITDA before stock pay: 40 and 23",
+   "rule_result": 6.99,
+   "step": "The middle",
+   "rule_result_before_industry_ratio": 5.86
+  }
+ },
+ "year_ten": {
+  "Bear": {
+   "g": 0.0425,
+   "gnext": 0.0409,
+   "gm": 0.5309,
+   "om": 0.0094,
+   "middle": 2.86,
+   "old_ev_sales": 1.8,
+   "result": 2.73,
+   "result_before_industry_ratio": 2.29
+  },
+  "Base": {
+   "g": 0.0763,
+   "gnext": 0.0725,
+   "gm": 0.6059,
+   "om": 0.1926,
+   "middle": 4.76,
+   "old_ev_sales": 5.374,
+   "result": 5.68,
+   "result_before_industry_ratio": 4.76
+  },
+  "Bull": {
+   "g": 0.1016,
+   "gnext": 0.0953,
+   "gm": 0.6387,
+   "om": 0.2622,
+   "middle": 5.98,
+   "old_ev_sales": 7.516,
+   "result": 7.14,
+   "result_before_industry_ratio": 5.98
+  }
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost. Cost of revenue includes labor, depreciation and stock pay in the filing and in the model. Base 58% in FY31 against 52.4% in FY26",
+  "operating_margin": "After stock pay (9.7% of sales in FY31, 15.2% in FY26) and depreciation. Base 6% in FY31 against -30% in FY26. It needs selling and overhead to fall from 66% to 42% of sales, stock pay included. Twist has never done that. At zero the middle would be 3.74 in the base and 4.51 in the bull"
+ },
+ "exception": {
+  "used": false,
+  "why": "Close. Six of seven makers of research tools sell at 1.4 to 4.7 times their own formula value today, and in past prices (2013 to 2026) that field sat at 1.3 to 1.6. But this is the price level of a field, not a fact about Twist, and its own orders cover 15 days of sales with no repeat rate disclosed. So I use the middle and report what the exception would add",
+  "if_used": {
+   "Base": 5.58,
+   "Bull": 6.6,
+   "how": "square root of 7.44 (middle of Danaher, Agilent, Thermo Fisher, Illumina, Repligen, 10x Genomics, Bruker) times the formula's middle"
+  },
+  "peers": [
+   {
+    "name": "Natera",
+    "ev_sales": 15.35,
+    "over_own_formula_value": 2.06
+   },
+   {
+    "name": "Guardant Health",
+    "ev_sales": 19.17,
+    "over_own_formula_value": 2.31
+   },
+   {
+    "name": "Repligen",
+    "ev_sales": 14.32,
+    "over_own_formula_value": 3.47
+   },
+   {
+    "name": "10x Genomics",
+    "ev_sales": 14.26,
+    "over_own_formula_value": 4.74
+   },
+   {
+    "name": "Tempus AI",
+    "ev_sales": 8.42,
+    "over_own_formula_value": 1.16
+   },
+   {
+    "name": "Illumina",
+    "ev_sales": 7.97,
+    "over_own_formula_value": 1.56
+   },
+   {
+    "name": "Danaher",
+    "ev_sales": 7.44,
+    "over_own_formula_value": 1.59
+   },
+   {
+    "name": "Agilent",
+    "ev_sales": 7.18,
+    "over_own_formula_value": 1.41
+   },
+   {
+    "name": "Thermo Fisher",
+    "ev_sales": 6.44,
+    "over_own_formula_value": 1.77
+   },
+   {
+    "name": "Bruker",
+    "ev_sales": 3.03,
+    "over_own_formula_value": 1.02
+   }
+  ],
+  "source": "https://stockanalysis.com/stocks/TICKER/statistics/ (copy of 24 December 2026 in shared/data/raw); past prices: rows behind screen/frontier/multiples.md, section 8"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 2.0,
+  "Base": 5.31,
+  "Bull": 8.45,
+  "as_ebitda": [
+   null,
+   25,
+   30
+  ]
+ },
+ "shares": {
+  "issued_today_m": 68.178692,
+  "before": {
+   "Bear": 1.22,
+   "Base": 1.14,
+   "Bull": 1.11
+  },
+  "own_five_year_record": "49,632,483 on 18 November 2021 to 68,178,692 on 11 November 2026: 1.37 times",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001581280.json (shared/data/raw/facts_TWST.json, cover pages)",
+  "change": "Base to 1.3 times (past companies), bull to 1.2 (their best fifth). Equal numbers of shares sold in FY28 to FY31 at the lower of the price path and what the case is worth (guide, point 6); the money stays as cash",
+  "bear": "1.22 times, above 1.2: no change"
+ },
+ "big_idea_shares": "Was 91 = base shares in FY36 (83) plus 10%. Same rule with the new base count",
+ "bear_against_the_record": {
+  "row": "Loss, sales of $100M or more, worst 25%: 0.46 of the start price. Value over 20 times sales, worst 25%: 0.07",
+  "mine_before": 0.16,
+  "reading": "Between the two rows. Twist starts at 18 times sales, just under the line of 20. Bear sales grow 1.2 times against 1.4 for the worst third. Left as it is"
+ },
+ "chance_of_losing_half": "Chance of losing half: about 35%. From `shared/scripts/half.py`: 46% from my three cases, 21% from past companies of this kind. Above 20 times sales the record is 64%, and Twist is at 18. My earlier figure counted only the bear and was too low",
+ "industry_ratio": {
+  "added_utc": "2026-12-26T01:46:35Z",
+  "ratio": 1.7,
+  "factor_to_the_power_one_third": 1.193,
+  "peers": 8,
+  "list": {
+   "Bruker": 0.98,
+   "Agilent": 1.48,
+   "Danaher": 1.52,
+   "Illumina": 1.53,
+   "Thermo Fisher": 1.87,
+   "GenScript": 2.3,
+   "Repligen": 2.82,
+   "10x Genomics": 3.64
+  },
+  "how_chosen": "The eight in the Comps tab that sell tools, reagents or DNA to laboratories, as Twist does. Left out: Natera, Guardant Health and Tempus AI, which sell tests to patients and are the customers of such firms",
+  "when_chosen": "2026-12-26T01:44:45Z, before the forecasts were fetched and before any adjusted ratio was computed. I had already seen rough ratios on trailing growth for these same names in the step before, so the choice follows a fixed test: every listed peer the model named before 26 December that is in the same business",
+  "file": "industry_peers.csv",
+  "reading": "Makers of laboratory tools sell far above the formula. The ratio lifts all multiples by 19%. It replaces the exception I had weighed and not used. With Natera, Guardant Health and Tempus AI added the ratio would be higher still; without GenScript it would be 1.53 and the lift 15%",
+  "growth": "This fiscal year and the next, from the analysts' averages on the forecast pages"
+ }
+}

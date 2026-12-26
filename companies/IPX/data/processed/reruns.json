@@ -5,13 +5,13 @@
    "label": "Model as it stands",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 1.91,
+   "weighted": 2.25,
    "start": [
-    2.2,
-    2.93
+    2.49,
+    3.43
    ],
    "signal": "Avoid",
    "rev31": [
@@ -26,23 +26,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "nobig",
    "label": "The same without the big idea",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 1.91,
+   "weighted": 2.25,
    "start": [
-    1.66,
-    2.41
+    1.93,
+    2.9
    ],
    "signal": "Avoid",
    "rev31": [
@@ -57,18 +57,18 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "bear1",
    "label": "Bear case certain",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
    "weighted": 0.59,
    "start": [
@@ -88,23 +88,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "base1",
    "label": "Base case certain",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 1.38,
+   "weighted": 1.87,
    "start": [
-    1.16,
-    1.82
+    1.55,
+    2.5
    ],
    "signal": "Avoid",
    "rev31": [
@@ -119,23 +119,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "bull1",
    "label": "Bull case certain",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 9.79,
+   "weighted": 11.17,
    "start": [
-    8.29,
-    12.78
+    9.36,
+    14.79
    ],
    "signal": "Start buying or better",
    "rev31": [
@@ -150,23 +150,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "bullx",
    "label": "Bull case certain and buyers pay half more in FY31",
    "cases": [
     0.59,
-    2.39,
-    13.94
+    3.08,
+    15.92
    ],
-   "weighted": 13.94,
+   "weighted": 15.92,
    "start": [
-    11.48,
-    18.86
+    12.99,
+    21.79
    ],
    "signal": "Start buying or better",
    "rev31": [
@@ -181,23 +181,23 @@
    ],
    "p5": [
     0.73,
-    6.7,
-    34.89
+    8.85,
+    41.26
    ],
-   "gap": 8.6e-05
+   "gap": 7.9e-05
   },
   {
    "key": "o1",
    "label": "Odds from makers of metal and parts only: 55%, 40% and 5%",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 1.36,
+   "weighted": 1.63,
    "start": [
-    1.67,
-    2.23
+    1.97,
+    2.62
    ],
    "signal": "Avoid",
    "rev31": [
@@ -212,23 +212,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "o2",
    "label": "Odds with all printer makers: 52%, 31% and 17%",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 2.4,
+   "weighted": 2.78,
    "start": [
-    2.61,
-    3.54
+    2.92,
+    4.11
    ],
    "signal": "Avoid",
    "rev31": [
@@ -243,23 +243,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "o4",
    "label": "Odds of my first draft: 50%, 37% and 13%",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 2.08,
+   "weighted": 2.44,
    "start": [
-    2.34,
-    3.14
+    2.64,
+    3.67
    ],
    "signal": "Avoid",
    "rev31": [
@@ -274,23 +274,23 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "o3",
    "label": "Kinder odds: 30%, 40% and 30%",
    "cases": [
     0.59,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 3.66,
+   "weighted": 4.27,
    "start": [
-    3.63,
-    5.19
+    4.11,
+    6.06
    ],
    "signal": "Avoid",
    "rev31": [
@@ -305,25 +305,25 @@
    ],
    "p5": [
     0.73,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "t2",
    "label": "Twice the tonnes sold, every case, same plants",
    "cases": [
     0.59,
-    6.05,
-    30.19
+    7.74,
+    45.42
    ],
-   "weighted": 5.98,
+   "weighted": 8.31,
    "start": [
-    5.74,
-    7.69
+    7.49,
+    11.06
    ],
-   "signal": "Avoid",
+   "signal": "Watch",
    "rev31": [
     9,
     98,
@@ -336,23 +336,23 @@
    ],
    "p5": [
     0.74,
-    10.8,
-    51.83
+    15.94,
+    101.07
    ],
-   "gap": 7e-05
+   "gap": 6.8e-05
   },
   {
    "key": "t2c",
    "label": "Twice the tonnes sold and twice the plants, every case",
    "cases": [
     0.52,
-    4.78,
-    23.82
+    6.18,
+    34.75
    ],
-   "weighted": 4.75,
+   "weighted": 6.49,
    "start": [
-    4.62,
-    6.37
+    5.95,
+    8.86
    ],
    "signal": "Avoid",
    "rev31": [
@@ -367,23 +367,23 @@
    ],
    "p5": [
     0.65,
-    9.66,
-    45.31
+    13.75,
+    79.92
    ],
-   "gap": 7.5e-05
+   "gap": 7.9e-05
   },
   {
    "key": "pp",
    "label": "Part prices half more, every case",
    "cases": [
     0.59,
-    3.16,
-    17.49
+    4.02,
+    23.85
    ],
-   "weighted": 3.45,
+   "weighted": 4.49,
    "start": [
-    3.54,
-    4.74
+    4.35,
+    6.23
    ],
    "signal": "Avoid",
    "rev31": [
@@ -398,23 +398,23 @@
    ],
    "p5": [
     0.73,
-    6.49,
-    33.14
+    8.99,
+    53.25
    ],
-   "gap": 9.6e-05
+   "gap": 9.4e-05
   },
   {
    "key": "p0",
    "label": "All prices a fifth lower, every case",
    "cases": [
     0.58,
-    1.01,
-    5.43
+    1.14,
+    5.24
    ],
-   "weighted": 1.28,
+   "weighted": 1.31,
    "start": [
-    1.61,
-    2.15
+    1.69,
+    2.25
    ],
    "signal": "Avoid",
    "rev31": [
@@ -429,23 +429,23 @@
    ],
    "p5": [
     0.73,
-    2.1,
-    15.49
+    3.25,
+    14.87
    ],
-   "gap": 9.2e-05
+   "gap": 9.6e-05
   },
   {
    "key": "p1",
    "label": "All prices a fifth higher, every case",
    "cases": [
     0.59,
-    2.37,
-    14.76
+    3.01,
+    19.73
    ],
-   "weighted": 2.84,
+   "weighted": 3.64,
    "start": [
-    3.0,
-    4.01
+    3.65,
+    5.15
    ],
    "signal": "Avoid",
    "rev31": [
@@ -460,23 +460,23 @@
    ],
    "p5": [
     0.73,
-    5.18,
-    28.19
+    7.02,
+    43.7
    ],
-   "gap": 8.2e-05
+   "gap": 8.9e-05
   },
   {
    "key": "cf",
    "label": "Plant costs what the company forecasts, every case",
    "cases": [
     0.73,
-    1.79,
-    9.89
+    2.28,
+    11.26
    ],
-   "weighted": 2.15,
+   "weighted": 2.49,
    "start": [
-    2.4,
-    3.2
+    2.71,
+    3.7
    ],
    "signal": "Avoid",
    "rev31": [
@@ -491,23 +491,23 @@
    ],
    "p5": [
     0.91,
-    4.35,
-    22.11
+    5.78,
+    26.36
    ],
-   "gap": 8.7e-05
+   "gap": 8.5e-05
   },
   {
    "key": "oh",
    "label": "Head office and research a quarter lower from FY28",
    "cases": [
     0.63,
-    1.78,
-    11.21
+    2.27,
+    13.74
    ],
-   "weighted": 2.24,
+   "weighted": 2.71,
    "start": [
-    2.48,
-    3.31
+    2.88,
+    3.99
    ],
    "signal": "Avoid",
    "rev31": [
@@ -522,23 +522,23 @@
    ],
    "p5": [
     0.79,
-    4.35,
-    23.26
+    5.78,
+    31.15
    ],
-   "gap": 8.8e-05
+   "gap": 8.7e-05
   },
   {
    "key": "gr",
    "label": "No more refunds",
    "cases": [
     0.52,
-    1.18,
-    9.21
+    1.67,
+    10.27
    ],
-   "weighted": 1.74,
+   "weighted": 2.04,
    "start": [
-    2.04,
-    2.72
+    2.32,
+    3.17
    ],
    "signal": "Avoid",
    "rev31": [
@@ -553,8 +553,8 @@
    ],
    "p5": [
     0.65,
-    3.13,
-    20.67
+    4.56,
+    23.9
    ],
    "gap": 9e-05
   },
@@ -563,13 +563,13 @@
    "label": "The Army spends the whole 99M ceiling by FY31 and 30% of it is income",
    "cases": [
     0.7,
-    1.69,
-    10.03
+    2.16,
+    11.76
    ],
-   "weighted": 2.11,
+   "weighted": 2.48,
    "start": [
-    2.37,
-    3.17
+    2.68,
+    3.72
    ],
    "signal": "Avoid",
    "rev31": [
@@ -584,23 +584,23 @@
    ],
    "p5": [
     0.87,
-    4.44,
-    22.45
+    5.87,
+    27.83
    ],
-   "gap": 8.9e-05
+   "gap": 9.1e-05
   },
   {
    "key": "ti0",
    "label": "Titan is worth nothing",
    "cases": [
     0.36,
-    0.79,
-    8.03
+    1.23,
+    9.4
    ],
-   "weighted": 1.37,
+   "weighted": 1.69,
    "start": [
-    1.7,
-    2.37
+    1.96,
+    2.85
    ],
    "signal": "Avoid",
    "rev31": [
@@ -615,23 +615,23 @@
    ],
    "p5": [
     0.44,
-    2.55,
-    19.48
+    3.98,
+    23.73
    ],
-   "gap": 9.9e-05
+   "gap": 8.7e-05
   },
   {
    "key": "tia",
    "label": "Titan sells at the best share of my list, 22%, every case",
    "cases": [
     2.15,
-    2.18,
-    9.79
+    2.7,
+    11.17
    ],
-   "weighted": 3.0,
+   "weighted": 3.36,
    "start": [
-    3.01,
-    4.02
+    3.39,
+    4.53
    ],
    "signal": "Avoid",
    "rev31": [
@@ -646,23 +646,23 @@
    ],
    "p5": [
     2.71,
-    4.96,
-    21.89
+    6.39,
+    26.13
    ],
-   "gap": 9e-05
+   "gap": 8.4e-05
   },
   {
    "key": "tiy",
    "label": "Titan at my shares, but of the study's full value, yttrium included",
    "cases": [
     0.79,
-    1.95,
-    11.32
+    2.46,
+    12.72
    ],
-   "weighted": 2.4,
+   "weighted": 2.75,
    "start": [
-    2.58,
-    3.44
+    2.96,
+    3.94
    ],
    "signal": "Avoid",
    "rev31": [
@@ -677,23 +677,23 @@
    ],
    "p5": [
     0.99,
-    4.59,
-    23.96
+    6.02,
+    28.21
    ],
-   "gap": 8.7e-05
+   "gap": 9.8e-05
   },
   {
    "key": "tiq",
    "label": "Titan fetches 60% of the study's full value, certain, every case",
    "cases": [
     10.77,
-    9.46,
-    17.19
+    9.84,
+    18.6
    ],
-   "weighted": 10.96,
+   "weighted": 11.27,
    "start": [
-    8.65,
-    11.53
+    9.22,
+    12.29
    ],
    "signal": "Watch",
    "rev31": [
@@ -708,23 +708,23 @@
    ],
    "p5": [
     12.51,
-    14.8,
-    31.7
+    16.23,
+    35.95
    ],
-   "gap": 9.9e-05
+   "gap": 9.6e-05
   },
   {
    "key": "tiz",
    "label": "Titan fetches the study's full value, certain, every case",
    "cases": [
     18.89,
-    15.8,
-    23.51
+    16.18,
+    24.92
    ],
-   "weighted": 18.19,
+   "weighted": 18.5,
    "start": [
-    13.02,
-    17.35
+    13.59,
+    18.12
    ],
    "signal": "Start buying or better",
    "rev31": [
@@ -739,23 +739,23 @@
    ],
    "p5": [
     20.68,
-    22.96,
-    39.85
+    24.39,
+    44.09
    ],
-   "gap": 7.1e-05
+   "gap": 8.2e-05
   },
   {
    "key": "w0",
    "label": "No share sale in 2027: the window is shut",
    "cases": [
     0.34,
-    1.06,
-    9.8
+    1.58,
+    11.19
    ],
-   "weighted": 1.66,
+   "weighted": 2.02,
    "start": [
-    1.98,
-    2.65
+    2.28,
+    3.17
    ],
    "signal": "Avoid",
    "rev31": [
@@ -770,23 +770,23 @@
    ],
    "p5": [
     0.42,
-    2.8,
-    21.91
+    4.32,
+    26.19
    ],
-   "gap": 9.7e-05
+   "gap": 9.3e-05
   },
   {
    "key": "w1",
    "label": "The 2027 share sale is certain, US$35.6M",
    "cases": [
     0.7,
-    1.52,
-    9.74
+    1.99,
+    11.08
    ],
-   "weighted": 2.01,
+   "weighted": 2.34,
    "start": [
-    2.29,
-    3.05
+    2.57,
+    3.53
    ],
    "signal": "Avoid",
    "rev31": [
@@ -801,23 +801,23 @@
    ],
    "p5": [
     0.87,
-    4.0,
-    21.78
+    5.39,
+    25.92
    ],
-   "gap": 9e-05
+   "gap": 9.8e-05
   },
   {
    "key": "s1",
    "label": "A stop always comes at the end of 2027",
    "cases": [
     0.98,
-    1.85,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 2.29,
+   "weighted": 2.45,
    "start": [
-    2.47,
-    3.3
+    2.68,
+    3.62
    ],
    "signal": "Avoid",
    "rev31": [
@@ -832,23 +832,23 @@
    ],
    "p5": [
     1.1,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "s0",
    "label": "A stop always comes in June 2029",
    "cases": [
     0.45,
-    1.38,
-    9.79
+    1.87,
+    11.17
    ],
-   "weighted": 1.84,
+   "weighted": 2.18,
    "start": [
-    2.14,
-    2.87
+    2.42,
+    3.36
    ],
    "signal": "Avoid",
    "rev31": [
@@ -863,23 +863,23 @@
    ],
    "p5": [
     0.6,
-    3.64,
-    21.89
+    5.07,
+    26.13
    ],
-   "gap": 1.7e-05
+   "gap": 2e-05
   },
   {
    "key": "am",
    "label": "The Army order brings no income",
    "cases": [
     0.57,
-    1.31,
-    9.59
+    1.79,
+    10.76
    ],
-   "weighted": 1.85,
+   "weighted": 2.17,
    "start": [
-    2.14,
-    2.86
+    2.42,
+    3.32
    ],
    "signal": "Avoid",
    "rev31": [
@@ -894,23 +894,23 @@
    ],
    "p5": [
     0.7,
-    3.44,
-    21.5
+    4.88,
+    25.05
    ],
-   "gap": 9e-05
+   "gap": 9.6e-05
   },
   {
    "key": "r10",
    "label": "Discount rate 10%",
    "cases": [
     0.61,
-    1.61,
-    12.02
+    2.14,
+    13.55
    ],
-   "weighted": 2.25,
+   "weighted": 2.63,
    "start": [
-    2.49,
-    3.32
+    2.82,
+    3.86
    ],
    "signal": "Avoid",
    "rev31": [
@@ -925,23 +925,23 @@
    ],
    "p5": [
     0.73,
-    3.78,
-    22.2
+    5.21,
+    26.45
    ],
-   "gap": 8.7e-05
+   "gap": 7.9e-05
   },
   {
    "key": "r14",
    "label": "Discount rate 14%",
    "cases": [
     0.57,
-    1.22,
-    8.32
+    1.66,
+    9.58
    ],
-   "weighted": 1.67,
+   "weighted": 1.99,
    "start": [
-    1.99,
-    2.65
+    2.26,
+    3.11
    ],
    "signal": "Avoid",
    "rev31": [
@@ -956,23 +956,23 @@
    ],
    "p5": [
     0.73,
-    3.51,
-    21.56
+    4.94,
+    25.81
    ],
-   "gap": 8.7e-05
+   "gap": 8.4e-05
   },
   {
    "key": "xl",
    "label": "Buyers in FY31 pay a quarter less",
    "cases": [
     0.59,
-    1.02,
-    7.59
+    1.23,
+    8.68
    ],
-   "weighted": 1.53,
+   "weighted": 1.73,
    "start": [
-    1.79,
-    2.38
+    2.03,
+    2.71
    ],
    "signal": "Avoid",
    "rev31": [
@@ -987,23 +987,23 @@
    ],
    "p5": [
     0.73,
-    2.11,
-    15.38
+    3.19,
+    18.57
    ],
-   "gap": 9e-05
+   "gap": 8.6e-05
   },
   {
    "key": "xh",
    "label": "Buyers in FY31 pay half more",
    "cases": [
     0.59,
-    2.39,
-    13.94
+    3.08,
+    15.92
    ],
-   "weighted": 2.76,
+   "weighted": 3.25,
    "start": [
-    2.84,
-    4.12
+    3.23,
+    4.84
    ],
    "signal": "Avoid",
    "rev31": [
@@ -1018,23 +1018,23 @@
    ],
    "p5": [
     0.73,
-    6.7,
-    34.89
+    8.85,
+    41.26
    ],
-   "gap": 8.6e-05
+   "gap": 7.9e-05
   },
   {
    "key": "x10",
    "label": "Buyers in FY31 pay ten times sales, base and bull",
    "cases": [
     0.59,
-    3.36,
+    3.37,
     15.29
    ],
    "weighted": 3.29,
    "start": [
-    3.24,
-    4.87
+    3.27,
+    4.9
    ],
    "signal": "Avoid",
    "rev31": [
@@ -1052,20 +1052,144 @@
     9.76,
     39.22
    ],
-   "gap": 8e-05
+   "gap": 9.8e-05
+  },
+  {
+   "key": "peers",
+   "label": "My own peers in place of the formula: 5.0 and 6.0 times sales",
+   "cases": [
+    0.59,
+    1.38,
+    9.79
+   ],
+   "weighted": 1.91,
+   "start": [
+    2.22,
+    2.96
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.64,
+    21.89
+   ],
+   "gap": 8.6e-05
+  },
+  {
+   "key": "noind",
+   "label": "The formula without the industry ratio",
+   "cases": [
+    0.59,
+    1.36,
+    9.2
+   ],
+   "weighted": 1.83,
+   "start": [
+    2.14,
+    2.85
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    3.57,
+    20.1
+   ],
+   "gap": 9.7e-05
+  },
+  {
+   "key": "q_lo",
+   "label": "Lower quarter of past buyers: 0.61 times the multiples",
+   "cases": [
+    0.59,
+    1.03,
+    7.22
+   ],
+   "weighted": 1.49,
+   "start": [
+    1.77,
+    2.36
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    2.13,
+    14.33
+   ],
+   "gap": 9.7e-05
+  },
+  {
+   "key": "q_hi",
+   "label": "Upper quarter of past buyers: 1.63 times",
+   "cases": [
+    0.59,
+    3.39,
+    17.14
+   ],
+   "weighted": 3.5,
+   "start": [
+    3.42,
+    5.2
+   ],
+   "signal": "Avoid",
+   "rev31": [
+    4,
+    49,
+    173
+   ],
+   "raised": [
+    93,
+    155,
+    164
+   ],
+   "p5": [
+    0.73,
+    9.83,
+    45.19
+   ],
+   "gap": 9.4e-05
   },
   {
    "key": "px1",
    "label": "New shares are always sold at 85% of today's price, every case",
    "cases": [
     0.67,
-    2.27,
-    9.02
+    2.6,
+    9.92
    ],
-   "weighted": 2.21,
+   "weighted": 2.44,
    "start": [
-    2.46,
-    3.3
+    2.65,
+    3.67
    ],
    "signal": "Avoid",
    "rev31": [
@@ -1080,8 +1204,8 @@
    ],
    "p5": [
     0.84,
-    5.96,
-    20.08
+    7.08,
+    23.08
    ],
    "gap": 0.0
   },
@@ -1090,13 +1214,13 @@
    "label": "Broker sales come true (US$84M in FY28, US$543M in FY31), bull costs, certain",
    "cases": [
     0.49,
-    26.56,
-    36.1
+    37.33,
+    52.19
    ],
-   "weighted": 36.1,
+   "weighted": 52.19,
    "start": [
-    30.86,
-    46.59
+    43.07,
+    70.41
    ],
    "signal": "Start buying or better",
    "rev31": [
@@ -1111,23 +1235,23 @@
    ],
    "p5": [
     0.13,
-    55.29,
-    73.41
+    89.33,
+    125.21
    ],
-   "gap": 8.7e-05
+   "gap": 8.9e-05
   },
   {
    "key": "plan",
    "label": "The company's aims come true, certain: 1,400 t in 2028, 10,000 t of parts and Titan at the study's value",
    "cases": [
-    88.85,
-    93.33,
-    84.59
+    137.96,
+    140.09,
+    131.35
    ],
-   "weighted": 84.59,
+   "weighted": 131.35,
    "start": [
-    74.73,
-    104.32
+    110.44,
+    173.17
    ],
    "signal": "Start buying or better",
    "rev31": [
@@ -1141,17 +1265,17 @@
     523
    ],
    "p5": [
-    160.27,
-    149.84,
-    151.66
+    317.21,
+    296.74,
+    300.28
    ],
-   "gap": 9.1e-05
+   "gap": 6.2e-05
   }
  ],
- "bull_watch": 0.73,
- "bull_start": 0.95,
- "mult_watch": 4.0,
- "mult_start": 5.5,
+ "bull_watch": 0.61,
+ "bull_start": 0.8,
+ "mult_watch": 3.5,
+ "mult_start": 4.5,
  "bulk": {
   "chance": 0.08,
   "win_odds": [
@@ -1165,15 +1289,15 @@
    0.072
   ],
   "win": [
-   5.48,
-   8.12
+   6.22,
+   9.47
   ],
   "lose": [
-   1.86,
-   2.48
+   2.16,
+   2.9
   ],
-  "win_w": 5.94,
-  "lose_w": 1.56,
+  "win_w": 6.89,
+  "lose_w": 1.84,
   "win_signal": "Avoid",
   "lose_signal": "Avoid"
  }

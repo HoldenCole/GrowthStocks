@@ -41,3 +41,34 @@ Effects below are changes in weighted value a share, each measured by undoing th
 **Still not verified.** Revenue by business, clock volumes and how much NASA work is left are my estimates. The up-front share of the Commerce money, the Rydberg price and the $15M of signed work have no source. The takeover rate comes from the summary of a paper, not its tables, and it covers all listed companies, not quantum companies.
 
 **Strongest argument against my verdict, which I accept as unresolved:** a sector buyer paying in expensive shares could bid above $9.11 at any time. That is a reason not to short the stock. It is not a reason to own it.
+
+## 26 December 2026: the year-five sale multiple
+
+A study of 1,864 past prices (`screen/frontier/multiples.md`, section 8) gave one formula for what buyers pay. It now holds for every company outside drugs. I wrote the inputs down before the run (`data/processed/multiple_inputs.json`) and kept what came out. Later the same day the project added one step, an industry ratio. Both runs are shown.
+
+| Per share, US$ | Before today | Formula alone | Formula and industry ratio: now |
+|---|---|---|---|
+| Sale multiple 2031, times sales: bear / base / bull | 1.20 / 3.80 / 7.90 | 0.95 / 3.72 / 6.05 | 1.20 / 4.69 / 7.62 |
+| Same, 2036 | 1.00 / 3.00 / 4.50 | 0.88 / 2.82 / 4.47 | 1.11 / 3.55 / 5.63 |
+| Bear / base / bull value | 0.72 / 1.11 / 4.30 | 0.71 / 1.10 / 3.68 | 0.72 / 1.19 / 4.21 |
+| Weighted value | 1.53 | 1.41 | 1.55 |
+| Fair value, counting the big idea | 1.88 | 1.77 | 1.91 |
+| Start buying | 1.63 to 2.18 | 1.50 to 2.01 | 1.66 to 2.21 |
+| Buy more | 1.30 to 1.63 | 1.24 to 1.50 | 1.32 to 1.66 |
+| Signal | Avoid, too dear | Avoid, too dear | Avoid, too dear |
+
+**With my own named peers the word is also Avoid:** 1.53 weighted, top of 2.18. The blend by business stays on SumOfParts as that test.
+
+**The industry ratio is 4.1, held to 2, so the factor is 1.26.** I took all eleven names in the peer table of this model and left none out. I had already seen most of their ratios when the step was added. The five makers of clocks, lasers and sensors alone give 1.97, almost the same factor. **I doubt this step here.** Quantum shares are priced on hope, and it lifts the value by $0.13. The rule asks for it, so it stays.
+
+**The band is at its widest.** All three cases lose money in 2031. The quarter marks of past companies give a weighted value of 1.31 to 1.94.
+
+**Bear factor 0.5,** because Infleqtion loses money on sales of $44M. The sale and the break-up in the bear keep their values. My bear ends at 9% of today's price. The record for companies above 20 times sales is 16%, and for small loss-makers 31%.
+
+**Chance of losing half: about 40%,** the whole bear, because the stock sells above 20 times sales.
+
+**Shares.** Base and bull already grew 1.36 and 1.28 times. The bear now grows 1.5 times. The extra shares are sold in 2031 at that year's price, so they change no value.
+
+**Also moved: the price.** The last build used the close of 23 December, $9.11. The shared price file now holds 24 December, $9.36. Effect on the weighted value: less than 0.01.
+
+**Seen and not changed.** The Commerce shares for 2028 to 2030 are sold at a market path that stays above what the case is worth. That adds about $0.03 to the weighted value.

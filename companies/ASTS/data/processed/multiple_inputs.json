@@ -1,0 +1,177 @@
+{
+ "written": "26 December 2026, 02:09 UTC, before any run of the changed workbook",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version, points 3, 5, 6 and 7 as of 26 December 2026)",
+ "unit": "enterprise value over sales. All three cases now use sales",
+ "how_old_multiples_were_set": "Bear 2.5 times sales (weight zero). Base 15 and bull 16 times EBITDA before stock pay: 3.86 and 8.08 times sales. The base 15 was half way between a market figure and what the cash flows of the model itself support, which the rule no longer allows",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 201.3,
+    "growth": -0.0103,
+    "growth_year_after": 0.0402,
+    "gross_margin_full_cost": -1.5577,
+    "operating_margin_after_stock_pay": -2.6223,
+    "formula_middle_without_industry": 1.639,
+    "formula_middle": 2.065,
+    "lower_quartile": 1.26,
+    "upper_quartile": 3.367,
+    "factor": 0.8,
+    "multiple_used": 1.65,
+    "old_multiple_ev_sales": 2.5,
+    "own_peer_multiple_for_the_test": 2.5
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 149.3,
+    "growth": -0.1087,
+    "growth_year_after": -0.1087,
+    "gross_margin_full_cost": -1.2064,
+    "operating_margin_after_stock_pay": -1.9412,
+    "formula_middle_without_industry": 1.194,
+    "formula_middle": 1.504,
+    "lower_quartile": 0.918,
+    "upper_quartile": 2.452,
+    "factor": 0.8,
+    "multiple_used": 1.2,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 11.632,
+   "sales_y5_over_last_12_months": 1.41,
+   "five_year_worth_before": 0.004
+  },
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 1739.1,
+    "growth": 0.2725,
+    "growth_year_after": 0.2277,
+    "gross_margin_full_cost": 0.2248,
+    "operating_margin_after_stock_pay": -0.2843,
+    "formula_middle_without_industry": 2.88,
+    "formula_middle": 3.629,
+    "lower_quartile": 2.213,
+    "upper_quartile": 5.915,
+    "factor": 1,
+    "multiple_used": 3.63,
+    "old_multiple_ev_sales": 3.857,
+    "own_peer_multiple_for_the_test": 3.857
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 3518.5,
+    "growth": 0.1025,
+    "growth_year_after": 0.1025,
+    "gross_margin_full_cost": 0.4746,
+    "operating_margin_after_stock_pay": 0.1621,
+    "formula_middle_without_industry": 3.974,
+    "formula_middle": 5.006,
+    "lower_quartile": 3.655,
+    "upper_quartile": 7.009,
+    "factor": 1,
+    "multiple_used": 5.01,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 2.188,
+   "sales_y5_over_last_12_months": 12.17,
+   "five_year_worth_before": 0.124
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_m": 4020.2,
+    "growth": 0.2573,
+    "growth_year_after": 0.1837,
+    "gross_margin_full_cost": 0.512,
+    "operating_margin_after_stock_pay": 0.1977,
+    "formula_middle_without_industry": 5.766,
+    "formula_middle": 7.265,
+    "lower_quartile": 5.303,
+    "upper_quartile": 10.17,
+    "factor": 1,
+    "multiple_used": 7.26,
+    "old_multiple_ev_sales": 8.079,
+    "own_peer_multiple_for_the_test": 8.079
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_m": 7550.6,
+    "growth": 0.0929,
+    "growth_year_after": 0.0929,
+    "gross_margin_full_cost": 0.6254,
+    "operating_margin_after_stock_pay": 0.3704,
+    "formula_middle_without_industry": 6.199,
+    "formula_middle": 7.811,
+    "lower_quartile": 5.702,
+    "upper_quartile": 10.935,
+    "factor": 1,
+    "multiple_used": 7.81,
+    "old_multiple_ev_sales": null
+   },
+   "share_growth_five_years_before": 1.183,
+   "sales_y5_over_last_12_months": 28.14,
+   "five_year_worth_before": 2.194
+  }
+ },
+ "industry_ratio": {
+  "value": 2.093,
+  "counts_as": "1.26 (the ratio is held at 2)",
+  "file": "data/processed/industry_peers.csv",
+  "list": "Seven companies that run communication satellites and sell the service: Globalstar, Viasat and SpaceX (named by the model before 26 December), then Iridium, SES, Eutelsat and Telesat. Left out of the old list because they do another business: rocket makers (Rocket Lab, Firefly), image sellers (Planet, BlackSky) and L3Harris. The list was fixed before I worked out a ratio",
+  "same_footing": "My model counts all satellite wear in cost of sales. Globalstar, Iridium, SES, Eutelsat and Telesat report gross margin before it, so I take their depreciation and amortization off",
+  "other_choices": "On reported gross margins the ratio is 1.48 (counts as 1.14). With the eight peers named before it is 1.58 (1.16). The ratios run from 0.81 to 22, so this adjustment is weak evidence. SpaceX and Globalstar are priced for scarce airwaves; Telesat for a network it has not built"
+ },
+ "exception": {
+  "used": false,
+  "why": "Airwaves and carrier contracts could be such a fact, but AST rents its US airwaves, so I found no three companies of the same kind"
+ },
+ "margins_checked": {
+  "gross_margin": "On full cost: launches, satellites and airwave rights are written off inside cost of sales over seven years. Bear -156%, far outside the range of the formula, which counts nothing below 20%. Base 22%, bull 51%",
+  "operating_margin": "After stock pay, depreciation, amortization and all engineering. The model puts the Blacklift rocket on the balance sheet, which US accounts would expense. In 2031 the spending (50 base, 80 bull) is below the write-off of earlier spending, so expensing it would raise the bull margin a little. I leave it. A loss counts as zero in the base"
+ },
+ "bear": {
+  "factor": "0.8, but it has no weight: the bear is a debt swap with a one-in-four chance of a rescue bid, and that value stays as it was",
+  "record_row": "Priced at more than 20 times sales, worst 40%: worth 0.16 of the start after five years",
+  "worth_before": 0.004,
+  "sales": "FY31 sales are 1.4 times the last twelve months. Shares grow 11.7 times because note holders take most of the company in 2030. I leave it"
+ },
+ "shares": {
+  "today_m": 408.1,
+  "before": {
+   "Bear": 11.632,
+   "Base": 2.188,
+   "Bull": 1.183
+  },
+  "how_first_run": "Every new share from 2027 on is priced at the lower of the market path (equal yearly steps from today to the year-five and year-ten price) and the own worth of the case today grown at 12% a year. Never below about $1, the floor the bear already had, because below that the share count has no stable answer. The base must sell $2.9B of shares by 2031. The old model sold them at up to $19 while the case itself is worth less than $1",
+  "second_run_written": "26 December 2026, 02:24 UTC, before the second run (guide point 6 as changed that day)",
+  "price_rule": "(a) Shares sold for a need in the case's own cash plan: the market path, equal yearly steps from today's price to the case's year-five price, then to its year-ten price, less 10%. (b) Stock pay, and shares added to match the record: the lower of that path and the case's own worth today grown at the discount rate. Stock pay alone keeps a floor of 3.5% of today's price. The path makes a floor needless for share sales, but stock pay at the worth of a case that is worth cents would multiply the share count without end",
+  "discount": "10% for discount and fees is my judgment. nLIGHT sold 12% below the last sale in February 2026 and paid 5% in fees (companies/LASR/data/research.md). ONWARD sold 4.8% to 25% below, average 14%. Intuitive Machines sold at 15.12 on 25 February 2026, 5% below that day's close of 15.89 and 20% below the day before. Sales drip by drip cost up to 3%",
+  "which": "All sales are for needs (a)",
+  "from_year": "2027 in every case, bear included"
+ },
+ "notes": "Convertible notes become shares only when the market path is above their price before they fall due. In the bull that was three issues. It is now one (January 2036)",
+ "chance_of_losing_half": "shared/scripts/half.py",
+ "circle": "None in growth or margins. The multiple moves the price of new shares, and so the share count",
+ "rescue_bid": {
+  "written": "26 December 2026, 02:24 UTC, before the second run",
+  "question": "Does a rescue bid belong in the base as well?",
+  "answer": "Yes, at the same 25% odds and the same $7.0B at the end of 2029 as in the bear. The other 75% keeps the cash flow and the 2031 price, half each",
+  "evidence": [
+   "Three operators of phone satellites agreed to be bought whole in five years: Inmarsat by Viasat for $7.3B with debt (November 2021), Globalstar by Amazon for $11.6B (April 2026), Iridium by Rocket Lab for about $8B (2026)",
+   "In the base AST has 86 satellites at the end of 2029, against 43 in the bear, and five times the revenue. A buyer who would want the bear company would want this one at least as much, so lower odds or a lower price would contradict the bear"
+  ],
+  "why_not_more": "All three owned their airwaves. AST rents most of its own. Four of five early ventures went through bankruptcy first. So I use the least that is consistent with the bear, not more",
+  "bull": "No bid needed: the case is worth more than the bid",
+  "sources": [
+   {
+    "link": "https://www.lightreading.com/satellite/satellite-d2d-dealmaking-spacex-amazon-rocket-lab-and-the-spectrum-they-re-after",
+    "read": "2026-12-26"
+   },
+   {
+    "link": "https://satnews.com/2021/11/08/viasat-to-acquire-inmarsat-for-billion/",
+    "read": "2026-12-26"
+   }
+  ],
+  "added_after_the_first_what_ifs": "26 December 2026: holders refuse a bid below what going alone is worth. Changes nothing in the case as it stands (the bid is worth more there); it only stops the bid from capping the what-if runs with a strong base"
+ }
+}

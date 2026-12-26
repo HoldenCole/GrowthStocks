@@ -1,0 +1,113 @@
+{
+ "written": "26 December 2026, before any run of the changed model. Inputs are from the last run of the old model (24 December 2026); the ExitMultiple tab works them out live",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales; rent is a cost in this model, so leases are not in enterprise value",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs. The multiple moves the share price path and so the share count, which does not feed back",
+ "cases": {
+  "Bear FY28": {
+   "growth_that_year": -0.0717,
+   "growth_next_year": -0.0964,
+   "gross_margin": 0.8943,
+   "operating_margin_after_stock_pay": -0.1297,
+   "operating_margin_with_every_write_down": -0.2461,
+   "formula_middle_before_industry_ratio": 2.66,
+   "with_industry_ratio": 2.11,
+   "old_multiple_ev_sales": "forced sale at 0.7, 1.1 or 1.6 times 2028 sales, average 1.04",
+   "rule_result": "forced sale kept: this case is a wind-up. For comparison, half of the middle is 1.06"
+  },
+  "Base FY31": {
+   "growth_that_year": 0.0296,
+   "growth_next_year": 0.0112,
+   "gross_margin": 0.9059,
+   "operating_margin_after_stock_pay": 0.1011,
+   "operating_margin_with_every_write_down": 0.0332,
+   "formula_middle_before_industry_ratio": 4.08,
+   "with_industry_ratio": 3.25,
+   "old_multiple_ev_sales": 1.473,
+   "rule_result": 3.25
+  },
+  "Bull FY31": {
+   "growth_that_year": 0.1284,
+   "growth_next_year": 0.0792,
+   "gross_margin": 0.9261,
+   "operating_margin_after_stock_pay": 0.1941,
+   "operating_margin_with_every_write_down": 0.1529,
+   "formula_middle_before_industry_ratio": 5.8,
+   "with_industry_ratio": 4.61,
+   "old_multiple_ev_sales": 3.315,
+   "rule_result": 4.61
+  },
+  "Base FY36": {
+   "growth_that_year": -0.0074,
+   "growth_next_year": 0.025,
+   "gross_margin": 0.8954,
+   "operating_margin_after_stock_pay": 0.0764,
+   "operating_margin_with_every_write_down": 0.0256,
+   "formula_middle_before_industry_ratio": 3.88,
+   "with_industry_ratio": 3.09,
+   "old_multiple_ev_sales": 1.09,
+   "rule_result": 3.09
+  },
+  "Bull FY36": {
+   "growth_that_year": 0.0339,
+   "growth_next_year": 0.0331,
+   "gross_margin": 0.9256,
+   "operating_margin_after_stock_pay": 0.2065,
+   "operating_margin_with_every_write_down": 0.1822,
+   "formula_middle_before_industry_ratio": 5.1,
+   "with_industry_ratio": 4.06,
+   "old_multiple_ev_sales": 2.548,
+   "rule_result": 4.06
+  }
+ },
+ "how_old_was_set": {
+  "Bear": "Forced sale at the end of 2028, because the bonds cannot be renewed",
+  "Base": "8.5 times EBITDA before staff shares: the middle of Visteon, Gentex, Cerence and Tobii (9.2 after staff shares)",
+  "Bull": "13 times EBITDA: the middle of all six peers with positive EBITDA (about 14 after staff shares)"
+ },
+ "margins_checked": {
+  "gross_margin": "About 91% in 2031. Own engineers who work for customers sit in development cost (45% of engineering fees). With them in cost of sales it is about 85%. Both are above the formula's edge of 70%, so nothing changes",
+  "operating_margin": "After staff shares, all development expensed as paid, rent paid counted as cost. The model's operating result also bears the write-down of development capitalized before. That cost was already spent, so counting it would charge development twice. I leave out that part and keep the write-down of bought technology, as US peers do. Bought part: technology 312.1 and other 91.8 of 935.6 at 30 September 2026 = 43%. The 2025 report gives own-development write-down of 51.7, which would make the bought part 46%",
+  "level": "Base about 10% in 2031 against a loss now; bull about 19%, the level of Gentex. With every write-down counted the base would be 3% and its multiple 11% lower"
+ },
+ "exception": {
+  "used": false,
+  "why": "No fact about Smart Eye itself is backed by three named companies that sell above or below their formula value for the same reason"
+ },
+ "industry_ratio": {
+  "ratio": 0.5024,
+  "factor_to_the_power_one_third": 0.795,
+  "peers": 10,
+  "file": "industry_peers.csv",
+  "how_chosen": "All ten in the PeerSets tab before 26 December: car software, driver watching, car electronics and eye tracking",
+  "when_chosen": "2026-12-26T01:54:19Z, before growth forecasts were fetched and before any ratio was computed. I had seen their EV/sales, because the model already listed them",
+  "notes": "Leases left out of enterprise value; with them the ratio is 0.53. Tobii and Minieye have no forecast page, so growth of the last 12 months stands for both years. indie: gross margin of 35.1% from its filings, not the -26% on the data page; the middle does not depend on it"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": "forced sale",
+  "Base": 1.473,
+  "Bull": 3.315,
+  "as_ebitda_before_staff_shares": [
+   null,
+   8.5,
+   13
+  ]
+ },
+ "shares": {
+  "issued_today_m": 39.198762,
+  "before": {
+   "Bear": 1.05,
+   "Base": 1.07,
+   "Bull": 1.045
+  },
+  "own_five_year_record": "About 22.15M in November 2021 to 39.2M: 1.77 times (data/processed/share_issues.csv)",
+  "change": "Base to 1.3 times (past companies), bull to 1.2 (their best fifth). Equal numbers of shares sold in 2028 to 2031, 10% under each case's own worth; the money stays as cash",
+  "bear": "Sold at the end of 2028 before any share sale. If it sold shares its value would rise a little, because buyers would overpay, so 1.05 is not kind"
+ },
+ "bear_against_the_record": {
+  "row": "Loss, sales under $100M, worst 35% to 40%: 0.26 to 0.31 of the start price",
+  "mine_before": 0.08,
+  "reading": "Far harsher. 360M of bonds come before the shares and fall due in 2028. Left, and said in the memo"
+ },
+ "chance_of_losing_half": "Worked out by shared/scripts/half.py, the same sum for every company"
+}

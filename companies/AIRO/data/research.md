@@ -115,7 +115,7 @@ Sources: [10-Q Q3 2026][q3], [Q2 2026 segments][q2s], [10-Q Q1 2026][q1], [Q3 20
 | Adjusted EBITDA | "Negative mid- to high-teen millions" | Q4 loss of about $1M to $5M, against +$8.9M in Q4 2025 |
 | Gross margin | Low single-digit points below 2025 | About 57% to 59% |
 | Cash | Enough for 12 months (10-Q) | See section D |
-| 2027 | Growth faster than 2026; positive free cash flow (G, August) | No figures |
+| 2027 | Growth faster than 2026 (G, [May call](https://stockanalysis.com/stocks/airo/transcripts/629055-q1-2026/), not repeated in August or November); positive free cash flow (G, August) | No figures |
 
 ([Q3 call][c3], [10-Q][q3], [Q2 call][c2])
 

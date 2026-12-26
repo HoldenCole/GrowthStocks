@@ -1,0 +1,129 @@
+{
+ "written": "26 December 2026, before the first run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, points 1 to 8; shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "price": "$41.56, close of 24 December 2026 (the last build used $40.08, 23 December)",
+ "which_part_the_formula_judges": {
+  "answer": "Only the first magnet plant, Independence in Fort Worth",
+  "mine": "No. Miners are priced on plant and metal price. Named miners, EV/EBITDA of the last twelve months, StockAnalysis, read 26 December 2026: Freeport 8.0, Albemarle 5.8, Southern Copper 11.1, BHP 7.0, Rio Tinto 6.7, Lynas 52.7 (analysts expect its sales to grow 48% and 39% in two years). I keep my 13 times: above every large miner, for the only large US mine, and below Lynas",
+  "plant_10X": "No. One buyer takes all output for ten years at cost plus a fixed sum. That is a contracted plant. Named companies of that kind, EV/EBITDA, read 26 December 2026: SunCoke Energy 5.8 (long take-or-pay contracts with steel makers), Hess Midstream 8.2 (fees from one main customer), Clearway Energy 13.7 (long power contracts). Middle 8.2. I keep my 8 times. Westlake Chemical Partners fits too, but its page mixes a part-owned plant with full EBITDA, so I left it out",
+  "first_magnet_plant": "Yes. It sells to GM and Apple at agreed prices, like the listed magnet makers in industry_peers.csv",
+  "sources": [
+   "https://stockanalysis.com/stocks/fcx/statistics/",
+   "https://stockanalysis.com/stocks/alb/statistics/",
+   "https://stockanalysis.com/stocks/scco/statistics/",
+   "https://stockanalysis.com/stocks/bhp/statistics/",
+   "https://stockanalysis.com/stocks/rio/statistics/",
+   "https://stockanalysis.com/quote/asx/LYC/statistics/",
+   "https://stockanalysis.com/stocks/sxc/statistics/",
+   "https://stockanalysis.com/stocks/hesm/statistics/",
+   "https://stockanalysis.com/stocks/cwen/statistics/"
+  ]
+ },
+ "cases": {
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_with_own_NdPr_m": 338.9,
+    "growth": 0.204,
+    "growth_year_after": 0.0996,
+    "gross_margin_full_cost": 0.2108,
+    "operating_margin_after_stock_pay": 0.0637,
+    "industry_ratio": 0.6123,
+    "lower_quartile": 1.5074,
+    "middle": 2.0649,
+    "upper_quartile": 2.8909,
+    "without_ratio": 2.4317,
+    "multiple_used": 2.0649,
+    "worth_m": 700,
+    "old_worth_at_13_times_EBITDA_m": 763
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_with_own_NdPr_m": 428.0,
+    "growth": 0.0217,
+    "growth_year_after": 0.0217,
+    "gross_margin_full_cost": 0.231,
+    "operating_margin_after_stock_pay": 0.1014,
+    "industry_ratio": 0.6123,
+    "lower_quartile": 1.2665,
+    "middle": 1.7349,
+    "upper_quartile": 2.4288,
+    "without_ratio": 2.043,
+    "multiple_used": 1.7349,
+    "worth_m": 743,
+    "old_worth_at_13_times_EBITDA_m": null
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_with_own_NdPr_m": 492.1,
+    "growth": 0.0606,
+    "growth_year_after": 0.1214,
+    "gross_margin_full_cost": 0.2857,
+    "operating_margin_after_stock_pay": 0.1645,
+    "industry_ratio": 0.6123,
+    "lower_quartile": 1.8574,
+    "middle": 2.5444,
+    "upper_quartile": 3.5622,
+    "without_ratio": 2.9963,
+    "multiple_used": 2.5444,
+    "worth_m": 1252,
+    "old_worth_at_13_times_EBITDA_m": 1614
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_with_own_NdPr_m": 721.8,
+    "growth": 0.0191,
+    "growth_year_after": 0.0191,
+    "gross_margin_full_cost": 0.3094,
+    "operating_margin_after_stock_pay": 0.2104,
+    "industry_ratio": 0.6123,
+    "lower_quartile": 1.7127,
+    "middle": 2.3462,
+    "upper_quartile": 3.2847,
+    "without_ratio": 2.7629,
+    "multiple_used": 2.3462,
+    "worth_m": 1693,
+    "old_worth_at_13_times_EBITDA_m": null
+   }
+  }
+ },
+ "bear": {
+  "multiple": "None. The bear is a break-up at the end of FY29 and keeps that value",
+  "record_row": "Value over 20 times sales, worst 25%: 0.07 of the start price. Loss, sales of $100M or more: 0.46. MP sells right at 20 times"
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost: conversion cost, own NdPr at the market price, and 19% of the depreciation outside 10X. About $300M of the plant is magnets: $255M of capital spending in 2023 to 2025 (10-K, segment note) and part of 2026",
+  "operating_margin": "After the plant's own overhead and its share by sales of head office and stock pay",
+  "same_footing": "Listed magnet makers buy their metal and count it in sales. So the sales here include the plant's own NdPr"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "middle": 0.6123,
+  "counts_as": 0.8492,
+  "peers": "USA Rare Earth was named before 26 December 2026. I then listed eight more listed magnet makers before I saw their ratios. Five have no forecast, so the growth of the last twelve months stands in",
+  "spread": "Neo Performance Materials 0.36, Ningbo Yunsheng 0.40, Earth-Panda 0.54, Beijing Zhong Ke San Huan 0.61, Yantai Zhenghai Magnetic 0.61, JL MAG 0.84, Innuovo 0.86, Chengdu Galaxy Magnets 1.18, USA Rare Earth 6.11",
+  "weak_points": "Seven of nine are Chinese. A US maker with GM and Apple may sell for more. Thin evidence: not precise"
+ },
+ "exception": {
+  "used": false,
+  "why": "One could say a non-Chinese magnet maker earns a premium. The named ones do not agree: USA Rare Earth sells far above the formula, Neo Performance far below"
+ },
+ "own_peer_multiples_for_the_test": {
+  "what": "My old exit: 13 times EBITDA for the mine and the first magnet plant together, 8 times for 10X"
+ },
+ "shares": {
+  "today_issued_m": 178.267976,
+  "counted_in_the_model_today_m": 236.2,
+  "year_five_over_issued": {
+   "Bear (FY29)": 1.35,
+   "Base": 1.38,
+   "Bull": 1.4
+  },
+  "own_record": "177,747,598 on 1 November 2021 to 178,267,976 on 30 October 2026: 1.00 times",
+  "why_no_change": "All cases pass 1.2 times. Nearly all of the rise is notes, preferred stock and a warrant that exist today. Those are counted from day one, so I add no more"
+ },
+ "chance_of_losing_half": "shared/scripts/half.py, the same sum for every company",
+ "circle": "None. The multiple moves the price path a little and so what stock pay costs in shares"
+}

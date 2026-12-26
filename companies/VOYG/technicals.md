@@ -1,31 +1,31 @@
 # VOYG technicals
 
-Data: daily prices to 2026-12-23 (StockAnalysis). Currency USD. Technicals here only inform entry timing. They say nothing about whether the business is good.
+Data: daily prices to 2026-12-24 (StockAnalysis). Currency USD. Technicals here only inform entry timing. They say nothing about whether the business is good.
 
 ![chart](charts/technicals.png)
 
 | Measure | Value |
 |---|---|
-| Close | 22.93 |
+| Close | 23.05 |
 | Trend | downtrend |
-| 50-day average | 23.19 (-1% price vs average; average -16% over the last month) |
-| 200-day average | 30.42 (-25% price vs average; average -2% over the last month) |
+| 50-day average | 23.14 (-0% price vs average; average -15% over the last month) |
+| 200-day average | 30.39 (-24% price vs average; average -2% over the last month) |
 | 52-week high / low | 52.40 on 2026-05-28 / 16.19 on 2026-11-25 |
 | Drawdown from 52-week high | -56% |
 | Worst drawdown in 5 years | -68% |
 | Annualised volatility, 60 days / 1 year | 99% / 95% |
-| Average daily range (14-day) | 7.9% of price |
+| Average daily range (14-day) | 7.8% of price |
 | RSI (14-day) | 54 |
 | Beta to US small caps (1 year) | 2.6 |
-| Average daily value traded (20 days) | USD 37m, volume 1.0x its one-year average |
+| Average daily value traded (20 days) | USD 35m, volume 0.9x its one-year average |
 | Support | 22.27, 20.33, 17.93 |
 | Resistance | 24.17, 25.57, 29.30 |
 
 | Return | 1 month | 3 months | 6 months | 12 months |
 |---|---|---|---|---|
-| VOYG | +16% | -26% | -22% | -19% |
-| Relative to IWM | +16% | -22% | -12% | -23% |
-| Relative to ITA | +6% | -31% | -18% | -21% |
+| VOYG | +29% | -26% | -21% | -19% |
+| Relative to IWM | +28% | -23% | -12% | -24% |
+| Relative to ITA | +16% | -31% | -18% | -22% |
 
 Support and resistance are averages of clustered swing highs and lows over the last 300 sessions, not precise levels.
 

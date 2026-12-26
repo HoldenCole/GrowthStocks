@@ -1,4 +1,4 @@
-# ONWARD Medical (ONWD): real help for paralysed people, but the sales do not cover the costs
+# ONWARD Medical (ONWD): real help for paralyzed people, but the sales do not cover the costs
 
 > **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZV('start',0):px2}} to {{ZV('start',2):px2}}** and buy more at **{{ZV('more',0):px2}} to {{ZV('more',2):px2}}**, counting my {{FR('me'):p}} odds of the big idea below. The price is {{price/ZV('start',2):n1}} times the top of the start range. Confidence: medium on the verdict, low on the exact value. Prices as of {{date:d}}.
 
@@ -14,16 +14,18 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. I tested 33 single changes. Only one takes the weighted value above the price: a buyer who is certain to come at approval and pays what Edwards paid for Endotronix, a heart sensor maker. That gives {{R('z_t_endo','Base','FY26'):px}}. At the other end, a certain failure gives {{R('z_t_lose','Base','FY26'):px}}.
+**What changed on 26 December 2026.** My value fell from €0.77 to {{V('val','W'):px2}}, and the start-buying range from €0.65-0.94 to {{ZV('start',0):px2}}-{{ZV('start',2):px2}}. The word stays Avoid. Two rules, the same for every company, did this. The larger one takes away €0.03: the sale multiple now comes from what past companies with the same growth and margins sold for. In the bull case that is {{K('x_m','Bull'):n1}} times 2031 sales, where I had a mix of 5 and 9. Bear and base stay a sale or a closing, so multiples do not move them. The other rule takes away €0.01: the 2027 share sale now gets a price on an even path from today's price to the 2031 price of each case. With my old multiples the value is {{R('z_t_ownp','Base','FY26'):px}} and the word is Avoid too. {{HALF}}
+
+**How exact is this?** Not very. I tested 35 single changes. Only one takes the weighted value above the price: a buyer who is certain to come at approval and pays what Edwards paid for Endotronix, a heart sensor maker. That gives {{R('z_t_endo','Base','FY26'):px}}. At the other end, a certain failure gives {{R('z_t_lose','Base','FY26'):px}}.
 
 {{BUYZONE}}
 
-**How to act on it.** Do nothing now. The trial result in December 2027 is the date that matters. If the trial wins, my start-buying range on that day would be about {{R('z_awl','Base','FY26'):px}} to {{R('z_awt','Base','FY26'):px}}. That still ends below today's price, but not by much. Someone who wants to bet on that day should read "Why the market may be right" first.
+**How to act on it.** Do nothing now. The trial result in December 2027 is the date that matters. If the trial wins, my start-buying range on that day would be about {{R('z_awl','Base','FY26'):px}} to {{R('z_awt','Base','FY26'):px}}, still below today's price. Someone who wants to bet on that day should read "Why the market may be right" first.
 
 ## The case in five points
 
 1. **ARC-EX has stopped growing for now.** Units went 70, 89 and 88 in the first three quarters of 2026. The company's "+120%" compares with a year earlier.
-2. **Medicare has signalled a price near zero.** Its proposal for a rival of the same type is about $543 over 13 months. ONWARD's home list price is $29,000. One unit costs about €{{R('z_mccost','Base','FY26'):n}} to make.
+2. **Medicare has signaled a price near zero.** Its proposal for a rival of the same type is about $543 over 13 months. ONWARD's home list price is $29,000. One unit costs about €{{R('z_mccost','Base','FY26'):n}} to make.
 3. **ARC-IM, the implant, is most of the value.** I give it a {{R('z_p','Base','FY26'):p}} chance of reaching the market in my base case. Sales could start in early 2029 at best.
 4. **The sales do not cover the costs.** If the implant wins in my base case, 2031 sales are {{R('z_sl2031','Base','FY26'):m}} and the company still uses {{-R('z_eb2031','Base','FY26'):m}} that year before interest.
 5. **So the base case cannot go on alone.** After a win it would need {{R('z_rw28','Base','FY26'):m}} of new money by 2036, or {{R('z_rw28','Base','FY26')/mktcap:n1}} times today's market value. Nobody would pay that for what it earns. It needs a buyer, and I give a good one a {{K('q_to'):p}} chance.
@@ -34,18 +36,18 @@
 
 **The market's view.** Five brokers follow the shares and all are positive. Their average target is €7.86, from €5.40 to €10.10.
 
-On sales with grants we agree for 2026: they have €9.4M and I have {{R('rev','Base','FY26'):m}}. For 2027 they have €21.8M. I have {{R('rev','Bear','FY27'):m}}, {{R('rev','Base','FY27'):m}} and {{R('rev','Bull','FY27'):m}} in bear, base and bull. On losses they have €0.84 and €0.71 a share. I have {{-R('eps','Base','FY26'):px2}} and {{-R('eps','Base','FY27'):px2}}, with more shares in 2027. Units have been flat for two quarters, trials at the US veterans' health system (VA) went from 60 to 90 days, and Medicare will not help next year.
+On sales with grants we agree for 2026: they have €9.4M and I have {{R('rev','Base','FY26'):m}}. For 2027 they have €21.8M. I have {{R('rev','Bear','FY27'):m}}, {{R('rev','Base','FY27'):m}} and {{R('rev','Bull','FY27'):m}} in bear, base and bull. For 2026 they have a loss of €0.84 a share and I have {{-R('eps','Base','FY26'):px2}}. For 2027 our losses in euros are about the same. Units have been flat for two quarters, trials at the US veterans' health system (VA) went from 60 to 90 days, and Medicare will not help next year.
 
 **Why the market may be right.**
 
 - **The shares could jump on a trial win, whatever the business is worth.** This is the best argument against me. If a win took the shares back to January's high of {{R('z_jh','Base','FY26'):px}}, and a failure left my failure value, that bet would be worth {{R('z_jhv','Base','FY26'):px}} today. That is more than the price. But it is a bet on what the crowd pays that day. In my base case the shares are worth {{R('z_go28','Base','FY26'):px}} a year later if no buyer comes.
-- **What that bet needs.** At my {{R('z_dy_p','Base','FY26'):p}} odds that the trial meets its goals, the shares must reach {{R('z_dy_x','Base','FY26'):px}} that day. The company would be worth {{R('z_dy_v','Base','FY26'):m}}, or {{R('z_dy_m','Base','FY26'):n1}} times today. At a 76% chance, the share of such trials that get completed, it needs {{R('z_di_x','Base','FY26'):px}}. NeuroPace, a brain implant maker with $100M of sales, is valued at $344M.
+- **What that bet needs.** At my {{R('z_dy_p','Base','FY26'):p}} odds that the trial meets its goals, the shares must reach {{R('z_dy_x','Base','FY26'):px}} that day. The company would be worth about {{R('z_dy_v','Base','FY26'):m}}, or {{R('z_dy_m','Base','FY26'):n1}} times today. At a 76% chance, the share of such trials that get completed, it needs {{R('z_di_x','Base','FY26'):px}}.
 - **A buyer could pay up.** A buyer who is certain to come at approval must pay {{R('z_bneed','Base','FY26'):m}} to make today's price fair at my odds, or {{R('z_bneed61','Base','FY26'):m}} at the industry's odds of approval. Edwards paid more for Endotronix: €747M. **So this Avoid is a view that such a buyer is unlikely.**
 - **Two holders know the company well.** Ottobock, a German maker of artificial limbs, holds 9.67% and is its main partner. I found no option to buy the rest. EQT put in €25M at €3.00 in April 2026 and joined the board.
 
-**My value is close to net cash, by chance.** Cash less the new loan is about {{R('z_ncps','Base','FY26'):px}} a share. The company does not plan to hand it back. It spends about €12M a quarter, so most of it is gone before the trial result.
+**My value is below net cash.** Cash less the new loan is about {{R('z_ncps','Base','FY26'):px}} a share. The company does not plan to hand it back. It spends about €12M a quarter, so most of it is gone before the trial result.
 
-## If the future arrives: electric pulses give paralysed people back their blood pressure, hands and steps
+## If the future arrives: electric pulses give paralyzed people back their blood pressure, hands and steps
 
 Suppose the implant works for blood pressure, then for walking and bladder control, and links to a brain implant. By 2038 ONWARD sells {{FR('rev'):m}} a year, what Inspire Medical sold in its eleventh year, at a {{FR('mg'):p}} margin.
 
@@ -69,15 +71,15 @@ ARC-EX is a box with skin pads on the neck. It helps hand strength and feeling i
 
 **The proof is thin.** In the main trial 72% of people responded. But there was no control group. On a second way of counting, 63% had already responded to rehab alone, and 83% after ARC-EX. The FDA wrote that the design makes it "difficult to differentiate the effects of ongoing rehabilitation".
 
-**Two rivals can now copy it.** ANEUVO and SpineX won US clearance in March and April 2026 on lab tests alone, pointing to ARC-EX. ONWARD lost its bid to block ANEUVO in Europe. I found neither event in the ONWARD reports, releases and calls I read.
+**Two rivals can now copy it.** ANEUVO and SpineX won US clearance in March and April 2026 on lab tests alone, pointing to ARC-EX.
 
 **Who would still pay if $543 becomes final.** The company does not publish this split, so it is my estimate for the base case.
 
 - **The VA and clinics** buy {{R('va_u','Base','FY27')+R('z_mu_cl27','Base','FY26'):n}} of my {{R('u_all','Base','FY27'):n}} units in 2027. Clinics use their own money and bill existing rehab codes. For the VA I cut the price by {{K('sp_va'):p}}.
 - **Private insurers and patients** buy {{R('z_mu_pr27','Base','FY26'):n}} units. I cut this by {{K('sp_pr'):p}}, because many private plans start from the Medicare rate.
 - **Medicare** buys none in 2027. By 2031 I count {{R('z_mu_mc31','Base','FY26'):n}} units, from my {{K('mc_p'):p}} odds of a better price.
-- **The final Medicare decision is not out.** I looked again and did not find it. The last round took ten weeks, so I expect this one in January or February 2027.
-- **Final decisions rarely move.** In the previous round, by my count, the payment moved for one or two of about 37 items. FSYX, an eye pump, went from $9,419 to $14,202 after its maker showed paid invoices. That is the route for ONWARD, and I use that price if Medicare changes its mind.
+- **The final Medicare decision is not out.** I looked again and did not find it. I expect it in January or February 2027.
+- **Final decisions rarely move.** FSYX, an eye pump, went from $9,419 to $14,202 after its maker showed paid invoices. That is the route for ONWARD, and I use that price if Medicare changes its mind.
 - **What it is worth.** If $543 stands for good, my weighted value is {{R('z_t_mc0','Base','FY26'):px}}. If Medicare pays a workable price for certain, it is {{R('z_t_mc1','Base','FY26'):px}}. My value counts a mix of both.
 - **Repeat income.** None is disclosed, so I count none. At €1,000 a year for each unit in use, the value is {{R('z_t_rep','Base','FY26'):px}}.
 
@@ -113,7 +115,7 @@ At the industry rate in every case, the weighted value is {{R('z_t_br','Base','F
 
 | Launch | Year 5 sales | Latest year | Ever in profit? |
 |---|---|---|---|
-| Inspire (sleep apnoea) | $82M | $912M, year 11 | Yes, from year 10 |
+| Inspire (sleep apnea) | $82M | $912M, year 11 | Yes, from year 10 |
 | Nevro (pain) | $362M | $409M, year 9 | One small year. Sold for about $250M |
 | Axonics (bladder) | Bought, above $366M | $366M, year 4 | No. Bought for $3.7B |
 | CVRx (heart failure) | $51M | $57M, year 6 | No |
@@ -128,7 +130,7 @@ In its fifth year, my ARC-IM sells ${{R('z_im33_be','Base','FY26'):n}}M in bear,
 
 **Are my costs fair?** CVRx spent $76M to sell $39M, and NeuroPace $43M to sell $41M. My base spends ${{R('z_c33','Base','FY26'):n}}M on ${{R('z_s33','Base','FY26'):n}}M in 2033. If the implant launch team cost 50% more, the weighted value would be {{R('z_t_im15','Base','FY26'):px}}.
 
-![ARC-IM if approved, against earlier device launches](charts/launches.png){3.6}
+![ARC-IM if approved, against earlier device launches](charts/launches.png){3.3}
 
 ## Would a buyer come?
 
@@ -164,8 +166,6 @@ No real year will look like this. It mixes a future with the implant and one wit
 | Product sales 2036 | {{R('z_sl2036_be','Base','FY26'):m}} | {{R('z_sl2036','Base','FY26'):m}} | {{R('z_sl2036_bu','Base','FY26'):m}} |
 | Cash operating result 2036 | {{R('z_eb2036_be','Base','FY26'):m}} | {{R('z_eb2036','Base','FY26'):m}} | {{R('z_eb2036_bu','Base','FY26'):m}} |
 
-Losing money on {{R('z_sl2036','Base','FY26'):m}} of sales is normal at this size. NeuroPace still lost $16M on $100M in 2025.
-
 **Cash.** ONWARD held €73.4M on 30 September, of which €20M is a new loan. That leaves about €53M. The third quarter used €8.1M as reported, or about €12M without the gain from changing lenders. Without new shares, my base cash is {{R('z_run27','Base','FY26'):m}} at the end of 2027 and runs out in mid-2028. The company says the first quarter of 2028.
 
 ### What new shares cost you
@@ -176,30 +176,30 @@ Losing money on {{R('z_sl2036','Base','FY26'):m}} of sales is normal at this siz
 | New money needed from 2028 to go on alone | {{R('z_rw28_be','Base','FY26'):m}} | {{R('z_rw28','Base','FY26'):m}} | {{R('z_rw28_bu','Base','FY26'):m}} | |
 | Can it raise that at its own value? | No | No | Yes, {{R('z_n36_bu','Base','FY26'):n}}M shares by 2036 | |
 | Value with no new shares | {{R('z_nd_be','Base','FY26'):px}} | {{R('z_nd','Base','FY26'):px}} | {{R('z_nd_bu','Base','FY26'):px}} | {{R('z_nd_w','Base','FY26'):px}} |
-| Value as modelled | {{V('val','Bear'):px}} | {{V('val','Base'):px}} | {{V('val','Bull'):px}} | {{V('val','W'):px}} |
+| Value as modeled | {{V('val','Bear'):px}} | {{V('val','Base'):px}} | {{V('val','Bull'):px}} | {{V('val','W'):px}} |
 
-The "no new shares" line pretends that new money arrives as a gift. Even so, it is well under the price. New shares cost holders {{R('z_ds_w','Base','FY26'):p}} of the weighted value.
+The "no new shares" line pretends that new money arrives as a gift. Even so, it is under the price. New shares cost holders {{R('z_ds_w','Base','FY26'):p}} of the weighted value.
 
-- **The next sale.** I assume a sale in 2027, before the trial result, at a share price of €1.00 in bear, €1.80 in base and €2.50 in bull. After the discount and fees the company receives {{price*K('px27','Bear')*(1-K('disc','Bear')):px}}, {{price*K('px27','Base')*(1-K('disc')):px}} and {{price*K('px27','Bull')*(1-K('disc','Bull')):px}}. In bear and base it needs more shares than the roughly 24.6M still authorised, so holders would have to vote. These prices follow the market, not my value. If each case had to sell at its own value, the weighted value would be {{R('z_t_own','Base','FY26'):px}}.
+- **The next sale.** I assume a sale in 2027, before the trial result, at a share price of {{price*K('px27','Bear'):px}} in bear, {{price*K('px27','Base'):px}} in base and {{price*K('px27','Bull'):px}} in bull. That is one step of five from today's price to my 2031 price for the case. Buyers then pay {{K('disc','Bear'):p}}, {{K('disc','Base'):p}} and {{K('disc','Bull'):p}} less, fees included, as in ONWARD's own past sales. At €1.00 a share after costs in every case my weighted value is {{R('z_t_p1','Base','FY26'):px}}, and at €3.00 it is {{R('z_t_p3','Base','FY26'):px}}. In every case it needs more shares than the roughly 24.6M still authorized, so holders would have to vote.
 - **The loan.** BlackRock's Kreos fund can turn half of the €20M, plus its interest, into shares. **I could not find the conversion price or any warrants.** I use €3.90, which is 30% above the April sale. The fund set the same premium for Scancell in September 2026. At €2.00 my weighted value is {{R('z_t_cp2','Base','FY26'):px2}} instead of {{V('val','W'):px2}}, with about {{R('z_cvhi','Base','FY26'):n1}}M new shares. It matters little, because the shares are above that price only if a buyer comes. The lender may convert on the day of a win, and I count that half once.
 
 ## Valuation and scenarios
 
 Each case splits into two futures from 2028, one where the implant wins and one where it fails.
 
-- **One share price path in each case.** After the trial result, new shares are sold at what the case is worth, and a buyer pays at least that.
+- **One share price path in each case.** New shares are sold on that path. After the trial result it is what the case is worth, and a buyer pays at least that.
 - **If the implant wins,** a buyer may come at approval. If not, the board takes the best route left: going on alone, a cheap sale, or closing.
 - **If it fails,** nobody would buy new shares in a company worth more closed. So it closes, three times in four at once and otherwise a year later. Closing costs {{K('wu_c'):m}}, and the lender is paid first.
 
 | | What happens | If it wins | If it fails |
 |---|---|---|---|
-| Bear ({{V('prob','Bear'):p}}) | $543 stands and rivals cut prices. ARC-EX peaks in 2026. The share price halves in 2027. A win leads to a cheap sale or closure | {{R('z_win_be','Base','FY26'):px}} | {{R('z_lose_be','Base','FY26'):px}} |
+| Bear ({{V('prob','Bear'):p}}) | $543 stands and rivals cut prices. ARC-EX peaks in 2026. A win leads to a cheap sale or closure | {{R('z_win_be','Base','FY26'):px}} | {{R('z_lose_be','Base','FY26'):px}} |
 | Base ({{V('prob','Base'):p}}) | ARC-EX levels off near {{R('z_ex2031','Base','FY26'):m}} a year, mostly from the VA and clinics. The implant sells less than the middle of earlier launches, so all depends on a buyer | {{R('z_win','Base','FY26'):px}} | {{R('z_lose','Base','FY26'):px}} |
-| Bull ({{V('prob','Bull'):p}}) | All VA centres order, insurers write policies, and the implant matches Inspire's first five years. Half the time a buyer pays the top price at approval | {{R('z_win_bu','Base','FY26'):px}} | {{R('z_lose_bu','Base','FY26'):px}} |
+| Bull ({{V('prob','Bull'):p}}) | All VA centers order, insurers write policies, and the implant matches Inspire's first five years. Half the time a buyer pays the top price at approval | {{R('z_win_bu','Base','FY26'):px}} | {{R('z_lose_bu','Base','FY26'):px}} |
 
 **Why these odds.** Bear at {{V('prob','Bear'):p}}: units are already flat, both rivals are cleared, and both earlier companies that sold to people with spinal injury stayed tiny. Bull at {{V('prob','Bull'):p}}: one in six launches into a new market did as well.
 
-The discount rate is {{K('wacc'):p}}. If the bull company goes on alone, I value it in 2031. Half the time a buyer pays {{K('x_b','Bull'):n}} times sales, as for Axonics and Nalu. Otherwise I average {{K('x_m','Bull'):n}} times sales with what the business earns later. Listed device makers trade at 0.5 to 5.4 times, with a middle of 2.8.
+The discount rate is {{K('wacc'):p}}. If the bull company goes on alone, I value it in 2031. Half the time a buyer pays {{K('x_b','Bull'):n1}} times sales. Otherwise I average the same multiple with what the business earns later. The multiple is what past companies with this growth and gross margin sold for, times 0.79, because six device makers sell far below that today. At 9 times sales, as for Axonics and Nalu, the weighted value would be {{R('z_t_b9','Base','FY26'):px}}.
 
 **Two views of 2036.** In base the business would be worth {{R('z_tva','Base','FY26'):m}} by what it earns after 2036, but {{R('z_tvb','Base','FY26'):m}} at {{K('ms_s'):n1}} times sales. It still loses money that year, so the two differ. Neither covers the money needed to get there.
 
@@ -216,11 +216,9 @@ The discount rate is {{K('wacc'):p}}. If the bull company goes on alone, I value
 | A buyer always comes and pays €400M | {{R('z_t_b400','Base','FY26'):px}} | {{R('z_t_b400_bu','Base','FY26'):px}} |
 | Twice the implants | {{R('z_t_imx','Base','FY26'):px}} | {{R('z_t_imx_bu','Base','FY26'):px}} |
 | Twice the ARC-EX units from 2027 | {{R('z_t_ex2','Base','FY26'):px}} | {{R('z_t_ex2_bu','Base','FY26'):px}} |
-| 2027 share sale at €1.00, after costs | {{R('z_t_p1','Base','FY26'):px}} | {{R('z_t_p1_bu','Base','FY26'):px}} |
+| 2027 share sale at €1.00 after costs | {{R('z_t_p1','Base','FY26'):px}} | {{R('z_t_p1_bu','Base','FY26'):px}} |
 
 A certain win, twice the implants and 50% higher deal prices, all at once, give {{R('z_t_all','Base','FY26'):px}}.
-
-**What I changed.** My first version gave €0.45. A critical reader found that its buyer paid less than the market, and that it sold shares at prices the case did not support. I rebuilt it on real deals. The verdict did not change. See review.md.
 
 ## Catalysts and entry
 
@@ -238,7 +236,7 @@ The shares are down 55% in a year and 58% from the January high. They rose 56% i
 
 **If I am wrong, this is how.** It is January 2028 and the shares are at €5. The trial met both its goals, the drop in symptoms was large, and a bigger device maker is said to be interested. A sale above €600M looks possible. I thought that unlikely.
 
-**If a buyer today is wrong.** It is late 2027. Medicare kept $543, units never passed 100 a quarter, and the company sold 40M new shares near €1. Then the implant raised blood pressure but patients did not feel better.
+**If a buyer today is wrong.** It is late 2027. Medicare kept $543, units never passed 100 a quarter, and the company sold a flood of new shares at under €1. Then the implant raised blood pressure but patients did not feel better.
 
 **What would change my mind.**
 
@@ -253,8 +251,6 @@ The shares are down 55% in a year and 58% from the January high. They rose 56% i
 
 - The final Medicare decision, the loan's conversion price and any warrants.
 - Boston Scientific's price for Relievant, about $850M in the press. I do not use it.
-- Whether the bar for symptoms rose. A 2025 call named another score and 4 points, not 6.
 - Who buys the units. Repeat income, loan covenants, and the milestones for the other €30M.
-- NeuroPace sales in its first four years. The Medicare price for Lifeward comes from the press.
 
 **Sources.** Company reports filed with the Dutch regulator (AFM), company calls, FDA, the US trial registry, Medicare files and US company filings. Links are in data/research.md.

@@ -316,3 +316,32 @@ All inputs of part 14 went in together. The fixed rules set the rest: long-run m
 **So one input moved the word: bull commissions.** The hospital pair alone is worth 8 centimes of value. With either half alone it would be large: without the extra hospitals 15.98 and 17.24.
 
 Currency: dollar 10% weaker 15.87, range 12.52 to 16.69, Watch. Dollar 10% stronger 18.42, 15.20 to 20.27, Start buying. Stricter test: 14.84, range 11.86 to 15.81, Watch.
+
+
+## 16. Sale multiples and shares, 26 December 2026
+
+Inputs, sources and reasons are in `data/processed/multiple_inputs.json` and `industry_peers.csv`, written before the run. The ExitCheck tab computes the formula and the ratio live and checks the inputs against them.
+
+| 2031 | Bear | Base | Bull |
+|---|---|---|---|
+| Sales growth, 2031 and 2032 | 2.8%, 3.2% | 10.0%, 8.2% | 13.9%, 13.1% |
+| Gross margin | 86% | 89% | 90% |
+| Operating margin after share pay | 8.2% | 16.4% | 21.5% |
+| The formula, times sales | 4.08 | 5.40 | 6.58 |
+| Times 0.811, the industry | 3.31 | 4.38 | 5.34 |
+| Used (bear: 0.8 of it) | 2.65 | 4.38 | 5.34 |
+| Times EBITDA before share pay | not used | 21.51 | 21.44 |
+
+**Development on the balance sheet.** Kuros bought US$13,000 of intangibles in 2025 and none in the first half of 2026 (2025 report, cash flow statement; H1 2026 report). Nothing comes off its margin.
+
+**Shares.** SIX lists 39,832,170 ([reference data](https://www.six-group.com/fqs/ref.json?select=ShortName,ISIN,NumberInIssue&where=ValorSymbol=KURN), read 26 December 2026), 373,383 more than at the end of June. SIX notices show options used by insiders for 76,024 shares at CHF 1.52 (17 September) and 59,496 at CHF 4.75 (19 October). I take all 373,383 off the options: 37,650 from the CHF 6.50 line, which gives the CHF 4.75 average, and the rest from the lines under CHF 4. The strike money, about CHF 0.8 million, is left out: 2 centimes a share.
+
+New shares sold in 2028 to 2030, each year: bear 1.386, base 1.643, bull 1.732 million. Price in 2028, 2029 and 2030 over today's: bear 0.41, 0.45, 0.50; base 1.38, 1.51, 1.67; bull 2.57, 2.83, 3.12. That is what each case says a share is worth then, below the market path. The 2031 count is 1.20 times today's. Record: 32.81 million at the end of 2020, 39.15 million at the end of 2025, 1.19 times.
+
+**Deals, opened 26 December 2026.** [LifeCell price](https://www.sec.gov/Archives/edgar/data/0000849448/000119312508076377/dex991.htm) and [sales and cash](https://www.sec.gov/Archives/edgar/data/0000849448/000114036108005134/form10k.htm). [Kyphon](https://www.sec.gov/Archives/edgar/data/0000064670/000089710108000126/medtronic080165_ex99-4.htm). [Wright price](https://investors.stryker.com/press-releases/news-details/2019/Stryker-announces-definitive-agreement-to-acquire-Wright-Medical/default.aspx) and [sales](https://data.sec.gov/api/xbrl/companyfacts/CIK0001492658.json): 836.2 in 2018 less 598.0 plus 672.3 for nine months. [Osiris](https://www.sec.gov/Archives/edgar/data/845982/000165495419004505/a5231w.htm).
+
+**Result:** 6.38 / 21.30 / 39.85, weighted CHF 22.39. Start buying 19.78 to 26.37, buy more 15.30 to 19.78. **Buy more.** No input changed after this number.
+
+Currency, with price path and new shares set again: dollar 10% weaker 20.37, range 17.99 to 23.98, Start buying. Dollar 10% stronger 24.86, range 21.96 to 29.28, Buy more. Stricter test: 20.53, range 18.14 to 24.19, Start buying.
+
+Parts 1 to 15 show older numbers on purpose.

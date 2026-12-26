@@ -1,5 +1,5 @@
 """Inputs of the BIOA model in one place, read by model.py (workbook) and independent_check.py (second calculation).
-US$ millions; prices in US$. Fixed on 25 December 2026, before any value was worked out (data/spot_check.md says what was and was not known then). Changed after the first run, for reasons given there: to_sec added, rev trimmed to the Novartis cap. After the review (review.md): buyer price and date, Novartis cash, a win with no buyer.
+US$ millions; prices in US$. Fixed on 25 December 2026, before any value was worked out (data/spot_check.md says what was and was not known then). Changed after the first run, for reasons given there: to_sec added, rev trimmed to the Novartis cap. After the review (review.md): buyer price and date, Novartis cash, a win with no buyer. On 26 December 2026: buyer at worth, 22%.
 The three cases are outcomes of one tree, not moods. Bear: the drug fails twice and the money is spent. Base: the eye trial fails and the board hands the rest back. Bull: something works in patients."""
 CASES = ['Bear', 'Base', 'Bull']
 T0 = (2026, 12, 24)
@@ -13,7 +13,7 @@ I = dict(
  p_eye=.22,      # the eye trial wins on sight
  q_stop=.25,     # after an eye failure the board stops and hands the money back
  p_sec=.25,      # the second use wins its phase 2
- q_to=.30,       # after something works: a buyer
+ q_to=.22,       # after something works: a buyer, once
  p3_eye=.40, pf_eye=.911, p3_sec=.653, pf_sec=.941,
  # ---- money
  cash0=352.341, y_c=.039, rev=[1.1, 4.0, 1.4]+[0]*8,   # Novartis money booked as sales
@@ -21,7 +21,7 @@ I = dict(
  cost=[34, 130, 100, 100, 0, 0, 0, 0, 0, 0, 0],   # all cash costs if nothing works; from 2030 closed
  core=44, infl=.02,
  pay=.71, rights=15, pay_bear=.45, plat=11,
- to=950, to_sec=900/950, gap=8/12, lic=130, q_lic=.50, roy=.11, abroad=.50,   # price: middle on a ratio scale of 19 deals (1,800) and the worth to a large buyer
+ to=512, to_sec=462/512, gap=8/12, lic=130, q_lic=.50, roy=.11, abroad=.50,   # price: what the company is worth to a large buyer (to_buyer in independent_check.py), no premium
  fee=.10, staff=.03, minc=40,
  tax=.24, nol0=310, nol_lim=.80, wc=.12,
  # ---- drug on sale: three sizes by the record of seven eye launches (Uplizna, not an eye drug, taken out after the review)

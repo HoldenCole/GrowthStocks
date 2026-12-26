@@ -11,8 +11,8 @@ Dates marked (est.) are estimates. Sources are in `data/research.md`, section K.
 | Early 2027 (est.) | Aptiv annual report | No write-down, new work named | Write-down of the stake. No cash effect here | Case odds only if Aptiv's words change |
 | **By late Mar 2027** | 2026 results, with a duty to explain a gap above 10% to forecast | Fourth-quarter sales above 10,400M, unbilled work falls | Fourth quarter near 5,000M, as in the bear case. My base case has about 8,500M | Case odds, `e2e_d`, `lic` |
 | 16 Jun 2027 | Second India order due | Delivered | Moved again | `sg_d` |
-| **2027 (est.)** | E2E steps two to five | Step four paid (US$4.24M). It needs proof of progress and the customer's approval | Project stopped: fair value about 760 | `e2e_d`, case odds |
-| **2027 (est.)** | First royalties from Aptiv's new camera | A quarter above 3,000M: fair value about 1,677, still Avoid at today's price | Still close to zero at the end of 2027 | `c_ap`, `p_ap`, case odds |
+| **2027 (est.)** | E2E steps two to five | Step four paid (US$4.24M). It needs proof of progress and the customer's approval | Project stopped: fair value about 830 | `e2e_d`, case odds |
+| **2027 (est.)** | First royalties from Aptiv's new camera | A quarter above 3,000M: fair value about 2,070, a Watch at today's price | Still close to zero at the end of 2027 | `c_ap`, `p_ap`, case odds |
 | **2027 (est.)** | Share sale or convertible | Sold near the market price: good for old holders, bad for new ones | Withdrawn or far below 1,500 won. Then a sale of the software or a stop is likely | `late`, `eq_raise`, `px_index` |
 | **Second half of 2027 (est.)** | The board must choose: new money, a sale of the software, or a stop | New money at a price near today's | Closing with no buyer for the software | `late`, `q0`, `q1`, `q2` |
 | 30 Sep 2027 | E2E contract ends | Next phase signed | Nothing follows | `e2e_d` |
@@ -33,7 +33,7 @@ Dates marked (est.) are estimates. Sources are in `data/research.md`, section K.
 I think the stock is too dear (Avoid). These would prove me wrong.
 
 1. **Royalties above KRW 3B in one quarter.** My base case has about 3.5B for the whole of 2027.
-2. **Signed contracts that run on the prospectus plan.** That alone lifts the base case to about 730 a share. The signal would still be Avoid. It takes bull odds of 52% for a Watch and 70% to start buying.
+2. **Signed contracts that run on the prospectus plan.** That alone lifts the base case to about 920 a share. The signal would still be Avoid. It takes bull odds of 35% for a Watch and 47% to start buying.
 3. **A bid from Aptiv well above today's price.** I found no sign of one.
 
 These would prove the bear case.

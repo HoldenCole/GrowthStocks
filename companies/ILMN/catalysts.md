@@ -19,10 +19,10 @@ Illumina is a yardstick, not a frontier idea: a mature company, far above the sm
 
 ## What would break the thesis
 
-I am negative on the price, so the thesis breaks if:
+The price is still above my range, so the thesis breaks if:
 
 1. Like-for-like growth outside China holds above 8% for two quarters **and** the NovaSeq X share of sales rises faster than its share of output. That would mean price is holding and volume is turning into sales. Bull odds would go to 35-40%.
 2. Operating margin reaches 28% by 2028 without cuts to R&D. That is about a point above my base case on the adjusted measure.
 3. The three new rivals fail to win any large clinical lab by the end of 2027.
 
-Even with all three, the bull case is worth only a little more than today's price.
+Even with all three, the bull case is worth only about a tenth more than today's price. With odds of 20/50/30 the top of my start range would be about $227, just under the price.

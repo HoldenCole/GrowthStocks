@@ -1,0 +1,124 @@
+{
+ "written": "26 December 2026, before any run of the changed model. Inputs are from the last run of the old model (24 December 2026); the ExitMultiple tab works them out live",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs. The multiple moves the share price path and so the share count, which does not feed back",
+ "cases": {
+  "Bear FY31": {
+   "growth_that_year": 0.027,
+   "growth_next_year": 0.0144,
+   "gross_margin": 0.1943,
+   "operating_margin_after_stock_pay": 0.0948,
+   "formula_middle_before_industry_ratio": 1.91,
+   "with_industry_ratio": 2.01,
+   "bear_factor": 0.8,
+   "rule_result": 1.61,
+   "old_multiple_ev_sales": 1.49
+  },
+  "Base FY31": {
+   "growth_that_year": 0.0893,
+   "growth_next_year": 0.0679,
+   "gross_margin": 0.2459,
+   "operating_margin_after_stock_pay": 0.1611,
+   "formula_middle_before_industry_ratio": 2.64,
+   "with_industry_ratio": 2.77,
+   "bear_factor": 1,
+   "rule_result": 2.77,
+   "old_multiple_ev_sales": 3.0
+  },
+  "Bull FY31": {
+   "growth_that_year": 0.1381,
+   "growth_next_year": 0.1086,
+   "gross_margin": 0.2658,
+   "operating_margin_after_stock_pay": 0.1861,
+   "formula_middle_before_industry_ratio": 3.15,
+   "with_industry_ratio": 3.31,
+   "bear_factor": 1,
+   "rule_result": 3.31,
+   "old_multiple_ev_sales": 3.99
+  },
+  "Bear FY36": {
+   "growth_that_year": 0.0234,
+   "growth_next_year": 0.025,
+   "gross_margin": 0.2012,
+   "operating_margin_after_stock_pay": 0.1049,
+   "formula_middle_before_industry_ratio": 1.98,
+   "with_industry_ratio": 2.08,
+   "bear_factor": 0.8,
+   "rule_result": 1.67,
+   "old_multiple_ev_sales": 1.38
+  },
+  "Base FY36": {
+   "growth_that_year": 0.0432,
+   "growth_next_year": 0.042,
+   "gross_margin": 0.2423,
+   "operating_margin_after_stock_pay": 0.1588,
+   "formula_middle_before_industry_ratio": 2.41,
+   "with_industry_ratio": 2.54,
+   "bear_factor": 1,
+   "rule_result": 2.54,
+   "old_multiple_ev_sales": 2.6
+  },
+  "Bull FY36": {
+   "growth_that_year": 0.0676,
+   "growth_next_year": 0.0646,
+   "gross_margin": 0.2635,
+   "operating_margin_after_stock_pay": 0.1902,
+   "formula_middle_before_industry_ratio": 2.78,
+   "with_industry_ratio": 2.93,
+   "bear_factor": 1,
+   "rule_result": 2.93,
+   "old_multiple_ev_sales": 3.36
+  }
+ },
+ "how_old_was_set": {
+  "Bear": "9.9 times EBITDA before stock pay (10.7 after it)",
+  "Base": "14.4 times (15.2 after): government work at 15.5, commercial at 17, joint venture profit at 9.5",
+  "Bull": "17.4 times (18.3 after)"
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost: 90% of depreciation and 15% of stock pay are in cost of revenue. Base 24.6% in 2031",
+  "operating_margin": "After stock pay and all depreciation. Base 16.1% in 2031 against about 14% (adjusted) in the last 12 months. It includes the profit share from joint ventures, about a tenth of EBITDA, which has no revenue against it. US accounts put it in operating income, and past companies in the study were read the same way, so it stays. Without it the base margin is about 14.0% and the multiple about 4% lower",
+  "kind_or_not": "Two points above today. Management aims higher. I see it as fair"
+ },
+ "bear": "0.8 times. BWXT earns money today",
+ "exception": {
+  "used": false,
+  "why": "Sole supplier to the Navy, but the industry ratio already has the other defense and nuclear names"
+ },
+ "industry_ratio": {
+  "ratio": 1.1648,
+  "held_at": 1.1648,
+  "factor_to_the_power_one_third": 1.052,
+  "file": "industry_peers.csv",
+  "how_chosen": "All peers the model already named: large defense builders, Curtiss-Wright, Teledyne, Howmet, GE Vernova and Cameco",
+  "when_chosen": "2026-12-26T01:54:19Z, before growth forecasts were fetched and before any ratio was computed. I had seen their EV/sales, because the model already listed them"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 1.49,
+  "Base": 3.0,
+  "Bull": 3.99,
+  "as_ebitda_before_stock_pay": [
+   9.9,
+   14.4,
+   17.4
+  ]
+ },
+ "shares": {
+  "now_m": 89.1,
+  "in_2031_against_today": {
+   "Bear": 1.01,
+   "Base": 0.98,
+   "Bull": 0.99
+  },
+  "own_five_year_record": "92.2M on 28 October 2021 to 91.6M on 30 October 2026 (cover pages, data.sec.gov): 0.99 times. About 0.96 after the shares bought in November and December",
+  "change": "None. The model already matches the record. The price path for buybacks and stock awards is fitted again to the new prices",
+  "bear": "1.01, not 1.2: BWXT makes money in the bear, has a 1,250M credit line it has not used, and pays its dividend"
+ },
+ "bear_against_the_record": {
+  "row": "Earns money, worst 25%: 0.64 of the start price",
+  "mine_before": 0.39,
+  "reading": "Harsh. Bear revenue still grows; the harm is in the margin (9.5%) and in a price that starts at 30 times earnings. Left, and shown in the review"
+ },
+ "chance_of_losing_half": "Worked out by shared/scripts/half.py, the same sum for every company"
+}

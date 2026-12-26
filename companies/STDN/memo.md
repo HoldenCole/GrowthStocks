@@ -11,9 +11,11 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. Changing one big input at a time moves the weighted value between about $1.10 and $5.00. The bull case alone is worth {{V('val','Bull'):px}}, close to today's price. So the price makes sense only if you are about {{(price-V('val','Base'))/(V('val','Bull')-V('val','Base')):p}} sure of the bull case, with the base case as the only other outcome. That sum leaves out the much larger Frontier case below, which I put at {{FR('me'):p}}.
+**How exact is this?** Not very. Changing one big input at a time moves the weighted value between about $1.10 and $4.90. The bull case alone is worth {{V('val','Bull'):px}}, close to today's price. So the price makes sense only if you are about {{(price-V('val','Base'))/(V('val','Bull')-V('val','Base')):p}} sure of the bull case, with the base case as the only other outcome. That sum leaves out the much larger Frontier case below, which I put at {{FR('me'):p}}.
 
-**My base case is worth little more than the cash.** Cash is {{HQ('Cash, restricted cash and marketable securities','2026-09-30')/shares:px}} a share and there is no debt. In the base case the company spends about {{(HQ('Cash, restricted cash and marketable securities','2026-09-30')-R('cash','Base','FY32')):m}} of it by 2032 before it breaks even. The plain average of the three five-year returns is about {{V('irr5avg','W'):p}} a year, worse than the weighted figure in the table, which leans on the bull case.
+**What changed on 26 December 2026.** The project now takes year-five sale prices from what past companies with the same growth and margins sold for, moved part of the way toward what nuclear companies fetch today. My base price fell from 5 times sales to {{K('exit_s5','Base'):n1}}, and my bull price rose from 8 to {{K('exit_s5','Bull'):n1}}. The weighted value went from $2.41 to {{V('val','W'):px}}. The start range was $2.74 to $3.66 and is now {{ZN('start')}}. The verdict did not change, and it would be the same on my old multiples.
+
+**My base case is worth a little less than the cash.** Cash is {{HQ('Cash, restricted cash and marketable securities','2026-09-30')/shares:px}} a share and there is no debt. In the base case the company spends about {{(HQ('Cash, restricted cash and marketable securities','2026-09-30')+R('raise_s','Base','FY28')-R('cash','Base','FY32')):m}} by 2032 before it breaks even. The plain average of the three five-year returns is about {{V('irr5avg','W'):p}} a year, worse than the weighted figure in the table, which leans on the bull case. {{HALF}} My base case also ends below half of today's price.
 
 {{BUYZONE}}
 
@@ -33,7 +35,7 @@
 
 **My view on revenue.** For 2027 I have {{R('rev','Base','FY27'):m}} against consensus of $57.6M. The gap is a quarter or two of plant delay. For 2028 I have {{R('rev','Base','FY28'):m}} against $350.1M, and {{R('rev','Bull','FY28'):m}} even in the bull case. This is the real disagreement.
 
-**What $350M in 2028 needs.** Consensus for 2027 and 2028 adds to $408M. Every firm order and every option the company holds adds to $563M. So 72% of all of it would have to ship by the end of 2028, or new buyers would have to appear. Yet Radiant's contract runs to 2031, Antares may wait until the end of 2030 for even its firm tonne, and the first Army reactor is due in September 2028. In tonnes, $350M is six to eight and a half in one year, or about 45 reactors. The company itself expects $41.4M from signed work in the twelve months to September 2027.
+**What $350M in 2028 needs.** Consensus for 2027 and 2028 adds to $408M. Every firm order and every option the company holds adds to $563M. So 72% of all of it would have to ship by the end of 2028, or new buyers would have to appear. Yet Radiant's contract runs to 2031, Antares may wait until the end of 2030 for even its firm tonne, and the first Army reactor is due in September 2028. In tonnes, $350M is six to eight and a half in one year, or about 45 reactors.
 
 **The price does not believe consensus either.** At {{price:px2}} the stock is {{price/.75:n1}} times consensus 2028 profit. If $0.75 a share were certain, 20 to 25 times that, discounted two years at 12%, would be about $12 to $15 today. So the price gives consensus roughly 50% to 65% odds. I give it about 5%, and my Frontier odds already stand for that. Each extra ten points would add about $1.0 to $1.3 to my weighted value.
 
@@ -41,9 +43,9 @@
 
 **Why the market may be right.**
 
-- Analysts may know of orders I cannot see. The company says it is in talks on another $844.7M of work. That list is not binding.
+- Analysts may know of orders I cannot see. The company says it is in talks on another $844.7M of work.
 - Firm backlog rose from $8.2M to $119.6M in six months. If a third and fourth customer sign at $50M a tonne in 2027, my price path is too low.
-- If the price for new orders never fell, the base case would be worth about $4.00 and the weighted value about $5.00. That is the strongest single argument against me. It is still well below today's price.
+- If the price for new orders never fell, the base case would be worth about $3.70 and the weighted value about $4.85. That is the strongest single argument against me. It is still well below today's price.
 - One broker, Needham, has $1.08B of sales in 2030. I could read only a search extract. At $41M to $57M a tonne that is 19 to 26 tonnes in a year.
 
 **What the price assumes.** There are two routes to it. In tonnes, both are far from today: no plant I found, anywhere, makes even three tonnes a year now.
@@ -74,7 +76,7 @@ Suppose small reactors on army bases, at data centres and in remote towns become
 
 ## The business
 
-**What it sells.** Customers supply the uranium and keep owning it. Standard Nuclear charges for turning it into fuel. So all revenue is for the work, and it carries no uranium stock. It also earns fees for development and government research. Fuel sales began in the June 2026 quarter at {{HQ('Revenue: Fuel fabrication','2026-06-30'):m}} and reached {{HQ('Revenue: Fuel fabrication','2026-09-30'):m}} in the next. Services brought in {{HQ('Revenue: Development and services','2026-09-30'):m}} that quarter. The operating loss was {{abs(HQ('Operating income','2026-09-30')):m}}, and two-thirds of that was stock pay.
+**What it sells.** Customers supply the uranium and keep owning it. Standard Nuclear charges for turning it into fuel. So all revenue is for the work, and it carries no uranium stock. Fuel sales began in the June 2026 quarter at {{HQ('Revenue: Fuel fabrication','2026-06-30'):m}} and reached {{HQ('Revenue: Fuel fabrication','2026-09-30'):m}} in the next. Services brought in {{HQ('Revenue: Development and services','2026-09-30'):m}} that quarter. The operating loss was {{abs(HQ('Operating income','2026-09-30')):m}}, and two-thirds of that was stock pay.
 
 **The history is very short.** The company was formed in July 2024. It bought the idle fuel assets of Ultra Safe Nuclear out of bankruptcy that December for $32.9M. What sank it is worth remembering: a reactor maker's funding stopped.
 
@@ -98,7 +100,7 @@ Approval has slipped twice, from the third quarter of 2026 to February 2027. My 
 
 **My rule.** A new rival plant pays its way at about ${{R('p_fl','Base','FY26'):n}}M a tonne: about $10.5M to run it and the rest to repay the plant. That is the floor, and it rises with inflation. Above it sits a scarcity premium, which shrinks as open capacity grows. BWXT makes about 0.2 tonnes a year now and is nearly quadrupling that. X-energy opens a 6.25-tonne plant in 2028, mainly for itself.
 
-The rule is a little harsh early: my 2028 base price is below the $41M that Antares signed for. It is a little kind late: in 2036 there is more open capacity than demand, yet my price still sits above the floor. I left both. This is why base revenue stalls in 2029. Tonnes grow {{R('mt','Base','FY29')/R('mt','Base','FY28')-1:p}}, but the firm orders at $55M to $57M run out and later tonnes sell for about ${{R('p_mk','Base','FY29'):n}}M.
+The rule is a little harsh early: my 2028 base price is below the $41M that Antares signed for. It is a little kind late: in 2036 there is more open capacity than demand, yet my price still sits above the floor. This is why base revenue stalls in 2029. Tonnes grow {{R('mt','Base','FY29')/R('mt','Base','FY28')-1:p}}, but the firm orders at $55M to $57M run out and later tonnes sell for about ${{R('p_mk','Base','FY29'):n}}M.
 
 | Price for new orders, $M a tonne | 2026 | 2028 | 2031 | 2036 |
 |---|---|---|---|---|
@@ -108,7 +110,7 @@ The rule is a little harsh early: my 2028 base price is below the $41M that Anta
 | Base, in today's money | {{R('p_mk','Base','FY26')/R('ix','Base','FY26'):n}} | {{R('p_mk','Base','FY28')/R('ix','Base','FY28'):n}} | {{R('p_mk','Base','FY31')/R('ix','Base','FY31'):n}} | {{R('p_mk','Base','FY36')/R('ix','Base','FY36'):n}} |
 | Own cash cost, base | {{R('cpt','Base','FY26'):n}} | {{R('cpt','Base','FY28'):n}} | {{R('cpt','Base','FY31'):n}} | {{R('cpt','Base','FY36'):n}} |
 
-**Cheap capacity cuts both ways.** At my 2030 price, a copy of the Tennessee plant would earn back its cost in about half a year. Rivals still need a licence, enriched uranium and a tested fuel. That buys Standard Nuclear a few years. It does not hold the price up for ten.
+**Cheap capacity cuts both ways.** At my 2030 price, a copy of the Tennessee plant would earn back its cost in about half a year. Rivals still need a licence, enriched uranium and a tested fuel. That buys Standard Nuclear a few years, not ten.
 
 ### Reactors: who builds them, and my odds
 
@@ -139,7 +141,7 @@ The rule is a little harsh early: my 2028 base price is below the $41M that Anta
 
 ### Cost and scrap
 
-Only 63.3% of what enters the process comes out as good fuel, and that figure did not move between March and September. Rejects are recycled, so the uranium is not lost, but the work is. At 63%, each good tonne takes about 1.6 passes. Taking yield to 80% barely moves my values, because crews and buildings are most of the cost. **Filling the plants matters far more.** Base cash cost falls from ${{R('cpt','Base','FY27'):n}}M a tonne in 2027 to ${{R('cpt','Base','FY36'):n}}M in 2036. X-energy's own plan implies $10M to $11.5M.
+Only 63.3% of what enters the process comes out as good fuel, and that figure did not move between March and September. Taking yield to 80% barely moves my values, because crews and buildings are most of the cost. **Filling the plants matters far more.** Base cash cost falls from ${{R('cpt','Base','FY27'):n}}M a tonne in 2027 to ${{R('cpt','Base','FY36'):n}}M in 2036.
 
 **Management and control.** Kurt Terrani, the chief executive, came from Oak Ridge and Ultra Safe Nuclear. Thomas Hendrix, founder and executive chair, holds 61.5% of votes. The chief executive's spouse owns a contractor that was paid $0.72M in nine months and has since won a $3.7M contract. The company reports two serious weaknesses in its financial controls. Hendrix's firm bought 1.3M shares in the IPO at $15, and I found no open-market sales by insiders.
 
@@ -156,8 +158,8 @@ Only 63.3% of what enters the process comes out as good fuel, and that figure di
 | EBITDA before stock pay | {{HA('EBITDA before stock comp','2025-12-31'):m}} | {{R('ebitda_adj','Base','FY26'):m}} | {{R('ebitda_adj','Base','FY27'):m}} | {{R('ebitda_adj','Base','FY28'):m}} | {{R('ebitda_adj','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY36'):m}} |
 | Free cash flow | {{HA('Free cash flow (CFO less capex)','2025-12-31'):m}} | {{R('fcf','Base','FY26'):m}} | {{R('fcf','Base','FY27'):m}} | {{R('fcf','Base','FY28'):m}} | {{R('fcf','Base','FY31'):m}} | {{R('fcf','Base','FY36'):m}} |
 
-- **No funding problem.** Cash was {{HQ('Cash, restricted cash and marketable securities','2026-09-30'):m}}. It does not fall below about {{min(R('cash','Base','FY32'),R('cash','Base','FY34'),R('cash','Base','FY35')):m}} in the base case, without a share sale. A 20-tonne plant would need much more, and I assume it is built in steps.
-- **Dilution comes from staff awards.** There are 157.8M shares and about 25M more in options and awards. I count all of them. So the $112.0M still to be booked for them is taken out of future stock pay, in the value and in later share issues. Awards not yet made are charged in full. My share count reaches {{R('sh','Base','FY31'):n}}M in 2031.
+- **No funding problem.** Cash was {{HQ('Cash, restricted cash and marketable securities','2026-09-30'):m}}. It does not fall below about {{min(R('cash','Base','FY32'),R('cash','Base','FY34'),R('cash','Base','FY35')):m}} in the base case. A 20-tonne plant would need much more, and I assume it is built in steps.
+- **Dilution comes from staff awards.** There are 157.8M shares and about 25M more in options and awards. I count all of them. So the $112.0M still to be booked for them is taken out of future stock pay, in the value and in later share issues. Awards not yet made are charged in full. I also add a {{R('raise_s','Base','FY28'):m}} share sale in 2028. The cash is not needed. It brings the count to 1.3 times today's shares, the usual growth of past companies: {{R('sh','Base','FY31'):n}}M in 2031.
 
 ## Valuation and scenarios
 
@@ -171,40 +173,42 @@ In the base and bull cases I weight a ten-year cash flow model (with ten more ye
 
 **Why these odds.** Bear at {{V('prob','Bear'):p}}: nearly all firm orders sit with two start-ups paid on Army milestones, and the last owner of these assets went bankrupt when reactor money dried up. Bull at {{V('prob','Bull'):p}}: customers must run on time, options must be used and the price must stay above $30M a tonne while rivals build. If you think I am too gloomy, try 20% bear and 40% bull. The weighted value becomes {{.2*V('val','Bear')+.4*V('val','Base')+.4*V('val','Bull'):px}}.
 
-**The two methods.** In the base case the cash flow model gives {{V('dcf','Base'):px}} and the exit value {{V('pvexit','Base'):px}}, because I assume a buyer in 2031 still pays {{K('exit_s5','Base'):n}} times sales for a business that barely earns money. That is generous: BWXT, which earns good money, sells for 3.8 times. Working back at 12% a year from three times sales in 2036 gives 4.3 times. Others will find my 2028 sales too low. I kept both. By the end of 2028 my base case has shipped about 80% of the firm orders, with about half of the contract time gone. With Radiant a year faster and 4.5 times sales, the base case is worth $1.66 and the weighted value $2.54. In the bull case they give {{V('dcf','Bull'):px}} and {{V('pvexit','Bull'):px}}. I use {{K('exit_s5','Bull'):n}} times sales there, about {{K('exit_s5','Bull')*R('rev','Bull','FY31')/R('ebitda_adj','Bull','FY31'):n}} times EBITDA before stock pay. The bull gross margin reaches {{R('gp','Bull','FY36')/R('rev','Bull','FY36'):p}} in 2036, near the top of the 30% to 60% X-energy plans for fuel. Its operating margin is {{R('ebit','Bull','FY36')/R('rev','Bull','FY36'):p}} that year. I bring that down to {{K('tm','Bull'):p}} in even steps over the ten years after, as the price slides toward the floor. The base margin climbs to {{K('tm','Base'):p}} in the same way.
+**The two methods.** In the base case the cash flow model gives {{V('dcf','Base'):px}} and the exit value {{V('pvexit','Base'):px}}, with a buyer in 2031 paying {{K('exit_s5','Base'):n1}} times sales. In the bull case they give {{V('dcf','Bull'):px}} and {{V('pvexit','Bull'):px}}, at {{K('exit_s5','Bull'):n1}} times sales, about {{K('exit_s5','Bull')*R('rev','Bull','FY31')/R('ebitda_adj','Bull','FY31'):n}} times EBITDA before stock pay.
 
-**What moves the answer.** One change at a time, in every case. Values were run on 24 December 2026.
+**Where the multiples come from.** A formula fitted on 1,864 past prices gives 2.9 and 7.3 times for my growth and margins in 2031 and 2032. Six nuclear companies sell at 1.6 times what it gives for them, from 0.45 times at Centrus to 3.9 at Cameco. In the past about a third of such a gap lasted, so I add 17%. This is rough: half of past companies like my base case sold between 2.0 and 5.5 times sales.
+
+Others will find my 2028 sales too low. By the end of 2028 my base case has shipped about 80% of the firm orders, with about half of the contract time gone. With Radiant a year faster the base case is worth $1.45 and the weighted value $2.49. The bull gross margin reaches {{R('gp','Bull','FY36')/R('rev','Bull','FY36'):p}} in 2036, near the top of the 30% to 60% X-energy plans for fuel. Its operating margin is {{R('ebit','Bull','FY36')/R('rev','Bull','FY36'):p}} that year. I bring that down to {{K('tm','Bull'):p}} in even steps over the ten years after, as the price slides toward the floor. The base margin climbs to {{K('tm','Base'):p}} in the same way.
+
+**What moves the answer.** One change at a time, in every case. Values were run on 26 December 2026.
 
 | Change | Base value | Weighted value |
 |---|---|---|
-| Price for new orders never falls | $4.04 | $4.97 |
-| Price falls to the rival floor at once | $0.52 | $1.14 |
-| A third more reactors, all makers, every year | $2.17 | $3.40 |
-| A third fewer reactors | $0.56 | $1.29 |
-| Fixed plant cost 25% lower | $1.68 | $2.67 |
-| Discount rate 10% | $1.71 | $2.95 |
-| Exit multiples half as high again | $1.71 | $2.92 |
-| Price never falls **and** a third more reactors | $5.56 | $6.70 |
-
-Even the last line stays below today's price.
+| Price for new orders never falls | $3.68 | $4.86 |
+| Price falls to the rival floor at once | $0.37 | $1.10 |
+| A third more reactors, all makers, every year | $1.86 | $3.31 |
+| A third fewer reactors | $0.40 | $1.26 |
+| Fixed plant cost 25% lower | $1.44 | $2.60 |
+| Discount rate 10% | $1.45 | $2.88 |
+| Exit multiples half as high again | $1.35 | $2.83 |
+| Price never falls **and** a third more reactors | $5.09 | $6.56 |
 
 **A simple check.** Cash, the plants at cost and what the old assets fetched in bankruptcy add up to about {{(HQ('Cash, restricted cash and marketable securities','2026-09-30')+HQ('Property, plant and equipment','2026-09-30')+33)/shares:px}} a share. My start-buying range sits above that, so it already pays for growth.
 
-**Peers.** The stock trades at {{C('EV / sales'):n}} times trailing sales against {{C('EV / sales','peer'):x}} for the middle peer. BWXT, its main rival in this fuel, trades at 3.8 times sales and 25 times EBITDA after stock pay, with organic growth of 7% to 9% and naval reactor work behind it. X-energy trades at 16.8.
+**Peers.** The stock trades at {{C('EV / sales'):n}} times trailing sales against {{C('EV / sales','peer'):x}} for the middle peer. BWXT, its main rival in this fuel, trades at 3.8 times sales and 25 times EBITDA after stock pay, with organic growth of 7% to 9% and naval reactor work behind it.
 
 ## Catalysts and entry
 
-- **12 January 2027:** about 148M shares unlock on one day. One share in ten is about 30 days of normal trading.
+- **12 January 2027:** about 148M shares unlock on one day.
 - **28 February 2027:** target approval for both new plants. I expect a slip.
 - **31 December 2027:** Antares' options lapse. This decides between base and bull.
 - **First half of 2028:** X-energy's plant opens. Watch whether it sells to others.
 
-**Chart.** The stock is {{abs(T['dd_high']):p}} below its September high and about {{abs(T['price']/T['sma50']-1):p}} below its 50-day average. It has traded for five months, so there is no floor to lean on. The top of my start-buying range is {{-ZV('gap',0):p}} lower.
+**Chart.** The stock is {{abs(T['dd_high']):p}} below its September high and about {{abs(T['price']/T['sma50']-1):p}} below its 50-day average. The top of my start-buying range is {{-ZV('gap',0):p}} lower.
 
 ## Main risks
 
 - **Two customers.** Radiant and Antares are nearly all of the firm orders, by my reading. They can delay, cut or end them. Exit fees are not disclosed.
-- **Fuel price.** A quarter off the whole price path takes the weighted value to about $1.45.
+- **Fuel price.** A quarter off the whole price path takes the weighted value to about $1.40.
 - **Overhang and control.** One person controls the votes, and most shares will soon be free to trade.
 - **If you stay out:** a third large customer, a takeover, or an early win on Army deliveries could move a stock with this few freely traded shares a long way in a day.
 
@@ -217,7 +221,7 @@ Even the last line stays below today's price.
 ## What I could not verify
 
 - **Contract prices and tonnes.** No fuel maker publishes them. The $62M, $57M and $41M figures are my sums. So is Radiant's 1.05 firm tonnes at $55M.
-- **Uranium per reactor.** The 110 kg for Kaleidos is my sum. The 200 kg for Antares is from a search extract of a page that would not load. Half as much again lifts the weighted value to about $3.35.
+- **Uranium per reactor.** The 110 kg for Kaleidos is my sum. The 200 kg for Antares is from a search extract of a page that would not load. Half as much again lifts the weighted value to about $3.25.
 - **Not found:** fixed cost per plant, a capex plan, a cost or date for BWXT's expansion (I assume 2028 to 2029), the source of the 2028 consensus, and whether the Framatome venture met its 1 December 2026 deadline.
 
 _(Sources: the Sources and Inputs tabs of model.xlsx, and data/research.md. Research, not personal advice.)_

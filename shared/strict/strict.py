@@ -8,7 +8,7 @@ import itertools
 # overhead and size: not drawn. They follow the sales of the mix, along the line through the three cases.
 COMPANIES = {
  'CAI': dict(main='volume', why='Test volumes, insurer prices and the new tests (relapse and screening) are drawn apart, not all from the same case.', groups=dict(
-    volume='ts_n bl_n pharma pharma_c ts_c bl_c oneoff nol0 buyback rate_tl',      # cost per test falls with volume; a proven data theft costs both customers and money
+    volume='ts_n bl_n pharma pharma_c ts_c bl_c oneoff nol0 buyback rate_tl px_new',      # cost per test falls with volume; a proven data theft costs both customers and money
     price='ts_p bl_p older',                                                       # set by Medicare's formula and by insurers, not by the number of tests. odds.py treats the two as separate too
     new_tests='cf_n cf_p cf_c dt_n dt_p dt_c'),                                    # rest on their own trials and their own coverage decisions
     overhead='sm ga rd', size='sbc_pct capex_core_p inv_pct'),

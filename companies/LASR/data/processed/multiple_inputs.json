@@ -1,0 +1,213 @@
+{
+ "written": "26 December 2026, before any run of the changed model. The industry ratio was added to the rule later that day; I added it here before the one run that uses it",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs above the interest line. The multiple moves only the share price path, and so the share count. That does not feed back into growth or margins",
+ "year_five": "FY31",
+ "cases": {
+  "Bear": {
+   "year": "FY31",
+   "growth_y5": 0.0091,
+   "growth_next_year": 0.0199,
+   "gross_margin": 0.3044,
+   "operating_margin_after_stock_pay": -0.033,
+   "formula_middle": 1.89,
+   "formula_quartiles": [
+    1.15,
+    3.07
+   ],
+   "old_multiple_ev_sales": 1.0,
+   "how_old_was_set": "Typed. IPG Photonics 1.7 times and nLIGHT itself about 1.2 times in April 2025",
+   "rule_result": 1.52,
+   "step": "0.8 x 1.89. nLIGHT loses money today, but on sales of $318M, so 0.8 and not 0.5",
+   "sale_at_end_2028": {
+    "year": "FY28",
+    "growth_y5": -0.0802,
+    "growth_next_year": -0.1133,
+    "gross_margin": 0.24,
+    "operating_margin_after_stock_pay": -0.1227,
+    "formula_middle": 1.29,
+    "old_multiple_ev_sales": 1.0,
+    "rule_result": 1.04,
+    "step": "Half the bear value is a sale of the whole company at the end of 2028. It is not a wind-up or a break-up, so the same rule applies with that year's numbers: 0.8 x 1.29",
+    "rule_result_before_industry_ratio": 1.03
+   },
+   "rule_result_before_industry_ratio": 1.51
+  },
+  "Base": {
+   "year": "FY31",
+   "growth_y5": 0.0604,
+   "growth_next_year": 0.0542,
+   "gross_margin": 0.3746,
+   "operating_margin_after_stock_pay": 0.1275,
+   "formula_middle": 2.88,
+   "formula_quartiles": [
+    2.1,
+    4.03
+   ],
+   "old_multiple_ev_sales": 3.67,
+   "how_old_was_set": "16 times EBITDA before stock pay, blended by product line from named peers. Not from the model's own cash flows",
+   "rule_result": 2.9,
+   "step": "The middle",
+   "rule_result_before_industry_ratio": 2.88
+  },
+  "Bull": {
+   "year": "FY31",
+   "growth_y5": 0.1961,
+   "growth_next_year": 0.1701,
+   "gross_margin": 0.3597,
+   "operating_margin_after_stock_pay": 0.1578,
+   "formula_middle": 3.99,
+   "formula_quartiles": [
+    2.91,
+    5.58
+   ],
+   "old_multiple_ev_sales": 5.21,
+   "how_old_was_set": "22 times EBITDA before stock pay, same method",
+   "rule_result": 4.02,
+   "step": "The middle",
+   "rule_result_before_industry_ratio": 3.99
+  }
+ },
+ "year_ten": {
+  "Bear": {
+   "g": 0.0206,
+   "gnext": 0.0206,
+   "gm": 0.3209,
+   "om": -0.007,
+   "middle": 1.95,
+   "old_ev_sales": 1.0,
+   "result": 1.57,
+   "result_before_industry_ratio": 1.56
+  },
+  "Base": {
+   "g": 0.0632,
+   "gnext": 0.0601,
+   "gm": 0.3951,
+   "om": 0.1567,
+   "middle": 3.16,
+   "old_ev_sales": 3.454,
+   "result": 3.18,
+   "result_before_industry_ratio": 3.16
+  },
+  "Bull": {
+   "g": 0.0812,
+   "gnext": 0.0769,
+   "gm": 0.3778,
+   "om": 0.1893,
+   "middle": 3.4,
+   "old_ev_sales": 4.338,
+   "result": 3.43,
+   "result_before_industry_ratio": 3.4
+  }
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost. Cost of revenue in the 10-Q includes labor, plant depreciation and 11% of stock pay; the model books fixed plant cost, 80% of depreciation and 11% of stock pay there. 37% in FY31 against 32% in the last four quarters and 47% on products alone in Q3 2026",
+  "operating_margin": "After stock pay (7.3% of sales in FY31, 13.4% in Q3 2026) and depreciation. 12.7% in FY31 against about -3% today before restructuring. Leonardo DRS earns 10.9%, L3Harris 13.3%, Teledyne 20.2%, Kratos 0.8%, IPG 4.2%. So the base assumes nLIGHT becomes as good as the large contractors. At 5% the middle would be 2.52, at zero 2.31"
+ },
+ "exception": {
+  "used": false,
+  "why": "I looked at both directions. Defense and laser makers do not sell away from the formula: the middle of nine peers today is 1.00 times their own formula value. In past prices (2013 to 2026) defense makers sat at 1.1 to 1.2, laser and optics makers at 0.8 to 0.9, nLIGHT itself at 1.27",
+  "peers": [
+   {
+    "name": "Karman",
+    "ev_sales": 8.93,
+    "over_own_formula_value": 0.8
+   },
+   {
+    "name": "Coherent",
+    "ev_sales": 6.74,
+    "over_own_formula_value": 1.23
+   },
+   {
+    "name": "Mercury Systems",
+    "ev_sales": 5.55,
+    "over_own_formula_value": 2.38
+   },
+   {
+    "name": "Teledyne",
+    "ev_sales": 4.94,
+    "over_own_formula_value": 1.28
+   },
+   {
+    "name": "AeroVironment",
+    "ev_sales": 3.47,
+    "over_own_formula_value": 0.57
+   },
+   {
+    "name": "Kratos",
+    "ev_sales": 3.13,
+    "over_own_formula_value": 0.97
+   },
+   {
+    "name": "Leonardo DRS",
+    "ev_sales": 2.59,
+    "over_own_formula_value": 1.03
+   },
+   {
+    "name": "L3Harris",
+    "ev_sales": 2.53,
+    "over_own_formula_value": 1.0
+   },
+   {
+    "name": "IPG Photonics",
+    "ev_sales": 1.68,
+    "over_own_formula_value": 0.54
+   }
+  ],
+  "source": "https://stockanalysis.com/stocks/TICKER/statistics/ (copy of 24 December 2026 in shared/data/raw); past prices: rows behind screen/frontier/multiples.md, section 8"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 1.0,
+  "Base": 3.67,
+  "Bull": 5.21,
+  "as_ebitda": [
+   null,
+   16,
+   22
+  ]
+ },
+ "shares": {
+  "issued_today_m": 58.234103,
+  "before": {
+   "Bear": 1.24,
+   "Base": 1.15,
+   "Bull": 1.13
+  },
+  "own_five_year_record": "43,920,633 on 2 November 2021 to 58,234,103 on 4 November 2026: 1.33 times, the February 2026 share sale included",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001124796.json (shared/data/raw/facts_LASR.json, cover pages)",
+  "change": "Base to 1.3 times (past companies), bull to 1.2 (their best fifth). Equal numbers of shares sold in FY28 to FY31 at the lower of the price path and what the case is worth (guide, point 6); the money stays as cash",
+  "bear": "1.24 times, above 1.2: no change"
+ },
+ "big_idea_shares": "Was 78 = bull shares in FY36 (69) plus 9. Same rule with the new bull count",
+ "bear_against_the_record": {
+  "row": "Loss, sales of $100M or more, worst 35%: 0.59 of the start price",
+  "mine_before": 0.21,
+  "reading": "Far below. Bear sales first: they fall 28% in five years to $228M. The worst third of past companies grew 1.4 times. But nLIGHT's own sales fell 26% from 2021 ($270M) to 2024 ($199M) (SEC XBRL, 10-K), so the fall has happened before, and the shares start at 7.4 times sales, where the group's worst third ended near 2.3. Left as it is"
+ },
+ "chance_of_losing_half": "Chance of losing half: about 35%. From `shared/scripts/half.py`: 47% from my three cases, 21% from past companies of this kind. My earlier figure counted only the bear and was too low",
+ "industry_ratio": {
+  "added_utc": "2026-12-26T01:46:35Z",
+  "ratio": 1.023,
+  "factor_to_the_power_one_third": 1.008,
+  "peers": 11,
+  "list": {
+   "Electro Optic Systems": 0.51,
+   "IPG Photonics": 0.62,
+   "Coherent": 0.87,
+   "Lockheed Martin": 0.89,
+   "L3Harris": 1.0,
+   "Kratos": 1.02,
+   "Leonardo DRS": 1.02,
+   "Karman": 1.2,
+   "Teledyne": 1.33,
+   "AeroVironment": 1.39,
+   "Mercury Systems": 2.21
+  },
+  "how_chosen": "All eleven in the model's Comps tab: defense electronics, laser weapons and laser makers",
+  "when_chosen": "2026-12-26T01:44:45Z, before the forecasts were fetched and before any adjusted ratio was computed. I had already seen rough ratios on trailing growth for these same names in the step before, so the choice follows a fixed test: every listed peer the model named before 26 December that is in the same business",
+  "file": "industry_peers.csv",
+  "reading": "Defense and laser makers sell where the formula puts them. The ratio changes almost nothing",
+  "growth": "This fiscal year and the next, from the analysts' averages on the forecast pages"
+ }
+}

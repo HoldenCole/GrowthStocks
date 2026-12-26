@@ -1,0 +1,162 @@
+{
+ "written": "2026-12-26, before any run under the second version of the rule. An earlier file followed the first version, which was withdrawn the same day; it was run in scratch and in the model but never reached the memo.",
+ "cases": {
+  "Bear": {
+   "year_five_growth": -0.521,
+   "year_six_growth": 0.093,
+   "gross_margin_full_cost": -3.016,
+   "operating_margin_after_stock_pay": -4.466,
+   "sales_year_five_m": 8.3,
+   "old_multiple": 0.7,
+   "old_how": "Scrap price",
+   "formula": {
+    "lower": 0.93,
+    "middle": 1.53,
+    "upper": 2.5,
+    "used": true
+   },
+   "new_multiple": 0.9,
+   "year_ten": {
+    "growth": 0.055,
+    "next_growth": 0.055,
+    "gross_margin": -1.435,
+    "operating_margin": -2.277,
+    "old": 0.5,
+    "new": 1.03
+   },
+   "share_growth_five_years": 1.214,
+   "five_year_worth_over_price": 0.047,
+   "new_multiple_without_industry_ratio": 0.77
+  },
+  "Base": {
+   "year_five_growth": 0.166,
+   "year_six_growth": 0.26,
+   "gross_margin_full_cost": 0.245,
+   "operating_margin_after_stock_pay": -0.322,
+   "sales_year_five_m": 89.1,
+   "old_multiple": 5,
+   "old_how": "Judgment between BWXT 3.8 and Cameco 12.1, checked against my own later cash flows",
+   "formula": {
+    "lower": 1.75,
+    "middle": 2.87,
+    "upper": 4.69,
+    "used": true
+   },
+   "new_multiple": 3.35,
+   "year_ten": {
+    "growth": 0.216,
+    "next_growth": 0.2,
+    "gross_margin": 0.367,
+    "operating_margin": 0.11,
+    "old": 3,
+    "new": 4.62
+   },
+   "share_growth_five_years": 1.233,
+   "five_year_worth_over_price": 0.378,
+   "new_multiple_without_industry_ratio": 2.87
+  },
+  "Bull": {
+   "year_five_growth": 0.224,
+   "year_six_growth": 0.217,
+   "gross_margin_full_cost": 0.548,
+   "operating_margin_after_stock_pay": 0.287,
+   "sales_year_five_m": 298.7,
+   "old_multiple": 8,
+   "old_how": "Same",
+   "formula": {
+    "lower": 5.34,
+    "middle": 7.31,
+    "upper": 10.23,
+    "used": true
+   },
+   "new_multiple": 8.54,
+   "year_ten": {
+    "growth": 0.163,
+    "next_growth": 0.163,
+    "gross_margin": 0.576,
+    "operating_margin": 0.4,
+    "old": 4.5,
+    "new": 7.96
+   },
+   "share_growth_five_years": 1.18,
+   "five_year_worth_over_price": 1.977,
+   "new_multiple_without_industry_ratio": 7.31
+  }
+ },
+ "rule_used": "Formula",
+ "exception": {
+  "used": false,
+  "why": "A fuel maker with two customers. The companies of that kind do not agree: Centrus 1.3 times sales, BWXT 3.8, GE Vernova 4.6, Curtiss-Wright 5.2, Cameco 12.1, X-energy 16.8."
+ },
+ "own_peer_test": {
+  "Bear": 0.77,
+  "Base": 5,
+  "Bull": 8,
+  "peers": [
+   {
+    "name": "Centrus",
+    "ticker": "LEU",
+    "ev_m": 585,
+    "sales_m": 454,
+    "ev_to_sales": 1.3,
+    "link": "https://stockanalysis.com/stocks/leu/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "GE Vernova",
+    "ticker": "GEV",
+    "ev_m": 201620,
+    "sales_m": 44040,
+    "ev_to_sales": 4.6,
+    "link": "https://stockanalysis.com/stocks/gev/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "Curtiss-Wright",
+    "ticker": "CW",
+    "ev_m": 19370,
+    "sales_m": 3740,
+    "ev_to_sales": 5.2,
+    "link": "https://stockanalysis.com/stocks/cw/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "Cameco",
+    "ticker": "CCJ",
+    "ev_m": 29610,
+    "sales_m": 2450,
+    "ev_to_sales": 12.1,
+    "link": "https://stockanalysis.com/stocks/ccj/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "X-energy",
+    "ticker": "XE",
+    "ev_m": 2940,
+    "sales_m": 175.44,
+    "ev_to_sales": 16.8,
+    "link": "https://stockanalysis.com/stocks/xe/statistics/",
+    "date": "2026-12-24"
+   },
+   {
+    "name": "BWX Technologies",
+    "ev_to_sales": 3.8,
+    "link": "companies/BWXT model, from its filings"
+   }
+  ],
+  "how": "Middle of the six is 4.9; the bull sits above their average of 7.3"
+ },
+ "bear": "The half that is wound up keeps its value. The half that carries on is sold at 0.5 times the middle.",
+ "shares": "The record counts shares on filing covers, so I compare the year-five count with the shares outstanding today, before options and unvested awards. Listed in 2026, so no five-year record of its own. Targets: 1.3 base, 1.2 bull, 1.5 bear (loses money today on sales under $100M). A planned share sale fills any gap that is left after the share price path follows the new year-five price: in FY28 in base and bull, at that year's price; in FY31 in the bear, at the year-five price, so that it adds shares without adding value.",
+ "price_path": "The share price path follows each case's own year-five and year-ten price, as before: old path x k^(year/5) to year five, then moving to the year-ten price by year ten. In the bear only the year-five end is moved, because its year-ten price is near zero.",
+ "bear_against_record": "Record: all three companies sell at more than 20 times sales today. In that row the worst 35% were worth 0.08 of the start five years later, and all of them lost half.",
+ "circle": "No circle: growth and margins do not depend on the multiple. ",
+ "share_sales": "Added after the first run under the second version: a planned share sale is priced at the lower of the share price path and the case's own worth per share that year (between value today and the year-five price).",
+ "industry_ratio": {
+  "added": "Last step, after one run without it",
+  "ratio": 1.6,
+  "factor": 1.168,
+  "file": "data/processed/industry_peers.csv",
+  "peers_chosen": "The six nuclear companies the model named before 26 December that have sales. Oklo was named too but has none. Listed before their ratios were computed."
+ }
+}

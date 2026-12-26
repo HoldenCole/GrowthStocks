@@ -24,4 +24,4 @@ I am negative on the price, so the thesis breaks if:
 
 1. Fervo publishes a year of Utah data with less than 3F of cooling, **and** a lender's engineer backs a loan of 70% or more of cost. That takes much of the weight out of the bear case.
 2. A new contract for 600 MW or more is signed at $110 per MWh or better, with build cost guided below $4,500 per kW. New plants would then add real value and the bull case would deserve more than 20%.
-3. The price falls into the start-buying range on the BuyZone tab (about $6.90 to $9.20) with the Google blocks on time and no bad news on cooling.
+3. The price falls into the start-buying range on the BuyZone tab (about $6.77 to $9.03) with the Google blocks on time and no bad news on cooling.

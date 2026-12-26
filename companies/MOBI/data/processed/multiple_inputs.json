@@ -1,0 +1,235 @@
+{
+ "written": "26 December 2026, before any run of the changed model. The industry ratio was added to the rule later that day; I added it here before the one run that uses it",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs above the interest line. The multiple moves only the share price path, and so the share count. That does not feed back into growth or margins",
+ "year_five": "FY31",
+ "cases": {
+  "Bear": {
+   "year": "FY31",
+   "growth_y5": 0.0507,
+   "growth_next_year": 0.0481,
+   "gross_margin": 0.8012,
+   "operating_margin_after_stock_pay": -0.3358,
+   "formula_middle": 3.69,
+   "formula_quartiles": [
+    2.25,
+    6.02
+   ],
+   "old_multiple_ev_sales": 0.6,
+   "how_old_was_set": "What Globus paid for Nevro",
+   "rule_result": 1.74,
+   "step": "0.5 x 3.69 (loses money today on sales under $100M). It sets only the FY31 price if the board does not sell. It has no weight in the value",
+   "sale_at_end_2027": {
+    "year": "FY27",
+    "growth_y5": 0.0613,
+    "growth_next_year": -0.0479,
+    "gross_margin": 0.8269,
+    "operating_margin_after_stock_pay": -1.2419,
+    "formula_middle": 3.19,
+    "old_multiple_ev_sales": 0.6,
+    "rule_result": 1.5,
+    "step": "The whole bear value is a sale of the company at the end of 2027. The guide keeps the old value only for a wind-up or a break-up. This is neither: a buyer takes a going business. So 0.5 x 3.19, with that year's numbers. I decided this before the run. The word with 0.6 kept is reported beside it",
+    "rule_result_before_industry_ratio": 1.6
+   },
+   "rule_result_before_industry_ratio": 1.85
+  },
+  "Base": {
+   "year": "FY31",
+   "growth_y5": 0.1955,
+   "growth_next_year": 0.157,
+   "gross_margin": 0.8331,
+   "operating_margin_after_stock_pay": -0.1927,
+   "formula_middle": 4.93,
+   "formula_quartiles": [
+    3.01,
+    8.04
+   ],
+   "old_multiple_ev_sales": 3.4,
+   "how_old_was_set": "Middle of 14 listed peers plus Nevro",
+   "rule_result": 4.65,
+   "step": "The middle. Loss counted as a zero margin, gross margin held at 70%",
+   "rule_result_before_industry_ratio": 4.93
+  },
+  "Bull": {
+   "year": "FY31",
+   "growth_y5": 0.2551,
+   "growth_next_year": 0.1993,
+   "gross_margin": 0.8505,
+   "operating_margin_after_stock_pay": -0.0807,
+   "formula_middle": 5.54,
+   "formula_quartiles": [
+    3.38,
+    9.02
+   ],
+   "old_multiple_ev_sales": 6.5,
+   "how_old_was_set": "Average of four takeovers: Nevro 0.6, Silk Road 6.4, Axonics 9.3, Nalu just under 10",
+   "rule_result": 5.22,
+   "step": "The middle. A fall",
+   "rule_result_before_industry_ratio": 5.54
+  }
+ },
+ "year_ten": {
+  "Bear": {
+   "g": -0.0147,
+   "gnext": 0.0,
+   "gm": 0.7967,
+   "om": -0.3706,
+   "middle": 3.24,
+   "old_ev_sales": 0.6,
+   "result": 1.53,
+   "result_before_industry_ratio": 1.62
+  },
+  "Base": {
+   "g": 0.046,
+   "gnext": 0.0445,
+   "gm": 0.8405,
+   "om": 0.0713,
+   "middle": 4.14,
+   "old_ev_sales": 2.2,
+   "result": 3.91,
+   "result_before_industry_ratio": 4.14
+  },
+  "Bull": {
+   "g": 0.0863,
+   "gnext": 0.0811,
+   "gm": 0.8647,
+   "om": 0.142,
+   "middle": 5.13,
+   "old_ev_sales": 3.8,
+   "result": 4.84,
+   "result_before_industry_ratio": 5.13
+  }
+ },
+ "margins_checked": {
+  "gross_margin": "Mobia reports cost of goods sold, 16.8% of sales in Q3 2026. I could not find in the filings I opened how it defines that line. It does not matter here: the formula counts at most 70%, so the cost would have to be 13 points higher to move the result",
+  "operating_margin": "After stock pay. Base -19% and bull -8% in FY31, both counted as zero. So no margin is counted twice. In FY36 the base earns 7% and the bull 14%"
+ },
+ "exception": {
+  "used": false,
+  "why": "Eight of my 14 peers sell under their own formula value today (middle 0.77), so I looked at the past. Makers of devices with a gross margin over 65% that lose money sold at 1.05 times the formula from 2013 to 2026 (195 prices, 54 companies). The case's own growth already holds the insurers' refusals. So no exception",
+  "peers": [
+   {
+    "name": "Glaukos",
+    "ev_sales": 23.6,
+    "over_own_formula_value": 2.33
+   },
+   {
+    "name": "Axogen",
+    "ev_sales": 13.86,
+    "over_own_formula_value": 2.36
+   },
+   {
+    "name": "CeriBell",
+    "ev_sales": 10.21,
+    "over_own_formula_value": 1.47
+   },
+   {
+    "name": "Beta Bionics",
+    "ev_sales": 9.35,
+    "over_own_formula_value": 1.18
+   },
+   {
+    "name": "iRhythm",
+    "ev_sales": 5.05,
+    "over_own_formula_value": 0.85
+   },
+   {
+    "name": "SI-BONE",
+    "ev_sales": 4.71,
+    "over_own_formula_value": 1.03
+   },
+   {
+    "name": "PROCEPT BioRobotics",
+    "ev_sales": 4.65,
+    "over_own_formula_value": 1.02
+   },
+   {
+    "name": "LivaNova",
+    "ev_sales": 3.36,
+    "over_own_formula_value": 0.63
+   },
+   {
+    "name": "NeuroPace",
+    "ev_sales": 3.22,
+    "over_own_formula_value": 0.49
+   },
+   {
+    "name": "Treace Medical",
+    "ev_sales": 1.94,
+    "over_own_formula_value": 0.7
+   },
+   {
+    "name": "NovoCure",
+    "ev_sales": 1.78,
+    "over_own_formula_value": 0.4
+   },
+   {
+    "name": "Pulmonx",
+    "ev_sales": 1.62,
+    "over_own_formula_value": 0.53
+   },
+   {
+    "name": "Inspire Medical",
+    "ev_sales": 1.44,
+    "over_own_formula_value": 0.41
+   },
+   {
+    "name": "CVRx",
+    "ev_sales": 0.22,
+    "over_own_formula_value": 0.05
+   }
+  ],
+  "source": "https://stockanalysis.com/stocks/TICKER/statistics/ (copy of 24 December 2026 in companies/MOBI/data/raw); past prices: rows behind screen/frontier/multiples.md, section 8"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 0.6,
+  "Base": 3.4,
+  "Bull": 6.5
+ },
+ "shares": {
+  "issued_today_m": 33.327912,
+  "before": {
+   "Base": 2.39,
+   "Bull": 1.32
+  },
+  "own_five_year_record": "None. Listed in 2026",
+  "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001489993.json (cover page, 30 October 2026)",
+  "change": "None needed: both are above 1.3 times. New shares follow the case's own worth (rules.py), so the count moves a little with the multiple. rules.py is run again",
+  "bear": "Sold after one year, so the five-year count does not apply"
+ },
+ "big_idea_shares": "55 = bull count in FY36 (47) plus 15%. Same rule with the new bull count",
+ "bear_against_the_record": {
+  "row": "Loss, sales under $100M, worst 40%: 0.31 of the start price",
+  "mine_before": "Sale at the end of 2027 for $2.48 a share then, 0.13 of the price",
+  "reading": "Too harsh before. The new sale multiple moves it toward the row"
+ },
+ "chance_of_losing_half": "Chance of losing half: about 50%. From `shared/scripts/half.py`: 50% from my three cases, 52% from past companies of this kind. My earlier figure counted only the bear and was too low",
+ "industry_ratio": {
+  "added_utc": "2026-12-26T01:46:35Z",
+  "ratio": 0.839,
+  "factor_to_the_power_one_third": 0.943,
+  "peers": 14,
+  "list": {
+   "CVRx": 0.06,
+   "Inspire Medical": 0.41,
+   "NovoCure": 0.42,
+   "Pulmonx": 0.43,
+   "Treace Medical": 0.55,
+   "LivaNova": 0.68,
+   "NeuroPace": 0.79,
+   "iRhythm": 0.89,
+   "PROCEPT BioRobotics": 0.91,
+   "SI-BONE": 0.99,
+   "Beta Bionics": 1.29,
+   "CeriBell": 1.58,
+   "Axogen": 2.13,
+   "Glaukos": 2.98
+  },
+  "how_chosen": "All fourteen in the model's Comps tab: makers of devices sold to hospitals and paid by insurers",
+  "when_chosen": "2026-12-26T01:44:45Z, before the forecasts were fetched and before any adjusted ratio was computed. I had already seen rough ratios on trailing growth for these same names in the step before, so the choice follows a fixed test: every listed peer the model named before 26 December that is in the same business",
+  "file": "industry_peers.csv",
+  "reading": "Half of the fourteen sell well under the formula, most of them because insurers or growth let them down. The ratio lowers all multiples by 6%",
+  "growth": "This fiscal year and the next, from the analysts' averages on the forecast pages"
+ }
+}

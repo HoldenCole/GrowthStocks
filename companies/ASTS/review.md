@@ -1,6 +1,6 @@
 # Skeptic review of ASTS and what changed
 
-A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the model, raised 14 objections and would sign Avoid once four of them were fixed. I reopened the FCC order, the 10-Q property note, AST's prospectus and 8-K, and the market forecast page. I chose the new inputs first, then ran about 45 full versions of the model (tabs WhatIf and RangeCheck). The verdict stays Avoid.
+A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_raw.md`. The reader rebuilt the model, raised 14 objections and would sign Avoid once four of them were fixed. I reopened the FCC order, the 10-Q property note, AST's prospectus and 8-K, and the market forecast page. I chose the new inputs first, then ran about 45 full versions of the model (tabs WhatIf and RangeCheck). The verdict stays Avoid. (Numbers of 24 December. The last section has the current ones.)
 
 | | Before | After |
 |---|---|---|
@@ -52,3 +52,25 @@ Of the $0.98 fall in weighted value, the exit multiples explain $0.99. The launc
 **Not verified.** Whether the $400M was paid. Any price in the carrier deal. The $3.8B forecast, the $1 to $2 per user and the Deutsche Bank and Berenberg figures (search extracts). The size of the tax agreement.
 
 **Strongest argument against my verdict, which I accept as unresolved:** three carriers with 310M phones chose AST first, and shareholders keep all the upside. If analysts are right about 2030 revenue, the shares are worth about $27 to $37, so today's price is fair or cheap. My case rests on carriers paying about $2 per active user, and nobody has disclosed that number.
+
+## 26 December 2026: the year-five sale multiple
+
+The project now takes this multiple from past prices of companies with the same growth and margins (`shared/MODEL_GUIDE.md`; inputs in `data/processed/multiple_inputs.json`, written before the run; live in the PastPrices tab). Case odds, users, prices, satellites and costs did not change.
+
+| | Bear | Base | Bull | Weighted | Start buying | Strict |
+|---|---|---|---|---|---|---|
+| 2031 multiple of sales, before | 2.50 (no weight) | 3.86 | 8.08 | | | |
+| 2031 multiple of sales, after | 1.65 (no weight) | 3.63 | 7.26 | | | |
+| Value before | $0.90 | $1.01 | $26.68 | $6.10 | $7.60-10.65 | $6.38-8.46 |
+| Value after | $0.21 | $0.74 | $24.02 | $5.18 | $6.62-9.17 | $5.15-7.13 |
+| Value with my old multiples, same share rule | $0.30 | $0.83 | $26.03 | $5.66 | Avoid | |
+
+- **Steps in the weighted value:** new price date -$0.02, new share rule -$0.59, rescue bid in the base +$0.16, new multiples -$0.48.
+- **Peers.** Seven companies that run communication satellites. Their middle ratio is 2.09, held at 2, which counts as 1.26. On reported gross margins it would be 1.14, and with the eight peers I named before, 1.16. With no ratio at all the weighted value would be $4.35.
+- **New shares.** All sales here pay for needs in the cash plan, so they get an even path from today's price to the 2031 price of the case, less 10% (NewShares tab). Stock pay gets the lower of that path and the case's own worth. In a first run of the day every new share sold at the case's own worth. That gave $0.18 for the base, and the guide was changed. At 20% below the path the weighted value is $5.11.
+- **The bear fell from $0.89 to $0.21.** Its path was typed by hand and stopped near $1. It now runs to its own 2031 price of about two cents, so the company needs far more shares and the rescue bid is split among them.
+- **Rescue bid in the base: yes.** Only the bear had one, so the base was worth less than the bear. A buyer who would want the weaker company would want this one too. I use the same odds (25%) and the same $7B at the end of 2029, set against going alone (75%). Holders refuse a bid below what going alone is worth. I decided this before the run, from three deals in five years: Inmarsat ($7.3B, 2021), Globalstar ($11.6B, 2026) and Iridium (about $8B, 2026). All three own airwaves and AST rents most of its own, so I go no higher. Without the bid the base is $0.34 and the weighted value $5.03. At even odds in both cases it is $5.58. The bid is in the value but not in the 2031 share price.
+- **Notes.** At the lower 2031 price only the January 2036 notes turn into shares in the bull. Before, three issues did. The other two are repaid in cash.
+- **Margins.** Gross margin is on full cost, with satellites written off over seven years. The bear's is -156%, far outside the formula, which counts nothing below 20%. The bear has no weight on this method, so it does not matter. The rocket sits on the balance sheet in my model. In 2031 its write-off is larger than its spending, so expensing it would not lower the bull margin.
+- **How wide.** Half of past companies fit a weighted value of $4.02 to $7.21. If AST earns half as much per user in the bull, the weighted value is $0.48. With three times the users in the base it is $19.
+- **Bear.** It ends at almost nothing, against 16% of today's price in the record for stocks at more than 20 times sales. I leave it: note holders take the company in 2030.

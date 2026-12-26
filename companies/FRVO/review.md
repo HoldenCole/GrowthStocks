@@ -43,3 +43,26 @@ The last column of the next table gives the effect of a fix as the change in wei
 **What stays unverified.** How fast the Utah wells cool, their flow and their water loss. Google's price, which I infer at $109. The $600M I assume is already spent on the Google blocks. Whether the $5,500 target includes interest; if it does, base value rises by about $0.40. How the $135M splits.
 
 **Strongest argument against my verdict, which I accept as unresolved:** peers are priced at rates well below 10%, the federal government has offered most of the money at close to Treasury rates, and one good year of Utah data could move the odds from bear to bull quickly. Even so, 20% bear and 35% bull gives only $8.50 before the big idea.
+
+## 26 December 2026: year-five sale prices from outside evidence
+
+The owner's project changed one rule for every company: year-five prices come from the record of past sales or from named companies, not from my judgment. The formula does not fit Fervo. The record behind it holds no power producer. So I use four owners of clean power plants with long contracts.
+
+| | Before | After |
+|---|---|---|
+| Year-five multiple of cash profit, bear / base / bull | 8 / 12.3 / 15 | 7.2 / 14.3 / 14.3 |
+| Bear / base / bull value | $0.49 / $3.92 / $18.97 | $0.43 / $4.37 / $18.50 |
+| Weighted value | $5.73 | $5.82 |
+| With my 5% odds of the big idea | $8.05 | $8.13 |
+| Start buying | $6.64 to $8.85 | $6.77 to $9.03 |
+| Buy more | $5.14 to $6.64 | $5.21 to $6.77 |
+| Shares in 2031 against today, bear / base / bull | 1.24 / 1.29 / 1.18 | 1.50 / 1.30 / 1.20 |
+| Verdict | Avoid | Avoid |
+
+- **The four companies, without unfinished plants:** Brookfield Renewable 12.9, Clearway 13.7 (its unfinished plants could not be taken out), Ormat 14.9, NextEra 19.0. The middle is 14.3. Without NextEra it is 13.7, and the weighted value $5.68. Links are in `data/processed/multiple_inputs.json`.
+- **Bear:** half the middle, the project's factor for a company that loses money today on small sales. That factor was not fitted on power producers.
+- **New shares:** small planned sales bring the share counts to what past companies show. In a sale year the price is never above the case's own worth per share, so the sale adds no value.
+- **Test with my old multiples:** weighted value about $5.70, same verdict. The share-price loop did not fully settle in this run, so read it as $5.65 to $5.80. An earlier run gave $5.76.
+- **Chance of losing half.** Companies that sold above 20 times sales, as Fervo does, lost half in every one of the worst third of past cases. So the record gives 35%, all of my bear odds. In my own cases the base also ends below half of today's price, which makes it 80%.
+- **Bear check:** the bear's price in five years is 0.08 of today's. The record's row says 0.08.
+- **Not changed:** the year-ten price, which uses the plants' own cash flows, and the peer multiples for year ten on the SaleCheck tab, which are still my judgment.

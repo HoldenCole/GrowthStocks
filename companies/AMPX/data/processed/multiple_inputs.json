@@ -1,0 +1,163 @@
+{
+ "written": "2026-12-26, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales. Growth and margins from the model as it stood before this change",
+ "company": "AMPX",
+ "circle": "None. Growth and margins do not depend on the multiple. New shares bring cash, which moves interest but not the operating margin",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "sales_m": 113.1,
+    "growth_this_year": -0.0191,
+    "growth_next_year": -0.0029,
+    "gross_margin_full_cost": 0.2022,
+    "operating_margin_after_stock_pay": -0.0237,
+    "formula_lower_quartile": 0.93,
+    "formula_middle": 1.52,
+    "formula_upper_quartile": 2.48,
+    "factor": 0.8,
+    "times_sales_without_industry_ratio": 1.22,
+    "industry_factor": 0.794,
+    "used_times_sales": 0.97
+   },
+   "year_ten": {
+    "sales_m": 123.4,
+    "growth_this_year": 0.035,
+    "growth_next_year": 0.035,
+    "gross_margin_full_cost": 0.2099,
+    "operating_margin_after_stock_pay": -0.0064,
+    "formula_lower_quartile": 1.04,
+    "formula_middle": 1.71,
+    "formula_upper_quartile": 2.79,
+    "factor": 0.8,
+    "times_sales_without_industry_ratio": 1.37,
+    "industry_factor": 0.794,
+    "used_times_sales": 1.09,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 0.6,
+   "old_multiple_year_ten": 0.6,
+   "old_how": "Middle of six battery makers in trouble",
+   "own_peer_multiple_for_the_test": 0.6,
+   "own_how": "As before: it came from named peers",
+   "shares_year_five_before_m": 196.5,
+   "price_year_five_over_todays_price_before": 0.113
+  },
+  "Base": {
+   "year_five": {
+    "sales_m": 393.6,
+    "growth_this_year": 0.1324,
+    "growth_next_year": 0.1036,
+    "gross_margin_full_cost": 0.2878,
+    "operating_margin_after_stock_pay": 0.0744,
+    "formula_lower_quartile": 1.93,
+    "formula_middle": 2.64,
+    "formula_upper_quartile": 3.7,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.64,
+    "industry_factor": 0.794,
+    "used_times_sales": 2.1
+   },
+   "year_ten": {
+    "sales_m": 551.3,
+    "growth_this_year": 0.0462,
+    "growth_next_year": 0.0462,
+    "gross_margin_full_cost": 0.2886,
+    "operating_margin_after_stock_pay": 0.1015,
+    "formula_lower_quartile": 1.72,
+    "formula_middle": 2.36,
+    "formula_upper_quartile": 3.31,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.36,
+    "industry_factor": 0.794,
+    "used_times_sales": 1.87,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 1.77,
+   "old_multiple_year_ten": 1.3,
+   "old_how": "19.2 times EBITDA after stock pay, the middle of seven profitable names",
+   "own_peer_multiple_for_the_test": 1.77,
+   "own_how": "As before: it came from named peers",
+   "shares_year_five_before_m": 177.1,
+   "price_year_five_over_todays_price_before": 0.588
+  },
+  "Bull": {
+   "year_five": {
+    "sales_m": 845.7,
+    "growth_this_year": 0.2391,
+    "growth_next_year": 0.1538,
+    "gross_margin_full_cost": 0.33,
+    "operating_margin_after_stock_pay": 0.1509,
+    "formula_lower_quartile": 2.77,
+    "formula_middle": 3.8,
+    "formula_upper_quartile": 5.32,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 3.8,
+    "industry_factor": 0.794,
+    "used_times_sales": 3.02
+   },
+   "year_ten": {
+    "sales_m": 1394.0,
+    "growth_this_year": 0.0669,
+    "growth_next_year": 0.0669,
+    "gross_margin_full_cost": 0.3159,
+    "operating_margin_after_stock_pay": 0.1459,
+    "formula_lower_quartile": 2.04,
+    "formula_middle": 2.8,
+    "formula_upper_quartile": 3.91,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.8,
+    "industry_factor": 0.794,
+    "used_times_sales": 2.22,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 3.17,
+   "old_multiple_year_ten": 2,
+   "old_how": "Same",
+   "own_peer_multiple_for_the_test": 3.17,
+   "own_how": "As before: it came from named peers",
+   "shares_year_five_before_m": 164.3,
+   "price_year_five_over_todays_price_before": 2.173
+  }
+ },
+ "bear_factor": "0.8. Amprius loses money today, but on sales of $127M in the last twelve months, over the $100M line",
+ "margins": "Gross margin is on full cost: partners make the cells, and their whole price, freight, the Fremont line, depreciation and stock pay are in cost of sales. Base 28.8% against 25% in the last twelve months, bull 33.0%, just over EnerSys (30.0%) and under Energizer (37.9%). Operating margin is after stock pay (3.5% and 2.8% of sales) and depreciation",
+ "exception": {
+  "used": false,
+  "question": "Do battery makers sell for less than growth and margins say?",
+  "why": "Most do today, see industry_peers.csv. But Enovix, the closest rival, does not, and makers of drones and defence electronics sell at 1.00 to 1.04 of the formula. The low or high price of a whole field today is not a fact about this company. The price level of the industry now comes in through the industry ratio"
+ },
+ "shares": {
+  "today_m": 146.644,
+  "before": {
+   "Bear": 1.34,
+   "Base": 1.21,
+   "Bull": 1.12
+  },
+  "own_record": "84,468,087 on 4 November 2022 to 146,643,613 on 6 November 2026: 1.74 times in four years (cover pages, https://data.sec.gov/api/xbrl/companyfacts/CIK0001899287.json). No reason to be under the average",
+  "target": {
+   "Bear": "1.2 or more: met",
+   "Base": 1.3,
+   "Bull": 1.2
+  },
+  "how": "Equal numbers of new shares in 2028 to 2031 at the case's own price. The money stays as cash. Solved by path.py"
+ },
+ "bear_check": {
+  "row": "Loss, sales $100M or more, worst 40%: 0.67 of the start. Value over 20 times sales, worst 40%: 0.16",
+  "reading": "Amprius sells at 9.1 times sales, between the two rows. Bear sales in 2031 are 0.89 times those of the last twelve months, against 1.4 times in the record's worst third. That is the main gap"
+ },
+ "chance_of_losing_half": "48% of the bear's 64% (loss-maker, sales over $100M) = 31%",
+ "follows": [
+  "A buyer at the end of 2028 paid less than the market price of the same case in the bull, and with the new multiples also in the base. A board does not sell below the market. The buyer now pays my old price or the case's own share price at that date, whichever is higher. Its effect is listed on its own"
+ ],
+ "industry_ratio": {
+  "added": "26 December 2026, after a message from the project. The other steps were written before it",
+  "ratio": 0.5,
+  "factor": 0.794,
+  "companies": 11,
+  "who": "All eleven battery makers in the multiples table of the model. Drone and defence names and a lithium recycler are other businesses",
+  "file": "data/processed/industry_peers.csv",
+  "disclosure": "I had already looked at most of these ratios when the step was added. So I took the whole list the model named before 26 December and dropped nobody",
+  "year_ten": "The same factor is used for year ten, because the rule uses the same formula there"
+ }
+}

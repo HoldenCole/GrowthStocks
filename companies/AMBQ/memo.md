@@ -11,7 +11,9 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-The company is worth about {{mktcap:m}} with share awards counted, and {{ev:m}} after its cash. My odds are 27.5%, 42.5% and 30%. The big idea takes 3 points out of the bull, and the table shows what is left as parts of 100%. The weighted return is the return on the weighted price. The average of the three returns is worse, {{V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull'):p}} a year over five years.
+The company is worth about {{mktcap:m}} with share awards counted, and {{ev:m}} after its cash. My odds are 27.5%, 42.5% and 30%. The big idea takes 3 points out of the bull, and the table shows what is left as parts of 100%. The average of the three returns is worse than the weighted one, {{V('prob','Bear')*V('irr5','Bear')+V('prob','Base')*V('irr5','Base')+V('prob','Bull')*V('irr5','Bull'):p}} a year over five years.
+
+**What changed on 26 December 2026.** The sale multiples of 2031 now follow one rule for all companies: what past companies with the same growth and margins sold for. Mine had rested partly on the model's own later cash flows, which counted those twice. Bear, base and bull go from 0.8, 1.4 and 3.5 times sales to {{K('exit_s5','Bear'):n2}}, {{K('exit_s5'):n2}} and {{K('exit_s5','Bull'):n2}}. A small industry ratio is in them: nine chip firms sell at 0.99 of that formula. I also count more new shares, sold for no more than each case says they are worth. The weighted value goes from $21.93 to {{V('val','W'):px2}} and the top of the start range from $27.21 to {{ZV('start',2):px2}}. The word stays Avoid, also with my own nine peers.
 
 {{BUYZONE}}
 
@@ -40,14 +42,14 @@ Seven analysts have an average target of $65. I agree with them on 2026 and fall
 
 **I am below the lowest analyst in both years, and Whoop is the main reason.** I start from the fourth-quarter rate of $179M a year and add customer by customer. With Whoop at today's rate I get about $197M for 2027, inside the analysts' range. The run-down takes off $11M. In 2028 about half of the gap is Whoop. For the rest, analysts need 28% growth. My other customers grow 20%, against 12% a year for the middle company in my sample of 41 chip makers.
 
-**Giving analysts their sales does not rescue the price.** With consensus sales in 2027 and 2028, my base value rises to about $23 and the start range tops out near $29.
+**Giving analysts their sales does not rescue the price.** With consensus sales in 2027 and 2028, my base value rises to about $26.50 and the start range tops out near $32.
 
 **Why the market may be right.**
 
 - **Ambiq beats its own guidance.** Sales came in 9%, 17%, 8% and 4% above the middle of the range in the last four quarters.
 - **Demand exceeds supply.** Management says some fourth-quarter orders cannot be met. Purchase commitments have tripled this year to $33.6M.
 - **Rivals are being bought.** Analog Devices paid $1.35B for Alif, a private maker of similar chips. Texas Instruments is paying 9.6 times sales for Silicon Labs.
-- **Cash is ample.** $363M and no debt covers many years of losses. No case needs another share sale.
+- **Cash is ample.** $363M and no debt covers many years of losses. No case needs another share sale, though I count some.
 
 This is a stock to avoid at this price, not one to bet against.
 
@@ -88,9 +90,9 @@ Ambiq designs small processors that run at very low voltage. TSMC makes all of t
 | Fourth customer, unnamed | 16% | $10.8M | Began in early 2026, probably American |
 | All customers based in China | 17% | $14.7M | May overlap with the row above |
 
-**How firm are the names?** Firm. The [January 2026 prospectus](https://www.sec.gov/Archives/edgar/data/1500412/000119312526021460/d62272d424b4.htm) says the customers above 10% in the third quarter of 2025 "included Garmin, Google and Whoop". The [second-quarter 2026 filing](https://www.boardroomalpha.com/sec/ambq-10-q-2026-08-11-0001193125-26-344145) gives three customers with 28.9%, 24.4% and 24.2% of sales. It says "these same three end customers" were 32.7%, 11.5% and 38.1% a year before. That order fits only Google, Whoop and Garmin. The [third-quarter filing](https://www.sec.gov/Archives/edgar/data/1500412/000119312526455152/R9.htm) says the top three of 2025 are among the top four of 2026, and the dollars tie. The newest filings do not print the names.
+**How firm are the names?** Firm. The [January 2026 prospectus](https://www.sec.gov/Archives/edgar/data/1500412/000119312526021460/d62272d424b4.htm) says the customers above 10% in the third quarter of 2025 "included Garmin, Google and Whoop". The [second-quarter 2026 filing](https://www.boardroomalpha.com/sec/ambq-10-q-2026-08-11-0001193125-26-344145) gives three customers with 28.9%, 24.4% and 24.2% of sales. It says "these same three end customers" were 32.7%, 11.5% and 38.1% a year before. That order fits only Google, Whoop and Garmin. The [third-quarter filing](https://www.sec.gov/Archives/edgar/data/1500412/000119312526455152/R9.htm) says the top three of 2025 are among the top four of 2026, and the dollars tie.
 
-**The Whoop puzzle.** Whoop bought $23.0M of chips in nine months. A teardown puts the Ambiq chip in a Whoop 5.0 at $2.67. That is an outside estimate, not a price paid, and I saw it only in a search summary. Omdia, quoted by [Magica](https://magica.com/news/fitbit-air-outpaces-whoop-q3-2026-screenless-band-shipments), puts Whoop at 0.7M bands in the third quarter. That is about four chips for every band. Whoop's own member count, up about one million in most of a year, supports the low shipment figure. If there were no stock, Whoop would have to pay about $11 a chip. Management says stock is lean and orders reflect real use, but it speaks of all customers. I do not know the reason, and I claim no motive.
+**The Whoop puzzle.** Whoop bought $23.0M of chips in nine months. A teardown puts the Ambiq chip in a Whoop 5.0 at $2.67. That is an outside estimate, not a price paid, and I saw it only in a search summary. Omdia, quoted by [Magica](https://magica.com/news/fitbit-air-outpaces-whoop-q3-2026-screenless-band-shipments), puts Whoop at 0.7M bands in the third quarter. That is about four chips for every band. Whoop's own member count, up about one million in most of a year, supports the low shipment figure. Management says stock is lean, but it speaks of all customers. I do not know the reason.
 
 So I count the stock in every case. By the end of 2026 Whoop has about 8.8M chips more than bands shipped, or three years of use.
 
@@ -101,9 +103,9 @@ So I count the stock in every case. By the end of 2026 Whoop has about 8.8M chip
 | Extra chips at year end | 8.8 | 12.9 | 10.3 | 7.0 | 3.1 | 3.3 |
 | Sales to Whoop | {{R('rev_who','Base','FY26'):m}} | {{R('rev_who','Base','FY27'):m}} | {{R('rev_who','Base','FY28'):m}} | {{R('rev_who','Base','FY29'):m}} | {{R('rev_who','Base','FY30'):m}} | {{R('rev_who','Base','FY31'):m}} |
 
-Orders are placed 16 to 36 weeks ahead, so I let buying go on into 2027. By 2030 the stock is down to half a year of use. If I am wrong and four chips a band is real use, the base is worth about $20.50 and nothing changes in the verdict.
+Orders are placed 16 to 36 weeks ahead, so I let buying go on into 2027. By 2030 the stock is down to half a year of use. If I am wrong and four chips a band is real use, the base is worth about $23 and the verdict stays.
 
-**China is back.** It was 66% of sales in 2023, 8.6% in 2025 and {{HQ('Revenue: Customers based in China','2026-09-30')/HQ('Total revenue','2026-09-30'):p1}} in the third quarter of 2026. That is {{HQ('Revenue: Customers based in China','2026-09-30'):m}}, more than five times a year earlier. These sales earned about half the margin of others in 2023. Losing them all in 2027 would cut my base value by about $1.90.
+**China is back.** It was 66% of sales in 2023, 8.6% in 2025 and {{HQ('Revenue: Customers based in China','2026-09-30')/HQ('Total revenue','2026-09-30'):p1}} in the third quarter of 2026. That is {{HQ('Revenue: Customers based in China','2026-09-30'):m}}, more than five times a year earlier. These sales earned about half the margin of others in 2023. Losing them all in 2027 would cut my base value by about $2.00.
 
 **What share can it hold against AI chips?** Alif, Nordic and Qualcomm already sell low-power chips with a neural processor. In one independent 2023 test, an Analog Devices chip with one used about 32 times less energy than Ambiq's Apollo4 on an image task. The test covers an older Ambiq chip and one kind of work. Atomiq, Ambiq's answer, sells from 2028. So for about two years Ambiq defends its place with sensing, where it is strong, not heavy AI. No evidence yet shows Atomiq winning a socket.
 
@@ -114,9 +116,9 @@ Orders are placed 16 to 36 weeks ahead, so I let buying go on into 2027. By 2030
 | Base | 21% | 13% | {{R('ut','Base','FY26')/204.8:p}} | {{R('ut','Base','FY27')/204.8:p}} | {{R('ut','Base','FY28')/204.8:p}} | {{R('ut','Base','FY29')/204.8:p}} | {{R('ut','Base','FY30')/204.8:p}} | {{R('ut','Base','FY31')/204.8:p}} | {{R('ut','Base','FY36')/204.8:p}} |
 | Bull | | | {{R('ut','Bull','FY26')/204.8:p}} | {{R('ut','Bull','FY27')/204.8:p}} | {{R('ut','Bull','FY28')/204.8:p}} | {{R('ut','Bull','FY29')/204.8:p}} | {{R('ut','Bull','FY30')/204.8:p}} | {{R('ut','Bull','FY31')/204.8:p}} | {{R('ut','Bull','FY36')/204.8:p}} |
 
-The jump of ten points in 2026 is the fastest gain I found for any chip maker here. Part of it is Whoop's extra stock, and the rest wins back what left in 2025. I found no chip share published for a rival. My first draft had the bull at 54% in 2036. Nothing supports that, so the bull now stops at 34%, about four fifths of the open part.
+The jump of ten points in 2026 is the fastest gain I found for any chip maker here. Part of it is Whoop's extra stock, and the rest wins back what left in 2025. The bull stops at 34%, about four fifths of the open part.
 
-**Insiders only sold.** They sold $46.8M in 2026 and bought nothing on the market. I read 27 of the 32 forms. About $9.5M was sold under trading plans and $2.5M paid tax on vested shares. About **$34.8M, or 74%, shows no plan**. That includes $17.8M by the chief executive, who sold about 104,800 shares two and three days after the November results. All of those came from options with a price of $12.60. They held 443,900 shares directly before and after. One form can mix both kinds, so the plan box at the top misleads.
+**Insiders only sold.** They sold $46.8M in 2026 and bought nothing on the market. I read 27 of the 32 forms. About $9.5M was sold under trading plans and $2.5M paid tax on vested shares. About **$34.8M, or 74%, shows no plan**. That includes $17.8M by the chief executive, who sold about 104,800 shares two and three days after the November results. All of those came from options with a price of $12.60. They held 443,900 shares directly before and after.
 
 ## Growth, margins and cash
 
@@ -124,7 +126,7 @@ The jump of ten points in 2026 is the fastest gain I found for any chip maker he
 
 **The past.** Sales were $51M in 2020, $91M in 2021, $66M in 2023, $76M in 2024 and $73M in 2025. The swing was Chinese brands arriving and leaving. This year's jump to about {{R('rev','Base','FY26'):m}} is new.
 
-**The forecast.** I build sales as chips times price. The split by customer is my estimate. It starts from the $2.67 teardown estimate and a gain of 1.75 times per chip generation. An analyst on the first-quarter call put the gain in content at 1.5 to 2 times, with a price premium in a similar range. The finance chief answered in general terms and gave no number.
+**The forecast.** I build sales as chips times price. The split by customer is my estimate. It starts from the $2.67 teardown estimate and a gain of 1.75 times per chip generation. An analyst on the first-quarter call put the gain in content at 1.5 to 2 times. The finance chief gave no number.
 
 | Wearable chips | 2024 | 2025 | 2026 | 2027 | 2028 | 2031 | 2036 |
 |---|---|---|---|---|---|---|---|
@@ -157,11 +159,11 @@ The 2024 and 2025 chip counts are the company's, given as "over". Price is sales
 - **Break-even is far off.** On third-quarter costs, Ambiq needed about $60M of sales a quarter to break even with every cost counted. It sold $38M. Costs grow, so by 2028 my figure is {{R('be','Base','FY28'):m}} a quarter against sales of {{R('rev','Base','FY28')/4:m}}. My base case gets there in 2033. The company's own measure leaves out stock pay and depreciation. On that basis operations break even in 2030, or around the end of 2028 with interest on the cash. In May management aimed for early 2028, and in August it said it was too early to update.
 - **Costs follow history, not my result.** At $300M to $400M of sales, the middle chip maker in my sample spends 47% of sales on R&D and overhead, all costs counted. Those that began as costly as Ambiq were still at 60% after five years. I take 53% in 2031 and 47% in 2036.
 - **Margins.** Most of the gain since 2023 came from dropping Chinese business. TSMC may raise prices by up to 10% in 2027. I let gross margin creep up as dearer chips sell.
-- **Dilution.** I count {{shares:n1}}M shares, against 24.5M issued at the end of September. The difference is options and unvested stock, net of what staff pay or still have to earn.
+- **Dilution.** I count {{shares:n1}}M shares, against 24.5M issued at the end of September. The difference is options and unvested stock, net of what staff pay or still have to earn. By 2031 the base has 1.3 times today's issued shares and the bull 1.2 times, as past companies did.
 
 ## Valuation and scenarios
 
-**What I changed from my first draft.** In the draft of 24 December I cut cost growth to about 3% a year after I saw that the model never earned a profit. I also trimmed bull costs late. That was wrong, because a reason must not depend on the result, and the memo did not say it. Both are gone. Costs, margins, odds and exit multiples now come from one sample of 41 chip makers or from lists of past deals. I wrote them down before the new run. One input changed after it: the odds of a sale in the bull case (review.md).
+**My first draft got two things wrong.** It cut cost growth to about 3% a year after I saw that the model never earned a profit, and it trimmed bull costs late. Both are gone. Costs, margins and odds now come from one sample of 41 chip makers, written down before the run. One input changed after it: the odds of a sale in the bull case (review.md).
 
 | Per share | Bear | Base | Bull |
 |---|---|---|---|
@@ -170,11 +172,13 @@ The 2024 and 2025 chip counts are the company's, given as "over". Price is sales
 | Company sold by end 2028, in today's money | {{V('cust','Bear'):px}} | {{V('cust','Base'):px}} | {{V('cust','Bull'):px}} |
 | Odds of that sale | {{V('s:w_cust','Bear'):p}} | {{V('s:w_cust','Base'):p}} | {{V('s:w_cust','Bull'):p}} |
 
-**The base is mostly cash.** Ambiq holds $363M, or about $14 a share. On the base case's cash flows the chip business itself is worth slightly less than nothing, because it earns no profit until 2033. Most of the value above the cash comes from the chance of a buyer.
+**The base is mostly cash.** Ambiq holds $363M, or about $14 a share. On the base case's cash flows the chip business itself is worth slightly less than nothing, because it earns no profit until 2033. The value above the cash comes from what a buyer, or the market in 2031, would pay for its sales.
 
-**The exit multiple now fits the cash flows.** My first draft used 4.0 times sales in 2031. The case's own later cash flows were worth about 1.0 times. No growth I can show closes that gap. At my 10% margin, 4.0 times would need sales to grow about 31% a year for ten years after 2031. At a 20% margin it would need about 18%. My base grows 6% a year after 2031, close to the middle of the sample (6.7%). So I use one rule for base and bull. About two thirds is what the case's own later cash flows are worth. One third is the chance of a sale to a buyer. That gives {{K('exit_s5'):n1}} times in the base and {{K('exit_s5','Bull'):n1}} times in the bull. The base figure is still {{K('exit_s5')*R('rev','Base','FY31')/R('ebitda_adj','Base','FY31'):n}} times EBITDA before stock pay.
+**The sale multiple is now higher than my own cash flows support.** It is the middle price of past companies with the same growth, gross margin and operating margin, from 1,864 past prices: {{K('exit_s5'):n2}} times sales in the base and {{K('exit_s5','Bull'):n2}} in the bull. The bear takes 0.8 of its middle. The base's own later cash flows are worth only about 0.8 times sales. At my 10% long-run margin, 3.1 times needs sales to grow about 27% a year for ten years after 2031, and my base grows 6%. So buyers would have to expect better margins than I do. The formula explains only a third of the spread, so a single multiple can be far off.
 
-**What others pay.** Nine peers trade at a middle value of 8.9 times gross profit: Nordic, NXP, Microchip, STMicro, Silicon Labs, Synaptics, Ambarella, CEVA and Himax. On my margin that is about 4.4 times sales. They earn far more than my base ever does, so I do not use it. I leave out SiTime, Lattice, Impinj and QuickLogic, at 12 to 34 times sales. I also leave out MaxLinear, because more than half of its sales go to infrastructure such as data centers ([Q3 2026 summary](https://quartr.com/events/maxlinear-inc-mxl-q3-2026_ozX1HTQ3)). For a sale I use 26 chip takeovers from 2014 to 2019, listed by the bank Cowen in a [2020 proxy](https://www.sec.gov/Archives/edgar/data/1395848/000104746920001880/a2241169zdefm14a.htm): 0.8 times sales at the low end, 2.9 in the middle and 5.7 at the top. Two deals of 2026 were dearer. A 9.6 times price, as for Silicon Labs, would lift my base to about $32. The bankers' $39 to $68 range rests on one deal, so I treat it as background.
+**The bear is harsh.** Its 2031 price is {{V('p5','Bear')/price:p}} of today's. The worst quarter of past loss-makers of this size kept about 46%. My bear sales halve, while the shrinking chip makers in my sample lost about 38% in five years. I leave it, because it rests on named customers leaving. Halving the shrinkage from 2028 would add $0.19 to the top of the start range. {{HALF}}
+
+**What others pay.** Nine peers trade at a middle value of 8.9 times gross profit: Nordic, NXP, Microchip, STMicro, Silicon Labs, Synaptics, Ambarella, CEVA and Himax. On my margin that is about 4.4 times sales. They earn far more than my base ever does, so I use them only as a test. At 4.5 and 5.1 times sales in base and bull, the start range tops out at $32.46: still Avoid. I leave out SiTime, Lattice, Impinj and QuickLogic, at 12 to 34 times sales. I also leave out MaxLinear, because more than half of its sales go to infrastructure such as data centers ([Q3 2026 summary](https://quartr.com/events/maxlinear-inc-mxl-q3-2026_ozX1HTQ3)). For a sale I use 26 chip takeovers from 2014 to 2019, listed by the bank Cowen in a [2020 proxy](https://www.sec.gov/Archives/edgar/data/1395848/000104746920001880/a2241169zdefm14a.htm): 0.8 times sales at the low end, 2.9 in the middle and 5.7 at the top. Two deals of 2026 were dearer. A 9.6 times price, as for Silicon Labs, would lift my base to about $34.
 
 | | What happens | Sales 2031 | EBITDA before stock pay, 2031 |
 |---|---|---|---|
@@ -182,28 +186,29 @@ The 2024 and 2025 chip counts are the company's, given as "over". Price is sales
 | Base ({{V('prob','Base'):p}}) | Customers move to Apollo5. Whoop runs down its stock by 2030, China stalls after 2027. Atomiq grows slowly from 2028 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
 | Bull ({{V('prob','Bull'):p}}) | Atomiq is on time and proves its claim. Garmin moves its whole range. Sensors and glasses reach volume | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** I took every chip maker in the filings data whose yearly sales first showed at $80M to $220M between 2009 and 2020: 41 companies, losers and takeovers included. I put each one in the case with the nearest growth rate, cut at the midpoints (0.6% and 21% a year). That gives 11 bear, 17 base and 12 bull, with one that cannot be placed. Sixteen of the 41 were bought within about five years (39%). I use 35% for a sale in base and bull. In the bear I use 50%, because a sale there pays more than going on. The count depends on how the slump of 2009 is treated. I measure from the average of 2009 and 2010. Other choices give a start range that tops out between $24.50 and $27.80.
+**Why these odds.** I took every chip maker in the filings data whose yearly sales first showed at $80M to $220M between 2009 and 2020: 41 companies, losers and takeovers included. I put each one in the case with the nearest growth rate, cut at the midpoints (0.6% and 21% a year). That gives 11 bear, 17 base and 12 bull, with one that cannot be placed. Sixteen of the 41 were bought within about five years (39%). I use 35% for a sale in base and bull. In the bear I use 50%, because a sale there pays more than going on. The count depends on how the slump of 2009 is treated. I measure from the average of 2009 and 2010. Other choices give a start range that tops out between $26.70 and $30.40.
 
 ![Free cash flow and net cash by scenario](charts/cash.png){4.3}
 
-**What moves the value, and what flips the signal.** Measured on the 25 December build by rerunning the model (sensitivity.py). This table does not refresh with the rest of the memo. As built, the base is worth $18.20 and the start range tops out at $27.21. Watch needs $39.37.
+**What moves the value, and what flips the signal.** Measured on the 26 December build by rerunning the model (sensitivity.py). This table does not refresh with the rest of the memo. As built, the base is worth $20.97 and the start range tops out at $29.57. Watch needs $39.37.
 
 | Change | Base value | Start range, top | Signal at $49.21 |
 |---|---|---|---|
-| Whoop keeps buying at today's rate for good | $20.50 | $28.22 | Avoid |
-| China falls to zero in 2027 (base and bull) | $16.31 | $25.08 | Avoid |
-| Google leaves between 2028 and 2030 | $14.99 | $25.75 | Avoid |
-| Atomiq never sells | $15.90 | $26.16 | Avoid |
-| Atomiq ramps twice as fast | $19.74 | $27.93 | Avoid |
-| Costs grow 10% a year from 2028, or are 15% lower | $16.22 or $20.02 | $26.37 or $27.99 | Avoid |
-| Base exit at 3.0 times sales | $21.13 | $29.08 | Avoid |
-| Exit multiples of my first draft (4.0 and 6.5 times) | $22.97 | $34.13 | Avoid |
-| Odds 25 / 60 / 15, or 20 / 45 / 35 | $18.20 | $22.73 or $29.59 | Avoid |
-| Discount rate 10%, or 13% | $19.36 or $17.29 | $27.89 or $25.32 | Avoid |
-| Consensus sales in 2027 and 2028 | $23.26 | $29.48 | Avoid |
-| Consensus sales and first-draft exit multiples | $29.04 | $37.04 | Avoid |
-| Those two and a 10% rate | $31.03 | $40.11 | **Watch** |
-| Big idea odds 20%, not 3% | $18.20 | $40.60 | **Watch** |
+| Whoop keeps buying at today's rate for good | $23.36 | $30.65 | Avoid |
+| China falls to zero in 2027 (base and bull) | $18.96 | $27.33 | Avoid |
+| Google leaves between 2028 and 2030 | $17.31 | $27.80 | Avoid |
+| Atomiq never sells | $18.29 | $28.26 | Avoid |
+| Atomiq ramps twice as fast | $22.83 | $30.50 | Avoid |
+| Costs grow 10% a year from 2028, or are 15% lower | $19.02 or $22.75 | $28.74 or $30.33 | Avoid |
+| Sale multiples as before (0.8, 1.4 and 3.5) | $18.08 | $27.05 | Avoid |
+| My own nine peers (0.8, 4.47 and 5.13) | $23.36 | $32.46 | Avoid |
+| Exit multiples of my first draft (4.0 and 6.5 times) | $22.56 | $33.87 | Avoid |
+| Odds 25 / 60 / 15, or 20 / 45 / 35 | $20.97 | $26.00 or $32.06 | Avoid |
+| Discount rate 10%, or 13% | $22.33 or $19.87 | $32.09 or $27.51 | Avoid |
+| Consensus sales in 2027 and 2028 | $26.51 | $32.16 | Avoid |
+| Consensus sales and first-draft exit multiples | $28.44 | $36.69 | Avoid |
+| Those two and a 10% rate | $30.39 | $39.74 | **Watch** |
+| Big idea odds 20%, not 3% | $20.97 | $42.72 | **Watch** |
 
 If the bull case were certain, the shares would be worth {{V('val','Bull'):px}}. If the bear were certain, {{V('val','Bear'):px}}. With my inputs, the signal turns to Watch at a price of ${{ZV('start',2)*1.25:n2}} and to Start buying at ${{ZV('start',2):n2}}. No single business change is enough. It takes three kind assumptions at once, or odds of one in five for the big idea.
 
@@ -232,7 +237,7 @@ If the bull case were certain, the shares would be worth {{V('val','Bull'):px}}.
 
 ## What I could not verify
 
-- **Chips and prices by customer or generation.** Not disclosed. My ladder rests on one teardown estimate. If each step is 1.5 times, base value is about $17; at 2 times, about $19. The company's running total of chips shipped hints that 2026 volume may be below my 46 million, with a higher price per chip.
+- **Chips and prices by customer or generation.** Not disclosed. My ladder rests on one teardown estimate. If each step is 1.5 times, base value is about $20; at 2 times, about $22. The company's running total of chips shipped hints that 2026 volume may be below my 46 million, with a higher price per chip.
 - **2025 customer letters.** The letters in the annual filing conflict with those of 2024. I follow the dollars, which fit Garmin as the largest.
 - **Why Whoop buys so much.** No source explains it.
 - **The bull's ceiling of 34%.** It is my judgment. No published chip share for rivals exists to test it.

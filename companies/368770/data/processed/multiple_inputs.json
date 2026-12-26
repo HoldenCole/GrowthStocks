@@ -1,0 +1,174 @@
+{
+ "written": "26 December 2026, before the first run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples, points 1 to 8; shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "price": "12,240 won, close of 24 December 2026",
+ "unit": "enterprise value over sales of the last twelve months",
+ "how_old_multiples_were_set": "Bear: lower quarter of 25 profitable peers (15 times operating profit) on the long-run margin. Base and bull: halfway between that kind of peer multiple and what the case's own later cash flows were worth. The rule no longer allows the second half",
+ "cases": {
+  "Bear": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_krw_m": 33813,
+    "growth": 0.0563,
+    "growth_year_after": 0.0037,
+    "gross_margin_full_cost": 0.338,
+    "operating_margin_as_reported": 0.0997,
+    "development_put_on_the_balance_sheet": 0.0207,
+    "write_off_of_development_capitalized_earlier": 0.0183,
+    "operating_margin_used": 0.0974,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 1.6458,
+    "middle": 2.2545,
+    "upper_quartile": 3.1563,
+    "factor": 0.8,
+    "multiple_used": 1.804,
+    "old_multiple": 1.8
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_krw_m": 34738,
+    "growth": 0.0061,
+    "growth_year_after": 0.0061,
+    "gross_margin_full_cost": 0.3424,
+    "operating_margin_as_reported": 0.1053,
+    "development_put_on_the_balance_sheet": 0.0202,
+    "write_off_of_development_capitalized_earlier": 0.0191,
+    "operating_margin_used": 0.1043,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 1.6169,
+    "middle": 2.2149,
+    "upper_quartile": 3.1009,
+    "factor": 0.8,
+    "multiple_used": 1.772,
+    "old_multiple": 1.8
+   }
+  },
+  "Base": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_krw_m": 72148,
+    "growth": 0.0809,
+    "growth_year_after": 0.0428,
+    "gross_margin_full_cost": 0.4312,
+    "operating_margin_as_reported": 0.2302,
+    "development_put_on_the_balance_sheet": 0.0208,
+    "write_off_of_development_capitalized_earlier": 0.0126,
+    "operating_margin_used": 0.222,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 2.5557,
+    "middle": 3.501,
+    "upper_quartile": 4.9014,
+    "factor": 1,
+    "multiple_used": 3.501,
+    "old_multiple": 3.5
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_krw_m": 86539,
+    "growth": 0.0332,
+    "growth_year_after": 0.0332,
+    "gross_margin_full_cost": 0.432,
+    "operating_margin_as_reported": 0.2326,
+    "development_put_on_the_balance_sheet": 0.0211,
+    "write_off_of_development_capitalized_earlier": 0.0154,
+    "operating_margin_used": 0.2269,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 2.446,
+    "middle": 3.3507,
+    "upper_quartile": 4.691,
+    "factor": 1,
+    "multiple_used": 3.351,
+    "old_multiple": 3.45
+   }
+  },
+  "Bull": {
+   "year_five": {
+    "fiscal_year": "FY31",
+    "sales_krw_m": 139192,
+    "growth": 0.1568,
+    "growth_year_after": 0.0895,
+    "gross_margin_full_cost": 0.4962,
+    "operating_margin_as_reported": 0.2921,
+    "development_put_on_the_balance_sheet": 0.0244,
+    "write_off_of_development_capitalized_earlier": 0.0108,
+    "operating_margin_used": 0.2785,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 3.5608,
+    "middle": 4.8778,
+    "upper_quartile": 6.8289,
+    "factor": 1,
+    "multiple_used": 4.878,
+    "old_multiple": 5.4
+   },
+   "year_ten": {
+    "fiscal_year": "FY36",
+    "sales_krw_m": 197887,
+    "growth": 0.0574,
+    "growth_year_after": 0.0574,
+    "gross_margin_full_cost": 0.4932,
+    "operating_margin_as_reported": 0.2889,
+    "development_put_on_the_balance_sheet": 0.0252,
+    "write_off_of_development_capitalized_earlier": 0.0153,
+    "operating_margin_used": 0.279,
+    "industry_ratio": 0.8509,
+    "lower_quartile": 3.1125,
+    "middle": 4.2637,
+    "upper_quartile": 5.9692,
+    "factor": 1,
+    "multiple_used": 4.264,
+    "old_multiple": 5.15
+   }
+  }
+ },
+ "year_ten_note": "The model ends in year ten, so that year's growth stands in for the year after",
+ "us_accounts": "Fiberpro reports under K-IFRS and puts part of its research on the balance sheet (0.3B won in 2024, 0.7B in 2025, 1.1B in nine months of 2026). That year's amount comes off the operating margin first, and that year's write-off of earlier research goes back on. The net effect takes 0.4% to 2.4% off the multiple",
+ "margins_checked": {
+  "gross_margin": "Full cost. Cost of sales holds plant staff, write-offs and materials. 43% in 2025. Base 43% in FY31",
+  "operating_margin": "After staff options and write-offs. 23% in 2025, 28% to 29% in 2026, a record year. Base 23% in FY31 is the level of 2025, below 2026. Average since 2020 is about 20%. Bull keeps 2026. The base is not kind, but it is above the long average, and it now counts twice"
+ },
+ "industry_ratio": {
+  "file": "data/processed/industry_peers.csv",
+  "middle": 0.8509,
+  "counts_as": 0.9476,
+  "peers": "Fourteen of the sixteen companies on the Comps tab before 26 December 2026, listed before I saw their ratios. Santec and Beijing Navigation have no forecast for next year. With last year's growth in place of it they sell at 0.5 and about 4 times the formula, and the middle stays at 0.85",
+  "spread": "Anritsu 0.42, Intellian 0.54, Chemring 0.59, Honeywell 0.76, Exail 0.76, Hanwha Aerospace 0.79, VIAVI 0.79, LIG D&A 0.91, Theon 1.13, Keysight 1.16, Teledyne 1.33, Novanta 1.41, Hensoldt 1.51, Satrec Initiative 1.68",
+  "weak_points": "Makers of test gear, defense systems and sensors, not one business. Honeywell uses next year's growth twice, because this year shows a split-off. Some peers also put development on the balance sheet, and I could not take that off. Thin evidence: not precise"
+ },
+ "exception": {
+  "used": false,
+  "why": "I know no fact about Fiberpro itself, shown by three named companies, that growth and margins miss. Korean small companies: only Satrec Initiative and Intellian are among the peers, at 1.68 and 0.54"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 1.8,
+  "Base": 4.62,
+  "Bull": 7.29,
+  "what": "The old peers alone: 15, 21 and 27 times operating profit on long-run margins of 12%, 22% and 27%"
+ },
+ "bear": {
+  "factor": "0.8: Fiberpro earns money today",
+  "record_row": "Earning, worst 25%: 0.64 of the start price",
+  "my_bear_before": 0.2063,
+  "sales": "FY31 sales are 0.57 of the last twelve months. The record's worst quarter of earners is far milder. The bear repeats a halving that test gear had twice, and has the largest home buyer make the part itself. I leave it and say so",
+  "takeover": "The sale price at the end of FY28 in the bear follows its old rule: never below the market multiple of the same case, so it goes from 1.8 to 1.804"
+ },
+ "shares": {
+  "today_m": 32.854225,
+  "before": {
+   "Bear": 1.02,
+   "Base": 1.02,
+   "Bull": 1.01
+  },
+  "own_record": "27,254,225 on 26 December 2021 (850,472 old shares times 32.046) to 32,854,225 on 30 September 2026: 1.21 times. All of the rise is the listing by merger in March 2022 and one small bond. Since the listing 1.02 times",
+  "source": "data/processed/facts.csv, rows iss_1 to iss_4; https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20220118000004",
+  "target": {
+   "Bear": 1.2,
+   "Base": 1.2,
+   "Bull": 1.2
+  },
+  "why": "The best fifth of past companies grew 1.2 times, and so did Fiberpro over five years",
+  "how": "Equal numbers of shares sold in FY28, FY29 and FY30 at the lower of the price path and what the case is worth that year. The cash stays in the company"
+ },
+ "big_idea": "Its 37M shares would now be fewer than in my bull case. It goes to 41M, a little above the bull",
+ "chance_of_losing_half": "About 25%: 38% from my own three cases, 10% from past companies of its kind. shared/scripts/half.py, the same sum for every company",
+ "circle": "None in growth or margins. The multiple moves the price path and so how many shares staff options and sales create"
+}

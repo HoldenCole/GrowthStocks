@@ -33,7 +33,7 @@ Support and resistance are averages of clustered swing highs and lows over the l
 
 **Trend: down, and quiet for three months.** The price is about 8% below its 200-day average, which is still falling, and 2% below its 50-day average, which has turned flat. The stock fell 46% from CHF 30.30 in March to CHF 16.46 on 18 September 2026. Since then it has moved between about CHF 17 and CHF 21. It has beaten US small caps over three and six months and lost to them by a wide margin over twelve.
 
-**What matters for entry.** The price sits 2.5% above my start-buying range, which ends at CHF 18.31. So I wait. Support is near CHF 17.80 and CHF 16.60. Both are inside the range, so a normal weak month is enough to reach it. Resistance is close: about CHF 19.00, 19.75 and 21.30. The results on 3 March 2027 can jump over all of these levels in one day.
+**What matters for entry.** The price sits inside my buy-more range, CHF 15.30 to 19.78, near its top. Support is near CHF 17.80 and CHF 16.60. Both are inside the range. But I hold only a first position until the results. Resistance is close: about CHF 19.00, 19.75 and 21.30. The results on 3 March 2027 can jump over all of these levels in one day.
 
 **Risk sizing.** The stock moves about 4% on an average day and has halved from a peak within five years. Only about CHF 2.4 million changes hands on an average day, so even modest orders need patience. One press report puts 24% of the shares on loan. I could not confirm it. If true, moves can be sharp both ways. A first position should be small enough to survive another halving.
 

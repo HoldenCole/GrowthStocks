@@ -14,14 +14,14 @@
 | H2 2027 | 500 t of NdPr a month | Held for a full quarter. Mine cost under $55 for two quarters is the second trigger | Below 450 t | `np_t`, `np_f` |
 | H1 2028 | Samarium and gadolinium | First sales | Delay | `sg_r` |
 | Late 2028 | 10X commissioning | On time, within about $1.4B before grants | A year late or over $1.6B | `tx_t`, `capex_tenx_d` |
-| Jan 2029 | New US administration | Contract honoured and budgeted | Payments questioned | Main bear trigger |
+| Jan 2029 | New US administration | Contract honored and budgeted | Payments questioned | Main bear trigger |
 | 1 Mar 2030 | $863M of notes due, if never called | Converted long before | Repaid with new debt or shares | Dilution tab |
 
 ## What would break the thesis
 
 I would start at up to about $22 with all three triggers in hand: notes converted, mine cost under $55 for two quarters, and more than one year of floor money. I am negative on the price, so the thesis breaks if:
 
-1. China's NdPr price holds above $140 for a year **and** output passes 6,000 tonnes. That is my bull case. It would support a price close to today's, not far above it.
+1. China's NdPr price holds above $140 for a year **and** output passes 6,000 tonnes. That is my bull case. It is worth about $32 a share on my numbers, still below today's price.
 2. Mine cost falls below $50 a kilo within two years. Management's target in the 40s would then be within reach. On its own this adds about $2 to my base value.
 3. MP calls its notes and holders convert. My numbers already assume this. If it does not happen, the weighted value falls.
 4. China bans exports for good and Western buyers accept long contracts well above $110.

@@ -1,5 +1,9 @@
 """Inputs of the ONWD model in one place, read by model.py (workbook) and independent_check.py (second calculation).
 Money in EUR millions, prices per unit in EUR thousands. Year columns: 2H26, 2027 ... 2036."""
+import json
+from pathlib import Path
+_M = json.loads((Path(__file__).parent/'data/processed/multiple_inputs.json').read_text())['cases']   # sale multiples by the project rule of 26 December 2026 (shared/MODEL_GUIDE.md)
+_u = lambda k: [_M[n][k]['multiple_used'] for n in ('Bear', 'Base', 'Bull')]
 CASES = ['Bear', 'Base', 'Bull']
 FX = 1.0695                       # US dollars per euro, ECB 24 Dec 2026
 def B(a, b, c): return {'Bear': a, 'Base': b, 'Bull': c}
@@ -45,9 +49,10 @@ SCAL = {
  'mc_p': [0, .12, .45], 'mc_px': [13.3, 13.3, 18], 'sp_pr': [.5, .35, .2], 'sp_va': [0, .10, .05],
  'q_pay': [.35, .65, 1.0], 'im_pxe': [22, 26, 30], 'im_cg': [.28, .22, .18], 'im_vs': [.22, .18, .16],
  'ex_f': [.8, .85, .9],        # ARC-EX sales kept after a trial loss, when the sales team shrinks
- 'tm_s': [.05, .10, .20], 'tm_f': [0, .05, .08], 'ms_s': [1.5, 2.8, 3.5], 'ms_f': [.4, .6, 1.0],
+ 'tm_s': [.05, .10, .20], 'tm_f': [0, .05, .08], 'ms_s': _u('year_ten_if_the_implant_wins'), 'ms_f': _u('year_ten_if_the_implant_fails'),
  'q_to': [.15, .30, .50], 'bp': [round(EVB[0], 1), round(EVB[1], 1), round(EVB[2], 1)], 'q_wk': [.5]*3, 'wk': [round(x, 1) for x in EVW],
- 'x_m': [2, 2.8, 5], 'x_b': [9]*3, 'q31': [0, .15, .5], 'px27': [.5, .9, 1.25],
+ 'x_m': _u('year_five_if_the_implant_wins'), 'x_b': _u('year_five_if_the_implant_wins'), 'q31': [0, .15, .5],
+ 'px27': [0.6012, 0.8512, 1.1095], 'px27l': [0.5759, 0.8067, 1.036], 'px27h': [0.6424, 0.9182, 1.2174],   # 2027 share sale, before the discount: the first of five even yearly steps from today's price to the case's own 2031 price. Low and high: the same at 0.75 and 1.5 times the multiples. From own() in independent_check.py
  'rep_k': [0]*3, 'q_wu': [.75]*3, 'wu_c': [14]*3, 'wu_x': [.3, .6, 1.0],
  'cp': [3.9]*3, 'disc': [.28, .18, .12], 'staff': [.025]*3, 'minc': [12]*3, 'y_c': [.018]*3,
  'ar': [.30]*3, 'inv': [.25, .22, .20], 'ap': [.155]*3, 'fin26': [2.5]*3, 'nol0': [255]*3,

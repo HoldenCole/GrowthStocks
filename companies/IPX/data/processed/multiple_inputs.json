@@ -1,0 +1,276 @@
+{
+ "written": "2026-12-26, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); screen/frontier/multiples.md, section 8; shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales. Growth and margins from the model as it stood before this change",
+ "company": "IPX",
+ "circle": "Growth and margins do not depend on the multiple. The price of new shares does, so path.py solves both together",
+ "cases": {
+  "Bear": {
+   "kept": "The bear is a stop at the end of 2027 or in June 2029: a sale of the process, of Titan and of the plant. It keeps that value, as the rule says for a wind-up",
+   "formula_not_used": true,
+   "shares_year_five_before_m": 64.6,
+   "price_year_five_over_todays_price_before": 0.059
+  },
+  "Base": {
+   "year_five": {
+    "sales_m": 48.8,
+    "growth_this_year": 0.6184,
+    "growth_next_year": 0.4241,
+    "gross_margin_full_cost": 0.1282,
+    "operating_margin_after_stock_pay": -0.408,
+    "formula_lower_quartile": 3.01,
+    "formula_middle": 4.94,
+    "formula_upper_quartile": 8.05,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 4.94,
+    "industry_factor": 1.249,
+    "used_times_sales": 6.17
+   },
+   "year_ten": {
+    "sales_m": 141.8,
+    "growth_this_year": 0.129,
+    "growth_next_year": 0.129,
+    "gross_margin_full_cost": 0.2792,
+    "operating_margin_after_stock_pay": 0.0671,
+    "formula_lower_quartile": 1.95,
+    "formula_middle": 2.68,
+    "formula_upper_quartile": 3.75,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 2.68,
+    "industry_factor": 1.249,
+    "used_times_sales": 3.34,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 5.0,
+   "old_multiple_year_ten": 2,
+   "old_how": "A little over 6K Additive (4.5)",
+   "own_peer_multiple_for_the_test": 5.0,
+   "own_how": "As before: it came from named metal makers and deals",
+   "shares_year_five_before_m": 83.1,
+   "price_year_five_over_todays_price_before": 0.295
+  },
+  "Bull": {
+   "year_five": {
+    "sales_m": 173.0,
+    "growth_this_year": 0.6452,
+    "growth_next_year": 0.2763,
+    "gross_margin_full_cost": 0.3889,
+    "operating_margin_after_stock_pay": 0.044,
+    "formula_lower_quartile": 3.41,
+    "formula_middle": 5.59,
+    "formula_upper_quartile": 9.11,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 5.59,
+    "industry_factor": 1.249,
+    "used_times_sales": 6.98
+   },
+   "year_ten": {
+    "sales_m": 440,
+    "growth_this_year": 0.1476,
+    "growth_next_year": 0.1476,
+    "gross_margin_full_cost": 0.3759,
+    "operating_margin_after_stock_pay": 0.1836,
+    "formula_lower_quartile": 2.89,
+    "formula_middle": 3.97,
+    "formula_upper_quartile": 5.55,
+    "factor": 1,
+    "times_sales_without_industry_ratio": 3.97,
+    "industry_factor": 1.249,
+    "used_times_sales": 4.95,
+    "note": "No year eleven in the model, so its own growth stands for the next year too"
+   },
+   "old_multiple_year_five": 6.0,
+   "old_multiple_year_ten": 3.3,
+   "old_how": "Named metal makers and deals",
+   "own_peer_multiple_for_the_test": 6.0,
+   "own_how": "As before: it came from named metal makers and deals",
+   "shares_year_five_before_m": 52.0,
+   "price_year_five_over_todays_price_before": 1.775
+  }
+ },
+ "can_the_formula_judge_it": {
+  "answer": "Yes for the metal plant, no for the Titan mine",
+  "why": "IperionX sells powder, plate and parts, made mostly from scrap. Titan is not in its sales, and I value it apart at what buyers paid for eight such projects. So the question is only whether makers of titanium and similar metal are priced on sales and margins or on plant. I put twelve of them through the formula before the run. Price over formula: middle 2.0, from 0.65 to 6.0. For the eight that earn money or nearly so it is 0.65 to 3.85. Value over plant at cost less depreciation runs from 2.8 to 110. The typical spread around the middle is 1.8 times for the formula and 2.8 times for plant (1.9 and 2.1 without Tekna, which shows little plant). So sales, growth and margins explain these prices at least as well as plant does. Four slow makers (Osaka, Toho, Baoji, Oerlikon) do sit close together at 2.8 to 4.4 times plant. IperionX does not resemble them: in both cases it is still growing fast in year five",
+  "makers": [
+   {
+    "name": "ATI",
+    "ev_sales": 6.36,
+    "growth_last_12m": 0.094,
+    "growth_forecast": 0.1236,
+    "gross_margin": 0.2493,
+    "operating_margin": 0.1718,
+    "formula": 2.96,
+    "price_over_formula": 2.15,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 15.59
+   },
+   {
+    "name": "Carpenter",
+    "ev_sales": 5.29,
+    "growth_last_12m": 0.102,
+    "growth_forecast": 0.1067,
+    "gross_margin": 0.3122,
+    "operating_margin": 0.2324,
+    "formula": 3.55,
+    "price_over_formula": 1.49,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 10.96
+   },
+   {
+    "name": "Howmet",
+    "ev_sales": 10.63,
+    "growth_last_12m": 0.22,
+    "growth_forecast": 0.1656,
+    "gross_margin": 0.3663,
+    "operating_margin": 0.2809,
+    "formula": 5.05,
+    "price_over_formula": 2.1,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 33.49
+   },
+   {
+    "name": "Osaka Titanium",
+    "ev_sales": 2.56,
+    "growth_last_12m": -0.151,
+    "growth_forecast": null,
+    "gross_margin": 0.2248,
+    "operating_margin": 0.09150000000000001,
+    "formula": 1.31,
+    "price_over_formula": 1.95,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 2.83
+   },
+   {
+    "name": "Toho Titanium",
+    "ev_sales": 3.03,
+    "growth_last_12m": -0.063,
+    "growth_forecast": null,
+    "gross_margin": 0.1887,
+    "operating_margin": 0.05280000000000001,
+    "formula": 1.46,
+    "price_over_formula": 2.07,
+    "date": "Jun 1, 2026",
+    "ev_over_plant": 4.21
+   },
+   {
+    "name": "Baoji Titanium",
+    "ev_sales": 2.32,
+    "growth_last_12m": 0.133,
+    "growth_forecast": null,
+    "gross_margin": 0.14830000000000002,
+    "operating_margin": 0.0732,
+    "formula": 2.42,
+    "price_over_formula": 0.96,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 3.39
+   },
+   {
+    "name": "Western Superconducting",
+    "ev_sales": 6.39,
+    "growth_last_12m": -0.048,
+    "growth_forecast": null,
+    "gross_margin": 0.2334,
+    "operating_margin": 0.0768,
+    "formula": 1.66,
+    "price_over_formula": 3.85,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 12.69
+   },
+   {
+    "name": "Oerlikon",
+    "ev_sales": 1.45,
+    "growth_last_12m": -0.011000000000000001,
+    "growth_forecast": 0.06280000000000001,
+    "gross_margin": 0.3085,
+    "operating_margin": 0.0611,
+    "formula": 2.22,
+    "price_over_formula": 0.65,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 4.44
+   },
+   {
+    "name": "Tekna",
+    "ev_sales": 6.1,
+    "growth_last_12m": 0.24100000000000002,
+    "growth_forecast": null,
+    "gross_margin": 0.5504,
+    "operating_margin": -0.0285,
+    "formula": 4.68,
+    "price_over_formula": 1.3,
+    "date": "Dec 25, 2026",
+    "ev_over_plant": 110.5
+   },
+   {
+    "name": "6K Additive",
+    "ev_sales": 4.52,
+    "growth_last_12m": 0.423,
+    "growth_forecast": 0.9009,
+    "gross_margin": -0.0129,
+    "operating_margin": -0.5896,
+    "formula": 5.68,
+    "price_over_formula": 0.8,
+    "date": "Dec 26, 2026",
+    "ev_over_plant": 8.12
+   },
+   {
+    "name": "Amaero",
+    "ev_sales": 17.86,
+    "growth_last_12m": 3.759,
+    "growth_forecast": 1.4959,
+    "gross_margin": -0.2612,
+    "operating_margin": -1.8994,
+    "formula": 6.54,
+    "price_over_formula": 2.73,
+    "date": "Dec 26, 2026",
+    "ev_over_plant": 3.86
+   },
+   {
+    "name": "Titomic",
+    "ev_sales": 28.1,
+    "growth_last_12m": 0.17800000000000002,
+    "growth_forecast": 0.9066,
+    "gross_margin": -0.4879,
+    "operating_margin": -4.0317,
+    "formula": 4.67,
+    "price_over_formula": 6.02,
+    "date": "Dec 26, 2026",
+    "ev_over_plant": 8.43
+   }
+  ],
+  "source": "https://stockanalysis.com (statistics, overview and balance sheet pages of ATI, CRS, HWM, TYO 5726 and 5727, SHA 600456 and 688122, SWX OERL, OSL TEKNA, ASX 6KA, 3DA and TTT), opened 26 December 2026"
+ },
+ "margins": "Gross margin is on full cost: metal, power, plant staff, the fixed cost of an idle plant and four fifths of depreciation. Base 12.8%, below the 20% where the formula starts to count. Bull 38.9% in FY31, above every full maker on the list (Howmet 36.6% before depreciation, Carpenter 31.2%, ATI 24.9%). That is kind. At 31% the bull multiple would be 4.97 and not 5.59. Not changed, reported. Operating margin is after stock pay: base -41%, bull 4.4%",
+ "band": "The base loses money and the bull earns under 5% of sales in year five, so the band is at its widest: half of past companies sold between 0.61 and 1.63 times the middle. Growth is held at 60% for year five in both",
+ "exception": {
+  "used": false,
+  "why": "Ten of twelve metal makers sell above 0.9 of their formula figure, with a middle of 2.0. The low or high price of a whole field today is not a fact about this company. The price level of the industry now comes in through the industry ratio"
+ },
+ "shares": {
+  "today_ads_m": 36.23,
+  "before": {
+   "Base": 2.29,
+   "Bull": 1.43
+  },
+  "own_record": "140,288,491 ordinary shares at June 2022, 362,303,540 on 11 December 2026: 2.58 times in four and a half years",
+  "target": {
+   "Base": "1.3: met",
+   "Bull": "1.2: met",
+   "Bear": "Stops"
+  }
+ },
+ "bear_check": {
+  "row": "Value over 20 times sales, worst 40%: 0.16 of the start",
+  "reading": "The bear pays out 0.06 of today's price in later dollars. It is a stop, and it keeps its value"
+ },
+ "chance_of_losing_half": "All of the bear's 50%, because IperionX sells far above 20 times sales. My base case also ends below half of today's price",
+ "industry_ratio": {
+  "added": "26 December 2026, after a message from the project. The other steps were written before it",
+  "ratio": 1.95,
+  "factor": 1.249,
+  "companies": 11,
+  "who": "All eleven metal makers in the peer table of the model. Western Superconducting, which I added today for the check, is left out because the model had not named it",
+  "file": "data/processed/industry_peers.csv",
+  "disclosure": "I had already looked at most of these ratios when the step was added. So I took the whole list the model named before 26 December and dropped nobody",
+  "year_ten": "The same factor is used for year ten, because the rule uses the same formula there"
+ }
+}

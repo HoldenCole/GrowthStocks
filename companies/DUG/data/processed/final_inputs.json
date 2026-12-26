@@ -74,7 +74,6 @@
  "sale_multiples_how": "Formula with the industry ratio as fifth input (it counts to the power one third), on DUG's own 2031 lines, plus building leases, less Cegal's part. The square root with the oil peers is gone. Bear: 0.8 times the middle. The rule changed on 26 December after my earlier runs. The last run under the old rule said Start buying, A$1.31, range A$1.10 to 1.73",
  "outside_owners": "Counted once, not twice. The US$0.82M of FY26 was earned on Malaysian sales after they had risen 2.5 times, so doubling it for that rise counts the rise twice. But the US$0.82M is net of losses in Brazil, where outsiders held 20% until DUG bought them out in the second half of FY26, with a balance of minus US$0.392M. Outsiders' balance in Malaysia alone went from 0.471 in June 2024 to 1.168 in June 2026. So Malaysia gave them 0.70 over two years, and between 0.82 and 1.21 in FY26. I take the middle, 1.02. Claim: ten times that in base, US$10.2M (was 8.0); bear and bull in proportion, 4.4 (was 3.5) and 14.9 (was 12.0). Less US$2.5M that staff owe: -1.9, -7.7 and -12.4",
  "share_count": "DUG's own record: 99,473,544 shares on 30 June 2021 and 135,505,172 on 30 June 2026, or 1.362 times. The 2021 sales added 18.65 million (18.7%), the 2024 sales 16.53 million (14.0%), options 0.85 million. DUG's sales grew 17.5% a year in those years, so the record fits the bull too. Base and bull reach 135.505 x 1.362 = 184.6 million in June 2031, options inside. The FY28 sale keeps its weight (60% in all, so 38.5% in base and bull). The rest is sold in FY30, a date the model already had; the amount is solved to reach 184.6 million",
- "issue_price": "Each planned sale is made at the lower of the market price path less 13% and the case's own worth: its value today grown at the discount rate to the middle of that year. All three cases. One exception, from the brief: the next sale, months away (bear, first half of 2027), follows today's market price",
  "left_alone": "The bear priced as a loss-maker (0.5 times): a judgment, shown and not changed",
  "one_run": "All of it together, one run, nothing changed after",
  "sources": [
@@ -83,5 +82,14 @@
   "https://dug.com/wp-content/uploads/2025/08/DUG_Annual_Report_FY25_ASX.pdf (share capital; Brazil 80%, formed in FY25)",
   "https://dug.com/wp-content/uploads/2026/02/260225_DUG_Appendix_4D_and_Interim_Consolidated_Financial_Statements_ASX.pdf (changes in equity)",
   "https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf (changes in equity, share capital, list of companies)"
- ]
+ ],
+ "issue_price_before": "Each planned sale is made at the lower of the market price path less 13% and the case's own worth: its value today grown at the discount rate to the middle of that year. All three cases. One exception, from the brief: the next sale, months away (bear, first half of 2027), follows today's market price",
+ "issue_price": {
+  "written": "2026-12-26, before the run, under point 6 of the guide as settled that day",
+  "which_sales_fund_a_need": "Tested with every planned sale taken out. The bear falls to A$0.1M of cash in FY27 and minus 11 in FY28, against a floor of 9.2, so both bear sales fund a need. Base never falls below 13.4 and bull never below 18.9, so none of theirs do: they only match the record",
+  "path": "All three cases: equal percentage steps each year from today's price to the case's own year-five price, then on to year ten. The bear's hand-made early drop is gone",
+  "need": "Bear FY27 and FY28: that path less 13%",
+  "record_and_stock_pay": "Everything else: the lower of the path (less 13% for sales) and the case's own worth, its value today grown at the discount rate to the middle of the year. Stock pay takes no 13%",
+  "one_price_a_year": "The engine has one share price a year. Where a year has both a sale and stock pay, I give it the price that yields the right total number of shares"
+ }
 }

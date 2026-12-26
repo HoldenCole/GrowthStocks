@@ -1,6 +1,6 @@
 # BioAge Labs (BIOA): below cash, but the cash is being spent
 
-> **Verdict: WATCH at {{price:px2}}. The word is thin.** My weighted value is {{V('val','W'):px2}}. I would start buying at **{{ZV('start',0):px2}} to {{ZV('start',2):px2}}** and buy more at **{{ZV('more',0):px2}} to {{ZV('more',2):px2}}**. The price is {{price/ZV('start',2)-1:p}} above the top of that range, and Watch ends at 25%. Any one of four small changes makes it too dear: a buyer who pays under about $860M after a win, not {{K('to'):m}}; eye odds under {{R('z_need_watch_pe','Base','FY26'):p}}; heart odds of 10%; or costs 10% higher. The fair changes the other way leave it at Watch: eye odds of 24%, a board certain to stop, or $80M of spending a year. Start buying needs eye odds of {{R('z_need_top_pe','Base','FY26'):p}}, against my {{K('p_eye'):p}}. The eye trial, due around the end of January 2028, earns a Watch either way. Confidence: low. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}, for one dated event only. On price alone it is too dear.** My weighted value is {{V('val','W'):px2}}. I would start buying at **{{ZV('start',0):px2}} to {{ZV('start',2):px2}}** and buy more at **{{ZV('more',0):px2}} to {{ZV('more',2):px2}}**. The price is {{price/ZV('start',2)-1:p}} above the top of that range, and Watch by price ends at 25%. The eye trial, due around the end of January 2028, keeps the Watch: a win would lift my range to {{R('z_aEwl','Base','FY26'):px2}} to {{R('z_aEwt','Base','FY26'):px2}}. I give that {{K('p_eye'):p}}. To be a Watch on price alone, the trial would need odds of {{R('z_need_watch_pe','Base','FY26'):p}}, or a buyer would have to pay about $1.1B, twice what I think the company is worth to one. Confidence: low. Prices as of {{date:d}}.
 
 **What this is today.** Not a frontier company yet. It is one inflammation pill and {{R('z_cps','Base','FY26'):px2}} a share of cash. The shares look {{R('z_disc','Base','FY26'):p}} cheap against that cash. But the board plans to spend it, and has given no sign of handing any back.
 
@@ -16,11 +16,11 @@
 
 _(Money paid back to holders is assumed to earn 7% a year after that.)_
 
-**The average hides the shape.** Only {{R('z_s_up','Base','FY26'):p}} of the futures I count are worth more today than the price. Most of those need a buyer.
+**The average hides the shape.** Only {{R('z_s_up','Base','FY26'):p}} of the futures I count are worth more today than the price. All of them need a buyer or a partner.
 
 {{BUYZONE}}
 
-**What changed.** I fixed the inputs before I saw a value. The first run gave $4.12 and called the price too dear by three cents. My own fixes made it a Watch at $4.11. That word hung on one of them: I had left the Novartis money out of the later share price, and without it the top of the range was $4.10 and the price too dear. A reviewer then raised 13 points, and the value rose to $4.39. While checking the last one I took a drug that is not an eye drug out of my sales record. That cut it to {{V('val','W'):px2}}. The Novartis fix no longer decides the word. Another change does: a win with no buyer now means a partner or a share sale, not a closure. Without it the top would be $4.01, and too dear. See review.md.
+**What changed.** My first run gave $4.12, too dear by three cents. My own fixes and an outside review took it to $4.18, a thin Watch. On 26 December I corrected the buyer. I had one paying $950M after a win, while my own sum said the company was worth $512M to it. No fact supports the gap, so the buyer now pays the $512M. I also cut the odds of a buyer from 30% to {{K('q_to'):p}}. Together that takes the value to {{V('val','W'):px2}}. See review.md.
 
 ## The case in five points
 
@@ -42,17 +42,16 @@ _(Money paid back to holders is assumed to earn 7% a year after that.)_
 |---|---|---|
 | The eye trial's chance of a win is | {{R('z_need_p_eye','Base','FY26'):p}} | {{K('p_eye'):p}} |
 | The same, if nothing else can work | {{R('z_need_p_eye0','Base','FY26'):p}} | {{K('p_eye'):p}} |
-| Or the chance of a buyer after something works is | {{R('z_need_q_to','Base','FY26'):p}} | {{K('q_to'):p}} |
 | Or a buyer pays, cash included | {{R('z_need_to','Base','FY26')/1000:px2}}B | {{K('to'):m}} |
 | Or the company is valued after a win with no buyer at | {{R('z_need_mk','Base','FY26'):m}} | {{R('z_eye_own','Base','FY26'):m}} |
 
-No chance that the board stops early is high enough alone. Even certain closure after an eye failure gives {{R('z_t_s100','Base','FY26'):px2}}.
+No chance of a buyer is high enough alone, and no chance that the board stops early. Even certain closure after an eye failure gives {{R('z_t_s100','Base','FY26'):px2}}.
 
 **Consensus.** Ten brokers have an average target of $26.56 and a middle one of $20. The average holds stale figures. After December's result Citi and Needham said buy at $20, and Morgan Stanley said hold at $20. UBS had cut to $6. For sales in 2030 they expect $41M. I see no product on sale before 2033, so that must be partner money. On losses we agree: $2.64 a share for 2026 against my {{-R('ni','Base','FY26')/45.3:px2}}.
 
 **Why the market may be right.**
 
-- **Crowds sometimes pay more after such wins.** I found nine listed companies with good mid-stage eye data. A week later they were worth $61M to $1.4B, the middle one {{R('z_wmid','Base','FY26'):m}}, with the hope of a buyer inside. On my numbers BioAge would be worth {{R('z_wmine','Base','FY26'):m}} on that day. If any win made it worth $600M, my value would be {{R('z_t_all600','Base','FY26'):px2}}, and the shares would be a buy. At {{R('z_wmid','Base','FY26'):m}} it is {{R('z_t_all417','Base','FY26'):px2}}. I do not add a $600M market price on top of my buyer: that would count the buyer twice.
+- **Crowds often pay more after such wins.** I found nine listed companies with good mid-stage eye data. A week later they were worth $61M to $1.4B, the middle one {{R('z_wmid','Base','FY26'):m}}, with the hope of a buyer inside. On my numbers BioAge would be worth {{R('z_wmine','Base','FY26'):m}} that day, which is less. If any win made it worth {{R('z_wmid','Base','FY26'):m}}, my value would be {{R('z_t_all417','Base','FY26'):px2}}, still below the price. At $600M it would be {{R('z_t_all600','Base','FY26'):px2}}, and the shares would be a buy. This is the best argument against me.
 - **Monte Rosa, a rival with only marker results, trades $252M above its cash.** BioAge trades {{(R('z_cps','Base','FY26')-price)*45.96:m}} below.
 - **It happened before.** The shares went from $3.04 to $25.10 in 15 months, from far below cash, on early data.
 - **ZEUS blocked IL-6. This pill acts one step earlier, on IL-1.** A trial of an IL-1 drug, CANTOS, did cut heart events by 15%.
@@ -92,7 +91,7 @@ The pill would be an add-on for people who do badly on injections. It would not 
 
 ### Heart use: only through someone else
 
-A heart trial would cost $500M, and BioAge has shelved its own. Novo's ARTEMIS, in 8,350 people after a heart attack, has a finish date of 29 January 2027 in the registry, with results in the first half of 2027. I give it {{K('p_art'):p}}. Heart drugs win 55% of final trials, but this very drug has just failed in ZEUS, and a similar idea failed after heart attacks. If ARTEMIS wins, my start range that day is {{R('z_aAwl','Base','FY26'):px2}} to {{R('z_aAwt','Base','FY26'):px2}}. If it fails, {{R('z_aAll','Base','FY26'):px2}} to {{R('z_aAlt','Base','FY26'):px2}}, and today's price would be too dear by price alone. After a win a buyer comes {{K('q_to'):p}} of the time, or else a partner half the time. That door has a {{R('z_oA','Base','FY26'):p}} chance and makes up {{R('z_upA','Base','FY26'):px2}} of my value. Without it my value is {{R('z_t_art0','Base','FY26'):px2}}.
+A heart trial would cost $500M, and BioAge has shelved its own. Novo's ARTEMIS, in 8,350 people after a heart attack, has a finish date of 29 January 2027 in the registry, with results in the first half of 2027. I give it {{K('p_art'):p}}. Heart drugs win 55% of final trials, but this very drug has just failed in ZEUS, and a similar idea failed after heart attacks. If ARTEMIS wins, my start range that day is {{R('z_aAwl','Base','FY26'):px2}} to {{R('z_aAwt','Base','FY26'):px2}}. If it fails, {{R('z_aAll','Base','FY26'):px2}} to {{R('z_aAlt','Base','FY26'):px2}}. After a win a buyer comes {{K('q_to'):p}} of the time, or else a partner half the time. That door has a {{R('z_oA','Base','FY26'):p}} chance and makes up {{R('z_upA','Base','FY26'):px2}} of my value. Without it my value is {{R('z_t_art0','Base','FY26'):px2}}.
 
 ### The second use, still unnamed
 
@@ -118,14 +117,11 @@ No NLRP3 pill has yet shown in a controlled trial that patients do better. Halia
 
 ## Would a buyer come, and what would it pay?
 
-I use one chance, once: {{K('q_to'):p}} after something works. Over the whole tree that makes {{R('z_tot_to','Base','FY26'):p}}. Five of 34 similar companies were bought, or 15%.
+**The odds: {{K('q_to'):p}}, counted once, after something works.** Of 141 drug companies with a first approval, 31 were bought within two years: 22%. My own short list of eye companies with a win gives 2 of 10. Over the whole tree that makes {{R('z_tot_to','Base','FY26'):p}}.
 
-**The price: {{K('to'):m}}, cash included.** Two things pull apart.
+**The price: {{K('to'):m}}, cash included.** That is what the company would be worth to a large buyer after an eye win. A buyer has no second head office, a sales force already, sales abroad and cheaper money, and I count all of that. After a win in the second use it is {{R('z_bw_sec3','Base','FY26'):m}}. No one knows the launch size on that day, so both are averages. For the heart use I have no sum of my own, so I use {{K('to'):m}} there too.
 
-- **What buyers paid.** I listed 19 companies bought since 2023 with an eye or immune drug that had mid-stage results and no final ones. Prices run from $75M to $10.9B. The middle is {{R('z_dmid','Base','FY26'):m}}. The six eye deals have a middle of only {{R('z_dmideye','Base','FY26'):m}}.
-- **What the pill is worth to a large buyer.** It has no second head office, a sales force already, sales abroad and cheaper money. I count all that and get {{R('z_bw_eye3','Base','FY26'):m}}, cash included, and {{R('z_bw_sec3','Base','FY26'):m}} after a win in the second use. No one knows the launch size on that day, so this is an average.
-
-They do not meet. I set the rule before I saw the sums: the middle of the two on a ratio scale. That gives {{K('to'):m}}, and {{K('to')*K('to_sec'):m}} after a second-use win. So my price rests on deals more than on worth. **If a buyer pays only what the pill is worth, my value is {{R('z_t_worth','Base','FY26'):px2}} and the price is too dear.** Buyers paid about seven months after the result on average. I count eight.
+**Why not more?** I listed 19 companies bought since 2023 with an eye or immune drug that had mid-stage results. The middle price is {{R('z_dmid','Base','FY26'):m}}. But those were other drugs. The six eye deals have a middle of only {{R('z_dmideye','Base','FY26'):m}}. Lilly paid $1.2B for Ventyx and a pill like this one, but before ZEUS failed. If a buyer paid that after an ARTEMIS win, my value would be {{R('z_t_art1200','Base','FY26'):px2}}. I know of no bid for BioAge. Buyers paid about seven months after the result on average. I count eight.
 
 ## Growth, margins and cash
 
@@ -164,7 +160,7 @@ An eye win splits in three. With a buyer it pays {{R('z_eye_buy','Base','FY26'):
 | Stopped or merged with 40% or more of the cash left | {{R('z_n_s','Base','FY26'):n}} | {{R('z_n_s','Base','FY26')/34:p}} |
 | Spent on and lost at least half | {{R('z_n_x','Base','FY26'):n}} | {{R('z_n_x','Base','FY26')/34:p}} |
 
-**Does this record say cheap?** Of these, 32% were bought or at least doubled. In my tree {{R('z_s_dbl','Base','FY26'):p}} of the futures are worth twice the price. But biotech shares as a whole rose 2.1 times over the same years, so a doubling only kept up. The record says fair, not cheap.
+**Does this record say cheap?** Of these, 32% were bought or at least doubled. In my tree almost none of the futures are worth twice the price today, so I am stricter than the record. But biotech shares as a whole rose 2.1 times over the same years, so a doubling only kept up. The record says fair, not cheap, and it is a point against my low value.
 
 **How often boards stop.** Of the 15 that did not work out, 4 stopped early: {{R('z_q_line','Base','FY26'):p}}. If I move the line, it is {{R('z_q_tight','Base','FY26'):p}} on a tighter one and {{R('z_q_wide','Base','FY26'):p}} on a wider one with 58 companies. I use {{K('q_stop'):p}}. BioAge has already gone on once, after its first drug failed. When boards did stop, holders got {{K('pay'):p}} of the last cash on average. When the money was spent first, they got {{K('pay_bear'):p}} of what was left.
 
@@ -174,27 +170,31 @@ An eye win splits in three. With a buyer it pays {{R('z_eye_buy','Base','FY26'):
 
 | Change | Weighted | Top of start range | By price alone |
 |---|---|---|---|
-| Eye trial certain to win | {{R('z_t_e100','Base','FY26'):px2}} | {{R('z_t_e100_t','Base','FY26'):px2}} | Start buying |
 | Four good things: eye 35.5%, final trial 51.2%, buyer 40% at $1.25B | {{R('z_t_good','Base','FY26'):px2}} | {{R('z_t_good_t','Base','FY26'):px2}} | Start buying |
-| Buyer pays $1.8B, the middle of the 19 deals | {{R('z_t_to1800','Base','FY26'):px2}} | {{R('z_t_to1800_t','Base','FY26'):px2}} | Start buying |
+| Eye trial certain to win | {{R('z_t_e100','Base','FY26'):px2}} | {{R('z_t_e100_t','Base','FY26'):px2}} | Start buying |
 | Any win makes the company worth $600M | {{R('z_t_all600','Base','FY26'):px2}} | {{R('z_t_all600_t','Base','FY26'):px2}} | Start buying |
-| Eye trial 35.5%, as for all eye drugs | {{R('z_t_e355','Base','FY26'):px2}} | {{R('z_t_e355_t','Base','FY26'):px2}} | Watch |
-| Heart trial 30% | {{R('z_t_art30','Base','FY26'):px2}} | {{R('z_t_art30_t','Base','FY26'):px2}} | Watch |
-| Board certain to stop after a failure | {{R('z_t_s100','Base','FY26'):px2}} | {{R('z_t_s100_t','Base','FY26'):px2}} | Watch |
-| Buyer 40% of the time | {{R('z_t_t40','Base','FY26'):px2}} | {{R('z_t_t40_t','Base','FY26'):px2}} | Watch |
-| Discount rate 9% | {{R('z_t_w9','Base','FY26'):px2}} | {{R('z_t_w9_t','Base','FY26'):px2}} | Watch |
-| **As modelled** | **{{V('val','W'):px2}}** | **{{ZV('start',2):px2}}** | **Watch** |
-| Discount rate 13% | {{R('z_t_w13','Base','FY26'):px2}} | {{R('z_t_w13_t','Base','FY26'):px2}} | Watch |
-| Eye trial 19%, the record alone | {{R('z_t_e19','Base','FY26'):px2}} | {{R('z_t_e19_t','Base','FY26'):px2}} | Watch |
+| Buyer pays $1.8B, the middle of the 19 deals | {{R('z_t_to1800','Base','FY26'):px2}} | {{R('z_t_to1800_t','Base','FY26'):px2}} | Start buying |
+| Any win makes the company worth $417M | {{R('z_t_all417','Base','FY26'):px2}} | {{R('z_t_all417_t','Base','FY26'):px2}} | Watch |
+| The old buyer: $950M, 30% of the time | {{R('z_t_old','Base','FY26'):px2}} | {{R('z_t_old_t','Base','FY26'):px2}} | Watch |
+| Eye trial 45%: the pill surely acts like an injection | {{R('z_t_e45','Base','FY26'):px2}} | {{R('z_t_e45_t','Base','FY26'):px2}} | Watch |
+| Board certain to stop after a failure | {{R('z_t_s100','Base','FY26'):px2}} | {{R('z_t_s100_t','Base','FY26'):px2}} | Too dear |
+| Buyer pays $950M | {{R('z_t_to950','Base','FY26'):px2}} | {{R('z_t_to950_t','Base','FY26'):px2}} | Too dear |
+| Eye trial 35.5%, as for all eye drugs | {{R('z_t_e355','Base','FY26'):px2}} | {{R('z_t_e355_t','Base','FY26'):px2}} | Too dear |
+| Buyer 40% of the time | {{R('z_t_t40','Base','FY26'):px2}} | {{R('z_t_t40_t','Base','FY26'):px2}} | Too dear |
+| Heart trial 30% | {{R('z_t_art30','Base','FY26'):px2}} | {{R('z_t_art30_t','Base','FY26'):px2}} | Too dear |
+| Buyer 30% of the time | {{R('z_t_t30','Base','FY26'):px2}} | {{R('z_t_t30_t','Base','FY26'):px2}} | Too dear |
+| Discount rate 9% | {{R('z_t_w9','Base','FY26'):px2}} | {{R('z_t_w9_t','Base','FY26'):px2}} | Too dear |
+| Spending of $80M a year after a failure | {{R('z_t_c80','Base','FY26'):px2}} | {{R('z_t_c80_t','Base','FY26'):px2}} | Too dear |
+| **As modelled** | **{{V('val','W'):px2}}** | **{{ZV('start',2):px2}}** | **Too dear** |
+| Discount rate 13% | {{R('z_t_w13','Base','FY26'):px2}} | {{R('z_t_w13_t','Base','FY26'):px2}} | Too dear |
+| Eye trial 19%, the record alone | {{R('z_t_e19','Base','FY26'):px2}} | {{R('z_t_e19_t','Base','FY26'):px2}} | Too dear |
 | Costs 10% higher | {{R('z_t_c110','Base','FY26'):px2}} | {{R('z_t_c110_t','Base','FY26'):px2}} | Too dear |
-| Heart trial 10% | {{R('z_t_art10','Base','FY26'):px2}} | {{R('z_t_art10_t','Base','FY26'):px2}} | Too dear |
-| Buyer pays $800M | {{R('z_t_to800','Base','FY26'):px2}} | {{R('z_t_to800_t','Base','FY26'):px2}} | Too dear |
-| Buyer 20% of the time | {{R('z_t_t20','Base','FY26'):px2}} | {{R('z_t_t20_t','Base','FY26'):px2}} | Too dear |
+| Buyer pays $375M, the middle of the six eye deals | {{R('z_t_to375','Base','FY26'):px2}} | {{R('z_t_to375_t','Base','FY26'):px2}} | Too dear |
+| Buyer 10% of the time | {{R('z_t_t10','Base','FY26'):px2}} | {{R('z_t_t10_t','Base','FY26'):px2}} | Too dear |
 | No second use | {{R('z_t_sec0','Base','FY26'):px2}} | {{R('z_t_sec0_t','Base','FY26'):px2}} | Too dear |
-| Buyer pays only what the pill is worth | {{R('z_t_worth','Base','FY26'):px2}} | {{R('z_t_worth_t','Base','FY26'):px2}} | Too dear |
 | Eye trial certain to fail, heart door still open | {{R('z_t_e0','Base','FY26'):px2}} | {{R('z_t_e0_t','Base','FY26'):px2}} | Too dear |
 
-I also drew eight inputs apart, each low, middle or high. In eight mixes of ten the value lies between {{R('z_s_lo10','Base','FY26'):px2}} and {{R('z_s_hi90','Base','FY26'):px2}}. It is above the price in {{R('z_s_above','Base','FY26'):p}} of them.
+I also drew eight inputs apart, each low, middle or high. In eight mixes of ten the value lies between {{R('z_s_lo10','Base','FY26'):px2}} and {{R('z_s_hi90','Base','FY26'):px2}}. It is above the price in under 1% of them.
 
 ## Catalysts and entry
 
@@ -208,9 +208,11 @@ I also drew eight inputs apart, each low, middle or high. In eight mixes of ten 
 
 The registry has the last sight test in November 2027. I allow two months to clean the data and holidays. The trial already slipped once, from mid-2027.
 
-**What to do.** Nothing at this price. If the shares fall to {{ZV('start',2):px2}} with the facts unchanged, a small first position makes sense. It must be small enough to lose. A win is no promise of a bargain either, because the shares would jump before you could buy.
+**What to do.** Nothing at this price, and no need to hurry before the eye result. If the shares fall to {{ZV('start',2):px2}} with the facts unchanged, a small first position makes sense. It must be small enough to lose. A win is no promise of a bargain either, because the shares would jump before you could buy.
 
 ## Main risks
+
+{{HALF}}
 
 **If I am wrong, this is how.** It is February 2028. The pill added five letters and was found in eye fluid. The company is worth $700M and two drugmakers are bidding. I leaned too hard on five old pills that hit other targets, and I ignored what crowds pay for a win.
 
@@ -218,7 +220,7 @@ The registry has the last sight test in November 2027. I allow two months to cle
 
 **What would change my mind.**
 
-- Proof that the pill reaches the human retina. From {{R('z_need_top_pe','Base','FY26'):p}} odds the shares would be a buy.
+- Proof that the pill reaches the human retina. At 45% odds my value would be {{R('z_t_e45','Base','FY26'):px2}}: a Watch on price, not yet a buy.
 - A board promise to return cash if the eye trial fails. It would help, but certain closure lifts my value only to {{R('z_t_s100','Base','FY26'):px2}}.
 - A partner that pays for the eye work up front.
 

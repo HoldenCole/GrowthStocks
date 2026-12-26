@@ -1,0 +1,125 @@
+{
+ "written": "26 December 2026, before any run of the changed model. Inputs are from the last run of the old model (24 December 2026); the ExitMultiple tab works them out live",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version). Formula: python3 shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth, gross margin and operating margin come from sales and costs. The multiple moves the share price path and so the share count, which does not feed back",
+ "cases": {
+  "Bear FY31": {
+   "growth_that_year": 0.0148,
+   "growth_next_year": 0.0187,
+   "gross_margin": 0.3326,
+   "operating_margin_after_stock_pay": -0.0427,
+   "formula_middle_before_industry_ratio": 1.97,
+   "with_industry_ratio": 2.08,
+   "bear_factor": 0.8,
+   "rule_result": 1.66,
+   "old_multiple_ev_sales": 1.92
+  },
+  "Base FY31": {
+   "growth_that_year": 0.1197,
+   "growth_next_year": 0.0961,
+   "gross_margin": 0.3858,
+   "operating_margin_after_stock_pay": 0.1124,
+   "formula_middle_before_industry_ratio": 3.2,
+   "with_industry_ratio": 3.37,
+   "bear_factor": 1,
+   "rule_result": 3.37,
+   "old_multiple_ev_sales": 4.26
+  },
+  "Bull FY31": {
+   "growth_that_year": 0.2212,
+   "growth_next_year": 0.1966,
+   "gross_margin": 0.4662,
+   "operating_margin_after_stock_pay": 0.24,
+   "formula_middle_before_industry_ratio": 5.75,
+   "with_industry_ratio": 6.06,
+   "bear_factor": 1,
+   "rule_result": 6.06,
+   "old_multiple_ev_sales": 8.03
+  },
+  "Bear FY36": {
+   "growth_that_year": 0.0241,
+   "growth_next_year": 0.025,
+   "gross_margin": 0.3022,
+   "operating_margin_after_stock_pay": -0.0759,
+   "formula_middle_before_industry_ratio": 1.92,
+   "with_industry_ratio": 2.02,
+   "bear_factor": 0.8,
+   "rule_result": 1.62,
+   "old_multiple_ev_sales": 1.6
+  },
+  "Base FY36": {
+   "growth_that_year": 0.1196,
+   "growth_next_year": 0.1117,
+   "gross_margin": 0.4308,
+   "operating_margin_after_stock_pay": 0.2014,
+   "formula_middle_before_industry_ratio": 4.1,
+   "with_industry_ratio": 4.32,
+   "bear_factor": 1,
+   "rule_result": 4.32,
+   "old_multiple_ev_sales": 4.4
+  },
+  "Bull FY36": {
+   "growth_that_year": 0.1168,
+   "growth_next_year": 0.1091,
+   "gross_margin": 0.5227,
+   "operating_margin_after_stock_pay": 0.3163,
+   "formula_middle_before_industry_ratio": 5.56,
+   "with_industry_ratio": 5.86,
+   "bear_factor": 1,
+   "rule_result": 5.86,
+   "old_multiple_ev_sales": 6.93
+  }
+ },
+ "how_old_was_set": {
+  "Bear": "8 times EBITDA before stock pay, half weight; the other half is a break-up at 8 times Iridium EBITDA and 1.5 times launch and satellite sales",
+  "Base": "15 times EBITDA before stock pay: Iridium 8, the rest 22",
+  "Bull": "22 times: Iridium 11, the rest 28"
+ },
+ "margins_checked": {
+  "gross_margin": "Full cost: 75% of depreciation, 70% of purchase amortization and 26% of stock pay are in cost of sales. Base 39% in 2031, 36% in 2026",
+  "operating_margin": "After stock pay (4.8% of sales in the base in 2031) and depreciation. Base 11% in 2031 against a loss now; bull 24%. The base needs Neutron to fly eight times and never fail"
+ },
+ "bear": "0.8 times, not 0.5: Rocket Lab loses money today but sells far more than $100M. The break-up half of the bear keeps its own value",
+ "exception": {
+  "used": false,
+  "why": "The Iridium half could argue for a lower multiple, because its network must be replaced. That is a mix of businesses, not a fact that three named companies share. The industry ratio already has Viasat and Globalstar in it"
+ },
+ "industry_ratio": {
+  "ratio": 1.1727,
+  "factor_to_the_power_one_third": 1.055,
+  "peers": 13,
+  "file": "industry_peers.csv",
+  "how_chosen": "All eleven in the Comps tab before 26 December, plus Teledyne and Howmet, which the old multiple named",
+  "when_chosen": "2026-12-26T01:54:19Z, before growth forecasts were fetched and before any ratio was computed. I had seen their EV/sales, because the model already listed them",
+  "notes": "Leases left out of enterprise value, as in the model's own debt; with them the ratio is 1.20. SpaceX is held at 40 times sales by the script. The middle one is Karman or Firefly, so neither SpaceX nor Globalstar moves it"
+ },
+ "own_peer_multiples_for_the_test": {
+  "Bear": 1.92,
+  "Base": 4.26,
+  "Bull": 8.03,
+  "as_ebitda_before_stock_pay": [
+   8,
+   15,
+   22
+  ]
+ },
+ "shares": {
+  "counted_today_m": 737.1,
+  "before": {
+   "Bear": 1.09,
+   "Base": 1.03,
+   "Bull": 1.02
+  },
+  "own_five_year_record": "449.2M on 9 November 2021 to 632.0M on 4 November 2026 (cover pages, data.sec.gov): 1.41 times, before the 42M for Iridium",
+  "change": "Base to 1.3 times (past companies), bull to 1.2 (their best fifth), on the 737M that already count Iridium. Equal numbers of shares sold in 2028 to 2031, at the lower of the market path and the case's own worth; the money stays as cash",
+  "bear": "The bear sells shares when cash runs short. The count must reach 1.2 times; checked in the run"
+ },
+ "big_idea_shares": "Was 900: base shares in FY36 (781) plus 15%. Same rule with the new base count",
+ "bear_against_the_record": {
+  "row": "Value over 20 times sales, worst 35%: 0.08 of the start price. Loss, sales of $100M or more, worst 35%: 0.59",
+  "mine_before": 0.06,
+  "reading": "Rocket Lab sells at about 24 times trailing sales with Iridium counted, so the first row applies. Close to the record. Left as it is"
+ },
+ "chance_of_losing_half": "Worked out by shared/scripts/half.py, the same sum for every company"
+}

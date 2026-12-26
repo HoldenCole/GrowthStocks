@@ -358,3 +358,7 @@ So the one change I made after seeing a result took 3.7 off. The word was Avoid 
 | Unbilled work falling to 25% of sales | 17.8 | -0.1 |
 
 **Is the report of 24 February 2027 an event that could move the range to the price?** I say no. I expect car software of about 52M. For the top of the range to reach 42.58, the fee must be about SEK 57 in base and bull. That is a quarter of about 65M, 30% above the third quarter. One such quarter could not be read: the company does not say how many cars or how much is one-off. I would not put all of it in the fee. So there is no event.json and no strict.json.
+
+## 8. Sale multiples by the shared rule, 26 December 2026
+
+Sections 1 to 7 describe the model of 24 December and keep its numbers. The 2031 multiples since then are 3.25 (base) and 4.61 (bull) times sales, not 8.5 and 13 times EBITDA. The inputs, the ten peers and the test are in `data/processed/multiple_inputs.json`, `data/processed/industry_peers.csv` and the ExitMultiple tab. Weighted value 23.0, start buying 19.2 to 31.0, Avoid. For the top of the range to reach the price, the fee must now be about SEK 52 in base and bull, or about 60M of car software a quarter.
