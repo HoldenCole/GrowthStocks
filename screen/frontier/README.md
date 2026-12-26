@@ -273,6 +273,18 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | FlexQube (FLEXQ, Stockholm) | Self-driving carts that move goods in warehouses | SEK 31.70 | [Research](../../companies/FLEXQ/data/research.md) done, model being built. Rough range SEK 33 to 55, but a 48% chance of a case worth about SEK 3. One unnamed US online store brought most of the growth, and its next order of about $26M is not signed |
 | Elsight (ELS, Australia) | Keeps drones connected far away | A$1.32 | Look again at its January update: third-quarter sales missed its own plan |
 
+## Fifteenth search: US companies with one result that decides
+
+[Full page](dated_us.md), [all inputs](dated_us.csv). It started from 5,300 US listings, read 766 by eye and summed 14. **Nothing is clearly cheap.** For 13 of the 14 the price needs better odds than past cases had. These are quick sums, not models.
+
+| Name | What it does | Price | State |
+|---|---|---|---|
+| Kodiak AI (KDK, Nasdaq) | Trucks that drive with nobody in the cab | $1.455 | Full research under way. An older rough range is $1.37 to $1.81. New: its driverless Dallas to Houston service started in December. It needs new money by mid-2027 |
+| NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | Full research under way. Rough range $5.36 to $8.25. Permit likely in 2027, but no binding orders, and the first reactor is due about 2030 |
+| Zentalis (ZNTL, Nasdaq) | A cancer pill | $1.24 | Fairly priced for its odds: rough range $1.20 to $1.31 before a trial result in the first half of 2027. Not a frontier company |
+| Satellogic (SATL, Nasdaq) | Daily pictures of the whole Earth | $2.71 | Rough range $1.76 to $2.56. Look again if new satellites work or the price falls |
+| Ocugen, ProKidney | Eye gene therapy; a patient's own kidney cells | $0.87; $1.26 | Too dear for the odds; both need much more money |
+
 ## Sixteenth search: all of Switzerland
 
 [Full page](switzerland.md), [all inputs](switzerland.csv). It read 300 listings (some companies twice) and studied 19 closely. **Switzerland has few frontier stocks:** its good small companies mostly supply chip and drug plants, and the truly new things are nearly all drugs. These are quick sums, not models.

@@ -93,6 +93,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'FLEXQ':('FlexQube', None, 'a/STO-FLEXQ', 'SEK', 'IWM'),
  'MLTX':('MoonLake', 1821586, 's/MLTX', 'USD', 'XBI'),
  'SENS':('Sensirion', None, 'a/SWX-SENS', 'CHF', 'IWM'),
+ 'KDK':('Kodiak AI', 1853138, 's/KDK', 'USD', 'IWM'),
+ 'NNE':('NANO Nuclear', 1923891, 's/NNE', 'USD', 'IWM'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
