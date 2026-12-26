@@ -133,7 +133,7 @@ Source: [SEC data](https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
 | Third quarter 2026, in the market | 1.53M | about $14.72 (worked out) |
 
 - Shares grew from 23.7M at the end of 2021 to 32.1M, 1.35 times.
-- **More is ready.** On 18 November 2026 the market program was raised to 150M, and a new 200M shelf took force on 17 December ([filing](https://www.sec.gov/Archives/edgar/data/1285550/000119312526467272/clpt-20261118.htm), [shelf](https://www.sec.gov/Archives/edgar/data/1285550/000168316826008937/clearpoint_s3.htm)). At $7 a share, 34M raised is about 5M new shares.
+- **More is ready.** On 18 November 2026 the market program was raised to 150M, and a new 200M shelf took force on 17 December ([filing](https://www.sec.gov/Archives/edgar/data/1285550/000119312526467272/clpt-20261118.htm), [shelf](https://www.sec.gov/Archives/edgar/data/1285550/000168316826008937/clearpoint_s3.htm)). At $7 a share, the 37M my middle case raises is about 5M new shares.
 
 ## E. Deals
 
@@ -239,6 +239,6 @@ All inference, from two sourced inputs: fee per case (section B) and analysts' s
 | 2.5B, one broker for 2030 | 1,470 | 22M to 37M |
 | 4.0B, the highest, by 2032 | 2,350 | 35M to 59M |
 
-- Price and 2030 sales: [BioPharma Dive](https://www.biopharmadive.com/news/uniqure-huntingtons-four-year-data-gene-therapy-results/831611/). Peak sales: [GEN](https://www.genengnews.com/topics/genome-editing/fda-sets-may-1-pdufa-action-date-for-uniqures-huntingtons-disease-gene-therapy/). The 1.7M is a US list price guess. Discounts and lower prices abroad would mean more patients for the same sales.
+- Price and 2030 sales: [BioPharma Dive](https://www.biopharmadive.com/news/uniqure-huntingtons-four-year-data-gene-therapy-results/831611/). Peak sales: [GEN](https://www.genengnews.com/topics/genome-editing/fda-sets-may-1-pdufa-action-date-for-uniqures-huntingtons-disease-gene-therapy/). The 1.7M is one broker's guess at the net US price, after discounts, as GEN reports it. Lower prices abroad would mean more patients for the same sales.
 - **Room in hospitals.** Fifteen hospitals at one or two cases a week give about 780 to 1,560 a year. Thirty at two a week give about 3,100.
 - **Ten times today's size.** Market value is about 237M, so ten times is about 2.4B. At 5.9 times sales, that needs about 400M of sales, or 350M more than today. At $15,000 to $20,000 a case, that is 17,500 to 23,300 cases a year: 7 to 23 therapies the size of the table's rows. New shares would raise the need further.

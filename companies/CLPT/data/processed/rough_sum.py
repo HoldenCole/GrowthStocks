@@ -18,9 +18,12 @@ d1,t1=topup(30,0,.00375*50); d2,t2=topup(20,0,.0015*50); DEBT=d1+d2+max(0,t1)+ma
 S0=32.054+1.0345*(1-5.96/PRICE)+1.463+.19                                    # basic 21 Oct 2026, options (treasury method), unvested stock units, IRRAS shares held back
 RSU_EXP=[6.1,3.5,1.8,0,0]                                                  # stock pay already counted through the unvested units (11.4 in all)
 C={
-'Bad':dict(odds=.40,core=[.08,.08,.07,.07,.07],hd=[0]*5,other=[0]*5,gm=[.59,.59,.60,.60,.60],opex=[43,41,41,42,43],sbc=[7.5,6.5,6,6,6],g6=.06,minsh=1.5,bearx=.5),
-'Middle':dict(odds=.42,core=[.12,.12,.11,.11,.10],hd=[30,150,300,450,600],other=[0]*5,gm=[.60,.61,.62,.63,.63],opex=[46,48,50.5,53,56],sbc=[8,8.5,9,9.5,10],g6=.11,minsh=1.3,bearx=1),
-'Good':dict(odds=.18,core=[.15,.16,.16,.15,.14],hd=[50,300,700,1100,1500],other=[0,0,0,200,1500],gm=[.61,.63,.65,.66,.67],opex=[47,51,57,64,73],sbc=[8,9,10,11,12],g6=.28,minsh=1.2,bearx=1)}
+'Bad':dict(odds=.35,core=[.08,.08,.07,.07,.07],hd=[0]*5,other=[0]*5,gm=[.59,.59,.60,.60,.60],opex=[43,41,41,42,43],sbc=[7.5,6.5,6,6,6],g6=.06,minsh=1.5,bearx=.5),
+'Middle':dict(odds=.34,core=[.12,.12,.11,.11,.10],hd=[22,112,225,338,450],other=[0]*5,gm=[.60,.61,.62,.63,.63],opex=[46,48,50.5,53,56],sbc=[8,8.5,9,9.5,10],g6=.11,minsh=1.3,bearx=1),
+'Good':dict(odds=.13,core=[.15,.16,.16,.15,.14],hd=[37,220,513,807,1100],other=[0,0,0,200,1500],gm=[.61,.63,.65,.66,.67],opex=[47,51,57,64,73],sbc=[8,9,10,11,12],g6=.28,minsh=1.2,bearx=1)}
+# Huntington patients, all countries, changed 26 December 2026 after uniQure's own model and its outside review (companies/QURE/data/skeptic_raw.md): 2031 was 600 middle and 1,500 good, now 450 and 1,100.
+# Earlier years are scaled by the same factor. 'Few' is the bad case plus 80 patients in 2031, on the middle case's ramp. After an approval: 18 of 60 points few, 29 middle, 13 good, as in that review.
+C={'Bad':C['Bad'],'Few':dict(C['Bad'],odds=.18,hd=[4,20,40,60,80]),'Middle':C['Middle'],'Good':C['Good']}
 SALES26,HD_FEE,OTHER_FEE,CAPEX,DA=48.8,.020,.015,[3,1.5,1.5,1.5,2],2.5
 def run(n,mult=1.0,fee=HD_FEE,cash_worse=1.0):
     c=C[n]; core=SALES26; rows=[]; sales=[]
@@ -61,9 +64,9 @@ if __name__=='__main__':
     print('weighted three cases %.2f; with idea %.2f'%(total()[2],total()[0]))
     f=lambda t,z:print(t,'low %.2f mid %.2f top %.2f (high multiples %.2f, 7%% test %.2f)'%z)
     f('RANGE',zone())
-    win=dict(Bad=.05/.60,Middle=.37/.60,Good=.18/.60); f('approved',zone(odds=win,io=.05)); lose=dict(Bad=.35/.40,Middle=.05/.40,Good=0); f('refused',zone(odds=lose,io=0))
-    f('fee 25k',zone(fee=.025)); f('fee 40k',zone(fee=.040)); f('cash use +30%',zone(cash_worse=1.3)); f('good odds 28, bad 30',zone(odds=dict(Bad=.30,Middle=.42,Good=.28)))
-    q3=dict(Bad=.30,Middle=.47,Good=.23); f('odds of the quick sum (30/47/23)',zone(odds=q3)); f('no big idea',zone(io=0)); f('double the big idea odds',zone(io=.06))
+    win=dict(Bad=0,Few=.18/.60,Middle=.29/.60,Good=.13/.60); f('approved',zone(odds=win,io=.05)); lose=dict(Bad=.35/.40,Few=0,Middle=.05/.40,Good=0); f('refused',zone(odds=lose,io=0))
+    f('fee 25k',zone(fee=.025)); f('fee 40k',zone(fee=.040)); f('cash use +30%',zone(cash_worse=1.3)); f('ten points from bad to good',zone(odds=dict(Bad=.25,Few=.18,Middle=.34,Good=.23)))
+    q3=dict(Bad=.30*.35/.53,Few=.30*.18/.53,Middle=.47,Good=.23); f('odds of the quick sum (30/47/23)',zone(odds=q3)); f('no big idea',zone(io=0)); f('double the big idea odds',zone(io=.06))
     for r in(.10,.11): R=r; IDEA['v']=IDEA['p10']/(1+R)**10; f(f'rate {r}',zone())
     R=.10; IDEA['v']=IDEA['p10']/(1+R)**10; f('quick-sum odds and 10% rate',zone(odds=q3))
     # further tests, back at the 12% rate
@@ -73,10 +76,14 @@ if __name__=='__main__':
         for n in C: C[n]['core'][0]+=d
         f(f'2027 core growth {d:+.0%} in every case',zone())
         for n in C: C[n]['core'][0]-=d
-    b=run('Bad'); print('bad case lifted to 0.26 of the price: fair value +%.2f'%(.97*.40*(.26*PRICE-b['p5'])/(1+R)**5))
+    print('bad and few cases lifted to 0.26 of the price: fair value +%.2f'%(.97*sum(C[n]['odds']*(.26*PRICE-run(n)['p5']) for n in('Bad','Few'))/(1+R)**5))
     import half
     x={n:half.lost(run(n)['p5']/PRICE,'loser') for n in C}; own=sum(C[n]['odds']*x[n] for n in C); print('lost half: own %.2f record .52 middle %.2f'%(own,(own+.52)/2))
     for m,t in((2.5,'IRRAS'),(4.7,'Paragon 28'),(5.9,'Silk Road'),(10,'Nalu')): print('sale at %.1f times 2026 sales, notes repaid at 125%%: %.2f a share (%s)'%(m,(m*SALES26+CASH0-62.5)/S0,t))
     for a in(.4,.6,.8):
         k=zone(odds=win,io=.05); l=zone(odds=lose,io=0); print('chance of approval %.0f%%: fair value %.2f'%(a*100,a*k[1]+(1-a)*l[1]))
     print('cash gone, years from 30 Sep 2026: last-12-month use 33.2 -> %.2f; Q3 use 5.11 plus lab and equipment 0.26 a quarter -> %.2f'%(CASH0/33.2,CASH0/(4*5.37)))
+    h=C['Middle']['hd']; o5=C['Middle']['odds']; m=run('Middle')['v']; C['Middle']['hd']=[0]*5; z=run('Middle')['v']; C['Middle']['hd']=h
+    print('middle case with no Huntington patients %.2f instead of %.2f; used for the 5 points after a refusal: today %.2f, refused %.2f lower'%(z,m,.97*.05*(m-z),.05/.40*(m-z)))
+    for n in C: C[n]['hd']=[a*.75 for a in C[n]['hd']]
+    f('Huntington patients 25% lower',zone())

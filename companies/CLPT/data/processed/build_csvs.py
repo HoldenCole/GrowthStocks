@@ -52,9 +52,9 @@ C+=[['Free cash flow, last 12 months','2026-09-30',-33.2,'inference',X],['Secure
 w('cash_debt.csv',['item','period','usd_million','type','source_url'],C)
 w('events.csv',['date_or_window','event','what_it_could_change','status','source_url'],[
 ['2026-12-31','Right to draw 25 million more of notes lapses','Cash runway','No draw announced in the filings read',Q3+'R18.htm'],
-['2027-01 (second week, expected)','First sales figure for 2026 and forecast for 2027','Growth without purchases; five points of 2027 growth move fair value by about 0.35 a share','Expected from past practice and the October call; no date announced',WB3],
+['2027-01 (second week, expected)','First sales figure for 2026 and forecast for 2027','Growth without purchases; five points of 2027 growth move fair value by about 0.40 a share','Expected from past practice and the October call; no date announced',WB3],
 ['before 2027-05-01','FDA advisory committee on AMT-130','Odds of approval','Tentative, no date',GEN],
-['2027-05-01','FDA decision date for AMT-130','Range 5.15 to 9.00 if approved, 0.61 to 1.26 if refused (event-day money, inference)','Set',GEN],
+['2027-05-01','FDA decision date for AMT-130','Range 3.69 to 6.53 if approved, 0.58 to 1.23 if refused (event-day money, inference)','Set',GEN],
 ['after acceptance, date MISSING','FDA filing for ClearPoint device to go with AMT-130','Whether the device is ready on day one','Planned by management',WB3],
 ['2027-04 to 2027-09','Small trials end: AVB-101, RNDP-001','Little','Trial records',CT+'NCT06064890'],
 ['2028-08 to 2029-02','Main results: AB-1005 Phase 2, bemdaneprocel, sasineprocel, rezanecel','Second and third therapy','Trial records',CT+'NCT06944522'],
