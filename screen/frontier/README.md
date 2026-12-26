@@ -326,6 +326,8 @@ The main cause is the sale multiple in my middle cases: 3.5 times sales against 
 | Redwire (RDW, NYSE) | Parts for spacecraft, and drones | $6.32 | Too dear: $3.15 to $4.42 |
 | Kopin (KOPN, Nasdaq) | Tiny displays for helmets and sights | $2.80 | Too dear: $0.70 to $0.98 |
 
+York Space Systems (YSS, NYSE), set aside before on quick notes, gets a full study: $4.14 is inside its rough range of $3.91 to $6.18 even with the good odds halved.
+
 ## Eighteenth search: signed orders in the US
 
 [Full page](signed_orders.md), [all inputs](signed_orders.csv). It screened 3,682 US companies for signed work not yet delivered and read 94 one by one. **Nothing here to buy, and no new name earns a place.** The strict past test had six cases, too few to decide. In a wider one, 38 cases averaged +66% over three years against +27%, but only 47% beat their group: a few winners made the gap. These are quick sums, not models.

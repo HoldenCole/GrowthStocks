@@ -100,6 +100,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'QS':('QuantumScape', 1811414, 's/QS', 'USD', 'LIT'),
  'SPIR':('Spire Global', 1816017, 's/SPIR', 'USD', 'ITA'),
  'PHVS':('Pharvaris', 1830487, 's/PHVS', 'USD', 'XBI'),
+ 'YSS':('York Space Systems', 2086587, 's/YSS', 'USD', 'ITA'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
