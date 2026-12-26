@@ -75,6 +75,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  '6387': ('SAMCO', None, 'a/TYO-6387', 'JPY', 'SOXX'),
  '6526': ('Socionext', None, 'a/TYO-6526', 'JPY', 'SOXX'),
  'SCTX':('Scribe Therapeutics', 1853921, 's/SCTX', 'USD', 'XBI'),
+ 'JOBY':('Joby Aviation', 1819848, 's/JOBY', 'USD', 'ITA'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),

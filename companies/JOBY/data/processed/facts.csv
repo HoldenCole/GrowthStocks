@@ -1,0 +1,150 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px,Share price close,3.60,USD,2026-12-24,reported,https://stockanalysis.com/stocks/joby/history/,market data
+px_high,High close in 5 years,20.39,USD,2025-08-04,reported,https://stockanalysis.com/stocks/joby/history/,market data
+px_low26,Lowest 2026 price,3.35,USD,2026-12-16,reported,https://stockanalysis.com/stocks/joby/history/,market data
+mcap,Market value on shares of 2 Nov,3660,USD_millions,2026-12-24,inference,calculated from rows in this file,1016.642M x 3.60
+sh_out,Shares outstanding,1016642259,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,cover page
+sh_sep,Shares outstanding,1013047718,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+sh_feb25,Shares outstanding,787816925,shares,2025-02-24,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001819848.json,10-K cover; count +29% to 2 Nov 2026
+rsu,Unvested RSUs,54635770,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R19.htm,average grant value 9.34; 2026 performance awards not split out
+opt,Options outstanding,4899866,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R68.htm,
+opt_strike,Average option strike,0.76,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,year-end figure; September figure not disclosed
+early_ex,Unvested early-exercised options,445552,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R68.htm,
+rsa,Unvested restricted shares,334803,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R68.htm,
+conv_sh,Shares if notes convert,48634374,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R68.htm,out of the money at 14.19
+delta_w,Delta warrant tranche 2,5833333,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,strike 12; needs a milestone; expires Oct 2032
+delta_k,Delta warrant strike,12,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+earnout,Sponsor earn-out shares total,17130000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,20% steps at 12 (vested Jul 2025) / 18 / 24 / 32 / 50; forfeited Aug 2031
+earnout_unv,Sponsor earn-out shares not vested,13704000,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,probably already inside shares outstanding: weighted Q3 count is below the 30 June count
+pubw,Public warrants outstanding,0,warrants,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,14234861 expired 10 Aug 2026
+full,Shares incl. RSUs and options by treasury method,1075.1,millions,2026-12-24,inference,calculated from rows in this file,"at 3.60; leaves out notes, Delta, Toyota, Resonant"
+full_res,Same plus Resonant shares,1081.8,millions,2026-12-24,inference,calculated from rows in this file,plus 6.69M at 7.4752
+full_toy,Same plus Toyota tranche 2,1131.5,millions,2026-12-24,inference,calculated from rows in this file,plus 49.70M for 250M cash
+toy2_sh,Toyota tranche 2 shares,49701790,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,5.03 each; not closed
+toy2_usd,Toyota tranche 2 cash,250,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,closes only after exclusive supply and license agreements
+toy_total,Toyota total incl. tranche 2,894,USD_millions,2024-10-02,reported,https://iotworldtoday.com/flying-vehicles/air-taxi-company-getting-500m-more-from-toyota-894m-total,"secondary, not checked at source; secondary; search extract only"
+cash,Cash and equivalents,521.527,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+sti,Short-term investments,1676.339,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+cash_all,Cash plus short-term investments,2197.866,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+notes,"0.75% convertible notes, face",690,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R14.htm,due 15 Feb 2032
+notes_cp,Conversion price,14.19,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R14.htm,callable from 20 Feb 2029
+notes_fv,Notes fair value,494.6,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R14.htm,
+cap_px,Capped call cap price,22.70,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R17.htm,
+cap_cost,Capped call cost,63.3,USD_millions,2026-02,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R17.htm,
+mort,Mortgage on Ohio plant,30.75,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R14.htm,6.784% interest-only to Mar 2036
+ltd,Long-term debt carrying value,702.571,USD_millions,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm,
+netcash,Cash less face value of debt,1477.1,USD_millions,2026-09-30,inference,calculated from rows in this file,
+netcash_res,Same less Resonant cash,1027.1,USD_millions,2026-09-30,inference,calculated from rows in this file,pro forma; deal not closed
+netcash_ver,Same less Aerosonic verdict,910.2,USD_millions,2026-09-30,inference,calculated from rows in this file,verdict under challenge; not reserved
+atm,Share sale program,750,USD_millions,2026-08-11,reported,https://www.sec.gov/Archives/edgar/data/1819848/000162828026055505/joby-20260808.htm,fee up to 3%
+atm_used,Shares sold under it,20174525,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R17.htm,net 128.2M; gross 130.0M
+atm_left,Program left,620,USD_millions,2026-09-30,inference,calculated from rows in this file,about 191M shares at 3.24 (3.60 less 10%)
+eq_feb26,Public offering Feb 2026,52863437,shares,2026-02-02,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R17.htm,11.35 each; net 576.3M
+eq_oct25,Public offering Oct 2025,35075000,shares,2025-10,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,16.85 each; net 575.9M
+eq_dec24,ATM Dec 2024,29950799,shares,2024-12,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,net 282.4M
+rev23,Revenue,1.032,USD_millions,FY2023,reported,processed/accounts.csv (sources there),
+rev24,Revenue,0.136,USD_millions,FY2024,reported,processed/accounts.csv (sources there),
+rev25,Revenue,53.425,USD_millions,FY2025,reported,processed/accounts.csv (sources there),Blade from 29 Aug 2025
+rev9m26,Revenue,117.974,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R4.htm,
+rev_ltm,Revenue last 12 months,148.810,USD_millions,LTM Sep 2026,inference,processed/accounts.csv (sources there),sum of four quarters
+opl25,Operating loss,-719.591,USD_millions,FY2025,reported,processed/accounts.csv (sources there),
+opl9m,Operating loss,-772.560,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R4.htm,
+rd9m,Research and development,580.731,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R4.htm,
+sga9m,"Selling, general and administrative",223.683,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R4.htm,
+sbc25,Stock pay,127.887,USD_millions,FY2025,reported,processed/accounts.csv (sources there),
+sbc9m,Stock pay,150.681,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R8.htm,R&D 107.4; SG&A 43.2
+sbc_unrec,Unrecognized stock pay,302.0,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,over 2.5 years; do not count again if RSUs are in the share count
+da9m,Depreciation and amortization,34.945,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R8.htm,
+people9m,People costs without stock pay,353.339,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R22.htm,
+ebitda_q3,Adjusted EBITDA,-207.9,USD_millions,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,company definition
+opcf9m,Operating cash flow,-486.219,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R8.htm,
+opcf_ltm,Operating cash flow last 12 months,-639.4,USD_millions,LTM Sep 2026,inference,processed/accounts.csv (sources there),
+capex9m,Capital spending,131.299,USD_millions,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R8.htm,includes Ohio plant
+use25,"Use of cash, company definition",539,USD_millions,FY2025,reported,https://cdn.sanity.io/files/h5mp19kq/production/ee287b22d00cb5e95d9c5f7db7401689b1150fed.pdf,Q4 2025 shareholder letter
+use_h1,"Use of cash, company definition",365,USD_millions,H1 2026,reported,https://cdn.sanity.io/files/h5mp19kq/production/82d946860e0adebf49ea181a8d19463a98c412a9.pdf,Q2 2026 letter; leaves out 32M for Ohio
+use_q3,"Use of cash, company definition",195,USD_millions,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,
+g_use_lo,Use of cash guide low,385,USD_millions,H2 2026,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,
+g_use_hi,Use of cash guide high,415,USD_millions,H2 2026,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,
+g_rev_lo,Revenue guide low,135,USD_millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,was 105 then 115
+g_rev_hi,Revenue guide high,140,USD_millions,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,was 115 then 125
+nol_fed,Federal tax losses,1662.0,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R84.htm,
+nol_st,State tax losses,601.0,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R84.htm,
+nol_for,Foreign tax losses,58.4,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R84.htm,
+rdcred,Federal R&D credits,105.1,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R84.htm,
+val_all,Valuation allowance,736.0,USD_millions,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R84.htm,
+c_rev26,Consensus revenue,138.95,USD_millions,FY2026,consensus,https://stockanalysis.com/stocks/joby/forecast/,
+c_rev27,Consensus revenue,198.13,USD_millions,FY2027,consensus,https://stockanalysis.com/stocks/joby/forecast/,does not clearly include Resonant
+c_rev28,Consensus revenue,400.5,USD_millions,FY2028,consensus,FMP connector: financial-estimates JOBY annual,range 267 to 611
+c_rev29,Consensus revenue,941.9,USD_millions,FY2029,consensus,FMP connector: financial-estimates JOBY annual,range 735 to 1335
+c_rev30,Consensus revenue,1921.2,USD_millions,FY2030,consensus,FMP connector: financial-estimates JOBY annual,range 1499 to 2723; 4 analysts on EPS
+c_eps30,Consensus EPS,-0.365,USD,FY2030,consensus,FMP connector: financial-estimates JOBY annual,4 analysts
+c_tgt,Average price target,8.84,USD,2026-12-26,consensus,https://stockanalysis.com/stocks/joby/forecast/,11 analysts; median 7; range 4 to 18; rating Hold
+short,Short interest,136.53,millions_shares,2026-12,reported,https://stockanalysis.com/stocks/joby/statistics/,19.58% of float
+beta,Beta,2.86,ratio,2026-12-26,reported,https://stockanalysis.com/stocks/joby/statistics/,data site
+s4_joby,"Stage 4 done, Joby side",0.83,share,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,company claim; 0.80 on 20 Feb 2026
+s4_faa,"Stage 4 done, FAA side",0.78,share,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,company claim; 0.73 on 20 Feb 2026
+s5_joby,"Stage 5 done, Joby side",0.25,share,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,company claim; 0.12 on 20 Feb 2026
+s5_faa,"Stage 5 done, FAA side",0.14,share,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,company claim; 0.04 on 20 Feb 2026
+tia_plan,FAA pilot training and Joby TIA test flights expected,2027.25,year_midpoint,H1 2027,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,first half of 2027; no certificate date given
+tia_first,First stated window for FAA test flights,2026.1,year,2025-02-26,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000181984825000193/joby-8kx20250226xex99_2.htm,"""within 12 months"""
+launch_2021,First service in 2021 plan,2024,year,2021-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,certificate 2023
+tia_epic,"TIA to certificate, Epic E1000",4,months,2019,inference,https://generalaviationnews.com/2019/11/07/epic-aircrafts-e1000-certified,Jul 2019 to 6 Nov 2019; search extracts
+tia_sf50,"TIA to certificate, Cirrus SF50",14,months,2015-2016,inference,https://generalaviationnews.com/2015/08/29/cirrus-jet-enters-final-stages-towards-certification,Aug 2015 to 28 Oct 2016
+tia_honda,"TIA to certificate, HondaJet",24,months,2013-2015,inference,https://en.wikipedia.org/wiki/Honda_HA-420_HondaJet,Dec 2013 to Dec 2015
+tia_aw609,"TIA to certificate, AW609 tiltrotor",21,months_so_far,2025-03 to 2026-12,inference,https://flightglobal.com/helicopters/aw609-inches-closer-to-certification-with-start-of-type-inspection-flights/162152.article,not finished; last status read is Feb 2026
+seats,Passenger seats,4,seats,2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,company claim; plus one pilot
+payload,Cargo instead of passengers,1000,pounds,2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,company claim
+range_mi,Target range,100,miles,2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,"company claim; ""up to""; the 2021 plan said over 150"
+speed,Top speed,200,mph,2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,"company claim; ""up to"""
+mtow,Maximum weight in FAA criteria,4800,pounds,2024-03-08,reported,https://www.govinfo.gov/content/pkg/FR-2024-03-08/html/2024-04690.htm,2021 plan
+noise_to,"Noise at takeoff and landing, 100 m",65,dBA,2022-05,reported,https://www.jobyaviation.com/news/joby-confirms-revolutionary-low-noise-footprint-following-nasa-testing,company claim; below this; NASA helped measure
+noise_fly,"Noise overhead at 500 m, 100 knots",45.2,dBA,2022-05,reported,https://www.jobyaviation.com/news/joby-confirms-revolutionary-low-noise-footprint-following-nasa-testing,company claim; search extract
+batt,Battery cycles in the laboratory,10000,flights,2025,reported,https://verticalmag.com/features/joby-10000-flight-cycle-evtol-battery/,company claim; about 26 miles each; equals 1500 to 2000 full cycles
+charge,Charge time between flights,10,minutes,2025,reported,https://www.fastcompany.com/91450658/joby-air-taxi-airport-transit,"secondary, not checked at source; secondary; search extract"
+cost_ac,Aircraft cost at scale,1.3,USD_millions,2021-02-24,reported,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,company claim; range 0.9 to 2.1; no actual cost published since
+rev_ac,Net revenue per aircraft per year,2.2,USD_millions,2021-02-24,reported,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,company claim; 7 flight hours a day; 2.3 passengers average
+prof_ac,Profit per aircraft per year,1.0,USD_millions,2021-02-24,reported,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,company claim
+price_sm,Price per passenger mile,3.00,USD,2021-02-24,reported,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,company claim
+cost_sm,Cost per seat mile,0.86,USD,2021-02-24,reported,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,company claim; per available seat mile
+heli_sm,Light helicopter cost per seat mile,2.44,USD,2021,reported,https://backend.ainonline.com/news-article/2021-11-15/counting-cost-urban-air-mobility-flights,"secondary, not checked at source; secondary; H125 with 4 passengers; search extract"
+nasa_px,"NASA study price per passenger mile, five seats",6.25,USD,2018-11-21,reported,https://ntrs.nasa.gov/api/citations/20190001472/downloads/20190001472.pdf,near term; plus or minus 50%
+sale_px,Sale price per aircraft with services,5.0,USD_millions,2025-06,inference,https://www.jobyaviation.com/news/abdul-latif-jameel-and-joby-agree-to-explore-opportunities/,about 1B for up to 200; memorandum only
+marina,Marina output capacity,24,aircraft_per_year,2025,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,company claim
+dayton,Dayton output capacity,500,aircraft_per_year,no date,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,"company claim; ""up to"", over time"
+rate27,Planned output,4,aircraft_per_month,2027,guidance,https://cdn.sanity.io/files/h5mp19kq/production/ee287b22d00cb5e95d9c5f7db7401689b1150fed.pdf,doubling from two
+built,Aircraft in production,17,aircraft,2026-08,reported,https://cdn.sanity.io/files/h5mp19kq/production/82d946860e0adebf49ea181a8d19463a98c412a9.pdf,"company claim; five flying, 12 more in production"
+plan26_ac,Aircraft in service planned for 2026,963,aircraft,2021-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,actual paid air taxi service: none
+plan26_rev,Revenue planned for 2026,2050,USD_millions,2021-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,actual guide 135 to 140
+plan10_rev,Revenue about ten years out,20000,USD_millions,2021-02-24,guidance,https://www.sec.gov/Archives/edgar/data/1819848/000119312521053632/d135823dex992.htm,14000 aircraft; 35% EBITDA margin
+mkt_un,US market with no limits,500,USD_billions,2018-11-21,reported,https://ntrs.nasa.gov/api/citations/20190001472/downloads/20190001472.pdf,NASA-funded; Booz Allen
+mkt_near,US market near term with limits,2.5,USD_billions,2018-11-21,reported,https://ntrs.nasa.gov/api/citations/20190001472/downloads/20190001472.pdf,55000 trips a day; about 4000 aircraft
+vt_nc1,"Commuter flights a day, Northern California, 75 sites, 1.00 a mile",65020,flights_per_day,2020-04,reported,https://ntrs.nasa.gov/api/citations/20205005881/downloads/UAM_Commuter_Scenarios_05_11_2020.pdf,model
+vt_nc2,Same at 2.00 a mile,3605,flights_per_day,2020-04,reported,https://ntrs.nasa.gov/api/citations/20205005881/downloads/UAM_Commuter_Scenarios_05_11_2020.pdf,model
+vt_sc2,"Southern California, 75 sites, 2.00 a mile",1232,flights_per_day,2020-04,reported,https://ntrs.nasa.gov/api/citations/20205005881/downloads/UAM_Commuter_Scenarios_05_11_2020.pdf,model
+vt_ny,"New York, 75 sites, 2.50 a mile",38940,flights_per_day,2020-04,reported,https://ntrs.nasa.gov/api/citations/20205005881/downloads/UAM_Commuter_Scenarios_05_11_2020.pdf,"model; no fixed fare, so short trips are overstated"
+blade24,Blade passenger revenue,101.876,USD_millions,FY2024,reported,processed/segments.csv (sources there),+3.3%
+blade25,"Blade passenger revenue, both owners",111.378,USD_millions,FY2025,inference,processed/segments.csv (sources there),+9.3%
+blade_ltm,Blade passenger revenue,132.322,USD_millions,LTM Sep 2026,inference,processed/segments.csv (sources there),
+blade_g9,Blade growth on the same business,0.232,share,9M 2026,inference,processed/segments.csv (sources there),Q1 +18.5%; Q2 +40.8%; Q3 +15.3%
+blade_eb24,Blade passenger adjusted EBITDA,3.568,USD_millions,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1779128/000177912825000010/blde-20241231.htm,3.5% of sales; before parent cost
+blade_px,Price paid for Blade,92.4,USD_millions,2025-08-29,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/R13.htm,up to 125M
+blade_pax,Blade passengers,44000,passengers,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000531/joby-8kx20261104xexx99_2.htm,"company claim; ""more than""; about 40000 in Q3 2025"
+blade_pax25,Blade passengers,90000,passengers,FY2025,reported,https://cdn.sanity.io/files/h5mp19kq/production/82de3193521f9b2385f9e091d7b3667c9a6a660e.pdf,"company claim; ""more than"""
+blade_fare,Manhattan to JFK seat,195,USD,2026,reported,https://www.blade.com/p/jfk,company claim; from; search extract
+gm9m,Gross margin,0.270,share,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R4.htm,Q3 29.2%
+res_px,Resonant price,500,USD_millions,2026-08-08,reported,https://www.sec.gov/Archives/edgar/data/1819848/000162828026055505/joby-20260808.htm,450 cash; about 50 in stock at 7.4752; not closed
+res_rev,Resonant revenue,100,USD_millions,LTM Jul 2026,reported,https://www.jobyaviation.com/news/joby-aviation-to-scale-defense-business-through-acquisition-of-resonant-sciences,"company claim; ""more than""; growth 40%"
+res_mg,Resonant adjusted EBITDA margin,0.18,share,LTM Jul 2026,inference,https://www.jobyaviation.com/news/joby-aviation-to-scale-defense-business-through-acquisition-of-resonant-sciences,company says high teens
+res_end,Resonant end date,2027.1,year,2027-02-08,reported,https://www.sec.gov/Archives/edgar/data/1819848/000162828026055505/joby-20260808.htm,can be extended
+verdict,Aerosonic verdict,116.9,USD_millions,2026-10-02,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R16.htm,injunction asked for 2 Nov 2026; no reserve
+itc_id,ITC first decision due,2027.37,year,2027-05-14,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R16.htm,Archer v. Joby; four patents
+itc_fd,ITC final decision due,2027.70,year,2027-09-14,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/R16.htm,
+jv_own,Joby share of factory venture,0.49,share,2026-06-29,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000378/joby-20260629.htm,Toyota 51%
+own_toy,Toyota stake,0.1310,share,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000313/joby-20260421.htm,
+own_bev,Bevirt and trust stake,0.0940,share,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000313/joby-20260421.htm,
+own_bg,Baillie Gifford stake,0.0637,share,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000313/joby-20260421.htm,
+own_do,Directors and officers together,0.2035,share,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000313/joby-20260421.htm,
+ins_buy,Open-market purchases by insiders,0,trades,2026,reported,FMP connector: insider-trade-statistics JOBY,"126 sale entries, many of them for tax"
+emp,Employees,2559,people,2026-01,reported,https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm,
+rv_rev,Revenue the price needs in 2036,8945,USD_millions,2036,inference,calculated from rows in this file,12% return; 1.8B shares; 15x operating profit; 15% margin
+rv_odds,Odds of success the price needs,0.76,share,2026-12-24,inference,calculated from rows in this file,success worth 30B in 2036; 14% rate; 0.75 a share if it fails
