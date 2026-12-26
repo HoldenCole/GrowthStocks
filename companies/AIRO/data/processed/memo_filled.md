@@ -1,8 +1,8 @@
 # AIRO Group (AIRO): one good drone, one weak company around it
 
-> **Verdict: START BUYING at $3.46, but the word hangs on one number.** The range is **$3.20 to $5.00**, and buy more is **$2.40 to $3.20**. The number is what buyers pay for the whole company in 2031. I use 3.2x sales in the base case, from the project's formula. AIRO sells at 0.6x today. **With my own named peers instead of the formula, the word is Avoid: too dear, with a top of $2.23.** **What would turn it back:** under about 1.5 times sales in the base it is a Watch. A 2027 sales guide under $125M, which I think is 61% likely in late March, cuts the top to $3.23, also a Watch. The bear case has 30% odds and loses most of your money. If you buy, buy one very small position. Confidence: low. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $3.46, but the word hangs on one number.** The range is **$3.24 to $4.97**, and buy more is **$2.43 to $3.24**. The number is what buyers pay for the whole company in 2031. I use 3.2x sales in the base case, from the project's formula. AIRO sells at 0.6x today. **With my own named peers instead of the formula, the word is Avoid: too dear, with a top of $2.23.** **What would turn it back:** under about 1.5 times sales in the base it is a Watch. A 2027 sales guide under $125M, which I think is 61% likely in late March, cuts the top to $3.23, also a Watch. The bear case has 30% odds and loses most of your money. If you buy, buy one very small position. Confidence: low. Prices as of 24 December 2026.
 
-**What changed on 26 December 2026.** The 2031 sale multiple, the bear multiple, the price of new shares and the price a buyer pays in 2028. The project now uses one formula, fitted on 1,864 past prices, that reads growth and margins, and a ratio for the industry. Bear, base and bull go from 0.5, 0.8 and 2.0 times sales to 1.0x, 3.2x and 5.2x. Weighted value went from $1.64 to $3.82, and the start-buying range from $1.43-1.90 to $3.20 to $5.00. The word went from Watch, on one dated event, to Start buying. Sales, margins and case odds did not change.
+**What changed on 26 December 2026.** The 2031 sale multiple, the bear multiple, the price of new shares and the price a buyer pays in 2028. The project now uses one formula, fitted on 1,864 past prices, that reads growth and margins, and a ratio for the industry. Bear, base and bull go from 0.5, 0.8 and 2.0 times sales to 1.0x, 3.2x and 5.2x. Weighted value went from $1.64 to $3.82, and the start-buying range from $1.43-1.90 to $3.24 to $4.97. The word went from Watch, on one dated event, to Start buying. Sales, margins and case odds did not change.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $3.46 | 0.6x | 25% |
-| Start buying | $3.20 to $5.00 | 0.7x in the middle | 17% at the top, 23% in the middle |
-| Buy more | $2.40 to $3.20 | 0.5x in the middle | 30% in the middle |
+| Start buying | $3.24 to $4.97 | 0.7x in the middle | 17% at the top, 23% in the middle |
+| Buy more | $2.43 to $3.24 | 0.5x in the middle | 30% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Today's price earns 10% a year if buyers in FY31 pay 1.5x sales in my base case.
 
 | Start buying | Without the big idea | With it at 2% |
 |---|---|---|
-| Published method | **$3.20 to $5.00: start buying** | $3.39 to $4.95: start buying |
+| Published method | **$3.24 to $4.97: start buying** | $3.39 to $4.95: start buying |
 | Stricter test | $2.92 to $4.47: start buying | $3.14 to $4.54: start buying |
 
 **What would flip the signal.** Each line is one change with all else equal, rerun through the whole model.

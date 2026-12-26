@@ -14,7 +14,7 @@ X=[.1,.17,.25,.33,.42,.5,.56,.62,.71,.83,1,1.25,1.67,2.5,4,7]   # price after fi
 TAB={'earner':[1,.99,.94,.84,.64,.5,.4,.32,.26,.17,.12,.04,.02,.01,0,0],'loser':[.99,.92,.84,.73,.62,.5,.44,.38,.33,.28,.21,.16,.12,.08,.06,.03]}
 RECORD={'drug developer that loses money':.52,'drug company that earns money':.24,'earns money':.10,'earns money, but lost money within the last three years':.15,'loses money, sales of $100M or more':.21,'loses money, sales under $100M':.52,'sells above 20 times sales':.64}
 NOT_DRUG={'TWST','CAI','XVIVO','TMDX','KURN','BLLN','7777','CDXS'}   # in the biology theme, but they sell products or tests
-GRANTS={'464A'}   # shows a profit only because of public grants, so it counts as losing money
+GRANTS={'464A','KROS'}   # shows a profit only because of public grants (464A) or a one-time licence payment (KROS), so it counts as losing money
 def lost(x,kind):
     if kind=='recent': return (lost(x,'earner')+lost(x,'loser'))/2
     if x<=X[0]: return TAB[kind][0]

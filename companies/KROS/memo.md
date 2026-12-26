@@ -1,6 +1,6 @@
 # Keros (KROS): cash, a royalty Takeda pays for, and a muscle drug that costs you
 
-> **Verdict: START BUYING at {{price:px2}}, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **{{ZN('start')}}**, buy more at **{{ZN('more')}}**. Confidence: low. I give a {{R('z_d_half','Base','FY26'):p}} chance that a holder loses half or more. Prices as of {{date:d}}.
+> **Verdict: START BUYING at {{price:px2}}, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **{{ZN('start')}}**, buy more at **{{ZN('more')}}**. Confidence: low. The chance of losing half in five years is about {{HALFN}}. Prices as of {{date:d}}.
 
 **How firm is the word? Less than before. The strict test now says Watch.** Its range ends at {{R('z_st_t','Base','FY26'):px2}}, {{price-R('z_st_t','Base','FY26'):px2}} under the price. The middle version below says Start buying. The chance that the shares are worth less than you pay is {{R('z_d_below','Base','FY26'):p}}. Buy more is {{price-ZV('start',0):px2}} away. It takes an {{R('z_f_qr0','Base','FY26'):p}} chance that the board pays out (I use {{.31:p}}), a {{R('z_f_share0','Base','FY26')-1:p}} larger market share, bull odds of {{R('z_f_bull0','Base','FY26'):p}} (I use {{V('prob','Bull'):p}}), or {{1-R('z_f_spend0','Base','FY26'):p}} less spending. Watch takes a {{R('z_f_ren1','Base','FY26')*R('z_pw','Base','FY26'):p}} chance that the main trial works (I use {{R('z_pw','Base','FY26'):p}}), or {{1-R('z_f_share1','Base','FY26'):p}} less share.
 
@@ -128,7 +128,7 @@ The cases differ in how good elritercept is. Cash, the board, the muscle drug an
 
 **Good first muscle data lower my value. That is not a mistake.** After bad data the board may stop and pay out. After good data it spends for two more years on poor odds. The price will probably jump that day all the same. I would use the jump to sell some.
 
-**Loss of half.** I count a {{R('z_d_half','Base','FY26'):p}} chance that the shares are worth half of today's price or less: {{R('z_d_hBe','Base','FY26'):p}} in bear, {{R('z_d_hBa','Base','FY26'):p}} in base and {{R('z_d_hBu','Base','FY26'):p}} in bull. The chance they are worth less than you pay is {{R('z_d_below','Base','FY26'):p}}. The chance of a double is {{R('z_d_dbl','Base','FY26'):p}}. The middle outcome is {{R('z_d_med','Base','FY26'):px2}}, below the price.
+**Loss of half.** {{HALF}} That sum is the same for every company. Drawing this company's own drug results and cash many times is milder. There I count a {{R('z_d_half','Base','FY26'):p}} chance that the shares are worth half of today's price or less: {{R('z_d_hBe','Base','FY26'):p}} in bear, {{R('z_d_hBa','Base','FY26'):p}} in base and {{R('z_d_hBu','Base','FY26'):p}} in bull. The chance they are worth less than you pay is {{R('z_d_below','Base','FY26'):p}}. The chance of a double is {{R('z_d_dbl','Base','FY26'):p}}. The middle outcome is {{R('z_d_med','Base','FY26'):px2}}, below the price.
 
 **Why these odds.** I listed blood drugs from another company, on a proven target, at least four years behind. Losers are in. Shares are of worldwide sales, over 2025 and the last quarter.
 

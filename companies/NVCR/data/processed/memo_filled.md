@@ -24,8 +24,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $13.05 | 1.8x | 15% |
-| Start buying | $10.60 to $14.50 | 1.6x in the middle | 12% at the top, 17% in the middle |
-| Buy more | $8.00 to $10.60 | 1.1x in the middle | 24% in the middle |
+| Start buying | $10.62 to $14.47 | 1.6x in the middle | 12% at the top, 17% in the middle |
+| Buy more | $7.97 to $10.62 | 1.1x in the middle | 24% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

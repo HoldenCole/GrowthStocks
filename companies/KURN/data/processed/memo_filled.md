@@ -1,6 +1,6 @@
 # Kuros Biosciences (KURN): a fast bone graft, cheap by a small margin
 
-> **Verdict: BUY MORE at CHF 18.77 by the rule, but hold only a first position until the results on 3 March 2027, because a weak report makes the word Watch and a good one keeps it Buy more.** Buy more at **CHF 15.30 to CHF 19.78** and start buying at **CHF 19.78 to CHF 26.37**. My weighted value is CHF 22.39. **The word holds by only 5%.** It was Watch until 26 December 2026. With the prices of listed bone companies alone it would still be Watch: the range then ends at CHF 18.20. The stricter test says Start buying. **What would turn it back to Start buying:** 2031 multiples 8% lower, hospitals that open 25% slower, or a recall. A failed spine trial means Watch. A second reader valued Kuros from scratch at **CHF 19.1, range 16 to 22.5. That is lower than my model.** The chance of losing half in five years is about 7%. Confidence: medium to low. Prices as of 23 December 2026.
+> **Verdict: BUY MORE at CHF 18.77 by the rule, but hold only a first position until the results on 3 March 2027, because a weak report makes the word Watch and a good one keeps it Buy more.** Buy more at **CHF 15.30 to CHF 19.78** and start buying at **CHF 19.78 to CHF 26.37**. My weighted value is CHF 22.39. **The word holds by only 5%.** It was Watch until 26 December 2026. With the prices of listed bone companies alone it would still be Watch: the range then ends at CHF 18.20. The stricter test says Start buying. **What would turn it back to Start buying:** 2031 multiples 8% lower, hospitals that open 25% slower, or a recall. A failed spine trial means Watch. A second reader valued Kuros from scratch at **CHF 19.1, range 16 to 22.5. That is lower than my model.** The chance of losing half in five years is about 15%. Confidence: medium to low. Prices as of 23 December 2026.
 
 | Swiss francs a share | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -31,8 +31,8 @@ The signal today is **buy more**. Start with a small position near fair value. T
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | CHF 18.77 | 5.2x | 16% |
-| Start buying | CHF 20 to CHF 26 | 6.2x in the middle | 8% at the top, 12% in the middle |
-| Buy more | CHF 15.30 to CHF 19.80 | 4.6x in the middle | 18% in the middle |
+| Start buying | CHF 19.8 to CHF 26.4 | 6.2x in the middle | 8% at the top, 12% in the middle |
+| Buy more | CHF 15.30 to CHF 19.78 | 4.6x in the middle | 18% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

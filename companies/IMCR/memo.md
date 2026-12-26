@@ -19,7 +19,7 @@ The sum: {{K('p1'):p}} x {{R('z_win_w','Base','FY26'):px2}} plus {{1-K('p1'):p}}
 
 {{BUYZONE}}
 
-**How to act on it.** A small first purchase fits the range. Waiting for the result is as sound. The shares closed at $28.07 on 16 December, a dollar lower. At that price the word would hold even with the harsher case odds. On 1 July 2027 my start range would be {{R('z_ws0','Base','FY26'):px2}} to {{R('z_ws2','Base','FY26'):px2}} after a win and {{R('z_ls0','Base','FY26'):px2}} to {{R('z_ls2','Base','FY26'):px2}} after a failure. **The odds of losing half are real.** My own value falls below half of today's price in {{R('z_hf','Base','FY26'):p}} of outcomes if my three cases hold: that is the whole bear case. If their parts move apart it is {{R('z_hf_s','Base','FY26'):p}}. So buy only what you can bear to see at $10.
+**How to act on it.** A small first purchase fits the range. Waiting for the result is as sound. The shares closed at $28.07 on 16 December, a dollar lower. At that price the word would hold even with the harsher case odds. On 1 July 2027 my start range would be {{R('z_ws0','Base','FY26'):px2}} to {{R('z_ws2','Base','FY26'):px2}} after a win and {{R('z_ls0','Base','FY26'):px2}} to {{R('z_ls2','Base','FY26'):px2}} after a failure. **The odds of losing half are real.** My own value falls below half of today's price in {{R('z_hf','Base','FY26'):p}} of outcomes if my three cases hold: that is the whole bear case. If their parts move apart it is {{R('z_hf_s','Base','FY26'):p}}. {{HALF}} So buy only what you can bear to see at $10.
 
 ## The case in five points
 

@@ -22,8 +22,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | €23.55 | 2.6x | 11% |
-| Start buying | €16 to €24 | 2.1x in the middle | 11% at the top, 16% in the middle |
-| Buy more | €12.40 to €16.50 | 1.6x in the middle | 23% in the middle |
+| Start buying | €16.5 to €23.9 | 2.1x in the middle | 11% at the top, 16% in the middle |
+| Buy more | €12.35 to €16.47 | 1.6x in the middle | 23% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

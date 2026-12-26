@@ -1,6 +1,6 @@
 # XVIVO Perfusion (XVIVO): in my range, but not on my own peers
 
-> **Verdict: START BUYING at SEK 191.20.** Start buying at **SEK 150 to SEK 205** and buy more at **SEK 115 to SEK 150**. The price is 6% under the top of the first range. My weighted value is SEK 171. **It rests on the sale price in 2031.** Base sells at 5.1x sales, the middle of similar past companies. **With my own named peers (3.1x in base, 5.7x in bull) the word is Watch**, with a top of SEK 174. **At the average exchange rates of 2026 it is also Watch** (value 154, top 183): the krona was stronger then. So do heart prices 12% lower, exit multiples 9% lower, an 11% discount rate, or a price above 203. A US heart refusal gives Avoid. **The odds of losing are high.** In the bear case (39%) the shares lose more than half in five years. Base returns 10% a year, and the average of the three returns is 5%. When each product line gets its own odds, 39% of the mixes are worth more than today's price. A buyer pays 77 times my 2027 earnings, or 36 times the analysts'. Confidence: medium on the range, low on the exact value. Prices as of 23 December 2026.
+> **Verdict: START BUYING at SEK 191.20.** Start buying at **SEK 152 to SEK 203** and buy more at **SEK 116 to SEK 152**. The price is 6% under the top of the first range. My weighted value is SEK 171. **It rests on the sale price in 2031.** Base sells at 5.1x sales, the middle of similar past companies. **With my own named peers (3.1x in base, 5.7x in bull) the word is Watch**, with a top of SEK 174. **At the average exchange rates of 2026 it is also Watch** (value 154, top 183): the krona was stronger then. So do heart prices 12% lower, exit multiples 9% lower, an 11% discount rate, or a price above 203. A US heart refusal gives Avoid. **The odds of losing are high.** In the bear case (39%) the shares lose more than half in five years. Base returns 10% a year, and the average of the three returns is 5%. When each product line gets its own odds, 39% of the mixes are worth more than today's price. A buyer pays 77 times my 2027 earnings, or 36 times the analysts'. Confidence: medium on the range, low on the exact value. Prices as of 23 December 2026.
 
 | Top of the start-buying range | With my 0.1% for the big idea | Without it |
 |---|---|---|
@@ -31,8 +31,8 @@ The signal today is **start buying**. Both ranges count my odds of the big idea.
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | SEK 191.20 | 6.1x | 10% |
-| Start buying | SEK 150 to SEK 205 | 5.5x in the middle | 9% at the top, 12% in the middle |
-| Buy more | SEK 115 to SEK 150 | 4.1x in the middle | 19% in the middle |
+| Start buying | SEK 152 to SEK 203 | 5.5x in the middle | 9% at the top, 12% in the middle |
+| Buy more | SEK 116 to SEK 152 | 4.1x in the middle | 19% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

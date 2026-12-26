@@ -24,15 +24,15 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | Return a year if I am right |
 |---|---|---|
 | Today | $29.08 | 9% |
-| Start buying | $23 to $31 | 8% at the top, 11% in the middle |
-| Buy more | $19 to $23 | 17% in the middle |
+| Start buying | $22.9 to $30.5 | 8% at the top, 11% in the middle |
+| Buy more | $18.9 to $22.9 | 17% in the middle |
 
 The range moves the multiple of sales that the market pays at the end of 2031, by the same factors as for other companies on the list. Half of the later value rests on that multiple, half on cash flows to 2045.
 
 **A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $27 to $24. I would then start buying at $20 to $27 and buy more at $17.28 to $20. Six groups are drawn apart: eye melanoma patients, prices and patents, the skin melanoma launch, the later trials, the board's cuts after a failure, and what the market pays. The price is $1.77 above this range, so this test says Watch, not Start buying. The two tests disagree because the call is close. The truth is probably between the two.
 
 
-**How to act on it.** A small first purchase fits the range. Waiting for the result is as sound. The shares closed at $28.07 on 16 December, a dollar lower. At that price the word would hold even with the harsher case odds. On 1 July 2027 my start range would be $29.52 to $39.36 after a win and $19.70 to $26.26 after a failure. **The odds of losing half are real.** My own value falls below half of today's price in 26% of outcomes if my three cases hold: that is the whole bear case. If their parts move apart it is 15%. So buy only what you can bear to see at $10.
+**How to act on it.** A small first purchase fits the range. Waiting for the result is as sound. The shares closed at $28.07 on 16 December, a dollar lower. At that price the word would hold even with the harsher case odds. On 1 July 2027 my start range would be $29.52 to $39.36 after a win and $19.70 to $26.26 after a failure. **The odds of losing half are real.** My own value falls below half of today's price in 26% of outcomes if my three cases hold: that is the whole bear case. If their parts move apart it is 15%. The chance of losing half your money in five years is about 35%: 22% from my own three cases, 52% from past companies of its kind (drug developer that loses money). So buy only what you can bear to see at $10.
 
 ## The case in five points
 

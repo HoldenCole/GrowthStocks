@@ -27,7 +27,8 @@ def fm(v,f,cur):
     return str(v)
 def rng_text(z,cur):
     if z[2]<3: return f'{CUR[cur]}{z[0]:,.2f} to {CUR[cur]}{z[2]:,.2f}'
-    q=lambda v:fm(v,'r',cur) if z[2]<20 or v>=20 else f'{CUR[cur]}{v:,.0f}'  # both ends rounded the same way
+    k=2 if z[2]<20 else 1 if z[2]<100 else 0 if z[2]<1000 else -1  # three digits, both ends the same way, so the memo and the dashboard agree near an edge
+    q=lambda v:f'{CUR[cur]}{round(v,k):,.{max(0,k)}f}'
     return f'{q(z[0])} to {q(z[2])}'
 def strict_text(t,r,cur):
     p=ROOT/f'companies/{t}/strict.json'
@@ -54,6 +55,7 @@ def fill(t,text):
     ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
         FR=lambda k:r['frontier'][k],ZN=lambda k:rng_text(r['zone'][k],cur),ZV=lambda k,i=1:r['zone'][k][i],price=r['price'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
     text=text.replace('{{BUYZONE}}',zone_text(t,r,cur))
+    if '{{HALFN}}' in text: import half; text=text.replace('{{HALFN}}',f"{half.chance(t,r)['chance']:.0%}")  # the number alone
     if '{{HALF}}' in text: import half; text=text.replace('{{HALF}}',half.text(t,r))  # chance of losing half, one sum for all companies
     def sub(z):
         e,f=z[1].rsplit(':',1) if not re.fullmatch(r"ZN\('\w+'\)",z[1].strip()) else (z[1],'s'); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v

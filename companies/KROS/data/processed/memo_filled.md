@@ -1,6 +1,6 @@
 # Keros (KROS): cash, a royalty Takeda pays for, and a muscle drug that costs you
 
-> **Verdict: START BUYING at $11.19, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **$9.90 to $13.10**, buy more at **$7.90 to $9.90**. Confidence: low. I give a 27% chance that a holder loses half or more. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $11.19, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **$9.86 to $13.15**, buy more at **$7.86 to $9.86**. Confidence: low. The chance of losing half in five years is about 35%. Prices as of 24 December 2026.
 
 **How firm is the word? Less than before. The strict test now says Watch.** Its range ends at $11.05, $0.14 under the price. The middle version below says Start buying. The chance that the shares are worth less than you pay is 62%. Buy more is $1.33 away. It takes an 88% chance that the board pays out (I use 31%), a 28% larger market share, bull odds of 29% (I use 19%), or 39% less spending. Watch takes a 63% chance that the main trial works (I use 83%), or 30% less share.
 
@@ -24,8 +24,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | Return a year if I am right |
 |---|---|---|
 | Today | $11.19 | 10% |
-| Start buying | $9.90 to $13.10 | 7% at the top, 10% in the middle |
-| Buy more | $7.90 to $9.90 | 16% in the middle |
+| Start buying | $9.86 to $13.15 | 7% at the top, 10% in the middle |
+| Buy more | $7.86 to $9.86 | 16% in the middle |
 
 The low and high ends move every rate by two points: 13% and 9% for the business, 5.8% and 1.8% for cash.
 
@@ -141,7 +141,7 @@ The cases differ in how good elritercept is. Cash, the board, the muscle drug an
 
 **Good first muscle data lower my value. That is not a mistake.** After bad data the board may stop and pay out. After good data it spends for two more years on poor odds. The price will probably jump that day all the same. I would use the jump to sell some.
 
-**Loss of half.** I count a 27% chance that the shares are worth half of today's price or less: 46% in bear, 13% in base and 6% in bull. The chance they are worth less than you pay is 62%. The chance of a double is 16%. The middle outcome is $8.64, below the price.
+**Loss of half.** The chance of losing half your money in five years is about 35%: 17% from my own three cases, 52% from past companies of its kind (drug developer that loses money). That sum is the same for every company. Drawing this company's own drug results and cash many times is milder. There I count a 27% chance that the shares are worth half of today's price or less: 46% in bear, 13% in base and 6% in bull. The chance they are worth less than you pay is 62%. The chance of a double is 16%. The middle outcome is $8.64, below the price.
 
 **Why these odds.** I listed blood drugs from another company, on a proven target, at least four years behind. Losers are in. Shares are of worldwide sales, over 2025 and the last quarter.
 

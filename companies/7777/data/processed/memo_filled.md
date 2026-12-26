@@ -1,6 +1,6 @@
 # 3-D Matrix (7777): a small gel that stops bleeding, cheap only if US hospitals keep joining
 
-> **Verdict: START BUYING at ¥342, small. Buy more and Start buying are a tie here:** the price is only 4% above my buy-more range, and I call any gap under about 5% a tie. **I treat it as a small first position until the results of about 11 to 12 March 2027.** Buy more at **¥245 to ¥330**, start buying at **¥330 to ¥475**. My weighted value is ¥377. The stricter test also says Start buying. Cash flows alone are worth ¥272, less than the price, so the value leans on what buyers pay in 2032. **The big idea, healing the gut, counts for nothing here:** I found no sourced case for something much bigger. Confidence: medium on the next year, low on the value.
+> **Verdict: START BUYING at ¥342, small. Buy more and Start buying are a tie here:** the price is only 4% above my buy-more range, and I call any gap under about 5% a tie. **I treat it as a small first position until the results of about 11 to 12 March 2027.** Buy more at **¥246 to ¥328**, start buying at **¥328 to ¥477**. My weighted value is ¥377. The stricter test also says Start buying. Cash flows alone are worth ¥272, less than the price, so the value leans on what buyers pay in 2032. **The big idea, healing the gut, counts for nothing here:** I found no sourced case for something much bigger. Confidence: medium on the next year, low on the value.
 
 | Yen a share | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -22,8 +22,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | ¥342 | 3.5x | 18% |
-| Start buying | ¥330 to ¥475 | 3.8x in the middle | 11% at the top, 16% in the middle |
-| Buy more | ¥245 to ¥330 | 2.8x in the middle | 23% in the middle |
+| Start buying | ¥328 to ¥477 | 3.8x in the middle | 11% at the top, 16% in the middle |
+| Buy more | ¥246 to ¥328 | 2.8x in the middle | 23% in the middle |
 
 | If buyers in FY32 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

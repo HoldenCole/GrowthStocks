@@ -1,6 +1,6 @@
 # Caris Life Sciences (CAI): a frontier business near a fair price
 
-> **Verdict: START BUYING at $16.93, but only by 3 cents.** Start buying at **$11.48 to $16.96** and buy more at **$8.61 to $11.48**, counting my 2% odds that one blood draw becomes the normal way to find cancer early. It is a coin toss between Start and Watch, and I would wait for the December results. The word was Watch until 26 December 2026. **One unsure input tips it:** what test makers sell for today. Without it the range ends at $15.86 and the word is Watch. The stricter test ends at $14.74 and says Watch too. **What else would turn it back:** a price above $16.96, 2031 multiples 1% lower, slightly slower growth, or a cost per test 5% higher. A second reader who valued Caris from scratch got $17.0, within $14.3 to $19.5. The chance of losing half in five years is about 14%, from the record of past companies. Confidence: low. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $16.93, but only by 3 cents.** Start buying at **$11.48 to $16.96** and buy more at **$8.61 to $11.48**, counting my 2% odds that one blood draw becomes the normal way to find cancer early. It is a coin toss between Start and Watch, and I would wait for the December results. The word was Watch until 26 December 2026. **One unsure input tips it:** what test makers sell for today. Without it the range ends at $15.86 and the word is Watch. The stricter test ends at $14.74 and says Watch too. **What else would turn it back:** a price above $16.96, 2031 multiples 1% lower, slightly slower growth, or a cost per test 5% higher. A second reader who valued Caris from scratch got $17.0, within $14.3 to $19.5. The chance of losing half in five years is about 20%. Confidence: low. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -48,8 +48,8 @@ The signal today is **start buying**. Both ranges count my odds of the big idea.
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $16.93 | 4.4x | 13% |
-| Start buying | $11.50 to $17.00 | 3.4x in the middle | 13% at the top, 18% in the middle |
-| Buy more | $8.60 to $11.50 | 2.4x in the middle | 25% in the middle |
+| Start buying | $11.48 to $16.96 | 3.4x in the middle | 13% at the top, 18% in the middle |
+| Buy more | $8.61 to $11.48 | 2.4x in the middle | 25% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

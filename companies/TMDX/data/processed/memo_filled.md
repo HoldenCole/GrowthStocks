@@ -1,6 +1,6 @@
 # TransMedics (TMDX): a good company in a small market, close to a fair price
 
-> **Verdict: START BUYING at $98.80, but it is close to a coin toss.** Start buying at **$80 to $107** and buy more at **$60 to $80**. My weighted value is $89. The price is 8% below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above $107 (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at $96. A first 2027 sales guide below $924M would make it Avoid. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $98.80, but it is close to a coin toss.** Start buying at **$80 to $107** and buy more at **$60.3 to $80.2**. My weighted value is $89. The price is 8% below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above $107 (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at $96. A first 2027 sales guide below $924M would make it Avoid. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@
 | Yearly return, 5 years | -12% | 8% | 24% | 10% |
 | Yearly return, 10 years | -5% | 7% | 17% | 9% |
 
-**How exact is this?** Not very. A fair range for the weighted value is $70 to $100. In the base case the cash flow model gives $52 and the 2031 sale price gives $89. The last column is the return on the average price. The chance of losing half your money in five years is about 15%: 16% from my own three cases, 10% from past companies of its kind (earns money).
+**How exact is this?** Not very. A fair range for the weighted value is $70 to $100. In the base case the cash flow model gives $52 and the 2031 sale price gives $89. The last column is the return on the average price. The chance of losing half your money in five years is about 15%: 19% from my own three cases, 15% from past companies of its kind (earns money, but lost money within the last three years).
 
 **What changed on 26 December 2026.** Before: Watch, value $77, start range $69 to $92. A second reader would sign $82, Watch by 1%, and called it a tie. I then changed four things. New case odds add $12. A milder bear adds $5. Lower margins in base and bull take off $6. Dropping two peers with deal prices changes nothing. **The odds decide the word, and I was not blind when I set them:** I knew the earlier values and the reader's own count. I wrote the rule before I saw what it gives, and kept what came out.
 
@@ -22,8 +22,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $98.80 | 5.4x | 10% |
-| Start buying | $80 to $105 | 4.9x in the middle | 8% at the top, 12% in the middle |
-| Buy more | $60 to $80 | 3.8x in the middle | 19% in the middle |
+| Start buying | $80 to $107 | 4.9x in the middle | 8% at the top, 12% in the middle |
+| Buy more | $60.3 to $80.2 | 3.8x in the middle | 19% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|

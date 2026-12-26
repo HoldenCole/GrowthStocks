@@ -1,6 +1,6 @@
 # Insulet (PODD): a strong, maturing device maker, just before its first real rivals
 
-> **Verdict: START BUYING at $143.90, by the rule, and at most a small first position before February.** Start buying at **$135 to $195** and buy more at **$100 to $135**. My weighted value is $155, 8% above the price. A stricter test and my own named peers give the same word. **Three things would turn it back to Watch:** a 2027 sales guide in February with US growth under 5%, buyers in 2031 who keep all of today's low price for the shares, or buyers who pay only what I assumed until today. On cash flow alone it is an Avoid. **A second reader valued it blind** and ended at $144, start $124 to $183, with the same word. They are 60% sure of it, and see nothing lost by waiting for the February guide. Confidence: medium to low. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $143.90, by the rule, and at most a small first position before February.** Start buying at **$136 to $193** and buy more at **$102 to $136**. My weighted value is $155, 8% above the price. A stricter test and my own named peers give the same word. **Three things would turn it back to Watch:** a 2027 sales guide in February with US growth under 5%, buyers in 2031 who keep all of today's low price for the shares, or buyers who pay only what I assumed until today. On cash flow alone it is an Avoid. **A second reader valued it blind** and ended at $144, start $124 to $183, with the same word. They are 60% sure of it, and see nothing lost by waiting for the February guide. Confidence: medium to low. Prices as of 24 December 2026.
 
 **What changed on 26 December 2026.** Before: Watch, value $120, start range $105 to $139. **Sale multiples** for 2031 now follow past companies with the same growth and margins, times 0.91 because device makers sell below that today: 2.42 times sales in bear (was 1.44), 4.95 in base (2.48) and 6.05 in bull (3.65). That adds $44. **Base margin** in 2031 is 22%, not 19%, because the company keeps its goal of one point a year: plus $3. **A buyer** no longer pays 30% on top of my own price: minus $8. The rest is a harsher bear, new shares sold in it, and no buybacks after 2026. **Nothing about the business changed.**
 
@@ -26,8 +26,8 @@ The signal today is **start buying**. Start with a small position near fair valu
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $143.90 | 3.3x | 17% |
-| Start buying | $135 to $195 | 3.5x in the middle | 10% at the top, 15% in the middle |
-| Buy more | $100 to $135 | 2.7x in the middle | 22% in the middle |
+| Start buying | $136 to $193 | 3.5x in the middle | 10% at the top, 15% in the middle |
+| Buy more | $102 to $136 | 2.7x in the middle | 22% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -90,7 +90,7 @@ Insulet reports US sales and sales abroad. The split between type 1 and type 2 i
 | Type 2 users who leave each year, all cases | Weighted value | Start buying |
 |---|---|---|
 | 20% | $158 | $138 to $196 |
-| Mine: 27.5% in base, easing to 25% | $155 | $135 to $195 |
+| Mine: 27.5% in base, easing to 25% | $155 | $136 to $193 |
 | 40% | $137 | $120 to $170: Start buying |
 
 **Why did US sales grow 14.7% while users grew "high teens"?** Sales per user fell about 3%. I tested four causes. Only higher rebates could come close to explaining it alone.
@@ -172,7 +172,7 @@ Cash flow and a 2031 sale price carry 43% each. The last 14% is a sale of the wh
 
 | Bear / base / bull | Weighted value | Start buying | Signal |
 |---|---|---|---|
-| **My rule: 50 / 22 / 28** | $155 | $135 to $195 | **Start buying** |
+| **My rule: 50 / 22 / 28** | $155 | $136 to $193 | **Start buying** |
 | Without Abiomed: 53 / 24 / 24 | $148 | $130 to $184 | Start buying |
 | Without Align: 53 / 24 / 24 | $146 | $128 to $182 | Start buying |
 | Without Dexcom: 53 / 24 / 24 | $136 | $119 to $170 | Start buying |
