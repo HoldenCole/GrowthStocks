@@ -1,0 +1,9 @@
+# Whole third-party pages, call transcripts and large vendor files stay local. Links are in research.md
+*.html
+*.pdf
+*.txt
+pages/
+transcripts/
+facts_SCTX.json
+px_*
+fmp_*

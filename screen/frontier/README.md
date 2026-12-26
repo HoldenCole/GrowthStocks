@@ -235,7 +235,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, 24 December 2026 | State |
 |---|---|---|---|
-| Scribe Therapeutics (SCTX, Nasdaq) | Switches off a cholesterol gene without cutting DNA | $12.86 | Second look, research in progress |
+| Scribe Therapeutics (SCTX, Nasdaq) | Switches off a cholesterol gene without cutting DNA | $12.86 | Research done, model being built |
 | NeuroPace (NPCE, Nasdaq) | A brain implant that senses and stops seizures | $9.40 | Second look, research in progress |
 | Joby Aviation (JOBY, NYSE) | Electric air taxi | $3.60 | Second look, research in progress |
 | COMPASS Pathways (CMPS, Nasdaq) | Psilocybin for severe depression | $11.51 | Not started: a drug company more than a frontier one. FDA decision by 4 July 2027 |

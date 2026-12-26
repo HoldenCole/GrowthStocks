@@ -1,0 +1,162 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price at close,12.86,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,12.42 on 23 December
+2,Share price at close,11.84,USD,2026-12-22,reported,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,down 10.7% that day; no reason found
+3,First-day close,21.65,USD,2026-07-24,reported,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,IPO price 15
+4,Highest close,37.25,USD,2026-08-24,reported,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,
+5,Lowest close,11.18,USD,2026-12-11,reported,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,
+6,Shares outstanding,18937519,shares,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,cover page; use this
+7,"Market value, basic",243.5,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,"18,937,519 x 12.86"
+8,Options outstanding,3007765,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,average strike 12.37
+9,Average option strike,12.37,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,
+10,Options that can be used now,765364,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,average strike 7.17
+11,Options granted in 2026,2166337,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,"average strike 15.02; 2,066,997 of them at 15.00"
+12,Average strike of options granted in 2026,15.02,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+13,"Options below the present price, about",941000,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,"total less 2,066,997 granted at the 15.00 IPO price; assumes none of those lapsed"
+14,"Average strike of those options, about",6.59,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,solved from the averages
+15,Shares with every option counted,21945284,shares,2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,"18,937,519 + 3,007,765; no warrants, restricted units or preferred"
+16,"Shares by the treasury method at 12.86, about",19396000,shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,"the 941,000 options add about 459,000; options at 15.00 are above the price"
+17,Shares left in the option plan,655999,shares,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,the plan also grows each year
+18,Shares set aside for the staff purchase plan,173000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,
+19,Warrants outstanding,0,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,"a University of California warrant was used, 59,066 shares"
+20,Preferred shares outstanding,0,shares,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+21,"Enterprise value, about",69.3,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/sctx/history?range=1Y&period=Daily,243.5 less 174.2; stockanalysis shows 74.45 after leases
+22,Shares sold short,1.63,m shares,2026-12-25,reported,https://stockanalysis.com/stocks/sctx/statistics/,secondary; 8.61% of shares and 23.67% of the free float
+23,Cash and securities,174.23,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+24,Cash and securities per basic share,9.2,USD,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,174.23 / 18.9375
+25,"Cash and securities per share, every option counted",7.94,USD,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,before 37.2m of option money; the screen shows 7.95
+26,Total liabilities,62.76,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+27,Deferred revenue inside liabilities,38.372,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,"owed as work, not as cash"
+28,Lease liability,5.141,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+29,Debt,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,Lilly note turned into shares in July 2026
+30,Cash less liabilities other than deferred revenue,149.8,USD m,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,174.23 less (62.76 less 38.372); about 7.91 a basic share
+31,Cash lasts into,2029-H1,date,2026-11-12,guidance,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458486/sctx-ex99_1.htm,company claim
+32,"Cash used by operations, third quarter 2026",11.251,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,nine months less first half
+33,"Cash used by operations, nine months 2026",24.143,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+34,Cash used by operations,45.21,USD m,FY2025,reported,https://stockanalysis.com/stocks/sctx/financials/,secondary
+35,Cash used by operations,45.24,USD m,FY2024,reported,https://stockanalysis.com/stocks/sctx/financials/,secondary
+36,Revenue,51.17,USD m,FY2025,reported,https://stockanalysis.com/stocks/sctx/financials/,"secondary; partner revenue, much of it old upfront cash being counted"
+37,Revenue,27.41,USD m,FY2024,reported,https://stockanalysis.com/stocks/sctx/financials/,secondary
+38,"Revenue, nine months 2026",5.787,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+39,Net loss,21.8,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+40,Net loss,47.8,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+41,"Net loss, nine months 2026",33.687,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+42,"Research and development, nine months 2026",28.386,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+43,"General and administrative, nine months 2026",10.084,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+44,"General and administrative, third quarter 2026",4.239,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,first quarter with public company costs
+45,"Research and development, third quarter 2026",8.259,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+46,"Share-based pay, nine months 2026",3.412,USD m,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,
+47,Share-based pay not yet charged,18.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R21.htm,over 3.36 years; 5.9m more tied to price goals
+48,"External research spending, nine months 2026",9.783,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R24.htm,no split by program
+49,"Staff cost in research and overhead, nine months 2026",10.321,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R24.htm,
+50,Staff,77,people,2026-12-25,reported,https://stockanalysis.com/stocks/sctx/statistics/,secondary
+51,Federal tax losses that do not expire,49.0,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+52,State tax losses,59.9,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page; California and Massachusetts"
+53,Average price target,57,USD,2026-12-25,consensus,https://stockanalysis.com/stocks/sctx/forecast/,page shows 50 to 60; Leerink set 37 in August. Most brokers here ran the IPO
+54,Analysts,4,people,2026-12-25,consensus,https://stockanalysis.com/stocks/sctx/forecast/,
+55,"Revenue, forecast 2026",7.2,USD m,FY2026,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),2 or 3 analysts; stockanalysis shows 11.08
+56,"Revenue, forecast 2027",3.95,USD m,FY2027,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),2 or 3 analysts
+57,"Revenue, forecast 2028",7.0,USD m,FY2028,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),2 or 3 analysts
+58,"Net loss, forecast 2026",42.4,USD m,FY2026,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),stockanalysis shows 51.0
+59,"Net loss, forecast 2027",75.9,USD m,FY2027,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),2 or 3 analysts
+60,"Net loss, forecast 2028",98.5,USD m,FY2028,consensus,FMP analyst estimates tool (no public page; read 2026-12-26),2 or 3 analysts
+61,IPO price,15.0,USD,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+62,"IPO shares sold, with the banks' option",9867000,shares,2026-07-27,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,"8,580,000 + 1,287,000"
+63,Shares sold to Sanofi beside the IPO,500000,shares,2026-07-27,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,at 15
+64,Net cash raised,140.2,USD m,2026-07-27,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,132.8 IPO + 7.4 Sanofi
+65,Bank fee per IPO share,1.05,USD,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+66,Lock-up ends,2027-01-19,date,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,180 days from 23 July 2026; the 10-Q gives this date
+67,"Shares locked until then, about",9.07,m shares,2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,18.94 less 9.867; includes Sanofi. More if insiders hold IPO shares
+68,"Share of all stock that is locked, about",48,percent,2026-11-06,inference,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,
+69,Shares with rights to be registered for sale,6470127,shares,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,waived until the 180 days end
+70,"Price paid by Series B holders, after the reverse split",35.83,USD,2021,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R19.htm,2.8 times the present price
+71,Price at which Lilly's note became shares,35.83,USD,2026-07-27,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R19.htm,"1,054,828 shares"
+72,Reverse split,5.9218,old shares per new share,2026-07-17,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+73,"Planned spend on STX-1150 from the IPO, low",30,USD m,2026-07-23,guidance,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,Phase 1 only; top of range 35
+74,"Planned spend on STX-1400 from the IPO, low",15,USD m,2026-07-23,guidance,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,top of range 20
+75,"Planned spend on STX-1200 from the IPO, low",15,USD m,2026-07-23,guidance,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,top of range 20
+76,"Planned spend on platform and partner work, low",20,USD m,2026-07-23,guidance,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,top of range 25
+77,Shares held: Avoro (a director runs it),3088888,shares,2026-07-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000090266426003281/xslSCHEDULE_13D_X02/primary_doc.xml,16.3% of 18.94m
+78,Shares held: Andreessen Horowitz bio funds,3082725,shares,2026-11-16,reported,https://www.sec.gov/Archives/edgar/data/1853921/000172572126000009/xslSCHEDULE_13G_X02/primary_doc.xml,16.3% of 18.94m
+79,Shares held: RA Capital,1802178,shares,2026 filing,reported,https://www.sec.gov/Archives/edgar/data/1853921/000134682426000210/xslSCHEDULE_13G_X02/primary_doc.xml,9.5% of 18.94m
+80,Shares held: Eli Lilly,1388161,shares,2026 filing,reported,https://www.sec.gov/Archives/edgar/data/1853921/000005947826000072/xslSCHEDULE_13D_X02/primary_doc.xml,7.3% of 18.94m
+81,Shares held: OrbiMed (a partner is a director),1348825,shares,2026,reported,https://www.sec.gov/Archives/edgar/data/1853921/000094787126000732/xslSCHEDULE_13D_X02/primary_doc.xml,7.1% of 18.94m
+82,"Shares held: Sanofi, bought beside the IPO",500000,shares,2026-07-27,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,2.6%
+83,"Held by officers, directors and 5% holders",59.61,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm,read in a search extract
+84,"Drop in LDL cholesterol in monkeys, average over two years, lowest dose, more than",50,percent,2026-05-28,reported,https://www.scribetx.com/newsroom/scribe-therapeutics-presents-late-breaking-preclinical-data-supporting-stx-1150-a-clinical-stage-epigenetic-silencing-therapy-designed-to-achieve-years-of-ldl-c-lowering-after-a-single-dose,"company claim; prototype, not the final product"
+85,"Largest drop in LDL cholesterol in monkeys, up to",68,percent,2026-05-28,reported,https://www.scribetx.com/newsroom/scribe-therapeutics-presents-late-breaking-preclinical-data-supporting-stx-1150-a-clinical-stage-epigenetic-silencing-therapy-designed-to-achieve-years-of-ldl-c-lowering-after-a-single-dose,company claim
+86,"Largest drop in PCSK9 in monkeys, up to about",90,percent,2026-05-28,reported,https://www.scribetx.com/newsroom/scribe-therapeutics-presents-late-breaking-preclinical-data-supporting-stx-1150-a-clinical-stage-epigenetic-silencing-therapy-designed-to-achieve-years-of-ldl-c-lowering-after-a-single-dose,company claim
+87,Monkeys given 3.0 mg/kg,2,animals,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+88,Average PCSK9 drop in monkeys at 3.0 mg/kg,90,percent,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page; time-weighted"
+89,Monkeys given 1.5 mg/kg,4,animals,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+90,Average PCSK9 drop in monkeys at 1.5 mg/kg,84,percent,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page; time-weighted"
+91,Monkeys given 0.75 mg/kg,4,animals,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+92,Average PCSK9 drop in monkeys at 0.75 mg/kg,64,percent,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page; time-weighted"
+93,Untreated monkeys in the same study,2,animals,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+94,Lowest dose used in the two-year monkey group,0.75,mg/kg,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page; liver tests like the untreated animals"
+95,"Second monkey study: LDL drop at 0.75 mg/kg, low end over 180 days",40,percent,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,company claim; high end 60
+96,People planned in the first human trial,64,people,2026-12-17,reported,https://clinicaltrials.gov/study/NCT07428473,at most
+97,Trial start,2026-06-30,date,2026-12-17,reported,https://clinicaltrials.gov/study/NCT07428473,registry says actual; first dosing date itself MISSING
+98,Trial sites,4,sites,2026-12-17,reported,https://clinicaltrials.gov/study/NCT07428473,Australia and New Zealand
+99,Trial main completion,2028-12-30,date,2026-12-17,reported,https://clinicaltrials.gov/study/NCT07428473,
+100,First human data,2027-H1,date,2026-11-12,guidance,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458486/sctx-ex99_1.htm,single rising dose part: safety and LDL cholesterol
+101,Sanofi 2023 deal: cash up front,40,USD m,2023,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+102,"Sanofi 2023 deal: later fees and milestones already paid, about",15.0,USD m,2026-03,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+103,"Sanofi 2023 deal: development and approval payments possible, up to",410,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+104,"Sanofi 2023 deal: sales payments possible, up to",825,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,royalty high single digits to low teens
+105,Lilly (Prevail) 2023 deal: cash up front,45,USD m,2023-05-11,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+106,Lilly (Prevail) deal: milestones already paid,10,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+107,"Lilly (Prevail) deal: development payments possible, up to",110,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+108,"Lilly (Prevail) deal: sales payments possible, up to",1100,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,royalty mid single digits to low teens
+109,"Deferred revenue left, Sanofi",28.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R15.htm,15.6 within a year + 13.0 later
+110,"Deferred revenue left, Lilly",9.8,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R15.htm,
+111,California stem cell agency grants,25.7,USD m,2026,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/R16.htm,3.8 received; Scribe adds 7.1; low single-digit royalty
+112,"Owed to University of California: development and approval, up to",27.7,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+113,"Owed to University of California: sales, up to",3.6,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,plus low to mid single-digit royalty and a cut of partner money
+114,"Owed to Acuitas per product: development and approval, up to",20,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+115,"Owed to Acuitas per product: sales, up to",40,USD m,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,plus a low single-digit royalty
+116,Acuitas option agreement ends,2027-11-07,date,2026-07-23,reported,https://www.sec.gov/Archives/edgar/data/0001853921/000119312526316503/d21355d424b4.htm,
+117,Issued US patent on the PCSK9 silencer ends,2043-06,date,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+118,"Last licensed CasX patent ends, about",2039,year,2026-07-02,reported,https://www.sec.gov/Archives/edgar/data/1853921/000119312526294804/d21355ds1.htm,"company claim; read in a search extract of the filing, not on the page"
+119,VERVE-102 (Lilly): people in the May 2026 report,35,people,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX
+120,VERVE-102 (Lilly): LDL cholesterol change at 0.3 mg/kg,-9,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+121,VERVE-102 (Lilly): LDL cholesterol change at 0.45 mg/kg,-44,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+122,VERVE-102 (Lilly): LDL cholesterol change at 0.6 mg/kg,-45,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+123,VERVE-102 (Lilly): LDL cholesterol change at 0.7 mg/kg,-33,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+124,VERVE-102 (Lilly): LDL cholesterol change at 0.8 mg/kg,-51,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+125,VERVE-102 (Lilly): LDL cholesterol change at 1.0 mg/kg,-62,percent,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; group average
+126,VERVE-102: longest follow-up,18,months,2026-05-25,reported,https://www.biospace.com/press-releases/a-single-dose-of-lillys-pcsk9-base-editor-verve-102-reduced-pcsk9-by-up-to-88-and-ldl-c-by-up-to-62-with-durable-effects-supporting-its-potential-as-a-one-time-treatment-for-hypercholesterolemia,NOT SCTX; typical 9; 15 people past one year
+127,VERVE-102: people with an infusion reaction,7,people,2026-05,reported,https://pace-cme.org/news/interim-phase-1-results-of-verve-102-for-in-vivo-pcsk9-base-editing/2487682/,NOT SCTX; of 35
+128,VERVE-102 Phase 2: people planned,175,people,2026-12,reported,https://clinicaltrials.gov/study/NCT07839936,NOT SCTX; started 24 September 2026; three doses against placebo
+129,VERVE-102 Phase 2: main completion,2028-08,date,2026-12,reported,https://clinicaltrials.gov/study/NCT07839936,NOT SCTX
+130,YOLT-101 (YolTech): LDL cholesterol change at 0.6 mg/kg,-52.3,percent,2026,reported,https://www.insideprecisionmedicine.com/topics/precision-medicine/hefh-base-editor-shows-promise-in-chinese-clinical-trial/,"NOT SCTX; 3 people, 24 weeks; secondary"
+131,CTX310 (CRISPR): LDL cholesterol change at the top dose,-53,percent,2026-08-28,reported,https://crisprtx.com/about-us/press-releases-and-presentations/crispr-therapeutics-presents-phase-1a-data-for-ctx310-demonstrating-deep-and-durable-angptl3-editing-triglyceride-and-ldl-lowering-at-esc-congress-2026,"NOT SCTX; other target, ANGPTL3; one year"
+132,"EDIT-401 (Editas): LDL cholesterol drop in monkeys, at least",90,percent,2026-11-09,reported,https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000100/editasmedicinepressrelease.htm,NOT SCTX; over 10 months; brief rises in liver tests
+133,EDIT-401: first human safety data,2027-Q1,date,2026-11-09,guidance,https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000100/editasmedicinepressrelease.htm,NOT SCTX; effect in second half 2027
+134,Editas cash and securities,190.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000100/editasmedicinepressrelease.htm,NOT SCTX
+135,TUNE-401 (Tune): longest silencing after one dose in people,17,months,2026-05-30,reported,https://tunetx.com/tune-therapeutics-presents-positive-phase-1b-2a-proof-of-concept-data-on-tune-401-a-first-in-class-epigenetic-silencer-for-patients-with-hepatitis-b-at-easl-2026/,NOT SCTX; hepatitis B; company claim
+136,CRMA-1001 (nChroma): people dosed before the trial stopped,9,people,2026-11-20,reported,https://clinicaltrials.gov/study/NCT07200193,NOT SCTX; 66 were planned; no reason given
+137,"Epicrispr value before new money, listing deal",275,USD m,2026-12-10,reported,https://www.sec.gov/Archives/edgar/data/0002147219/000110465926136116/tm2631628d1_ex99-1.htm,"NOT SCTX; 511 after, if nobody redeems"
+138,"Enlicitide (Lipfendra): LDL cholesterol cut against placebo, main trial",56,percent,2026-07-16,reported,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220848Orig1s000MultidisciplineR.pdf,NOT SCTX; 59 in the inherited disease
+139,Enlicitide list price,3780,USD a year,2026-09-02,reported,https://peptidenewsdigest.org/pricing/lipfendra-enlicitide-pricing-2026/,NOT SCTX; secondary; 315 a month
+140,Enlicitide outcomes trial: people,14550,people,2026-12,reported,https://clinicaltrials.gov/study/NCT06008756,NOT SCTX; October 2023 to November 2029
+141,Leqvio list price after the first year,7175,USD a year,2026-09-02,reported,https://peptidenewsdigest.org/pricing/lipfendra-enlicitide-pricing-2026/,"NOT SCTX; secondary; first year 10,763"
+142,Repatha list price,7010,USD a year,2026-09-02,inference,https://peptidenewsdigest.org/pricing/lipfendra-enlicitide-pricing-2026/,NOT SCTX; secondary; 584.16 x 12. Cash price 239 a month
+143,Leqvio sales,506,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_1.htm,NOT SCTX; +63% at constant currency
+144,"Leqvio sales, nine months",1438,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_1.htm,NOT SCTX
+145,Repatha sales,1085,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000318154/000031815426000153/amgn-20260930earningsrelea.htm,"NOT SCTX; +37%, mainly volume"
+146,ORION-4 (inclisiran): people,16124,people,2026-11-23,reported,https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial,NOT SCTX; met its main goal; size of benefit not given
+147,Lp(a)HORIZON (pelacarsen): people,8323,people,2026-11-07,reported,https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral,NOT SCTX; Lp(a) fell 78% but heart events did not
+148,FOURIER (evolocumab): people,27564,people,2016-11,reported,https://clinicaltrials.gov/study/NCT01764633,NOT SCTX
+149,"Inherited high cholesterol, one gene copy: US patients, about",1.4,m people,2025-02,reported,https://www.sec.gov/Archives/edgar/data/1840574/000095017025028376/verv-20241231.htm,NOT SCTX; Verve filing
+150,US heart patients above the LDL goal who began a PCSK9 drug within a year,1.4,percent,2018 to 2025,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13524565/,"NOT SCTX; 10,269 of 712,057"
+151,US heart patients still above the LDL goal after a year,77,percent,2018 to 2025,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC13524565/,"NOT SCTX; 248,411 of 322,820"
+152,Verve sale: cash price a share,10.5,USD,2025-07,reported,https://www.sec.gov/Archives/edgar/data/1840574/000119312525163856/d948476dex99a5b.htm,NOT SCTX; plus up to 3.00 later
+153,Verve sale: cash value on basic shares,940,USD m,2025-07,inference,https://www.sec.gov/Archives/edgar/data/1840574/000119312525163856/d948476dex99a5b.htm,"NOT SCTX; from companies/CRSP/data/research.md; 1,209 with the extra"
+154,Heart drugs moving from Phase 1 to 2,50.0,percent,2011 to 2020,reported,companies/CRSP/data/research.md,"NOT SCTX; BIO, Informa and QLS table; page address there"
+155,Heart drugs moving from Phase 2 to 3,21.0,percent,2011 to 2020,reported,companies/CRSP/data/research.md,"NOT SCTX; BIO, Informa and QLS table; page address there"
+156,Heart drugs moving from Phase 3 to filing,55.2,percent,2011 to 2020,reported,companies/CRSP/data/research.md,"NOT SCTX; BIO, Informa and QLS table; page address there"
+157,Heart drugs moving from filing to approval,82.5,percent,2011 to 2020,reported,companies/CRSP/data/research.md,"NOT SCTX; BIO, Informa and QLS table; page address there"
+158,"Cash at mid-2027, low",128,USD m,2027-06-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,"three quarters of rising spend, 12 + 16 + 18"
+159,"Cash at mid-2027, high",140,USD m,2027-06-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,"11.4 a quarter, as now"
+160,"Wind-up value a share after bad data, low",4.9,USD,2027-06-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,"128 less 24.4 liabilities less about 10 closing costs, over 18.94m shares"
+161,"Wind-up value a share after bad data, high",5.7,USD,2027-06-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001853921.json,140 less 24.4 less about 8
