@@ -78,6 +78,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'JOBY':('Joby Aviation', 1819848, 's/JOBY', 'USD', 'ITA'),
  'NPCE':('NeuroPace', 1528287, 's/NPCE', 'USD', 'IHI'),
  'BKSY':('BlackSky', 1753539, 's/BKSY', 'USD', 'ITA'),
+ 'OUST':('Ouster', 1816581, 's/OUST', 'USD', 'SOXX'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),

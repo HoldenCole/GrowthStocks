@@ -1,0 +1,121 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,Share price,28.91,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/oust/history?range=1Y&period=Daily,"market close, not a filing"
+shares_out,Common shares outstanding,72.997169,million,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R1.htm,cover page
+options,Options outstanding,1.153389,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R16.htm,
+options_strike,Average option strike,8.12,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R16.htm,
+rsus,Restricted stock units,4.140177,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R17.htm,
+stereolabs_employee_shares,Unvested shares to Stereolabs staff,0.660005,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R17.htm,already inside shares outstanding; do not add again
+espp,Employee purchase plan rights,0.176934,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R17.htm,left out of diluted count
+amazon_warrant,Amazon warrant shares,3.290094,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R13.htm,expires 2030-02-04
+amazon_warrant_strike,Amazon warrant strike,50.3,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R13.htm,out of the money at 28.91
+amazon_warrant_vested,Amazon warrant shares vested,3.225731,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R13.htm,
+diluted_shares,"Diluted shares, treasury method at 28.91",77.97,million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R17.htm,72.997 + options 0.829 + RSUs 4.140
+equity_value,Diluted equity value,2254,USD million,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/oust/history?range=1Y&period=Daily,
+cash_all,"Cash, short investments and restricted cash",421.2,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm,no debt
+leases,Lease debt,17,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R15.htm,about
+net_cash,Net cash after leases,404,USD million,2026-09-30,inference,https://stockanalysis.com/stocks/oust/statistics/,secondary data site
+ev,Enterprise value,1850,USD million,2026-12-24,inference,https://stockanalysis.com/stocks/oust/statistics/,2254 - 404
+ev_sales_ttm,EV over last-12-month sales,8.23,x,2026-09-30,inference,accounts.csv in this folder,
+ev_product_sales_ttm,EV over last-12-month sales without royalties,9.34,x,2026-09-30,inference,accounts.csv in this folder,
+ev_sales_2027,EV over 2027 consensus sales,6.09,x,2027,inference,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),
+rev_fy23,Revenue 2023,83.279,USD million,2023,reported,accounts.csv in this folder,
+rev_fy24,Revenue 2024,111.101,USD million,2024,reported,accounts.csv in this folder,
+rev_fy25,Revenue 2025,169.384,USD million,2025,reported,accounts.csv in this folder,includes 22.806 royalties
+rev_ttm,Revenue last 12 months,224.707,USD million,2026-09-30,inference,accounts.csv in this folder,sum of four quarters
+royalty_fy25,Royalties 2025,22.806,USD million,2025,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R22.htm,
+royalty_q4_25,Royalties Q4 2025,21.207,USD million,2025Q4,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R22.htm,year less nine months
+royalty_catchup,One-time catch-up in Q4 2025 royalties,16.1,USD million,2025Q4,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R22.htm,multi-year licence
+royalty_q3_26,Royalties Q3 2026,3.293,USD million,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,
+royalty_9m26,Royalties nine months 2026,5.503,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,
+royalty_ttm,Royalties last 12 months,26.71,USD million,2026-09-30,inference,accounts.csv in this folder,
+product_ttm,Product and service sales last 12 months,197.997,USD million,2026-09-30,inference,accounts.csv in this folder,
+royalty_q4_26_guide,Royalties expected in Q4 2026,3,USD million,2026Q4,guidance,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,about
+proforma_q3_25,Q3 2025 sales with Stereolabs,43.49,USD million,2025Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,unaudited pro forma
+proforma_9m25,Nine-month 2025 sales with Stereolabs,117.36,USD million,2025-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,
+proforma_9m26,Nine-month 2026 sales with Stereolabs from 1 Jan,164.514,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,
+growth_reported_q3,Reported sales growth Q3 2026,0.501,fraction,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm,
+growth_likeforlike_q3,Product growth with Stereolabs in both years,0.289,fraction,2026Q3,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,56.032 / (43.490 - 0.038)
+growth_likeforlike_9m,"Same, nine months",0.366,fraction,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,
+growth_noprepaid_q3,"Same, without the 2023 prepaid contract",0.19,fraction,2026Q3,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,(56.032 - 5.4) / (43.452 - 0.9)
+growth_ex_custE_q3,"Same, without customer E",0.61,fraction,2026Q3,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R9.htm,47.1 / 29.2
+prepaid_q3_26,Sales from the 2023 prepaid contract Q3 2026,5.4,USD million,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,
+prepaid_9m26,"Same, nine months 2026",11.6,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,
+prepaid_left,Left to recognize on that contract,0.9,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,sales cliff
+custE_2025,Customer E share of sales 2025,0.21,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R10.htm,
+custE_9m26,"Customer E share, nine months 2026",0.25,fraction,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R9.htm,
+custE_q3_25,Customer E share Q3 2025,0.36,fraction,2025Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R9.htm,
+custE_h1_26,Customer E share first half 2026,0.31,fraction,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026054467/R9.htm,
+custE_q3_26,Customer E share Q3 2026,0.15,fraction,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R9.htm,
+custA_2025,Customer A share of sales 2025,0.11,fraction,2025,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R10.htm,
+lidar_units_fy23,Lidar units 2023,13500,units,2023,reported,https://stockanalysis.com/stocks/oust/transcripts/124041-q4-2023/,over
+asp_fy23,Average price per lidar 2023,6000,USD,2023,reported,https://stockanalysis.com/stocks/oust/transcripts/124041-q4-2023/,roughly; last year it was given
+lidar_units_fy24,Lidar units 2024,17300,units,2024,reported,https://stockanalysis.com/stocks/oust/transcripts/321518-q4-2024/,
+lidar_units_fy25,Lidar units 2025,25000,units,2025,reported,https://stockanalysis.com/stocks/oust/transcripts/399324-q4-2025/,over; +48%
+lidar_units_q3_25,Lidar units Q3 2025,7200,units,2025Q3,reported,https://stockanalysis.com/stocks/oust/transcripts/372629-q3-2025/,over
+lidar_units_q1_26,Lidar units Q1 2026,8300,units,2026Q1,reported,https://stockanalysis.com/stocks/oust/transcripts/578220-q1-2026/,over
+lidar_units_q2_26,Lidar units Q2 2026,9000,units,2026Q2,reported,https://stockanalysis.com/stocks/oust/transcripts/660979-q2-2026/,over
+lidar_units_q3_26,Lidar units Q3 2026,7000,units,2026Q3,reported,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,over; about flat on a year
+camera_units_q3_26,Camera units Q3 2026,20000,units,2026Q3,reported,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,8000 in Q2
+lidar_price_q3_25,Sales per lidar Q3 2025,5400,USD,2025Q3,inference,accounts.csv in this folder,sales less royalty and prepaid contract / units; holds software
+lidar_price_q3_26_low,Sales per lidar Q3 2026 low,5800,USD,2026Q3,inference,accounts.csv in this folder,cameras assumed at 500 each; without prepaid contract
+lidar_price_q3_26_high,Sales per lidar Q3 2026 high,6400,USD,2026Q3,inference,accounts.csv in this folder,cameras assumed at 300 each
+lidar_growth_q1_26,Lidar-only growth Q1 2026,0.44,fraction,2026Q1,reported,https://stockanalysis.com/stocks/oust/transcripts/578220-q1-2026/,company figure on call
+lidar_growth_q3_low,Lidar-only product growth Q3 2026 low,0.16,fraction,2026Q3,inference,accounts.csv in this folder,cameras at 10M
+lidar_growth_q3_high,Lidar-only product growth Q3 2026 high,0.27,fraction,2026Q3,inference,accounts.csv in this folder,cameras at 6M
+rev8_capacity,Lidar capacity at Benchmark by end 2027,100000,units a year,2027-12-31,guidance,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,"capacity, not orders"
+bookings_2025,Bookings 2025,177,USD million,2025,reported,https://stockanalysis.com/stocks/oust/transcripts/399324-q4-2025/,
+book_to_bill_2025,Product book-to-bill 2025,1.2,x,2025,reported,https://stockanalysis.com/stocks/oust/transcripts/399324-q4-2025/,
+gm_gaap_q3_26,Gross margin Q3 2026,0.426,fraction,2026Q3,reported,accounts.csv in this folder,
+gm_gaap_ttm,Gross margin last 12 months,0.491,fraction,2026-09-30,inference,accounts.csv in this folder,
+gm_clean_q3_26,Product gross margin without royalties and refunds Q3 2026,0.392,fraction,2026Q3,inference,accounts.csv in this folder,
+gm_clean_q3_25,Same Q3 2025,0.421,fraction,2025Q3,inference,accounts.csv in this folder,
+gm_clean_ttm,Same last 12 months,0.391,fraction,2026-09-30,inference,accounts.csv in this folder,77.424 / 197.997
+tariff_refund,Tariff refund in Q2 2026 cost of sales,5.4,USD million,2026Q2,reported,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026054297/exhibit991-6302026.htm,about 10 points of margin
+employment_credit_2025,Employment tax refund 2025,8.0,USD million,2025,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R10.htm,2.4 of it in cost of sales
+gm_target_low,Long-term gross margin target low,0.35,fraction,long term,guidance,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,
+gm_target_high,Long-term gross margin target high,0.4,fraction,long term,guidance,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,
+growth_target_low,Long-term yearly growth target low,0.3,fraction,long term,guidance,https://stockanalysis.com/stocks/oust/transcripts/578220-q1-2026/,
+growth_target_high,Long-term yearly growth target high,0.5,fraction,long term,guidance,https://stockanalysis.com/stocks/oust/transcripts/578220-q1-2026/,
+op_loss_ttm,Operating loss last 12 months,-57.613,USD million,2026-09-30,inference,accounts.csv in this folder,
+op_loss_ttm_clean,Same without royalties and cost refunds,-90.4,USD million,2026-09-30,inference,accounts.csv in this folder,-57.613 - 26.710 - 5.4 - 0.7; other employment credits in Q4 2025 not removed
+sbc_ttm,Stock pay last 12 months,37.636,USD million,2026-09-30,inference,accounts.csv in this folder,
+da_ttm,Depreciation and amortization last 12 months,11.768,USD million,2026-09-30,inference,accounts.csv in this folder,
+fcf_ttm,Free cash flow last 12 months,-97.446,USD million,2026-09-30,inference,accounts.csv in this folder,includes 18.2 building
+building,Building bought 16 Dec 2025,18.2,USD million,2025Q4,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R15.htm,
+adj_ebitda_q3_26,Company adjusted EBITDA Q3 2026,-3.392,USD million,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm,non-GAAP
+guide_q4_low,Q4 2026 revenue guide low,61,USD million,2026Q4,guidance,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm,
+guide_q4_high,Q4 2026 revenue guide high,64,USD million,2026Q4,guidance,https://www.sec.gov/Archives/edgar/data/0001816581/000162828026069487/exhibit991-9302026.htm,
+growth_2026_exroy,2026 growth without royalties at guide middle,0.48,fraction,2026,guidance,https://stockanalysis.com/stocks/oust/transcripts/726846-q3-2026/,
+cons_2026,Consensus revenue 2026,225.3,USD million,2026,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),5 analysts
+cons_2027,Consensus revenue 2027,303.7,USD million,2027,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),5 analysts; 293 to 310
+cons_2028,Consensus revenue 2028,412.4,USD million,2028,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),4 analysts
+cons_2029,Consensus revenue 2029,577.1,USD million,2029,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),"2 analysts, weak"
+cons_2030,Consensus revenue 2030,769.7,USD million,2030,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),"2 analysts, weak"
+cons_eps_2027,Consensus earnings per share 2027,0.036,USD,2027,consensus,FMP analyst estimates (connector; saved locally in data/raw/fmp_estimates.json),3 analysts
+cons2_2027,Second source for 2027 revenue,305.32,USD million,2027,consensus,https://stockanalysis.com/stocks/oust/forecast/,6 analysts
+atm_2026_a,Share sale to May 2026: gross,100,USD million,2026-05,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026054467/R15.htm,3.649M shares at 27.40
+atm_2026_b,Share sale 6 July 2026: net,191.8,USD million,2026-07-06,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R15.htm,3.62M shares at 55.22
+stereolabs_price,Paid for Stereolabs,55.2,USD million,2026-02-04,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,32.4 cash + 22.8 stock
+stereolabs_sales,Stereolabs 2025 sales,16,USD million,2025,reported,https://stockanalysis.com/stocks/oust/transcripts/554223-m-a-announcement/,upwards of
+stereolabs_multiple,"Price over sales, Stereolabs",3.45,x,2025,inference,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R10.htm,
+realsense_price,Cognex price for RealSense,500,USD million,2026-09-22,reported,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,cash
+realsense_sales,RealSense 2026 sales expected,85,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,middle of 80 to 90; over 50% growth
+realsense_multiple,"Price over 2026 sales, RealSense",5.88,x,2026,inference,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,
+value_at_realsense,Ouster per share at the RealSense multiple,21.5,USD,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,"5.88 x 216.5 2026 sales without royalties, plus 404 net cash, over 77.97M shares"
+nol_fed,US federal tax losses,1100,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/R21.htm,about
+employees,Employees,320,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026013313/oust-20251231.htm,
+inventory,Inventory,36.527,USD million,2026-09-30,reported,accounts.csv in this folder,23.566 at year end
+purchase_commitments,Purchase commitments,50.2,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R14.htm,26.4 contract makers + 23.8 other
+us_share_q3,US share of sales Q3 2026,0.55,fraction,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/R19.htm,
+hesai_units_q3,Hesai lidar units Q3 2026,729673,units,2026Q3,reported,https://finviz.com/news/419744/hesai-group-reports-third-quarter-2026-unaudited-financial-results,
+hesai_rev_q3,Hesai revenue Q3 2026,159.3,USD million,2026Q3,reported,https://finviz.com/news/419744/hesai-group-reports-third-quarter-2026-unaudited-financial-results,at 6.7045 RMB
+hesai_price_q3,Hesai average lidar price Q3 2026,199,USD,2026Q3,inference,https://finviz.com/news/419744/hesai-group-reports-third-quarter-2026-unaudited-financial-results,973.5M RMB / 729673 units; 25% lower on a year
+robosense_price_h1,RoboSense average price first half 2026,199,USD,2026H1,inference,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601087.pdf,958.0M RMB / 719200 units at 6.7045; 51% lower on a year
+robosense_robot_units_h1,RoboSense robot lidar units first half 2026,282600,units,2026H1,reported,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601087.pdf,+510%
+service_robots_2025,Professional service robots sold 2025,250000,units,2025,inference,https://ifr.org/ifr-press-releases/global-sales-of-professional-service-robots-surge-24-percent,secondary: IFR sample of 238 makers; almost
+perception_market_now,Robot vision market today (Cognex estimate),600,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,buyer claim
+perception_market_2030,Same in 2030,1600,USD million,2030,guidance,https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000071/exhibit991-pressrelease.htm,buyer claim
+insider_sales_12m,"Insider sales, 12 months",48.5,USD million,2026-12-14,inference,FMP insider trades (connector),secondary; the largest checked batches were under a preset plan
+short_interest,Shares sold short,7.11,million,2026-12,inference,https://stockanalysis.com/stocks/oust/statistics/,secondary; 9.7% of shares
+blackrock,BlackRock holding,0.0698,fraction,2026-01-21,reported,https://www.sec.gov/Archives/edgar/data/1816581/000114036126017433/ny20066227x2_def14a.htm,4430910 shares
+insiders_own,Directors and officers holding,0.0572,fraction,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1816581/000114036126017433/ny20066227x2_def14a.htm,
