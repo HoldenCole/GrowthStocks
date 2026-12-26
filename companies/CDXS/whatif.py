@@ -1,23 +1,23 @@
 """Reruns every formula of the CDXS model with one change at a time, and the stricter test. Share sales, their price and the sale multiples are solved again each time (path.py).
 Writes data/processed/reruns.json (WhatIf tab, memo) and strict.json. Uses shared/strict/evaluator.py; nothing in shared/ is changed. Run it, then rebuild.
 Stricter test: enzymes and ECO are drawn apart, nine mixes. Loan, closing and ECO lines follow the ECO case; selling cost sits between the cases by sales. The multiple is halved when both are bad, cut by a quarter when one is. The weight of a sale is 40% when both are bad, 20% when one is and the other is base."""
-import itertools, json, sys; from pathlib import Path
+import datetime as dt, itertools, json, sys; from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict')]
 from evaluator import *
 sys.path.insert(0, str(Path(__file__).resolve().parent)); import path as PATH
 ENZ = 'enz_a enz_o oth enz_c rd_e maint'.split(); ECO = 'n g_c p_g sv_c lic_n kg_l roy sup_c rd_c plant oneoff repay_loan l_up l_ms'.split(); MID = 'sg sbc_d ar_pct inv_pct oca_pct ap_pct cl_pct ocl_pct'.split()
 def main():
     s = Workbook('CDXS'); s.cases(); G = {k: s.m.wb['Inputs'][v.split('!')[1].replace('$', '')].value for k, v in s.meta['G'].items() if k in ('zl', 'zh', 'zr', 'mos')}; FRO = s.pub['frontier']; me0, pv = FRO['me'], FRO['pv']
-    def ranges(sc, q, me, N):
+    def ranges(sc, q, me, N, t=0.):      # t: years from today to an event. Value then grows at the discount rate, while the 7% limit on the top grows at 7%, so the range is in the money of that day (shared/MODEL_GUIDE.md)
         v = np.array(s.value('val'), float); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; y = s.value('y5'); p5 = np.array(s.value('p5'), float); at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**y
-        V = [v+sc['w_exit']*(at(x)-s.value('pvexit')) for x in (G['zl'], 1, G['zh'])]; y = float(np.ravel(y)[0]); W = float(np.ravel(sc['wacc'])[1]); fair = [me*pv+(1-me)*float(x@q) for x in V]
-        top = min(fair[2], (me*pv*(1+W)**y+(1-me)*float(p5@q))/(1+G['zr'])**y); low = min(fair[0], top*(1-G['mos']))
+        V = [v+sc['w_exit']*(at(x)-s.value('pvexit')) for x in (G['zl'], 1, G['zh'])]; y = float(np.ravel(y)[0]); W = float(np.ravel(sc['wacc'])[1]); fair = [(me*pv+(1-me)*float(x@q))*(1+W)**t for x in V]
+        top = min(fair[2], (me*pv*(1+W)**y+(1-me)*float(p5@q))/(1+G['zr'])**(y-t)); low = min(fair[0], top*(1-G['mos']))
         return v, fair, low, top, p5
     lab = lambda top: 'Start buying or better' if s.price <= top+.005 else 'Watch' if s.price <= 1.25*top+1e-9 else 'Avoid'
-    def case(ch, odds=None, me=None):
+    def case(ch, odds=None, me=None, t=0.):
         me = me0 if me is None else me; ch = dict(ch); kw = {k: ch.pop(k) for k in ('first', 'rule', 'held', 'scale', 'cut', 'cut1') if k in ch}; sc, sr = s.pick({}, np.arange(3)); sc = {k: v.copy() for k, v in sc.items()}; sr = {k: np.array(v, float) for k, v in sr.items()}
         for k, f in ch.items(): d = sc if k in sc else sr; d[k] = np.asarray(f(d[k].copy()) if callable(f) else np.broadcast_to(np.asarray(f, float), d[k].shape), float)
-        z, g = PATH.solve(s, sc, sr, **kw); q = s.odds if odds is None else np.array(odds); v, fair, low, top, p5 = ranges(sc, q, me, 3)
+        z, g = PATH.solve(s, sc, sr, **kw); q = s.odds if odds is None else np.array(odds); v, fair, low, top, p5 = ranges(sc, q, me, 3, t)
         return dict(cases=[round(float(x), 2) for x in v], weighted=round(float(v@q), 2), incl=round(fair[1], 2), start=[round(low, 2), round(top, 2)], raw=top, signal=lab(top), p5=[round(float(x), 2) for x in p5], sh=[round(float(x)) for x in s.row('sh', 5)], sold=[round(float(x)) for x in sr['eq_raise'][:6].sum(0)], rounds=z)
     b = lambda bear, base, bull: np.array([bear, base, bull], float); own = lambda i, f: (lambda v: np.concatenate([v[..., :i], f(v[..., i:i+1]), v[..., i+1:]], -1)); Ly = lambda f, a=1: (lambda v: np.vstack([v[:a], f(v[a:])]))
     raw = s.pick({}, np.arange(3))[1]; col = lambda k, i: np.asarray(raw[k], float)[:, i]; pick3 = lambda k, i, j: np.column_stack([col(k, i if c == j else c) for c in range(3)])
@@ -39,10 +39,14 @@ def main():
     z = s.pub['zone']['start']; print('published', z[:3]); assert abs(out[0]['start'][1]-z[2]) < .02 and abs(out[0]['start'][0]-z[0]) < .02, 'published range not reproduced'
     first = lambda f, n: next((round(float(x), 3) for x, l in f if l in n), None); OK = ('Watch', 'Start buying or better'); fl = {}
     B = [(x, case({}, ((1-x)*.44/.86, (1-x)*.42/.86, x))['signal']) for x in np.arange(.08, .4, .01)]; M = [(x, case({}, None, x)['signal']) for x in np.arange(0, .2, .005)]; fl = dict(bull_watch=first(B, OK), bull_start=first(B, OK[1:]), idea_watch=first(M, OK), idea_start=first(M, OK[1:])); print(fl)
-    # dated events: chance in each case, then the odds of the cases after yes and after no
+    # dated events: chance in each case, then the odds of the cases after yes and after no. Ranges are in the money of the event day
     EV = []
-    for k, l, c in (('deal', 'First real ECO deal signed by the end of 2027', (.10, .31, .85)), ('fy27', '2027 sales guidance of at least 70 in March 2027', (.03, .25, .85)), ('order', 'Customer A buys 12 or more in the first half of 2027', (.05, .20, .80))):
-        o = s.odds*np.array(c); p = float(o.sum()); w, x = o/p, (s.odds-o)/(1-p); hi, lo = case({}, w, min(1, me0*c[2]/p)), case({}, x, me0*(1-c[2])/(1-p)); EV.append(dict(key=k, label=l, chance=round(p, 2), by_case=list(c), win_odds=[round(float(i), 2) for i in w], lose_odds=[round(float(i), 2) for i in x], win=hi['start'], lose=lo['start'], win_word=hi['signal'], lose_word=lo['signal'], win_value=hi['incl'], lose_value=lo['incl'], win_no_idea=case({}, w, 0)['start'], lose_no_idea=case({}, x, 0)['start'], win_no_idea_word=case({}, w, 0)['signal'])); print(EV[-1])
+    for k, l, c, day in (('deal', 'First real ECO deal signed by the end of 2027', (.10, .31, .85), '2027-12-31'), ('fy27', '2027 sales guidance of at least 70 in March 2027', (.03, .25, .85), '2027-03-11'), ('order', 'Customer A buys 12 or more in the first half of 2027', (.05, .20, .80), '2027-06-30')):
+        t = (dt.date.fromisoformat(day)-dt.date.fromisoformat(s.pub['date'])).days/365.25
+        o = s.odds*np.array(c); p = float(o.sum()); w, x = o/p, (s.odds-o)/(1-p); hi, lo = case({}, w, min(1, me0*c[2]/p), t), case({}, x, me0*(1-c[2])/(1-p), t); EV.append(dict(key=k, label=l, day=day, chance=round(p, 2), by_case=list(c), win_odds=[round(float(i), 2) for i in w], lose_odds=[round(float(i), 2) for i in x], win=hi['start'], lose=lo['start'], win_word=hi['signal'], lose_word=lo['signal'], win_value=hi['incl'], lose_value=lo['incl'], win_no_idea=case({}, w, 0, t)['start'], lose_no_idea=case({}, x, 0, t)['start'], win_no_idea_word=case({}, w, 0, t)['signal'], lose_no_idea_word=case({}, x, 0, t)['signal'], today=dict(win=case({}, w, 0)['start'], lose=case({}, x, 0)['start']))); print(EV[-1])
+    d = EV[0]; f = R/'companies/CDXS/event.json'; e = json.loads(f.read_text()); q = lambda v: '$%.2f to $%.2f' % tuple(v); e.update(chance=d['chance'], win=d['win_no_idea'], lose=d['lose_no_idea'])
+    e['note'] = f"This event carries the Watch. Both ranges are in the money of 31 December 2027. The big idea is left out of them, so it does not decide the word. With it: {q(d['win'])} after a deal, {q(d['lose'])} without. Chance and new odds are my judgment: {' / '.join(f'{i:.0%}'[:-1] for i in d['win_odds'])} for bear, base and bull after a deal, {' / '.join(f'{i:.0%}'[:-1] for i in d['lose_odds'])} without one."
+    f.write_text(json.dumps(e, indent=1, ensure_ascii=False))
     # stricter test
     mix = np.array(list(itertools.product(range(3), repeat=2))); e, o = mix.T; q = s.odds[e]*s.odds[o]; N = 9; at = {**{k: e for k in ENZ}, **{k: o for k in ECO}}; sc, sr = s.pick(at, o); sc = {k: np.array(v, float) for k, v in sc.items()}; sr = {k: np.array(v, float) for k, v in sr.items()}
     PATH_half = np.where((e == 0) & (o == 0), .5, np.where((e == 0) | (o == 0), .75, 1.)); one = ((e == 0) & (o == 1)) | ((o == 0) & (e == 1)); sc['w_cust'] = np.where((e == 0) & (o == 0), .4, np.where(one, .2, 0.)); sc['w_dcf'] = sc['w_exit'] = (1-sc['w_cust'])/2; three = np.array(s.scalars['tm'], float)

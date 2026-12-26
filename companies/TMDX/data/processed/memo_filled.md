@@ -1,6 +1,6 @@
 # TransMedics (TMDX): a good company in a small market, close to a fair price
 
-> **Verdict: START BUYING at $98.80, but it is close to a coin toss.** Start buying at **$80 to $107** and buy more at **$60.3 to $80.2**. My weighted value is $89. The price is 8% below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above $107 (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at $96. A first 2027 sales guide below $924M would make it Avoid. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $98.80, but it is close to a coin toss.** Start buying at **$80 to $107** and buy more at **$60.3 to $80.2**. My weighted value is $89. The price is 8% below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above $107 (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at $96. A first 2027 sales guide below $924M would also make it Watch, and Avoid would be less than $1 away. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -184,7 +184,7 @@ Cash flow and a 2031 sale price carry 42.5% each. The last 15% is a sale of the 
 |---|---|---|
 | As it stands | $89 | Start buying |
 | Case odds 36 / 40 / 24, the second reader's | $80 | Watch |
-| A 2027 guide below $924M | $65 | Avoid |
+| A 2027 guide below $924M, in the money of that day | $66 | Watch, by less than $1 |
 | Operating margin 14% in base / also 15% in bull | $86 / $76 | Start buying / Watch |
 | Exit multiples 25% higher / lower | $104 / $75 | Start buying / Watch |
 | Heart, lung and kidney all certain to win | $102 | Start buying |
@@ -204,10 +204,12 @@ Cash flow and a 2031 sale price carry 42.5% each. The last 15% is a sale of the 
 
 | After the guide | Chance | Weighted value | Start buying |
 |---|---|---|---|
-| $924M or more | 68% | $101 | $90 to $121 |
-| Less | 32% | $65 | $59 to $78 |
+| $924M or more | 68% | $102 | $92 to $123 |
+| Less | 32% | $66 | $60 to $80 |
 
-The low figure is for all weaker guides together. One just short of the mark would hurt far less.
+These values and ranges are in the money of 28 February 2027, because that is when I compare them with the price. After a weak guide the word would be Watch at today's price of $98.80, but only just: Avoid starts at about $99.50. In today's money the weak range ends at $78, which would be Avoid. Treat it as a tie. The price will also move on the day. The low figure is for all weaker guides together. One just short of the mark would hurt far less.
+
+The later dates below are in today's money.
 
 | Later dates | Good: weighted value, start buying | Bad: weighted value, start buying |
 |---|---|---|
@@ -215,7 +217,7 @@ The low figure is for all weaker guides together. One just short of the mark wou
 | 2028: heart trial, then the FDA | $92, $83 to $111 | $84, $75 to $101 |
 | No date: the bundling case | Nothing changes: $89, $80 to $107 | Bundle ends: $78, $70 to $95 |
 
-**Chart.** The price is 15% above its 200-day average and 35% below its January high. It rose 44% in six months. The trend is up. The February guide cuts both ways. After a good one my range ends at $121, after a weak one at $78. Bad days are large here: 30% on 29 October 2024 and 23% on 6 May 2026. The cost of waiting is a jump on the day.
+**Chart.** The price is 15% above its 200-day average and 35% below its January high. It rose 44% in six months. The trend is up. The February guide cuts both ways. After a good one my range ends at $123, after a weak one at $80, in the money of that day. Bad days are large here: 30% on 29 October 2024 and 23% on 6 May 2026. The cost of waiting is a jump on the day.
 
 ## Main risks to owning it
 

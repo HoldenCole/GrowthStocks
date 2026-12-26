@@ -9,7 +9,7 @@ Dates come from the company calendar and the notice of 15 December 2026, read on
 | 31 March 2027 | Annual report 2026 | Q4 orders near €95M, cancellations near zero | Q4 orders under €80M, or a first cancellation figure | `ot4`, `or4`, `cx` |
 | 5 May 2027 | First-quarter report, against sales of €77.3M | Orders above €80M | Orders under €67M, my bear case | Case odds |
 | 18 May 2027 | Annual meeting | Fewer votes against the supervisory board | More than a third of outside votes against, again | Reading of governance |
-| **4 August 2027** | **Half-year report: orders of the second quarter** | **Above about €68M (35% chance)** | **Below it** | **Case odds. The start range becomes about €22 to €32, or €13 to €20. The second would turn Start buying back to Watch** |
+| **4 August 2027** | **Half-year report: orders of the second quarter** | **Above about €68M (35% chance)** | **Below it** | **Case odds. The start range becomes €23.50 to €33.98, or €14.27 to €20.72, in the money of that day. The second would turn Start buying back to Watch** |
 | 9 November 2027 | Nine-month report, against orders of €98.6M | Orders and sales level | Sales fall below €65M a quarter | Depth of the fall |
 | 2027 | Suppliers ask for higher prices | Basler passes them on | Gross margin under 48% | `vc_cn`, `vc_ot` |
 | End 2028 | Date of the old goal: €275M and at least 13% | Met in a down year | Missed | Base margin |

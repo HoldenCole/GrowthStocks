@@ -65,3 +65,8 @@ Every company on the list now takes its 2031 sale multiple from one formula (`sh
 **An odd pair I left alone.** In the bear, a buyer pays 1.0 times sales in 2028, while the market pays 1.95 times in 2031. The first comes from real sales of vision companies. It has a weight of 10%.
 
 The numbers in this section are those before the independent review above.
+
+## Event ranges in the money of the event day, 26 December 2026
+
+- **What changed.** `sensitivity.py` now writes the ranges after the August 2027 orders in the money of 4 August 2027. Good orders: €22.17 to €32.05 becomes €23.50 to €33.98. Weak orders: €13.46 to €19.54 becomes €14.27 to €20.72. Value, start range and the word Start buying did not change.
+- **Why.** The price is compared with the range on that day, so both must be in the same money (`shared/MODEL_GUIDE.md`). At today's price weak orders still mean Watch.

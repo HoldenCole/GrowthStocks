@@ -11,7 +11,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | 19 Mar 2027 | Stopgap budget ends | Full-year bill keeps Golden Dome laser money | Another stopgap, or the money is dropped | `gd_p` |
 | Spring 2027 (est.) | 2028 budget request | Army money for JLWS appears as planned (Army asked for nothing in 2027) | Army line cut or moved out | `jl_ex`, `por_pr`; largest single test of the bull case |
 | First half 2027 | About $15M of delayed products ship | All shipped by June | Third slip | `cm_cu` |
-| 2027 | First named HADES or allied production order | $50M or more | None by year end | `aw_p`. Each 10 points of orders won is worth about $1.70 a share in the base case (26 December build) |
+| 2027 | First named HADES or allied production order | $50M or more | None by year end | `aw_p`. Each 10 points of orders won is worth about $1.75 a share in the base case (26 December build) |
 | 31 Mar 2027 | 2024 performance units measured | n/a | Pays 200%, about 1.0M shares | Already counted |
 | 24 Sep 2027 | $40M revolver matures | Renewed | n/a | Minor; undrawn |
 | 3 Jan 2028 | Half of the 2.2M special performance units vest | n/a | Tax-related selling | Already counted |

@@ -976,6 +976,56 @@
    "signal": "Watch"
   },
   {
+   "key": "ev_win",
+   "label": "The same, orders above 68.5, in the money of 4 August 2027",
+   "cases": [
+    7.23,
+    19.74,
+    34.61
+   ],
+   "weighted": 26.99,
+   "start": [
+    23.5,
+    33.98
+   ],
+   "more": [
+    17.62,
+    23.5
+   ],
+   "p5": [
+    15.7,
+    40.1,
+    67.6
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "ev_lose",
+   "label": "The same, orders below 68.5, in the money of 4 August 2027",
+   "cases": [
+    7.23,
+    19.74,
+    34.61
+   ],
+   "weighted": 16.42,
+   "start": [
+    14.27,
+    20.72
+   ],
+   "more": [
+    10.7,
+    14.27
+   ],
+   "p5": [
+    15.7,
+    40.1,
+    67.6
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
    "key": "big2",
    "label": "With the robot idea at 2%, taken from the bull (range scaled)",
    "cases": [

@@ -54,3 +54,8 @@ The rule is in `shared/MODEL_GUIDE.md`. The inputs are in `data/processed/multip
 - **Chance of losing half: about 35%.** From `shared/scripts/half.py`: 47% from my three cases, 21% from past companies of this kind.
 - **Peers.** The eleven are all the names in the Comps tab. I had seen rough ratios for nine of them before I fixed the list, so I took them all.
 - **Price of new shares, checked later the same day.** The guide now lets shares that fund a need sell on the market path. No case here needs money. I added the sales only to match the record of share growth, so they stay at the lower of that path and the case's worth. No change.
+
+## Price of stock pay, 26 December 2026
+
+- **What changed.** Stock pay now goes out at the market path, not at the lower of that path and the case's worth. `path.py` solves it and the NewShares tab checks it. The weighted value goes from $17.59 to $18.03 and the start range from $18.61 to $24.82 up to $18.98 to $25.30. Bear $6.60 to $7.36, base $17.26 to $17.61, bull unchanged. The word stays Avoid.
+- **Why.** Staff get shares at the market price of the day (`shared/MODEL_GUIDE.md`, point 6c). Sales to investors keep their dollars and their rule. The base count now ends at 1.25 times, not 1.30, because less stock is needed for the same pay. I did not add sales to make up for it.

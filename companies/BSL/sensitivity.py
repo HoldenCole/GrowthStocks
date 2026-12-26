@@ -1,13 +1,13 @@
 """Reruns every formula of the BSL model with one change at a time and writes data/processed/reruns.json, which the WhatIf tab shows.
 Uses the shared formula evaluator (shared/strict/evaluator.py); nothing in shared/ is changed. In each rerun the exit multiples follow shared/scripts/fair_multiple.py, with the industry ratio, at that rerun's own growth and margins (development expensed),
 unless the row sets the multiples itself. New shares sell at the lower of the path and the case's own worth, as in model.py. Run it, then rebuild BSL.   --dry prints and writes nothing. --need also searches for what the price needs."""
-import sys, math; from pathlib import Path
+import sys, math, json, datetime as dt; from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict'), str(R/'shared/scripts')]
 from evaluator import *
 from fair_multiple import look, peers
 RATIO = peers(R/'companies/BSL/data/processed/industry_peers.csv')[0]; OWN = .492          # Basler's own EV / sales today against the formula, same pages and same day as the peers
 OLD5, OLD10 = [.75, 2.05, 3.10], [.75, 2.05, 3.0]
-c3 = np.arange(3); PEER = 23.3; Y = 11
+c3 = np.arange(3); PEER = 23.3; Y = 11; DAY = '2027-08-04'          # the half-year report: the next test
 def main():
     s = Workbook('BSL'); s.pub.setdefault('frontier', dict(me=0., pv=0.)); s.cases();     # no big idea in this model
     zl, zh = (s.m.wb['Inputs'][s.meta['G'][k].split('!')[1].replace('$', '')].value for k in ('zl', 'zh'))
@@ -15,7 +15,8 @@ def main():
         r, g = [np.array([s.row(q, i) for i in range(11)]) for q in ('rev', 'gp')]; e = np.array([s.row('ebit', i)-s.row('capex_dev', i)+s.row('dep_dev', i) for i in range(11)]); out = []
         for y in (5, 10): n = min(y+1, 10); out.append(np.array([round(look(r[y, j]/r[y-1, j]-1, r[n, j]/r[n-1, j]-1, g[y, j]/r[y, j], e[y, j]/r[y, j], RATIO)['middle']*(.8 if j == 0 else 1)*np.broadcast_to(mf, 3)[j], 2) for j in range(3)]))
         return out
-    def case(ch, odds=None, fixed=False, mf=1., sell=True):
+    T0 = (dt.date.fromisoformat(DAY)-dt.date.fromisoformat(s.pub['date'])).days/365.25
+    def case(ch, odds=None, fixed=False, mf=1., sell=True, t=0.):          # t: years to an event. Value then grows at the discount rate and the 7% limit on the top at 7%, so the range is in the money of that day (shared/MODEL_GUIDE.md)
         sc, sr = s.pick({}, c3); sc = {k: v.astype(float).copy() for k, v in sc.items()}; sr = {k: v.astype(float).copy() for k, v in sr.items()}; go = bool(ch) or bool(np.any(np.array(mf) != 1)) or not sell
         XS = np.array([sr['eq_raise'][4, j]/(s.price*sr['px_index'][4, j]) for j in range(3)])*(1 if sell else 0)
         for k, f in ch.items(): d = sc if k in sc else sr; assert k in d, k; d[k] = np.asarray(f(d[k]) if callable(f) else np.broadcast_to(f, d[k].shape), float).copy()
@@ -29,7 +30,9 @@ def main():
                 s.run(sc, sr, 3)
             v = s.value('val'); p5 = s.value('p5'); q = s.odds if odds is None else np.array(odds, float); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; y = float(s.value('y5')[0])
             at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5'); V = np.array([v+sc['w_exit']*(at(x)-s.value('pvexit')) for x in (zl, 1, zh)])
-        z = s.ranges(V@q, p5@q); return dict(cases=[round(float(x), 2) for x in v], weighted=round(float(v@q), 2), start=[round(float(x), 2) for x in z['start']], more=[round(float(x), 2) for x in z['more']], p5=[round(float(x), 1) for x in p5], limited=z['limited'])
+        z = s.ranges(V@q, p5@q)
+        if t: w = float(np.ravel(sc['wacc'])[0]); g7 = float(s.m.wb['Inputs'][s.meta['G']['zr'].split('!')[1].replace('$', '')].value); mos = float(s.m.wb['Inputs'][s.meta['G']['mos'].split('!')[1].replace('$', '')].value); fair = (V@q)*(1+w)**t; v = v*(1+w)**t; cap = z['cap']*(1+g7)**t; top = min(fair[2], cap); low = min(fair[0], top*(1-mos)); z = dict(start=[low, top], more=[low*(1-mos), low], limited=bool(cap < fair[2]))
+        return dict(cases=[round(float(x), 2) for x in v], weighted=round(float(v@q), 2), start=[round(float(x), 2) for x in z['start']], more=[round(float(x), 2) for x in z['more']], p5=[round(float(x), 1) for x in p5], limited=z['limited'])
     def one(i, f):                                       # change one case only
         def g(v): v = v.copy(); v[..., i] = f(v[..., i]); return v
         return g
@@ -58,12 +61,17 @@ def main():
     q2 = np.array([s.series['ot2'][j][1]+s.series['or2'][j][1] for j in c3], float); line = (q2[1]+q2[2])/2; P0 = np.array(s.odds); pw = np.array([.5*(1-math.erf((line-m)/(NOISE*m)/2**.5)) for m in q2]); ch = float(P0@pw); win, lose = P0*pw/ch, P0*(1-pw)/(1-ch)
     print('Q2 2027 orders by case', q2, 'line', line, 'chance to beat it by case', pw.round(3), 'all', round(ch, 3), 'odds after', win.round(3), lose.round(3))
     for k, lab, od in (('win', f'After Q2 2027 orders above {line:.1f} ({ch:.0%} chance)', win), ('lose', f'After Q2 2027 orders below {line:.1f}', lose)): r = case({}, odds=od); out.append(dict(key=k, label=lab, **r)); print(k, r)
+    ev = {}
+    for k, lab, od in (('win', 'above', win), ('lose', 'below', lose)): r = ev[k] = case({}, odds=od, t=T0); out.append(dict(key='ev_'+k, label=f'The same, orders {lab} {line:.1f}, in the money of {dt.date.fromisoformat(DAY):%-d %B %Y}', **r)); print('ev_'+k, r)
     now = out[0]; P = np.array(s.odds); v = np.array(now['cases'])
     for od, k in ((.02, 'big2'), (.056, 'big6')): 
         q = P-np.array([0, 0, od]); hi = now['start'][1]+od*(BIG-v[2]); w = float(q@v)+od*BIG; f = w/now['weighted']; out.append(dict(key=k, label=f'With the robot idea at {od:.0%}, taken from the bull (range scaled)', cases=now['cases'], weighted=round(w, 2), start=[round(now['start'][0]*f, 2), round(now['start'][1]*f, 2)], more=[], p5=[], limited=False)); print(out[-1])
     assert abs(now['start'][1]-s.pub['zone']['start'][2]) < .03 and abs(now['start'][0]-s.pub['zone']['start'][0]) < .03 and abs(now['weighted']-s.pub['zone']['w'][1]) < .02, 'published range not reproduced'
     lab = lambda r: 'Buy more' if s.price <= r['start'][0] else 'Start buying' if s.price <= r['start'][1] else 'Watch' if s.price <= 1.25*r['start'][1] else 'Avoid'
     for x in out: x['signal'] = lab(x)
+    if '--dry' not in sys.argv:
+        f = R/'companies/BSL/event.json'; e = json.loads(f.read_text()); w = {x['key']: x['signal'] for x in out}; e.update(by=DAY, chance=round(ch, 2), win=ev['win']['start'], lose=ev['lose']['start'])
+        e['note'] = f"Both ranges are in the money of {dt.date.fromisoformat(DAY):%-d %B %Y}. At today's price the word would be {w['ev_win']} after good orders and {w['ev_lose']} after weak ones."; f.write_text(json.dumps(e, indent=1, ensure_ascii=False))
     print({n: [x['key'] for x in out if x['signal'] == n] for n in ('Buy more', 'Start buying', 'Watch', 'Avoid')})
     if '--need' in sys.argv:
         def cross(lo, hi, f, target):                    # value of x where top of start range equals target

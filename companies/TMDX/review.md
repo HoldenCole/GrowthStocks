@@ -173,3 +173,8 @@ A second reader valued the company alone ($90) and then tested the model. They w
 **A side effect to know.** The milder bear had a better product price than base from 2029, so I gave it the base price path. The new trial odds and this moved the cuts of the count by 1%. Counted again it would be 32 / 35 / 33. I kept the count as made.
 
 **The strongest argument against my verdict now.** The strict test, the second reader's odds and both of my older odds rules all say Watch. Only my newest rule and the first reviewer's odds say Start buying. The word is a small first position at most, and the February guide could make it Avoid.
+
+## Event ranges in the money of the event day, 26 December 2026
+
+- **What changed.** `sensitivity.py` now also writes the ranges after the first 2027 guide in the money of 28 February 2027. Good guide: $90.5 to $120.6 becomes $92.1 to $122.7. Weak guide: $58.6 to $78.2 becomes $59.6 to $79.6. Value, start range and the word Start buying did not change.
+- **Why.** The price is compared with the range on that day (`shared/MODEL_GUIDE.md`). At today's price a weak guide now means Watch, not Avoid, but by less than $1: Avoid starts at about $99.50 and the price is $98.80. This replaces the last line of the section above.

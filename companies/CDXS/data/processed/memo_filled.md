@@ -1,6 +1,6 @@
 # Codexis (Nasdaq: CDXS): a good small enzyme business, and a costly option
 
-> **Verdict: WATCH at $1.12, because of one dated deal.** Start buying at **$0.69 to $0.99** and buy more at **$0.52 to $0.69**. The price is 13% above the top of that range. That range counts a big idea at 3% odds, and the idea must not decide the word. Without it the top is $0.82 and the price alone says **Avoid**. So the Watch rests on the first real ECO deal, which the company promises for 2027. I give it 29% odds. A deal would lift the range to $1.05 to $1.68, big idea left out, and today's price would be inside. No deal means $0.29 to $0.47, and Avoid. The stricter test and my own peers' multiples (top $0.80) both say Avoid today. Confidence: medium for the next year, low for the value. All prices are US dollars, 24 December 2026.
+> **Verdict: WATCH at $1.12, because of one dated deal.** Start buying at **$0.69 to $0.99** and buy more at **$0.52 to $0.69**. The price is 13% above the top of that range. That range counts a big idea at 3% odds, and the idea must not decide the word. Without it the top is $0.82 and the price alone says **Avoid**. So the Watch rests on the first real ECO deal, which the company promises for 2027. I give it 29% odds. A deal would lift the range to $1.19 to $1.90, big idea left out and in the money of the end of 2027. Today's price would be below all of it. No deal means $0.33 to $0.53, and Avoid. The stricter test and my own peers' multiples (top $0.80) both say Avoid today. Confidence: medium for the next year, low for the value. All prices are US dollars, 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@
 
 | Toward Start buying | Top | Toward Avoid | Top |
 |---|---|---|---|
-| A real ECO deal by the end of 2027 | $2.08 | No deal by the end of 2027 | $0.51 |
+| A real ECO deal by the end of 2027, money of that day | $2.35 | No deal by the end of 2027, money of that day | $0.57 |
 | Customer A keeps its 2026 volume (base) | $1.11 | Big idea left out | $0.82 |
 | Bull odds 18%, not 14% | $1.11 | Customer A falls to $5M in the base too | $0.89 |
 | All disputed points kinder at once | $1.25 | Base sells for 1.9 times sales in 2031, as today | $0.85 |
@@ -188,7 +188,7 @@ In every case Codexis sells $30M of shares in the first half of 2027, at about $
 | Each quarter | Contract assets, now $8.6M | They turn into cash | They grow faster than sales |
 | **By 31 December 2027** | **First real ECO deal (29% odds)** | $5M or more up front | The date moves again |
 
-**This deal decides the word.** After it my odds would be 15%, 44% and 41% for bear, base and bull, and the start range $1.05 to $1.68 without the big idea ($1.51 to $2.08 with it). Without a deal it would be $0.29 to $0.47 ($0.33 to $0.51). The price will jump on such news, so I may have to pay more than today.
+**This deal decides the word.** After it my odds would be 15%, 44% and 41% for bear, base and bull, and the start range $1.19 to $1.90 without the big idea ($1.71 to $2.35 with it). Without a deal it would be $0.33 to $0.53 ($0.38 to $0.57). These ranges are in the money of 31 December 2027, because that is when I compare them with the price. The price will jump on such news, so I may have to pay more than today.
 
 **Before buying, I want to see:** a signed deal, the 2027 share sale done, and customer A still buying in 2027.
 

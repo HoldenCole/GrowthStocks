@@ -37,7 +37,7 @@ All nine analysts rate the stock a buy, with an average target of $57. I agree w
 | EPS before stock comp FY27 | $0.86 | {{(R('ni','Base','FY27')+R('sbc','Base','FY27'))/R('sh','Base','FY27'):px}} | {{(R('ni','Base','FY27')+R('sbc','Base','FY27'))/R('sh','Base','FY27')/.861-1:pp}} |
 | EPS before stock comp FY28 | $1.13 | {{(R('ni','Base','FY28')+R('sbc','Base','FY28'))/R('sh','Base','FY28'):px}} | {{(R('ni','Base','FY28')+R('sbc','Base','FY28'))/R('sh','Base','FY28')/1.13-1:pp}} |
 
-**Giving analysts their numbers does not rescue the price.** With consensus revenue through 2030, my base value rises to about $21. Add my own richer peer multiples and a 10% discount rate and it reaches about $24.
+**Giving analysts their numbers does not rescue the price.** With consensus revenue through 2030, my base value rises to about $22. Add my own richer peer multiples and a 10% discount rate and it reaches about $24.
 
 I do not use the FMP consensus for 2026 EBITDA ($62M). Company guidance adds up to $48-54M with a week left in the year.
 
@@ -122,7 +122,7 @@ Commercial falls in FY28 because FY27 includes $12M of delayed orders.
 FY25 and FY26 EBITDA here is after restructuring ({{HA('Other operating items','2025-12-31'):m}} and {{R('other_opex','Base','FY26'):m}}). The company's adjusted figure adds it back.
 
 - **Dilution.** I count {{shares:n1}}M shares, not the 58.2M on the cover of the filing. The difference is stock awards, net of the $61M of cost still to be charged on them.
-- **Cash.** The February share sale raised $191M at $44.00, close to today's price. No case needs another raise. The share count still grew 1.33 times in five years, so I let it reach 1.3 times by 2031 in the base and 1.2 times in the bull, through small sales at no more than the shares are worth.
+- **Cash.** The February share sale raised $191M at $44.00, close to today's price. No case needs another raise. The share count still grew 1.33 times in five years, so I add small sales, at no more than the shares are worth. The count reaches {{R('sh','Base','FY31')/58.234:n2}} times by 2031 in the base and {{R('sh','Bull','FY31')/58.234:n2}} in the bull. Stock pay is turned into shares at the market price I expect in each year.
 - **Last quarter's cash flow was weak.** Operations used $13M as inventory and unbilled work rose.
 
 ## Valuation and scenarios
@@ -149,16 +149,16 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 
 | Change | Base value moves by about |
 |---|---|
-| Consensus revenue through 2030 | +$4.00 |
-| Share won of new production orders doubled to 40%, or cut to zero | +$3.40 or -$3.40 |
-| Missile sensing grows 10 points a year faster | +$3.20 |
-| All JLWS options used and production certain | +$2.10 |
+| Consensus revenue through 2030 | +$4.10 |
+| Share won of new production orders doubled to 40%, or cut to zero | +$3.50 or -$3.50 |
+| Missile sensing grows 10 points a year faster | +$3.30 |
+| All JLWS options used and production certain | +$2.20 |
 | Product cost 5 points of sales lower every year | +$1.80 |
-| Year-five multiple one times sales higher, or lower | +$2.10 or -$2.10 |
-| Operating margin of zero, not 13%, when the multiple is set | -$1.20 |
+| Year-five multiple one times sales higher, or lower | +$2.20 or -$2.20 |
+| Operating margin of zero, not 13%, when the multiple is set | -$1.30 |
 | Follow-on production two years earlier | +$0.40 |
 
-**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base went from 3.7 to {{K('exit_s5','Base'):n1}} times, the bull from 5.2 to {{K('exit_s5','Bull'):n1}} and the bear from 1.0 to {{K('exit_s5','Bear'):n1}}. Listed peers sell close to the rule, so their ratio adds under 1%. New shares are sold at no more than their worth. The weighted value fell from $19.73 to {{V('val','W'):px2}} and the start range from $21.11 to $28.15 down to {{ZV('start',0):px2}} to {{ZV('start',2):px2}}. The word is Avoid before and after, and with my own peer multiples.
+**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base went from 3.7 to {{K('exit_s5','Base'):n1}} times, the bull from 5.2 to {{K('exit_s5','Bull'):n1}} and the bear from 1.0 to {{K('exit_s5','Bear'):n1}}. Listed peers sell close to the rule, so their ratio adds under 1%. Shares sold to investors go at no more than their worth. Stock pay goes out at the market price of the day, not at my lower value. That correction added $0.44. The weighted value fell from $19.73 to {{V('val','W'):px2}} and the start range from $21.11 to $28.15 down to {{ZV('start',0):px2}} to {{ZV('start',2):px2}}. The word is Avoid before and after, and with my own peer multiples.
 
 **Risk of a large loss.** {{HALF}}
 

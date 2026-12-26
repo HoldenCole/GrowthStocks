@@ -1,12 +1,13 @@
 """Reruns every formula of the TMDX model with one change at a time and writes data/processed/reruns.json, which the WhatIf tab shows.
 Uses the shared formula evaluator (shared/strict/evaluator.py); nothing in shared/ is changed. In each rerun the share price path is redrawn through that rerun's own 2031 and 2036 prices, and the notes follow the same rule as in model.py: shares if the case's price in mid-2028 is above 94, else cash. The sale multiples follow shared/scripts/fair_multiple.py, with the industry ratio, at that rerun's own growth and margins. Run it, then rebuild TMDX."""
-import sys; from pathlib import Path
+import sys, json, datetime as dt; from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict'), str(R/'shared/scripts')]
 from fair_multiple import look, peers
 import strict as S; from evaluator import *
 RATIO = peers(R/'companies/TMDX/data/processed/industry_peers.csv')[0]
 import strict_test                                       # registers TMDX's groups with strict.py
 GUIDE = np.array([.50, .68, .85])                     # chance of a 2027 guide with a middle of 924 or more in the bear, base and bull case: reasons in data/spot_check.md, parts 7.3 and 9.2
+DAY = '2027-02-28'                                    # fourth-quarter results with the first 2027 guide, my estimate of the day
 def path(j, a, b): l = [a/1.1**(5-i) for i in range(1, 6)]; return np.array([1., l[0]**.5, *l[1:]]+[a*(b/a)**(i/5) for i in range(1, 6)])
 def rule(s, y):
     """bear, base and bull multiple of sales in year y (5 or 10), from the rerun's own numbers"""
@@ -19,7 +20,7 @@ def main():
             p = s.price*sr['px_index'][5, j]/1.1**3.58; cash = p <= 94
             sr['conv_cv'][2, j] = 0 if cash else 460.004; sr['repay_cv'][2, j] = 460.004 if cash else 0; sc['cp_cv'][j] = 100 if cash else p if p <= 141.88 else 460/(4.893805-4.893805*(141.88-94)/p)
             if j == 1: sr['draw_nl'][2, 1] = 200 if cash else 0; sr['repay_nl'][:, 1] = [0, 0, 0, 50, 100, 100, 100, 0, 0, 0, 0] if cash else [0, 0, 0, 50, 50, 50, 0, 0, 0, 0, 0]          # a second loan only if the notes take cash
-    def case(ch, odds=None, auto=True, mf=1., follow=True, sell=True):
+    def case(ch, odds=None, auto=True, mf=1., follow=True, sell=True, t=0.):          # t: years to an event. Value then grows at the discount rate and the 7% limit on the top at 7%, so the range is in the money of that day (shared/MODEL_GUIDE.md)
         sc, sr = s.pick({}, c3); sc = {k: v.astype(float).copy() for k, v in sc.items()}; sr = {k: v.astype(float).copy() for k, v in sr.items()}
         for k, f in ch.items(): d = sc if k in sc else sr; d[k] = np.array(np.asarray(f(d[k]) if callable(f) else np.broadcast_to(f, d[k].shape), float))
         sold = sr['eq_raise'][3:6]/(s.price*sr['px_index'][3:6])*sell          # new shares stay the same number at every price
@@ -30,8 +31,8 @@ def main():
                 sr['px_index'] = np.column_stack([path(j, max(.02, p5[j]/s.price), max(.02, p10[j]/s.price)) for j in range(3)])
                 sr['eq_raise'][3:6] = sold*s.price*sr['px_index'][3:6]
                 if auto: notes(sc, sr)
-        net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; pv5 = s.value('pvexit'); at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5'); V = [v+sc['w_exit']*(at(x)-pv5) for x in (G['zl'], 1, G['zh'])]
-        q = s.odds if odds is None else np.array(odds)/sum(odds); y = float(s.value('y5')[0]); fair = [float(x@q) for x in V]; top = min(fair[2], float(p5@q)/(1+G['zr'])**y)
+        net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; pv5 = s.value('pvexit'); at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5'); up = (1+float(np.ravel(sc['wacc'])[0]))**t; V = [(v+sc['w_exit']*(at(x)-pv5))*up for x in (G['zl'], 1, G['zh'])]; v = v*up
+        q = s.odds if odds is None else np.array(odds)/sum(odds); y = float(s.value('y5')[0]); fair = [float(x@q) for x in V]; top = min(fair[2], float(p5@q)/(1+G['zr'])**(y-t))
         return dict(cases=[round(float(x), 1) for x in v], weighted=round(float(v@q), 1), start=[round(min(fair[0], top*(1-G['mos'])), 1), round(top, 1)], cap=bool(top < fair[2]), x5=[round(float(x), 2) for x in sc['exit_s5']], m5=[round(float(x), 3) for x in s.row('ebit', 5)/s.row('rev', 5)], p5=[round(float(x), 1) for x in p5])
     yrs = lambda f, a=1: (lambda v: np.vstack([v[:a], f(v[a:])]))
     def base(x):
@@ -51,6 +52,7 @@ def main():
     od = lambda o: '/'.join(f'{100*x:.0f}' for x in o/o.sum())
     def bund(v): v = v.copy(); v[2:, 1:] *= .7; v[2:, 0] = np.minimum(v[2:, 0], v[1, 0]*.7); return v
     gap = lambda n, m: (EB[n][5]/REV[n][5]-m)*np.minimum(1, np.maximum(0, np.arange(11)-1)/4)*REV[n]; sgv = np.array([s.series['sg'][n] for n in CASES] if isinstance(s.series['sg'], dict) else s.series['sg'], float); OM14 = sgv[1]+gap('ba', .142); OM15 = sgv[2]+gap('bu', .152); OMO1 = [47.5, 208, 226, 243, 259, 275, 291, 307, 323, 339, 355]; OMO2 = [48, 215, 248, 284, 323, 365, 410, 457, 505, 553, 600]
+    T0 = (dt.date.fromisoformat(DAY)-dt.date.fromisoformat(s.pub['date'])).days/365.25; when = f'in the money of {dt.date.fromisoformat(DAY):%-d %B %Y}'
     T = [('now', 'Model as it stands', {}, {}),
       ('lv50', 'Liver share stops at 50% in base', dict(lv_s=base(np.minimum(bl, .50))), {}), ('lv65', 'Liver share reaches 65%, the middle of the company\'s range, by 2033 in base', dict(lv_s=base([.455, .50, .54, .575, .60, .62, .64, .65, .65, .65, .65])), {}),
       ('don_dn', 'Donors fall 3% a year until 2031 in base', dict(don=base(don+[15750*.97**i for i in range(1, 5)]+[15750*.97**4]*5)), {}), ('don_up', 'Donors grow 3% a year from 2028 in base, as before 2025', dict(don=base(don+[15750*1.03**i for i in range(1, 10)])), {}),
@@ -67,7 +69,8 @@ def main():
       ('sale10', 'A sale in 10% of futures, as in the first draft', sale(.10), {}), ('cashb', 'Notes repaid in cash in base too, with a second loan of 200', dict(conv_cv=base([0]*11), repay_cv=base([0, 0, 460.004]+[0]*8), draw_nl=base([0, 150, 200]+[0]*8), repay_nl=base([0]*3+[50, 100, 100, 100]+[0]*4)), dict(auto=False)),
       ('bund', 'Centres stop buying the bundle: 30% of flight and surgeon sales per case go from 2028, in every case', dict(p_fl=bund, p_su=bund), {}), ('svc10', 'Flights and surgeons bring in 10% less per case from 2028 in every case', dict(p_fl=yrs(lambda x: x*.9, 2), p_su=yrs(lambda x: x*.9, 2)), {}),
       ('o_2nd', 'Case odds 36/40/24: the second reader\'s', {}, dict(odds=(.36, .40, .24))), ('o_avg', 'Case odds 42/34/24: my second rule, the average of two counts', {}, dict(odds=(.42, .34, .24))), ('o_old', 'Case odds 35/40/25: my first rule', {}, dict(odds=(.35, .40, .25))), ('o_rev', 'Case odds 32/40/28: the first reviewer\'s', {}, dict(odds=(.32, .40, .28))),
-      ('gd_hi', f'First 2027 guide with a middle of at least 924 (20% growth): case odds move to {od(np.array(s.odds)*GUIDE)}', {}, dict(odds=tuple(np.array(s.odds)*GUIDE))), ('gd_lo', f'First 2027 guide below that: case odds move to {od(np.array(s.odds)*(1-GUIDE))}', {}, dict(odds=tuple(np.array(s.odds)*(1-GUIDE))))]
+      ('gd_hi', f'First 2027 guide with a middle of at least 924 (20% growth): case odds move to {od(np.array(s.odds)*GUIDE)}', {}, dict(odds=tuple(np.array(s.odds)*GUIDE))), ('gd_lo', f'First 2027 guide below that: case odds move to {od(np.array(s.odds)*(1-GUIDE))}', {}, dict(odds=tuple(np.array(s.odds)*(1-GUIDE)))),
+      ('ev_hi', f'The guide of at least 924 again, {when}', {}, dict(odds=tuple(np.array(s.odds)*GUIDE), t=T0)), ('ev_lo', f'The guide below that again, {when}', {}, dict(odds=tuple(np.array(s.odds)*(1-GUIDE)), t=T0))]
     out = []
     for k, lab, ch, kw in T: r = case(ch, **kw); out.append(dict(key=k, label=lab, **r)); print(f"{k:8s} {r['cases']} w {r['weighted']} start {r['start']} {'cap' if r['cap'] else ''}")
     # ---- trial results: only the odds of the trial group move; everything else keeps its own
@@ -85,5 +88,8 @@ def main():
     lab = lambda r: 'Buy more' if s.price <= r['start'][0]*1 else 'Start buying' if s.price <= r['start'][1] else 'Watch' if s.price <= 1.25*r['start'][1] else 'Avoid'
     for x in out: x['signal'] = lab(x)
     print({n: [x['key'] for x in out if x['signal'] == n] for n in ('Buy more', 'Start buying', 'Watch', 'Avoid')})
+    if '--dry' not in sys.argv:
+        f = R/'companies/TMDX/event.json'; e = json.loads(f.read_text()); w = {x['key']: x for x in out}; hi, lo = w['ev_hi'], w['ev_lo']; edge = 1.25*lo['start'][1]; e.update(chance=round(float(np.array(s.odds)@GUIDE), 2), win=hi['start'], lose=lo['start'])
+        e['note'] = f"Both ranges are {when}. At today's price of ${s.price:.2f} the word would be {hi['signal']} after a good guide and {lo['signal']} after a weak one. The weak case is close: Avoid starts at about ${edge:.2f}."; f.write_text(json.dumps(e, ensure_ascii=False))
     if '--dry' not in sys.argv: (R/'companies/TMDX/data/processed/reruns.json').write_text(json.dumps(dict(rows=out), indent=1, default=float))
 if __name__ == "__main__": big_stack(main)

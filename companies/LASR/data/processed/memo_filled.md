@@ -1,17 +1,17 @@
 # nLIGHT (LASR): a real frontier laser company, priced for orders it does not have yet
 
-> **Verdict: AVOID at $42.23.** Start buying at **$19 to $25** and buy more at **$15.20 to $18.60**, counting my 7% odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 65% of base cash flow value sits beyond year 10. Prices as of 24 December 2026.
+> **Verdict: AVOID at $42.23.** Start buying at **$19.0 to $25.3** and buy more at **$15.51 to $18.98**, counting my 7% odds that laser weapons become standard kit with nLIGHT inside. Confidence: medium that the stock is overpriced, low on the exact value, because the company does not disclose revenue by programme and about 65% of base cash flow value sits beyond year 10. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 35% | 50% | 15% | |
-| Value per share today | $6.60 | $17.26 | $44 | $17.59 |
-| Against price | -84% | -59% | +5% | -58% |
-| Share price in 5 years | $10.01 | $32 | $82 | $32 |
-| Yearly return, 5 years | -25% | -6% | 14% | -6% |
-| Yearly return, 10 years | -12% | 1% | 12% | 1% |
+| Value per share today | $7.36 | $17.61 | $44 | $18.03 |
+| Against price | -83% | -58% | +5% | -57% |
+| Share price in 5 years | $11.34 | $33 | $82 | $33 |
+| Yearly return, 5 years | -23% | -5% | 14% | -5% |
+| Yearly return, 10 years | -11% | 1% | 12% | 1% |
 
-The company is worth about $2.6B with share awards counted, and $2.3B after its cash. The weighted return is the return on the weighted price. The average of the three returns is worse, -9% a year over five years.
+The company is worth about $2.6B with share awards counted, and $2.3B after its cash. The weighted return is the return on the weighted price. The average of the three returns is worse, -8% a year over five years.
 
 ## When to buy: two prices, each a range
 
@@ -19,18 +19,18 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $42.23 | 7.3x | -2% |
-| Start buying | $19 to $25 | 3.3x in the middle | 9% at the top, 12% in the middle |
-| Buy more | $15.20 to $18.60 | 2.2x in the middle | 19% in the middle |
+| Today | $42.23 | 7.3x | -1% |
+| Start buying | $19.0 to $25.3 | 3.4x in the middle | 9% at the top, 12% in the middle |
+| Buy more | $15.51 to $18.98 | 2.3x in the middle | 19% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
 | Bear | 1.1x | 1.5x | 2.3x |
 | Base | 2.2x | 2.9x | 4.3x |
 | Bull | 3.0x | 4.0x | 6.0x |
-| Fair value per share | $20 | $22 | $25 |
+| Fair value per share | $21 | $22 | $25 |
 
-To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 7.8x sales in my base case and proportionally more in the bull. I assume 2.9x.
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 7.5x sales in my base case and proportionally more in the bull. I assume 2.9x.
 
 
 
@@ -53,10 +53,10 @@ All nine analysts rate the stock a buy, with an average target of $57. I agree w
 | Revenue FY27 | $376M | $381M | +1% |
 | Revenue FY28 | $443M | $413M | -7% |
 | Revenue FY30 | $584M | $503M | -14% |
-| EPS before stock comp FY27 | $0.86 | $0.85 | -1% |
-| EPS before stock comp FY28 | $1.13 | $0.99 | -13% |
+| EPS before stock comp FY27 | $0.86 | $0.87 | +1% |
+| EPS before stock comp FY28 | $1.13 | $1.01 | -10% |
 
-**Giving analysts their numbers does not rescue the price.** With consensus revenue through 2030, my base value rises to about $21. Add my own richer peer multiples and a 10% discount rate and it reaches about $24.
+**Giving analysts their numbers does not rescue the price.** With consensus revenue through 2030, my base value rises to about $22. Add my own richer peer multiples and a 10% discount rate and it reaches about $24.
 
 I do not use the FMP consensus for 2026 EBITDA ($62M). Company guidance adds up to $48-54M with a week left in the year.
 
@@ -79,9 +79,9 @@ Suppose every ship, air base and brigade carries a laser against drones and crui
 | Return a year | 18% |
 | Growth needed | 26% a year for ten years |
 | Worth today | $78 |
-| Chance the current price needs | 41% |
+| Chance the current price needs | 40% |
 
-**I would give it about 7%.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from $17.59 to $22. At 20% it is $30. Bought near $22, the same dream would pay 10 times your money.
+**I would give it about 7%.** I see about one chance in four that lasers become standard within ten years. If they do, I see about 30% that nLIGHT holds that much of the market. It leads at high power, but Attalon, IPG and Lockheed want the same place, and the big orders so far went to AeroVironment, which uses Attalon lasers. My odds lift the weighted value from $18.03 to $22. At 20% it is $30. Bought near $22, the same dream would pay 10 times your money.
 
 **What would raise my odds by 2028:** a production order for nLIGHT's HADES laser, purchase money for JLWS in a budget request, or a foreign navy or army choosing nLIGHT by name.
 
@@ -141,7 +141,7 @@ Commercial falls in FY28 because FY27 includes $12M of delayed orders.
 FY25 and FY26 EBITDA here is after restructuring ($2.3M and $8.8M). The company's adjusted figure adds it back.
 
 - **Dilution.** I count 62.0M shares, not the 58.2M on the cover of the filing. The difference is stock awards, net of the $61M of cost still to be charged on them.
-- **Cash.** The February share sale raised $191M at $44.00, close to today's price. No case needs another raise. The share count still grew 1.33 times in five years, so I let it reach 1.3 times by 2031 in the base and 1.2 times in the bull, through small sales at no more than the shares are worth.
+- **Cash.** The February share sale raised $191M at $44.00, close to today's price. No case needs another raise. The share count still grew 1.33 times in five years, so I add small sales, at no more than the shares are worth. The count reaches 1.25 times by 2031 in the base and 1.20 in the bull. Stock pay is turned into shares at the market price I expect in each year.
 - **Last quarter's cash flow was weak.** Operations used $13M as inventory and unbilled work rose.
 
 ## Valuation and scenarios
@@ -149,10 +149,10 @@ FY25 and FY26 EBITDA here is after restructuring ($2.3M and $8.8M). The company'
 | Per share | Bear | Base | Bull |
 |---|---|---|---|
 | Cash flow model | $4.29 (not used) | $15.73 | $40 |
-| Year-five exit value, in today's money | $5.93 | $18.80 | $49 |
-| Sale of the company at end 2028, in today's money | $7.28 | | |
+| Year-five exit value, in today's money | $6.71 | $19.48 | $49 |
+| Sale of the company at end 2028, in today's money | $8.00 | | |
 
-Base and bull use the first two rows equally. **They disagree, so read the base as a range of $15.73 to $18.80.** The exit value uses 2.9 times sales, what past companies with the same growth and margins sold for. That is about 13 times EBITDA before stock comp. The cash flow model asks 11% a year and values the same business at only 7 times EBITDA in 2036. It is the stricter one. In the bear case ten years of small losses would be worth less than the cash. A board would sell first, so I use a sale at one times revenue plus cash.
+Base and bull use the first two rows equally. **They disagree, so read the base as a range of $15.73 to $19.48.** The exit value uses 2.9 times sales, what past companies with the same growth and margins sold for. That is about 13 times EBITDA before stock comp. The cash flow model asks 11% a year and values the same business at only 7 times EBITDA in 2036. It is the stricter one. In the bear case ten years of small losses would be worth less than the cash. A board would sell first, so I use a sale at one times revenue plus cash.
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
@@ -168,20 +168,20 @@ Base and bull use the first two rows equally. **They disagree, so read the base 
 
 | Change | Base value moves by about |
 |---|---|
-| Consensus revenue through 2030 | +$4.00 |
-| Share won of new production orders doubled to 40%, or cut to zero | +$3.40 or -$3.40 |
-| Missile sensing grows 10 points a year faster | +$3.20 |
-| All JLWS options used and production certain | +$2.10 |
+| Consensus revenue through 2030 | +$4.10 |
+| Share won of new production orders doubled to 40%, or cut to zero | +$3.50 or -$3.50 |
+| Missile sensing grows 10 points a year faster | +$3.30 |
+| All JLWS options used and production certain | +$2.20 |
 | Product cost 5 points of sales lower every year | +$1.80 |
-| Year-five multiple one times sales higher, or lower | +$2.10 or -$2.10 |
-| Operating margin of zero, not 13%, when the multiple is set | -$1.20 |
+| Year-five multiple one times sales higher, or lower | +$2.20 or -$2.20 |
+| Operating margin of zero, not 13%, when the multiple is set | -$1.30 |
 | Follow-on production two years earlier | +$0.40 |
 
-**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base went from 3.7 to 2.9 times, the bull from 5.2 to 4.0 and the bear from 1.0 to 1.5. Listed peers sell close to the rule, so their ratio adds under 1%. New shares are sold at no more than their worth. The weighted value fell from $19.73 to $17.59 and the start range from $21.11 to $28.15 down to $18.61 to $24.82. The word is Avoid before and after, and with my own peer multiples.
+**What changed on 26 December 2026.** Sale multiples now follow one rule for every company, built on 1,864 past prices. In sales, the base went from 3.7 to 2.9 times, the bull from 5.2 to 4.0 and the bear from 1.0 to 1.5. Listed peers sell close to the rule, so their ratio adds under 1%. Shares sold to investors go at no more than their worth. Stock pay goes out at the market price of the day, not at my lower value. That correction added $0.44. The weighted value fell from $19.73 to $18.03 and the start range from $21.11 to $28.15 down to $18.98 to $25.30. The word is Avoid before and after, and with my own peer multiples.
 
-**Risk of a large loss.** The chance of losing half your money in five years is about 35%: 47% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more).
+**Risk of a large loss.** The chance of losing half your money in five years is about 35%: 45% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more).
 
-**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $18 to $34 a share, with $24 in the middle. My start-buying range is $19 to $25, below the middle of that, because the sum ignores the bear case.
+**Sum of the parts.** Peer sales multiples on my 2027 revenue, plus cash, give about $18 to $34 a share, with $24 in the middle. My start-buying range is $19.0 to $25.3, below the middle of that, because the sum ignores the bear case.
 
 ## Catalysts and entry
 

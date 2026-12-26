@@ -56,3 +56,8 @@ Each size is measured by taking that change back out of the final model. Base ch
 - Any price or royalty for ECO. At half my royalty the bull is $1.74.
 
 **Strongest argument against my word:** price, the stricter test and my own peers all say Avoid today without the big idea. Only a deal with 29% odds holds the Watch. **Strongest argument for more:** management ties the growth to new drugs. If customer A keeps its volume, the base is worth $0.68.
+
+## Event ranges in the money of the event day, 26 December 2026
+
+- **What changed.** `whatif.py` now writes the event ranges in the money of 31 December 2027, big idea left out. After a deal: $1.05 to $1.68 becomes $1.19 to $1.90. Without one: $0.29 to $0.47 becomes $0.33 to $0.53. The March 2027 guidance row moved the same way. Value, start range and the word Watch did not change.
+- **Why.** The price is compared with the range on that day, so both must be in the same money (`shared/MODEL_GUIDE.md`). Today's price of $1.12 would then be below the whole range after a deal, not inside it.

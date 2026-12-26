@@ -1,6 +1,6 @@
 # TransMedics (TMDX): a good company in a small market, close to a fair price
 
-> **Verdict: START BUYING at {{price:px2}}, but it is close to a coin toss.** Start buying at **{{ZV('start',0):px}} to {{ZV('start',2):px}}** and buy more at **{{ZN('more')}}**. My weighted value is {{V('val','W'):px}}. The price is {{(1-price/ZV('start',2)):p}} below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above {{ZV('start',2):px}} (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at {{R('z_w_o_2nd_hi','Base','FY26'):px}}. A first 2027 sales guide below $924M would make it Avoid. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of {{date:d}}.
+> **Verdict: START BUYING at {{price:px2}}, but it is close to a coin toss.** Start buying at **{{ZV('start',0):px}} to {{ZV('start',2):px}}** and buy more at **{{ZN('more')}}**. My weighted value is {{V('val','W'):px}}. The price is {{(1-price/ZV('start',2)):p}} below the top of the range. A stricter test still says Watch, by 1%. **What turns it back to Watch:** a price above {{ZV('start',2):px}} (rounded to $105 below), or five points of odds moved from bull to bear. At the second reader's odds the range ends at {{R('z_w_o_2nd_hi','Base','FY26'):px}}. A first 2027 sales guide below $924M would also make it Watch, and Avoid would be less than $1 away. So this is a case for a small first position at most. Confidence: medium on the business, low on the word. No big idea is counted. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -164,7 +164,7 @@ Cash flow and a 2031 sale price carry 42.5% each. The last 15% is a sale of the 
 |---|---|---|
 | As it stands | {{V('val','W'):px}} | Start buying |
 | Case odds 36 / 40 / 24, the second reader's | {{R('z_w_o_2nd_w','Base','FY26'):px}} | Watch |
-| A 2027 guide below $924M | {{R('z_w_gd_lo_w','Base','FY26'):px}} | Avoid |
+| A 2027 guide below $924M, in the money of that day | {{R('z_w_ev_lo_w','Base','FY26'):px}} | Watch, by less than $1 |
 | Operating margin 14% in base / also 15% in bull | {{R('z_w_om14_w','Base','FY26'):px}} / {{R('z_w_om14b_w','Base','FY26'):px}} | Start buying / Watch |
 | Exit multiples 25% higher / lower | {{R('z_w_m_hi_w','Base','FY26'):px}} / {{R('z_w_m_lo_w','Base','FY26'):px}} | Start buying / Watch |
 | Heart, lung and kidney all certain to win | {{R('z_w_win3_w','Base','FY26'):px}} | Start buying |
@@ -184,10 +184,12 @@ Cash flow and a 2031 sale price carry 42.5% each. The last 15% is a sale of the 
 
 | After the guide | Chance | Weighted value | Start buying |
 |---|---|---|---|
-| $924M or more | 68% | {{R('z_w_gd_hi_w','Base','FY26'):px}} | {{R('z_w_gd_hi_lo','Base','FY26'):px}} to {{R('z_w_gd_hi_hi','Base','FY26'):px}} |
-| Less | 32% | {{R('z_w_gd_lo_w','Base','FY26'):px}} | {{R('z_w_gd_lo_lo','Base','FY26'):px}} to {{R('z_w_gd_lo_hi','Base','FY26'):px}} |
+| $924M or more | 68% | {{R('z_w_ev_hi_w','Base','FY26'):px}} | {{R('z_w_ev_hi_lo','Base','FY26'):px}} to {{R('z_w_ev_hi_hi','Base','FY26'):px}} |
+| Less | 32% | {{R('z_w_ev_lo_w','Base','FY26'):px}} | {{R('z_w_ev_lo_lo','Base','FY26'):px}} to {{R('z_w_ev_lo_hi','Base','FY26'):px}} |
 
-The low figure is for all weaker guides together. One just short of the mark would hurt far less.
+These values and ranges are in the money of 28 February 2027, because that is when I compare them with the price. After a weak guide the word would be Watch at today's price of {{price:px2}}, but only just: Avoid starts at about {{1.25*R('z_w_ev_lo_hi','Base','FY26'):px2}}. In today's money the weak range ends at {{R('z_w_gd_lo_hi','Base','FY26'):px}}, which would be Avoid. Treat it as a tie. The price will also move on the day. The low figure is for all weaker guides together. One just short of the mark would hurt far less.
+
+The later dates below are in today's money.
 
 | Later dates | Good: weighted value, start buying | Bad: weighted value, start buying |
 |---|---|---|
@@ -195,7 +197,7 @@ The low figure is for all weaker guides together. One just short of the mark wou
 | 2028: heart trial, then the FDA | {{R('z_w_ht1_w','Base','FY26'):px}}, {{R('z_w_ht1_lo','Base','FY26'):px}} to {{R('z_w_ht1_hi','Base','FY26'):px}} | {{R('z_w_ht0_w','Base','FY26'):px}}, {{R('z_w_ht0_lo','Base','FY26'):px}} to {{R('z_w_ht0_hi','Base','FY26'):px}} |
 | No date: the bundling case | Nothing changes: {{V('val','W'):px}}, {{ZV('start',0):px}} to {{ZV('start',2):px}} | Bundle ends: {{R('z_w_bund_w','Base','FY26'):px}}, {{R('z_w_bund_lo','Base','FY26'):px}} to {{R('z_w_bund_hi','Base','FY26'):px}} |
 
-**Chart.** The price is {{abs(T['price']/T['sma200']-1):p}} above its 200-day average and {{abs(T['dd_high']):p}} below its January high. It rose 44% in six months. The trend is up. The February guide cuts both ways. After a good one my range ends at {{R('z_w_gd_hi_hi','Base','FY26'):px}}, after a weak one at {{R('z_w_gd_lo_hi','Base','FY26'):px}}. Bad days are large here: 30% on 29 October 2024 and 23% on 6 May 2026. The cost of waiting is a jump on the day.
+**Chart.** The price is {{abs(T['price']/T['sma200']-1):p}} above its 200-day average and {{abs(T['dd_high']):p}} below its January high. It rose 44% in six months. The trend is up. The February guide cuts both ways. After a good one my range ends at {{R('z_w_ev_hi_hi','Base','FY26'):px}}, after a weak one at {{R('z_w_ev_lo_hi','Base','FY26'):px}}, in the money of that day. Bad days are large here: 30% on 29 October 2024 and 23% on 6 May 2026. The cost of waiting is a jump on the day.
 
 ## Main risks to owning it
 

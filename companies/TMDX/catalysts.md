@@ -1,11 +1,11 @@
 # TransMedics catalysts, next 24 months
 
-Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, with the start-buying range in brackets, from the WhatIf tab. Today it is $89 (80 to 107): Start buying, after the second review of 26 December 2026. A top below $98.80 means Watch, and below $79 Avoid.
+Dates marked (est.) are my estimate. Sources are in `data/research.md` section K. Values are the weighted value per share after one change, with the start-buying range in brackets, from the WhatIf tab. Today it is $89 (80 to 107): Start buying, after the second review of 26 December 2026. A top below $98.80 means Watch, and below $79 Avoid. The row for the first 2027 guide is in the money of 28 February 2027. All other rows are in today's money.
 
 | When | Event | Good outcome | Bad outcome | What it changes in the model |
 |---|---|---|---|---|
 | 7 Jan 2027 | US safety rules on pumping blood inside the donor, first phase | Fewer centres use it. $93 (84 to 111) if base liver share reaches 65% | No effect. $84 (76 to 101) if it stops at 50% | `lv_s` |
-| Late Feb 2027 (est.) | Fourth-quarter results, 2026 case count, first 2027 guide | Middle of the guide at $924M or more: $101 (90 to 121). My chance: 68% | Below that: $65 (59 to 78), for all weaker guides together | Case odds move to 24 / 36 / 40 or 50 / 36 / 15. Reasons in `data/spot_check.md` parts 7.3 and 9.2 |
+| Late Feb 2027 (est.) | Fourth-quarter results, 2026 case count, first 2027 guide | Middle of the guide at $924M or more: $102 (92 to 123). My chance: 68% | Below that: $66 (60 to 80), for all weaker guides together: Watch, with Avoid less than $1 away | Case odds move to 24 / 36 / 40 or 50 / 36 / 15. Reasons in `data/spot_check.md` parts 7.3 and 9.2 |
 | Q1 2027 | Heart trial (ENHANCE B) and lung trial (DENOVO) start | First patients by March | Both approvals two years later: $84 (75 to 100) | `ht_t`, `lg_t`, `ht_u`, `lg_u` |
 | H1 2027 | Service opens in Italy, the Netherlands and Belgium | More than 140 cases a quarter outside the US by the end of 2027. Twice my cases: $95 (85 to 113) | Volume stays near 95 a quarter: $75 (68 to 90): Watch | `eu_n` |
 | About May 2027 | First data on longer heart storage (ENHANCE A) | Filing in 2027 | Data are weak or late | `ht_s`. Small effect |

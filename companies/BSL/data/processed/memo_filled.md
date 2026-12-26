@@ -136,7 +136,7 @@ Figures are in millions. Parts limit sales to about €75M a quarter for now. Fr
 
 **How much of 2026 is cycle?** Sales rise by about €74M. The second reader puts half to two thirds of that down to the cycle. My base sits at the top of that: it gives back €48M by 2028.
 
-**The next real test is 4 August 2027,** when Basler reports orders for the second quarter. My cases have €54M, €63M and €74M. Above about €68M (35% chance), my start range would become about €22 to €32. Below it, about €13 to €20, and the word would go back to Watch.
+**The next real test is 4 August 2027,** when Basler reports orders for the second quarter. My cases have €54M, €63M and €74M. Above about €68M (35% chance), my start range would become €23.50 to €33.98. Below it, €14.27 to €20.72, and the word would go back to Watch. Both ranges are in the money of that day.
 
 ## Growth, margins and cash
 
