@@ -1,0 +1,28 @@
+Sensirion rough sum: inputs written 26 December 2026, before the first run. CHF millions unless stated. Years end 31 December. Not edited after the run.
+
+START. Price 84.20 (23 December 2026). Shares 15.62M (15,615,723 issued; 62,021 held by the company and 29,594 staff share units about cancel). Net cash 81.7 (30 June 2026).
+2026 sales 357 (guidance 345 to 365; brokers 356.6). Return asked 10% a year (earns money, net cash, but cyclical and one franc cost base).
+Industry ratio: from industry_peers.csv, seven sensor makers named before their ratios were opened (two Chinese ones dropped: no forecast on the page).
+
+SALES 2027 to 2031 IN FRANCS.
+Bad, 35%: 330, 310, 335, 355, 375. Rivals take leak-sensor share, stock cuts as in 2023 (that bust took 27.5% off in one year), new car and medical uses stay small. Next-year growth after 2031 4%.
+Middle, 47%: 392, 424, 458, 495, 534. 2027 is the broker figure (391.0). Then 8% a year in francs: about 10% before currency less 2 points for a stronger franc.
+  Below the company's plan (low to mid-teens before currency), because core sales grew 6.5% a year in francs from 2021 (266) to 2025 (342). Next year 7.5%.
+Good, 18%: 405, 463, 525, 595, 672. The plan is met at its middle (about 15% before currency, 13% in francs). Next year 12%.
+Odds from odds_count.csv: of 519 past five-year periods of earning companies 36% ended below the start, 40% at one to two times, 25% above two times.
+
+MARGINS 2031 (gross / operating, after stock pay, depreciation and the part of development cost put on the balance sheet, which is 0.6% of sales).
+Bad 48% / 5% (between 2023, a loss, and 2025, 12.5%). Middle 51.5% / 12.5% (2025 level; brokers have 13.3% for 2026). Good 53% / 17% (2021 made 26.7% at full plants).
+Margin path from 13% in 2026: straight line to 2031, except Bad: 7%, 0%, 3%, 4%, 5%.
+
+CASH. Tax 16% of operating profit (company says 11 to 14%; 2025 was 23.7%). Spending 8.5% of sales with development, write-offs 6.5%. Second clean room: 40 still to pay after June 2026: 17 in the rest of 2026, 17 in 2027, 6 in 2028.
+Working capital 25% of added sales (33.5% of sales at June 2026). Lumiphase: 5 a year of new money. Cash from the second half of 2026 before the clean room: 12.
+
+SHARES 2031: Bad 1.06, Middle 1.03, Good 1.03 times today. The guide's 1.2 is for companies without a record; Sensirion's count went from 15.57M (2021) to 15.62M (2026).
+
+MULTIPLE: middle of fair_multiple.py at each case's own inputs, bad case times 0.8.
+
+BIG IDEA, 3%, outside the three cases: gas and leak sensors become standard in air conditioners, electric cars, breathing machines and oil fields.
+The company's own market sizes add up to about 1,550 by 2030 to 2035. At 40% share that is 620, on top of about 680 of today's business grown 6% a year: 1,300 in 2036. Operating margin 20%, gross margin 53%, growth 10%, shares 16.5M.
+
+EVENT: 16 March 2027 report. Strong 30%, neutral 50%, weak 20%. Strong odds 28/49/23, weak 47/41/12.

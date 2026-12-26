@@ -281,6 +281,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 |---|---|---|---|
 | Kodiak AI (KDK, Nasdaq) | Trucks that drive with nobody in the cab | $1.455 | Full research under way. An older rough range is $1.37 to $1.81. New: its driverless Dallas to Houston service started in December. It needs new money by mid-2027 |
 | NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | **Too dear after [research](../../companies/NNE/data/research.md).** Rough range $1.85 to $2.90; $4.25 to $6.48 on much kinder odds. Its $9.79 a share of cash is not a cushion: the plan spends it on a first reactor that it will not own. Look again after a paid order |
+| Hyperfine (HYPR, Nasdaq) | A brain MRI scanner on wheels | $0.54 | From the fourteenth search. Full research under way. Rough range $0.64 to $0.85, but only $0.25 to $0.40 at today's sales multiple. Worth about $60M, under my usual $100M floor |
 | Zentalis (ZNTL, Nasdaq) | A cancer pill | $1.24 | Fairly priced for its odds: rough range $1.20 to $1.31 before a trial result in the first half of 2027. Not a frontier company |
 | Satellogic (SATL, Nasdaq) | Daily pictures of the whole Earth | $2.71 | Rough range $1.76 to $2.56. Look again if new satellites work or the price falls |
 | Ocugen, ProKidney | Eye gene therapy; a patient's own kidney cells | $0.87; $1.26 | Too dear for the odds; both need much more money |
@@ -292,7 +293,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price | State |
 |---|---|---|---|
 | MoonLake (MLTX, Nasdaq; run from Zug) | A tiny antibody for skin and joint disease | $14.45 | Waiting after [research](../../companies/MLTX/data/research.md). Rough range $7.89 to $11.34, down from $18.43 to $30.25: the quick sum left out launch losses and new shares. It leans strict; with a buyer and the company's own spending plan the top is about $14. A second drug of a known kind, so not really a frontier company. Look again after the joint disease trial in the first quarter of 2027, or near $11 |
-| Sensirion (SENS, Zurich) | Chips that measure gas, air flow and leaks | CHF 84.20 | Full research under way. Rough range CHF 77 to 115. A good company, not a frontier one |
+| Sensirion (SENS, Zurich) | Chips that measure gas, air flow and leaks | CHF 84.20 | Waiting after [research](../../companies/SENS/data/research.md). Rough range CHF 55.82 to 83.03, value 72.31. Look again after the yearly report on 16 March 2027 (good: range CHF 59.86 to 89.02), or near CHF 72. A good company, not a frontier one |
 | Idorsia (IDIA, Zurich) | Sleep pill, heart attack pen, lupus pill | CHF 3.17 | Wait for two trials in the first half of 2027. Rough range CHF 2.49 to 4.26, but CHF 1.33B of debt |
 | Pharvaris (PHVS, Nasdaq) | A pill for sudden swelling attacks | $31.04 | Look again near the FDA decision on 23 April 2027. Rough range $21.60 to $34.50; success is mostly in the price |
 | Huber+Suhner (HUBN, Zurich) | Cables, and light switches for AI computers | CHF 175.60 | Wait for a second large switch customer. Rough range CHF 130 to 194 |
