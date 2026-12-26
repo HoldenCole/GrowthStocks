@@ -98,7 +98,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
 MONEY = {'USD':('$','US dollars'),'AUD':('A$','Australian dollars'),'CAD':('C$','Canadian dollars'),'EUR':('€','euros'),'GBP':('£','pounds'),'CZK':('CZK ','Czech crowns'),'DKK':('DKK ','Danish crowns'),'SEK':('SEK ','Swedish crowns'),
  'NOK':('NOK ','Norwegian crowns'),'CHF':('CHF ','Swiss francs'),'PLN':('PLN ','Polish zlotys'),'JPY':('¥','yen'),'KRW':('₩','won')}
 EXTRA_CIK = {'IRDM': 1418819}
-INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME'}
+INDEX = {'IWM': 'e/IWM', 'SPY': 'e/SPY', 'ITA': 'e/ITA', 'XBI': 'e/XBI', 'XME': 'e/XME', 'SOXX': 'e/SOXX', 'IHI': 'e/IHI'}
 PEERS = {'FLY':'Firefly Aerospace','RDW':'Redwire','YSS':'York Space Systems','VSAT':'Viasat','GSAT':'Globalstar','ASTS':'AST SpaceMobile','BKSY':'BlackSky','SPIR':'Spire Global','KTOS':'Kratos','AVAV':'AeroVironment','KRMN':'Karman','VOYG':'Voyager Technologies','SPCX':'SpaceX','MRCY':'Mercury Systems','LHX':'L3Harris','LMT':'Lockheed Martin',
  'BEAM':'Beam Therapeutics','NTLA':'Intellia','EDIT':'Editas','VRTX':'Vertex','COHR':'Coherent','IPGP':'IPG Photonics','TDY':'Teledyne','OPTX':'Syntec Optics','LUMN':'Lumen',
  'CW':'Curtiss-Wright','HWM':'Howmet','GEV':'GE Vernova','SMR':'NuScale','OKLO':'Oklo','CCJ':'Cameco','LEU':'Centrus','HII':'Huntington Ingalls','GD':'General Dynamics',
