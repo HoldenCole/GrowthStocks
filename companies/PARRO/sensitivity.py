@@ -1,0 +1,39 @@
+"""Reruns every formula of the PARRO model with one change at a time and solves the price of new shares and the sale multiples again each time. Writes data/processed/reruns.json for the WhatIf tab. Run it after a build, then build again."""
+import sys; from pathlib import Path
+R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict'), str(Path(__file__).resolve().parent)]
+from evaluator import *
+import importlib.util; sp = importlib.util.spec_from_file_location('ppath', Path(__file__).resolve().parent/'path.py'); PATH = importlib.util.module_from_spec(sp); sp.loader.exec_module(PATH)
+ZL, ZH, ZR, MOS = .75, 1.5, .07, .25
+def main():
+    s = Workbook('PARRO'); s.cases(); c3 = np.arange(3); out = {}; price = s.price
+    def run(ch=None, odds=None, mult=True, ratio=PATH.RATIO, m5=None):
+        sc, sr = s.pick({}, c3); sc = {k: np.array(v, float) for k, v in sc.items()}; sr = {k: np.array(v, float) for k, v in sr.items()}
+        for k, f in (ch or {}).items(): d = sc if k in sc else sr; d[k] = np.asarray(f(d[k].copy()), float)
+        if m5: sc['exit_s5'] = np.array(m5(sc['exit_s5']), float); mult = False
+        PATH.solve(s, sc, sr, mult, ratio, 1e-5); q = np.array(odds) if odds else np.array(s.odds, float)
+        with np.errstate(**QUIET):
+            v = np.array(s.value('val'), float); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; y = float(np.asarray(s.value('y5')).flat[0]); w = sc['wacc']; e5 = s.value('e5'); sh = s.row('sh', 5); pv5 = s.value('pvexit')
+            V = [v+sc['w_exit']*(np.maximum(.01, (x*e5+net)/sh)/(1+w)**y-pv5) for x in (ZL, 1, ZH)]; f = [float(x@q) for x in V]; p5 = float(np.array(s.value('p5'))@q); hi = min(f[2], p5/(1+ZR)**y); lo = min(f[0], hi*(1-MOS)); sig = 'Avoid (too dear)' if price > 1.25*hi else 'Watch' if price > hi else 'Start buying' if price > lo else 'Buy more'
+        return dict(cases=[round(float(x), 2) for x in v], weighted=round(f[1], 2), start=[round(lo, 2), round(hi, 2)], word=sig, p5=round(p5, 2), rev27=[round(float(x)) for x in s.row('rev', 1)], rev31=[round(float(x)) for x in s.row('rev', 5)], cash27=[round(float(x), 1) for x in s.row('cash', 1)], sh=[round(float(x), 1) for x in s.row('sh', 5)], om31=[round(float(x), 3) for x in s.row('ebit', 5)/s.row('rev', 5)])
+    def only(j, f, a=1, b=11):
+        def g(v):
+            for i in np.atleast_1d(j): v[a:b, i] = f(v[a:b, i])
+            return v
+        return g
+    A = [0, 1, 2]; mul = lambda x: (lambda v: v*x); add = lambda x: (lambda v: v+x); cons = lambda x: (lambda v: v*0+x); new = lambda j, x, a=1, b=11: {k: only(j, mul(x), a, b) for k in ('n_eu', 'n_us', 'n_rw')}
+    L_ = [('Model as published', {}), ('ODDS', None), ('Odds from the whole list of 84, chips and solar in: 37 / 44 / 19', dict(odds=[.37, .44, .19])), ('Odds 30 / 50 / 20', dict(odds=[.30, .50, .20])), ('Odds 40 / 50 / 10', dict(odds=[.40, .50, .10])),
+        ('Three points moved from base to bull: 35 / 47 / 18', dict(odds=[.35, .47, .18])), ('DRONE SALES', None), ('Base: 2027 new orders 40% higher, then as before (drones about +25% in 2027)', dict(ch=new(1, 1.4, 1, 2))), ('Base: new tender orders 20% higher every year', dict(ch=new(1, 1.2))), ('Base: new tender orders 20% lower every year', dict(ch=new(1, .8))), ('Base: 2027 new orders 25% lower, then as before', dict(ch=new(1, .75, 1, 2))), ('Base: follow-on rate 40%, not 50%', dict(ch={'fr': only(1, cons(.4))})), ('Base: follow-on rate 60%', dict(ch={'fr': only(1, cons(.6))})), ('Price per drone falls 3% a year in every case, from each case\'s own path', dict(ch={'price': lambda v: v*(.97**np.arange(11))[:, None]})), ('Base: price per drone rises 2% a year', dict(ch={'price': only(1, lambda x: 13*1.02**np.arange(1, 11))})), ('Base: price per drone falls 3% a year', dict(ch={'price': lambda v: np.where(np.arange(3) == 1, 13*(.97**np.arange(11))[:, None], v)})),
+        ('A French win: 800 more drones a year for Europe in 2027 and 2028, base', dict(ch={'n_eu': only(1, add(800), 1, 3)})), ('A US Army win from 2028: 1,500 more drones a year, base', dict(ch={'n_us': only(1, add(1500), 2)})),
+        ('RESEARCH', None), ('Research held at 45 a year in base, same sales', dict(ch={'rd_f': only(1, cons(45))})), ('Research 10% higher every year in base', dict(ch={'rd_f': only(1, mul(1.1))})), ('Base research grows 6% a year, not 3%', dict(ch={'rd_f': lambda v: np.where((np.arange(3) == 1) & (np.arange(11)[:, None] > 0), 51.5*1.06**np.maximum(0, np.arange(11)-1)[:, None], v)})),
+        ('MARGIN AND DUTY', None), ('Parts cost 4 points higher in every case', dict(ch={'v_drn': only(A, add(.04))})), ('Parts cost 4 points lower in every case', dict(ch={'v_drn': only(A, add(-.04))})), ('US duty of 100% in every case, for good', dict(ch={'d_rate': only(A, cons(1.))})), ('No US duty', dict(ch={'d_rate': only(A, cons(0.))})), ('US ban applies from 2028 in base too', dict(ch={'n_us': only(1, mul(.1), 2), 'us_on': only(1, cons(.25), 2)})),
+        ('CASH AND SHARES', None), ('No share sale in base and bull unless cash runs short', dict(ch={'eq_raise': only([1, 2], cons(0.))})), ('Share sale twice as large in base (€40M)', dict(ch={'eq_raise': only(1, mul(2))})),
+        ('VALUE', None), ('Discount rate 10%', dict(ch={'wacc': cons(.10)})), ('Discount rate 12%', dict(ch={'wacc': cons(.12)})), ('Buyers pay 2.5 times sales in 2031 in base, as for Parrot today, 1.2 in the bear and 3.9 in the bull', dict(m5=lambda v: [1.2, 2.5, 3.9])), ('All sale multiples in 2031 8% higher', dict(m5=lambda v: v*1.08)), ('All sale multiples in 2031 10% lower', dict(m5=lambda v: v*.9)), ('All sale multiples in 2031 20% lower', dict(m5=lambda v: v*.8)), ('Industry ratio 0.54, what Parrot itself sells for against the formula today', dict(ratio=.54)), ('Industry ratio left out', dict(ratio=1.)), ('Industry ratio 0.66, Trimble out', dict(ratio=.663)), ('Industry ratio 0.49, Trimble and Exail out', dict(ratio=.485)), ('Industry ratio 0.84, the two smallest out', dict(ratio=.842)), ('Base end margin 13%, not 11%', dict(ch={'tm': lambda v: np.array([v[0], .13, v[2]])})), ('Only the 2031 price counts', dict(ch={'w_cust': cons(0.), 'w_exit': cons(1.)})), ('Bull sales in 2031 as the middle of the list\'s winners, 3.56 times: bull new orders 60% higher', dict(ch=new(2, 1.6))), ('Only the cash flows count', dict(ch={'w_cust': cons(1.), 'w_exit': cons(0.)})),
+        ('RESULTS ON 26 MARCH 2027', None), ('After a good report: odds 27 / 51 / 22', dict(odds=[.27, .51, .22])), ('After a poor report: odds 38 / 50 / 12', dict(odds=[.38, .50, .12])),
+        ('THE REVIEW: ONE CHANGE TAKEN BACK, THE OTHERS KEPT', None), ('Bear new orders as before', dict(ch={k: only(0, mul(1/PATH.json.loads((Path(__file__).parent/'data/processed/solved.json').read_text())['bear_k']), 2) for k in ('n_eu', 'n_us', 'n_rw')})), ('Tax losses left after 2036 not counted', dict(ch={'w_dcf': cons(.5), 'w_cust': cons(0.)})),
+        ('Selling cost as before', dict(ch={'sm_f': lambda v: np.array([[4.4, 7.8, 7.2, 6.6, 6.2, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6], [4.5]+[8.4*1.03**i for i in range(10)], [4.6, 9, 9.6, 10.2, 10.8, 11.4, 12, 12.6, 13.2, 13.8, 14.4]]).T})), ('Base: 240 fewer new drones in 2027, as before', dict(ch={'n_eu': only(1, add(-140), 1, 2), 'n_rw': only(1, add(-100), 1, 2)})), ('Base: drone price rising to 13.5 by 2036, as before', dict(ch={'price': only(1, lambda x: np.array([13.1, 13.1, 13.1, 13.2, 13.3, 13.3, 13.4, 13.4, 13.5, 13.5]))}))]
+    rows = []
+    for lab, k in L_:
+        if k is None: rows.append([lab]); print(lab); continue
+        r = run(**k); rows.append([lab, r]); print(f"{lab[:88]:88} {r['cases']} W {r['weighted']} start {r['start']} {r['word']} p5 {r['p5']} rev27 {r['rev27']} rev31 {r['rev31']} sh {r['sh']}")
+    (Path(__file__).parent/'data/processed/reruns.json').write_text(json.dumps(rows, indent=1))
+if __name__ == '__main__': big_stack(main)

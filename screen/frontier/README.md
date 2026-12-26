@@ -202,6 +202,17 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Syndax (SNDX) | First drug to block menin in leukemia | $8.01 | About 4% a year | Near miss: rival drugs look stronger |
 | Nanexa (NANEXA, Stockholm) | Coats drug grains one atom layer at a time | SEK 9.99 | Needs 49% odds, I give 12% | Watch: ask again if Novo Nordisk starts a trial |
 
+**Names from the recheck under the corrected rule** ([page](recheck.md)):
+
+| Name | What it does | Price, December 2026 | State |
+|---|---|---|---|
+| Parrot (PARRO, Paris) | Small scout drones for armies | €9.36 | Done and reviewed, then left off the list: I found no source for a much bigger future. Watch, 4% above my range of €5.60 to €9.00. [Write-up](../../companies/PARRO/writeup.docx) |
+| 3-D Matrix (7777, Tokyo) | Lab-made gel that stops bleeding in surgery | ¥342 | Model done, two reviews running |
+| Codexis (CDXS, Nasdaq) | Enzymes that could build gene-silencing drugs | $1.12 | [Research](../../companies/CDXS/data/research.md) done, model in progress |
+| Acusensus (ACE, Sydney) | Road cameras that spot phones and speeding | A$0.97 | Waiting for its biggest tender: [research](../../companies/ACE/data/research.md) |
+| Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | Second look, research in progress |
+| ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | Second look, research in progress |
+
 **Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.
 
 ## Are my valuations too low?
