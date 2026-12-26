@@ -99,7 +99,7 @@ In the 35 models that use both, weighted value is 0.48 of the price. On the sale
 | 4. Drug models: give a buyout before approval its own odds and price | 16% of cases, average 1.98 | about 1.03 | about 0.61 |
 | 5. More shares in year five: base 2%, bull 9% | Section 5 | about 0.99 | about 0.60 |
 
-I use the middle, not the average, in change 1. High averages come from winners, and our bull stands for those. Change 4 is a rough guess that lifts every drug model by 18%.
+I use the middle, not the average, in change 1. High averages come from winners, and our bull stands for those. Change 4 is a rough guess that lifts every drug model by 18%. **Do not use it: the later audit in [buyouts.md](buyouts.md) found that most of it is good news the models already count. The honest extra is 0% to 5%.**
 
 **Words, by scaling only, not a verdict.** The number is the top of the start range over the price.
 

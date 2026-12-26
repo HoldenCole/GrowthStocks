@@ -65,6 +65,12 @@ Why: against 1,864 past prices ([multiples.md](../screen/frontier/multiples.md),
 8. **Show one test:** the word if you used your own named peers instead of the formula. If it differs, say so in the memo's first paragraph.
 Write the inputs down before you run the model, run it once, keep what comes out. The formula rests on US companies that lasted and explains about a third of the spread, so a single multiple can be far off. It runs high when a thin operating margin (under 5%) meets growth under 5%: such companies sold at about 0.7 times the middle. Say so if that is your base case.
 
+## Drug companies: counting a buyer (26 December 2026)
+From the audit of all 20 drug models, [buyouts.md](../screen/frontier/buyouts.md).
+1. **After a win:** count a buyer once. 22% within two years, unless the company's own list of like deals says otherwise. A base case under 10% or over 30% needs a reason. The price is what the drug is worth to a buyer in that case, with no premium on top.
+2. **Before the main result:** small, about 2% of value for each year until the result. New drug models count 3% a year at 1.65 times each case's own value, never the market price. Older models add it at their next full update.
+3. Show it on its own line. If a word changes only through this rule, keep the old word. A real bid or a sale process can change it.
+
 ## Verdict rule (same for every company)
 - **Buy more**: price in or below the buy-more range, and the facts in the memo still hold.
 - **Start buying**: price inside the start-buying range, and the facts still hold.
