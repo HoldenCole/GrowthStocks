@@ -82,6 +82,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'HAWK':('HawkEye 360', 1750704, 's/HAWK', 'USD', 'ITA'),
  'SMR':('NuScale Power', 1822966, 's/SMR', 'USD', 'NLR'),
  'CLPT':('ClearPoint Neuro', 1285550, 's/CLPT', 'USD', 'IHI'),
+ 'QURE':('uniQure', 1590560, 's/QURE', 'USD', 'XBI'),
+ 'TEM':('Tempus AI', 1717115, 's/TEM', 'USD', 'XBI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
