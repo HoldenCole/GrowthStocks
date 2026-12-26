@@ -2,6 +2,8 @@
 
 **Yes, against the average of the past, and the gap is large. $1 spread over past stocks like these was worth $1.42 on average after five years (about +7% a year), while the 57 models say $0.83 (about -4% a year), or $0.91 with the big idea counted.** But the middle past stock was worth only $0.77, the March 2021 group averaged $0.81, and the average stock still did worse than a plain index of small stocks ($1.54), so the record does not say that these stocks were cheap.
 
+**Checked by a second reader** ([calibration_check.md](calibration_check.md)): the $1.42 stands ($1.43 with errors fixed), but it came from a strongly rising market. If markets rise 5% to 7% a year from here, the reader's figure is about $1.15 (range $0.85 to $1.45). So the models are probably too low by about 0.3, not 0.59.
+
 Study of 26 December 2026. No model or rule was changed. One row per past case: [calibration.csv](calibration.csv).
 
 ![Worth after five years by start year](calibration.png)
