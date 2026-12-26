@@ -6,7 +6,7 @@ Dates marked (est.) are not published by the company. Sources are in `data/resea
 |---|---|---|---|---|
 | 18 Feb 2027 (est.) | Half-year accounts | Cash above A$155M; GLE budget unchanged | Payments to GLE above A$30M in the half | `gle_pay` |
 | By Mar 2027 | Quantum silicon samples to buyers | A firm order with a price | No order | `q_kg`, `q_px`. Small |
-| 2027, no date | Contract signed for the US$28.5M award | Signed | Cut or dropped | Lowers `gle_pay` a little. Not in the plant budget |
+| Done, 25 June 2026 | US$28.4M federal award signed. It runs to 28 June 2029 and GLE must match it | Paid out on time, and Silex's payments to GLE fall below A$50M a year | Work slips, or Washington stops paying | `gle_pay`. Silex's 51% is about A$22M. Management's A$50M a year was given after the signing, so I do not add it again. Not in the plant budget |
 | About May 2027 | Licence decision on Orano's Tennessee plant | Delay | Licence on time | `pe2`, `p_swu` |
 | 2027 to 2028, no date | Federal loan for the plant | Signed terms for more than half of the cost. The programme is open and lends up to 80% | Refusal, or silence at the decision date | `pf`, `dshare`, `drate`. The most useful single event for the shares |
 | **End of 2027** | **Full-size equipment test (level 7)** | Passed, with output figures | Moved past mid-2028, or passed without figures | `pt`, `yt`. A pass takes base from 75% to 100% |

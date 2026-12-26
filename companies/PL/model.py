@@ -243,6 +243,7 @@ WHATIF = [('As modelled', 3.53, 10.06, 4.26), ('My own peers\' sale multiples, a
     ('Sovereign capex 13% of contract value in the base case (model 22%)', 4.16, 10.06, 4.57), ('Sovereign capex 30%', 2.98, 10.06, 3.98),
     ('Data growth 5 points lower in the base case', 1.84, 10.06, 3.41), ('Data growth 4 points higher', 5.42, 10.06, 5.20), ('Awards of 550 a year in FY28 instead of 442', 4.07, 10.06, 4.53),
     ('Margin stays at the FY37 level for good', 3.33, 10.03, 4.15), ('New programmes never renewed (before the review)', 3.41, 9.49, 4.08),
+    ('All US sales 10% lower from FY28 in every case (at most what 10% off US government sales can cost; US revenue was 123.9 in FY26)', 3.16, 9.43, 3.90), ('US sales 38 a year lower from FY28 (the whole fall in public US orders, 60.0 to 21.8, taken as lost sales)', 2.48, 8.14, 3.23),
     ('No value for tax losses left after FY37', 3.44, 10.06, 4.21), ('Odds before the review (35/45/20)', 3.53, 10.06, 4.16)]
 def whatif(m, ws):
     m.title('WhatIf', 'What one change does to the value per share', 'STATIC: each line is a full rebuild run on 26 December 2026 at a price of 12.57. A refresh does not update it. To repeat a line, change the input on Inputs.')

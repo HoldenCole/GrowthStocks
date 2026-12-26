@@ -1,6 +1,6 @@
 # Planet Labs (PL): real demand, a hardware-heavy future, and a price ahead of both
 
-> **Verdict: AVOID at $12.57.** Start buying at **$5.20 to $6.90** and buy more at **$4.10 to $5.20**, counting my 7% odds of the big future described below. With my own peers instead of the shared formula the word is Avoid too. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what sovereign contracts earn, and all of the base case's cash flow value comes after year 10. Prices as of 24 December 2026.
+> **Verdict: AVOID at $12.57.** Start buying at **$5.18 to $6.91** and buy more at **$4.10 to $5.18**, counting my 7% odds of the big future described below. With my own peers instead of the shared formula the word is Avoid too. Confidence: medium that the stock is overpriced, low on the exact value. The company does not disclose what sovereign contracts earn, and all of the base case's cash flow value comes after year 10. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -24,8 +24,8 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
 | Today | $12.57 | 11.0x | -2% |
-| Start buying | $5.20 to $6.90 | 4.7x in the middle | 10% at the top, 14% in the middle |
-| Buy more | $4.10 to $5.20 | 3.3x in the middle | 20% in the middle |
+| Start buying | $5.18 to $6.91 | 4.7x in the middle | 10% at the top, 14% in the middle |
+| Buy more | $4.10 to $5.18 | 3.3x in the middle | 20% in the middle |
 
 | If buyers in FY32 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
@@ -99,6 +99,8 @@ The first two rows are my estimate. I treat revenue in Asia and Europe above its
 
 **North America has slowed.** Revenue there grew 8% in the third quarter from a year earlier. Europe grew 47% and Asia 68%.
 
+**US government orders look worse than they are.** The [public record](https://www.usaspending.gov/search) shows $60.0M committed in the government year 2025 and $21.8M in 2026. Most of that is timing: NASA placed two yearly orders inside 2025 and the next one in November 2026. Sales show no such fall. All US customers together brought $123.9M in FY26, up 13%. But NASA's main order is still a quarter smaller than two years ago, $14.5M against $20.0M.
+
 **Advantages.** Planet has a daily image history that a new entrant cannot recreate. It can build up to 60 satellites a year in Berlin, close to its new customers. An existing fleet lets it start service before new satellites fly.
 
 **Competition.** BlackSky is smaller. Its adjusted EBITDA margin was 30% last quarter, but its EBITDA was near zero over twelve months. It trades at half of Planet's sales multiple. ICEYE and Airbus are European, which matters when a European ministry picks a supplier. Vantor (formerly Maxar) leads in sharp images for US agencies.
@@ -153,6 +155,9 @@ In the bear case the cash flow model says the shares are worth nothing, so I use
 | Data grows 5 points slower in the base case | $1.84 | $3.41 | $6.03 |
 | Data grows 4 points faster | $5.42 | $5.20 | $7.95 |
 | $550M of new awards in FY28, not $442M | $4.07 | $4.53 | $7.22 |
+| All US sales 10% lower from FY28, in every case (the most that 10% off US government sales can cost) | $3.16 | $3.90 | $6.53 |
+
+**What US government sales are worth.** Planet does not disclose them. They lie between about $41M a year (the average in the public record) and $124M (every US customer). So each 10% off them takes $0.12 to $0.36 from the weighted value of $4.26. If the whole $38M fall in the record were a real loss of sales, the weighted value would be $3.23 and the top of the range $5.80.
 
 **What changed on 26 December 2026.** My weighted value went from $4.22 to $4.26 and the top of the range from $6.88 to $6.91. The word stays Avoid. A shared formula now sets every company's sale multiples: bear from 1.5 to 2.0x sales, base from 2.8 to 3.3x, bull from 5.5 to 4.9x. The base also sells new shares now, which takes $0.09 off it. The price moved from $12.82 to $12.57.
 

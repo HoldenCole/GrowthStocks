@@ -87,3 +87,12 @@ The project now takes this multiple from past prices of companies with the same 
 
 **Stock pay, third run of 26 December 2026.** Stock pay now turns into shares at the market path, not at a case's own worth and with no 10% discount, because staff get shares at the market price of the day (guide point 6c). The weighted value went from $7.91 to $8.49 and the start range from $9.17-12.22 to $9.53-13.17. Still Avoid.
 The audit expected +5.6% and this is +7.2%. The audit held the price of share sales still. Here sales follow the same path, and that path ends higher once fewer shares go to staff. With sale prices held, this model also gives +5.6%.
+
+## 26 December 2026: two Pentagon research deals
+
+The project's search of award records found two deals that our files did not name. Both are real.
+
+- **[$22.4M](https://www.fpds.gov/ezsearch/search.do?s=FPDS&indexName=awardfull&templateName=1.5.3&q=HY02332690030+9700+) from the Strategic Capabilities Office** to the Nanoracks unit, signed 7 August 2026 and running to 10 October 2030. "Birdcage and Waldos" is a set of prototype dispensers that release small satellites. Voyager announced it on 5 October 2026.
+- **[$16.5M](https://s206.q4cdn.com/740209347/files/doc_news/Voyager-Awarded-16-5M-DARPA-Contract-2026.pdf) from DARPA** to the Valley Tech unit for rocket motors with thrust that can be set after they are made. It runs to 26 November 2027.
+- **Already inside the forecast.** Both were signed before 30 September. The company counts every written contract in funded backlog, and the model starts from that backlog ($742.1M less $347M of Astrobotic). The November sales guide came later still. Voyager does not list the deals by name, so this rests on its definition. If it booked the $22.4M in the fourth quarter instead, that is part of the $91M of new orders I already assume there.
+- **Decision: no input changed.** Adding them would count them twice. $0.01 / $3.48 / $34.59, weighted $8.49, start $9.53 to $13.17, Avoid.

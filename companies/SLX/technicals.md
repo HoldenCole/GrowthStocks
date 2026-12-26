@@ -24,8 +24,8 @@ Data: daily prices to 2026-12-24 (StockAnalysis). Currency AUD. Technicals here 
 | Return | 1 month | 3 months | 6 months | 12 months |
 |---|---|---|---|---|
 | SLX | +31% | -25% | -44% | -62% |
-| Relative to IWM | +32% | -22% | -37% | -64% |
-| Relative to ITA | +20% | -31% | -40% | -63% |
+| Relative to IWM | +31% | -22% | -38% | -64% |
+| Relative to ITA | +19% | -31% | -40% | -64% |
 
 Support and resistance are averages of clustered swing highs and lows over the last 300 sessions, not precise levels.
 

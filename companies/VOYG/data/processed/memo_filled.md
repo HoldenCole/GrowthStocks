@@ -48,7 +48,7 @@ To earn 10% a year from today's price without the big idea, buyers in FY31 must 
 
 1. **Most of the growth was bought.** Third-quarter sales rose 124%. Without the Moon lander maker Astrobotic they rose 45%. Without two other purchases they rose about 13%, and over nine months they fell about 10%. The last two figures are my estimates.
 2. **Sales barely cover their direct cost.** Gross margin was 11.5% in the third quarter, against guidance of about 17%. The fourth-quarter guide went from the mid-20s to the mid-teens in six months.
-3. **Orders are the good news.** Defense and space orders were $329M in twelve months, against about $192M of sales without Astrobotic. Firm contracts due in 2027 are $335M. But only $390M of the $742M backlog is funded.
+3. **Orders are the good news.** Defense and space orders were $329M in twelve months, against about $192M of sales without Astrobotic. Firm contracts due in 2027 are $335M. But only $390M of the $742M backlog is funded. Two research deals of 2026 are already in these figures by the company's own definition: [$22.4M](https://www.fpds.gov/ezsearch/search.do?s=FPDS&indexName=awardfull&templateName=1.5.3&q=HY02332690030+9700+) for satellite dispensers and [$16.5M](https://s206.q4cdn.com/740209347/files/doc_news/Voyager-Awarded-16-5M-DARPA-Contract-2026.pdf) from DARPA for adjustable rocket motors.
 4. **The station needs about $2.4B to $2.9B more.** It costs $2.8B to $3.3B, and about $370M has been spent. NASA wrote in March 2026 that it "cannot even afford one" station.
 5. **The notes come due before the profits.** $460M falls due in November 2030. In my base case EBITDA before stock pay has only just turned positive by then.
 

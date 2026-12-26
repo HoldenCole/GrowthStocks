@@ -12,6 +12,7 @@ Dates marked (est.) are my estimate from last year's pattern. Sources are in `da
 | 2027 | Griffin-1 Moon landing | Upright landing | Lost, or tips over | `aw_n`, `ln_c`. About $1.30 of base value; takes bear odds to about 45% |
 | 2027 | Next phase of space-based interceptors | Voyager's customers are among the few chosen | Dropped | `or_i`. The largest driver of the base case |
 | Q4 2027 | Company promise: positive EBITDA | Zero or better | Below -$15M | `sg_a`, `df_c`; bull odds |
+| 26 Nov 2027 | DARPA rocket motor deal ends ($16.5M), after test firings | A production program picks up the motor | Tests fail, or no follow-on | `or_i`. The deal itself is already in the opening backlog |
 | No date | Investor day, postponed from 3 December 2026 | Full plan with Astrobotic and station prices | Postponed again | All |
 | 2028 or later | NASA picks who builds the station | Starlab, with a signed price per crew-year | Another company | `sl_b`, `sl_q` |
 | May 2029 | $250M credit line ends | Renewed | Not renewed | `min_cash` |

@@ -55,3 +55,12 @@ The licence and the buyer are in hand and the federal programme is open. If the 
 ## Still not verified
 
 The transcripts were read through a page-summarising tool. The split of building cost, GLE's costs during building and the price of the stake are judgments. The price of the waste and the terms of the Cameco deal are secret. I found no sign that GLE has applied for a federal loan.
+
+## 26 December 2026: the federal award is signed
+
+The files said no signed contract had been found for the US$28.5M award. That was wrong. The [federal record](https://www.usaspending.gov/award/ASST_NON_DENE0009559_089) shows US$28,443,912, signed on 25 June 2026, for work from 29 June 2026 to 28 June 2029. GLE and its owners must put in the same amount. US$4.9M has been paid out.
+
+- **Did the model count it?** Not as a line of its own. The model uses Silex's payments to GLE. Management said "about AUD 50 million a year this year and next year" in September 2026, after the signing. A company that knows its award would give the figure after it. Nobody says so outright.
+- **What I did:** corrected the text and kept the input. Deducting it again would count it twice.
+- **If I am wrong:** Silex's 51% is US$14.5M, or A$22M. Taking all of it off the next two years of payments lifts base from A$0.40 to A$0.48, weighted from A$1.22 to A$1.27, and the top of the start range from A$1.82 to A$1.86. The word stays Avoid at A$3.19.
+- **No value changed:** A$0.01 / 0.40 / 5.18, weighted A$1.22, start A$1.16 to 1.82.

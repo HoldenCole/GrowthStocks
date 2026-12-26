@@ -1,6 +1,17 @@
 # Skeptic review of PL and what changed
 
-**Where it stands: Avoid.** The price of $12.57 (24 December 2026) is 82% above the top of my start-buying range. With my own named peers it is Avoid too. The newest change is first. The older section stands as it was written then.
+**Where it stands: Avoid.** The price of $12.57 (24 December 2026) is 82% above the top of my start-buying range. With my own named peers it is Avoid too. The newest check is first. The older section stands as it was written then.
+
+# US government orders, 26 December 2026
+
+The project's search of award records showed US money committed to Planet falling from $60.0M to $21.8M between government years 2025 and 2026. I checked whether the base case still holds.
+
+- **The model has no US government line.** It sits inside data licences, which grow about 11% in FY28 without Ukraine.
+- **Mostly timing.** NASA placed two yearly orders in 2025 and the next one in November 2026. The Navy ordered twice in 2025, once in 2026. A Pentagon research deal shrank from $10.2M to $3.5M. That part, and a smaller NASA order (20.0, 13.5, then 14.5), are real.
+- **Sales went the other way.** US revenue rose 11% in FY25 and 13% in FY26. North America rose 19% in nine months of FY27, though only 8% in the third quarter. Defense and intelligence rose 39% that quarter, civil 7% and commercial 39%.
+- **Decision: no input changed.** The path is fair. The weak third quarter in North America is the thing to watch.
+- **Size of the risk:** each 10% off US government sales takes $0.12 to $0.36 from the weighted value of $4.26. The low end uses $41M of sales (the record), the high end $124M (all US customers). The test cuts data sales from FY28 in all three cases and does not solve the new-share price path again.
+- **No value changed:** $1.59 / $3.53 / $10.06, weighted $4.26, start $5.18 to $6.91, Avoid.
 
 # Year-five sale multiples, 26 December 2026
 

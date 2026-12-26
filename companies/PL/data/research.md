@@ -30,7 +30,7 @@ SEC base path used below: `https://www.sec.gov/Archives/edgar/data/1836833/`
 | Satellite services gross margin and capex per contract | Not disclosed. Q4 FY26 and Q3 FY26 calls say only that it diluted gross margin |
 | Capex split by fleet (Pelican / Tanager / Owl), unit cost per satellite | Not disclosed; the Q4 FY26 call gave no split; web search found nothing reliable |
 | Unit price, customer ACV in dollars | Not disclosed |
-| US federal share of revenue; revenue by country | 10-K R30 and R104 give long-lived assets only; risk factors give no percentage |
+| US government share of revenue | Not disclosed. All US customers together, business included: $98.7M in FY24, $109.9M in FY25, $123.9M in FY26 [R] ([10-K R51](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/R51.htm), read 26 Dec 2026). An earlier version of this row missed that page |
 | Value of Swedish contract | "Low nine-figure" only |
 | Customer count after January 2026 | Company stopped reporting it |
 | Customer count and NDR for Q1 and Q2 FY26; NDR for FY25 interims | Not in the releases; those transcripts not opened |
@@ -114,6 +114,21 @@ Sources: releases `000119312526493171/pl-ex99_1.htm`, `000119312526381874/pl-ex9
 - **Pipeline (management claim):** over 4B identified, about 1B near-term (Q2 FY27 call). This is not backlog.
 
 Other notable awards: NGA AAMOR 21.9M one-year extension and US Navy 7.5M six-month renewal (Q1 FY27 release); NGA Global Monitoring Service 8M (Q2 release); NRO baseline 13.2M to June 2026, NASA CSDA 13.5M, NGA Luno B 12.8M (Q3 FY26 release).
+
+### US government orders in the public record (added 26 December 2026)
+Government years run October to September. Source: [USAspending](https://www.usaspending.gov/search) and [FPDS](https://www.fpds.gov/ezsearch/search.do?s=FPDS&indexName=awardfull&templateName=1.5.3&q=HQ00342490002+9700+), read 26 Dec 2026.
+
+| $M committed | 2024 | 2025 | 2026 | 2027 so far |
+|---|---|---|---|---|
+| NASA | 0.0 | 33.5 | 9.6 | 14.5 |
+| Navy | 6.5 | 16.2 | 7.5 | 0.0 |
+| Pentagon research office (HQ00342490002) | not checked | 10.2 | 3.5 | 0.0 |
+| Total, from `screen/frontier/government.md` | 7.1 | 60.0 | 21.8 | 14.6 |
+
+- **Most of the fall is timing.** NASA placed two yearly orders inside government year 2025: $20.0M on 25 Nov 2024, and $13.5M on 26 Sep 2025 for service that only began on 25 Nov 2025. The next, $14.5M, came on 24 Nov 2026, just after year 2026 ended. The Navy placed two main orders in 2025 (Dec 2024 and Sep 2025) and one in 2026.
+- **By year of service** the main NASA order went 20.0, then 13.5 (down a third), then 14.5. In September 2026 NASA added three one-year orders worth 8.7 together. The Navy pays about 7.5 for each short renewal.
+- **The record is not the whole.** I found no NGA or NRO orders in it, though the company reports them (21.9 and 13.2 above).
+- **It does not track sales.** US revenue rose 11% in FY25 and 13% in FY26 (10-K R51), while the public record went from 7.1 to 60.0. North American revenue rose 19% in nine months of FY27 and 8% in the third quarter (table in section A).
 
 ### Fleet
 - 700+ satellites on 41 launches to date; Pelican-12 (30cm-class capable) launched October 2026; ten high-resolution Pelicans were on orbit in July 2026 (Q2 and Q3 releases).

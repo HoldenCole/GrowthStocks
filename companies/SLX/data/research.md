@@ -33,7 +33,7 @@ GLE = Global Laser Enrichment, the US company that would build the plant. PLEF =
 | Floor, ceiling, end date and "legacy" list in the Cameco purchase deal | ASX notice, AGM deck, Cameco Q3 report |
 | Price terms of the Cameco option beyond "fair market value" | Same, plus the 2019 and 2021 notices |
 | Whether the royalty on natural-grade output is charged on SWU or on total revenue | Company wording differs (section D) |
-| Signed contract for the US$28.5M award | Searches to 24 Dec 2026 found only "subject to final contract negotiations" |
+| How much of the US$28.4M federal award GLE has been paid | The award itself is signed (found 26 Dec 2026, section C). The federal record shows US$4.9M paid out. The chief executive said "around $10 million" in October. I could not explain the gap |
 | $2B government loan pool that names laser enrichment | **Corrected 24 Dec 2026 after review.** The notice exists: solicitation DE-SOL-0007791, restated 16 January 2020, sets aside US$2,000,000,000 for the front end of the fuel cycle and names "laser isotope separation" of tails, up to 80% of project cost. [R] [2020 notice](https://www.energy.gov/sites/prod/files/2020/01/f70/DOE-LPO_Advanced_Nuclear_Loan_Guarantee_Solicitation_16Jan20.pdf) Its last application date was 16 March 2022. The current guidance (13 May 2026) describes an open programme, lists the "front-end" nuclear fuel cycle and allows up to 80% of eligible cost, but names neither laser enrichment nor a US$2B sum. [R] [2026 guidance](https://www.energy.gov/documents/doe-edf-title-17-energy-financing-program-guidance-2026-05-13) |
 | Quarterly cash reports (Appendix 4C) | Silex does not file them. None in the 2022 to 2026 ASX lists |
 | Analyst estimates beyond FY2027; FMP estimates | Paid page; FMP refused on this plan (`raw/fmp_estimates.json`) |
@@ -207,7 +207,8 @@ The 50,000 options at A$3.47 were due to expire on 18 December 2026 and may be g
 | Dec 2024 | LEU programme | Selected, US$2M minimum [R] [02894371](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02894371) |
 | Apr 2025 | First task order | US$0.5M [R] [02976467](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02976467) |
 | Jan 2026 | LEU task order, up to US$900M | **Refused.** Went to Orano. Centrus and General Matter got US$900M each for HALEU [R] [DOE](https://www.energy.gov/articles/us-department-energy-awards-27-billion-restore-american-uranium-enrichment) |
-| Jan 2026 | Next-generation technology | Up to US$28.5M, subject to contract [R] [03047388](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047388) |
+| Jan 2026 | Next-generation technology | Chosen for up to US$28.5M, subject to contract [R] [03047388](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047388) |
+| **25 Jun 2026** | **The same award, signed** | US$28,443,912 to Global Laser Enrichment LLC, all of it committed. Work runs 29 June 2026 to 28 June 2029. GLE and its owners must match it dollar for dollar (US$56.9M in total). US$4.9M paid out so far. Cooperative agreement DE-NE0009559 [R] [USAspending](https://www.usaspending.gov/award/ASST_NON_DENE0009559_089), read 26 Dec 2026 through its [data service](https://api.usaspending.gov/api/v2/awards/ASST_NON_DENE0009559_089/) |
 | Mar 2026 | Kentucky and county incentives | Up to US$98.9M, tied to jobs and spending [R] [03076524](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076524) |
 | Open | Energy department loan | CEO cites a "$2 billion" facility that names laser enrichment. The [2020 notice](https://www.energy.gov/sites/prod/files/2020/01/f70/DOE-LPO_Advanced_Nuclear_Loan_Guarantee_Solicitation_16Jan20.pdf) does; its last application date passed in March 2022. The [May 2026 guidance](https://www.energy.gov/documents/doe-edf-title-17-energy-financing-program-guidance-2026-05-13) keeps the programme open for the front end of the fuel cycle, without that sum [G, S] [AGM, Oct 2026](https://stockanalysis.com/quote/asx/SLX/transcripts/752162-agm-2026/) |
 
@@ -341,7 +342,7 @@ The 50,000 options at A$3.47 were due to expire on 18 December 2026 and may be g
 |---|---|---|
 | 18 Feb 2027 (estimate) | Half-year accounts [S] [stats](https://stockanalysis.com/quote/asx/SLX/statistics/) | Cash use and GLE's 2027 budget |
 | By Mar 2027 | Silicon samples to customers [G] [03178375](https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178375) | Small, but first product sales |
-| 2027, no date | US$28.5M contract signed | Confirms the award |
+| 28 Jun 2029 | US$28.4M federal award ends (signed 25 June 2026) | It pays half of a US$56.9M development program |
 | About May 2027 | Orano licence decision: accepted 21 May 2026, 12-month target [S] [ANS](https://www.ans.org/news/article-8071/nrc-announces-accelerated-review-of-oak-ridge-enrichment-facility/) | Rival supply |
 | **End of 2027** | **Full-size equipment test result** [G] | The main technical risk |
 | 1 Jan 2028 | Russian waivers end [R] | Tightens US supply |
