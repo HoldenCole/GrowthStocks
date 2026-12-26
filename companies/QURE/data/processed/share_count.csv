@@ -1,0 +1,16 @@
+item,date,million_shares,price_usd,note,source_url
+Common shares,2021-10-21,46.214,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2022-10-28,46.815,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2023-11-02,47.811,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2024-10-31,48.743,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2025-11-06,62.292,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2026-07-24,69.366,,,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Common shares,2026-11-02,70.139,,latest cover page,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json
+Options,2026-09-30,4.899,16.14,average strike,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R15.htm
+Restricted units,2026-09-30,2.535,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R15.htm
+Performance units,2026-09-30,0.029,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R15.htm
+Prepaid warrants,2026-09-30,0,,all 0.526 exercised in August 2026,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R14.htm
+"Full count, treasury method",2026-12-24,73.46,19.09,inference,rough_sum.py
+Share sale,2025-01,4.4,17.0,70.1 million net; 0.7 more in February,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/qure-20251231x10k.htm
+Share sale,2025-09,6.7,47.5,323.7 million net with 0.5 of prepaid warrants,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/qure-20251231x10k.htm
+Share sale,2026-06,5.69,45.5,242.7 million net,https://www.sec.gov/Archives/edgar/data/1590560/000110465926077336/tm2618428-2_424b5.htm

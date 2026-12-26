@@ -1,0 +1,47 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Price,19.09,USD,2026-12-24,reported,https://stockanalysis.com/stocks/qure/,shared px file
+2,Cash and securities,768.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,
+3,"Runway, last year covered",2030,year,2026-11-04,guidance,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,into 2030
+4,Revenue,5.196,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,mostly royalties that go to the royalty buyer
+5,Research spending,35.5,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,
+6,Selling and office cost,23.9,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,
+7,Net loss,61.2,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122362/tm2628930d1_ex99-1.htm,
+8,Research spending,140.7,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json,
+9,Selling and office cost,65.5,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json,
+10,Stock pay,17.7,USD million,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json,
+11,Stock pay,15.6,USD million,9M 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json,
+12,Common shares,70.139,million,2026-11-02,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001590560.json,
+13,Options,4.899,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R15.htm,average strike 16.14
+14,Restricted units,2.535,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R15.htm,
+15,Loan drawn,50,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R12.htm,"rate at least 9.45%, end charge 5.5%"
+16,Royalty liability,502.1,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R13.htm,paid only from Hemgenix royalties
+17,Royalties passed to buyer,15.3,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/R18.htm,
+18,Royalties passed to buyer,15.4,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/R13.htm,
+19,"Tax losses, Netherlands",539.2,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/R26.htm,
+20,Dutch tax rate,25.8,percent,2025,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/R26.htm,
+21,"People with symptoms, US",40000,people,2025 report,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/qure-20251231x10k.htm,company estimate
+22,"People with Huntington, US, EU and UK",75000,people,2025 report,reported,https://www.sec.gov/Archives/edgar/data/1590560/000110465926021898/qure-20251231x10k.htm,company estimate
+23,"Early-stage share, insured by employers",53.7,percent,2022 paper,reported,https://informahealthcare.com/doi/full/10.1080/13696998.2022.2076997,search summary; page refused
+24,"Early-stage share, Medicare",23.4,percent,2022 paper,reported,https://karger.com/ned/article/56/3/192/825243/,
+25,"Early-stage share, Medicaid under 65",22.6,percent,2022 paper,reported,https://karger.com/ned/article/56/3/192/825243/,
+26,"New cases a year per 100,000, North America",1.21,per 100000,2011 to 2022,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10086981/,"two studies, 0.14 to 2.29"
+27,"New cases a year per 100,000, Europe",0.38,per 100000,2011 to 2022,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10086981/,0.27 to 0.49
+28,Screened and taken into the first trial,31,percent,2026 paper,reported,https://pubmed.ncbi.nlm.nih.gov/43186682/,44 of 144
+29,"Surgery time, low",12,hours,2026,reported,https://news.umiamihealth.org/?p=12449,search summary
+30,"Surgery time, high",18,hours,2026,reported,https://news.umiamihealth.org/?p=12449,search summary
+31,Hospitals ready at launch,15,hospitals,2026-11,guidance,https://www.webull.com/news/15827976911479808,could grow to 25 to 30
+32,"Broker list price guess, US",1.7,USD million,2026-06,consensus,https://www.biopharmadive.com/news/uniqure-huntingtons-four-year-data-gene-therapy-results/831611/,one broker
+33,"Revenue, analysts' average",21.3,USD million,FY2026,consensus,https://financialmodelingprep.com/,"FMP, 8 analysts"
+34,"Revenue, analysts' average",116.5,USD million,FY2027,consensus,https://financialmodelingprep.com/,"FMP, 8 analysts"
+35,"Revenue, analysts' average",362.9,USD million,FY2028,consensus,https://financialmodelingprep.com/,"FMP, 8 analysts"
+36,"Revenue, analysts' average",596.1,USD million,FY2029,consensus,https://financialmodelingprep.com/,"FMP, 6 analysts"
+37,"Revenue, analysts' average",819.3,USD million,FY2030,consensus,https://financialmodelingprep.com/,"FMP, 6 analysts"
+38,"Peak sales, highest analyst",4000,USD million,by 2032,consensus,https://www.genengnews.com/topics/genome-editing/fda-sets-may-1-pdufa-action-date-for-uniqures-huntingtons-disease-gene-therapy/,
+39,"Peak sales, average of others",1700,USD million,peak,consensus,https://www.genengnews.com/topics/genome-editing/fda-sets-may-1-pdufa-action-date-for-uniqures-huntingtons-disease-gene-therapy/,
+40,Approved after a yes vote,97,percent,2010 to 2021,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10329213/,142 of 147; 85% within a year
+41,Approved after a no vote,33,percent,2010 to 2021,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC10329213/,20 of 60; 12% within a year
+42,Gene therapies approved at first decision,74,percent,to December 2026,inference,precedents.csv,20 of 27
+43,"Same, proof against an outside group",67,percent,to December 2026,inference,precedents.csv,4 of 6
+44,Odds of approval used,60,percent,2027-05-01,inference,rough_sum.md,45 to 75
+45,Main patent end,2035,year,"US 10,174,321",reported,https://patents.google.com/patent/US10174321B2/en,"Google estimate, 23 December 2035, before any extension"
+46,Short interest,8.68,million shares,December 2026,reported,https://stockanalysis.com/stocks/qure/statistics/,14.9% of free shares
