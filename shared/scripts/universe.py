@@ -85,6 +85,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'QURE':('uniQure', 1590560, 's/QURE', 'USD', 'XBI'),
  'TEM':('Tempus AI', 1717115, 's/TEM', 'USD', 'XBI'),
  'QTRX':('Quanterix', 1503274, 's/QTRX', 'USD', 'XBI'),
+ 'SERV':('Serve Robotics', 1832483, 's/SERV', 'USD', 'SOXX'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
