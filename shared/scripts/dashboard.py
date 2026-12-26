@@ -126,6 +126,11 @@ def broken(d,theme,was_off):
     if (dt.date.today()-dt.date.fromisoformat(d['pxDate'])).days>L['max_price_age_days']: o.append(f"No price since {d['pxDate']}: it may be delisted or bought")
     if not d['checks'][1]: o.append('Its model fails a check')
     return o
+def leaving(C):
+    """Who gives up a place first when the list is full: names off the ranked list, dearest first, then the lowest ranked. A stock in a buying range keeps its place."""
+    o=[d for d in C if d['signal'] not in ('Start buying','Buy more','In range, check first','Below range, check first')]
+    o.sort(key=lambda d:(0,-d['px']/d['zone']['start'][2]) if d['off'] else (1,d['score']))
+    return [d['t'] for d in o[:10]]
 def famous(done):
     """Well-known names with only a quick sum (screen/frontier/famous.csv), at the last close (famous_px.json). One leaves the table when it gets a full model."""
     f=ROOT/'screen/frontier/famous.csv'; q=ROOT/'screen/frontier/famous_px.json'; q=json.loads(q.read_text()) if q.exists() else {}; o=[]
@@ -149,6 +154,8 @@ def main():
         if miss:
             px=RAW/f'px_{t}.json'; px=json.loads(px.read_text())['data'][0] if px.exists() else {}; pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),px=px.get('c'),pxDate=px.get('t'),cur=U[t][3],state=RULES.get('waiting',{}).get(t) or 'Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
         d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
+    used=len(C)+len(pipe); cap=RULES['limits']['max_companies']
+    if used>cap: raise SystemExit(f'{used} companies, over the limit of {cap}. Rotate {used-cap} out first: {leaving(C)}')
     on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
     for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None
     new=[dict(date=today,ticker=d['t'],status='off' if d['off'] else 'on',rank=d.get('rank',''),signal=d['signal'],score=d['score'],price=d['px']) for d in C]
@@ -169,7 +176,7 @@ def main():
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
     ids={d['t'] for d in on}; risk=[{**r,'H':[t for t in r['H'] if t in ids],'M':[t for t in r['M'] if t in ids]} for r in json.loads((ROOT/'shared/risk_map.json').read_text())]; risk=[r for r in risk if r['H'] or r['M']]
-    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above','regions')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,famous=famous({d['t'] for d in C}|set(RULES.get('waiting',{}))),order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
+    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above','regions')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,places=dict(used=used,cap=cap,modeled=len(C),out=leaving(C)),risk=risk,famous=famous({d['t'] for d in C}|set(RULES.get('waiting',{}))),order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']

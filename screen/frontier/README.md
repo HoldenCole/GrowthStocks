@@ -2,6 +2,8 @@
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
+**At most 100 companies, set by the owner on 26 December 2026.** Modeled and waiting companies count together. When the list is full, a new name needs a place that another gives up. First out: companies that are not frontier ones, dearest first, then the lowest ranked. A stock in a buying range keeps its place. The dashboard shows the count and who would leave next.
+
 **No name is an obvious bargain.** The table compares the odds of full success that today's price needs. These are first-look sums built on guesses about 2036, not model results. They were made by different studies with different assumptions about margins and new shares, so compare them loosely. Where a first look gave its own guess of the true odds, it is shown.
 
 | Order | Company | The big idea | Price | Odds the price needs | First guess of real odds | State |

@@ -1,6 +1,8 @@
 {
  "about": "Rules for who is on the dashboard and how it ranks. Edit here; the next update applies them.",
  "limits": {
+  "max_companies": 100,
+  "max_companies_why": "The owner's cap, 26 December 2026: at most 100 companies, modeled and waiting together. When it is full a new name comes in only if one leaves. To rotate a name out, add it to manual with off (why, and the price that would bring it back), name and date; its research folder stays.",
   "max_cap_usd_m": 20000, "remove_cap_usd_m": 25000,
   "min_bull_growth": 0.15,
   "max_price_age_days": 12,
