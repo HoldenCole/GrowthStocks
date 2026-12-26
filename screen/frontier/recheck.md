@@ -16,6 +16,8 @@
 
 **Correction, 26 December 2026, after full research:** Codexis's last 12 months of sales include a one-time $37.8M from Merck. Without it sales were $50.5M, against $52.9M a year before. The 67% growth in the table is not real, and the 15% and 39% returns below rest on too high a base. See [the research](../../companies/CDXS/data/research.md).
 
+**Acusensus, 26 December 2026, after full research:** waiting, no model yet. Its biggest contract, about 37% of sales by my estimate, is out to tender with no winner named. It makes no profit on full cost, and I found no US state that lets cameras mail fines for phone use. The tender result, or a first state law, is the time to model it. See [the research](../../companies/ACE/data/research.md).
+
 **Your call: Omada Health** ([page](../ideas/OMDA.md), $11.25). It has the best return of all: 28% middle, 41% good. But it sells health coaching, a weak fit for a "sci-fi" list, and [two Cigna units were 63% of third-quarter sales](https://www.sec.gov/Archives/edgar/data/0001611115/000162828026071654/omda-20260930.htm).
 
 ## How each sum was done

@@ -1,0 +1,55 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, close",0.97,AUD,2026-12-24,reported,https://stockanalysis.com/quote/asx/ACE/history/,secondary source
+px_52w_change,Price change over 52 weeks,-0.3938,fraction,2026-12-24,reported,https://stockanalysis.com/quote/asx/ACE/statistics/,secondary
+volume_20d,"Average shares traded a day, 20 days",106992,shares,2026-12-24,reported,https://stockanalysis.com/quote/asx/ACE/statistics/,about A$104k a day at A$0.97
+px_placement_2025,"Last share sale, price",1.5,AUD,2025-12-22,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20251215/03037409.pdf,"20.0M shares, 9.1% under the last close of A$1.65"
+fx_audusd,US dollars per A$1,0.6519,USD,2026-12-24,reported,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,
+fx_audnzd,New Zealand dollars per A$1,1.211,NZD,2026-12-24,reported,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,
+shares_quoted,"Shares quoted, last form",171160503,shares,2026-12-04,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261204/03170803.pdf,"the same-day form for 222,432 more shares shows 171,076,045; both may not be summed"
+shares_est,Shares after both December forms,171382935,shares,2026-12-04,inference,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261204/03170734.pdf,"171,160,503 + 222,432"
+shares_fully_diluted,"Shares, options and rights in all",182432730,shares,2026-12-04,inference,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261204/03170803.pdf,same total from either form; options priced A$0.158 to A$1.00
+perf_rights,"Performance rights, no price to pay",6453842,rights,2026-12-04,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261204/03170803.pdf,
+options_total,Options in all,4818385,options,2026-12-04,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261204/03170803.pdf,sum of eight lines
+escrow_shares,Settlement shares held by a Verra Mobility unit,6136475,shares,2027-02-26,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20260206/03053671.pdf,date = end of the sale lock
+cash_incl_deposits,Cash and term deposits,26.2,A$M,2026-06-30,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20260825/03125348.pdf,
+borrowings,Bank loans drawn,0,A$M,2026-06-30,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,A$5M revolver undrawn; A$10M more is not committed
+lease_liabilities,Lease liabilities,7.592,A$M,2026-06-30,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+guarantees,Customer guarantees and bonds given,67.25,A$M,2026-06-30,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,includes US$45.276M for Connecticut
+rev_fy26,Revenue,86.167,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,audited
+rev_growth_fy26,Revenue growth,0.4518,fraction,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+rev_h2_fy26,"Revenue, second half",45.887,A$M,H2 FY26,inference,https://investors.acusensus.com/FormBuilder/_Resource/_module/bfpzQCk2HEKryLN28yU5Jw/Reports_FY26/Acusensus_Limited-Appendix_4D_Financial_Statements-31_December_2025.pdf,year less first half; A$91.8M a year
+adj_ebitda_fy26,"Adjusted EBITDA, before stock pay and one-offs",8.519,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+sbc_fy26,Stock pay,2.074,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+ebit_underlying,"Operating result after stock pay, before one-offs",-5.218,A$M,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,8.519 - 2.074 - 11.663
+ebit_underlying_us,"Same, development expensed",-5.008,A$M,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,"less 1.749 capitalized, plus 1.959 written off"
+opm_underlying_us,Operating margin on that basis,-0.0581,fraction,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+gm_reported,Gross margin as reported,0.4196,fraction,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,leaves out all depreciation
+gm_full_cost,Gross margin at full cost,0.3036,fraction,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,"adds camera, vehicle and Forsite depreciation, leased vehicles, development write-off"
+gm_full_cost_us,"Gross margin at full cost, development write-off left out",0.3263,fraction,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,use with the multiple rule
+capex_fy26,Equipment spending,16.521,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+capdev_fy26,Capitalized development,1.749,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+ocf_fy26,Operating cash flow,-2.982,A$M,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,after A$6M settlement cash
+fcf_after_leases,Free cash flow after leases,-24.477,A$M,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,-2.982 - 16.521 - 1.749 - 3.225
+fcf_after_leases_ex,"Same, before the A$6M settlement",-18.477,A$M,FY26,inference,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,
+guide_rev_low,"Revenue guide, low",100,A$M,FY27,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20260825/03125348.pdf,assumes the NSW speed option runs to 30 June 2027 and programs ramp as planned
+guide_rev_high,"Revenue guide, high",106,A$M,FY27,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20260825/03125348.pdf,
+contracted_fy27,FY27 revenue under contract,97,A$M,2026-09-30,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261028/03154109.pdf,company estimate
+contracted_later,Revenue after FY27 under contract,123,A$M,2026-09-30,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261014/03147962.pdf,before the ACT award of A$63M
+options_customers,"Customer extension options, not firm",228,A$M,2026-09-30,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261014/03147962.pdf,before A$147M of ACT options
+perf_obligations,Unsatisfied obligations in the audited notes,7.387,A$M,2026-06-30,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,a narrower measure: advance payments only
+top2_share,"Two largest contracts, share of revenue",0.55,fraction,FY26,reported,https://announcements.asx.com.au/asxpdf/20260825/pdf/07356lmvk0dns5.pdf,FY25 0.68; FY24 0.76; not named
+msc_half_value,"NSW mobile speed camera, value of each 6 months",16,A$M,H1 FY27 and H2 FY27,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261001/03142908.pdf,about 31% of FY27 mid-guide
+msc_end,"NSW mobile speed camera, end of the last option",2027-06-30,date,2026-10-01,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261001/03142908.pdf,"new tender closed 18 February 2026, no award yet"
+nz_annual,"New Zealand contract, value a year",20,NZ$M,2026,reported,https://fyi.org.nz/request/34739/response/146713/attach/html/4/OIA%2022251%20Dale%20response.pdf.html,customer figure; about A$16.5M
+cons_rev_fy27,Consensus revenue,101.48,A$M,FY27,consensus,https://stockanalysis.com/quote/asx/ACE/forecast/,3 analysts; range 100.3 to 103.1
+cons_rev_fy28,Consensus revenue,114.77,A$M,FY28,consensus,https://stockanalysis.com/quote/asx/ACE/forecast/,
+cons_eps_fy27,Consensus EPS,-0.02,AUD,FY27,consensus,https://stockanalysis.com/quote/asx/ACE/forecast/,
+cons_eps_fy28,Consensus EPS,-0.01,AUD,FY28,consensus,https://stockanalysis.com/quote/asx/ACE/forecast/,
+target_mean,Mean price target,2.08,AUD,2026-10-30,consensus,https://stockanalysis.com/quote/asx/ACE/forecast/,A$1.63 to A$2.50
+capex_per_arr,Equipment money for each A$10M of new yearly revenue,6.83,A$M,FY23 to FY26,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261014/03147962.pdf,company figure
+cash_use_per_arr,Cash used for each A$1M of new yearly revenue,0.62,A$M,FY23 to FY26,reported,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20261014/03147962.pdf,company figure; leaves out the settlement
+us_tam,"US camera enforcement services, sales a year",1500,US$M,2026,guidance,https://investors.acusensus.com/DownloadFile.axd?file=/Report/ComNews/20260825/03125348.pdf,"management estimate, no source shown"
+us_road_safety_2025,US road safety market,1618.4,US$M,2025,reported,https://www.marketsandmarkets.com/Market-Reports/geography/road-safety-market/US,market researcher; wider than cameras
+us_road_safety_2030,US road safety market,2589,US$M,2030,consensus,https://www.marketsandmarkets.com/Market-Reports/geography/road-safety-market/US,"forecast, 9.9% a year"
+next_results,Half-year results,2027-02-25,date,2026-12-24,consensus,https://stockanalysis.com/quote/asx/ACE/statistics/,estimate by the data site; the last one came on 26 February 2026
+peer_ratio,"Peers against the multiple formula, middle ratio",0.33,ratio,2026-12-26,inference,companies/ACE/data/processed/industry_peers.csv,"the rule holds it at 0.5, so times 0.79"
