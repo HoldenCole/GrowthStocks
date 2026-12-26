@@ -1,0 +1,1529 @@
+{
+ "gap": [
+  [
+   "My cases",
+   0.6347777777777777
+  ],
+  [
+   "No award, court or claim cost",
+   0.6497777777777778
+  ],
+  [
+   "And the certificate is sure to come",
+   0.8937444444444445
+  ],
+  [
+   "And shares grow only 1.3 times, as at past companies",
+   1.3097862865052217
+  ]
+ ],
+ "bear5": 0.37,
+ "stop28": 0.24,
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.18,
+   "fair": 1.58,
+   "start": [
+    1.4,
+    1.87
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 0.23,
+   "fair": 0.23,
+   "start": [
+    0.01,
+    0.01
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 0.6,
+   "fair": 0.6,
+   "start": [
+    0.44,
+    0.92
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 4.89,
+   "fair": 4.89,
+   "start": [
+    4.3,
+    5.78
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "noidea",
+   "label": "Without the big idea",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.18,
+   "fair": 1.18,
+   "start": [
+    1.03,
+    1.49
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_list1",
+   "label": "Odds from new aircraft makers alone: 57%, 26% and 17%",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.12,
+   "fair": 1.52,
+   "start": [
+    1.34,
+    1.79
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_list2",
+   "label": "Odds from listed hardware makers alone: 65%, 18% and 18%",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.12,
+   "fair": 1.52,
+   "start": [
+    1.33,
+    1.77
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "o_list3",
+   "label": "Odds from all loss-makers alone: 33%, 47% and 20%",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.34,
+   "fair": 1.73,
+   "start": [
+    1.54,
+    2.1
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "cert1",
+   "label": "Certificate a year later in every case, spending goes on",
+   "rev31": [
+    292,
+    986,
+    2004
+   ],
+   "shares31": [
+    2225,
+    2911,
+    2078
+   ],
+   "p5": [
+    0.01,
+    1.62,
+    5.32
+   ],
+   "cases": [
+    0.2,
+    0.46,
+    3.05
+   ],
+   "weighted": 0.79,
+   "fair": 1.2,
+   "start": [
+    1.06,
+    1.41
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "never0",
+   "label": "The certificate is sure to come (odds shared by base and bull)",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.59,
+   "fair": 1.97,
+   "start": [
+    1.76,
+    2.4
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "vol-",
+   "label": "A third fewer aircraft",
+   "rev31": [
+    313,
+    1131,
+    2280
+   ],
+   "shares31": [
+    1573,
+    3643,
+    2117
+   ],
+   "p5": [
+    0.01,
+    0.96,
+    4.42
+   ],
+   "cases": [
+    0.23,
+    0.28,
+    2.1
+   ],
+   "weighted": 0.58,
+   "fair": 1.0,
+   "start": [
+    0.87,
+    1.16
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "vol+",
+   "label": "A third more aircraft",
+   "rev31": [
+    339,
+    1828,
+    3945
+   ],
+   "shares31": [
+    1667,
+    2205,
+    1667
+   ],
+   "p5": [
+    0.01,
+    3.36,
+    11.95
+   ],
+   "cases": [
+    0.23,
+    0.95,
+    7.57
+   ],
+   "weighted": 1.77,
+   "fair": 2.14,
+   "start": [
+    1.92,
+    2.58
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bull20",
+   "label": "The bull case with 20% more aircraft",
+   "rev31": [
+    326,
+    1479,
+    3612
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1715
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    10.26
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    6.46
+   ],
+   "weighted": 1.46,
+   "fair": 1.85,
+   "start": [
+    1.65,
+    2.2
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "fare-",
+   "label": "Fares a quarter lower",
+   "rev31": [
+    325,
+    1457,
+    3003
+   ],
+   "shares31": [
+    1625,
+    2692,
+    1898
+   ],
+   "p5": [
+    0.01,
+    1.93,
+    6.96
+   ],
+   "cases": [
+    0.23,
+    0.55,
+    3.95
+   ],
+   "weighted": 1.0,
+   "fair": 1.4,
+   "start": [
+    1.25,
+    1.66
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "fare+",
+   "label": "Fares at the $195 Blade seat",
+   "rev31": [
+    329,
+    1522,
+    3308
+   ],
+   "shares31": [
+    1608,
+    2380,
+    1669
+   ],
+   "p5": [
+    0.01,
+    2.51,
+    10.52
+   ],
+   "cases": [
+    0.23,
+    0.71,
+    6.76
+   ],
+   "weighted": 1.55,
+   "fair": 1.93,
+   "start": [
+    1.73,
+    2.3
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "util",
+   "label": "Aircraft fly 36 times a day by 2031, as in the 2021 plan",
+   "rev31": [
+    344,
+    1683,
+    3604
+   ],
+   "shares31": [
+    1602,
+    2153,
+    1611
+   ],
+   "p5": [
+    0.01,
+    3.21,
+    12.67
+   ],
+   "cases": [
+    0.23,
+    0.91,
+    7.54
+   ],
+   "weighted": 1.75,
+   "fair": 2.13,
+   "start": [
+    1.9,
+    2.58
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "cost+",
+   "label": "Each aircraft costs $1M more to build",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1672,
+    3018,
+    2113
+   ],
+   "p5": [
+    0.01,
+    1.8,
+    6.35
+   ],
+   "cases": [
+    0.23,
+    0.52,
+    3.12
+   ],
+   "weighted": 0.83,
+   "fair": 1.25,
+   "start": [
+    1.11,
+    1.48
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "cost-",
+   "label": "Each aircraft costs $1M less to build",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1568,
+    2231,
+    1522
+   ],
+   "p5": [
+    0.01,
+    2.45,
+    13.29
+   ],
+   "cases": [
+    0.23,
+    0.7,
+    7.46
+   ],
+   "weighted": 1.67,
+   "fair": 2.05,
+   "start": [
+    1.83,
+    2.49
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "price-",
+   "label": "Aircraft sell for $1M less",
+   "rev31": [
+    318,
+    1279,
+    2713
+   ],
+   "shares31": [
+    1644,
+    3463,
+    2146
+   ],
+   "p5": [
+    0.01,
+    1.31,
+    5.49
+   ],
+   "cases": [
+    0.23,
+    0.37,
+    2.9
+   ],
+   "weighted": 0.75,
+   "fair": 1.17,
+   "start": [
+    1.02,
+    1.36
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "spend+",
+   "label": "Development and overhead 20% higher",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    2375,
+    3087,
+    1977
+   ],
+   "p5": [
+    0.01,
+    1.76,
+    7.39
+   ],
+   "cases": [
+    0.17,
+    0.5,
+    4.3
+   ],
+   "weighted": 1.01,
+   "fair": 1.42,
+   "start": [
+    1.26,
+    1.68
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "spend-",
+   "label": "Development and overhead 20% lower",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1513,
+    2160,
+    1649
+   ],
+   "p5": [
+    0.15,
+    2.52,
+    8.86
+   ],
+   "cases": [
+    0.29,
+    0.72,
+    5.46
+   ],
+   "weighted": 1.35,
+   "fair": 1.74,
+   "start": [
+    1.55,
+    2.07
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "nodeal",
+   "label": "Without the purchase of Resonant",
+   "rev31": [
+    178,
+    1249,
+    2783
+   ],
+   "shares31": [
+    1513,
+    2419,
+    1759
+   ],
+   "p5": [
+    0.07,
+    2.15,
+    7.72
+   ],
+   "cases": [
+    0.23,
+    0.61,
+    4.73
+   ],
+   "weighted": 1.16,
+   "fair": 1.55,
+   "start": [
+    1.38,
+    1.84
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rs+",
+   "label": "Resonant grows 25% a year to 2031 in every case",
+   "rev31": [
+    520,
+    1591,
+    3124
+   ],
+   "shares31": [
+    1513,
+    2466,
+    1807
+   ],
+   "p5": [
+    0.19,
+    2.32,
+    8.03
+   ],
+   "cases": [
+    0.27,
+    0.66,
+    4.87
+   ],
+   "weighted": 1.21,
+   "fair": 1.61,
+   "start": [
+    1.43,
+    1.91
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bl0",
+   "label": "New York closes the heliports to Blade in 2028 (sales halve)",
+   "rev31": [
+    259,
+    1387,
+    2992
+   ],
+   "shares31": [
+    1795,
+    2634,
+    1841
+   ],
+   "p5": [
+    0.01,
+    2.08,
+    7.77
+   ],
+   "cases": [
+    0.21,
+    0.59,
+    4.68
+   ],
+   "weighted": 1.13,
+   "fair": 1.53,
+   "start": [
+    1.36,
+    1.82
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "toy0",
+   "label": "Toyota never pays the next $250M",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1749,
+    2655,
+    1812
+   ],
+   "p5": [
+    0.01,
+    2.05,
+    8.07
+   ],
+   "cases": [
+    0.22,
+    0.58,
+    4.88
+   ],
+   "weighted": 1.17,
+   "fair": 1.56,
+   "start": [
+    1.39,
+    1.86
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "award1",
+   "label": "Aerosonic award stands in full",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1695,
+    2614,
+    1821
+   ],
+   "p5": [
+    0.01,
+    2.08,
+    8.03
+   ],
+   "cases": [
+    0.22,
+    0.59,
+    4.84
+   ],
+   "weighted": 1.17,
+   "fair": 1.56,
+   "start": [
+    1.39,
+    1.85
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "award0",
+   "label": "No award is paid",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1513,
+    2525,
+    1786
+   ],
+   "p5": [
+    0.01,
+    2.15,
+    8.18
+   ],
+   "cases": [
+    0.25,
+    0.61,
+    4.93
+   ],
+   "weighted": 1.2,
+   "fair": 1.6,
+   "start": [
+    1.42,
+    1.9
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "ban",
+   "label": "An order on the probe or an import ban costs six months ($400M in 2028)",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    2380,
+    2877,
+    1922
+   ],
+   "p5": [
+    0.01,
+    1.89,
+    7.6
+   ],
+   "cases": [
+    0.17,
+    0.54,
+    4.6
+   ],
+   "weighted": 1.08,
+   "fair": 1.48,
+   "start": [
+    1.31,
+    1.75
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "flat",
+   "label": "New shares for cash all sell at today's price, no discount",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1258,
+    2024,
+    2182
+   ],
+   "p5": [
+    0.01,
+    2.69,
+    6.7
+   ],
+   "cases": [
+    0.24,
+    0.77,
+    4.49
+   ],
+   "weighted": 1.16,
+   "fair": 1.56,
+   "start": [
+    1.38,
+    1.85
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_lo",
+   "label": "Buyers in 2031 pay a quarter less",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    3398,
+    2000
+   ],
+   "p5": [
+    0.01,
+    1.17,
+    5.44
+   ],
+   "cases": [
+    0.23,
+    0.34,
+    4.13
+   ],
+   "weighted": 0.96,
+   "fair": 1.37,
+   "start": [
+    1.1,
+    1.47
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_hi",
+   "label": "Buyers in 2031 pay twice as much",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    1784,
+    1518
+   ],
+   "p5": [
+    0.27,
+    6.33,
+    19.47
+   ],
+   "cases": [
+    0.23,
+    1.8,
+    8.1
+   ],
+   "weighted": 2.12,
+   "fair": 2.48,
+   "start": [
+    2.1,
+    3.23
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "x_peer",
+   "label": "My own named peers set the multiple: 1.2, 1.7 and 4.3 times sales",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    11380,
+    1864
+   ],
+   "p5": [
+    0.01,
+    0.18,
+    7.06
+   ],
+   "cases": [
+    0.23,
+    0.06,
+    4.59
+   ],
+   "weighted": 0.96,
+   "fair": 1.37,
+   "start": [
+    1.1,
+    1.47
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x_cap",
+   "label": "Buyers in 2031 pay 12 times sales in base and bull, the most the rule allows",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    1578,
+    1460
+   ],
+   "p5": [
+    0.01,
+    10.98,
+    25.36
+   ],
+   "cases": [
+    0.23,
+    3.11,
+    9.77
+   ],
+   "weighted": 2.81,
+   "fair": 3.14,
+   "start": [
+    2.6,
+    4.23
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "bearrec",
+   "label": "Bear case as good as the record if Resonant's sales are counted (0.41 of today's price after five years)",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    1.48,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.84,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.5,
+   "fair": 1.88,
+   "start": [
+    1.63,
+    2.18
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "rec",
+   "label": "All three cases do as well as past loss-makers of this size (0.35, 1.38 and 4.01 times today's price in five years)",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    1.26,
+    4.95,
+    14.42
+   ],
+   "cases": [
+    0.72,
+    2.8,
+    8.17
+   ],
+   "weighted": 2.68,
+   "fair": 3.02,
+   "start": [
+    2.68,
+    3.69
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "bear5",
+   "label": "Bear price in 2031 counted as in the bear method, not at one cent",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.37,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.23,
+    0.6,
+    4.89
+   ],
+   "weighted": 1.18,
+   "fair": 1.58,
+   "start": [
+    1.4,
+    1.87
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.25,
+    0.66,
+    7.31
+   ],
+   "weighted": 1.64,
+   "fair": 2.15,
+   "start": [
+    1.57,
+    2.09
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "rev31": [
+    326,
+    1479,
+    3113
+   ],
+   "shares31": [
+    1620,
+    2578,
+    1801
+   ],
+   "p5": [
+    0.01,
+    2.11,
+    8.11
+   ],
+   "cases": [
+    0.21,
+    0.55,
+    3.46
+   ],
+   "weighted": 0.9,
+   "fair": 1.21,
+   "start": [
+    1.08,
+    1.48
+   ],
+   "signal": "Avoid"
+  }
+ ],
+ "bull_watch": 0.37,
+ "bull_start": 0.51,
+ "mult_watch": 1.8,
+ "mult_start": 2.3,
+ "events": {
+  "pilots": {
+   "chance": 0.53,
+   "day": "31 December 2027",
+   "win": [
+    2.44,
+    3.3
+   ],
+   "lose": [
+    0.29,
+    0.38
+   ],
+   "win_noidea": [
+    2.03,
+    2.83
+   ],
+   "win_today_money": [
+    2.07,
+    2.83
+   ],
+   "win_idea_all_odds": [
+    2.71,
+    3.61
+   ],
+   "win_cases": [
+    0.26,
+    0.68,
+    5.88
+   ],
+   "win_w": 2.32,
+   "lose_w": 0.32,
+   "win_odds": [
+    0.243,
+    0.421,
+    0.336
+   ],
+   "lose_odds": [
+    0.839,
+    0.161,
+    0.0
+   ],
+   "win_signal": "Watch",
+   "win_signal_noidea": "Avoid",
+   "later": [
+    2.55,
+    3.51
+   ]
+  },
+  "certificate": {
+   "chance": 0.43,
+   "day": "31 December 2028",
+   "win": [
+    2.96,
+    4.18
+   ],
+   "lose": [
+    0.27,
+    0.36
+   ],
+   "win_noidea": [
+    2.5,
+    3.75
+   ],
+   "win_today_money": [
+    2.4,
+    3.37
+   ],
+   "win_idea_all_odds": [
+    3.5,
+    4.66
+   ],
+   "win_cases": [
+    0.29,
+    0.76,
+    5.99
+   ],
+   "win_w": 2.92,
+   "lose_w": 0.33,
+   "win_odds": [
+    0.0,
+    0.586,
+    0.414
+   ],
+   "lose_odds": [
+    0.92,
+    0.08,
+    0.0
+   ],
+   "win_signal": "Start buying or better",
+   "win_signal_noidea": "Start buying or better",
+   "later": [
+    3.28,
+    4.54
+   ],
+   "by_end_2028": {
+    "chance": 0.28,
+    "win": [
+     3.94,
+     5.27
+    ]
+   },
+   "flips": {
+    "now": {
+     "win": [
+      2.96,
+      4.18
+     ],
+     "noidea": [
+      2.5,
+      3.75
+     ]
+    },
+    "vol-": {
+     "win": [
+      1.69,
+      2.34
+     ],
+     "noidea": [
+      1.18,
+      1.85
+     ]
+    },
+    "vol+": {
+     "win": [
+      4.21,
+      6.03
+     ],
+     "noidea": [
+      3.8,
+      5.64
+     ]
+    },
+    "bull20": {
+     "win": [
+      3.58,
+      4.94
+     ],
+     "noidea": [
+      3.15,
+      4.48
+     ]
+    },
+    "cost+": {
+     "win": [
+      2.22,
+      3.2
+     ],
+     "noidea": [
+      1.73,
+      2.75
+     ]
+    },
+    "cost-": {
+     "win": [
+      4.09,
+      5.92
+     ],
+     "noidea": [
+      3.68,
+      5.58
+     ]
+    },
+    "spend+": {
+     "win": [
+      2.67,
+      3.75
+     ],
+     "noidea": [
+      2.2,
+      3.33
+     ]
+    },
+    "fare-": {
+     "win": [
+      2.56,
+      3.63
+     ],
+     "noidea": [
+      2.09,
+      3.2
+     ]
+    },
+    "nodeal": {
+     "win": [
+      2.89,
+      4.08
+     ],
+     "noidea": [
+      2.43,
+      3.64
+     ]
+    },
+    "x_lo": {
+     "win": [
+      2.21,
+      2.94
+     ],
+     "noidea": [
+      1.8,
+      2.4
+     ]
+    },
+    "x_peer": {
+     "win": [
+      2.26,
+      3.01
+     ],
+     "noidea": [
+      1.85,
+      2.47
+     ]
+    },
+    "ban": {
+     "win": [
+      2.79,
+      3.92
+     ],
+     "noidea": [
+      2.33,
+      3.47
+     ]
+    },
+    "award1": {
+     "win": [
+      2.93,
+      4.14
+     ],
+     "noidea": [
+      2.47,
+      3.71
+     ]
+    },
+    "toy0": {
+     "win": [
+      2.94,
+      4.14
+     ],
+     "noidea": [
+      2.48,
+      3.71
+     ]
+    },
+    "r10": {
+     "win": [
+      3.27,
+      4.35
+     ],
+     "noidea": [
+      2.81,
+      3.75
+     ]
+    },
+    "r14": {
+     "win": [
+      2.33,
+      3.49
+     ],
+     "noidea": [
+      1.96,
+      3.16
+     ]
+    },
+    "oldodds": {
+     "win": [
+      3.12,
+      4.39
+     ],
+     "noidea": [
+      2.66,
+      3.92
+     ]
+    }
+   }
+  }
+ },
+ "record_value": 2.68,
+ "bull_volume": [
+  [
+   0.6,
+   1.54,
+   2113
+  ],
+  [
+   0.65,
+   1.96,
+   2238
+  ],
+  [
+   0.7,
+   2.38,
+   2363
+  ],
+  [
+   0.75,
+   2.8,
+   2488
+  ],
+  [
+   0.8,
+   3.23,
+   2613
+  ],
+  [
+   0.85,
+   3.66,
+   2738
+  ],
+  [
+   0.9,
+   4.08,
+   2863
+  ],
+  [
+   0.95,
+   4.5,
+   2988
+  ],
+  [
+   1.0,
+   4.89,
+   3113
+  ]
+ ]
+}
