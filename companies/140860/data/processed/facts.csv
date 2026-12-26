@@ -1,0 +1,119 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, KOSDAQ close",162800,KRW,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/140860/statistics/,secondary; raw file shared/data/raw/px_140860.json
+px_high_2026,Highest price of 2026,350500,KRW,2026-05-12,reported,https://stockanalysis.com/quote/kosdaq/140860/statistics/,secondary
+px_low_2026,Lowest price of 2026,148000,KRW,2026-12-16,reported,https://stockanalysis.com/quote/kosdaq/140860/statistics/,secondary
+value_traded,"Average value traded a day, last 60 days",7.3,KRW billion,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/140860/statistics/,price times shares traded
+sales_2014,Sales 2014,15.293,KRW billion,FY2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,"K-IFRS consolidated, audited"
+sales_2015,Sales 2015,19.992,KRW billion,FY2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,"K-IFRS consolidated, audited"
+sales_2016,Sales 2016,24.452,KRW billion,FY2016,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,"K-IFRS consolidated, audited"
+sales_2017,Sales 2017,32.882,KRW billion,FY2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190401003719,"K-IFRS consolidated, audited"
+sales_2018,Sales 2018,41.81,KRW billion,FY2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190401003719,"K-IFRS consolidated, audited"
+sales_2019,Sales 2019,51.974,KRW billion,FY2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210319001273,"K-IFRS consolidated, audited"
+sales_2020,Sales 2020,71.223,KRW billion,FY2020,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210319001273,"K-IFRS consolidated, audited"
+sales_2021,Sales 2021,85.25,KRW billion,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,"K-IFRS consolidated, audited"
+sales_2022,Sales 2022,124.522,KRW billion,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,"K-IFRS consolidated, audited"
+sales_2023,Sales 2023,144.806,KRW billion,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,"K-IFRS consolidated, audited"
+sales_2024,Sales 2024,175.06,KRW billion,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319001027,"K-IFRS consolidated, audited"
+sales_2025,Sales 2025,205.613,KRW billion,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,"K-IFRS consolidated, audited"
+op_2014,Operating profit 2014,-0.184,KRW billion,FY2014,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,
+op_2015,Operating profit 2015,2.365,KRW billion,FY2015,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,
+op_2016,Operating profit 2016,3.463,KRW billion,FY2016,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20170331002950,
+op_2017,Operating profit 2017,6.031,KRW billion,FY2017,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190401003719,
+op_2018,Operating profit 2018,5.685,KRW billion,FY2018,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20190401003719,
+op_2019,Operating profit 2019,8.036,KRW billion,FY2019,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210319001273,
+op_2020,Operating profit 2020,14.981,KRW billion,FY2020,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20210319001273,
+op_2021,Operating profit 2021,17.581,KRW billion,FY2021,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,
+op_2022,Operating profit 2022,32.648,KRW billion,FY2022,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,
+op_2023,Operating profit 2023,27.56,KRW billion,FY2023,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240320001581,
+op_2024,Operating profit 2024,38.53,KRW billion,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319001027,
+op_2025,Operating profit 2025,42.191,KRW billion,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,
+sales_9m26,Sales,154.352,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+sales_9m25,Sales,148.839,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+gp_9m26,Gross profit,104.67,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+gp_9m25,Gross profit,100.488,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+sga_9m26,"Selling, general, administrative and development cost",86.297,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+sga_9m25,"Selling, general, administrative and development cost",66.737,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+op_9m26,Operating profit,18.373,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+op_9m25,Operating profit,33.751,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+ni_9m26,Net income,11.843,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+ni_9m25,Net income,28.678,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+pay_9m26,Pay in operating cost,32.72,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+pay_9m25,Pay in operating cost,25.58,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+rd_9m26,Development cost in operating cost,17.99,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+rd_9m25,Development cost in operating cost,14.16,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+dep_9m26,Depreciation in operating cost,5.16,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+dep_9m25,Depreciation in operating cost,3.52,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+fees_9m26,Fees,4.45,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"interim, unaudited"
+fees_9m25,Fees,2.62,KRW billion,9M 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,comparative column
+sales_q326,Sales,61.952,KRW billion,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+sales_q325,Sales,45.621,KRW billion,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+op_q326,Operating profit,12.058,KRW billion,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+op_q325,Operating profit,8.634,KRW billion,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+sga_q326,Operating cost,29.23,KRW billion,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+sga_q325,Operating cost,22.455,KRW billion,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+ni_q326,Net income,4.124,KRW billion,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+ni_q325,Net income,9.676,KRW billion,Q3 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+fxloss_q326,Unrealized currency loss in finance costs,7.087,KRW billion,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+fx_sens,Pretax profit change if the dollar moves 10%,5.49,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,no hedges
+usdkrw,Won per US dollar,1335.4,KRW,2026-12-24,reported,https://newsis.com/view/NISX20261224_0003923369,secondary; 1449.8 a year earlier
+orders_9m26,New orders,200.055,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,company table
+orders_9m25,"New orders, year before",152.146,KRW billion,2025-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002735,company table
+backlog_q326,Order backlog,109.336,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,company table
+backlog_q325,"Order backlog, year before",64.532,KRW billion,2025-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002735,company table
+orders_q326,New orders in the quarter,58.778,KRW billion,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,nine months less half year
+orders_q325,"New orders in the quarter, year before",40.892,KRW billion,2025-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002735,nine months less half year
+backlog_filing,Backlog at the filing date,102.9,KRW billion,2026-11-13,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+backlog_ratio,"Year-end backlog over next year sales, 2022 to 2024 year ends",0.3,ratio,2023-2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,"0.302, 0.297, 0.298"
+q4_need,Share of 30 September backlog that must ship to meet consensus,0.78,ratio,Q4 2026,inference,https://stockanalysis.com/quote/kosdaq/140860/forecast/,(239.67-154.35)/109.34
+cash,Cash and cash equivalents,83.269,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+deposits,Short-term bank deposits,36.0,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+debt,Borrowings,82.327,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+leases,Lease liabilities,6.816,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+contingent,Unpaid purchase price,1.797,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+equity,"Total equity, with 106.59 of perpetual bond",338.869,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+ppe,"Property, plant and equipment",159.258,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+inventory,Inventories,67.334,KRW billion,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+net_cash,Net cash before the perpetual bond,28.3,KRW billion,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"cash and deposits less borrowings, leases and unpaid purchase price"
+net_cash_bond,Net debt if the bond counts as debt,-71.7,KRW billion,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+cfo_9m26,Cash flow from operations,-1.206,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+capex_9m26,Plant spending,51.327,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+capex_2025,Plant spending,53.74,KRW billion,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,
+shares_issued,Shares issued,7.002469,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+treasury,Treasury shares,0.042595,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+shares_out,Shares outstanding,6.959874,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,unchanged base; the buyback trust started 17 Dec 2026
+options,Options not exercised,0.08649,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"strikes 38,970 to 273,720"
+bond,Perpetual bond with separate warrants,100,KRW billion,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000500,no coupon for three years
+strike,Warrant strike,267747,KRW,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000491,no reset when the price falls
+warrant_shares,New shares if all warrants are used,0.373486,million,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000491,5.34% of shares
+buyback,Own-share trust,5.0,KRW billion,2026-12-17 to 2027-06-16,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451,
+founder,Founder and chief executive stake,0.3226,ratio,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+capital,Capital Research stake,0.0726,ratio,2026-11-25,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000079,up from 6.07% on 31 Aug 2026
+norges,Norges Bank stake,0.0588,ratio,2025-11-12,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251112000262,
+gwacheon,Gwacheon head office cost,78.137,KRW billion,to 2026-03-01,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331904365,first plan 64.162
+uiwang,Uiwang land price,39.104,KRW billion,to 2028-07-18,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250623000372,23.46 still owed after July 2026 (inference)
+accurion_9m26,Accurion (Park Systems GmbH) sales,12.679,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"own accounts, some sales inside the group"
+lyncee_9m26,Lyncee Tec sales,5.51,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+organic_9m26,Sales growth without bought companies,0.019,ratio,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,(154.35-12.68-5.51-0.21)/(148.84-11.03-4.35)
+organic_2025,Sales growth without bought companies,0.138,ratio,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,
+organic_2024,Sales growth without bought companies,0.232,ratio,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319001027,
+china_share,Mainland China share of sales,0.3,ratio,2025,consensus,https://stock.pstatic.net/stock-research/company/74/20260413_company_700307000.pdf,one broker estimate; company gives Greater China only
+greater_china_2025,Greater China sales,84.22,KRW billion,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,"41% of sales, Taiwan and Hong Kong inside"
+mkt_2025,AFM market,508.69,USD million,2025,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,"QY Research, in a company press release"
+mkt_2032,"AFM market forecast, 11.23% a year",1010,USD million,2032,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,
+mkt_ind_growth,Industrial AFM growth a year,0.1572,ratio,2025-2032,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,
+share_2025,Park share of AFM sales,0.238,ratio,2025,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,
+units_2025,Park systems sold,340,units,2025,reported,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,company
+price_ind,Average export price of an industrial tool,2.057,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+price_res,Average export price of a research tool,0.207,KRW billion,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
+wfe_2026,Wafer fab equipment sales growth,0.341,ratio,2026,consensus,https://iconnect007.com/article/152686/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028/152683/aep,
+wfe_2027,Wafer fab equipment sales growth,0.32,ratio,2027,consensus,https://iconnect007.com/article/152686/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028/152683/aep,
+wfe_2028,Wafer fab equipment sales growth,0.158,ratio,2028,consensus,https://iconnect007.com/article/152686/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028/152683/aep,
+cons_sales_2026,"Sales, analyst average",239.67,KRW billion,FY2026,consensus,https://stockanalysis.com/quote/kosdaq/140860/forecast/,9 analysts
+cons_sales_2027,"Sales, analyst average",288.28,KRW billion,FY2027,consensus,https://stockanalysis.com/quote/kosdaq/140860/forecast/,
+cons_eps_2026,Earnings per share,5010,KRW,FY2026,consensus,https://stockanalysis.com/quote/kosdaq/140860/forecast/,
+cons_eps_2027,Earnings per share,8630,KRW,FY2027,consensus,https://stockanalysis.com/quote/kosdaq/140860/forecast/,
+target,Average price target,318222,KRW,2026-12-26,consensus,https://stockanalysis.com/quote/kosdaq/140860/forecast/,"180,000 to 390,000; some set before November"
+om_goal,Operating margin goal,0.2,ratio,"Value-Up Plan, May 2026",guidance,https://www.parksystems.com/content/dam/parksystems/investor/pdf/IR%20Presentation/-eng-%20Park%20Systems_2026%20Value%20Up%20Plan.pdf,20% or more; no date
+staff,Staff,659,people,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"611 at end 2025, 525 at end 2024"
+evs_now,Company value over 12-month sales,5.23,ratio,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/140860/statistics/,secondary; 5.7 with the bond as debt
+industry_ratio,"Middle of actual to formula multiple, seven peers",0.95,ratio,2026-12-26,inference,https://stockanalysis.com/,processed/industry_peers.csv

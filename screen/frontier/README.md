@@ -265,7 +265,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price | State |
 |---|---|---|---|
 | Arrowhead (ARWR, Nasdaq) | Drugs that switch off single genes | $44.27 | Waiting after [research](../../companies/ARWR/data/research.md). Rough range $19.84 to $28.28. The price needs about $1.7B of sales in 2031. Look again near $30, or if paid sales run ahead of my middle path (about $190M in 2028) |
-| Park Systems (140860, KOSDAQ) | Microscopes that feel single atoms, for chip factories | ₩162,800 | Full research under way. Orders are above sales, but profit fell |
+| Park Systems (140860, KOSDAQ) | Microscopes that feel single atoms, for chip factories | ₩162,800 | [Research](../../companies/140860/data/research.md) done, model being built. Rough range ₩151,000 to ₩231,000, but ₩103,000 to ₩159,000 at what rivals sell for. A good supplier, not a frontier company |
 | Ultragenyx (RARE, Nasdaq) | Rare-disease drugs, and two new one-time gene therapies | $18.76 | Waiting after [research](../../companies/RARE/data/research.md). Rough range $14.15 to $17.41, just under the price. More a rare-disease seller than a frontier company. Look again after the first launch count (early January) and the 2027 forecast |
 | Myomo (MYO, NYSE American) | A powered arm brace that reads muscle signals | $0.84 | [Research](../../companies/MYO/data/research.md) done, model being built. Rough range $1.19 to $2.00, but only $0.67 to $1.10 at what similar companies sell for today. Worth only about $41M; fewer new patients are coming in |
 | Elsight (ELS, Australia) | Keeps drones connected far away | A$1.32 | Look again at its January update: third-quarter sales missed its own plan |
