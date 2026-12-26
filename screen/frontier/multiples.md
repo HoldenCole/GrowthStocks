@@ -155,6 +155,17 @@ Drawing companies at random 300 times, the formula beat the first table every ti
 | Loss, sales under $100M | 249 | 36% | 27% | 19% | 0.18 / 0.22 / 0.26 / 0.31 |
 | Value over 20 times sales | 57 | 49% | 45% | 31% | 0.07 / 0.08 / 0.08 / 0.16 |
 
+**The same record split by how dear the stock was** (added 26 December 2026; the same 923 cases; what the worst 35% were worth after five years, as a share of the starting price; all years together / mean of start years).
+
+| Company value over sales at the start | Earning | Loss, sales $100M or more | Loss, sales under $100M |
+|---|---|---|---|
+| Under 4 times | 0.66 / 0.72 (91 cases) | 0.54 / 0.80 (87) | 0.29 / 0.65 (41) |
+| 4 to 8 times | 0.64 / 0.72 (202) | 0.48 / 0.57 (115) | 0.18 / 0.34 (88) |
+| 8 to 20 times | 0.62 / 0.73 (86) | 0.32 / 0.41 (66) | 0.17 / 0.31 (90) |
+| Over 20 times | 0.13 (11) | 0.13 (16) | 0.02 (30) |
+
+For earners the starting price hardly mattered up to 20 times sales. For loss-makers it mattered a lot. Most of our bears sit below these figures. Raising each bear to the middle of the two readings, with nothing else changed, would lift the ranges by 0% to 26% and change three words out of 29: PRIUA and SEYE to Watch, BLLN to Start buying. So a bear below its row must rest on a sourced fact about the company, and that is checked first for names near a line.
+
 Middle values are up to 0.07 higher and are in the file. The 2021 start is the worst year (38% lost half), 2016 the best (4%). Sales growth matters less: 28% lost half above 50% growth, 15% to 19% below.
 
 - **What the worst third sold for at the end:** value over sales 1.2 / 2.4 / 3.9 (quartiles and middle), average 3.1; EV/sales 2.3 in the middle. Dead ones count at their last price. I could not fill 17 of 305 (5 dead, 12 still listed). Sales were 1.4 times the start, shares 1.2 times.
