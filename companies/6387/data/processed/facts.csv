@@ -1,0 +1,76 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,6810,JPY,2026-12-25,reported,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,
+px_52w_high,52-week high (intraday),16930,JPY,2026-06-16,reported,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,also five-year high
+px_52w_low,52-week low (intraday),4395,JPY,2026-01-09,reported,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,
+adv_20d_shares,"Average daily volume, 20 days",224895,shares,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,
+adv_20d_jpy,"Average daily value traded, 20 days",1429000000,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,volume x close
+adv_60d_jpy,"Average daily value traded, 60 days",1071000000,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,
+fx_usdjpy,USD/JPY,161.95,JPY,2026-12-24,reported,"https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY,CNY,GBP,EUR",European Central Bank reference
+fx_gbpjpy,GBP/JPY,206.9,JPY,2026-12-24,inference,"https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY,CNY,GBP,EUR",cross rate
+fx_usdcny,USD/CNY,6.6791,CNY,2026-12-24,reported,"https://api.frankfurter.dev/v1/latest?base=USD&symbols=JPY,CNY,GBP,EUR",
+shares_issued,Shares issued,8042881,shares,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+shares_treasury,Treasury shares,10573,shares,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+shares_out,Shares outstanding,8032308,shares,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,issued less treasury
+shares_diluted,Fully diluted shares,8032308,shares,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,"no options, rights or convertibles"
+shares_authorized,Authorized shares,14400000,shares,2026-07-31,reported,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,
+mcap,Market value,54700017480,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/TYO-6387/history?range=5Y&period=Daily,price x shares outstanding
+cash,Cash and deposits,10944164000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,includes customer prepayments
+debt,Borrowings and lease liabilities,1023353000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+ev,Enterprise value,44779206480,JPY,2026-12-25,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,market value less cash plus debt
+prepayments,Customer prepayments (contract liabilities),2647550000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+equity,Net assets,15913540000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+securities,Investment securities,748957000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,not netted in EV
+ltm_sales,"Sales, last 12 months",13113274000,JPY,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,FY2026 - Q1 FY2026 + Q1 FY2027
+ltm_op,"Operating profit, last 12 months",4145163000,JPY,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+ltm_net,"Net profit, last 12 months",2981032000,JPY,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+ltm_gm,"Gross margin, last 12 months",0.5181,fraction,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+ltm_om,"Operating margin, last 12 months",0.3161,fraction,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,all costs included; no stock pay
+ev_sales_ltm,EV / last 12 months sales,3.41,x,2026-12-25,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+fy26_sales,Sales FY2026,10800467000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_op,Operating profit FY2026,3004541000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_net,Net profit FY2026,2230871000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_eps,EPS FY2026,277.73,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_dps,Dividend FY2026,75,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_ocf,Operating cash flow FY2026,3807202000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,1.1B of it is customer prepayments
+fy26_capex,Purchase of plant and equipment FY2026,121040000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_da,Depreciation FY2026,131694000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+fy26_rd,Research cost FY2026,378000000,JPY,FY2026,reported,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,rounded
+q1_sales,Sales Q1 FY2027,3839793000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_gp,Gross profit Q1 FY2027,2008439000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_op,Operating profit Q1 FY2027,1291804000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_net,Net profit Q1 FY2027,874214000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_orders,Orders Q1 FY2027,6320605000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_backlog,Order backlog,13938277000,JPY,2026-10-31,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+fy26_orders,Orders FY2026,17133637000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+ltm_orders,"Orders, last 12 months",20345342000,JPY,2026-10-31,inference,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+q1_opto,Optoelectronics sales Q1 FY2027,1352458000,JPY,Aug-Oct 2026,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,"lasers, LEDs, micro LED, photodiodes, VCSEL; not lasers only"
+q1_opto_prev,"Optoelectronics sales Q1 FY2026, restated",273000000,JPY,Aug-Oct 2025,reported,https://www.samco.co.jp/ir/library/uploads/FY2027_Q1_Presentation_Materials.pdf,rounded
+fy26_opto,"Optoelectronics sales FY2026, new categories",4084000000,JPY,FY2026,reported,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,rounded
+fy25_opto,"Optoelectronics sales FY2025, new categories",3124000000,JPY,FY2025,reported,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,rounded
+opto_q2q4_avg,"Optoelectronics average quarter, Q2-Q4 FY2026",1270000000,JPY,Nov 2025-Jul 2026,inference,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,"(4,084-273)/3"
+fy26_china,China sales FY2026,2771000000,JPY,FY2026,reported,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,rounded
+fy25_china,China sales FY2025,1414000000,JPY,FY2025,reported,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,rounded
+fy26_ex_china,Sales without China FY2026,8029000000,JPY,FY2026,inference,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,"FY2025: 7,928M"
+china_units,Machines ever sold in China,500,machines,2026-01,reported,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,170 in October 2020
+units_total,"Machines ever sold, all countries",5000,machines,2026-08,reported,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,"company says more than 5,000"
+g27_sales,Sales plan FY2027,14500000000,JPY,FY2027,guidance,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,not raised on 8 Dec 2026
+g27_op,Operating profit plan FY2027,3880000000,JPY,FY2027,guidance,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+g27_net,Net profit plan FY2027,2740000000,JPY,FY2027,guidance,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+g27_eps,EPS plan FY2027,341.12,JPY,FY2027,guidance,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+g27_dps,Dividend plan FY2027,75,JPY,FY2027,guidance,https://www.samco.co.jp/ir/library/uploads/FY2027_1Q_Financial_Results_JP.pdf,
+g27_h1_sales,Sales plan H1 FY2027,7000000000,JPY,H1 FY2027,guidance,https://www.samco.co.jp/whatsnew/uploads/114ee15ba6dad6b0a5a9321bd7c5cc41580406d9.pdf,
+g28_sales,Sales plan FY2028,18000000000,JPY,FY2028,guidance,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,raised from 12.3B
+g28_op,Operating profit plan FY2028,4880000000,JPY,FY2028,guidance,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,
+capacity,Production capacity in sight,20000000000,JPY of sales a year,2026-09-15,guidance,https://www.samco.co.jp/whatsnew/uploads/3d9e53935ad8e9f83b10efa4ab4603dde6a0252b.pdf,about JPY 20B; no date
+plant_cost,"New head office and plant, total",1501000000,JPY,2029-07,guidance,https://www.samco.co.jp/ir/library/uploads/e88d01cff1119d18f939c96fd30a1995e48a24b8.pdf,"701M already paid, mostly land"
+c27_sales,Analyst sales estimate FY2027,15400000000,JPY,FY2027,consensus,https://kabuyoho.jp/sp/reportAnalyst?bcode=6387,search extract only; page refused (403); number of analysts not known
+price_median,"Median price of a SAMCO machine, 26 public awards 2021-2024",74703200,JPY,2021-2024,inference,https://www.cas.go.jp/jp/seisaku/chotatsu/04tyoutasu/rakusatsu/1_buppin/pdf/808.pdf,"see machine_prices.csv; prices as published, consumption tax most likely included"
+price_mean,Mean price of 25 awards without the largest,62866232,JPY,2021-2024,inference,https://www.cas.go.jp/jp/seisaku/chotatsu/04tyoutasu/rakusatsu/1_buppin/pdf/808.pdf,see machine_prices.csv
+laser_plant_tools,Machines of the types SAMCO sells in a laser plant for 10 million chips a year,7,machines,2026,inference,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/8a4d68f30f60412bb567dd32c2e10249.pdf,"2 InP etchers, 1 oxide etcher, 2 plasma CVD, 2 ashers; the document does not name makers of these"
+laser_mkt_2025,World laser chip market 2025,3.9,USD B,2025,reported,https://www1.hkexnews.hk/app/sehk/2026/108326/a131067/sehk26032500790.pdf,CIC in Yuanjie draft prospectus; third-party estimate
+laser_mkt_2030,World laser chip market 2030,22.9,USD B,2030,consensus,https://www1.hkexnews.hk/app/sehk/2026/108326/a131067/sehk26032500790.pdf,"CIC forecast, not analyst consensus"
+laser_asp,"Average price of a data center laser chip, Yuanjie",22.2,CNY,2025,reported,https://www1.hkexnews.hk/app/sehk/2026/108326/a131067/sehk26032500799.pdf,
+cs_equip_mkt,World compound chip equipment market,10,USD B,2026,reported,https://www.oxinst.com/assets/uploads/Oxford_Instruments_plc_preliminary_FY26_results_9_June_2026.pdf,"Yole Group, quoted by Oxford Instruments; third-party estimate"
+ox_at_orders_h1,Oxford Instruments Advanced Technologies orders H1 FY2027,132,GBP M,Apr-Sep 2026,reported,https://stockanalysis.com/quote/lon/OXIG/transcripts/672005-h1-2027/,about 75% data communication
+ox_at_sales_fy26,Oxford Instruments Advanced Technologies sales FY2026,108.5,GBP M,FY Mar 2026,reported,https://www.oxinst.com/assets/uploads/Oxford_Instruments_plc_preliminary_FY26_results_9_June_2026.pdf,
+ox_at_margin_fy26,Oxford Instruments Advanced Technologies adjusted operating margin FY2026,0.026,fraction,FY Mar 2026,reported,https://www.oxinst.com/assets/uploads/Oxford_Instruments_plc_preliminary_FY26_results_9_June_2026.pdf,

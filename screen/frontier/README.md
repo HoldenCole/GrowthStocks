@@ -221,7 +221,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, December 2026 | Middle and good return a year | State |
 |---|---|---|---|---|
-| SAMCO (6387, Tokyo) | Tools that carve laser and power chips | ¥6,810 | 12%; 26% | Research in progress |
+| SAMCO (6387, Tokyo) | Tools that carve laser and power chips | ¥6,810 | 12%; 26% | Passed over after [research](../../companies/6387/data/research.md), no model. A good niche maker that lives with the chip cycle: sales fell 23% to 42% in four past busts. China gave nearly all of last year's growth. Look again if the order book proves to be laser makers outside China |
 | Nippon Thompson (6480, Tokyo) | Bearings for robot joints | ¥1,767 | 15%; 30% | Passed over: an old bearing maker that names no humanoid robot customer |
 | Nippon Kodoshi, Nitto Boseki, Hansun Engineering | Paper for capacitors, glass cloth, valves | ¥5,680, ¥2,230, ₩11,770 | 8% to 13%; 27% | Reserve: no frontier case of their own |
 | Kohoku Kogyo (Tokyo) | Parts for undersea light cables | ¥4,645 | 5%; 16% | Hard to copy. Look again near ¥3,800 |
