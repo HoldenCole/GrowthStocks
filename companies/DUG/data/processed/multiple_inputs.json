@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26, before the first run of the model",
+ "peers_ev_sales_24Dec2026": {
+  "TGS": 2.69,
+  "Viridien": 1.68,
+  "Pulse Seismic": 5.59,
+  "SLB": 2.13,
+  "Computer Modelling Group": 3.14,
+  "Core Laboratories": 1.0,
+  "Halliburton": 1.42,
+  "Baker Hughes": 2.14
+ },
+ "peers_ev_ebitda": {
+  "TGS": 5.35,
+  "Viridien": 3.58,
+  "Pulse Seismic": 8.19,
+  "SLB": 10.64,
+  "Computer Modelling Group": 10.95,
+  "Core Laboratories": 9.61,
+  "Halliburton": 7.73,
+  "Baker Hughes": 12.22
+ },
+ "source": "stockanalysis.com statistics pages, opened 26 December 2026, raw/peers/stats_*.html",
+ "own_first_multiple": {
+  "Base": 2.3,
+  "Bull": 2.85,
+  "Bear": 1.3
+ },
+ "how_base": "Imaging 45% of sales at 1.7x (Viridien 1.68, SLB 2.13, Core Lab 1.00), shared surveys 14% at 2.7x (TGS 2.69), software 20% at 3.1x (Computer Modelling Group 3.14), computing 21% at 2.5x (judgment, no close peer). Sum 2.29, rounded to 2.3",
+ "how_bull": "Same mix with each part one step higher: 2.1x, 3.2x, 4.0x, 3.0x. Sum 2.85",
+ "how_bear": "Between Core Lab and Viridien: 1.3x",
+ "exception": "Cyclical oil service. TGS 2.7, Viridien 1.7, SLB 2.1, Halliburton 1.4, Core Lab 1.0, Baker Hughes 2.1. If my own multiple is outside the quartiles, use the square root of own times table middle",
+ "odds": {
+  "Bear": 0.35,
+  "Base": 0.45,
+  "Bull": 0.2,
+  "big idea": 0.02
+ },
+ "how_odds": "Two oil busts in 12 years (2014-16 and 2020) give about a 57% chance of at least one in five years (1 - exp(-5/6)). About six in ten of those are taken as bad enough to be the bear. Bull: 2 of 8 listed peers grew sales 15% a year or more over the five years to their last full year (TGS by buying PGS, Pulse from a bust year); 37% of small US survivors did (Base Rate Book). 20% is just under the 2 in 8",
+ "second_version_rule": {
+  "written": "2026-12-26, before the model was run with the second version of the rule. The model had already been run many times with the first version (2.84x base, 3.43x bull, 1.3x bear). I knew then that a higher multiple turns the word to Start buying and a lower one keeps Watch",
+  "inputs": {
+   "Bear": {
+    "growth_y5": 0.0266,
+    "growth_y6": 0.044,
+    "gross_margin": 0.2804,
+    "operating_margin": -0.1672,
+    "operating_margin_after_building_lease_interest": -0.1924,
+    "formula_middle_plain": 1.92,
+    "formula_middle_adjusted": 1.92,
+    "building_leases_over_sales": 0.3,
+    "formula_on_all_lease_footing": 2.22,
+    "used": 1.83
+   },
+   "Base": {
+    "growth_y5": 0.0359,
+    "growth_y6": 0.0365,
+    "gross_margin": 0.4283,
+    "operating_margin": 0.0949,
+    "operating_margin_after_building_lease_interest": 0.081,
+    "formula_middle_plain": 2.81,
+    "formula_middle_adjusted": 2.74,
+    "building_leases_over_sales": 0.18,
+    "formula_on_all_lease_footing": 2.92,
+    "used": 2.5
+   },
+   "Bull": {
+    "growth_y5": 0.1239,
+    "growth_y6": 0.0843,
+    "gross_margin": 0.492,
+    "operating_margin": 0.1901,
+    "operating_margin_after_building_lease_interest": 0.1803,
+    "formula_middle_plain": 4.23,
+    "formula_middle_adjusted": 4.16,
+    "building_leases_over_sales": 0.13,
+    "formula_on_all_lease_footing": 4.29,
+    "used": 3.03
+   }
+  },
+  "leases": "DUG counts every lease as debt. The table takes debt from SEC tags; US building leases are normally tagged apart from debt, and the study does not say it adds them. So I take the interest on building leases off the operating margin, look the multiple up, and then add the building leases back per dollar of sales. Machine leases are finance, so they stay in debt on both sides. The peers include leases already, as published by StockAnalysis",
+  "exception": "Yes. DUG sells almost only to oil and gas explorers, and its sales follow their budgets. All eight peers of that kind, listed before my first run, are used: TGS 2.69, Viridien 1.68, Pulse Seismic 5.59, SLB 2.13, Computer Modelling Group 3.14, Core Laboratories 1.00, Halliburton 1.42, Baker Hughes 2.14. Middle 2.135. At their own last-year growth, margins and a flat next year they sell at 0.82 times the formula in the middle (0.76 with 5% growth next year); 5 of 8 (7 of 8) are below it. So the fact is not one that growth and margins show",
+  "used": "Base and bull: square root of 2.135 times the formula figure. Bear: 0.8 times the formula middle, plus building leases. DUG reported a profit for FY26, so not 0.5",
+  "cegal": "My earlier cut for the partner share is dropped: that cost already lowers the gross margin in the formula"
+ }
+}

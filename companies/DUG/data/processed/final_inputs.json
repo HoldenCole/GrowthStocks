@@ -1,0 +1,87 @@
+{
+ "written": "2026-12-26, step 1: the peer list and the way to combine it, before any ratio to the formula was worked out",
+ "industry_peers": {
+  "oil_service": [
+   "TGS",
+   "Viridien",
+   "Pulse Seismic",
+   "SLB",
+   "Computer Modelling Group",
+   "Core Laboratories",
+   "Halliburton",
+   "Baker Hughes"
+  ],
+  "rented_computing": [
+   "OVHcloud",
+   "IONOS",
+   "Rackspace",
+   "CoreWeave",
+   "DigitalOcean"
+  ],
+  "how_combined": "Middle ratio of each group, then a geometric average by each group's share of my base sales in 2031: rented computing for the computing line, oil service for imaging, surveys and software (Computer Modelling Group sells the same kind of software). One ratio for all three cases. The plain middle of all 13 is shown beside it",
+  "why_weighted": "Five of 13 names would give computing 38% of the vote; it is about a quarter of my 2031 sales",
+  "known_before": "I had already seen these companies' EV/sales, and a rough middle of 0.82 for the eight oil names with a flat next year. I had not worked out any ratio for the five computing names",
+  "footing": "Written before the ratios. The formula's debt leaves out building leases, so each peer's published leases come off its EV. The six that report under international rules (TGS, Viridien, Pulse, Computer Modelling Group, OVHcloud, IONOS) also lose 8% of those leases from the operating margin, DUG's own rate, since their rent sits in interest. DUG is treated the same way, and its building leases are added back after the lookup. Growth this year is the year now ending, next year the analysts' figure; OVHcloud's year ended in August 2026. Pulse has no forecast: next year flat. Margins are the last twelve months as published. Capitalized development: DUG has almost none (US$0.7M of intangibles in all). The source does not split it out for OVHcloud and IONOS, so I could not take it off there",
+  "ratios": {
+   "oil_service": 0.656,
+   "rented_computing": 0.749,
+   "computing_share_of_base_2031_sales": 0.252,
+   "combined": 0.678,
+   "all_13": 0.736
+  }
+ },
+ "sale_multiples": {
+  "Bear": {
+   "inputs": [
+    0.0245,
+    0.0406,
+    0.3499,
+    -0.0412
+   ],
+   "ratio": 0.678,
+   "middle": 1.856,
+   "building_leases": 0.278,
+   "cegal": 0.0235,
+   "used": 1.72
+  },
+  "Base": {
+   "inputs": [
+    0.0359,
+    0.0365,
+    0.4429,
+    0.0982
+   ],
+   "ratio": 0.678,
+   "middle": 2.54,
+   "building_leases": 0.18,
+   "cegal": 0.0242,
+   "used": 2.65
+  },
+  "Bull": {
+   "inputs": [
+    0.1239,
+    0.0843,
+    0.5031,
+    0.1934
+   ],
+   "ratio": 0.678,
+   "middle": 3.804,
+   "building_leases": 0.129,
+   "cegal": 0.0202,
+   "used": 3.85
+  }
+ },
+ "sale_multiples_how": "Formula with the industry ratio as fifth input (it counts to the power one third), on DUG's own 2031 lines, plus building leases, less Cegal's part. The square root with the oil peers is gone. Bear: 0.8 times the middle. The rule changed on 26 December after my earlier runs. The last run under the old rule said Start buying, A$1.31, range A$1.10 to 1.73",
+ "outside_owners": "Counted once, not twice. The US$0.82M of FY26 was earned on Malaysian sales after they had risen 2.5 times, so doubling it for that rise counts the rise twice. But the US$0.82M is net of losses in Brazil, where outsiders held 20% until DUG bought them out in the second half of FY26, with a balance of minus US$0.392M. Outsiders' balance in Malaysia alone went from 0.471 in June 2024 to 1.168 in June 2026. So Malaysia gave them 0.70 over two years, and between 0.82 and 1.21 in FY26. I take the middle, 1.02. Claim: ten times that in base, US$10.2M (was 8.0); bear and bull in proportion, 4.4 (was 3.5) and 14.9 (was 12.0). Less US$2.5M that staff owe: -1.9, -7.7 and -12.4",
+ "share_count": "DUG's own record: 99,473,544 shares on 30 June 2021 and 135,505,172 on 30 June 2026, or 1.362 times. The 2021 sales added 18.65 million (18.7%), the 2024 sales 16.53 million (14.0%), options 0.85 million. DUG's sales grew 17.5% a year in those years, so the record fits the bull too. Base and bull reach 135.505 x 1.362 = 184.6 million in June 2031, options inside. The FY28 sale keeps its weight (60% in all, so 38.5% in base and bull). The rest is sold in FY30, a date the model already had; the amount is solved to reach 184.6 million",
+ "issue_price": "Each planned sale is made at the lower of the market price path less 13% and the case's own worth: its value today grown at the discount rate to the middle of that year. All three cases. One exception, from the brief: the next sale, months away (bear, first half of 2027), follows today's market price",
+ "left_alone": "The bear priced as a loss-maker (0.5 times): a judgment, shown and not changed",
+ "one_run": "All of it together, one run, nothing changed after",
+ "sources": [
+  "https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf (share capital note)",
+  "https://dug.com/wp-content/uploads/2022/08/220830_DUG_Annual_Report_FY22_ASX.pdf (share capital note)",
+  "https://dug.com/wp-content/uploads/2025/08/DUG_Annual_Report_FY25_ASX.pdf (share capital; Brazil 80%, formed in FY25)",
+  "https://dug.com/wp-content/uploads/2026/02/260225_DUG_Appendix_4D_and_Interim_Consolidated_Financial_Statements_ASX.pdf (changes in equity)",
+  "https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf (changes in equity, share capital, list of companies)"
+ ]
+}
