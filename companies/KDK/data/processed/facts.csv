@@ -1,0 +1,29 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px,"Share price, close",1.455,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/kdk/history?range=1Y&period=Daily,shared/data/raw/px_KDK.json
+sh_out,Shares outstanding,206.977661,M,2026-11-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026080467/kodiak-pipe424b3.htm,includes 6.25M unvested sponsor shares
+sh_sponsor,"Unvested sponsor shares, vest at $18",6.25,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,
+cash,Cash and securities,113.6,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071058/exhibit991_financialresults.htm,30.9 cash and 82.8 securities
+cash_ye,Cash and securities at year-end,70.6,USD M,2026-12-31,inferred,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071058/exhibit991_financialresults.htm,"113.6 less 43, the middle of the Q4 guide"
+fcf_q4,"Free cash flow guide Q4 2026, middle",-43,USD M,Q4 2026,guidance,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071058/exhibit991_financialresults.htm,range -42 to -44
+rev_9m,Revenue nine months,8.298,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,
+rev_2025,Revenue,3.797,USD M,2025,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026016910/kdk-20251231.htm,14.933 in 2024 and 16.946 in 2023
+oploss_9m,Operating loss nine months,-131.907,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,
+sbc_9m,Stock pay nine months,21.229,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,8.826 in Q3
+debt,Loan principal,41.9,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,10.0 second lien due 2027-06-01; 30.0 facility at 10.25% due 2030-01; 0.7 equipment
+pref,"Preferred, accrued value",191.6,USD M,2026-12-01,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026080467/kodiak-pipe424b3.htm,"142,155 shares x 1,347.84; product is mine"
+pref_conv,Preferred conversion price,6.0,USD,2026-12-18,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026080467/kodiak-pipe424b3.htm,see claims.csv for the reset rule
+pref_rate,Preferred dividend in kind,9.99,percent a year,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000119312525225299/d933659dex31.htm,7.99 if paid in cash
+opt,Options outstanding,47.066,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,average strike 1.66; 6.325M later swapped into stock units
+rsu,Stock units outstanding,14.99,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,before the swap
+trucks_perm,Driverless trucks delivered to Atlas,37,trucks,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071058/exhibit991_financialresults.htm,industrial roads under 25 mph
+signed,Signed work not yet recognized,88.1,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,one customer to June 2031
+per_truck,Driver revenue per working truck per year,231,USD K,Q3 2026,inferred,https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm,70% x 2.969M x 4 / 36 trucks
+price_mile,Company price goal per highway mile,0.85,USD,2026-09,guidance,https://stockanalysis.com/stocks/kdk/transcripts/759853-evercore-s-9th-annual-adas-av-ai-forum/,secondary copy of a talk
+driver_cost,US driver wages and benefits per mile,1.028,USD,2025,reported,https://www.truckinginfo.com/news/trucking-fleets-faced-record-operating-costs-during-third-year-of-freight-recession,ATRI survey through a trade paper
+truck_cost,"US truck cost per mile, all in",2.336,USD,2025,reported,https://www.truckinginfo.com/news/trucking-fleets-faced-record-operating-costs-during-third-year-of-freight-recession,ATRI
+us_miles,US combination truck miles,192.52,billion,2024,reported,https://www.fleetowner.com/news/economics/article/55417315/trucking-by-the-numbers-overview-and-economics-for-the-trucking-industry-in-2026,FHWA figure; excerpt
+cons_2027,Revenue consensus,30.3,USD M,2027,consensus,FMP analyst estimates,6 analysts
+cons_2028,Revenue consensus,134.5,USD M,2028,consensus,FMP analyst estimates,5 analysts
+cons_2030,Revenue consensus,904,USD M,2030,consensus,FMP analyst estimates,2 analysts
+si,Shares sold short,14.43,M,2026-12,reported,https://stockanalysis.com/stocks/kdk/statistics/,10.67% of float
+ceo_buy,CEO open-market purchase,2.0,M shares,2026-11-24,reported,https://www.sec.gov/Archives/edgar/data/1853138/000208047126000003/form4-11252026_081102.xml,at 1.1067 USD
