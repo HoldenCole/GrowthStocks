@@ -1,4 +1,4 @@
-# Frontier search: what ten studies found
+# Frontier search: what eleven studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -214,6 +214,19 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | Second look, research in progress |
 
 **Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.
+
+## Eleventh search: who sells the parts every winner needs?
+
+[Full page](suppliers.md). I scanned 13,740 company descriptions, read over 1,265 as one line each, pulled figures for 322 and ran the full sum on 24. The idea: do not guess which robot, fusion, quantum or space company wins, but buy the firms they all buy from. **It is a weak angle at today's prices.** Suppliers with real frontier customers are dear. Those that pass mostly ride the boom in AI chips, so four of the best five would fall together.
+
+| Name | What it does | Price, December 2026 | Middle and good return a year | State |
+|---|---|---|---|---|
+| SAMCO (6387, Tokyo) | Tools that carve laser and power chips | ¥6,810 | 12%; 26% | Research in progress |
+| Nippon Thompson (6480, Tokyo) | Bearings for robot joints | ¥1,767 | 15%; 30% | Passed over: an old bearing maker that names no humanoid robot customer |
+| Nippon Kodoshi, Nitto Boseki, Hansun Engineering | Paper for capacitors, glass cloth, valves | ¥5,680, ¥2,230, ₩11,770 | 8% to 13%; 27% | Reserve: no frontier case of their own |
+| Kohoku Kogyo (Tokyo) | Parts for undersea light cables | ¥4,645 | 5%; 16% | Hard to copy. Look again near ¥3,800 |
+
+**Lesson.** Earlier supplier waves did badly for those who bought at the top. Gene-tool makers bought in December 2020 kept about 40% of the money on average, solar gear 30% and 3D printing 20%, while the US market doubled.
 
 ## Are my valuations too low?
 

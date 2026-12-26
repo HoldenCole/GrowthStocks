@@ -72,6 +72,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  '7777': ('3-D Matrix', None, 'a/TYO-7777', 'JPY', 'XBI'),
  'CDXS': ('Codexis', 1200375, 's/CDXS', 'USD', 'XBI'),
  'ACE':  ('Acusensus', None, 'a/ASX-ACE', 'AUD', 'SPY'),
+ '6387': ('SAMCO', None, 'a/TYO-6387', 'JPY', 'SOXX'),
  '6526': ('Socionext', None, 'a/TYO-6526', 'JPY', 'SOXX'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
