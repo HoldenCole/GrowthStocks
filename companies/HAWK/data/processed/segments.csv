@@ -1,0 +1,78 @@
+period,period_end,segment,value_usd,basis,type,source_url,note
+FY2024,2024-12-31,United States,40800000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162827925000877/filename1.htm,rounded
+FY2024,2024-12-31,International,26800000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162827925000877/filename1.htm,rounded
+Q1 2025,2025-03-31,United States,14876000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,
+Q1 2025,2025-03-31,International,8126000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,
+Q2 2025,2025-06-30,United States,17645000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2025,2025-06-30,International,8981000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q3 2025,2025-09-30,United States,18926000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2025,2025-09-30,International,13270000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q4 2025,2025-12-31,United States,20200000,revenue by geography,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,"full year less nine months, rounded"
+Q4 2025,2025-12-31,International,15700000,revenue by geography,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,"full year less nine months, rounded"
+FY2025,2025-12-31,United States,71600000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,rounded; from shares of revenue
+FY2025,2025-12-31,International,46000000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,rounded; from shares of revenue
+Q1 2026,2026-03-31,United States,28934000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,
+Q1 2026,2026-03-31,International,20864000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,
+Q2 2026,2026-06-30,United States,28784000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2026,2026-06-30,International,21026000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q3 2026,2026-09-30,United States,35988000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2026,2026-09-30,International,23348000,revenue by geography,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q1 2026,2026-03-31,ISA (bought 18 Dec 2025),14959000,revenue by origin,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,nine months less Q2 and Q3
+Q1 2026,2026-03-31,HawkEye without ISA,34839000,revenue by origin,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,total less ISA
+Q1 2026,2026-03-31,United States without ISA,13975000,revenue by geography,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,US less ISA; treats all ISA sales as US
+Q2 2026,2026-06-30,ISA (bought 18 Dec 2025),14367000,revenue by origin,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2026,2026-06-30,HawkEye without ISA,35443000,revenue by origin,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,total less ISA
+Q2 2026,2026-06-30,United States without ISA,14417000,revenue by geography,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,US less ISA; treats all ISA sales as US
+Q3 2026,2026-09-30,ISA (bought 18 Dec 2025),19513000,revenue by origin,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2026,2026-09-30,HawkEye without ISA,39823000,revenue by origin,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,total less ISA
+Q3 2026,2026-09-30,United States without ISA,16475000,revenue by geography,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,US less ISA; treats all ISA sales as US
+Q1 2025,2025-03-31,Group as if ISA owned all year,37119000,pro forma revenue,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,unaudited pro forma
+Q2 2025,2025-06-30,Group as if ISA owned all year,41632000,pro forma revenue,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,unaudited pro forma
+Q3 2025,2025-09-30,Group as if ISA owned all year,48711000,pro forma revenue,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,unaudited pro forma
+FY2025,2025-12-31,Group as if ISA owned all year,177416000,pro forma revenue,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026024593/hawkeye360-sx1.htm,unaudited pro forma
+Q4 2025,2025-12-31,Group as if ISA owned all year,49954000,pro forma revenue,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026024593/hawkeye360-sx1.htm,full year (S-1) less nine months (Q3 10-Q); two documents
+Q1 2025,2025-03-31,"Fixed price, at a point in time (mostly data)",22438000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2025,2025-03-31,"Fixed price, over time",564000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2025,2025-03-31,Cost plus,0,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2025,2025-03-31,Time and materials,0,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q2 2025,2025-06-30,"Fixed price, at a point in time (mostly data)",26155000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2025,2025-06-30,"Fixed price, over time",471000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2025,2025-06-30,Cost plus,0,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2025,2025-06-30,Time and materials,0,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q3 2025,2025-09-30,"Fixed price, at a point in time (mostly data)",31660000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2025,2025-09-30,"Fixed price, over time",536000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2025,2025-09-30,Cost plus,0,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2025,2025-09-30,Time and materials,0,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q1 2026,2026-03-31,"Fixed price, at a point in time (mostly data)",35199000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2026,2026-03-31,"Fixed price, over time",3634000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2026,2026-03-31,Cost plus,9311000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q1 2026,2026-03-31,Time and materials,1654000,revenue by contract type,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,first half less Q2
+Q2 2026,2026-06-30,"Fixed price, at a point in time (mostly data)",34567000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2026,2026-06-30,"Fixed price, over time",4212000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2026,2026-06-30,Cost plus,9201000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q2 2026,2026-06-30,Time and materials,1830000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+Q3 2026,2026-09-30,"Fixed price, at a point in time (mostly data)",41017000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2026,2026-09-30,"Fixed price, over time",4215000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2026,2026-09-30,Cost plus,11914000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q3 2026,2026-09-30,Time and materials,2190000,revenue by contract type,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+Q1 2025,2025-03-31,Customer A (very likely NRO),9200800,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 40% times revenue; share is rounded; identity is my inference
+Q2 2025,2025-06-30,Customer A (very likely NRO),11449180,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 43% times revenue; share is rounded; identity is my inference
+Q3 2025,2025-09-30,Customer A (very likely NRO),10946640,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 34% times revenue; share is rounded; identity is my inference
+Q1 2026,2026-03-31,Customer A (very likely NRO),6971720,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 14% times revenue; share is rounded; identity is my inference
+Q2 2026,2026-06-30,Customer A (very likely NRO),7471500,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 15% times revenue; share is rounded; identity is my inference
+Q3 2026,2026-09-30,Customer A (very likely NRO),8307040,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 14% times revenue; share is rounded; identity is my inference
+Q1 2025,2025-03-31,Customer B (very likely the Japan reseller),5060440,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 22% times revenue; share is rounded; identity is my inference
+Q2 2025,2025-06-30,Customer B (very likely the Japan reseller),3461380,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 13% times revenue; share is rounded; identity is my inference
+Q3 2025,2025-09-30,Customer B (very likely the Japan reseller),4829400,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 15% times revenue; share is rounded; identity is my inference
+Q1 2025,2025-03-31,Customer C,2530220,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 11% times revenue; share is rounded; identity is my inference
+Q2 2025,2025-06-30,Customer C,2662600,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 10% times revenue; share is rounded; identity is my inference
+Q3 2025,2025-09-30,Customer C,4507440,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 14% times revenue; share is rounded; identity is my inference
+Q3 2026,2026-09-30,Customer C,7120320,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 12% times revenue; share is rounded; identity is my inference
+Q1 2026,2026-03-31,Customer G (probably ISA),6971720,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 14% times revenue; share is rounded; identity is my inference
+Q2 2026,2026-06-30,Customer G (probably ISA),6973400,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 14% times revenue; share is rounded; identity is my inference
+Q3 2026,2026-09-30,Customer G (probably ISA),6526960,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 11% times revenue; share is rounded; identity is my inference
+Q1 2026,2026-03-31,Customer H (probably ISA),7469700,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,reported share 15% times revenue; share is rounded; identity is my inference
+Q2 2026,2026-06-30,Customer H (probably ISA),7471500,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,reported share 15% times revenue; share is rounded; identity is my inference
+Q3 2026,2026-09-30,Customer H (probably ISA),9493760,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,reported share 16% times revenue; share is rounded; identity is my inference
+FY2024,2024-12-31,NRO,16214160,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,reported 24% share times revenue
+FY2025,2025-12-31,NRO,45887400,revenue by customer,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,reported 39% share times revenue

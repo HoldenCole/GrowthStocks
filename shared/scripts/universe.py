@@ -79,6 +79,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'NPCE':('NeuroPace', 1528287, 's/NPCE', 'USD', 'IHI'),
  'BKSY':('BlackSky', 1753539, 's/BKSY', 'USD', 'ITA'),
  'OUST':('Ouster', 1816581, 's/OUST', 'USD', 'SOXX'),
+ 'HAWK':('HawkEye 360', 1750704, 's/HAWK', 'USD', 'ITA'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),

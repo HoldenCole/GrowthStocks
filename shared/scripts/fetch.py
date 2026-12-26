@@ -16,6 +16,17 @@ def save(job):
         b = get(url); (RAW/name).write_bytes(b)
         return f"{name},{url},{dt.datetime.now(dt.UTC):%Y-%m-%dT%H:%M:%SZ},ok,{len(b)}"
     except Exception as e: return f"{name},{url},{dt.datetime.now(dt.UTC):%Y-%m-%dT%H:%M:%SZ},FAILED {str(e)[:80]},0"
+def famous():
+    """Two last closes of the names with only a quick sum, so the dashboard table moves. 'base' is the close on the day the sum was made, on today's share count: if it moved, shares were split."""
+    import csv; f=ROOT/'screen/frontier/famous.csv'; out=ROOT/'screen/frontier/famous_px.json'; old=json.loads(out.read_text()) if out.exists() else {}
+    def one(r):
+        m,t=r['symbol'].split('/'); y=dt.datetime.strptime(r['price_date'],'%b %d, %Y').date().isoformat()
+        try:
+            d=json.loads(get(f"https://stockanalysis.com/api/symbol/{'s/'+t if m=='us' else 'a/'+m.upper()+'-'+t}/history?range=5Y&period=Daily"))['data']
+            return t.upper(),dict(date=d[0]['t'],c=d[0]['c'],prev=d[1]['c'],base=next(x['c'] for x in d if x['t']<=y))
+        except Exception as e: print('FAILED famous',t,str(e)[:80]); return t.upper(),old.get(t.upper())
+    with ThreadPoolExecutor(6) as p: o=dict(p.map(one,csv.DictReader(f.open())))
+    out.write_text(json.dumps({k:v for k,v in o.items() if v},indent=0)+'\n')
 def main(a):
     kinds = [x for x in a if x in ('prices','sec','macro','daily')] or ['prices','sec','macro']
     tk = [x for x in a if x in U] or list(U)

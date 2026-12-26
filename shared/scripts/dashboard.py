@@ -125,12 +125,15 @@ def broken(d,theme,was_off):
     if not d['checks'][1]: o.append('Its model fails a check')
     return o
 def famous(done):
-    """Well-known names with only a quick sum (screen/frontier/famous.csv). One leaves the table when it gets a full model."""
-    f=ROOT/'screen/frontier/famous.csv'; o=[]
+    """Well-known names with only a quick sum (screen/frontier/famous.csv), at the last close (famous_px.json). One leaves the table when it gets a full model."""
+    f=ROOT/'screen/frontier/famous.csv'; q=ROOT/'screen/frontier/famous_px.json'; q=json.loads(q.read_text()) if q.exists() else {}; o=[]
     for r in csv.DictReader(f.open()) if f.exists() else []:
-        t=r['symbol'].split('/')[-1].upper(); lo,hi,p=(float(r[k]) for k in('range_low','range_top','price'))
-        if t not in done: o.append(dict(t=t,name=r['name'],what=r['what_it_does'],cur=r['currency'],px=p,lo=lo,hi=hi,gap=round(p/hi-1,3),hard=round(p/float(r['range_top_good_odds_halved'])-1,3)))
-    return dict(date='2026-12-24',rows=sorted(o,key=lambda x:x['gap']))
+        t=r['symbol'].split('/')[-1].upper(); lo,hi,p,half=(float(r[k]) for k in('range_low','range_top','price','range_top_good_odds_halved')); x=q.get(t)
+        if t in done: continue
+        k=x['base']/p if x else 1; k=k if abs(k-1)>.2 else 1  # a big gap on the same day means the shares were split
+        c,prev=(x['c'],x['prev']) if x else (p,p); lo,hi,half=(float(f'{v*k:.3g}') for v in(lo,hi,half))
+        o.append(dict(t=t,name=r['name'],what=r['what_it_does'],cur=r['currency'],px=c,prev=prev,date=x['date'] if x else '2026-12-24',lo=lo,hi=hi,gap=round(c/hi-1,3),hard=round(c/half-1,3)))
+    return dict(date='2026-12-24',last=max((r['date'] for r in o),default=''),rows=sorted(o,key=lambda x:x['gap']))
 def main():
     OUT.mkdir(exist_ok=True); today=str(dt.date.today()); th={t:k for k,v in RULES['themes'].items() for t in v}
     old=list(csv.DictReader(HIST.open())) if HIST.exists() else []; prev={}; 
@@ -142,7 +145,7 @@ def main():
         if not c.exists() or t in RULES['manual'] and RULES['manual'][t].get('off'): continue
         miss=sorted({v for k,v in NEED.items() if not (c/k).exists()})
         if miss:
-            pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),state=RULES.get('waiting',{}).get(t) or 'Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
+            px=RAW/f'px_{t}.json'; px=json.loads(px.read_text())['data'][0] if px.exists() else {}; pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),px=px.get('c'),pxDate=px.get('t'),cur=U[t][3],state=RULES.get('waiting',{}).get(t) or 'Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
         d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
     on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
     for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None

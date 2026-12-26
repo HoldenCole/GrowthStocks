@@ -1,0 +1,118 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+HK001,Share price,21.97,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/hawk/history?range=1Y&period=Daily,close; secondary source
+HK002,Shares outstanding,99317330,shares,2026-11-09,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001750704.json,"dei tag, 10-Q cover"
+HK003,Shares outstanding,99091643,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK004,"Options, time vested",11837750,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,average strike $4.21
+HK005,"Options, time vested: average strike",4.21,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,
+HK006,"Options, performance",1307388,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,average strike $2.62
+HK007,"Options, performance: average strike",2.62,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,
+HK008,Restricted stock units,1954262,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,
+HK009,Warrants,299924,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R23.htm,"strike about $2.30, from the prospectus"
+HK010,Shares left in 2026 equity plan,9963323,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,
+HK011,"Diluted shares, treasury method at $21.97",112260937,shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,"all options and stock units counted, vested or not"
+HK012,"Equity value, diluted",2466.4,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK013,Enterprise value,1989.0,USD million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,equity less $494.85M cash plus $17.5M still owed for ISA; leases left out
+HK014,EV to last-twelve-month sales,10.21,times,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK015,"EV to last-twelve-month sales, ISA in all four quarters",9.52,times,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK016,EV to 2027 consensus sales,7.02,times,2027,inference,FMP financial-estimates (saved in raw/fmp_estimates.json),
+HK017,Cash,494.85,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK018,Restricted cash,6.584,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK019,Debt,0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R14.htm,
+HK020,Undrawn revolver,125,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R14.htm,"to 19 May 2031, SOFR + 2.25% to 3.00%"
+HK021,Operating leases,20.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK022,Cash still owed for ISA (holdback),17.5,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R18.htm,
+HK023,"Net cash after leases, StockAnalysis",474,USD million,2026-09-30,reported,https://stockanalysis.com/stocks/hawk/statistics/,secondary; explains the gap to $495M
+HK024,"Sales, last twelve months",194.78,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK025,"Sales, last twelve months with ISA throughout",208.898,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,S-1 pro forma 2025 less nine months plus nine months 2026
+HK026,Total backlog,300.3,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,includes cancellable work and unused ceiling on some contracts
+HK027,Total backlog,44.1,USD million,2024-12-31,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,
+HK028,Total backlog,302.7,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,
+HK029,Total backlog,285.0,USD million,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,
+HK030,Total backlog,292.2,USD million,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000018/exhibit991-earningsrelease.htm,
+HK031,Binding obligations (RPO),106.4,USD million,2026-03-31,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000014/hawk-20260331.htm,$100M of this is one agreement to 2032
+HK032,Binding obligations (RPO),105.3,USD million,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,$100M of this is one agreement to 2032
+HK033,Binding obligations (RPO),132.8,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,$100M of this is one agreement to 2032
+HK034,Binding obligations without the $100M agreement,32.8,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,was 5.3 in June and 6.4 in March
+HK035,Binding obligations due within 12 months,22.014,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK036,Binding obligations due in months 13 to 24,28.9,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK037,Binding obligations due in months 25 to 36,28.525,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK038,Binding obligations due later,53.321,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK039,Large agreement: sales a quarter from Q2 2027,5.0,USD million,2027 to 2032,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK040,Q3 orders,67.3,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK041,Q3 book-to-bill,1.1,times,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK042,Orders signed after the quarter,135,USD million,2026-10-01 to 2026-11-12,reported,https://finviz.com/news/421603/hawkeye-360-secures-approximately-135-million-in-global-contracts-reflecting-continued-demand-for-signals-intelligence,company claim; binding share not given
+HK043,"of which Europe, more than",70,USD million,2026-10-01 to 2026-11-12,reported,https://finviz.com/news/421603/hawkeye-360-secures-approximately-135-million-in-global-contracts-reflecting-continued-demand-for-signals-intelligence,company claim
+HK044,NRO share of sales,0.39,fraction,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,
+HK045,NRO share of sales,0.24,fraction,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,
+HK046,Customer A share of sales,0.14,fraction,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,"very likely NRO, my inference"
+HK047,Customer A share of sales,0.39,fraction,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK048,ISA price,166.494,USD million,2025-12-18,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R10.htm,"cash 117.694, preferred stock 25.0, other 23.8"
+HK049,"ISA sales, 1 Jan to 18 Dec",60.789,USD million,2025,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026024593/hawkeye360-sx1.htm,
+HK050,ISA price to sales,2.74,times,2025,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026024593/hawkeye360-sx1.htm,
+HK051,ISA goodwill,117.958,USD million,2025-12-18,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R10.htm,
+HK052,ISA intangibles,35.6,USD million,2025-12-18,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R10.htm,
+HK053,"Own growth, without ISA",0.515,fraction,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK054,"Own growth, without ISA",0.331,fraction,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK055,"Own growth, without ISA",0.237,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK056,Growth as if ISA had always been owned,0.342,fraction,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK057,Growth as if ISA had always been owned,0.196,fraction,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK058,Growth as if ISA had always been owned,0.218,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK059,US growth without ISA,-0.061,fraction,Q1 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK060,US growth without ISA,-0.183,fraction,Q2 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK061,US growth without ISA,-0.13,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK062,Gross margin before depreciation,0.712,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,direct cost only
+HK063,Gross margin after indirect cost,0.628,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,
+HK064,Gross margin after indirect cost and all D&A,0.472,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,
+HK065,Gross margin before depreciation,0.831,fraction,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,
+HK066,Gross margin after indirect cost and all D&A,0.634,fraction,Q3 2025,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,
+HK067,"Operating loss, last twelve months",-26.893,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK068,"Operating margin, last twelve months",-0.138,fraction,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK069,Operating margin,-0.074,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R4.htm,
+HK070,"Adjusted EBITDA, last twelve months",31.237,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK071,Stock pay,7.384,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,
+HK072,"Unrecognized stock pay, options",25.7,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,over 3.0 years
+HK073,"Unrecognized stock pay, stock units",28.3,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R17.htm,over 2.8 years
+HK074,Depreciation,7.418,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK075,Amortization of intangibles,1.857,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK076,Amortization of intangibles ahead,1.82,USD million,Q4 2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK077,Amortization of intangibles ahead,6.13,USD million,2027,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK078,Amortization of intangibles ahead,5.93,USD million,2028,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK079,Amortization of intangibles ahead,5.912,USD million,2029,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK080,Amortization of intangibles ahead,5.237,USD million,2030,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK081,Amortization of intangibles ahead,5.364,USD million,after 2030,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK082,Federal tax losses carried forward,134,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/R20.htm,about; $6.0M starts to expire in 2035
+HK083,"2026 sales guide, low",225,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK084,"2026 sales guide, high",227,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK085,"2026 adjusted EBITDA guide, low",38,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK086,"2026 adjusted EBITDA guide, high",40,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK087,"Q4 sales implied by guide, middle",67.1,USD million,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK088,"Q4 EBITDA implied by guide, middle",11.3,USD million,Q4 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,
+HK089,"Sales, consensus",226.13,USD million,2026,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),8 analysts
+HK090,"Sales, consensus",283.14,USD million,2027,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),9 analysts
+HK091,"Sales, consensus",345.84,USD million,2028,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),7 analysts
+HK092,"Sales, consensus",418.2,USD million,2029,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),3 analysts
+HK093,"Sales, consensus",495.8,USD million,2030,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),5 analysts
+HK094,"Earnings per share, consensus",0.033,USD,2027,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),6 analysts
+HK095,"Earnings per share, consensus",0.314,USD,2028,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),4 analysts
+HK096,"Earnings per share, consensus",0.73,USD,2029,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),1 analysts
+HK097,"Earnings per share, consensus",1.11,USD,2030,consensus,FMP financial-estimates (saved in raw/fmp_estimates.json),1 analysts
+HK098,Average price target,27.64,USD,2026-12-26,consensus,https://stockanalysis.com/stocks/hawk/forecast/,"12 analysts, low 21, high 41"
+HK099,Satellites launched since founding,51,count,2026-11-12,reported,https://stockanalysis.com/stocks/hawk/transcripts/732859-q3-2026/,company claim
+HK100,"Satellites in orbit, more than",30,count,2026-11-12,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000032/exhibit991-earningsrelease.htm,company claim
+HK101,Cost per Block 2 satellite with launch,3.7,USD million,2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,"rise in satellites in service over six satellites, December 2025 to June 2026. The company gives no figure"
+HK102,Block 3 cost against Block 2,-0.75,fraction,2027,guidance,https://stockanalysis.com/stocks/hawk/transcripts/732859-q3-2026/,company claim; not clear whether launch is in it
+HK103,"Satellites in service, gross cost",173.879,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK104,Satellites being built,50.001,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,
+HK105,Own sales per satellite,4.9,USD million a year,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,ISA left out; 30 satellites
+HK106,"Satellite cash routed through deposits, not in capex",13.5,USD million,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000034/hawk-20260930.htm,28.3M of deposits moved to property less a 14.8M fall in long-term deposits
+HK107,Insight Partners stake,0.145,fraction,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000089914026000889/xslSCHEDULE_13G_X02/primary_doc.xml,
+HK108,DeWalt and NightDragon stake,0.093,fraction,2026,reported,https://www.sec.gov/Archives/edgar/data/1750704/000182224226000009/xslSCHEDULE_13G_X02/primary_doc.xml,
+HK109,GIC stake,0.071,fraction,2026-05-08,reported,https://www.sec.gov/Archives/edgar/data/1750704/000119312526220288/xslSCHEDULE_13G_X02/primary_doc.xml,
+HK110,BlackRock unit stake,0.054,fraction,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1750704/000205211326001119/xslSCHEDULE_13G_X02/primary_doc.xml,
+HK111,IPO price,26,USD,2026-05-07,reported,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,
+HK112,IPO net proceeds,437.5,USD million,2026-05-08,reported,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000022/hawk-20260630.htm,
+HK113,"Market: signals intelligence, all",30.4,USD billion,2025,inference,https://www.gminsights.com/industry-analysis/signals-intelligence-sigint-market,secondary: Global Market Insights
+HK114,"Market: signals intelligence, all",60.9,USD billion,2035,inference,https://www.gminsights.com/industry-analysis/signals-intelligence-sigint-market,secondary: Global Market Insights
+HK115,"Market: signals intelligence, space part",2.97,USD billion,2025,inference,https://www.gminsights.com/industry-analysis/signals-intelligence-sigint-market,secondary: Global Market Insights
+HK116,"Market: signals intelligence, space part",6.825,USD billion,2035,inference,https://www.gminsights.com/industry-analysis/signals-intelligence-sigint-market,secondary: Global Market Insights
+HK117,"Market: signals intelligence, all, company-paid study",34,USD billion,2030,inference,https://www.sec.gov/Archives/edgar/data/1750704/000162828026032207/hawkeye360424b4.htm,secondary: Renaissance study paid for by the company
