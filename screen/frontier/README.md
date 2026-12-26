@@ -1,4 +1,4 @@
-# Frontier search: what nine studies found
+# Frontier search: what ten studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -189,3 +189,17 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Neurogene (NGNE) | Gene therapy for Rett syndrome | $19.08 | Needs over 100% odds | Watch, reports in the second half of 2027 |
 
 **Lesson.** Cheap and growing nearly always means ordinary. Where a frontier company is cheap, there is a reason you can name: a failed trial, one drug, or nothing to sell before 2030.
+
+## Tenth search: what did past big winners share early, and who has it today?
+
+[Full page](early_marks.md). I took 7,044 past cases from 1,539 US companies, dead ones included, and tested ten early signs on the 4% that rose fivefold in five years. **No sign held up.** A gross margin of 50% or more looked good for starts in 2012 to 2017 (5.7% became big winners, against 3.3% without it). For starts in 2018 to 2021 it failed: 2.9%, against 3.6% of all names. Small companies won more often in both halves, but far more of them lost half. So I read today's list with no claim of an edge: 733 new names, 21 run through a sum, one page.
+
+| Name | What it does | Price, December 2026 | Result | State |
+|---|---|---|---|---|
+| [DUG Technology](../ideas/DUG.md) (DUG, Sydney) | Software and supercomputers that picture rock deep underground | A$1.70 | About 11% a year | Maybe, near Pass: its customers are oil companies, and leases eat the cash |
+| Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | About 8% a year | Near miss, no page: thin profit |
+| STAAR (STAA) | Lens placed inside the eye | $25.09 | About 8% a year | Near miss, no page: 47% of last quarter's sales were in China |
+| Syndax (SNDX) | First drug to block menin in leukemia | $8.01 | About 4% a year | Near miss: rival drugs look stronger |
+| Nanexa (NANEXA, Stockholm) | Coats drug grains one atom layer at a time | SEK 9.99 | Needs 49% odds, I give 12% | Watch: ask again if Novo Nordisk starts a trial |
+
+**Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.
