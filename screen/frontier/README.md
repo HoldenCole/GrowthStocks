@@ -320,8 +320,8 @@ The main cause is the sale multiple in my middle cases: 3.5 times sales against 
 
 | Company | What it does | Price | State |
 |---|---|---|---|
-| Rank One Computing (ROC, Nasdaq) | Matches faces and fingerprints for police and the military | $3.80 | Full research under way. Rough range $3.02 to $4.40; 43% above it with my good odds halved |
+| Rank One Computing (ROC, Nasdaq) | Matches faces and fingerprints for police and the military | $3.80 | **Off after [research](../../companies/ROC/data/research.md); takes no place.** Rough range $2.50 to $4.06, value $3.23, but about five months of cash, a claim of about $179M and growth of about 15% a year. Not a frontier company. Look again after the report around 31 March 2027 |
 | Cerus (CERS, Nasdaq) | Cleans germs out of donated blood | $2.46 | Inside its rough range of $1.99 to $2.97, but the big case only doubles. Not a frontier company |
-| Spire (SPIR, NYSE) | Small satellites that listen for weather, ships and planes | $8.12 | Rough range $5.11 to $7.54. Look again near $7.50 |
+| Spire (SPIR, NYSE) | Small satellites that listen for weather, ships and planes | $8.12 | Full research under way. Rough range $5.11 to $7.54 |
 | Redwire (RDW, NYSE) | Parts for spacecraft, and drones | $6.32 | Too dear: $3.15 to $4.42 |
 | Kopin (KOPN, Nasdaq) | Tiny displays for helmets and sights | $2.80 | Too dear: $0.70 to $0.98 |

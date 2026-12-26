@@ -1,0 +1,45 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,3.8,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/roc/history?range=5Y&period=Daily,
+2,Highest price since listing,7.8,USD,2026,reported,https://stockanalysis.com/api/symbol/s/roc/history?range=5Y&period=Daily,
+3,Lowest price since listing,3.12,USD,2026,reported,https://stockanalysis.com/api/symbol/s/roc/history?range=5Y&period=Daily,
+4,Listing price,6.0,USD,2026-02-20,reported,https://www.sec.gov/Archives/edgar/data/2077709/000121390026018553/ea0277640-424b4_rankone.htm,
+5,"Sales, last 12 months",19.134,USD m,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,sum of four quarters
+6,"Sales, nine months",15.646,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,
+7,"Sales, Q3",8.005,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,up 50%
+8,"Gross margin, Q3",0.898,share,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,leaves out pay for contract research
+9,"One federal license booked in Q3, about",2.0,USD m,Q3 2026,reported,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,
+10,"Q3 operating result without that license, about",-1.4,USD m,Q3 2026,inference,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,0.6 less 2.0
+11,"Net result, nine months",-3.24,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,
+12,"Stock pay, nine months",0.948,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,
+13,Cash,7.473,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,
+14,Cash fall in Q3,4.44,USD m,Q3 2026,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,11.9 to 7.5
+15,Months of cash at the Q3 pace,5.0,months,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,before unpaid bills are collected
+16,"Cash used in operations, nine months",9.451,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,6.7 of it is growth in unpaid bills
+17,"Cash used for investment, nine months",3.317,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002077709.json,1.65 is capitalized software
+18,Receivables,11.098,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm,4.8 not yet billed
+19,"Credit line, unused",2.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R16.htm,the bank can cancel it
+20,Orders signed but not booked,1.825,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R20.htm,
+21,Shares outstanding,19.592,m,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm,
+22,Options,9.656,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R17.htm,average strike 2.28
+23,Stock units,0.291,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R17.htm,
+24,Underwriter warrants,0.284,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R17.htm,"strike 7.50, to February 2031"
+25,Full share count at 3.80,23.79,m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R17.htm,options counted for their gain only
+26,Net listing proceeds,21.482,USD m,2026-02,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R17.htm,"gross 24.35, costs 2.87"
+27,"Claim in the London lawsuit, about",179.1,USD m,2026-03,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R16.htm,the company says it has no merit; nothing set aside
+28,Largest customer share of sales,0.29,share,nine months 2026,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R20.htm,
+29,Second customer share of sales,0.14,share,nine months 2026,reported,https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/R20.htm,
+30,Federal share of sales,0.81,share,nine months 2025,reported,https://www.sec.gov/Archives/edgar/data/2077709/000121390026018553/ea0277640-424b4_rankone.htm,
+31,"Justice contract, committed",7.414,USD m,2026-09-22,reported,https://www.usaspending.gov/award/CONT_AWD_15JPSS26F00001694_1501_47QTCA26D003Z_4732,
+32,"Justice contract, ceiling",64.301,USD m,to 2034-09-21,reported,https://www.usaspending.gov/award/CONT_AWD_15JPSS26F00001694_1501_47QTCA26D003Z_4732,seven yearly options
+33,"Navy research contract, committed",7.935,USD m,to 2027-06-22,reported,https://www.usaspending.gov/award/CONT_AWD_N0001425C1111_9700_-NONE-_-NONE-,no options left
+34,"Federal fingerprint contract, committed",2.5,USD m,2026-08-27,reported,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,up to 5.1 over five years
+35,"Justice software booked in Q4, share of 45%",0.83,share,Q4 2026,guidance,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,
+36,"Justice sales expected in Q4, about",3.8,USD m,Q4 2026,inference,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,7.41 x 45% x 83% plus one quarter of services
+37,"Justice gross margin, blended",0.56,share,first year,guidance,https://stockanalysis.com/stocks/roc/transcripts/732802-q3-2026/,
+38,Consensus sales 2026,22.1,USD m,2026,consensus,https://stockanalysis.com/stocks/roc/forecast/,"one analyst, before Q3"
+39,Consensus sales 2027,31.2,USD m,2027,consensus,https://stockanalysis.com/stocks/roc/forecast/,two analysts; stockanalysis shows 30.6
+40,Consensus sales 2028,80.3,USD m,2028,consensus,FMP analyst estimates,one analyst; very weak evidence
+41,My sales 2026,23.4,USD m,2026,inference,rough_sum.py,
+42,"Dollars traded, median day",0.09,USD m,60 days to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/roc/history?range=5Y&period=Daily,average 0.124
+43,"Face search miss rate, 12M mugshots",0.0012,share,2026-08,reported,https://pages.nist.gov/frvt/html/frvt1N.html,8th of 216 developers; best 0.0005
+44,Price of IDEMIA Public Security over 2025 sales,1.69,times,2026-04-30,inference,https://www.biometricupdate.com/202604/amadeus-unveils-planned-e1-2b-idemia-ps-acquisition-to-extend-travel-biometrics,EUR 1.2B over EUR 711M
