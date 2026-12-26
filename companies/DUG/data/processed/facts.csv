@@ -1,0 +1,79 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,"Share price, close",1.7,AUD,2026-12-24,reported,https://stockanalysis.com/quote/asx/DUG/history/,secondary; shared/data/raw/px_DUG.json
+fx_audusd,US dollars per A$1,0.6519,USD,2026-12-24,reported,https://www.rba.gov.au/statistics/tables/csv/f11.1-data.csv,
+px_52w_high,"52-week high, intraday",2.49,AUD,to 2026-12-24,reported,https://stockanalysis.com/quote/asx/DUG/history/,secondary
+px_52w_low,"52-week low, intraday",1.39,AUD,to 2026-12-24,reported,https://stockanalysis.com/quote/asx/DUG/history/,secondary
+adv_250d,"Average daily value traded, 250 days",402132,AUD,to 2026-12-24,inference,https://stockanalysis.com/quote/asx/DUG/history/,close times volume
+adv_20d,"Average daily value traded, 20 days",260973,AUD,to 2026-12-24,inference,https://stockanalysis.com/quote/asx/DUG/history/,close times volume
+shares_basic,Shares on issue,135706722,shares,2026-10-12,reported,https://dug.com/wp-content/uploads/2026/10/261012_DUG_Appendix_3H_ASX.pdf,includes loan-funded shares
+options_zero,Zero-strike options on issue,3748895,options,2026-10-12,reported,https://dug.com/wp-content/uploads/2026/10/261012_DUG_Appendix_3H_ASX.pdf,sum of five classes; not all vested
+options_a4,Options at A$4.00 expiring Apr 2029,328121,options,2026-10-12,reported,https://dug.com/wp-content/uploads/2026/10/261012_DUG_Appendix_3H_ASX.pdf,
+options_md_new,Zero-strike options approved for the managing director,288575,options,2026-11-19,reported,https://dug.com/wp-content/uploads/2026/11/261119_DUG_Results_of_Meeting_ASX.pdf,"up to 577,150 shares if the 200% cap is met"
+mcap_usd,Market value,150.4,USD m,2026-12-24,inference,https://stockanalysis.com/quote/asx/DUG/statistics/,135.706722m x 1.70 x 0.6519
+ev_usd_all_leases,Enterprise value with all leases,182.6,USD m,2026-12-24,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,market value plus 32.2m net debt at 30 June 2026
+rev_FY20,Revenue,45.337,USD m,FY20,reported,https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf,
+rev_FY21,Revenue,38.45,USD m,FY21,reported,https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf,
+rev_FY22,Revenue,33.752,USD m,FY22,reported,https://dug.com/wp-content/uploads/2024/08/240822_DUG_Annual_Report_FY2024_ASX.pdf,FY22 as restated
+rev_FY23,Revenue,50.948,USD m,FY23,reported,https://dug.com/wp-content/uploads/2024/08/240822_DUG_Annual_Report_FY2024_ASX.pdf,
+rev_FY24,Revenue,65.501,USD m,FY24,reported,https://dug.com/wp-content/uploads/2024/08/240822_DUG_Annual_Report_FY2024_ASX.pdf,
+rev_FY25,Revenue,62.577,USD m,FY25,reported,https://dug.com/wp-content/uploads/2025/08/DUG_Annual_Report_FY25_ASX.pdf,
+rev_FY26,Revenue,86.387,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+ebitda_FY26,"EBITDA, statutory",25.922,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+ebitda_norm_FY26,"EBITDA, normalised",27.422,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,excludes US$1.5m legal settlement
+da_FY26,Depreciation and amortization,13.71,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,of which leased assets 8.799
+ebit_FY26,Operating profit,12.212,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+fin_FY26,Net finance cost,3.634,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+pbt_FY26,Profit before tax,8.578,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+tax_FY26,Tax expense,5.937,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,69% of pre-tax profit
+npat_FY26,"Net profit, group",2.641,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,parent 1.820; outside owners 0.821
+rd_credit_FY26,Research tax credit booked as income,4.315,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+tax_cash_FY26,Cash tax paid,0.035,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+dta_unrec,Unrecognised net deferred tax assets,41.9,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+sbc_FY26,Share-based pay,0.977,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+staff_FY26,Employee cost,39.328,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+cfo_FY26,Cash from operations,20.902,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,before lease payments
+capex_FY26,Equipment and intangibles bought,11.617,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+lease_cash_FY26,Lease payments including interest,15.034,USD m,FY26,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,"11.539 principal, 3.495 interest"
+cash_jun26,Cash,10.501,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+lease_debt_jun26,"Lease liabilities, all",42.702,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,computers 23.490; property and fiber 19.212
+unpaid_compute_jun26,Computers received but not yet paid,12.875,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,in payables
+fcf_after_leases_FY26,Cash after equipment and leases,-5.749,USD m,FY26,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,20.902 - 11.617 - 15.034
+fcf_after_leases_net_borrow_FY23_26,"Cash after leases plus new borrowing, four years",-11.0,USD m,FY23-FY26,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,corrects double count of asset-financed machines
+ebitda_after_leases_FY26,Normalised EBITDA less lease payments,12.4,USD m,FY26,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+lease_rate,Average rate on computer finance,9.65,%,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,13.49% a year earlier
+rev_4m,"Revenue, July to October 2026",34.4,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,unaudited; +49%
+svc_4m,Imaging services,15.6,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,"unaudited; -22%, excludes shared surveys"
+mc_4m,Shared surveys (multi-client),7.6,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,unaudited; 0.1 a year earlier
+sw_4m,Software,4.0,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,unaudited; 
+hpc_4m,Computing,7.2,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,unaudited; 
+ebitda_4m,EBITDA,8.8,USD m,4 months to 2026-10-31,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,unaudited; normalised 11.3 excludes 2.5 of cloud cost
+contracted_nov26,Contracted revenue,103.4,USD m,2026-11-12,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,67.6 software and computing; 35.8 services
+contracted_jun26,Contracted revenue,68.0,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260831_DUG_Clarification_on_30_June_2026_Order_Book_and_Contracted_Revenue_ASX.pdf,
+orderbook_jun26,Services order book,33.6,USD m,2026-06-30,reported,https://dug.com/wp-content/uploads/2026/08/260831_DUG_FY26_Results_Roadshow_Presentation_ASX.pdf,52.0 a year earlier
+cash_nov26,Cash,17.7,USD m,2026-11-12,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,
+debt_nov26,Equipment debt,30.4,USD m,2026-11-12,reported,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,excludes property leases
+noc_award,National oil company award,33.7,USD m,2026-11-09,reported,https://dug.com/wp-content/uploads/2026/11/261109_US33.7_million_Software_and_HPC_Infrastructure_Award_ASX.pdf,four years from Nov 2026
+noc_award2,National oil company award,9.3,USD m,2026-08-26,reported,https://dug.com/wp-content/uploads/2026/08/260826_DUG_US9.3_million_Software_and_HPC_Infrastructure_Award_ASX.pdf,two years
+petronas_gross,"PETRONAS contract, at least",43.3,USD m,2025-09-16,reported,https://dug.com/wp-content/uploads/2025/09/250916_DUG_First_year_purchase_order_received_with_material_upgrade_to_contract_value_ASX.pdf,three years
+petronas_cegal,Part of PETRONAS contract payable to Cegal,13.2,USD m,2025-09-16,reported,https://dug.com/wp-content/uploads/2025/09/250916_DUG_First_year_purchase_order_received_with_material_upgrade_to_contract_value_ASX.pdf,
+svc_guidance,Services revenue expected to recover in the rest of FY27,,text,FY27,guidance,https://dug.com/wp-content/uploads/2026/11/291116_DUG_Trading_Update_Revenue_up_49_and_Contracted_Revenue_up_52_to_US103.4_million_ASX.pdf,no number given
+cons_rev_FY27,Consensus revenue,101.05,USD m,FY27,consensus,https://stockanalysis.com/quote/asx/DUG/forecast/,5 analysts; range 97.6 to 102.7; 2026-11-17
+cons_rev_FY28,"Consensus revenue, year after",113.41,USD m,FY28,consensus,https://stockanalysis.com/quote/asx/DUG/forecast/,
+cons_np_FY27,Consensus net profit,6.55,USD m,FY27,consensus,https://stockanalysis.com/quote/asx/DUG/forecast/,
+cons_target,Mean price target,3.07,AUD,2026-11-17,consensus,https://stockanalysis.com/quote/asx/DUG/forecast/,"low 2.79, high 3.31"
+compute_pf,"Computing power, double precision",137,PF,2026-08-31,reported,https://dug.com/wp-content/uploads/2026/08/260831_DUG_FY26_Results_Roadshow_Presentation_ASX.pdf,more than 45 in Oct 2024
+amd_cost,"Cost of 1,500 AMD machines",18.2,USD m,2024-02-02,reported,https://dug.com/wp-content/uploads/2024/02/240202_DUG_Update_regarding_new_compute_ASX.pdf,
+h200_pf,Power of 82 NVIDIA H200 machines,41,PF,2026-01,reported,https://dug.com/dug-expands-data-centre-capacity-with-major-nvidia-h200-deployment/,price not given
+ipo_price,Listing price,1.35,AUD,2020-08,reported,https://dug.com/wp-content/uploads/2021/09/210922_DUG_Annual_Report_FY21_ASX.pdf,"19,259,259 shares"
+raise_2021_price,Placement price,0.9,AUD,2021-09-07,reported,https://dug.com/wp-content/uploads/2021/09/210907_DUG_Completion_of_Placement_and_SPP_ASX.pdf,A$15.0m; 12.6% discount
+raise_2024_price,Placement price,1.9,AUD,2024-10-17,reported,https://dug.com/wp-content/uploads/2024/10/241017_DUG_Successful_Completion_of_Institutional_Placement_ASX.pdf,A$30.2m; 12.8% discount
+founder_pct,Founder holding,15.89,%,2026-08,reported,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,
+regal_pct,Regal total holding,17.47,%,2026-12-04,reported,https://dug.com/wp-content/uploads/2026/12/261208_DUG_Substantial_Holding_Notice_Regal_Funds_Management_ASX.pdf,15.21% voting
+viri_geo_2025,Viridien imaging revenue,444,USD m,2025,reported,https://www.globenewswire.com/news-release/2026/02/26/3245865/0/en/Viridien-2025-annual-results.html,read in a search extract
+viri_geo_9m26,Viridien imaging revenue,305,USD m,9 months 2026,reported,https://stockanalysis.com/news/pr/187-viridien-2026-third-quarter-results/,-8%
+tgs_img_2025,TGS outside imaging revenue,71.8,USD m,2025,reported,https://www.tgs.com/hubfs/Financial%20Reports/Annual%20Reports/2025%20Annual%20Report/TGS%202025%20Annual%20Report.pdf,35.6 in 2024
+tgs_mc_2025,TGS multi-client revenue,917.0,USD m,2025,reported,https://www.tgs.com/hubfs/Financial%20Reports/Annual%20Reports/2025%20Annual%20Report/TGS%202025%20Annual%20Report.pdf,
+mkt_imaging,Outside imaging market,0.8,USD bn,2025,inference,https://www.edisongroup.com/research/sorting-signal-from-the-noise/BM-1381/,two cross-checks: 0.74 and 0.81
+mkt_multiclient,Shared survey market,1.5,USD bn,2025,inference,https://www.tgs.com/hubfs/Financial%20Reports/Annual%20Reports/2025%20Annual%20Report/TGS%202025%20Annual%20Report.pdf,917 / 60%
+non_oil_share,"Sales outside oil and gas, my range midpoint",3,%,FY26,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,range 1 to 5; not disclosed
+rev_needed_15pct,Revenue in FY31 at 15% a year,173.8,USD m,FY31,inference,https://dug.com/wp-content/uploads/2026/08/260827_DUG_FY26_Consolidated_Annual_Report_ASX.pdf,86.387 x 1.15^5
