@@ -35,7 +35,7 @@ These are quick sums on my own guesses, not models. Every input is in [famous.cs
 - **York:** sales are falling, one customer is [84% of them](space.md), and [$309M of cash](https://www.sec.gov/Archives/edgar/data/0002086587/000162828026073422/pressreleaseq32026.htm) is about one year of use. It also has a $150M credit line.
 - **NuScale:** below its cash of $4.24 a share. But [nobody has ordered firmly](nuclear.md), and a real order would trigger about $1.2B of partner fees. My good case has it selling a lot by 2031, which is a stretch. Wait for a signed TVA deal.
 - **NANO Nuclear:** below its cash, with [no reactor sales before about 2030](cheap_first.md).
-- **ClearPoint:** 1.4 years of cash.
+- **ClearPoint:** superseded by [full research](../../companies/CLPT/data/research.md), 26 December. The rough range is $3.25 to $5.76, not $5.13 to $8.19, because most of its growth was bought.
 - **American Superconductor:** a fair price for a decent business, but it mostly sells ordinary power equipment. My good case is only 1.5 times the price.
 
 ## Flying taxis

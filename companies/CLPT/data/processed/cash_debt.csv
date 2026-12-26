@@ -1,0 +1,23 @@
+item,period,usd_million,type,source_url
+Cash,2025-12-31,45.923,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Cash,2026-03-31,35.6,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526221596/clpt-ex99_1.htm
+Cash,2026-06-30,29.4,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526330541/clpt-ex99_1.htm
+Cash,2026-09-30,46.184,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2024-Q1,-3.84,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2024-Q2,-2.67,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2024-Q3,-1.2,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2024-Q4,-1.24,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2025-Q1,-6.17,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2025-Q2,-2.55,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2025-Q3,-3.12,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2025-Q4,-12.06,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2026-Q1,-7.97,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2026-Q2,-7.02,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+Operating cash flow,2026-Q3,-5.11,reported (quarters worked out from year-to-date figures),https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+"Free cash flow, last 12 months",2026-09-30,-33.2,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001285550.json
+"Secured notes, carrying value",2026-09-30,50.84,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436412/R18.htm
+"Secured notes, due May and November 2031",2026-09-30,52.517,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436412/R18.htm
+"Notes not drawn, lapse 31 December 2026",2026-09-30,25.0,reported; a further 30.0 needs both sides,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436412/R18.htm
+"Lease debt, present value",2026-09-30,22.859,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436412/R19.htm
+Purchase commitments,2026-09-30,7.5,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436412/R19.htm
+"Interest cost, quarter",2026-Q3,-1.446,reported,https://www.sec.gov/Archives/edgar/data/1285550/000119312526436125/clpt-ex99_1.htm

@@ -243,7 +243,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | HawkEye 360 (HAWK, NYSE) | Satellites that find radio signals | $21.97 | Waiting after [research](../../companies/HAWK/data/research.md). Growth without its purchase slowed from 51% to 24% in 2026. Look again at the 2027 guide |
 | Ouster (OUST, Nasdaq) | Laser eyes for robots and machines | $28.91 | **Done: Avoid, on the edge of Watch.** [Memo](../../companies/OUST/memo.md). Start buying at $13.89 to $18.53. A good 2027 sales guide in March (35% odds) would lift that to $20.88 to $27.83. My earlier rough range of $18 to $27 was too kind |
 | NuScale Power (SMR, NYSE) | The only small reactor design approved in the US | $3.03 | Full research under way. It sells below its cash, but has no firm order |
-| ClearPoint Neuro (CLPT, Nasdaq) | Guides surgeons and gene therapies to an exact spot in the brain | $7.01 | Full research under way. Sales grew 33%, but cash is short |
+| ClearPoint Neuro (CLPT, Nasdaq) | Guides surgeons and gene therapies to an exact spot in the brain | $7.01 | Waiting after [research](../../companies/CLPT/data/research.md). Without a purchase, sales grew 5% in nine months, not 32%. Rough range $3.25 to $5.76. Look again after 1 May 2027, the FDA date for uniQure's Huntington drug, which uses its parts |
 
 ## Are my valuations too low?
 
