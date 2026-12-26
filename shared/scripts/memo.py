@@ -37,7 +37,7 @@ def strict_text(t,r,cur):
     return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value {'rises' if s['weighted']>r['V']['val']['W'] else 'falls'} from {fm(r['V']['val']['W'],'px',cur)} to {fm(s['weighted'],'px',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
 def signal_text(t,r):
     z=r['zone']; g=z['signal'][0]; p=ROOT/f'companies/{t}/event.json'; e=json.loads(p.read_text()) if p.exists() else None
-    if g=='Too dear' and e and r['price']<=e['win'][1] and str(dt.date.today())<=e['by']: return '**watch**, on one dated event only. On price alone it is too dear'
+    if g=='Too dear' and e and r['price']<=e['win'][1] and str(dt.date.today())<=e['by']<=str(dt.date.today()+dt.timedelta(days=1096)): return '**watch**, on one dated event only. On price alone it is too dear'
     return f"**{g.lower()}**"+(', a little too dear' if g=='Watch' else '')
 def zone_text(t,r,cur):
     z=r['zone']; q=lambda v:fm(v,'r',cur); rg=lambda k:rng_text(z[k],cur); P=lambda k,i,f:fm(z[k][i],f,cur); rnpv='f' not in z; odds='Both ranges count my odds of the big idea. ' if r.get('frontier',{}).get('me') else ''

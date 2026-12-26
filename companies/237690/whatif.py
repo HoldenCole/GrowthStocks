@@ -1,0 +1,38 @@
+"""One change at a time, on the workbook's own formulas. Price paths, share sales, multiples and long-run margins are solved again each time (path.py). Writes data/processed/whatif.json. Run with: python3 path.py whatif"""
+import json
+import numpy as np
+from path import *
+G0U = 1334.75; CAP = np.array([.89, .77, .74, .73, .73, .74, .75])      # holds base volume at about 300M dollars, 2.0 of 2.1 tonnes
+only = lambda c, f: (lambda v, i: f(v) if i in c else v); O = lambda *v: dict(odds=np.array(v)); al = lambda f: (lambda v, i: f(v)); A = lambda *v: np.array((list(v)+[v[-1]]*11)[:11], float)
+old = lambda *v: (lambda x, i: np.r_[v, x[6:]*v[-1]/x[5]] if i == 0 else x)      # the bear of the first version, same growth after 2031
+OLDB = dict(lq=old(11, 46, 46, 48, 51, 54), io=old(14, 46, 20, 26, 34, 42), ol=old(9, 17, 12, 12, 12, 12), nw=old(0, 3, 8, 15, 24, 33), tr=old(12, 50, 47, 48, 50, 53), sm=old(14, 30, 26, 28, 31, 33), lab=old(10500, 39000, 36000, 35000, 35500, 36000), gen=old(8000, 24000, 23000, 23000, 22000, 22000), f_cs=old(21000, 60000, 54000, 54000, 56000, 58000))
+OLDK = lambda k: (lambda x, i: np.r_[KD[i], x[6:]*KD[i][-1]/x[5]]*k); KD = [[0, 0, 15, 24, 32, 40], [0, 0, 25, 40, 52, 62], [0, 0, 45, 65, 82, 95]]
+late = lambda k: (lambda v: np.r_[v[:2], v[2:]*k]); grow = lambda v, r: np.r_[v[:6], v[5]*np.cumprod(1+np.array(r))]
+T = [('now', 'As it stands', {}, {}),
+ ('leq+', 'Base: Leqvio brings twice as much from 2028', dict(lq=only([1], late(2))), {}), ('leq-', 'Base: Novartis makes nearly all of Leqvio itself (a quarter of my figure from 2028)', dict(lq=only([1], late(.25))), {}),
+ ('ion-', 'Base: Ionis orders stay at the 2028 low', dict(io=only([1], lambda v: np.r_[v[:3], [30]*8])), {}), ('new0', 'Base: no new unnamed drugs', dict(nw=only([1], lambda v: v*0)), {}), ('new+', 'Base: new unnamed drugs as in the bull', dict(nw=lambda v, i: v if i != 1 else A(0, 12, 28, 45, 62, 80, 91.2, 102.1, 112.4, 121.3, 129.8)), {}),
+ ('kd0', 'Kidney drug: ST Pharm is not the supplier', dict(o_sup=0.), {}), ('kd1', 'Kidney drug: ST Pharm confirmed as supplier', dict(o_sup=1.), {}), ('kd2', 'Kidney drug: twice my ingredient sales, every case', dict(kd_s=al(lambda v: v*2)), {}), ('kdr', 'Kidney drug: the reviewer\'s size (0.6 times my first one)', dict(kd_s=OLDK(.6)), {}), ('sure', 'All three trial drugs certain to work, with ST Pharm as supplier', dict(o_kd=1., o_sup=1., o_hb=1., o_he=1.), {}), ('he0', 'Hepatitis B and heart drugs all fail', dict(o_hb=0., o_he=0.), {}), ('he20', 'Heart drugs at 20% instead of 5%', dict(o_he=.20), {}),
+ ('pi-', 'Base: price falls as in the bear', dict(pi=lambda v, i: v if i != 1 else A(1, .94, .90, .87, .84, .80, .784, .768, .753, .738, .723)), {}), ('pi0', 'Base: price does not fall', dict(pi=only([1], lambda v: v*0+1)), {}), ('duty', 'ST Pharm pays a US duty of 15% on a third of its gene-drug sales (price 5% lower, every case)', dict(pi=al(lambda v: np.r_[v[0], v[1:]*.95])), {}),
+ ('bio+', 'US law on Chinese makers works: base trial work and new drugs 30% higher from 2028', dict(nw=only([1], late(1.3)), tr=only([1], late(1.3))), {}), ('low', 'Base: gene-drug volume grows only as in the bear after 2031', dict(**{k: only([1], lambda v: grow(v, [.05, .04, .03, .03, .02])) for k in ('lq', 'io', 'ry', 'ol', 'kd_s', 'hb_s', 'he_s', 'nw', 'tr')}), {}),
+ ('var+', 'Moving cost 3 points of sales higher on gene drugs, every case', dict(v_on=al(lambda v: v+.03), v_tr=al(lambda v: v+.03)), {}), ('var-', 'Moving cost 3 points lower', dict(v_on=al(lambda v: v-.03), v_tr=al(lambda v: v-.03)), {}), ('fix+', 'Plant staff and other fixed cost 10% higher', dict(f_cs=al(lambda v: v*1.1)), {}), ('fix-', 'Plant staff and other fixed cost 10% lower', dict(f_cs=al(lambda v: v*.9)), {}), ('tm20', 'Long-run margin of the base 18%, of the bull 24%', dict(tm=lambda v, i: [v, .18, .24][i]), dict(tm_fix=False)),
+ ('fx-', 'Won 10% stronger for good', {}, dict(g=dict(usd=G0U*.9))), ('fx+', 'Won 10% weaker for good', {}, dict(g=dict(usd=G0U*1.1))), ('fxo', 'Won at 1,440 a dollar, the average of 2026 so far', {}, dict(g=dict(usd=1440.))),
+ ('pre', 'Prepayments stay at 19% of sales', dict(cl_pct=al(lambda v: v*0+.19)), {}), ('p2+', 'Phase 2 costs 200B instead of 120B (base)', dict(capex_pl_d=only([1], lambda v: v+A(0, 20000, 33000, 27000, 0))), {}), ('p2late', 'Base: no phase 2, sales stop where today\'s plant is 95% full', dict(capex_pl_d=only([1], lambda v: A(10000, 32000, 32000, 34000, 36000, 38000, 40000, 42000, 44000, 45000, 46000)), **{k: only([1], lambda v: np.r_[v[:4], v[4:]*CAP]) for k in ('lq', 'io', 'ry', 'ol', 'kd_s', 'hb_s', 'he_s', 'nw', 'tr')}, f_cs=only([1], lambda v: v*A(1, 1, 1, .95, .9, .88))), {}), ('stock', 'Stock stays at 51% of sales', dict(inv_pct=al(lambda v: np.maximum(v, .51))), {}),
+ ('gov', 'Governance cost three times mine', dict(other_claims=al(lambda v: v*3)), {}), ('gov0', 'No governance cost', dict(other_claims=0.), {}),
+ ('sh13', 'Shares grow 1.3 times in base and bull', {}, dict(target=np.array([1.2, 1.3, 1.3])*20.876638)), ('sh0', 'No share sales in base and bull', {}, dict(target=np.array([1.2, 0, 0])*20.876638)),
+ ('peers', 'Peers\' plain middle, 5.9 times sales, in base and bull', {}, 'peers'), ('own', 'The stock keeps today\'s gap to the formula (0.86, in full)', {}, 'own'), ('form', 'No industry premium', {}, dict(ind=1.)), ('bear7', 'Bear: 2031 price at 0.66 of today, the past average', {}, 'bear7'),
+ ('w9', 'Discount rate 9%', dict(wacc=.09), {}), ('w11', 'Discount rate 11%', dict(wacc=.11), {}), ('w12', 'Discount rate 12%', dict(wacc=.12), {}), ('dcf', 'All weight on cash flows', dict(w_dcf=1., w_exit=0.), {}), ('exit', 'All weight on the 2031 sale price', dict(w_dcf=0., w_exit=1.), {}),
+ ('o1', 'Odds 30 / 45 / 25, as in my first version', {}, O(.30, .45, .25)), ('o2', 'Odds 25 / 50 / 25', {}, O(.25, .50, .25)), ('o3', 'Odds as on the main list, 30 / 30 / 40', {}, O(.30, .30, .40)), ('o5', 'Odds as on the wider list, 25 / 31 / 44', {}, O(.25, .3125, .4375)), ('o4', 'Odds 35 / 45 / 20', {}, O(.35, .45, .20)),
+ ('dep18', '2018 sets how deep the bear is, not how likely: my first bear at odds 20 / 47 / 33', OLDB, O(.20, .47, .33)), ('both18', '2018 counted twice, as in my first version: that bear at odds 30 / 45 / 25', OLDB, O(.30, .45, .25)),
+ ('win', 'After a good Q4 report (odds 19 / 46 / 35)', {}, O(.19, .46, .35)), ('lose', 'After a poor Q4 report (odds 31 / 44 / 25)', {}, O(.31, .44, .25)),
+ ('u1', 'Taken back: kidney drug at my first size, supplier certain', dict(kd_s=OLDK(1), o_sup=1.), {}), ('u2', 'Taken back: bear sales of my first version', OLDB, {}), ('u3', 'Taken back: bull shares grow 1.20 times', {}, dict(target=np.array([1.2, 1.11, 1.2])*20.876638)), ('u4', 'Taken back: bond shares still counted in the bear', dict(cp_bk=1e12), {}), ('u5', 'Taken back: tax credits left out', dict(nol0=0.), {}), ('u6', 'All 14.8B of the tax asset counted', dict(nol0=14771/.22), {})]
+def main():
+    w = Workbook('237690').cases(); out = {}; base = go(w)
+    for k, lab, ch, kw in T:
+        if kw == 'peers': kw = dict(x5=[base['x5'][0], 5.9, 5.9])
+        if kw == 'own': kw = dict(x5=[round(x*.86/1.173**(1/3), 2) if i else base['x5'][0] for i, x in enumerate(base['x5'])])
+        if kw == 'bear7':
+            x = base['x5'][0]
+            for _ in range(12): o = go(w, x5=[x, *base['x5'][1:]]); x *= 1+.7*(.66*81800/o['p5'][0]-1)
+            kw = dict(x5=[round(x, 2), *base['x5'][1:]])
+        out[k] = dict(label=lab, **go(w, ch, **kw)); o = out[k]; print(k.ljust(6), lab[:70].ljust(70), o['cases'], o['p5'], o['x5'], o['weighted'], o['start'], o['word'])
+    (OUT/'whatif.json').write_text(json.dumps(out, indent=1)+'\n')

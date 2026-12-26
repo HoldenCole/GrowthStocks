@@ -80,7 +80,7 @@ function calc(s){const z=s.zone,p=s.price,top=z.start[2],q=R.price_score,v=Math.
  s.gap=top/p-1;s.pscore=v;s.score=s.off.length?null:100*(w.price*v+['runway','business','balance'].reduce((a,k)=>a+w[k]*(s.ranks[k].score-1)/4,0));
  s.ret=s.x5?Math.pow(s.x5/p,1/s.y5)-1:null;s.ret10=s.x10?Math.pow(s.x10/p,1/(s.y5+5))-1:null;s.evs=(s.ev0+(p-s.p0)*s.shares)/s.ttm;
  s.signal=sigAt(s,p);const T=tech(series(s));s.T=T;s.trend=T.trend;s.mom=T.r3}
-const evt=(s,p)=>s.event&&p>s.zone.start[2]*R.watch_above&&p<=s.event.win[1]&&new Date().toISOString().slice(0,10)<=s.event.by;
+const evt=(s,p)=>s.event&&p>s.zone.start[2]*R.watch_above&&p<=s.event.win[1]&&new Date().toISOString().slice(0,10)<=s.event.by&&s.event.by<=new Date(Date.now()+1096*864e5).toISOString().slice(0,10);
 function sigAt(s,p){const a=s.zone.start,m=s.zone.more;return p>a[2]*R.watch_above?(evt(s,p)?'Watch':'Too dear'):p>a[2]?'Watch':!s.reviewed||s.newer?'In range, check first':p>a[0]?'Start buying':p>=m[0]?'Buy more':'Below range, check first'}
 // weaker signals: the same price judged on the stricter range
 const weak=s=>evt(s,s.price)?'only because of a coming event':!s.strict?'':go(s.signal)&&s.price>s.strict.start[1]?'weaker buy, fails the stricter test':s.signal==='Watch'&&s.price>s.strict.start[1]*R.watch_above?'too dear on the stricter test':'';

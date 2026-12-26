@@ -74,7 +74,7 @@ From the audit of all 20 drug models, [buyouts.md](../screen/frontier/buyouts.md
 ## Verdict rule (same for every company)
 - **Buy more**: price in or below the buy-more range, and the facts in the memo still hold.
 - **Start buying**: price inside the start-buying range, and the facts still hold.
-- **Watch**: price up to about 25% above the top of the start-buying range, so a normal fall for these stocks reaches it, or a dated event that could move the range up to the price. Name it, and write it to `companies/T/event.json` (see DTIL) so the dashboard shows Watch, the date, my odds and the range after a win and after a loss.
+- **Watch**: price up to about 25% above the top of the start-buying range, so a normal fall for these stocks reaches it, or a dated event **within three years** that could move the range up to the price. A later one does not count: too much changes first, new shares above all. Name it, and write it to `companies/T/event.json` (see DTIL) so the dashboard shows Watch, the date, my odds and the range after a win and after a loss.
 - **Avoid**: further away than that. A good company can be an Avoid at the wrong price: say so.
 Never move an input to reach a verdict.
 Confidence (low / medium / high) describes how much of the value rests on hard evidence, not how strongly you feel.

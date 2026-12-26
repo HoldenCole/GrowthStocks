@@ -106,8 +106,8 @@ def score(d,p):
     return 100*(w['price']*v+sum(w[a]*(d['ranks'][a]['score']-1)/4 for a in ('runway','business','balance')))
 def signal(d,p):
     s,m=d['zone']['start'],d['zone']['more']
-    e=d['event']  # a dated event that could lift the start range to today's price also earns Watch (MODEL_GUIDE.md)
-    if p>s[2]*RULES['watch_above']: return 'Watch' if e and p<=e['win'][1] and str(dt.date.today())<=e['by'] else 'Too dear'
+    e=d['event']  # a dated event that could lift the start range to today's price also earns Watch, if it comes within three years (MODEL_GUIDE.md)
+    if p>s[2]*RULES['watch_above']: return 'Watch' if e and p<=e['win'][1] and str(dt.date.today())<=e['by']<=str(dt.date.today()+dt.timedelta(days=1096)) else 'Too dear'
     if p>s[2]: return 'Watch'
     if not d['reviewed'] or d['newer']: return 'In range, check first'
     return 'Start buying' if p>s[0] else 'Buy more' if p>=m[0] else 'Below range, check first'

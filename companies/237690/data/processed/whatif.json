@@ -1,0 +1,1394 @@
+{
+ "now": {
+  "label": "As it stands",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 63024,
+  "start": [
+   55068,
+   78935
+  ],
+  "word": "Watch"
+ },
+ "leq+": {
+  "label": "Base: Leqvio brings twice as much from 2028",
+  "cases": [
+   24896,
+   84761,
+   109371
+  ],
+  "p5": [
+   47484,
+   152241,
+   206571
+  ],
+  "x5": [
+   2.23,
+   4.27,
+   4.81
+  ],
+  "weighted": 77178,
+  "start": [
+   67741,
+   96051
+  ],
+  "word": "Start buying"
+ },
+ "leq-": {
+  "label": "Base: Novartis makes nearly all of Leqvio itself (a quarter of my figure from 2028)",
+  "cases": [
+   24896,
+   31121,
+   109371
+  ],
+  "p5": [
+   47484,
+   65532,
+   206571
+  ],
+  "x5": [
+   2.23,
+   2.83,
+   4.81
+  ],
+  "weighted": 53040,
+  "start": [
+   46084,
+   66952
+  ],
+  "word": "Watch"
+ },
+ "ion-": {
+  "label": "Base: Ionis orders stay at the 2028 low",
+  "cases": [
+   24896,
+   41502,
+   109371
+  ],
+  "p5": [
+   47484,
+   82258,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.08,
+   4.81
+  ],
+  "weighted": 57711,
+  "start": [
+   50339,
+   72455
+  ],
+  "word": "Watch"
+ },
+ "new0": {
+  "label": "Base: no new unnamed drugs",
+  "cases": [
+   24896,
+   39820,
+   109371
+  ],
+  "p5": [
+   47484,
+   78905,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.07,
+   4.81
+  ],
+  "weighted": 56954,
+  "start": [
+   49646,
+   71571
+  ],
+  "word": "Watch"
+ },
+ "new+": {
+  "label": "Base: new unnamed drugs as in the bull",
+  "cases": [
+   24896,
+   62583,
+   109371
+  ],
+  "p5": [
+   47484,
+   115456,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.77,
+   4.81
+  ],
+  "weighted": 67198,
+  "start": [
+   58821,
+   83951
+  ],
+  "word": "Start buying"
+ },
+ "kd0": {
+  "label": "Kidney drug: ST Pharm is not the supplier",
+  "cases": [
+   23416,
+   48757,
+   96416
+  ],
+  "p5": [
+   45225,
+   93541,
+   185605
+  ],
+  "x5": [
+   2.18,
+   3.39,
+   4.56
+  ],
+  "weighted": 56719,
+  "start": [
+   49431,
+   71297
+  ],
+  "word": "Watch"
+ },
+ "kd1": {
+  "label": "Kidney drug: ST Pharm confirmed as supplier",
+  "cases": [
+   25100,
+   54718,
+   111260
+  ],
+  "p5": [
+   47873,
+   102494,
+   210314
+  ],
+  "x5": [
+   2.24,
+   3.53,
+   4.85
+  ],
+  "weighted": 64276,
+  "start": [
+   56201,
+   80426
+  ],
+  "word": "Watch"
+ },
+ "kd2": {
+  "label": "Kidney drug: twice my ingredient sales, every case",
+  "cases": [
+   26056,
+   58694,
+   122689
+  ],
+  "p5": [
+   49692,
+   108825,
+   227950
+  ],
+  "x5": [
+   2.28,
+   3.63,
+   5.03
+  ],
+  "weighted": 69733,
+  "start": [
+   61096,
+   87006
+  ],
+  "word": "Start buying"
+ },
+ "kdr": {
+  "label": "Kidney drug: the reviewer's size (0.6 times my first one)",
+  "cases": [
+   26471,
+   56503,
+   111233
+  ],
+  "p5": [
+   50078,
+   106397,
+   210280
+  ],
+  "x5": [
+   2.3,
+   3.62,
+   4.85
+  ],
+  "weighted": 65414,
+  "start": [
+   57172,
+   81898
+  ],
+  "word": "Start buying"
+ },
+ "sure": {
+  "label": "All three trial drugs certain to work, with ST Pharm as supplier",
+  "cases": [
+   35060,
+   90533,
+   167711
+  ],
+  "p5": [
+   65790,
+   168373,
+   324198
+  ],
+  "x5": [
+   2.73,
+   4.77,
+   6.05
+  ],
+  "weighted": 99818,
+  "start": [
+   86779,
+   125897
+  ],
+  "word": "Buy more"
+ },
+ "he0": {
+  "label": "Hepatitis B and heart drugs all fail",
+  "cases": [
+   23947,
+   51111,
+   103860
+  ],
+  "p5": [
+   46089,
+   96324,
+   197286
+  ],
+  "x5": [
+   2.19,
+   3.4,
+   4.67
+  ],
+  "weighted": 60144,
+  "start": [
+   52570,
+   75293
+  ],
+  "word": "Watch"
+ },
+ "he20": {
+  "label": "Heart drugs at 20% instead of 5%",
+  "cases": [
+   25798,
+   58066,
+   117174
+  ],
+  "p5": [
+   49423,
+   108396,
+   220730
+  ],
+  "x5": [
+   2.29,
+   3.67,
+   5.0
+  ],
+  "weighted": 67731,
+  "start": [
+   59198,
+   84799
+  ],
+  "word": "Start buying"
+ },
+ "pi-": {
+  "label": "Base: price falls as in the bear",
+  "cases": [
+   24896,
+   43206,
+   109371
+  ],
+  "p5": [
+   47484,
+   84998,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.17,
+   4.81
+  ],
+  "weighted": 58478,
+  "start": [
+   50991,
+   73452
+  ],
+  "word": "Watch"
+ },
+ "pi0": {
+  "label": "Base: price does not fall",
+  "cases": [
+   24896,
+   72132,
+   109371
+  ],
+  "p5": [
+   47484,
+   127847,
+   206571
+  ],
+  "x5": [
+   2.23,
+   4.05,
+   4.81
+  ],
+  "weighted": 71495,
+  "start": [
+   62735,
+   89014
+  ],
+  "word": "Start buying"
+ },
+ "duty": {
+  "label": "ST Pharm pays a US duty of 15% on a third of its gene-drug sales (price 5% lower, every case)",
+  "cases": [
+   22234,
+   48258,
+   99084
+  ],
+  "p5": [
+   43577,
+   92530,
+   191004
+  ],
+  "x5": [
+   2.14,
+   3.36,
+   4.63
+  ],
+  "weighted": 57000,
+  "start": [
+   49637,
+   71724
+  ],
+  "word": "Watch"
+ },
+ "bio+": {
+  "label": "US law on Chinese makers works: base trial work and new drugs 30% higher from 2028",
+  "cases": [
+   24896,
+   65711,
+   109371
+  ],
+  "p5": [
+   47484,
+   120036,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.84,
+   4.81
+  ],
+  "weighted": 68605,
+  "start": [
+   60119,
+   85577
+  ],
+  "word": "Start buying"
+ },
+ "low": {
+  "label": "Base: gene-drug volume grows only as in the bear after 2031",
+  "cases": [
+   24896,
+   41161,
+   109371
+  ],
+  "p5": [
+   47484,
+   92183,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.2,
+   4.81
+  ],
+  "weighted": 57558,
+  "start": [
+   49866,
+   72943
+  ],
+  "word": "Watch"
+ },
+ "var+": {
+  "label": "Moving cost 3 points of sales higher on gene drugs, every case",
+  "cases": [
+   22041,
+   47796,
+   98516
+  ],
+  "p5": [
+   43365,
+   92707,
+   190765
+  ],
+  "x5": [
+   2.09,
+   3.27,
+   4.47
+  ],
+  "weighted": 56573,
+  "start": [
+   49167,
+   71385
+  ],
+  "word": "Watch"
+ },
+ "var-": {
+  "label": "Moving cost 3 points lower",
+  "cases": [
+   27800,
+   59680,
+   119289
+  ],
+  "p5": [
+   51773,
+   109989,
+   223349
+  ],
+  "x5": [
+   2.38,
+   3.77,
+   5.17
+  ],
+  "weighted": 69593,
+  "start": [
+   61047,
+   86685
+  ],
+  "word": "Start buying"
+ },
+ "fix+": {
+  "label": "Plant staff and other fixed cost 10% higher",
+  "cases": [
+   22500,
+   49769,
+   104177
+  ],
+  "p5": [
+   44274,
+   95294,
+   197836
+  ],
+  "x5": [
+   2.12,
+   3.35,
+   4.62
+  ],
+  "weighted": 59274,
+  "start": [
+   51655,
+   74513
+  ],
+  "word": "Watch"
+ },
+ "fix-": {
+  "label": "Plant staff and other fixed cost 10% lower",
+  "cases": [
+   26983,
+   57632,
+   114651
+  ],
+  "p5": [
+   50712,
+   107159,
+   215586
+  ],
+  "x5": [
+   2.34,
+   3.68,
+   5.0
+  ],
+  "weighted": 67075,
+  "start": [
+   58768,
+   83690
+  ],
+  "word": "Start buying"
+ },
+ "tm20": {
+  "label": "Long-run margin of the base 18%, of the bull 24%",
+  "cases": [
+   24896,
+   51865,
+   106917
+  ],
+  "p5": [
+   47484,
+   100924,
+   206566
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 61638,
+  "start": [
+   53683,
+   77549
+  ],
+  "word": "Watch"
+ },
+ "fx-": {
+  "label": "Won 10% stronger for good",
+  "cases": [
+   15021,
+   34758,
+   76998
+  ],
+  "p5": [
+   32902,
+   72346,
+   155633
+  ],
+  "x5": [
+   1.85,
+   2.93,
+   4.09
+  ],
+  "weighted": 42496,
+  "start": [
+   36441,
+   54606
+  ],
+  "word": "Avoid"
+ },
+ "fx+": {
+  "label": "Won 10% weaker for good",
+  "cases": [
+   34713,
+   72634,
+   138642
+  ],
+  "p5": [
+   62916,
+   132198,
+   260978
+  ],
+  "x5": [
+   2.6,
+   4.07,
+   5.48
+  ],
+  "weighted": 82956,
+  "start": [
+   72912,
+   103045
+  ],
+  "word": "Start buying"
+ },
+ "fxo": {
+  "label": "Won at 1,440 a dollar, the average of 2026 so far",
+  "cases": [
+   32608,
+   68477,
+   132887
+  ],
+  "p5": [
+   59570,
+   125435,
+   249191
+  ],
+  "x5": [
+   2.52,
+   3.96,
+   5.34
+  ],
+  "weighted": 78833,
+  "start": [
+   69245,
+   98009
+  ],
+  "word": "Start buying"
+ },
+ "pre": {
+  "label": "Prepayments stay at 19% of sales",
+  "cases": [
+   26255,
+   55421,
+   112541
+  ],
+  "p5": [
+   49308,
+   103662,
+   210237
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 65266,
+  "start": [
+   57310,
+   81177
+  ],
+  "word": "Watch"
+ },
+ "p2+": {
+  "label": "Phase 2 costs 200B instead of 120B (base)",
+  "cases": [
+   24896,
+   49683,
+   109371
+  ],
+  "p5": [
+   47484,
+   94168,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.38,
+   4.81
+  ],
+  "weighted": 61393,
+  "start": [
+   53546,
+   77086
+  ],
+  "word": "Watch"
+ },
+ "p2late": {
+  "label": "Base: no phase 2, sales stop where today's plant is 95% full",
+  "cases": [
+   24896,
+   40125,
+   109371
+  ],
+  "p5": [
+   47484,
+   76223,
+   206571
+  ],
+  "x5": [
+   2.23,
+   2.81,
+   4.81
+  ],
+  "weighted": 57092,
+  "start": [
+   50139,
+   70998
+  ],
+  "word": "Watch"
+ },
+ "stock": {
+  "label": "Stock stays at 51% of sales",
+  "cases": [
+   24386,
+   51284,
+   105236
+  ],
+  "p5": [
+   46727,
+   98552,
+   201721
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 60745,
+  "start": [
+   52789,
+   76656
+  ],
+  "word": "Watch"
+ },
+ "gov": {
+  "label": "Governance cost three times mine",
+  "cases": [
+   23730,
+   52844,
+   109147
+  ],
+  "p5": [
+   46040,
+   100515,
+   206306
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 62456,
+  "start": [
+   54501,
+   78368
+  ],
+  "word": "Watch"
+ },
+ "gov0": {
+  "label": "No governance cost",
+  "cases": [
+   25479,
+   53540,
+   109483
+  ],
+  "p5": [
+   48206,
+   101369,
+   206703
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 63308,
+  "start": [
+   55352,
+   79219
+  ],
+  "word": "Watch"
+ },
+ "sh13": {
+  "label": "Shares grow 1.3 times in base and bull",
+  "cases": [
+   24896,
+   51652,
+   104879
+  ],
+  "p5": [
+   47484,
+   95740,
+   192077
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 60931,
+  "start": [
+   54036,
+   74720
+  ],
+  "word": "Watch"
+ },
+ "sh0": {
+  "label": "No share sales in base and bull",
+  "cases": [
+   24896,
+   54223,
+   112010
+  ],
+  "p5": [
+   47484,
+   104036,
+   215087
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 64227,
+  "start": [
+   55623,
+   81436
+  ],
+  "word": "Watch"
+ },
+ "peers": {
+  "label": "Peers' plain middle, 5.9 times sales, in base and bull",
+  "cases": [
+   24897,
+   72194,
+   122505
+  ],
+  "p5": [
+   47489,
+   162023,
+   248950
+  ],
+  "x5": [
+   2.23,
+   5.9,
+   5.9
+  ],
+  "weighted": 75463,
+  "start": [
+   64488,
+   97412
+  ],
+  "word": "Start buying"
+ },
+ "own": {
+  "label": "The stock keeps today's gap to the formula (0.86, in full)",
+  "cases": [
+   24897,
+   48172,
+   98726
+  ],
+  "p5": [
+   47489,
+   84513,
+   172223
+  ],
+  "x5": [
+   2.23,
+   2.86,
+   3.92
+  ],
+  "weighted": 57520,
+  "start": [
+   50904,
+   70751
+  ],
+  "word": "Watch"
+ },
+ "form": {
+  "label": "No industry premium",
+  "cases": [
+   24278,
+   51871,
+   106381
+  ],
+  "p5": [
+   45491,
+   96449,
+   196922
+  ],
+  "x5": [
+   2.11,
+   3.33,
+   4.56
+  ],
+  "weighted": 61326,
+  "start": [
+   53782,
+   76413
+  ],
+  "word": "Watch"
+ },
+ "bear7": {
+  "label": "Bear: 2031 price at 0.66 of today, the past average",
+  "cases": [
+   26930,
+   53308,
+   109427
+  ],
+  "p5": [
+   54048,
+   101086,
+   206752
+  ],
+  "x5": [
+   2.61,
+   3.51,
+   4.81
+  ],
+  "weighted": 63549,
+  "start": [
+   55471,
+   79707
+  ],
+  "word": "Watch"
+ },
+ "w9": {
+  "label": "Discount rate 9%",
+  "cases": [
+   27060,
+   59311,
+   122039
+  ],
+  "p5": [
+   47836,
+   101628,
+   206580
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 70067,
+  "start": [
+   61738,
+   85213
+  ],
+  "word": "Start buying"
+ },
+ "w11": {
+  "label": "Discount rate 11%",
+  "cases": [
+   23087,
+   48573,
+   99379
+  ],
+  "p5": [
+   47193,
+   100660,
+   206557
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 57443,
+  "start": [
+   49841,
+   72648
+  ],
+  "word": "Watch"
+ },
+ "w12": {
+  "label": "Discount rate 12%",
+  "cases": [
+   21537,
+   44699,
+   91189
+  ],
+  "p5": [
+   46945,
+   100316,
+   206513
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 52856,
+  "start": [
+   45588,
+   67391
+  ],
+  "word": "Watch"
+ },
+ "dcf": {
+  "label": "All weight on cash flows",
+  "cases": [
+   20360,
+   43961,
+   90703
+  ],
+  "p5": [
+   46524,
+   100047,
+   206405
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 52083,
+  "start": [
+   39063,
+   52083
+  ],
+  "word": "Avoid"
+ },
+ "exit": {
+  "label": "All weight on the 2031 sale price",
+  "cases": [
+   30117,
+   63346,
+   128047
+  ],
+  "p5": [
+   48589,
+   102199,
+   206584
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 74449,
+  "start": [
+   58538,
+   85531
+  ],
+  "word": "Start buying"
+ },
+ "o1": {
+  "label": "Odds 30 / 45 / 25, as in my first version",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 58800,
+  "start": [
+   51413,
+   73575
+  ],
+  "word": "Watch"
+ },
+ "o2": {
+  "label": "Odds 25 / 50 / 25",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 60221,
+  "start": [
+   52638,
+   75386
+  ],
+  "word": "Watch"
+ },
+ "o3": {
+  "label": "Odds as on the main list, 30 / 30 / 40",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 67210,
+  "start": [
+   58703,
+   84222
+  ],
+  "word": "Start buying"
+ },
+ "o5": {
+  "label": "Odds as on the wider list, 25 / 31 / 44",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 70733,
+  "start": [
+   61751,
+   88695
+  ],
+  "word": "Start buying"
+ },
+ "o4": {
+  "label": "Odds 35 / 45 / 20",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 54576,
+  "start": [
+   47757,
+   68214
+  ],
+  "word": "Watch"
+ },
+ "dep18": {
+  "label": "2018 sets how deep the bear is, not how likely: my first bear at odds 20 / 47 / 33",
+  "cases": [
+   13867,
+   53308,
+   109371
+  ],
+  "p5": [
+   30286,
+   101084,
+   206571
+  ],
+  "x5": [
+   1.76,
+   3.51,
+   4.81
+  ],
+  "weighted": 63921,
+  "start": [
+   55748,
+   80266
+  ],
+  "word": "Watch"
+ },
+ "both18": {
+  "label": "2018 counted twice, as in my first version: that bear at odds 30 / 45 / 25",
+  "cases": [
+   13867,
+   53308,
+   109371
+  ],
+  "p5": [
+   30286,
+   101084,
+   206571
+  ],
+  "x5": [
+   1.76,
+   3.51,
+   4.81
+  ],
+  "weighted": 55491,
+  "start": [
+   48407,
+   69659
+  ],
+  "word": "Watch"
+ },
+ "win": {
+  "label": "After a good Q4 report (odds 19 / 46 / 35)",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 67532,
+  "start": [
+   58969,
+   84658
+  ],
+  "word": "Start buying"
+ },
+ "lose": {
+  "label": "After a poor Q4 report (odds 31 / 44 / 25)",
+  "cases": [
+   24896,
+   53308,
+   109371
+  ],
+  "p5": [
+   47484,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 58516,
+  "start": [
+   51168,
+   73212
+  ],
+  "word": "Watch"
+ },
+ "u1": {
+  "label": "Taken back: kidney drug at my first size, supplier certain",
+  "cases": [
+   29169,
+   64285,
+   125990
+  ],
+  "p5": [
+   54780,
+   119119,
+   234515
+  ],
+  "x5": [
+   2.41,
+   3.83,
+   5.1
+  ],
+  "weighted": 74017,
+  "start": [
+   64833,
+   92386
+  ],
+  "word": "Start buying"
+ },
+ "u2": {
+  "label": "Taken back: bear sales of my first version",
+  "cases": [
+   13867,
+   53308,
+   109371
+  ],
+  "p5": [
+   30286,
+   101084,
+   206571
+  ],
+  "x5": [
+   1.76,
+   3.51,
+   4.81
+  ],
+  "weighted": 60267,
+  "start": [
+   52564,
+   75672
+  ],
+  "word": "Watch"
+ },
+ "u3": {
+  "label": "Taken back: bull shares grow 1.20 times",
+  "cases": [
+   24896,
+   53308,
+   107101
+  ],
+  "p5": [
+   47484,
+   101084,
+   199248
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 62343,
+  "start": [
+   54706,
+   77617
+  ],
+  "word": "Watch"
+ },
+ "u4": {
+  "label": "Taken back: bond shares still counted in the bear",
+  "cases": [
+   24783,
+   53308,
+   109371
+  ],
+  "p5": [
+   47120,
+   101084,
+   206571
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 62996,
+  "start": [
+   55040,
+   78907
+  ],
+  "word": "Watch"
+ },
+ "u5": {
+  "label": "Taken back: tax credits left out",
+  "cases": [
+   24618,
+   53012,
+   109083
+  ],
+  "p5": [
+   47106,
+   100700,
+   206211
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 62735,
+  "start": [
+   54779,
+   78646
+  ],
+  "word": "Watch"
+ },
+ "u6": {
+  "label": "All 14.8B of the tax asset counted",
+  "cases": [
+   25132,
+   53583,
+   109640
+  ],
+  "p5": [
+   47831,
+   101451,
+   206915
+  ],
+  "x5": [
+   2.23,
+   3.51,
+   4.81
+  ],
+  "weighted": 63287,
+  "start": [
+   55332,
+   79199
+  ],
+  "word": "Watch"
+ }
+}
