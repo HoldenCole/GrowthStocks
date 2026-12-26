@@ -1,0 +1,2308 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.39,
+   "fair": 2.39,
+   "start": [
+    2.12,
+    2.89
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.94,
+    5.49
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 0.16,
+   "fair": 0.16,
+   "start": [
+    0.12,
+    0.16
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 3.01,
+   "fair": 3.01,
+   "start": [
+    2.39,
+    3.19
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 15.84,
+   "fair": 15.84,
+   "start": [
+    13.87,
+    19.79
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Start buying or better"
+  },
+  {
+   "key": "idea1",
+   "label": "With the big idea at 1%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.39,
+   "fair": 2.57,
+   "start": [
+    2.31,
+    3.08
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.11,
+    5.64
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "b75",
+   "label": "Bull 7.5%, the exact count, bear 58.5%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.31,
+   "fair": 2.31,
+   "start": [
+    2.06,
+    2.79
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.8,
+    5.29
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "b7",
+   "label": "Bull 7%, bear 59%, as before the review",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.23,
+   "fair": 2.23,
+   "start": [
+    1.99,
+    2.68
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.66,
+    5.09
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "o_avg",
+   "label": "Odds as counted, no move by me: 62.2%, 30.4% and 7.5%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.2,
+   "fair": 2.2,
+   "start": [
+    1.96,
+    2.67
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.74,
+    5.22
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "o_like",
+   "label": "Odds from the 24 like companies alone: 87.5%, 12.5%, 0%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 0.52,
+   "fair": 0.52,
+   "start": [
+    0.43,
+    0.58
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    0.61,
+    0.82
+   ],
+   "word": "Avoid"
+  },
+  {
+   "key": "o_size",
+   "label": "Odds from the 114 cases of loss-makers alone: 37%, 48% and 15%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 3.87,
+   "fair": 3.87,
+   "start": [
+    3.43,
+    4.76
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Start buying or better",
+   "after_good": [
+    5.66,
+    7.95
+   ],
+   "word": "Start buying or better"
+  },
+  {
+   "key": "b5",
+   "label": "Bull 5%, bear 61%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 1.92,
+   "fair": 1.92,
+   "start": [
+    1.7,
+    2.27
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.07,
+    4.2
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "b10",
+   "label": "Bull 10%, bear 56%",
+   "cases": [
+    0.16,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.7,
+   "fair": 2.7,
+   "start": [
+    2.4,
+    3.3
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.47,
+    6.25
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "t-",
+   "label": "Trucks 25% fewer from 2027",
+   "cases": [
+    0.16,
+    1.67,
+    10.25
+   ],
+   "weighted": 1.48,
+   "fair": 1.48,
+   "start": [
+    1.31,
+    1.83
+   ],
+   "p5": [
+    0.29,
+    2.89,
+    19.84
+   ],
+   "shares31": [
+    4232,
+    3463,
+    2552
+   ],
+   "rev31": [
+    406,
+    1606,
+    5364
+   ],
+   "raised": [
+    1875,
+    3475,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.44,
+    3.48
+   ],
+   "word": "Avoid"
+  },
+  {
+   "key": "t+",
+   "label": "Trucks 25% more from 2027",
+   "cases": [
+    0.19,
+    4.57,
+    20.71
+   ],
+   "weighted": 3.32,
+   "fair": 3.32,
+   "start": [
+    2.9,
+    3.86
+   ],
+   "p5": [
+    0.33,
+    6.4,
+    38.22
+   ],
+   "shares31": [
+    3951,
+    2839,
+    2364
+   ],
+   "rev31": [
+    658,
+    2626,
+    8868
+   ],
+   "raised": [
+    1883,
+    2807,
+    3140
+   ],
+   "signal": "Start buying or better",
+   "after_good": [
+    5.4,
+    7.3
+   ],
+   "word": "Start buying or better"
+  },
+  {
+   "key": "late",
+   "label": "Trucks a year later after 2027, spending unchanged",
+   "cases": [
+    0.16,
+    1.83,
+    10.27
+   ],
+   "weighted": 1.54,
+   "fair": 1.54,
+   "start": [
+    1.15,
+    1.54
+   ],
+   "p5": [
+    0.29,
+    2.45,
+    14.49
+   ],
+   "shares31": [
+    4281,
+    3747,
+    2665
+   ],
+   "rev31": [
+    335,
+    1224,
+    4140
+   ],
+   "raised": [
+    1874,
+    3844,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.12,
+    2.82
+   ],
+   "word": "Avoid"
+  },
+  {
+   "key": "p-",
+   "label": "Price a mile 15% lower from 2028",
+   "cases": [
+    0.16,
+    1.75,
+    10.68
+   ],
+   "weighted": 1.55,
+   "fair": 1.55,
+   "start": [
+    1.36,
+    1.91
+   ],
+   "p5": [
+    0.29,
+    3.04,
+    20.6
+   ],
+   "shares31": [
+    4469,
+    3450,
+    2540
+   ],
+   "rev31": [
+    458,
+    1817,
+    6070
+   ],
+   "raised": [
+    2009,
+    3538,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.55,
+    3.63
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "p+",
+   "label": "Price a mile 15% higher from 2028",
+   "cases": [
+    0.18,
+    4.5,
+    19.47
+   ],
+   "weighted": 3.19,
+   "fair": 3.19,
+   "start": [
+    2.75,
+    3.67
+   ],
+   "p5": [
+    0.32,
+    6.34,
+    35.06
+   ],
+   "shares31": [
+    3748,
+    2828,
+    2385
+   ],
+   "rev31": [
+    606,
+    2415,
+    8161
+   ],
+   "raised": [
+    1748,
+    2744,
+    3140
+   ],
+   "signal": "Start buying or better",
+   "after_good": [
+    5.13,
+    6.85
+   ],
+   "word": "Start buying or better"
+  },
+  {
+   "key": "pf",
+   "label": "Price a mile held flat after 2031, in all cases",
+   "cases": [
+    0.16,
+    4.05,
+    17.35
+   ],
+   "weighted": 2.86,
+   "fair": 2.86,
+   "start": [
+    2.25,
+    3.0
+   ],
+   "p5": [
+    0.29,
+    4.92,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3012,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.24,
+    5.66
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "pay0",
+   "label": "Pay of remote staff never rises, as before the review",
+   "cases": [
+    0.16,
+    3.21,
+    16.05
+   ],
+   "weighted": 2.47,
+   "fair": 2.47,
+   "start": [
+    2.2,
+    2.94
+   ],
+   "p5": [
+    0.29,
+    4.65,
+    29.69
+   ],
+   "shares31": [
+    4039,
+    3022,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1831,
+    2971,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.06,
+    5.59
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "oem15",
+   "label": "Truck makers and suppliers take 15% of the price, not 8%",
+   "cases": [
+    0.16,
+    2.39,
+    13.8
+   ],
+   "weighted": 2.01,
+   "fair": 2.01,
+   "start": [
+    1.78,
+    2.48
+   ],
+   "p5": [
+    0.29,
+    3.89,
+    26.89
+   ],
+   "shares31": [
+    4315,
+    3210,
+    2457
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1946,
+    3302,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.32,
+    4.73
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "fl12",
+   "label": "Bear floor at 12% of today, both lists weighted",
+   "cases": [
+    0.24,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.43,
+   "fair": 2.43,
+   "start": [
+    2.17,
+    2.95
+   ],
+   "p5": [
+    0.43,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    3794,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.97,
+    5.52
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "no36",
+   "label": "No industry cut in 2036",
+   "cases": [
+    0.16,
+    3.39,
+    17.33
+   ],
+   "weighted": 2.63,
+   "fair": 2.63,
+   "start": [
+    2.17,
+    2.89
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.15,
+    5.53
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "m-",
+   "label": "Miles a truck 10% lower",
+   "cases": [
+    0.16,
+    2.35,
+    13.77
+   ],
+   "weighted": 1.99,
+   "fair": 1.99,
+   "start": [
+    1.77,
+    2.45
+   ],
+   "p5": [
+    0.29,
+    3.71,
+    26.09
+   ],
+   "shares31": [
+    4285,
+    3244,
+    2466
+   ],
+   "rev31": [
+    479,
+    1906,
+    6410
+   ],
+   "raised": [
+    1943,
+    3321,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.32,
+    4.67
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "kit+",
+   "label": "Kit rent 0.05 a mile higher",
+   "cases": [
+    0.16,
+    2.39,
+    14.16
+   ],
+   "weighted": 2.04,
+   "fair": 2.04,
+   "start": [
+    1.8,
+    2.53
+   ],
+   "p5": [
+    0.29,
+    3.96,
+    27.96
+   ],
+   "shares31": [
+    4308,
+    3184,
+    2445
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1936,
+    3252,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.38,
+    4.83
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "k2+",
+   "label": "Second kit costs $100,000 more",
+   "cases": [
+    0.16,
+    2.95,
+    15.79
+   ],
+   "weighted": 2.36,
+   "fair": 2.36,
+   "start": [
+    2.1,
+    2.86
+   ],
+   "p5": [
+    0.29,
+    4.38,
+    29.5
+   ],
+   "shares31": [
+    4196,
+    3109,
+    2430
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1961,
+    3176,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.91,
+    5.45
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "oem+",
+   "label": "Truck makers and suppliers take 20% of the price, not 8%",
+   "cases": [
+    0.16,
+    2.01,
+    11.45
+   ],
+   "weighted": 1.69,
+   "fair": 1.69,
+   "start": [
+    1.49,
+    2.1
+   ],
+   "p5": [
+    0.29,
+    3.5,
+    22.36
+   ],
+   "shares31": [
+    4433,
+    3333,
+    2513
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1994,
+    3485,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.77,
+    3.96
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "tps",
+   "label": "One remote seat watches half as many trucks",
+   "cases": [
+    0.16,
+    2.09,
+    13.5
+   ],
+   "weighted": 1.89,
+   "fair": 1.89,
+   "start": [
+    1.67,
+    2.31
+   ],
+   "p5": [
+    0.29,
+    3.35,
+    25.21
+   ],
+   "shares31": [
+    5031,
+    3450,
+    2476
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    2331,
+    3756,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.17,
+    4.47
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "claim",
+   "label": "Claims cost twice as much",
+   "cases": [
+    0.16,
+    2.59,
+    15.17
+   ],
+   "weighted": 2.19,
+   "fair": 2.19,
+   "start": [
+    1.94,
+    2.69
+   ],
+   "p5": [
+    0.29,
+    4.08,
+    29.38
+   ],
+   "shares31": [
+    4343,
+    3159,
+    2432
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1955,
+    3222,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.64,
+    5.16
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "rd+",
+   "label": "Research and overhead 15% higher",
+   "cases": [
+    0.16,
+    2.66,
+    15.51
+   ],
+   "weighted": 2.24,
+   "fair": 2.24,
+   "start": [
+    1.99,
+    2.75
+   ],
+   "p5": [
+    0.29,
+    4.19,
+    29.2
+   ],
+   "shares31": [
+    4440,
+    3278,
+    2433
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    2181,
+    3691,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.74,
+    5.26
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "rd-",
+   "label": "Research and overhead 15% lower",
+   "cases": [
+    0.16,
+    3.39,
+    16.16
+   ],
+   "weighted": 2.54,
+   "fair": 2.54,
+   "start": [
+    2.24,
+    2.99
+   ],
+   "p5": [
+    0.29,
+    4.8,
+    30.02
+   ],
+   "shares31": [
+    3859,
+    2874,
+    2426
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1574,
+    2454,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.15,
+    5.68
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "sbc+",
+   "label": "Stock pay 25% higher",
+   "cases": [
+    0.16,
+    2.88,
+    15.69
+   ],
+   "weighted": 2.33,
+   "fair": 2.33,
+   "start": [
+    2.07,
+    2.85
+   ],
+   "p5": [
+    0.29,
+    4.37,
+    29.38
+   ],
+   "shares31": [
+    4290,
+    3140,
+    2443
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1938,
+    3155,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.86,
+    5.4
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "flat",
+   "label": "New shares all sell at today's price, no discount",
+   "cases": [
+    0.22,
+    2.9,
+    11.54
+   ],
+   "weighted": 2.04,
+   "fair": 2.04,
+   "start": [
+    1.82,
+    2.49
+   ],
+   "p5": [
+    0.4,
+    4.43,
+    22.56
+   ],
+   "shares31": [
+    2686,
+    3098,
+    3188
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.16,
+    4.43
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "cut",
+   "label": "New shares sell 20% under the market path",
+   "cases": [
+    0.16,
+    2.89,
+    15.55
+   ],
+   "weighted": 2.32,
+   "fair": 2.32,
+   "start": [
+    2.07,
+    2.82
+   ],
+   "p5": [
+    0.29,
+    4.3,
+    29.07
+   ],
+   "shares31": [
+    4372,
+    3189,
+    2474
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.84,
+    5.36
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "early",
+   "label": "Base and bear sell twice as much early (2027 and 2028)",
+   "cases": [
+    0.16,
+    2.97,
+    15.84
+   ],
+   "weighted": 2.37,
+   "fair": 2.37,
+   "start": [
+    2.11,
+    2.89
+   ],
+   "p5": [
+    0.29,
+    4.46,
+    29.61
+   ],
+   "shares31": [
+    3653,
+    3169,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1813,
+    3280,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.92,
+    5.46
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "bull0",
+   "label": "Bull shares as in the first run (1.13 times)",
+   "cases": [
+    0.16,
+    3.01,
+    16.44
+   ],
+   "weighted": 2.43,
+   "fair": 2.43,
+   "start": [
+    2.16,
+    2.95
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    30.66
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2309
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    2162
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.04,
+    5.65
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "w5",
+   "label": "Value from 2031 only",
+   "cases": [
+    0.16,
+    2.54,
+    16.77
+   ],
+   "weighted": 2.3,
+   "fair": 2.3,
+   "start": [
+    1.78,
+    2.89
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    3.4,
+    5.53
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "w10",
+   "label": "Value from 2036 only",
+   "cases": [
+    0.16,
+    3.48,
+    14.92
+   ],
+   "weighted": 2.47,
+   "fair": 2.47,
+   "start": [
+    1.85,
+    2.47
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.35,
+    4.47
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "peer",
+   "label": "My own named peers set the multiples: 1.3, 3.0 and 7.6 times sales in 2031 and 2036",
+   "cases": [
+    0.16,
+    1.74,
+    17.6
+   ],
+   "weighted": 2.1,
+   "fair": 2.1,
+   "start": [
+    1.44,
+    1.92
+   ],
+   "p5": [
+    0.29,
+    1.96,
+    23.26
+   ],
+   "shares31": [
+    4150,
+    3535,
+    2501
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.92,
+    3.9
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "peer5",
+   "label": "The same, but only in 2031",
+   "cases": [
+    0.16,
+    2.05,
+    13.82
+   ],
+   "weighted": 1.9,
+   "fair": 1.9,
+   "start": [
+    1.44,
+    1.92
+   ],
+   "p5": [
+    0.29,
+    1.96,
+    23.26
+   ],
+   "shares31": [
+    4150,
+    3535,
+    2501
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.92,
+    3.9
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "x-",
+   "label": "Multiples a quarter lower",
+   "cases": [
+    0.16,
+    2.2,
+    11.97
+   ],
+   "weighted": 1.8,
+   "fair": 1.8,
+   "start": [
+    1.61,
+    2.14
+   ],
+   "p5": [
+    0.29,
+    3.21,
+    21.81
+   ],
+   "shares31": [
+    4150,
+    3241,
+    2521
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.98,
+    4.07
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "noind",
+   "label": "Multiples without the industry cut",
+   "cases": [
+    0.18,
+    3.88,
+    19.91
+   ],
+   "weighted": 3.02,
+   "fair": 3.02,
+   "start": [
+    2.68,
+    3.7
+   ],
+   "p5": [
+    0.32,
+    5.87,
+    37.85
+   ],
+   "shares31": [
+    4060,
+    2925,
+    2366
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Start buying or better",
+   "after_good": [
+    4.96,
+    6.98
+   ],
+   "word": "Start buying or better"
+  },
+  {
+   "key": "bear27",
+   "label": "Bear as good as the record of all small loss-makers (0.27 of today)",
+   "cases": [
+    0.54,
+    3.01,
+    15.84
+   ],
+   "weighted": 2.6,
+   "fair": 2.6,
+   "start": [
+    2.34,
+    3.12
+   ],
+   "p5": [
+    0.95,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.09,
+    5.64
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "bull7",
+   "label": "Bull price in 2031 held at the best of the 114 (7.0 times today)",
+   "cases": [
+    0.16,
+    3.01,
+    13.14
+   ],
+   "weighted": 2.17,
+   "fair": 2.17,
+   "start": [
+    1.93,
+    2.61
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    24.57
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.47,
+    4.83
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "rec",
+   "label": "All cases do as the record: 0.22, 1.26 and 4.56 times today",
+   "cases": [
+    0.43,
+    2.49,
+    9.04
+   ],
+   "weighted": 1.82,
+   "fair": 1.82,
+   "start": [
+    1.62,
+    2.22
+   ],
+   "p5": [
+    0.76,
+    4.39,
+    15.97
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    2.67,
+    3.66
+   ],
+   "word": "Watch, after good news"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    0.18,
+    3.47,
+    18.11
+   ],
+   "weighted": 2.73,
+   "fair": 2.73,
+   "start": [
+    2.17,
+    2.89
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Watch",
+   "after_good": [
+    4.15,
+    5.53
+   ],
+   "word": "Watch"
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "cases": [
+    0.15,
+    2.62,
+    13.92
+   ],
+   "weighted": 2.09,
+   "fair": 2.09,
+   "start": [
+    1.85,
+    2.57
+   ],
+   "p5": [
+    0.29,
+    4.48,
+    29.61
+   ],
+   "shares31": [
+    4150,
+    3060,
+    2429
+   ],
+   "rev31": [
+    532,
+    2116,
+    7116
+   ],
+   "raised": [
+    1878,
+    3046,
+    3140
+   ],
+   "signal": "Avoid",
+   "after_good": [
+    3.45,
+    4.87
+   ],
+   "word": "Watch, after good news"
+  }
+ ],
+ "bull_watch": 0.08,
+ "bull_start": 0.11,
+ "truck_watch": 1.0,
+ "truck_start": 1.2,
+ "event": {
+  "Good": {
+   "chance": 0.291,
+   "start": [
+    3.94,
+    5.49
+   ],
+   "fair": 4.46,
+   "odds": [
+    0.399,
+    0.409,
+    0.192,
+    0.0
+   ],
+   "signal": "Start buying or better",
+   "withidea": [
+    4.34,
+    5.86
+   ],
+   "flips": [
+    {
+     "key": "now",
+     "label": "Model as it stands",
+     "start": [
+      3.94,
+      5.49
+     ]
+    },
+    {
+     "key": "idea1",
+     "label": "With the big idea at 1%",
+     "start": [
+      4.11,
+      5.64
+     ]
+    },
+    {
+     "key": "b75",
+     "label": "Bull 7.5%, the exact count, bear 58.5%",
+     "start": [
+      3.8,
+      5.29
+     ]
+    },
+    {
+     "key": "b7",
+     "label": "Bull 7%, bear 59%, as before the review",
+     "start": [
+      3.66,
+      5.09
+     ]
+    },
+    {
+     "key": "o_avg",
+     "label": "Odds as counted, no move by me: 62.2%, 30.4% and 7.5%",
+     "start": [
+      3.74,
+      5.22
+     ]
+    },
+    {
+     "key": "o_like",
+     "label": "Odds from the 24 like companies alone: 87.5%, 12.5%, 0%",
+     "start": [
+      0.61,
+      0.82
+     ]
+    },
+    {
+     "key": "o_size",
+     "label": "Odds from the 114 cases of loss-makers alone: 37%, 48% and 15%",
+     "start": [
+      5.66,
+      7.95
+     ]
+    },
+    {
+     "key": "b5",
+     "label": "Bull 5%, bear 61%",
+     "start": [
+      3.07,
+      4.2
+     ]
+    },
+    {
+     "key": "b10",
+     "label": "Bull 10%, bear 56%",
+     "start": [
+      4.47,
+      6.25
+     ]
+    },
+    {
+     "key": "t-",
+     "label": "Trucks 25% fewer from 2027",
+     "start": [
+      2.44,
+      3.48
+     ]
+    },
+    {
+     "key": "t+",
+     "label": "Trucks 25% more from 2027",
+     "start": [
+      5.4,
+      7.3
+     ]
+    },
+    {
+     "key": "late",
+     "label": "Trucks a year later after 2027, spending unchanged",
+     "start": [
+      2.12,
+      2.82
+     ]
+    },
+    {
+     "key": "p-",
+     "label": "Price a mile 15% lower from 2028",
+     "start": [
+      2.55,
+      3.63
+     ]
+    },
+    {
+     "key": "p+",
+     "label": "Price a mile 15% higher from 2028",
+     "start": [
+      5.13,
+      6.85
+     ]
+    },
+    {
+     "key": "pf",
+     "label": "Price a mile held flat after 2031, in all cases",
+     "start": [
+      4.24,
+      5.66
+     ]
+    },
+    {
+     "key": "pay0",
+     "label": "Pay of remote staff never rises, as before the review",
+     "start": [
+      4.06,
+      5.59
+     ]
+    },
+    {
+     "key": "oem15",
+     "label": "Truck makers and suppliers take 15% of the price, not 8%",
+     "start": [
+      3.32,
+      4.73
+     ]
+    },
+    {
+     "key": "fl12",
+     "label": "Bear floor at 12% of today, both lists weighted",
+     "start": [
+      3.97,
+      5.52
+     ]
+    },
+    {
+     "key": "no36",
+     "label": "No industry cut in 2036",
+     "start": [
+      4.15,
+      5.53
+     ]
+    },
+    {
+     "key": "m-",
+     "label": "Miles a truck 10% lower",
+     "start": [
+      3.32,
+      4.67
+     ]
+    },
+    {
+     "key": "kit+",
+     "label": "Kit rent 0.05 a mile higher",
+     "start": [
+      3.38,
+      4.83
+     ]
+    },
+    {
+     "key": "k2+",
+     "label": "Second kit costs $100,000 more",
+     "start": [
+      3.91,
+      5.45
+     ]
+    },
+    {
+     "key": "oem+",
+     "label": "Truck makers and suppliers take 20% of the price, not 8%",
+     "start": [
+      2.77,
+      3.96
+     ]
+    },
+    {
+     "key": "tps",
+     "label": "One remote seat watches half as many trucks",
+     "start": [
+      3.17,
+      4.47
+     ]
+    },
+    {
+     "key": "claim",
+     "label": "Claims cost twice as much",
+     "start": [
+      3.64,
+      5.16
+     ]
+    },
+    {
+     "key": "rd+",
+     "label": "Research and overhead 15% higher",
+     "start": [
+      3.74,
+      5.26
+     ]
+    },
+    {
+     "key": "rd-",
+     "label": "Research and overhead 15% lower",
+     "start": [
+      4.15,
+      5.68
+     ]
+    },
+    {
+     "key": "sbc+",
+     "label": "Stock pay 25% higher",
+     "start": [
+      3.86,
+      5.4
+     ]
+    },
+    {
+     "key": "flat",
+     "label": "New shares all sell at today's price, no discount",
+     "start": [
+      3.16,
+      4.43
+     ]
+    },
+    {
+     "key": "cut",
+     "label": "New shares sell 20% under the market path",
+     "start": [
+      3.84,
+      5.36
+     ]
+    },
+    {
+     "key": "early",
+     "label": "Base and bear sell twice as much early (2027 and 2028)",
+     "start": [
+      3.92,
+      5.46
+     ]
+    },
+    {
+     "key": "bull0",
+     "label": "Bull shares as in the first run (1.13 times)",
+     "start": [
+      4.04,
+      5.65
+     ]
+    },
+    {
+     "key": "w5",
+     "label": "Value from 2031 only",
+     "start": [
+      3.4,
+      5.53
+     ]
+    },
+    {
+     "key": "w10",
+     "label": "Value from 2036 only",
+     "start": [
+      3.35,
+      4.47
+     ]
+    },
+    {
+     "key": "peer",
+     "label": "My own named peers set the multiples: 1.3, 3.0 and 7.6 times sales in 2031 and 2036",
+     "start": [
+      2.92,
+      3.9
+     ]
+    },
+    {
+     "key": "peer5",
+     "label": "The same, but only in 2031",
+     "start": [
+      2.92,
+      3.9
+     ]
+    },
+    {
+     "key": "x-",
+     "label": "Multiples a quarter lower",
+     "start": [
+      2.98,
+      4.07
+     ]
+    },
+    {
+     "key": "noind",
+     "label": "Multiples without the industry cut",
+     "start": [
+      4.96,
+      6.98
+     ]
+    },
+    {
+     "key": "bear27",
+     "label": "Bear as good as the record of all small loss-makers (0.27 of today)",
+     "start": [
+      4.09,
+      5.64
+     ]
+    },
+    {
+     "key": "bull7",
+     "label": "Bull price in 2031 held at the best of the 114 (7.0 times today)",
+     "start": [
+      3.47,
+      4.83
+     ]
+    },
+    {
+     "key": "rec",
+     "label": "All cases do as the record: 0.22, 1.26 and 4.56 times today",
+     "start": [
+      2.67,
+      3.66
+     ]
+    },
+    {
+     "key": "r10",
+     "label": "Discount rate 10%",
+     "start": [
+      4.15,
+      5.53
+     ]
+    },
+    {
+     "key": "r14",
+     "label": "Discount rate 14%",
+     "start": [
+      3.45,
+      4.87
+     ]
+    },
+    {
+     "key": "one count tells little: .25/.33/.42",
+     "label": "one count tells little: .25/.33/.42",
+     "start": [
+      2.8,
+      3.83
+     ],
+     "weak": [
+      1.92,
+      2.57
+     ],
+     "chance": 0.291
+    },
+    {
+     "key": "one count tells more: .10/.30/.90",
+     "label": "one count tells more: .10/.30/.90",
+     "start": [
+      5.67,
+      7.97
+     ],
+     "weak": [
+      1.03,
+      1.37
+     ],
+     "chance": 0.232
+    },
+    {
+     "key": "odds before the review: .30/.45/.75",
+     "label": "odds before the review: .30/.45/.75",
+     "start": [
+      3.38,
+      4.69
+     ],
+     "weak": [
+      1.37,
+      1.83
+     ],
+     "chance": 0.387
+    }
+   ]
+  },
+  "Weak": {
+   "chance": 0.709,
+   "start": [
+    1.4,
+    1.87
+   ],
+   "fair": 1.62,
+   "odds": [
+    0.654,
+    0.312,
+    0.034,
+    0.0
+   ],
+   "signal": "Avoid",
+   "withidea": [
+    1.48,
+    1.97
+   ]
+  }
+ },
+ "need": {
+  "value": 0.1508,
+  "top": 0.1098
+ }
+}

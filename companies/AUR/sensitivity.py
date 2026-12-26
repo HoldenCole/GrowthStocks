@@ -1,0 +1,57 @@
+"""Reruns every formula of the AUR model with one change at a time. The price path and the multiples are solved again each time. Writes data/processed/reruns.json for the WhatIf tab, and event.json. Run it, then rebuild."""
+import sys, json, datetime as dt; from pathlib import Path
+R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict')]
+from evaluator import *
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import path as PATH
+GOOD = np.array([.20, .35, .70]); LITTLE = np.array([.25, .33, .42]); IDEA = .70; DAY = dt.date(2027, 3, 15); OWN = np.array([1.33, 3.04, 7.59])
+def main():
+    s = Workbook('AUR'); s.cases(); G = {k: s.m.wb['Inputs'][v.split('!')[1].replace('$', '')].value for k, v in s.meta['G'].items() if k in ('zl', 'zh', 'zr', 'mos')}; fr = s.pub['frontier']; c3 = np.arange(3); A = s.odds
+    def case(ch, odds=None, me=None, bear=None, rec=None, cap=None, t=0., **kw):
+        sc, sr = s.pick({}, c3); sc = {k: np.array(v, float) for k, v in sc.items()}; sr = {k: np.array(v, float) for k, v in sr.items()}
+        for k, f in ch.items(): d = sc if k in sc else sr; d[k] = np.asarray(f(d[k].copy()) if callable(f) else np.broadcast_to(np.asarray(f, float), d[k].shape), float)
+        z, g = PATH.solve(s, sc, sr, tol=1e-4, **kw); assert g < 1e-3, ('path not settled', ch.keys(), g)
+        with np.errstate(**QUIET):
+            v = np.array(s.value('val'), float); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; pv5 = s.value('pvexit'); p5 = np.maximum(np.array(s.value('p5'), float), sc['br_fl']); at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5')
+            if bear is not None: p5[0] = bear*s.price; v[0] = p5[0]/(1+sc['wacc'][0])**s.value('y5')[0]
+            V = [v+sc['w_exit']*(at(x)-pv5) for x in (G['zl'], 1, G['zh'])]; y = float(s.value('y5')[0])
+            if cap is not None and p5[2] > cap*s.price: f = cap*s.price/p5[2]; V = [x*np.array([1, 1, f]) for x in V]; v = V[1]; p5 = p5*np.array([1, 1, f])
+            if rec is not None: p5 = np.array(rec)*s.price; v = p5/(1+sc['wacc'])**y; z_ = s.pub['zone']['w']; V = [v*z_[0]/z_[1], v, v*z_[2]/z_[1]]
+        q = A if odds is None else np.array(odds, float); q = q/q.sum(); me = fr['me'] if me is None else me; w = sc['wacc'][1]; pv = fr['px']/(1+w)**fr['yr']; up = (1+w)**t
+        fair = [up*(me*pv+(1-me)*float(x@q)) for x in V]; px5 = me*pv*(1+w)**y+(1-me)*float(p5@q); top = min(fair[2], px5/(1+G['zr'])**(y-t)); low = min(fair[0], top*(1-G['mos']))
+        return dict(cases=[round(float(x)*up, 2) for x in v], weighted=round(float(v@q)*up, 2), fair=round(fair[1], 2), start=[round(float(low), 2), round(float(top), 2)], p5=[round(float(x), 2) for x in p5], shares31=[round(float(x)) for x in s.row('sh', 5)], rev31=[round(float(x)) for x in s.row('rev', 5)], raised=[round(float(sum(s.row('raise_s', k)+s.row('raise_x', k) for k in range(6))[j])) for j in range(3)])
+    lab = lambda r: 'Start buying or better' if s.price <= r['start'][1]+.005 else 'Watch' if s.price <= 1.25*r['start'][1] else 'Avoid'
+    al = lambda f, a=1: (lambda v: np.concatenate([v[:a], f(v[a:])])); TR = ('t1', 't2', 't3', 't4', 'own_cap'); mul = lambda x, a=1: {k: al(lambda v: v*x, a) for k in TR if k != 'own_cap'}
+    def late(v): return np.concatenate([v[:2], (v[1:2]+v[2:3])/2, v[2:-1]])       # everything after 2027 comes a year later
+    U = lambda b, a=None: (A[0]-(b-A[2]) if a is None else a, 1-b-(A[0]-(b-A[2]) if a is None else a), b)
+    T = [('now', 'Model as it stands', {}, {}), ('bear1', 'Bear case certain', {}, dict(odds=(1, 0, 0), me=0.)), ('base1', 'Base case certain', {}, dict(odds=(0, 1, 0), me=0.)), ('bull1', 'Bull case certain', {}, dict(odds=(0, 0, 1), me=0.)), ('idea1', 'With the big idea at 1%', {}, dict(me=.01)), ('b75', 'Bull 7.5%, the exact count, bear 58.5%', {}, dict(odds=U(.075))), ('b7', 'Bull 7%, bear 59%, as before the review', {}, dict(odds=U(.07))),
+      ('o_avg', 'Odds as counted, no move by me: 62.2%, 30.4% and 7.5%', {}, dict(odds=(.6217, .3037, .0746))), ('o_like', 'Odds from the 24 like companies alone: 87.5%, 12.5%, 0%', {}, dict(odds=(.875, .125, 0), me=0.)), ('o_size', 'Odds from the 114 cases of loss-makers alone: 37%, 48% and 15%', {}, dict(odds=(.3684, .4825, .1491))), ('b5', 'Bull 5%, bear 61%', {}, dict(odds=U(.05))), ('b10', 'Bull 10%, bear 56%', {}, dict(odds=U(.10))),
+      ('t-', 'Trucks 25% fewer from 2027', mul(.75), {}), ('t+', 'Trucks 25% more from 2027', mul(1.25), {}), ('late', 'Trucks a year later after 2027, spending unchanged', {k: late for k in ('t1', 't2', 't3', 't4')}, {}) , ('p-', 'Price a mile 15% lower from 2028', dict(ds_p=al(lambda v: v*.85, 2)), {}), ('p+', 'Price a mile 15% higher from 2028', dict(ds_p=al(lambda v: v*1.15, 2)), {}),
+      ('pf', 'Price a mile held flat after 2031, in all cases', dict(ds_p=lambda v: np.concatenate([v[:6], np.repeat(v[5:6], 5, 0)])), {}), ('pay0', 'Pay of remote staff never rises, as before the review', dict(pay=1.), {}), ('oem15', 'Truck makers and suppliers take 15% of the price, not 8%', dict(oem=.15), {}), ('fl12', 'Bear floor at 12% of today, both lists weighted', dict(br_fl=[.43, 0, 0]), {}), ('no36', 'No industry cut in 2036', {}, dict(r10=1.)), ('m-', 'Miles a truck 10% lower', dict(ds_mi=al(lambda v: v*.9), ow_mi=al(lambda v: v*.9)), {}), ('kit+', 'Kit rent 0.05 a mile higher', dict(kit_fee=al(lambda v: v+.05)), {}), ('k2+', 'Second kit costs $100,000 more', dict(kit2=lambda v: v+.1), {}), ('oem+', 'Truck makers and suppliers take 20% of the price, not 8%', dict(oem=.20), {}), ('tps', 'One remote seat watches half as many trucks', dict(tps=al(lambda v: v/2)), {}), ('claim', 'Claims cost twice as much', dict(claims=al(lambda v: v*2)), {}),
+      ('rd+', 'Research and overhead 15% higher', dict(rd=al(lambda v: v*1.15), sg=al(lambda v: v*1.15)), {}), ('rd-', 'Research and overhead 15% lower', dict(rd=al(lambda v: v*.85), sg=al(lambda v: v*.85)), {}), ('sbc+', 'Stock pay 25% higher', dict(sbc_d=al(lambda v: v*1.25), buyback=al(lambda v: v*1.25)), {}),
+      ('flat', 'New shares all sell at today\'s price, no discount', {}, dict(flat=True, cut=1.)), ('cut', 'New shares sell 20% under the market path', {}, dict(cut=.8)), ('early', 'Base and bear sell twice as much early (2027 and 2028)', dict(eq_raise=lambda v: v*np.array([2, 2, 1])), {}), ('bull0', 'Bull shares as in the first run (1.13 times)', dict(eq_raise=lambda v: np.where(np.arange(3) == 2, np.array([40, 700, 500]+[0]*8)[:, None], v)), {}),
+      ('w5', 'Value from 2031 only', dict(w_exit=[0, 1, 1], w_cust=[1, 0, 0]), {}), ('w10', 'Value from 2036 only', dict(w_exit=[0, 0, 0], w_cust=[1, 1, 1]), {}), ('peer', 'My own named peers set the multiples: 1.3, 3.0 and 7.6 times sales in 2031 and 2036', dict(exit_s5=OWN, exit_s10=OWN), dict(mult=False)), ('peer5', 'The same, but only in 2031', dict(exit_s5=OWN), dict(mult=False)), ('x-', 'Multiples a quarter lower', {}, dict(scale=.75)), ('noind', 'Multiples without the industry cut', {}, dict(ratio=1.)),
+      ('bear27', 'Bear as good as the record of all small loss-makers (0.27 of today)', {}, dict(bear=.27)), ('bull7', 'Bull price in 2031 held at the best of the 114 (7.0 times today)', {}, dict(cap=7.02)), ('rec', 'All cases do as the record: 0.22, 1.26 and 4.56 times today', {}, dict(rec=[.217, 1.255, 4.563])), ('r10', 'Discount rate 10%', dict(wacc=.10), {}), ('r14', 'Discount rate 14%', dict(wacc=.14), {})]
+    out = []
+    for k, l, ch, kw in T:
+        r = case(ch, **kw)
+        r = {a: b for a, b in r.items() if a not in ('key', 'label')}; r['signal'] = lab(r); out.append(dict(key=k, label=l, **r)); print(f"{k:7s} {r['cases']} w {r['weighted']} fair {r['fair']} start {r['start']} {r['signal'][:5]} p5 {r['p5']} sh {r['shares31']} raised {r['raised']}")
+    now = out[0]; assert abs(now['start'][1]-s.pub['zone']['start'][2]) < .03 and abs(now['start'][0]-s.pub['zone']['start'][0]) < .03, ('published range not reproduced', now['start'], s.pub['zone']['start'])
+    first = lambda L, *n: next((b for b, l in L if l in n), None); B = [(round(float(b), 3), lab(case({}, odds=U(b)))) for b in np.arange(.02, .16, .005)]; bw, bs = first(B, 'Watch', 'Start buying or better'), first(B, 'Start buying or better'); print('bull odds for Watch', bw, 'Start', bs)
+    F = [(round(float(f), 2), lab(case(mul(f)))) for f in np.arange(.6, 1.5, .05)]; tw, ts = first(F, 'Watch', 'Start buying or better'), first(F, 'Start buying or better'); print('truck factor for Watch', tw, 'Start', ts)
+    t = (DAY-dt.date.fromisoformat(s.pub['date'])).days/365; me = fr['me']; c = (1-me)*float(A@GOOD)+me*IDEA; EV = {}
+    for name, g, i in (('Good', GOOD, IDEA), ('Weak', 1-GOOD, 1-IDEA)):
+        o = A*g; m = me*i/((1-me)*o.sum()+me*i); r = case({}, odds=o, me=m, t=t); m1 = .01*i/(.99*o.sum()+.01*i); n = case({}, odds=o, me=m1, t=t); q = o/o.sum()*(1-m); EV[name] = dict(chance=round(c if name == 'Good' else 1-c, 3), start=r['start'], fair=r['fair'], odds=[*[round(float(x), 3) for x in q], round(m, 4)], signal=lab(r), withidea=n['start']); print(name, EV[name])
+    v = case({}); lo, hi = A[2], .6
+    def solve(f, lo=.0, hi=.6):
+        for _ in range(30): mid = (lo+hi)/2; lo, hi = (lo, mid) if f(case({}, odds=U(mid))) >= s.price else (mid, hi)
+        return round(hi, 4)
+    need = dict(value=solve(lambda r: r['weighted']), top=solve(lambda r: r['start'][1])); print('bull odds needed', need)
+    TT = {k: (l, ch, kw) for k, l, ch, kw in T}; FL = []
+    for k in [x[0] for x in T if x[0] not in ('bear1', 'base1', 'bull1')]:
+        l, ch, kw = TT[k]; kw = dict(kw); o = np.array(kw.pop('odds', A))*GOOD; r = case(ch, odds=o, t=t, **kw); FL.append(dict(key=k, label=l, start=r['start'])); j = next(x for x in out if x['key'] == k); j['after_good'] = r['start']; j['word'] = j['signal'] if j['signal'] != 'Avoid' else 'Watch, after good news' if r['start'][1] >= s.price else 'Avoid'; print(j['word'], j['start'],'  after good news,', k, r['start'], 'holds' if r['start'][1] >= s.price else 'MISSES')
+    for nm, g in (('one count tells little: .25/.33/.42', LITTLE), ('one count tells more: .10/.30/.90', np.array([.10, .30, .90])), ('odds before the review: .30/.45/.75', np.array([.30, .45, .75]))): r = case({}, odds=A*g, t=t); wk = case({}, odds=A*(1-g), t=t); FL.append(dict(key=nm, label=nm, start=r['start'], weak=wk['start'], chance=round(float(A@g), 3))); print('  after good news,', nm, r['start'], 'weak', wk['start'], round(float(A@g), 3))
+    EV['Good']['flips'] = FL
+    (PATH.P/'reruns.json').write_text(json.dumps(dict(rows=out, bull_watch=bw, bull_start=bs, truck_watch=tw, truck_start=ts, event=EV, need=need), indent=1))
+    lt = FL[-3]
+    (PATH.R/'companies/AUR/event.json').write_text(json.dumps(dict(what='Aurora reports how many trucks work with nobody inside (good = 150 or more)', when='with the full-year results, or the statement on the 28 February goal if that comes later. The cut-off of 15 March 2027 is my own. The results are expected around 10 February, before the goal is due, and the date is not confirmed', by='2027-03-15', chance=round(c, 2), win=EV['Good']['start'], lose=EV['Weak']['start'], note=f"No count by 15 March is weak. Ranges are in the money of that day. If one count tells little about 2031, the range after a good count is ${lt['start'][0]:.2f} to ${lt['start'][1]:.2f}, and ${lt['weak'][0]:.2f} to ${lt['weak'][1]:.2f} after a weak one."), indent=1))
+big_stack(main)

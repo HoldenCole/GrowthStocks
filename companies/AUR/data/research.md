@@ -79,7 +79,7 @@ Sales of $82M in 2021 and $68M in 2022 were paid development for Toyota, now end
 | Launch in late 2023 | July 2021 | 1 May 2025 |
 | Sales of $123M in 2025, $622M in 2026, $2,012M in 2027 | July 2021 | $3M, about $9M, goal now about $200M |
 | $850M more is enough to reach positive cash flow | March 2024 | About $1.6B of shares sold since, and more is needed (I) |
-| Over $1.3B of sales in 2028, 70% gross margin | March 2024 | Consensus $730M. 60% is now the goal for 2030 |
+| Over $1.3B of sales in 2028, 70% gross margin | March 2024 | Consensus $730M. The CFO said in September 2026: over 60% on the way to 70%, which might take a year longer. So delayed, not dropped |
 | Launch by the end of 2024 | 2024 | Moved in October 2024 to April 2025; about kept |
 | 200 trucks by the end of 2026 | February 2026 | Now the end of February 2027 |
 | Gross margin at zero by the end of 2026 | February 2026 | Now the first half of 2027, at about 500 trucks |
