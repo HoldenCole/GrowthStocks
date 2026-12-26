@@ -16,12 +16,12 @@ COMPANIES = {
     programmes='tc_book tc_conv cu sp_s bo_n oth ir_c ge_sh vi_c es v_am v_ir v_vis writeoff other_claims',    # same plants, own glass and defence buyers; unit cost falls with this volume
     drones='dr_u dr_p',                                                            # another market with another customer
     missile='ng_p ng_u ng_c'),                                                     # one Army decision between competitors
-    overhead='f_mfg rd sg', size='sbc_pct capex_core_p ar_pct ap_pct ocl_pct inv_pct'),
+    overhead='f_mfg rd sg', size='sbc_pct capex_core_p ar_pct ap_pct ocl_pct inv_pct eq_raise'),
  'EOS': dict(main='kuwait', why='Kuwait with the MARSS business, weapon stations and lasers are drawn apart, not all from the same case.', groups=dict(
     kuwait='kw_pct kw_c kw_dmg ma_book ma_conv ma_turn ma_c other_claims oneoff',  # MARSS delivers Kuwait, and other countries wait to see if it works
     weapons='rw_book rw_conv rw_turn df_c at_rev sp_rev',                          # German, Australian and Gulf vehicle orders; the ATS software goes onto these stations
     lasers='hl_book hl_conv'),                                                     # Dutch follow-on order and the UAE venture
-    overhead='opex', size='capex_core_p capex_dev_d ar_pct inv_pct oca_pct ap_pct cl_pct ocl_pct', weights=True),
+    overhead='opex', size='capex_core_p capex_dev_d ar_pct inv_pct oca_pct ap_pct cl_pct ocl_pct eq_raise', weights=True),
  'ASTS': dict(main='fleet', why='The satellite fleet and its cost, phone use with pay per user, and government work are drawn apart, not all from the same case.', groups=dict(
     fleet='nl lp bp wip cx_o bl grant',                                            # more launches bring cost down; the grant is paid as satellites fly
     use='us_ph us_ac in_sub in_ac gbu us_net in_net mc xc_var',                    # one rival, SpaceX, decides both how many use AST and what carriers pay
