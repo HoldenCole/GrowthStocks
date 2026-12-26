@@ -14,6 +14,8 @@
 | 4 | Socionext (Tokyo), chips designed to order | [¥1,852.5](https://stockanalysis.com/quote/tyo/6526/statistics/), 25 Dec | ¥332B | 13% | 29% | [China is 40% of sales](https://stockanalysis.com/quote/tyo/6526/revenue/), and gross margin is falling |
 | 5 | Codexis (US), enzymes that build gene-silencing drugs | [$1.12](https://stockanalysis.com/stocks/cdxs/statistics/), 24 Dec | $141M | 15% | 39% | [No long-term supply deal is signed](https://finviz.com/news/422348/codexis-delivers-a-margin-led-beat-but-slipping-eco-synthesis-deal-timelines-leave-a-sub-1-stock-waiting-for-proof), and the target slipped to 2027 |
 
+**Correction, 26 December 2026, after full research:** Codexis's last 12 months of sales include a one-time $37.8M from Merck. Without it sales were $50.5M, against $52.9M a year before. The 67% growth in the table is not real, and the 15% and 39% returns below rest on too high a base. See [the research](../../companies/CDXS/data/research.md).
+
 **Your call: Omada Health** ([page](../ideas/OMDA.md), $11.25). It has the best return of all: 28% middle, 41% good. But it sells health coaching, a weak fit for a "sci-fi" list, and [two Cigna units were 63% of third-quarter sales](https://www.sec.gov/Archives/edgar/data/0001611115/000162828026071654/omda-20260930.htm).
 
 ## How each sum was done
