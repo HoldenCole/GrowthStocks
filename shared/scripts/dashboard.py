@@ -135,7 +135,7 @@ def main():
         if not c.exists() or t in RULES['manual'] and RULES['manual'][t].get('off'): continue
         miss=sorted({v for k,v in NEED.items() if not (c/k).exists()})
         if miss:
-            pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),state='Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
+            pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),state=RULES.get('waiting',{}).get(t) or 'Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
         d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
     on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
     for i,d in enumerate(on): d['rank']=i+1; q=prev.get(d['t'],{}); d['was']=int(q['rank']) if q.get('rank') else None
