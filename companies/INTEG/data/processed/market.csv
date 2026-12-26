@@ -1,0 +1,14 @@
+step,number,unit,how,type,source_url
+"Above-knee amputations, US, 2001 to 2014",362867,operations,"national hospital sample; about 25,900 a year",reported,https://pubmed.ncbi.nlm.nih.gov/41084122/
+of which suit an implant,8444,patients,"age 22 to 65, no blocked vessels, infection or spread cancer; 14 years",reported,https://pubmed.ncbi.nlm.nih.gov/41084122/
+"New US candidates a year, thigh",603,patients a year,"8,444 / 14",inference,https://pubmed.ncbi.nlm.nih.gov/41084122/
+"New US candidates a year, upper arm",142,patients a year,outside the present label,reported,https://pubmed.ncbi.nlm.nih.gov/41084122/
+Leg amputees with skin trouble,36,percent,124 patients,reported,https://pubmed.ncbi.nlm.nih.gov/21290085
+"New US patients a year with socket trouble, thigh",217,patients a year,603 x 36%,inference,https://pubmed.ncbi.nlm.nih.gov/41084122/
+"Living US candidates, thigh",18000,patients,603 x about 30 years; my assumption on years,inference,https://pubmed.ncbi.nlm.nih.gov/41084122/
+of which with socket trouble,6500,patients,"18,000 x 36%",inference,https://pubmed.ncbi.nlm.nih.gov/41084122/
+"Integrum first operations in the US, last 12 months",127,operations,,reported,https://storage.mfn.se/82dbc554-fa19-4d23-bc19-411b4b02ffb3/integrum-interim-report-august-october-2026-final.pdf
+"Living with limb loss, US, 2019",2309000,people,"668,538 by injury; leaves out military and veterans",reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11734033/
+"Implants ever, all makers, world",10000,patients,an estimate in a 2025 review,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC11943540/
+"Europe, candidates a year",MISSING,,no count found,,
+"World operations a year, all makers",MISSING,,no count found,,
