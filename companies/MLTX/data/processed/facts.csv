@@ -1,0 +1,50 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Price,14.45,USD,2026-12-24,reported,https://stockanalysis.com/stocks/mltx/,shared price file
+2,June close high,22.16,USD,2026-06-22,reported,https://stockanalysis.com/stocks/mltx/,
+3,October close low,9.55,USD,2026-10-16,reported,https://stockanalysis.com/stocks/mltx/,
+4,"Shares outstanding, Class A",85.107,million,2026-11-01,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+5,"Full share count, treasury method",86.61,million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+6,Cash and securities,498.5,USD million,2026-09-30,reported,https://stockanalysis.com/news/pr/87-moonlake-reports-third-quarter-2026-financial-results-and-provides-a-business-update/,
+7,Loan drawn,100,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+8,Loan end charge,6.95,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+9,Loan rate floor,8.45,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,or prime plus 1.45
+10,Operating cash use,185.2,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+11,Net loss,211.1,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+12,Research cost,68.9,USD million,Q3 2026,reported,https://stockanalysis.com/news/pr/87-moonlake-reports-third-quarter-2026-financial-results-and-provides-a-business-update/,includes about 17 milestone
+13,Office cost,11.0,USD million,Q3 2026,reported,https://stockanalysis.com/news/pr/87-moonlake-reports-third-quarter-2026-financial-results-and-provides-a-business-update/,
+14,Tax losses,403.5,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm,
+15,"Runway end, middle of",2028,year,2026-11-04,guidance,https://stockanalysis.com/news/pr/87-moonlake-reports-third-quarter-2026-financial-results-and-provides-a-business-update/,
+16,FDA decision date,2027-09-30,date,2026-12-15,reported,https://stockanalysis.com/news/pr/369207-moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-trial-in-palmoplantar-pustulosis/,standard review
+17,VELA-1 main gap,17,points,week 16,reported,https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab,p<0.001
+18,VELA-2 main gap,9,points,week 16,reported,https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab,"p=0.053, missed"
+19,"VELA-2 gap, treatment policy",10.3,points,week 16,reported,https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab,p=0.033
+20,VELA-2 dummy HiSCR75,25.6,percent,week 16,reported,https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab,
+21,One-year HiSCR75,67.2,percent,2026-06-21,reported,https://stockanalysis.com/news/pr/80611-moonlake-announces-week-52-results-of-sonelokimab-from-its-phase-3-vela-program-in-hidradenitis-suppurativa-and-confirms-investor-day-on-june-22-2026,"as observed, 396 people"
+22,One-year HiSCR75 if all missing fail,47.6,percent,2026-06-21,inference,https://stockanalysis.com/news/pr/80611-moonlake-announces-week-52-results-of-sonelokimab-from-its-phase-3-vela-program-in-hidradenitis-suppurativa-and-confirms-investor-day-on-june-22-2026,"0.672*396/559, rough"
+23,"Oral thrush, sonelokimab",7.3,percent,week 16,reported,https://www.biospace.com/press-releases/moonlake-immunotherapeutics-reports-on-week-16-results-of-the-vela-phase-3-hidradenitis-suppurativa-program-with-the-nanobody-sonelokimab,dummy 0.4
+24,"Bimzelx oral thrush, BE HEARD I",4.4,percent,week 16,reported,https://www.ucb.com/newsroom/press-releases/article/bimekizumab-phase-3-data-in-hidradenitis-suppurativa-show-clinically-meaningful-deep-and-maintained-response-over-48-weeks,BE HEARD II 6.7
+25,Like cases approved at first decision,4,of 9,2018 to 2026,inference,precedents.csv,"one hit, one miss"
+26,Autoimmune filings approved in the end,94.1,percent,2011 to 2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,202 filings
+27,Autoimmune phase 3 to filing,65.3,percent,2011 to 2020,reported,https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf,
+28,Bimzelx sales,2227,EUR million,2025,reported,https://www.ucb.com/sites/default/files/2026-02/ucb_fy_25_facts_figures_fy25.pdf,
+29,Bimzelx sales,1528,EUR million,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,
+30,Bimzelx HS part,33,percent,H1 2026,reported,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,
+31,Bimzelx HS sales,504,EUR million,H1 2026,inference,https://www.ucb.com/sites/default/files/2026-07/260729_HY%20Management%20Report_2026-EN.pdf,33% of 1528
+32,"HS patients on biologics, five countries",68000,people,2025-10,reported,https://www.ucb.com/sites/default/files/2026-02/ucb_fy_25_facts_figures_fy25.pdf,about 55000 a year before
+33,HS market,5,USD billion,2030,guidance,https://www.ucb.com/sites/default/files/2026-02/ucb_fy_25_facts_figures_fy25.pdf,UCB outlook
+34,HS patient growth,20,percent,2026-06,reported,https://www.ucb.com/sites/default/files/2026-10/261001_UCB_Capital_Market_Call_BIMZELX_EADV-FINAL.pdf,year on year
+35,Bimzelx dynamic share in HS,34,"percent, at least",2026-06,reported,https://www.ucb.com/sites/default/files/2026-10/261001_UCB_Capital_Market_Call_BIMZELX_EADV-FINAL.pdf,
+36,Bimzelx share among US advanced-treated HS patients,25,percent,2026-09,reported,https://www.spherixglobalinsights.com/83-of-dermatologists-see-extreme-unmet-need-in-severe-hidradenitis-suppurativa-as-bimzelx-overtakes-humira-nears-cosentyx-and-pipeline-interest-surges/,survey of 103 dermatologists
+37,Medicare price of Cosentyx from 2028,2600,USD per 30 days,2028-01-01,reported,https://www.manatt.com/insights/newsletters/health-highlights/cms-announces-negotiated-prices-for-ipay-2028-selected-drugs,2025 gross cost 7835
+38,Consensus sales,22.8,USD million,2027,consensus,"FMP connector, file data/raw/fmp_estimates.json",10 analysts
+39,Consensus sales,120.4,USD million,2028,consensus,"FMP connector, file data/raw/fmp_estimates.json",9 analysts
+40,Consensus sales,467.4,USD million,2029,consensus,"FMP connector, file data/raw/fmp_estimates.json",4 analysts
+41,Consensus sales,865.6,USD million,2030,consensus,"FMP connector, file data/raw/fmp_estimates.json",4 analysts
+42,Consensus operating profit,167.7,USD million,2030,consensus,"FMP connector, file data/raw/fmp_estimates.json",4 analysts
+43,Price target average,35,USD,2026-12-26,consensus,"FMP connector, file data/raw/fmp_estimates.json",24 to 50
+44,Milestones that can still fall due to Merck KGaA,339.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm,
+45,US cover for biologics,12,years,from approval,reported,https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm,to about September 2039
+46,Composition patent end,2032,year,May,reported,https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm,before extensions
+47,Largest holder,19.7,percent,2026-06-25,reported,https://www.sec.gov/Archives/edgar/data/1821586/000092189526001697/xslSCHEDULE_13D_X02/primary_doc.xml,BVF
+48,Shares sold short,7.37,million,late 2026,reported,https://stockanalysis.com/stocks/mltx/statistics/,13.55% of float
+49,"Reported refused offer, at least",3000,USD million,2025-06,reported,https://www.fiercebiotech.com/biotech/merck-made-3b-plus-offer-moonlake-and-could-revive-interest-late-phase-biotech-ft,secondary: press

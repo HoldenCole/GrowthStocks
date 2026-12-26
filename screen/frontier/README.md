@@ -291,7 +291,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price | State |
 |---|---|---|---|
-| MoonLake (MLTX, Nasdaq; run from Zug) | A tiny antibody for skin and joint disease | $14.45 | Full research under way. Rough range $18.43 to $30.25, or $11.58 to $19.07 at harsher odds. One of two main trials narrowly missed its stricter count. FDA decision by 30 September 2027 |
+| MoonLake (MLTX, Nasdaq; run from Zug) | A tiny antibody for skin and joint disease | $14.45 | Waiting after [research](../../companies/MLTX/data/research.md). Rough range $7.89 to $11.34, down from $18.43 to $30.25: the quick sum left out launch losses and new shares. It leans strict; with a buyer and the company's own spending plan the top is about $14. A second drug of a known kind, so not really a frontier company. Look again after the joint disease trial in the first quarter of 2027, or near $11 |
 | Sensirion (SENS, Zurich) | Chips that measure gas, air flow and leaks | CHF 84.20 | Full research under way. Rough range CHF 77 to 115. A good company, not a frontier one |
 | Idorsia (IDIA, Zurich) | Sleep pill, heart attack pen, lupus pill | CHF 3.17 | Wait for two trials in the first half of 2027. Rough range CHF 2.49 to 4.26, but CHF 1.33B of debt |
 | Pharvaris (PHVS, Nasdaq) | A pill for sudden swelling attacks | $31.04 | Look again near the FDA decision on 23 April 2027. Rough range $21.60 to $34.50; success is mostly in the price |
