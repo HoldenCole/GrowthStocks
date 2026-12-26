@@ -154,6 +154,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 - **BioAge Labs (BIOA):** One inflammation pill and a pile of cash, not a frontier company yet. Its first idea, drugs that slow aging, has no trial behind it and no sourced size. The page stays, because the buying range is still useful if the price falls.
 - **Parrot (PARRO):** A real maker of small army drones, not a frontier company. I found no source for something much bigger than my good case.
 - **3-D Matrix (7777):** A real, profitable gel that stops bleeding, not a frontier company. I found no source for something much bigger than my good case.
+- **ST Pharm (237690):** A real maker of gene-drug ingredients, not a frontier company. No plan, order or site points to something much bigger than my good case.
 - **Keros Therapeutics (KROS):** Cash, a royalty on a blood drug that follows an approach already on sale, and a muscle drug with about one chance in twenty. Not a frontier company, and even my bull case grows 14% a year. The page stays as a cheap special case, because the price is inside my start-buying range.
 - **Immunocore (IMCR):** Too slow: 14.8% a year even in my bull case, under the 15% floor.
 - **PROCEPT BioRobotics (PRCT):** A good robot for one common operation, not a frontier company. No trial goes beyond the prostate, and I found no source for something much bigger than my bull case.
