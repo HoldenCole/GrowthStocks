@@ -33,7 +33,7 @@ def main(a):
     jobs = []
     if 'prices' in kinds:
         for t in tk:
-            s = U[t][2]; page = 'stocks/'+t.lower() if s[0]=='s' else 'quote/'+U[t][2][2:].lower().split('-')[0]+'/'+t
+            s = U[t][2]; page = 'stocks/'+t.lower() if s[0]=='s' else 'quote/'+U[t][2][2:].split('-',1)[0].lower()+'/'+U[t][2].split('-',1)[1]
             jobs += [(f'px_{t}.json', f'https://stockanalysis.com/api/symbol/{s}/history?range=5Y&period=Daily'),
                      (f'stats_{t}.html', f'https://stockanalysis.com/{page}/statistics/'),
                      (f'consensus_{t}.html', f'https://stockanalysis.com/{page}/forecast/'), (f'overview_{t}.html', f'https://stockanalysis.com/{page}/')]

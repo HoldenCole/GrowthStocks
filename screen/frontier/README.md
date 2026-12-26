@@ -247,6 +247,16 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | uniQure (QURE, Nasdaq) | One-time gene therapy put into the brain for Huntington's disease | $19.09 | Full research under way. FDA decision due 1 May 2027 |
 | Tempus AI (TEM, Nasdaq) | Reads cancer genes, and sells the data to drug makers | $66.57 | Waiting after [research](../../companies/TEM/data/research.md). Rough range $34.23 to $52.52. Growth without purchases is about 23%; about three quarters of sales are lab tests. Look again after the late-February report, which will show the Personalis purchase, or below about $53 |
 
+## Thirteenth search: who buys with their own money?
+
+[Full page](insiders.md), [all inputs](insiders.csv). It read 10,587 US purchase lines and the Swedish register, and parts of other countries' lists. **Insider buying is a weak sign:** half of the small companies in my count lost 18% or more afterwards. None is a clear buy. No purchase changes a view on a name we cover. Insulet has the clearest support: two directors and the chief executive bought near today's price.
+
+| Name | What it does | Price | State |
+|---|---|---|---|
+| Quanterix (QTRX, Nasdaq) | Finds traces of brain proteins in blood, for Alzheimer's tests | $2.57 | Full research under way. Sales are falling and the chief executive left |
+| Integrum (INTEG B, Stockholm) | Artificial limbs fixed to the bone, with nerve links in trials | SEK 12.50 | Full research under way. Sales rose 47% last quarter, but it is worth only about US$35M |
+| Larimar (LRMR, Nasdaq) | Puts a missing protein back in a rare nerve disease | $2.85 | Look again when the FDA accepts its filing, early 2027 |
+
 ## Are my valuations too low?
 
 Yes, somewhat. [calibration.md](calibration.md) compares 57 models with 3,404 past cases, [calibration_check.md](calibration_check.md) is a second reader's check, and [multiples.md](multiples.md) finds the cause.
