@@ -299,7 +299,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | MoonLake (MLTX, Nasdaq; run from Zug) | A tiny antibody for skin and joint disease | $14.45 | Waiting after [research](../../companies/MLTX/data/research.md). Rough range $7.89 to $11.34, down from $18.43 to $30.25: the quick sum left out launch losses and new shares. It leans strict; with a buyer and the company's own spending plan the top is about $14. A second drug of a known kind, so not really a frontier company. Look again after the joint disease trial in the first quarter of 2027, or near $11 |
 | Sensirion (SENS, Zurich) | Chips that measure gas, air flow and leaks | CHF 84.20 | Waiting after [research](../../companies/SENS/data/research.md). Rough range CHF 55.82 to 83.03, value 72.31. Look again after the yearly report on 16 March 2027 (good: range CHF 59.86 to 89.02), or near CHF 72. A good company, not a frontier one |
 | Idorsia (IDIA, Zurich) | Sleep pill, heart attack pen, lupus pill | CHF 3.17 | Wait for two trials in the first half of 2027. Rough range CHF 2.49 to 4.26, but CHF 1.33B of debt |
-| Pharvaris (PHVS, Nasdaq) | A pill for sudden swelling attacks | $31.04 | Look again near the FDA decision on 23 April 2027. Rough range $21.60 to $34.50; success is mostly in the price |
+| Pharvaris (PHVS, Nasdaq) | A pill for sudden swelling attacks | $31.04 | **Full research under way.** Look again near the FDA decision on 23 April 2027. Rough range $21.60 to $34.50; success is mostly in the price |
 | Huber+Suhner (HUBN, Zurich) | Cables, and light switches for AI computers | CHF 175.60 | Wait for a second large switch customer. Rough range CHF 130 to 194 |
 
 ## Are my valuations too low?
@@ -325,3 +325,15 @@ The main cause is the sale multiple in my middle cases: 3.5 times sales against 
 | Spire (SPIR, NYSE) | Small satellites that listen for weather, ships and planes | $8.12 | Full research under way. Rough range $5.11 to $7.54 |
 | Redwire (RDW, NYSE) | Parts for spacecraft, and drones | $6.32 | Too dear: $3.15 to $4.42 |
 | Kopin (KOPN, Nasdaq) | Tiny displays for helmets and sights | $2.80 | Too dear: $0.70 to $0.98 |
+
+## Eighteenth search: signed orders in the US
+
+[Full page](signed_orders.md), [all inputs](signed_orders.csv). It screened 3,682 US companies for signed work not yet delivered and read 94 one by one. **Nothing here to buy, and no new name earns a place.** The strict past test had six cases, too few to decide. In a wider one, 38 cases averaged +66% over three years against +27%, but only 47% beat their group: a few winners made the gap. These are quick sums, not models.
+
+| Company | What it does | Price | State |
+|---|---|---|---|
+| Fluence (FLNC, Nasdaq) | Large batteries for power grids | $6.45 | Rough range $4.38 to $6.65, $3.78 at the top with good odds halved. Look again after its first 2027 sales goal, about 3 February |
+| Applied Aerospace (AADX) | Structures for rockets, satellites and missiles | $8.57 | Rough range $6.37 to $9.76, but $435M of debt against $11M of cash |
+| WhiteFiber (WYFI) | Data centers for AI | $8.14 | Rough range $5.56 to $9.70; a stricter multiple cuts the top to $5.36 |
+| ERock (EROC) | Gas engines that power data centers | $8.77 | Too dear, and not frontier |
+| Energy Vault (NRGV, NYSE) | Grid storage | $3.34 | Too dear: $1.30 to $1.98 |
