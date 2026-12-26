@@ -95,6 +95,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'SENS':('Sensirion', None, 'a/SWX-SENS', 'CHF', 'IWM'),
  'KDK':('Kodiak AI', 1853138, 's/KDK', 'USD', 'IWM'),
  'NNE':('NANO Nuclear', 1923891, 's/NNE', 'USD', 'IWM'),
+ 'HYPR':('Hyperfine', 1833769, 's/HYPR', 'USD', 'IHI'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
