@@ -52,15 +52,17 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Check implied market share and implied terminal multiple against peers. Compare with consensus and explain gaps.
 - Every reason column says why, not just what. Sources are URLs or filing + table.
 
-## Year-five sale multiples (from 26 December 2026, same for every company outside drugs)
-Why: against 2,334 past prices ([multiples.md](../screen/frontier/multiples.md)) our base multiples ran too low and a few bulls too high. The bull multiples as a group are fine. This changes an input to the value, not the buying rule.
-1. **Set your own multiple first**, from named peers today. Never set it, in full or in part, from the model's own later cash flows: fair value counts those once already.
-2. **Look it up**: `python3 shared/scripts/fair_multiple.py GROWTH GROSS_MARGIN y|n` with year five's sales growth, gross margin and profit or loss of that case.
-3. **Base and bull.** Inside the quartiles: keep yours. Outside, above or below: use the table's middle. One exception: a fact about the company that growth and margin do not show (a contractor, a one-product firm, a cyclical business), backed by at least three named, sourced companies of that kind and their multiples. Then go halfway between yours and the middle (square root of the product).
-4. **Bear.** At least the lower quartile for the bear's own growth and margin, unless in that case the cash runs out or the company is wound up or sold for parts.
-5. **Shares, the other way.** Past companies grew their share count about 1.3 times in five years, the best fifth 1.2 times. If yours is lower in base or bull, raise it or give the company's own five-year record as the reason.
-6. **Halfway test.** Run the model once more with every base and bull multiple halfway between your own first multiple and the table's middle. If the word changes, say so in the first paragraph of the memo.
-Write the inputs down before you run the model. Keep what comes out. The table holds companies that lasted, US only, and explains about a fifth of the spread, so it flags a multiple and does not prove one.
+## Year-five sale multiples (second version, 26 December 2026, same for every company outside drugs)
+Why: against 1,864 past prices ([multiples.md](../screen/frontier/multiples.md), section 8) our base multiples ran too low for some companies and too high for others. This changes an input to the value, not the buying rule. The first version of this rule (a table with quartiles) ignored operating margins and is withdrawn.
+1. **Look it up**: `python3 shared/scripts/fair_multiple.py GROWTH_Y5 GROWTH_Y6 GROSS_MARGIN OPERATING_MARGIN`, for each case, with that case's own numbers. Operating margin is after stock pay and depreciation. Gross margin must count the full cost of making the product: if the company reports materials only, add the labor and factory cost first and say so.
+2. **Base and bull: use the middle it gives.** Not your own guess, not a blend, never a multiple from the model's own later cash flows.
+3. **One exception:** a fact about the company that growth and margins do not show, backed by at least three named, sourced companies of that kind and their multiples today. Then use the square root of (their middle times the formula's middle). Name it before you run the model. Power producers, miners and others that are priced on plant rather than sales do not use the formula at all: use named companies of their kind.
+4. **Bear:** 0.8 times the middle at the bear's own inputs; 0.5 times if the company loses money today on sales under $100M. If the bear is a wind-up or a break-up, keep that value instead.
+5. **Check the bear against the record** (table in section 8). Bear shares should grow at least 1.2 times in five years (1.5 for small loss-makers), and the bear's five-year worth should land near the row for its odds. If it is far off, look at bear sales first, then say why you leave it.
+6. **Shares.** Past companies grew their share count about 1.3 times in five years, the best fifth 1.2 times. If yours is lower in base or bull, raise it or give the company's own five-year record.
+7. **The chance of losing half.** One bear point cannot give it. Split the bear's odds: 23% of them lose half for an earner, 48% for a larger loss-maker, 84% for a small one, all of them above 20 times sales. State the result and that it comes from the record.
+8. **Show one test:** the word if you used your own named peers instead of the formula. If it differs, say so in the memo's first paragraph.
+Write the inputs down before you run the model, run it once, keep what comes out. The formula rests on US companies that lasted and explains about a third of the spread, so a single multiple can be far off.
 
 ## Verdict rule (same for every company)
 - **Buy more**: price in or below the buy-more range, and the facts in the memo still hold.

@@ -4,7 +4,7 @@
 
 **Closing every gap at once, the kind ones too, lifts the group's five-year price from 0.85 to about 1.15 times today's price if the past decade repeats (range 1.0 to 1.4). If the market rises only 5% to 7% a year, it is about 1.0 to 1.1 (range 0.8 to 1.35).** Fair value goes from 0.54 of the price to about 0.67, or 0.61 to 0.63 in the slower market. The average stock stays too dear in every version.
 
-Study of 26 December 2026. No model, rule or shared file was changed. Full table, each model's line and each stock's word: [multiples.csv](multiples.csv).
+Study of 26 December 2026. No model, rule or shared file was changed. Full table, each model's line and each stock's word: [multiples.csv](multiples.csv). **For a lookup use section 8, which replaces the first table.**
 
 ## 1. The table
 
@@ -95,7 +95,7 @@ In the 35 models that use both, weighted value is 0.48 of the price. On the sale
 |---|---|---|---|
 | 1. Guide: put base and bull EV/sales beside this table. Outside the quartiles, up or down, use the middle or give a reason that can be checked | 14 base cases below, 3 above | 0.94 | 0.56 |
 | 2. Guide: do not set the sale multiple from the model's own cash flows | Seven of ten such models are too low | in change 1 | in change 1 |
-| 3. Bear multiple at least the lower quartile, unless the cash runs out | Section 5 | 0.98 | 0.57 |
+| 3. Bear multiple at least the lower quartile, unless the cash runs out (replaced by section 8) | Section 5 | 0.98 | 0.57 |
 | 4. Drug models: give a buyout before approval its own odds and price | 16% of cases, average 1.98 | about 1.03 | about 0.61 |
 | 5. More shares in year five: base 2%, bull 9% | Section 5 | about 0.99 | about 0.60 |
 
@@ -110,6 +110,65 @@ I use the middle, not the average, in change 1. High averages come from winners,
 - AIRO moves most because it has the lowest base multiple, 0.8 times sales. Check it by hand first.
 
 **What I would not change:** bull multiples as a group, bull and bear odds, drug success odds, the discount rate, the cash-flow weight, and the 0.75 to 1.5 range (the record's quartiles are 0.56 and 1.74 times the middle). I would not lift all multiples by one factor. That would reward FRVO and QNT.
+
+## 8. A better lookup: thin margins, falling sales, and the bear
+
+Two people using the first table found that it runs too high for thin margins and for companies whose sales fall the year after. **They are right.** This section replaces the first table as a lookup, and changes 1 and 3 of section 7. I wrote it on past data alone, by 01:19 UTC on 26 December 2026, before looking at any of our companies. All numbers: [multiples_v2.csv](multiples_v2.csv).
+
+**The new lookup is one formula.** Middle EV/sales = 1.55 × e^(2.4 × growth + 1.5 × (gross margin − 20%) + 1.75 × operating margin). By hand, start at 1.55, then:
+
+- **Growth:** one third year five plus two thirds year six. Times 1.27 for each 10 points.
+- **Gross margin above 20%:** times 1.16 for each 10 points.
+- **Operating margin above zero** (after stock pay and depreciation): times 1.09 for each 5 points.
+- **Edges:** each growth counts from -20% to 60%, gross margin from 20% to 70%, operating margin from 0% to 30%. A loss counts as zero. The answer stops at 12, because past companies above that sold no higher.
+- **Quartiles:** 0.61 and 1.63 times the middle with an operating margin under 5%, 0.73 and 1.40 above it. The average is 1.44 and 1.16 times the middle.
+
+**It explains three times as much.** I fitted on 2013 to 2019 and tested on 2020 to 2025, then the reverse (1,864 rows, 336 companies; March 2026 has no next year yet).
+
+| | Spread explained in the years not used, two tests | Typical miss |
+|---|---|---|
+| First table | 14% and 9% | 1.76 and 1.60 times |
+| Best new table (growth mix, operating margin, gross margin) | 29% and 23% | 1.68 and 1.51 |
+| Formula, year just ended only | 19% and 16% | 1.73 and 1.60 |
+| Formula, next year only | 30% and 30% | 1.62 and 1.48 |
+| Formula, plain average of both | 30% and 28% | 1.66 and 1.50 |
+| Formula, growth mix, no operating margin | 28% and 31% | 1.72 and 1.49 |
+| **Formula, chosen** | **33% and 32%** | **1.63 and 1.43** |
+
+Drawing companies at random 300 times, the formula beat the first table every time. Company size, EBITDA in place of operating margin, and profit yes or no added nothing.
+
+- **Operating margin is V shaped.** Margins of 0% to 5% are the cheapest. Deep losses are not cheaper, because buyers paid for something else there. The first table ran 1.5 times too high at 0% to 5%, and 1.5 times too high where sales grew and then fell.
+- **Which growth?** Mostly the next year. Past buyers did not know it and still paid for it. Our models know their own forecast, which is closer to what a buyer expects, so the formula is if anything a little timid on growth.
+- **Cross-check of another reader's figures: about the same.** By EBITDA after stock pay, for companies growing 0% to 20%, I get 2.9 under 13% of sales, 3.6 at 13% to 20%, and 4.8 at 20% to 30% (reader: 2.9, 3.8, 4.9). For all growth rates: 3.5, 3.8 and 5.0.
+
+**Is the cliff sensible? No.** I have no past guesses of our own. As a stand-in I used the middle multiple of the same industry code five years earlier (1,157 rows). The table alone missed by 1.58 times, the cliff by 1.61, halfway by 1.65, the stand-in alone by 1.91. The cliff also jumped by over 25% in 9% of cases when the guess moved by 10%. Halfway would win only if our own guess misses by less than about 1.7 times. A careful guess may do that, but nobody has shown it. **So always use the formula's middle.** Keep the one exception for a named fact with three sourced companies, and then go halfway.
+
+**The bear.** 923 past cases outside drugs with sales over $20M, starts 2012 to 2021, dead and bought ones included. Mean of start years.
+
+| At the start | Cases | Lost half | Lost 65% | Lost 80% | Average worth, worst 25% / 30% / 35% / 40% |
+|---|---|---|---|---|---|
+| All | 923 | 18% | 14% | 9% | 0.38 / 0.44 / 0.50 / 0.55 |
+| Starts 2012 to 2016 | 356 | 16% | 13% | 9% | 0.42 / 0.48 / 0.54 / 0.60 |
+| Starts 2017 to 2021 | 567 | 21% | 15% | 8% | 0.35 / 0.41 / 0.46 / 0.50 |
+| Earning | 390 | 8% | 6% | 2% | 0.64 / 0.68 / 0.73 / 0.77 |
+| Loss, sales $100M or more | 284 | 17% | 13% | 7% | 0.46 / 0.53 / 0.59 / 0.67 |
+| Loss, sales under $100M | 249 | 36% | 27% | 19% | 0.18 / 0.22 / 0.26 / 0.31 |
+| Value over 20 times sales | 57 | 49% | 45% | 31% | 0.07 / 0.08 / 0.08 / 0.16 |
+
+Middle values are up to 0.07 higher and are in the file. The 2021 start is the worst year (38% lost half), 2016 the best (4%). Sales growth matters less: 28% lost half above 50% growth, 15% to 19% below.
+
+- **What the worst third sold for at the end:** value over sales 1.2 / 2.4 / 3.9 (quartiles and middle), average 3.1; EV/sales 2.3 in the middle. Dead ones count at their last price. I could not fill 17 of 305 (5 dead, 12 still listed). Sales were 1.4 times the start, shares 1.2 times.
+- **Set the bear multiple, do not floor it.** Use 0.8 times the formula's middle at the bear's own growth and margins, or 0.5 times if the company loses money today on sales under $100M. With the record's sales and shares, this rebuilds the worst third: 0.66 against 0.71 for earners, 0.60 against 0.58, and 0.27 against 0.26. I chose these factors on the same cases, so it is a fit, not a test.
+- **A multiple cannot do it alone.** Check two more things. Bear shares should grow at least 1.2 times (1.5 for the small loss-makers). And the bear's five-year worth should land near the row above for its odds. If it is far off, look at bear sales first.
+- **One bear point cannot give the chance of losing half.** It says 0% or all of the odds. In the worst third, just over half lost half or more. So split the bear's odds when you state that chance: 23% of them for an earner, 48% for a larger loss-maker, 84% for a small one, and 100% above 20 times sales. Put that part at 0.2 of today's price and the rest at the value that keeps the bear's average. With 33% odds this gives 8%, 16% and 28%, against 8%, 17% and 36%. The small loss-makers need bear odds near 40%.
+
+**Our models, looked up only after the rule above was written** (01:20 UTC, current model files, sales over $20M in year five, no drug companies). The typical base case hardly moves (new middle over old 0.99), bulls go up (1.14) and bears go down (0.84). Bulls rise because their margins are high. So the new lookup is not simply lower. These differ from the first table by more than 20% (* = off the list):
+
+- **Base:** 464A -34%, AMBQ -28%, RKLB* -25%, LASR -22%, BLLN +25%, ILMN* +29%, TMDX +30%, MOBI +34%, INFQ +38%, QNT +53%, FRVO +91%.
+- **Bull:** TWST -25%, HYLN +20%, CAI +22%, 368770 +23%, AIRO +26%, RKLB* +29%, ASTS +29%, KURN +32%, 475040 +32%, PODD* +33%, NB* +34%, AMPX +36%, TMDX +36%, ILMN* +40%, QNT +42%, XVIVO +47%, IPX +54%, STDN +64%, FRVO +153%.
+- **Bear:** PRCT* -51%, PODD* -46%, NVCR* -46%, LPTH -45%, LASR -39%, BWXT* -38%, INFQ -34%, BSL* -33%, CAI -29%, FLY -26%, 368770 -22%, XVIVO -21%.
+- **Do not use it for FRVO.** It is a power producer with heavy debt and plant. The past pool has no such company, so its high margin gives a false 8.5 and 12. Use named power producers.
+- **QNT, INFQ and HYLN** lean on the growth part alone, with deep losses. There the band is widest.
 
 ## What could turn this
 
