@@ -1,0 +1,1262 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.62,
+   "incl": 0.79,
+   "start": [
+    0.69,
+    0.99
+   ],
+   "raw": 0.9874831139227859,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "noidea",
+   "label": "Big idea left out",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.62,
+   "incl": 0.62,
+   "start": [
+    0.52,
+    0.82
+   ],
+   "raw": 0.8237497048357935,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "idea4",
+   "label": "Big idea at 4%",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.62,
+   "incl": 0.85,
+   "start": [
+    0.75,
+    1.04
+   ],
+   "raw": 1.0420609169517834,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "idea6",
+   "label": "Big idea at 6%",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.62,
+   "incl": 0.96,
+   "start": [
+    0.86,
+    1.15
+   ],
+   "raw": 1.1512165230097782,
+   "signal": "Start buying or better",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "r_odds",
+   "label": "Odds as before the review: 42%, 42%, 16%",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.67,
+   "incl": 0.84,
+   "start": [
+    0.73,
+    1.05
+   ],
+   "raw": 1.0491458995449512,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "r_cut",
+   "label": "2027 shares sold 15% under the market, not 20%",
+   "cases": [
+    0.18,
+    0.44,
+    2.6
+   ],
+   "weighted": 0.63,
+   "incl": 0.8,
+   "start": [
+    0.7,
+    1.0
+   ],
+   "raw": 0.9975738921149164,
+   "signal": "Watch",
+   "p5": [
+    0.34,
+    1.61,
+    6.17
+   ],
+   "sh": [
+    199,
+    171,
+    171
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 15
+  },
+  {
+   "key": "r_oth",
+   "label": "Other enzyme sales as before: 29.5 in 2027, then 6% to 8% a year (base)",
+   "cases": [
+    0.18,
+    0.51,
+    2.57
+   ],
+   "weighted": 0.65,
+   "incl": 0.82,
+   "start": [
+    0.72,
+    1.03
+   ],
+   "raw": 1.0311773446163366,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.82,
+    6.07
+   ],
+   "sh": [
+    202,
+    170,
+    174
+   ],
+   "sold": [
+    57,
+    39,
+    90
+   ],
+   "rounds": 15
+  },
+  {
+   "key": "r_eco",
+   "label": "ECO goes on in the base, as before",
+   "cases": [
+    0.18,
+    0.39,
+    2.57
+   ],
+   "weighted": 0.6,
+   "incl": 0.77,
+   "start": [
+    0.68,
+    0.97
+   ],
+   "raw": 0.9688447839623241,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.43,
+    6.07
+   ],
+   "sh": [
+    202,
+    224,
+    174
+   ],
+   "sold": [
+    57,
+    93,
+    90
+   ],
+   "rounds": 18
+  },
+  {
+   "key": "kind",
+   "label": "Odds 40%, 42%, 18%",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.72,
+   "incl": 0.88,
+   "start": [
+    0.77,
+    1.11
+   ],
+   "raw": 1.1108086851671168,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "dark",
+   "label": "Odds 50%, 40%, 10%",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.52,
+   "incl": 0.69,
+   "start": [
+    0.61,
+    0.86
+   ],
+   "raw": 0.8558858523441343,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "a24",
+   "label": "Customer A keeps all of 2026: 24 a year (base)",
+   "cases": [
+    0.18,
+    0.68,
+    2.57
+   ],
+   "weighted": 0.72,
+   "incl": 0.89,
+   "start": [
+    0.78,
+    1.11
+   ],
+   "raw": 1.114483386869024,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    2.16,
+    6.07
+   ],
+   "sh": [
+    202,
+    161,
+    174
+   ],
+   "sold": [
+    57,
+    31,
+    90
+   ],
+   "rounds": 16
+  },
+  {
+   "key": "a12",
+   "label": "Customer A settles at 12 (base)",
+   "cases": [
+    0.18,
+    0.34,
+    2.57
+   ],
+   "weighted": 0.58,
+   "incl": 0.75,
+   "start": [
+    0.66,
+    0.93
+   ],
+   "raw": 0.9326457312309949,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.23,
+    6.07
+   ],
+   "sh": [
+    202,
+    182,
+    174
+   ],
+   "sold": [
+    57,
+    46,
+    90
+   ],
+   "rounds": 17
+  },
+  {
+   "key": "a5",
+   "label": "Customer A falls to 5 in the base too",
+   "cases": [
+    0.18,
+    0.26,
+    2.57
+   ],
+   "weighted": 0.55,
+   "incl": 0.72,
+   "start": [
+    0.63,
+    0.89
+   ],
+   "raw": 0.8850459646319768,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    0.93,
+    6.07
+   ],
+   "sh": [
+    202,
+    206,
+    174
+   ],
+   "sold": [
+    57,
+    63,
+    90
+   ],
+   "rounds": 24
+  },
+  {
+   "key": "gm",
+   "label": "Enzyme cost 5 points higher, every case",
+   "cases": [
+    0.16,
+    0.36,
+    2.28
+   ],
+   "weighted": 0.54,
+   "incl": 0.71,
+   "start": [
+    0.63,
+    0.89
+   ],
+   "raw": 0.8850952296156303,
+   "signal": "Avoid",
+   "p5": [
+    0.28,
+    1.3,
+    5.37
+   ],
+   "sh": [
+    220,
+    181,
+    181
+   ],
+   "sold": [
+    64,
+    46,
+    107
+   ],
+   "rounds": 22
+  },
+  {
+   "key": "deal",
+   "label": "A small ECO licence in 2027 and ECO goes on (base)",
+   "cases": [
+    0.18,
+    0.41,
+    2.57
+   ],
+   "weighted": 0.61,
+   "incl": 0.78,
+   "start": [
+    0.68,
+    0.98
+   ],
+   "raw": 0.976287874476001,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.48,
+    6.07
+   ],
+   "sh": [
+    202,
+    218,
+    174
+   ],
+   "sold": [
+    57,
+    88,
+    90
+   ],
+   "rounds": 19
+  },
+  {
+   "key": "ecob",
+   "label": "ECO as in the bull, enzymes as in the base (base case)",
+   "cases": [
+    0.18,
+    0.96,
+    2.57
+   ],
+   "weighted": 0.84,
+   "incl": 1.01,
+   "start": [
+    0.85,
+    1.32
+   ],
+   "raw": 1.3178432093432004,
+   "signal": "Start buying or better",
+   "p5": [
+    0.33,
+    3.54,
+    6.07
+   ],
+   "sh": [
+    202,
+    217,
+    174
+   ],
+   "sold": [
+    57,
+    153,
+    90
+   ],
+   "rounds": 22
+  },
+  {
+   "key": "roy",
+   "label": "Bull royalty half as large",
+   "cases": [
+    0.18,
+    0.43,
+    1.74
+   ],
+   "weighted": 0.5,
+   "incl": 0.68,
+   "start": [
+    0.59,
+    0.85
+   ],
+   "raw": 0.8487141985888021,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    1.58,
+    4.68
+   ],
+   "sh": [
+    202,
+    173,
+    184
+   ],
+   "sold": [
+    57,
+    41,
+    105
+   ],
+   "rounds": 599
+  },
+  {
+   "key": "sg",
+   "label": "Selling and overhead 10% lower from 2028, every case",
+   "cases": [
+    0.18,
+    0.49,
+    2.79
+   ],
+   "weighted": 0.68,
+   "incl": 0.85,
+   "start": [
+    0.74,
+    1.06
+   ],
+   "raw": 1.058822442148745,
+   "signal": "Watch",
+   "p5": [
+    0.36,
+    1.75,
+    6.54
+   ],
+   "sh": [
+    195,
+    170,
+    169
+   ],
+   "sold": [
+    53,
+    39,
+    74
+   ],
+   "rounds": 15
+  },
+  {
+   "key": "sg+",
+   "label": "Selling and overhead 10% higher from 2028, every case",
+   "cases": [
+    0.17,
+    0.39,
+    2.36
+   ],
+   "weighted": 0.57,
+   "incl": 0.74,
+   "start": [
+    0.65,
+    0.92
+   ],
+   "raw": 0.9225923554392426,
+   "signal": "Watch",
+   "p5": [
+    0.31,
+    1.43,
+    5.61
+   ],
+   "sh": [
+    216,
+    177,
+    180
+   ],
+   "sold": [
+    62,
+    44,
+    106
+   ],
+   "rounds": 20
+  },
+  {
+   "key": "norule",
+   "label": "No loan rule: cash may fall to 20",
+   "cases": [
+    0.18,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.62,
+   "incl": 0.79,
+   "start": [
+    0.69,
+    0.99
+   ],
+   "raw": 0.9874831139227859,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "cut30",
+   "label": "All new shares 30% under the market, as in July 2026",
+   "cases": [
+    0.16,
+    0.41,
+    2.46
+   ],
+   "weighted": 0.59,
+   "incl": 0.76,
+   "start": [
+    0.67,
+    0.94
+   ],
+   "raw": 0.9432035643348825,
+   "signal": "Watch",
+   "p5": [
+    0.3,
+    1.48,
+    5.67
+   ],
+   "sh": [
+    220,
+    185,
+    186
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 19
+  },
+  {
+   "key": "cut10",
+   "label": "All new shares 10% under the market, the project default",
+   "cases": [
+    0.18,
+    0.45,
+    2.64
+   ],
+   "weighted": 0.64,
+   "incl": 0.81,
+   "start": [
+    0.7,
+    1.01
+   ],
+   "raw": 1.0128288765565396,
+   "signal": "Watch",
+   "p5": [
+    0.35,
+    1.64,
+    6.31
+   ],
+   "sh": [
+    194,
+    167,
+    167
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 17
+  },
+  {
+   "key": "w12",
+   "label": "Discount rate 11.5%",
+   "cases": [
+    0.18,
+    0.46,
+    3.01
+   ],
+   "weighted": 0.7,
+   "incl": 0.86,
+   "start": [
+    0.76,
+    1.08
+   ],
+   "raw": 1.0751780902613972,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "w15",
+   "label": "Discount rate 15%",
+   "cases": [
+    0.17,
+    0.4,
+    2.14
+   ],
+   "weighted": 0.54,
+   "incl": 0.71,
+   "start": [
+    0.62,
+    0.89
+   ],
+   "raw": 0.8944067424212755,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "x07",
+   "label": "Base sells at 0.7 of the formula, as slow and thin companies did",
+   "cases": [
+    0.18,
+    0.31,
+    2.57
+   ],
+   "weighted": 0.57,
+   "incl": 0.74,
+   "start": [
+    0.65,
+    0.91
+   ],
+   "raw": 0.911709925863261,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.12,
+    6.07
+   ],
+   "sh": [
+    202,
+    178,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 18
+  },
+  {
+   "key": "x5",
+   "label": "Base sale multiple as today: 1.9 times sales",
+   "cases": [
+    0.18,
+    0.21,
+    2.57
+   ],
+   "weighted": 0.52,
+   "incl": 0.7,
+   "start": [
+    0.62,
+    0.85
+   ],
+   "raw": 0.8489457809109318,
+   "signal": "Avoid",
+   "p5": [
+    0.33,
+    0.74,
+    6.07
+   ],
+   "sh": [
+    202,
+    185,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 19
+  },
+  {
+   "key": "peers",
+   "label": "My own named peers: 1.1, 3.5 and 4.2 times sales",
+   "cases": [
+    0.16,
+    0.36,
+    1.95
+   ],
+   "weighted": 0.49,
+   "incl": 0.67,
+   "start": [
+    0.6,
+    0.8
+   ],
+   "raw": 0.8016627130980934,
+   "signal": "Avoid",
+   "p5": [
+    0.22,
+    1.3,
+    3.77
+   ],
+   "sh": [
+    208,
+    176,
+    188
+   ],
+   "sold": [
+    57,
+    41,
+    89
+   ],
+   "rounds": 20
+  },
+  {
+   "key": "noind",
+   "label": "The formula without the industry ratio",
+   "cases": [
+    0.17,
+    0.39,
+    2.4
+   ],
+   "weighted": 0.58,
+   "incl": 0.75,
+   "start": [
+    0.66,
+    0.93
+   ],
+   "raw": 0.9257924167948544,
+   "signal": "Watch",
+   "p5": [
+    0.3,
+    1.44,
+    5.44
+   ],
+   "sh": [
+    203,
+    175,
+    176
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 16
+  },
+  {
+   "key": "sale25",
+   "label": "Weight of a sale in the bear 25%, not 40%",
+   "cases": [
+    0.15,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.61,
+   "incl": 0.78,
+   "start": [
+    0.68,
+    0.98
+   ],
+   "raw": 0.9769599189347583,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "sale3",
+   "label": "Bear sale at 3 times sales, not 2",
+   "cases": [
+    0.23,
+    0.43,
+    2.57
+   ],
+   "weighted": 0.64,
+   "incl": 0.81,
+   "start": [
+    0.71,
+    1.01
+   ],
+   "raw": 1.010140692087181,
+   "signal": "Watch",
+   "p5": [
+    0.33,
+    1.58,
+    6.07
+   ],
+   "sh": [
+    202,
+    173,
+    174
+   ],
+   "sold": [
+    57,
+    41,
+    90
+   ],
+   "rounds": 4
+  },
+  {
+   "key": "up",
+   "label": "Everything kinder at once: old odds, 15% under, old other sales, customer A at 24",
+   "cases": [
+    0.18,
+    0.81,
+    2.6
+   ],
+   "weighted": 0.83,
+   "incl": 1.0,
+   "start": [
+    0.87,
+    1.25
+   ],
+   "raw": 1.250300641757363,
+   "signal": "Start buying or better",
+   "p5": [
+    0.34,
+    2.46,
+    6.17
+   ],
+   "sh": [
+    199,
+    157,
+    171
+   ],
+   "sold": [
+    57,
+    30,
+    90
+   ],
+   "rounds": 17
+  },
+  {
+   "key": "down",
+   "label": "Everything harsher at once: bull 10%, customer A at 12, 30% under, base at 0.7 of the formula",
+   "cases": [
+    0.16,
+    0.22,
+    2.46
+   ],
+   "weighted": 0.42,
+   "incl": 0.59,
+   "start": [
+    0.53,
+    0.71
+   ],
+   "raw": 0.7125753457490931,
+   "signal": "Avoid",
+   "p5": [
+    0.3,
+    0.8,
+    5.67
+   ],
+   "sh": [
+    220,
+    204,
+    186
+   ],
+   "sold": [
+    57,
+    46,
+    90
+   ],
+   "rounds": 21
+  }
+ ],
+ "flips": {
+  "bull_watch": 0.11,
+  "bull_start": 0.19,
+  "idea_watch": 0.015,
+  "idea_start": 0.055
+ },
+ "events": [
+  {
+   "key": "deal",
+   "label": "First real ECO deal signed by the end of 2027",
+   "chance": 0.29,
+   "by_case": [
+    0.1,
+    0.31,
+    0.85
+   ],
+   "win_odds": [
+    0.15,
+    0.44,
+    0.41
+   ],
+   "lose_odds": [
+    0.56,
+    0.41,
+    0.03
+   ],
+   "win": [
+    1.51,
+    2.08
+   ],
+   "lose": [
+    0.33,
+    0.51
+   ],
+   "win_word": "Start buying or better",
+   "lose_word": "Avoid",
+   "win_value": 1.7,
+   "lose_value": 0.39,
+   "win_no_idea": [
+    1.05,
+    1.68
+   ],
+   "lose_no_idea": [
+    0.29,
+    0.47
+   ],
+   "win_no_idea_word": "Start buying or better"
+  },
+  {
+   "key": "fy27",
+   "label": "2027 sales guidance of at least 70 in March 2027",
+   "chance": 0.24,
+   "by_case": [
+    0.03,
+    0.25,
+    0.85
+   ],
+   "win_odds": [
+    0.06,
+    0.44,
+    0.5
+   ],
+   "lose_odds": [
+    0.56,
+    0.41,
+    0.03
+   ],
+   "win": [
+    1.79,
+    2.45
+   ],
+   "lose": [
+    0.33,
+    0.5
+   ],
+   "win_word": "Start buying or better",
+   "lose_word": "Avoid",
+   "win_value": 2.01,
+   "lose_value": 0.38,
+   "win_no_idea": [
+    1.25,
+    1.98
+   ],
+   "lose_no_idea": [
+    0.29,
+    0.46
+   ],
+   "win_no_idea_word": "Start buying or better"
+  },
+  {
+   "key": "order",
+   "label": "Customer A buys 12 or more in the first half of 2027",
+   "chance": 0.22,
+   "by_case": [
+    0.05,
+    0.2,
+    0.8
+   ],
+   "win_odds": [
+    0.1,
+    0.39,
+    0.51
+   ],
+   "lose_odds": [
+    0.53,
+    0.43,
+    0.04
+   ],
+   "win": [
+    1.81,
+    2.47
+   ],
+   "lose": [
+    0.36,
+    0.54
+   ],
+   "win_word": "Start buying or better",
+   "lose_word": "Avoid",
+   "win_value": 2.03,
+   "lose_value": 0.42,
+   "win_no_idea": [
+    1.26,
+    2.0
+   ],
+   "lose_no_idea": [
+    0.31,
+    0.5
+   ],
+   "win_no_idea_word": "Start buying or better"
+  }
+ ],
+ "strict": {
+  "weighted": 0.52,
+  "start": [
+   0.61,
+   0.86
+  ],
+  "more": [
+   0.45,
+   0.61
+  ],
+  "why": "Enzyme sales and ECO Synthesis are drawn apart, not both from the same case.",
+  "word": "Avoid",
+  "mixes": [
+   {
+    "enzymes": 0,
+    "eco": 0,
+    "value": 0.18,
+    "odds": 0.194
+   },
+   {
+    "enzymes": 0,
+    "eco": 1,
+    "value": 0.17,
+    "odds": 0.185
+   },
+   {
+    "enzymes": 0,
+    "eco": 2,
+    "value": 0.79,
+    "odds": 0.062
+   },
+   {
+    "enzymes": 1,
+    "eco": 0,
+    "value": 0.37,
+    "odds": 0.185
+   },
+   {
+    "enzymes": 1,
+    "eco": 1,
+    "value": 0.43,
+    "odds": 0.176
+   },
+   {
+    "enzymes": 1,
+    "eco": 2,
+    "value": 1.64,
+    "odds": 0.059
+   },
+   {
+    "enzymes": 2,
+    "eco": 0,
+    "value": 0.82,
+    "odds": 0.062
+   },
+   {
+    "enzymes": 2,
+    "eco": 1,
+    "value": 1.01,
+    "odds": 0.059
+   },
+   {
+    "enzymes": 2,
+    "eco": 2,
+    "value": 2.57,
+    "odds": 0.02
+   }
+  ],
+  "word_without_idea": "Avoid",
+  "top_without_idea": 0.69
+ }
+}

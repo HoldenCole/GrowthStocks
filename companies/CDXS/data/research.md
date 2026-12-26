@@ -30,7 +30,7 @@ Labels: **[R]** reported in a filing or release. **[G]** company guidance or goa
 | Independent test of ECO scale or purity | None found. All figures come from Codexis |
 | Names of the 50-gram customer, siRNA pioneer and large drug maker | Withheld by Codexis |
 | Customer names behind letters A, B, E, G, H | Not in the 10-Q |
-| Why contract assets jumped to $8.6M | No reason given in the parts of the 10-Q I could read |
+| Why contract assets jumped to $8.6M | No reason given in the parts of the 10-Q I could read. $0.5M in December, $4.3M in June. Close to customer A's sales in the same quarters ($4.6M, $8.3M) |
 | Tax-loss totals for 2025 | 10-K notes were cut off by the reading tool. Only a $101.0M deferred tax asset is known |
 | Q3 2026 10-Q: full cost discussion and risk section | Page is cut off by the tool. Used the release, note pages and call |
 | Nasdaq letters | No filing item 3.01 and no news of one found. This is absence of evidence, not proof |
@@ -65,7 +65,7 @@ One reportable segment. The only sales split is by type. [R] ([Q3 release](https
 | Same deal, rest | $6.3M | Q1 2026 | [10-Q](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000012/cdxs-20260331.htm) |
 | Merck technology licence | $2.5M | Q2 2025 | [10-Q](https://www.sec.gov/Archives/edgar/data/1200375/000120037525000012/cdxs-20250630.htm) |
 | Development milestone | $4.7M | Q2 2025 | [10-Q](https://www.sec.gov/Archives/edgar/data/1200375/000120037525000012/cdxs-20250630.htm) |
-| Sales on work done earlier (I read it as a milestone) | $2.75M | Q3 2026 | [10-Q note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R12.htm) |
+| Sales on work done earlier (I read it as a milestone) | $2.75M | Q3 2026 | [10-Q note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R11.htm) |
 
 **What sales look like without them [I]:**
 
@@ -77,7 +77,7 @@ One reportable segment. The only sales split is by type. [R] ([Q3 release](https
 
 - **The Merck deal is a one-off.** Merck paid $37.8M so it could secure cell banks for its enzymes. The chief executive called it "unique". [S] ([TD Cowen talk](https://stockanalysis.com/stocks/cdxs/transcripts/560484-td-cowen-46th-annual-health-care-conference/))
 - **2026 can still be a good year.** Guidance without Merck is $67.7M. That is 14% above 2024 sales. It needs a record Q4.
-- **By region, nine months 2026:** Asia-Pacific $31.0M, Americas $10.7M, Europe and nearby $7.7M. Asia was 72% of Q3. [R] ([note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R12.htm))
+- **By region, nine months 2026:** Asia-Pacific $31.0M, Americas $10.7M, Europe and nearby $7.7M. Asia was 72% of Q3. [R] ([note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R11.htm))
 
 ## B. Drivers
 
@@ -186,8 +186,8 @@ Management's "through 2028" may count deal income or ignore the floor. It did no
 | **All, maximum** | **127,245** | [I] |
 
 - Most options are far above the price. The average strike was $3.21 in March 2026. [R] ([proxy](https://www.sec.gov/Archives/edgar/data/1200375/000119312526186994/d939868ddef14a.htm))
-- **July 2026 share sale:** 18.0M shares at $1.50, about 25% below the last price. It raised $24.9M net. [R] ([prospectus](https://www.sec.gov/Archives/edgar/data/1200375/000119312526316045/d131805d424b5.htm))
-- **Open sale program:** $26.4M left with Cantor. None sold in nine months. [R] (10-Q)
+- **July 2026 share sale:** 18.0M shares at $1.50, about 25% below the last price. It raised $24.9M net, or $1.38 a share: 30% below the last price of $1.99. [R] ([prospectus](https://www.sec.gov/Archives/edgar/data/1200375/000119312526316045/d131805d424b5.htm))
+- **Open sale program:** $26.4M left with Cantor. None sold in nine months. [R] (10-Q) In 2025 it sold 7.24M shares for $17.3M, $16.4M after costs, so about 5% cost. [R] ([10-K](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000006/cdxs-20251231.htm))
 - Shares outstanding rose 21% since December 2025. [I]
 - 200M shares are authorized, so there is room for more. [R]
 
@@ -226,7 +226,8 @@ Sources: same as section A, and [XBRL](https://data.sec.gov/api/xbrl/companyfact
 
 ## G. Concentration
 
-- One customer was 43% of Q3 2026 sales and 33% of nine-month sales. A second was 14% of Q3. [R] ([10-Q note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R11.htm))
+- One customer was 43% of Q3 2026 sales and 33% of nine-month sales. A second was 14% of Q3. [R] ([10-Q note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000026/R20.htm))
+- That customer is an old buyer. It was 10% of 2024 sales and under 10% of 2025, as customer D in the 10-K. The match rests on its 40% share of receivables in December 2025. [I] ([10-K note](https://www.sec.gov/Archives/edgar/data/1200375/000120037526000006/R25.htm))
 - Customers above 10% were 51% of 2025 sales. [R] (10-K)
 - Three contract makers produce the larger enzyme batches: Lactosan, ACSD and Sekisui. [R] (10-K)
 
