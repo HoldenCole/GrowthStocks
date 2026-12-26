@@ -1,0 +1,26 @@
+input,value,unit_or_meaning,reason
+Method,both,2031 price is the average of 2031 sales times the guide's formula and the 2036 price brought back at 12%,"In 2031 research still eats the base margin, so 2031 alone may be too early. Averaging keeps one look from deciding. Bear uses 2031 only"
+Odds,55 / 35 / 8 / 2,bear / base / bull / idea,"Counted first: of 114 loss-makers worth $4B to $12B, 18% doubled, 5.3% made five times, none made ten times in five years. Of 24 like companies 1 was above its start and 17 lost 80% or more. Bear is set below that 71% because Aurora runs without drivers and leads; bull above 5.3% for the same reason"
+Trucks bear,"30, 350, 1000, 2200, 4000, 6000",end of 2026 to 2031,Goals slip as before; Volvo and PACCAR lines come late; several rivals share lanes
+Trucks base,"40, 600, 1800, 4500, 9000, 15000",end of 2026 to 2031,"Company goal is over 1,000 by end 2027, 7,500 by end 2028 and over 30,000 in 2030. Base is about two years behind that from 2028, as the 2021 and 2024 plans slipped one to two years or more"
+Trucks bull,"40, 1000, 5000, 14000, 30000, 50000",end of 2026 to 2031,"Company goal met in 2027, then up to a year late"
+Paid per truck,"$125,000 / $165,000 / $192,000",a year,"$0.625 x 200,000 miles / $0.75 x 220,000 / $0.80 x 240,000. Goal is $0.85 or more x 250,000; the 2030 goal itself implies about $0.75"
+Other sales,60 / 100 / 200,$M in 2031,"About 500 trucks that Aurora owns bring some $200M at goal, about half of it above the driver fee"
+Operating cash,see script,$M a year,"2026 runs at about $750M. Base: research held near $650M in cash and overhead near $170M to $200M, less gross profit on the trucks above. Bear cuts spending from 2028. Bull adds research and overhead with success"
+Capex,170 to 60 base,$M a year,Goal is $185M in 2027 and under $50M in 2028; I assume some of it slips
+Stock pay,200 to 130 / 220 to 250 / 230 to 350,$M a year,"$188M in 2025, about $215M in 2026"
+Cash floor,300 / 500 / 500,$M,Less than a year of use in every case
+Shares now,"2,020.4 + 109 + options net",M,"10-Q, 21 October and 30 September 2026"
+New shares,path price less 10%,,"Guide rule. Sales through banks at the market would cost up to 3%, large deals more"
+Growth,"45/30, 78/45, 60/40",% in 2031 and 2032,From the truck lines; formula stops at 60%
+Margins,"25/-30, 50/0, 60/25",% gross and operating in 2031,"Goal is about 60% gross in 2030. Company goal implies about 39% operating; I use 25% because support, rent of kits and research rise"
+Bear multiple,0.5 of the formula,,Guide: loses money today on sales under $100M
+Base 2036,"45,000 trucks x $150,000; 60% gross, 25% operating, growth 18% and 15%, shares +2% a year",,"10.4B miles at 230,000 each, 5.4% of 192.5B heavy-truck miles; price falls to about $0.65"
+Bull 2036,"110,000 x $180,000; 65% and 30%, growth 15% and 12%, shares +1% a year",,"26.4B miles, 13.7% of the total; $0.75 a mile"
+Idea 2036,"200,000 trucks x 240,000 miles x $0.75; 30% margin, 20 times operating profit, 3,300M shares",,"48B miles, a quarter of the total; close to one leader"
+Discount,12%,a year,As for the other very early companies here
+February good,44 / 42 / 11 / 3,odds,"Over 200 trucks working by 28 February, about 20 a week from Roush, firm orders, 2027 sales goal near $200M kept"
+February weak,68 / 26 / 5 / 1,odds,"Goal moved again, or under about 120 trucks, or a large share sale near the low. The two ends average to today's odds if the good end has a 46% weight"
+written_utc,2026-12-26T11:54:06Z,,
+sha256_of_script_at_first_run,9959cf93ef410c21d6c83faf1a3e9482e2b7f5996662a94a463ad321183cf8d2,,
+correction_after_run,54% not 46%,weight of the good February end,"Text error in the February weak row above. 54% x 44 + 46% x 68 = 55. No input to the sum changed"

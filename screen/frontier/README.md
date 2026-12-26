@@ -282,7 +282,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price | State |
 |---|---|---|---|
 | Kodiak AI (KDK, Nasdaq) | Trucks that drive with nobody in the cab | $1.455 | Waiting after [research](../../companies/KDK/data/research.md). Cash for about five months, and $233M of claims ahead of common shares. Rough range $0.79 to $1.37 after I cut the good odds; $1.29 to $2.23 before. New money on good terms: $1.70 to $2.95; on bad terms: $0.36 to $0.58 |
-| Aurora (AUR, Nasdaq) | The same idea, larger and with more cash | $3.50 | Full research under way. An older rough range is $1.72 to $2.70 |
+| Aurora (AUR, Nasdaq) | Trucks that drive with nobody in the cab | $3.50 | [Research](../../companies/AUR/data/research.md) done, model under way. Rough range $2.04 to $3.51, value $2.79, so the price is at the very top. February report and the 200-truck goal decide: $2.69 to $4.62 if good, $1.36 to $2.33 if weak |
 | NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | **Too dear after [research](../../companies/NNE/data/research.md).** Rough range $1.85 to $2.90; $4.25 to $6.48 on much kinder odds. Its $9.79 a share of cash is not a cushion: the plan spends it on a first reactor that it will not own. Look again after a paid order |
 | Hyperfine (HYPR, Nasdaq) | A brain MRI scanner on wheels | $0.539 | Waiting after [research](../../companies/HYPR/data/research.md). Rough range $0.27 to $0.50, value $0.40; the top is only $0.15 at a multiple nearer today's. Look again after the fourth-quarter report, about 17 March 2027 |
 | QuantumScape (QS, Nasdaq) | Solid batteries for electric cars | $2.58 | Full research under way. An older rough range is $1.97 to $2.31 |

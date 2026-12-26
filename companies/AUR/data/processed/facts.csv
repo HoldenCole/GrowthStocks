@@ -1,0 +1,41 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px,"Share price, close",3.5,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/aur/history?range=10Y&period=Daily,
+mcap,Market value,7070,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/aur/statistics/,secondary
+ev,Value less net cash,6120,USD M,2026-12-24,reported,https://stockanalysis.com/stocks/aur/statistics/,secondary
+cash,Cash and short-term investments,1034,USD M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,141 + 893
+sh_a,Class A shares,1730.329427,M,2026-10-21,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,1 vote
+sh_b,Class B shares,290.11843,M,2026-10-21,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,10 votes
+opt,Options,77,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,average strike 2.26 USD
+rsu,Stock units,109,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,
+sh_full,Full shares at 3.50,2156.7,M,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,treasury method
+rev25,Sales,3,USD M,2025,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/aur-20251231.htm,
+rev9m26,Sales,6,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,"1 + 2 + 3, rounded"
+oploss25,Operating loss,901,USD M,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001828108.json,
+oploss9m,Operating loss,767,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,
+ocf25,Operating cash use,581,USD M,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001828108.json,
+ocf9m,Operating cash use,554,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,Q2 has 63M of cash bonuses
+capex9m,Capital spending,92,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,
+sbc25,Stock pay,188,USD M,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001828108.json,
+sbc9m,Stock pay,160,USD M,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000094/aur-20260930.htm,
+q4use,"Q4 2026 cash use, about",250,USD M,Q4 2026,guidance,https://www.sec.gov/Archives/edgar/data/0001828108/000182810826000092/aurora26q3shareholderlet.htm,
+rev26g,"2026 sales, about",9,USD M,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001828108/000182810826000092/aurora26q3shareholderlet.htm,was 14 to 16
+atm_tot,Sold through banks since February 2025,1174.8,USD M gross,2026-10-28,reported,https://www.sec.gov/Archives/edgar/data/1828108/000162828026067914/auroraoperations-424b5oct2.htm,"189.523M shares, average 6.20 USD"
+atm_av,Room to sell more through banks,1000,USD M,2026-10-28,reported,https://www.sec.gov/Archives/edgar/data/1828108/000162828026067914/auroraoperations-424b5oct2.htm,up to 3% commission
+miles,"Miles with nobody driving, over",500000,miles,2026-09,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,company count
+tx,Trucks on the Texas list,91,trucks,2026-12-14,reported,https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_12142026.pdf,"registered, not all running without a person"
+goal200,"Trucks without a driver, over",200,trucks,2027-02-28,guidance,https://www.sec.gov/Archives/edgar/data/0001828108/000182810826000092/aurora26q3shareholderlet.htm,was end of 2026
+goal1000,"Trucks without a driver, over",1000,trucks,2027-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,
+goal7500,"Trucks, about",7500,trucks,2028-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,point of positive cash flow
+goal30000,"Trucks, over",30000,trucks,2030,guidance,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,over 5B USD of sales
+taas,"Price when Aurora owns the truck, about",2.0,USD per mile,2026-09,guidance,https://www.freightwaves.com/news/aurora-30000-driverless-trucks-2030-plan,"fuel surcharge included; about 200,000 miles a year"
+daas,"Price when the customer owns the truck, at least",0.85,USD per mile,2026-09,guidance,https://www.freightwaves.com/news/aurora-30000-driverless-trucks-2030-plan,"miles rising to 250,000 a year"
+capex27,"Capital spending, about",185,USD M,2027,guidance,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,
+rev27g,"Sales, about",200,USD M,2027,guidance,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000082/auroraanalystinvestorday.htm,
+cons26,Sales consensus,9.08,USD M,2026,consensus,FMP analyst estimates,10 analysts
+cons27,Sales consensus,137.2,USD M,2027,consensus,FMP analyst estimates,9 analysts
+cons28,Sales consensus,729.8,USD M,2028,consensus,FMP analyst estimates,13 analysts
+cons29,Sales consensus,2104.5,USD M,2029,consensus,FMP analyst estimates,11 analysts
+cons30,Sales consensus,4116.8,USD M,2030,consensus,FMP analyst estimates,6 analysts
+ebit30,Operating profit consensus,628.5,USD M,2030,consensus,FMP analyst estimates,
+vote,Votes held by the CEO,29.9,%,2026-03-23,reported,https://www.sec.gov/Archives/edgar/data/1828108/000182810826000044/aur-20260402.htm,
+short,Shares sold short,247.2,M,2026-12,reported,https://stockanalysis.com/stocks/aur/statistics/,16.0% of float; secondary
