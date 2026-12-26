@@ -1,0 +1,9 @@
+case,filed_or_asked,priority,result,date,source_url
+"Olezarsen (Tryngolza), severe high fats",same drug class and same patients,yes,"approved, with the pancreatitis claim",2026-06-24,https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:TRYNGOLZA
+"Icosapent ethyl (Vascepa), fats 200 to 499",fat level alone as proof of heart benefit,,refused,2015-04,https://www.fool.com/investing/general/2015/04/28/why-amarin-corp-plc-slumped-today.aspx
+"Icosapent ethyl (Vascepa), heart events",outcomes trial,yes,approved,2019-12-13,https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:VASCEPA
+"Evolocumab (Repatha), heart events",outcomes trial,yes,approved,2017-12-01,https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:REPATHA
+"Bempedoic acid (Nexletol), heart events",outcomes trial,no,approved,2024-03-22,https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:NEXLETOL
+"Vutrisiran (Amvuttra), heart","new use, outcomes trial",yes,approved,2025-03-20,https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:AMVUTTRA
+"All supplements for new uses, FY2024","297 filed, 90 priority",mixed,9 refiled after a refusal in the same year,FY2024,https://www.fda.gov/media/191112/download
+"All priority new drug applications, FY2024",,yes,76% approved in the first round,FY2024,https://www.fda.gov/media/191112/download

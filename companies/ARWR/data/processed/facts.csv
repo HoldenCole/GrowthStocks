@@ -1,0 +1,66 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,44.27,USD,2026-12-24,reported,shared/data/raw/px_ARWR.json,
+2,Highest close in twelve months,89.59,USD,2026-08-04,reported,shared/data/raw/px_ARWR.json,
+3,Close a year earlier,70.11,USD,2025-12-24,reported,shared/data/raw/px_ARWR.json,
+4,Common shares,141.368,million,2026-11-05,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm,
+5,Prepaid warrants,2.468,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R13.htm,0.917 from November 2024 and 1.550 from January 2026
+6,Unvested share units,5.757,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R17.htm,
+7,Options,0.755,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R17.htm,average strike 33.94
+8,Full share count,149.77,million,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R13.htm,options by the treasury method
+9,"Market value, full count",6630,USD million,2026-12-24,inference,own sum,
+10,Cash and securities,1193.0,USD million,2026-09-30,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+11,New secured loan,400,USD million,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000063/arwr-20261104.htm,"SOFR (at least 1%) plus 5.50%, due 2031-11-02"
+12,"Old loan paid off, cash",404.4,USD million,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000063/arwr-20261104.htm,
+13,Voucher sale,210,USD million,2026-12-11,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-20261214.htm,signed; antitrust clearance pending
+14,Voucher bought,215,USD million,FY2026,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R8.htm,
+15,"Cash after loan and voucher, before December quarter use",1390,USD million,2026-12,inference,own sum,
+16,Convertible notes,700,USD million,due 2032-01-15,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R23.htm,0%; converts at 87.07; capped call to 119.33
+17,Royalty liability,400.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R21.htm,paid only from olpasiran
+18,Operating cash flow,-271.9,USD million,FY2026,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R8.htm,
+19,Partner cash received,485,USD million,FY2026,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R9.htm,200+200+50+10+25
+20,Operating cash flow without partner cash,-757,USD million,FY2026,inference,own sum,
+21,Research cost,739.1,USD million,FY2026,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+22,Selling and office cost,202.0,USD million,FY2026,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+23,Net loss,724.2,USD million,FY2026,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+24,Stock pay,68.1,USD million,FY2026,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R17.htm,
+25,Federal tax losses,635.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R19.htm,
+26,Federal tax credits,110.2,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R19.htm,
+27,Redemplo sales,6.603,USD million,FY2026,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+28,Redemplo sales by quarter,0.117,USD million,Dec-2025,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000034/R8.htm,total revenue less partner revenue
+29,Redemplo sales by quarter,0.998,USD million,Mar-2026,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000047/R8.htm,total revenue less partner revenue
+30,Redemplo sales by quarter,2.385,USD million,Jun-2026,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000057/R8.htm,total revenue less partner revenue
+31,Redemplo sales by quarter,3.103,USD million,Sep-2026,inference,https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/R9.htm,total revenue less partner revenue
+32,Prescriptions to 30 September,950,count,2026-09-30,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+33,Prescriptions since,300,count,2026-11-12,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,
+34,Prescriptions a week,55,count,2026-11,reported,https://stockanalysis.com/news/pr/293431-arrowhead-pharmaceuticals-reports-2026-fiscal-year-end-results/,company says 50 to 60
+35,Redemplo list price,45000,USD a year,2026-05,reported,https://www.fool.com/earnings/call-transcripts/2026/05/08/arrowhead-arwr-q2-2026-earnings-transcript/,secondary; launched at 60000
+36,Tryngolza list price,40000,USD a year,2026-04-01,reported,https://www.fiercepharma.com/pharma/ionis-slashes-tryngolzas-price-tag-down-ahead-anticipated-expansion-wider-shtg-market,secondary; was 595000
+37,Tryngolza sales,9,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm,
+38,Tryngolza sales nine months,41,USD million,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm,
+39,Tryngolza forecast for 2026,50,USD million,2026-11-09,guidance,https://www.sec.gov/Archives/edgar/data/0000874015/000114036126042598/ef20085128_ex99-1.htm,was 100 to 110
+40,"SHASTA-3 fat cut, median, month 12",79,percent,2026,reported,https://pubmed.ncbi.nlm.nih.gov/42981569/,
+41,"SHASTA-4 fat cut, median, month 12",81,percent,2026,reported,https://pubmed.ncbi.nlm.nih.gov/42981569/,
+42,SHASTA-3 cut beyond placebo,45,points,2026,reported,https://pubmed.ncbi.nlm.nih.gov/42981569/,
+43,SHASTA-4 cut beyond placebo,47,points,2026,reported,https://pubmed.ncbi.nlm.nih.gov/42981569/,
+44,"Pancreatitis rate ratio, SHASTA",0.22,ratio,2026,reported,https://pubmed.ncbi.nlm.nih.gov/42981569/,
+45,"Pancreatitis rate ratio, olezarsen",0.15,ratio,2026,reported,https://pubmed.ncbi.nlm.nih.gov/41211918/,
+46,Olezarsen patients with prior attack and fat of 880 or more,13,percent,2026,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf,
+47,Their share of all attacks,86,percent,2026,reported,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218614s004lbl.pdf,
+48,FDA goal date,2027-05-02,date,2026-12-18,reported,https://stockanalysis.com/news/pr/373807-arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027/,
+49,Priority applications approved in the first round,76,percent,filed FY2024,reported,https://www.fda.gov/media/191112/download,
+50,Priority supplements filed,90,count,FY2024,reported,https://www.fda.gov/media/191112/download,
+51,Supplements refiled after a refusal,9,count,FY2024,reported,https://www.fda.gov/media/191112/download,of 297 filed
+52,My odds of approval,93,percent,2026-12-26,inference,rough_sum.md,
+53,Americans with fat of 500 to 2000,3.4,million,2001-2006,reported,https://pubmed.ncbi.nlm.nih.gov/21247544/,
+54,"Share of adults above 500, pooled",1.14,percent,2025,reported,https://pubmed.ncbi.nlm.nih.gov/41073238/,
+55,"Share above 886, pooled",0.19,percent,2025,reported,https://pubmed.ncbi.nlm.nih.gov/41073238/,
+56,Americans at 880 or more,570,thousand,,inference,3.4 million x 0.19/1.14,
+57,"Of those, with a past attack, claims",2.2,percent,2014-2018,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12305886/,
+58,"Of those above 1000, with a past attack, health system",9.2,percent,2018,reported,https://pubmed.ncbi.nlm.nih.gov/29498913/,
+59,"Attack rate, 880 or more with a past attack",193,per 1000 a year,2014-2018,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC12305886/,
+60,Analysts sales forecast,322.4,USD million,FY2027,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)","146 to 638, 7 analysts"
+61,Analysts sales forecast,535.4,USD million,FY2028,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)","292 to 885, 6 analysts"
+62,Analysts sales forecast,997.6,USD million,FY2029,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)","770 to 1603, 7 analysts"
+63,Analysts sales forecast,2006.8,USD million,FY2030,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)","1231 to 3583, 5 analysts"
+64,Analysts sales forecast,2759.6,USD million,FY2031,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)","1692 to 4926, 2 analysts"
+65,Average price target,110.55,USD,2026-12,consensus,"FMP connector, analyst financial-estimates (saved in data/raw/fmp_estimates.json)",74 to 126

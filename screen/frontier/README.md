@@ -264,7 +264,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price | State |
 |---|---|---|---|
-| Arrowhead (ARWR, Nasdaq) | Drugs that switch off single genes | $44.27 | Full research under way. Two large trials met every goal; FDA decision due 2 May 2027 |
+| Arrowhead (ARWR, Nasdaq) | Drugs that switch off single genes | $44.27 | Waiting after [research](../../companies/ARWR/data/research.md). Rough range $19.84 to $28.28. The price needs about $1.7B of sales in 2031. Look again near $30, or if paid sales run ahead of my middle path (about $190M in 2028) |
 | Park Systems (140860, KOSDAQ) | Microscopes that feel single atoms, for chip factories | ₩162,800 | Full research under way. Orders are above sales, but profit fell |
 | Ultragenyx (RARE, Nasdaq) | One-time gene therapies for rare childhood diseases | $18.76 | Full research under way. Two were approved this fall; it owes $1.2B to royalty buyers |
 | Myomo (MYO, NYSE American) | A powered arm brace that reads muscle signals | $0.84 | Full research under way. Worth only about $41M; fewer new patients are coming in |
