@@ -1,0 +1,58 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,8.12,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/spir/history?range=5Y&period=Daily,
+2,Lowest close in 12 months,6.48,USD,2026-12-15,reported,https://stockanalysis.com/api/symbol/s/spir/history?range=5Y&period=Daily,
+3,Highest close in 12 months,25.48,USD,2026-05-27,reported,https://stockanalysis.com/api/symbol/s/spir/history?range=5Y&period=Daily,
+4,"Shares traded a day, average of 20 days",544651,shares,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/spir/history?range=5Y&period=Daily,
+5,Shares sold short,4760000,shares,December 2026,reported,https://stockanalysis.com/stocks/spir/statistics/,12.1% of shares
+6,Class A shares,39.261216,million,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+7,Class B shares,1.169753,million,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+8,Stock units,2.783956,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R17.htm,
+9,Options,1.260351,million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R17.htm,
+10,Average option price,18.21,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R17.htm,
+11,Full share count,42.07,million,2026-09-30,inference,,"Class A, stock units, lender warrants"
+12,Value of all shares,341.6,USD million,2026-12-24,inference,,
+13,Cash and securities,78.0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+14,Debt,0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,leases of about 9 to 10 not counted
+15,Enterprise value,263.6,USD million,2026-12-24,inference,,
+16,"Sales, last 12 months",67.705,USD million,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001816017.json,
+17,"Sales without maritime, last 12 months",62.3,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+18,Enterprise value over sales,3.89,times,2026-12-24,inference,,
+19,Enterprise value over sales without maritime,4.23,times,2026-12-24,inference,,
+20,Sales,17.998,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+21,Gross margin,0.461,share,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+22,Operating result,-20.165,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+23,Net result,-20.252,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+24,Adjusted EBITDA,-8.6,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+25,Research cost,8.578,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+26,Selling cost,4.156,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+27,Office cost,15.73,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+28,Unusual cost,4.9,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,mostly legal and accounting
+29,Stock pay,2.768,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R17.htm,
+30,Wear and tear,3.955,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R20.htm,
+31,Cash used by operations,5.0,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+32,Equipment spend,8.94,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+33,Cash used in all,76.9,USD million,9 months 2026,inference,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+34,"Cash used in all, last 12 months",93.0,USD million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+35,Months of cash at the Q3 pace,16.8,months,2026-09-30,inference,,78.0 / 13.9 x 3
+36,Months of cash at the nine-month pace,9.1,months,2026-09-30,inference,,78.0 / 76.9 x 9
+37,Contracts still to deliver,175.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+38,"Of that, due within 12 months",85.9,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+39,Unearned sales on the balance sheet,44.9,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+40,"Share of sales, three largest customers",0.72,share,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,"29%, 31% and 12%"
+41,Subscription share of sales,0.71,share,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/spir-20260930.htm,
+42,"2026 sales forecast, low",75,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+43,"2026 sales forecast, high",80,USD million,2026,guidance,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+44,"2027 sales forecast, low",96,USD million,2027,guidance,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+45,"2027 sales forecast, high",106,USD million,2027,guidance,https://www.sec.gov/Archives/edgar/data/0001816017/000162828026072744/spir-20260930xexx991.htm,
+46,Share of the 2027 middle under contract,0.78,share,2026-11,guidance,https://stockanalysis.com/stocks/spir/transcripts/733279-q3-2026/,
+47,Equipment spend 2026,27,USD million,2026,guidance,https://stockanalysis.com/stocks/spir/transcripts/733279-q3-2026/,
+48,"Analysts, sales 2026",76.24,USD million,2026,consensus,https://stockanalysis.com/stocks/spir/forecast/,
+49,"Analysts, sales 2027",99.87,USD million,2027,consensus,https://stockanalysis.com/stocks/spir/forecast/,
+50,"Analysts, sales 2028",127.07,USD million,2028,consensus,FMP financial estimates,two analysts
+51,"Analysts, sales 2030",190.7,USD million,2030,consensus,FMP financial estimates,one analyst
+52,Average analyst price aim,18.3,USD,2026-12,consensus,https://stockanalysis.com/stocks/spir/forecast/,five analysts
+53,"NOAA order, task order 1",33.158,USD million,2026-12-01 to 2028-12-01,reported,https://www.nesdis.noaa.gov/news/noaa-announces-new-awards-totaling-67m-purchase-operational-commercial-data-enhance-weather-forecasts-and-space-weather-monitoring,
+54,"Price per profile, task order 1",8.56,USD,2026-12,inference,https://www.nesdis.noaa.gov/news/noaa-announces-new-awards-totaling-67m-purchase-operational-commercial-data-enhance-weather-forecasts-and-space-weather-monitoring,
+55,"Price per profile, January 2023 order",16.57,USD,2023-01,inference,https://www.usaspending.gov/award/CONT_AWD_1332KP22FNEEP0045_1330_1332KP21DNEEP0002_1330,
+56,NorthStar award,12.4,USD million,2026-07-31,reported,https://www.sec.gov/Archives/edgar/data/1816017/000162828026072823/R16.htm,2.8 paid in October 2026
+57,Federal past losses that can cut tax,234.5,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1816017/000119312526116169/spir-20251231.htm,
