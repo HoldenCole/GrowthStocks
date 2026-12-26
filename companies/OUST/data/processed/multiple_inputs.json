@@ -1,0 +1,79 @@
+{
+ "written": "2026-12-26, after the review. The growth and margins of each case were set in model.py before the run. The multiples follow from them by rule and were not moved",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py",
+ "unit": "enterprise value over sales",
+ "circle": "None. Growth and margins do not depend on the multiple",
+ "company": "OUST",
+ "bear_factor": "0.8. Ouster loses money, but its sales are over $100M (224.7 in twelve months, 198.0 without royalties)",
+ "own_test": "Bear: 0.8 of the middle of Hesai, RoboSense and Innoviz. Base: middle of the FARO, Stereolabs and RealSense deals. Bull: middle of Novanta, Cognex and the RealSense deal. Second test, from the reviewer: the middle of all six listed peers, 4.6, in base and bull",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0765,
+    "growth_next_year": 0.0425,
+    "gross_margin_full_cost": 0.3431,
+    "operating_margin_after_stock_pay": -0.0441,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 2.186,
+    "used_times_sales": 1.688
+   },
+   "y2036": {
+    "growth_this_year": 0.0152,
+    "growth_next_year": 0.0152,
+    "gross_margin_full_cost": 0.3067,
+    "operating_margin_after_stock_pay": -0.0443,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 1.887,
+    "used_times_sales": 1.457,
+    "note": "No year eleven in the model, so 2036 growth stands for the next year too"
+   },
+   "own_peers_and_deals_for_the_test": 1.42
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.1456,
+    "growth_next_year": 0.128,
+    "gross_margin_full_cost": 0.4389,
+    "operating_margin_after_stock_pay": 0.0352,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 3.253,
+    "used_times_sales": 3.14
+   },
+   "y2036": {
+    "growth_this_year": 0.0704,
+    "growth_next_year": 0.0704,
+    "gross_margin_full_cost": 0.4544,
+    "operating_margin_after_stock_pay": 0.1432,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 3.453,
+    "used_times_sales": 3.334,
+    "note": "No year eleven in the model, so 2036 growth stands for the next year too"
+   },
+   "six_listed_peers_middle": 4.575,
+   "own_peers_and_deals_for_the_test": 3.45
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.2512,
+    "growth_next_year": 0.2073,
+    "gross_margin_full_cost": 0.4499,
+    "operating_margin_after_stock_pay": 0.1166,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 4.71,
+    "used_times_sales": 4.547
+   },
+   "y2036": {
+    "growth_this_year": 0.1022,
+    "growth_next_year": 0.1022,
+    "gross_margin_full_cost": 0.4499,
+    "operating_margin_after_stock_pay": 0.1878,
+    "industry_ratio": 0.9,
+    "formula_middle_without_industry": 4.003,
+    "used_times_sales": 3.864,
+    "note": "No year eleven in the model, so 2036 growth stands for the next year too"
+   },
+   "six_listed_peers_middle": 4.575,
+   "own_peers_and_deals_for_the_test": 5.88
+  }
+ }
+}

@@ -1,0 +1,1236 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 15.06,
+   "fair": 16.31,
+   "start": [
+    13.89,
+    18.53
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 29.23,
+   "after_no_idea": 27.83,
+   "top_no_idea": 17.94
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 7.17,
+   "fair": 7.17,
+   "start": [
+    5.94,
+    7.92
+   ],
+   "cap": true,
+   "signal": "Avoid",
+   "after": 8.12,
+   "after_no_idea": 8.12,
+   "top_no_idea": 7.92
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 13.37,
+   "fair": 13.37,
+   "start": [
+    11.36,
+    15.15
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 15.54,
+   "after_no_idea": 15.54,
+   "top_no_idea": 15.15
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 32.1,
+   "fair": 32.1,
+   "start": [
+    27.8,
+    37.06
+   ],
+   "cap": false,
+   "signal": "Start buying or better",
+   "after": 38.0,
+   "after_no_idea": 38.0,
+   "top_no_idea": 37.06
+  },
+  {
+   "key": "list1",
+   "label": "Odds from hardware makers alone (list 1): 54%, 31%, 15%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 12.33,
+   "fair": 13.66,
+   "start": [
+    11.62,
+    15.49
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 26.56,
+   "after_no_idea": 24.77,
+   "top_no_idea": 14.91
+  },
+  {
+   "key": "list2",
+   "label": "Odds from companies priced like Ouster alone (list 2): 26%, 39%, 35%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 17.84,
+   "fair": 19.01,
+   "start": [
+    16.21,
+    21.61
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 30.93,
+   "after_no_idea": 29.81,
+   "top_no_idea": 21.02
+  },
+  {
+   "key": "recut",
+   "label": "The same companies, cut halfway between the cases as they now grow: 54%, 26%, 21%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 13.36,
+   "fair": 14.66,
+   "start": [
+    12.5,
+    16.67
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 28.89,
+   "after_no_idea": 27.24,
+   "top_no_idea": 16.08
+  },
+  {
+   "key": "old3",
+   "label": "Odds of the first version, short records in: 35%, 34%, 31%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 16.54,
+   "fair": 17.74,
+   "start": [
+    15.13,
+    20.18
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 30.64,
+   "after_no_idea": 29.39,
+   "top_no_idea": 19.59
+  },
+  {
+   "key": "idea0",
+   "label": "No big idea at all",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 15.57,
+   "fair": 15.57,
+   "start": [
+    13.45,
+    17.94
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 27.83,
+   "after_no_idea": 27.83,
+   "top_no_idea": 17.94
+  },
+  {
+   "key": "idea6",
+   "label": "Big idea twice as likely, 6%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    32.1
+   ],
+   "weighted": 14.52,
+   "fair": 17.05,
+   "start": [
+    14.34,
+    19.11
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 30.61,
+   "after_no_idea": 27.83,
+   "top_no_idea": 17.94
+  },
+  {
+   "key": "own",
+   "label": "Multiples of my own named peers and deals: 1.42, 3.45 and 5.88 times sales",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    10.0,
+    28.9,
+    80.0
+   ],
+   "cases": [
+    6.44,
+    13.78,
+    37.42
+   ],
+   "weighted": 16.12,
+   "fair": 17.33,
+   "start": [
+    14.89,
+    19.85
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 32.86,
+   "after_no_idea": 31.94,
+   "top_no_idea": 19.47
+  },
+  {
+   "key": "own6",
+   "label": "Middle of the six listed peers, 4.6 times sales, in base and bull",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    36.5,
+    64.1
+   ],
+   "cases": [
+    7.17,
+    15.69,
+    32.21
+   ],
+   "weighted": 15.92,
+   "fair": 17.15,
+   "start": [
+    14.74,
+    19.65
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 30.36,
+   "after_no_idea": 28.99,
+   "top_no_idea": 19.07
+  },
+  {
+   "key": "rs",
+   "label": "RealSense multiple (5.9 times sales) in base and bull",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    45.3,
+    80.0
+   ],
+   "cases": [
+    7.17,
+    18.56,
+    37.42
+   ],
+   "weighted": 18.14,
+   "fair": 19.3,
+   "start": [
+    16.78,
+    22.38
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 35.04,
+   "after_no_idea": 34.14,
+   "top_no_idea": 21.99
+  },
+  {
+   "key": "x_lo",
+   "label": "Buyers in 2031 pay a quarter less",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    9.3,
+    21.5,
+    49.7
+   ],
+   "cases": [
+    6.03,
+    12.34,
+    28.6
+   ],
+   "weighted": 13.42,
+   "fair": 14.72,
+   "start": [
+    12.29,
+    16.38
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 26.12,
+   "after_no_idea": 24.4,
+   "top_no_idea": 15.65
+  },
+  {
+   "key": "x_hi",
+   "label": "Buyers in 2031 pay half more",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    14.7,
+    37.4,
+    91.5
+   ],
+   "cases": [
+    9.45,
+    15.99,
+    41.15
+   ],
+   "weighted": 19.0,
+   "fair": 20.13,
+   "start": [
+    17.59,
+    23.45
+   ],
+   "cap": false,
+   "signal": "Watch",
+   "after": 36.68,
+   "after_no_idea": 36.11,
+   "top_no_idea": 23.21
+  },
+  {
+   "key": "u_hi",
+   "label": "Base lasers grow as fast as in the bull to 2031",
+   "rev31": [
+    343.0,
+    815.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    46.2,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    21.64,
+    32.1
+   ],
+   "weighted": 18.05,
+   "fair": 19.2,
+   "start": [
+    16.44,
+    21.92
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 32.53,
+   "after_no_idea": 31.13,
+   "top_no_idea": 21.33
+  },
+  {
+   "key": "u_lo",
+   "label": "Base lasers grow 15% in 2027, not 30%",
+   "rev31": [
+    343.0,
+    518.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    23.2,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    11.74,
+    32.1
+   ],
+   "weighted": 14.47,
+   "fair": 15.74,
+   "start": [
+    13.4,
+    17.87
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 28.59,
+   "after_no_idea": 27.2,
+   "top_no_idea": 17.28
+  },
+  {
+   "key": "ban",
+   "label": "A US ban on Chinese lasers for all buyers: units a third higher by 2029, every case",
+   "rev31": [
+    431.0,
+    709.0,
+    1244.0
+   ],
+   "p5": [
+    14.3,
+    37.0,
+    85.1
+   ],
+   "cases": [
+    8.7,
+    17.51,
+    42.52
+   ],
+   "weighted": 19.55,
+   "fair": 20.66,
+   "start": [
+    17.74,
+    23.65
+   ],
+   "cap": false,
+   "signal": "Watch",
+   "after": 37.34,
+   "after_no_idea": 36.8,
+   "top_no_idea": 23.43
+  },
+  {
+   "key": "p4",
+   "label": "Laser prices fall two points faster in every case (4% a year in the base, the old reading), cost in step",
+   "rev31": [
+    317.0,
+    525.0,
+    939.0
+   ],
+   "p5": [
+    10.1,
+    23.2,
+    55.7
+   ],
+   "cases": [
+    6.62,
+    11.95,
+    27.96
+   ],
+   "weighted": 13.38,
+   "fair": 14.68,
+   "start": [
+    12.45,
+    16.6
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 26.09,
+   "after_no_idea": 24.37,
+   "top_no_idea": 15.87
+  },
+  {
+   "key": "p10",
+   "label": "Laser prices fall 10% a year in every case, costs as they are",
+   "rev31": [
+    281.0,
+    420.0,
+    739.0
+   ],
+   "p5": [
+    6.3,
+    10.8,
+    21.8
+   ],
+   "cases": [
+    4.64,
+    6.63,
+    12.94
+   ],
+   "weighted": 7.24,
+   "fair": 8.72,
+   "start": [
+    7.29,
+    9.72
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 14.77,
+   "after_no_idea": 11.8,
+   "top_no_idea": 8.38
+  },
+  {
+   "key": "gm50",
+   "label": "Bull gross margin about 50%, as in the first version",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    72.7
+   ],
+   "cases": [
+    7.17,
+    13.37,
+    36.24
+   ],
+   "weighted": 16.0,
+   "fair": 17.22,
+   "start": [
+    14.69,
+    19.59
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 31.73,
+   "after_no_idea": 30.68,
+   "top_no_idea": 19.15
+  },
+  {
+   "key": "c_dn",
+   "label": "Lasers cost 15% less to make from 2028, every case",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    13.4,
+    32.8,
+    77.1
+   ],
+   "cases": [
+    8.42,
+    15.49,
+    37.84
+   ],
+   "weighted": 17.64,
+   "fair": 18.81,
+   "start": [
+    16.1,
+    21.47
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 33.72,
+   "after_no_idea": 32.8,
+   "top_no_idea": 21.08
+  },
+  {
+   "key": "c_up",
+   "label": "Lasers cost 15% more to make from 2028, every case",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    9.3,
+    22.4,
+    52.2
+   ],
+   "cases": [
+    6.22,
+    11.64,
+    27.73
+   ],
+   "weighted": 13.05,
+   "fair": 14.36,
+   "start": [
+    12.19,
+    16.25
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 25.74,
+   "after_no_idea": 23.99,
+   "top_no_idea": 15.51
+  },
+  {
+   "key": "cam6",
+   "label": "A camera brings in $600, not $430 (laser sales lower to match)",
+   "rev31": [
+    354.0,
+    586.0,
+    1054.0
+   ],
+   "p5": [
+    11.6,
+    28.6,
+    69.7
+   ],
+   "cases": [
+    7.44,
+    14.08,
+    34.9
+   ],
+   "weighted": 16.07,
+   "fair": 17.28,
+   "start": [
+    14.75,
+    19.67
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 31.24,
+   "after_no_idea": 30.08,
+   "top_no_idea": 19.18
+  },
+  {
+   "key": "cam2",
+   "label": "A camera brings in $260, not $430 (laser sales higher to match)",
+   "rev31": [
+    332.0,
+    549.0,
+    961.0
+   ],
+   "p5": [
+    10.6,
+    25.0,
+    57.9
+   ],
+   "cases": [
+    6.9,
+    12.66,
+    29.27
+   ],
+   "weighted": 14.05,
+   "fair": 15.33,
+   "start": [
+    13.04,
+    17.38
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 27.21,
+   "after_no_idea": 25.58,
+   "top_no_idea": 16.69
+  },
+  {
+   "key": "cam0",
+   "label": "Cameras stay at the Q3 2026 pace of 80,000 a year in base and bull",
+   "rev31": [
+    343.0,
+    490.0,
+    824.0
+   ],
+   "p5": [
+    11.1,
+    20.5,
+    41.3
+   ],
+   "cases": [
+    7.17,
+    10.73,
+    22.93
+   ],
+   "weighted": 12.03,
+   "fair": 13.37,
+   "start": [
+    11.29,
+    15.05
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 22.51,
+   "after_no_idea": 20.35,
+   "top_no_idea": 14.13
+  },
+  {
+   "key": "sof0",
+   "label": "Software stays at 5 a year in every case",
+   "rev31": [
+    336.0,
+    543.0,
+    943.0
+   ],
+   "p5": [
+    10.7,
+    23.7,
+    52.7
+   ],
+   "cases": [
+    6.95,
+    12.19,
+    27.46
+   ],
+   "weighted": 13.49,
+   "fair": 14.79,
+   "start": [
+    12.54,
+    16.72
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 25.86,
+   "after_no_idea": 24.08,
+   "top_no_idea": 15.96
+  },
+  {
+   "key": "opex",
+   "label": "Research, selling and overhead 10% lower from 2028, every case",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.7,
+    28.7,
+    67.2
+   ],
+   "cases": [
+    7.42,
+    14.17,
+    33.84
+   ],
+   "weighted": 15.85,
+   "fair": 17.07,
+   "start": [
+    14.53,
+    19.37
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 30.57,
+   "after_no_idea": 29.32,
+   "top_no_idea": 18.84
+  },
+  {
+   "key": "opex_hi",
+   "label": "The same 10% higher",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    10.6,
+    24.9,
+    60.3
+   ],
+   "cases": [
+    6.92,
+    12.58,
+    30.32
+   ],
+   "weighted": 14.27,
+   "fair": 15.54,
+   "start": [
+    13.26,
+    17.68
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 27.86,
+   "after_no_idea": 26.33,
+   "top_no_idea": 17.03
+  },
+  {
+   "key": "atm",
+   "label": "Ouster sells $150M of shares in 2027 near today's price, every case",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    12.3,
+    27.3,
+    62.9
+   ],
+   "cases": [
+    7.85,
+    13.61,
+    31.82
+   ],
+   "weighted": 15.37,
+   "fair": 16.6,
+   "start": [
+    14.09,
+    18.79
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 29.22,
+   "after_no_idea": 27.8,
+   "top_no_idea": 18.19
+  },
+  {
+   "key": "sh",
+   "label": "Ten points fewer shares in 2031 in base and bull (1.2 and 1.1 times)",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    27.3,
+    64.6
+   ],
+   "cases": [
+    7.17,
+    13.48,
+    32.38
+   ],
+   "weighted": 15.16,
+   "fair": 16.41,
+   "start": [
+    14.06,
+    18.74
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 29.61,
+   "after_no_idea": 28.26,
+   "top_no_idea": 18.17
+  },
+  {
+   "key": "sale0",
+   "label": "No odds that the company is sold",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.7,
+    63.7
+   ],
+   "cases": [
+    6.3,
+    12.02,
+    31.35
+   ],
+   "weighted": 14.04,
+   "fair": 15.32,
+   "start": [
+    13.67,
+    18.63
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 29.91,
+   "after_no_idea": 28.64,
+   "top_no_idea": 18.09
+  },
+  {
+   "key": "exit",
+   "label": "Value from the 2031 price alone, no cash flow value and no sale",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.9,
+    63.7
+   ],
+   "cases": [
+    6.3,
+    15.25,
+    36.09
+   ],
+   "weighted": 16.29,
+   "fair": 17.5,
+   "start": [
+    14.56,
+    22.0
+   ],
+   "cap": true,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 35.9,
+   "after_no_idea": 34.08,
+   "top_no_idea": 21.23
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.9,
+    63.7
+   ],
+   "cases": [
+    7.68,
+    14.86,
+    38.37
+   ],
+   "weighted": 17.23,
+   "fair": 18.75,
+   "start": [
+    15.88,
+    21.18
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 34.14,
+   "after_no_idea": 32.44,
+   "top_no_idea": 20.45
+  },
+  {
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.7,
+    63.7
+   ],
+   "cases": [
+    6.71,
+    12.26,
+    27.9
+   ],
+   "weighted": 13.52,
+   "fair": 14.54,
+   "start": [
+    12.42,
+    16.56
+   ],
+   "cap": false,
+   "signal": "Avoid",
+   "after": 25.69,
+   "after_no_idea": 24.62,
+   "top_no_idea": 16.11
+  },
+  {
+   "key": "tm",
+   "label": "Terminal margin five points higher in base and bull",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    11.1,
+    26.8,
+    63.7
+   ],
+   "cases": [
+    7.17,
+    13.95,
+    33.94
+   ],
+   "weighted": 15.69,
+   "fair": 16.91,
+   "start": [
+    14.35,
+    19.13
+   ],
+   "cap": false,
+   "signal": "Watch, on the March 2027 guide",
+   "after": 30.37,
+   "after_no_idea": 29.11,
+   "top_no_idea": 18.6
+  },
+  {
+   "key": "kind",
+   "label": "Kind mix: list 2 odds, buyers pay half more, 10% discount rate",
+   "rev31": [
+    343.0,
+    567.0,
+    1008.0
+   ],
+   "p5": [
+    14.7,
+    37.6,
+    91.5
+   ],
+   "cases": [
+    10.13,
+    18.2,
+    48.32
+   ],
+   "weighted": 25.9,
+   "fair": 27.16,
+   "start": [
+    23.57,
+    31.43
+   ],
+   "cap": false,
+   "signal": "Start buying or better",
+   "after": 45.43,
+   "after_no_idea": 44.77,
+   "top_no_idea": 31.09
+  }
+ ],
+ "event": {
+  "with_idea": {
+   "good": {
+    "chance": 0.348,
+    "by_case": [
+     0.08,
+     0.33,
+     0.8
+    ],
+    "start": [
+     21.91,
+     29.23
+    ],
+    "fair": 25.92,
+    "odds": [
+     0.092,
+     0.332,
+     0.576
+    ]
+   },
+   "middle": {
+    "chance": 0.335,
+    "by_case": [
+     0.32,
+     0.47,
+     0.17
+    ],
+    "start": [
+     12.04,
+     16.06
+    ],
+    "fair": 14.1,
+    "odds": [
+     0.382,
+     0.491,
+     0.127
+    ]
+   },
+   "poor": {
+    "chance": 0.318,
+    "by_case": [
+     0.6,
+     0.2,
+     0.03
+    ],
+    "start": [
+     8.18,
+     10.91
+    ],
+    "fair": 9.43,
+    "odds": [
+     0.756,
+     0.22,
+     0.024
+    ]
+   },
+   "lose": [
+    10.16,
+    13.55
+   ]
+  },
+  "without_idea": {
+   "good": {
+    "chance": 0.348,
+    "by_case": [
+     0.08,
+     0.33,
+     0.8
+    ],
+    "start": [
+     20.88,
+     27.83
+    ],
+    "fair": 24.18,
+    "odds": [
+     0.092,
+     0.332,
+     0.576
+    ]
+   },
+   "middle": {
+    "chance": 0.335,
+    "by_case": [
+     0.32,
+     0.47,
+     0.17
+    ],
+    "start": [
+     11.81,
+     15.75
+    ],
+    "fair": 13.72,
+    "odds": [
+     0.382,
+     0.491,
+     0.127
+    ]
+   },
+   "poor": {
+    "chance": 0.318,
+    "by_case": [
+     0.6,
+     0.2,
+     0.03
+    ],
+    "start": [
+     8.14,
+     10.85
+    ],
+    "fair": 9.36,
+    "odds": [
+     0.756,
+     0.22,
+     0.024
+    ]
+   },
+   "lose": [
+    10.02,
+    13.36
+   ]
+  }
+ }
+}

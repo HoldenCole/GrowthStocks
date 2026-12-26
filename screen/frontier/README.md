@@ -241,7 +241,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | COMPASS Pathways (CMPS, Nasdaq) | Psilocybin for severe depression | $11.51 | Not started: a drug company more than a frontier one. FDA decision by 4 July 2027 |
 | BlackSky (BKSY, NYSE) | Satellite pictures many times a day | $17.80 | Waiting after [research](../../companies/BKSY/data/research.md). The 118% quarter was helped by a two-month US pilot, and only $64M of the $355M order book falls due in 2027. Model it if the 2027 guide is $185M or more; pass if under $165M |
 | HawkEye 360 (HAWK, NYSE) | Satellites that find radio signals | $21.97 | Waiting after [research](../../companies/HAWK/data/research.md). Growth without its purchase slowed from 51% to 24% in 2026. Look again at the 2027 guide |
-| Ouster (OUST, Nasdaq) | Laser eyes for robots and machines | $28.91 | [Research](../../companies/OUST/data/research.md) done, model being built. The share count in the quick sum was too high; the rough range is nearer $18 to $27 |
+| Ouster (OUST, Nasdaq) | Laser eyes for robots and machines | $28.91 | **Done: Avoid, on the edge of Watch.** [Memo](../../companies/OUST/memo.md). Start buying at $13.89 to $18.53. A good 2027 sales guide in March (35% odds) would lift that to $20.88 to $27.83. My earlier rough range of $18 to $27 was too kind |
 
 ## Are my valuations too low?
 
