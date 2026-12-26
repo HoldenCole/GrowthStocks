@@ -35,7 +35,7 @@ Prices are 24 December, or 23 December for the two Swedish shares. "Below high" 
 
 ## Which deserve a full model
 
-**1. Quanterix: yes.** Its machines find traces of brain proteins in blood, which could make Alzheimer's testing a blood draw. It has $80.7M of cash and [no borrowings](https://www.sec.gov/Archives/edgar/data/0001503274/000150327426000042/ex991-qtrxx20260930.htm). My good case is seven times today's price by 2031, the most this method allows.
+**1. Quanterix** (superseded by [full research](../../companies/QTRX/data/research.md), 26 December: rough range $2.13 to $3.38, wait for the 2027 forecast)**: yes.** Its machines find traces of brain proteins in blood, which could make Alzheimer's testing a blood draw. It has $80.7M of cash and [no borrowings](https://www.sec.gov/Archives/edgar/data/0001503274/000150327426000042/ex991-qtrxx20260930.htm). My good case is seven times today's price by 2031, the most this method allows.
 - **Strongest argument against:** third-quarter sales fell 13%, and the chief executive [left at once in November](https://finviz.com/news/424605/quanterix-announces-leadership-transition-plan). The market pays 0.65 times sales. If that never improves, my range is only $0.76 to $1.16. The model must settle this first.
 
 **2. Integrum: only if you drop the US$100M floor.** It is worth about US$35M. Sales [rose 47% last quarter](https://www.inderes.dk/en/releases/integrum-publishes-interim-report-for-the-second-quarter-of-202627) and it nearly broke even. The first US patient received its nerve-linked implant in September. Of the three cheapest names here, it is the only one that still holds up at today's sales multiple: SEK 10.20 to 15.38.

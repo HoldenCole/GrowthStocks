@@ -1,0 +1,67 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,Share price,2.57,USD,2026-12-24,reported,https://stockanalysis.com/stocks/qtrx/statistics/,
+shares_basic,Shares outstanding,47478422,shares,2026-11-02,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R1.htm,cover page
+shares_basic_q3,Shares outstanding,47451000,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/qtrx-20260930.htm,
+options_out,Options outstanding,4880000,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R79.htm,average strike 14.89 so out of the money
+options_strike,Average option strike,14.89,USD,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R79.htm,
+awards_excluded_options,Options left out of share count (weighted),3146000,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/qtrx-20260930.htm,
+awards_excluded_units,Share units and plan shares left out (weighted),4426000,shares,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/qtrx-20260930.htm,period-end count not found
+sbc_9m26,Stock pay nine months,12525,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/qtrx-20260930.htm,
+sbc_fy25,Stock pay,20718,USD thousand,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001503274.json,
+rsu_ye25,Unvested share units,1575000,shares,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R80.htm,
+sbc_unrecognized,Stock pay not yet expensed,31.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/qtrx-20260930.htm,over 2.7 years
+rev_q326,Revenue,34974,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+rev_q325,Revenue,40233,USD thousand,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+rev_9m26,Revenue,104295,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,9M 2025 was 95042
+rev_ttm,Revenue last 12 months,148150,USD thousand,to 2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,43855 + 104295
+oploss_q326,Operating loss,-22496,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+netloss_9m26,Net loss,-88068,USD thousand,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+rd_q326,Research and development,7372,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+sga_q326,Selling and administration,28453,USD thousand,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R4.htm,
+gm_q326,GAAP gross margin,0.386,fraction,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+agm_q326,Adjusted gross margin,0.474,fraction,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+aebitda_q326,Adjusted EBITDA,-12.2,USD million,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+cash_q326,"Cash, securities, restricted cash",80.7,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+cash_ye26_guide,Year-end cash,70,USD million,2026-12-31,guidance,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,was 100 in March and 80 in August
+ocf_ttm,Operating cash flow last 12 months,-55.9,USD million,to 2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R6.htm,2025 -77.2 less 9M25 -60.8 plus 9M26 -39.4
+borrowings,Borrowings,0,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+lease_liability,Operating lease liability,31.4,USD million,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R2.htm,
+lease_pay_27,Lease payments,9.0,USD million,2027,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R95.htm,
+guide_rev_low,Revenue guide low,142,USD million,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,169 in March
+guide_rev_high,Revenue guide high,146,USD million,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,174 in March
+guide_gm_low,Adjusted gross margin guide low,0.48,fraction,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+guide_gm_high,Adjusted gross margin guide high,0.5,fraction,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,
+guide_breakeven,Year of cash breakeven,2027,year,target,guidance,https://stockanalysis.com/stocks/qtrx/transcripts/729168-q3-2026/,was 2026
+cons_rev_26,Consensus revenue,143.2,USD million,FY2026,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),2 analysts
+cons_rev_27,Consensus revenue,156.3,USD million,FY2027,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),2 analysts
+cons_rev_28,Consensus revenue,176.2,USD million,FY2028,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),3 analysts
+cons_rev_29,Consensus revenue,198.4,USD million,FY2029,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),1 analyst
+cons_rev_30,Consensus revenue,223.4,USD million,FY2030,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),2 analysts
+cons_ni_27,Consensus net loss,-61.4,USD million,FY2027,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),2 analysts
+cons_ni_30,Consensus net loss,-26.4,USD million,FY2030,consensus,https://financialmodelingprep.com (analyst financial-estimates; raw file data/raw/fmp_estimates.json),2 analysts
+pf_24,Revenue both companies all along,219.1,USD million,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000011/q4-25earningspresentatio.htm,
+pf_25,Revenue both companies all along,174.4,USD million,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000011/q4-25earningspresentatio.htm,
+organic_25,"Growth without purchases, ended agreement left out",-0.19,fraction,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000011/q4-25earningspresentatio.htm,209.5 to 168.8
+organic_26,Growth without purchases at the guide middle,-0.15,fraction,FY2026,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/ex991-qtrxx20260930.htm,144 against 168.8
+organic_q326,"Growth without purchases, ended agreement left out",-0.09,fraction,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000042/q3-26earningspresentatio.htm,
+akoya_rev_25,Akoya revenue since purchase,33.7,USD million,8 July to 31 Dec 2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R57.htm,
+base_simoa,Simoa machines placed,1120,machines,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000035/q2-26earningspresentatio.htm,cumulative
+base_akoya,Akoya machines placed,1468,machines,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000035/q2-26earningspresentatio.htm,cumulative
+pull_24,Simoa consumables per average machine,69,USD thousand,FY2024,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000035/q2-26earningspresentatio.htm,
+pull_25,Simoa consumables per average machine,57,USD thousand,FY2025,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000035/q2-26earningspresentatio.htm,
+cms_rate,Medicare rate for LucentAD Complete,897,USD,Nov 2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/qtrx-20251231.htm,no local coverage decision yet
+fl_medicaid,Florida Medicaid rate,484,USD,from 2026-11-01,reported,https://stockanalysis.com/stocks/qtrx/transcripts/729168-q3-2026/,"secondary, call"
+ptau_claims,Medicare p-tau claims,12623,claims a month,2026-04,reported,https://www.webull.com/news/15933811332608000,secondary; ALZpath release
+ptau_rate,Medicare p-tau rate,128,USD,2026,reported,https://www.webull.com/news/15933811332608000,secondary
+ptau_spend,Medicare p-tau spend at the April 2026 pace,14.7,USD million a year,2026,inference,https://www.webull.com/news/15933811332608000,12623 x 12 x 77.5% paid x 125
+nol_fed,Federal tax losses,597.7,USD million,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R90.htm,111.1 expires through 2037
+mcap,Market value,122.0,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/qtrx/statistics/,
+ev,Company value with leases as debt,76,USD million,2026-12-24,reported,https://stockanalysis.com/stocks/qtrx/statistics/,
+ev_sales,Company value over sales,0.51,multiple,2026-12-24,inference,https://stockanalysis.com/stocks/qtrx/statistics/,76 over 148.15
+hbio_evs,Harvard Bioscience value over sales,0.88,multiple,2026-12-24,reported,https://stockanalysis.com/stocks/hbio/statistics/,"gross margin 57%, operating margin 1.4%, 9M 2026 sales +5%"
+holder_ameriprise,Largest holder,0.106,fraction,2026-04-15,reported,https://www.sec.gov/Archives/edgar/data/1503274/000110465926048166/tm269763-1_def14a.htm,Ameriprise group 4996073 shares
+holder_thp,Telegraph Hill Partners,0.053,fraction,2026-04-15,reported,https://www.sec.gov/Archives/edgar/data/1503274/000110465926048166/tm269763-1_def14a.htm,2504648 shares
+holder_fe,First Eagle,0.046,fraction,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000132544726000040/xslSCHEDULE_13G_X02/primary_doc.xml,2192500 shares
+holder_portolan,Portolan,0.0402,fraction,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1503274/000110465926096972/xslSCHEDULE_13G_X02/primary_doc.xml,1899308 shares
+holder_kent,Kent Lake,0.044,fraction,2025-08-04,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327425000083/ex101-cooperationagreement.htm,2050031 shares; present stake MISSING
+insider_buys,Open-market purchases by two directors,1.1,USD million,2026-08-12 to 2026-12-08,reported,https://www.sec.gov/Archives/edgar/data/1503274/000120792826000012/xslF345X03/primarydocument.xml,447821 shares; sum from data/raw/fmp_insider_trades.json

@@ -1,0 +1,13 @@
+period,instruments_kusd,consumables_kusd,lab_services_kusd,warranties_kusd,other_services_kusd,collaboration_license_kusd,total_kusd,includes_akoya,type,source_url,note
+FY2022,25004,44804,23653,8840,2002,649,105522,no,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327425000031/R54.htm,sum of lines is 104952; total 105522 the other 570 is most likely grant revenue
+FY2023,15705,63965,27828,9879,2382,1380,122368,no,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327425000031/R54.htm,sum of lines is 121139; rest is grant revenue (R5.htm of the same filing)
+FY2024,10480,69260,37998,10607,2639,4452,137421,no,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R64.htm,sum of lines is 135436; rest is grant revenue (R5.htm of the same filing)
+FY2025,17860,75081,25981,11142,7089,1501,138897,from 8 July 2025,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R64.htm,sum of lines is 138654; rest is grant revenue
+Q4 2024,3082,17407,8636,2617,668,1696,35161,no,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327425000106/R54.htm,FY2024 less nine months; the other 1055 is mostly grant revenue
+Q1 2025,2623,18116,5601,2594,628,771,30333,no,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000021/R50.htm,
+Q2 2025,1960,14872,4023,2573,516,532,24476,no,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000036/R51.htm,
+Q3 2025,7197,18954,8043,2983,3010,46,40233,yes,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R51.htm,the filing of November 2025 showed other services at 2927
+Q4 2025,6082,23136,8315,2991,2935,153,43855,yes,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000013/R64.htm,FY2025 less nine months; small rounding gap
+Q1 2026,4097,21382,4353,2907,3116,560,36415,yes,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000021/R50.htm,
+Q2 2026,3661,19815,2991,4286,1741,412,32906,yes,reported,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000036/R51.htm,
+Q3 2026,4404,20789,2892,5095,1372,422,34974,yes,inference,https://www.sec.gov/Archives/edgar/data/1503274/000150327426000043/R51.htm,filing shows lab 5095 and warranties 2892; I read the two rows as swapped (see research.md A)

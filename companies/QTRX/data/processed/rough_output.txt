@@ -1,0 +1,40 @@
+
+MAIN: square root of formula times named companies (1.85)
+Bear {'sales': 105, 'formula': 1.99, 'mult': 1.54, 'ev': 161.18, 'cash': 25.7, 'low': 21.7, 'eq': 166.88, 'sold': 36.72, 'pay': 21.12, 'sh': 109.75, 'px5': 1.52, 'now': 0.94}
+Middle {'sales': 165, 'formula': 2.6, 'mult': 2.19, 'ev': 362.1, 'cash': 57.7, 'low': 53.7, 'eq': 399.8, 'sold': 14.53, 'pay': 13.28, 'sh': 79.72, 'px5': 5.02, 'now': 3.11}
+Good {'sales': 290, 'formula': 4.49, 'mult': 2.88, 'ev': 835.56, 'cash': 101.7, 'low': 66.7, 'eq': 917.26, 'sold': 12.2, 'pay': 9.31, 'sh': 73.42, 'px5': 12.49, 'now': 7.76}
+fair 2.95; at 0.75x 2.13; at 1.5x 4.69; 7% a year price 3.38; START RANGE 2.13 to 3.38; year-5 weighted 4.74; at 12% rate fair 2.69
+good odds the price needs: 9%
+
+TEST A: formula with industry ratio 1.12
+Bear {'sales': 105, 'formula': 1.99, 'mult': 1.65, 'ev': 173.62, 'cash': 25.7, 'low': 21.7, 'eq': 179.32, 'sold': 35.06, 'pay': 19.98, 'sh': 106.94, 'px5': 1.68, 'now': 1.04}
+Middle {'sales': 165, 'formula': 2.6, 'mult': 2.7, 'ev': 446.07, 'cash': 57.7, 'low': 53.7, 'eq': 483.77, 'sold': 13.4, 'pay': 11.37, 'sh': 76.68, 'px5': 6.31, 'now': 3.92}
+Good {'sales': 290, 'formula': 4.49, 'mult': 4.66, 'ev': 1351.42, 'cash': 101.7, 'low': 66.7, 'eq': 1433.12, 'sold': 8.74, 'pay': 6.03, 'sh': 66.68, 'px5': 21.49, 'now': 13.34}
+fair 4.22; at 0.75x 3.04; at 1.5x 6.70; 7% a year price 4.84; START RANGE 3.04 to 4.84; year-5 weighted 6.79; at 12% rate fair 3.85
+good odds the price needs: 1%
+
+TEST B: Harvard Bioscience multiple in every case
+Bear {'sales': 105, 'formula': 1.99, 'mult': 0.88, 'ev': 92.4, 'cash': 25.7, 'low': 21.7, 'eq': 98.1, 'sold': 49.31, 'pay': 31.48, 'sh': 132.7, 'px5': 0.74, 'now': 0.46}
+Middle {'sales': 165, 'formula': 2.6, 'mult': 0.88, 'ev': 145.2, 'cash': 57.7, 'low': 53.7, 'eq': 182.9, 'sold': 18.17, 'pay': 23.83, 'sh': 93.91, 'px5': 1.95, 'now': 1.21}
+Good {'sales': 290, 'formula': 4.49, 'mult': 0.88, 'ev': 255.2, 'cash': 101.7, 'low': 66.7, 'eq': 336.9, 'sold': 20.05, 'pay': 22.23, 'sh': 94.19, 'px5': 3.58, 'now': 2.22}
+fair 1.06; at 0.75x 0.79; at 1.5x 1.62; 7% a year price 1.21; START RANGE 0.79 to 1.21; year-5 weighted 1.70; at 12% rate fair 0.97
+good odds the price needs: 125%
+
+TEST C: today's Quanterix multiple in every case
+Bear {'sales': 105, 'formula': 1.99, 'mult': 0.51, 'ev': 53.55, 'cash': 25.7, 'low': 21.7, 'eq': 59.25, 'sold': 60.43, 'pay': 46.1, 'sh': 158.45, 'px5': 0.37, 'now': 0.23}
+Middle {'sales': 165, 'formula': 2.6, 'mult': 0.51, 'ev': 84.15, 'cash': 57.7, 'low': 53.7, 'eq': 121.85, 'sold': 19.38, 'pay': 31.57, 'sh': 102.86, 'px5': 1.18, 'now': 0.74}
+Good {'sales': 290, 'formula': 4.49, 'mult': 0.51, 'ev': 147.9, 'cash': 101.7, 'low': 66.7, 'eq': 229.6, 'sold': 22.24, 'pay': 29.8, 'sh': 103.96, 'px5': 2.21, 'now': 1.37}
+fair 0.63; at 0.75x 0.49; at 1.5x 0.92; 7% a year price 0.72; START RANGE 0.49 to 0.72; year-5 weighted 1.01; at 12% rate fair 0.57
+good odds the price needs: 235%
+main: Bear 0.94 (1.54x), Middle 3.11 (2.19x), Good 7.76 (2.88x); fair 2.95; range 2.13 to 3.38
+one multiple for all cases that gives 2.57: 2.00x
+1.0 {'Bear': 0.54, 'Middle': 1.37, 'Good': 2.51} 1.2
+1.25 {'Bear': 0.72, 'Middle': 1.72, 'Good': 3.14} 1.53
+1.5 {'Bear': 0.92, 'Middle': 2.07, 'Good': 3.8} 1.86
+2.0 {'Bear': 1.34, 'Middle': 2.82, 'Good': 5.17} 2.57
+middle case at 0.7 of formula 1.82 2.55 fair 2.71
+after a good report 1 March 2027 (odds 30/47/23): Bear 0.94 (1.54x), Middle 3.11 (2.19x), Good 7.76 (2.88x); fair 3.53; range 2.56 to 4.05
+after a bad report (odds 60/33/7): Bear 0.94 (1.54x), Middle 3.11 (2.19x), Good 7.76 (2.88x); fair 2.14; range 1.54 to 2.45
+FDA clearance only (odds 40/43/17): Bear 0.94 (1.54x), Middle 3.11 (2.19x), Good 7.76 (2.88x); fair 3.04; range 2.20 to 3.49
+FDA refusal or long delay (odds 46/42/12): Bear 0.94 (1.54x), Middle 3.11 (2.19x), Good 7.76 (2.88x); fair 2.67; range 1.93 to 3.07
+cash low without new money {'Bear': -39.3, 'Middle': 13.7, 'Good': 16.7}
