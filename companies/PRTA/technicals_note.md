@@ -1,0 +1,5 @@
+**Trend: down.** The price is 10% below its 50-day average ($8.32) and 17% below its 200-day average ($9.06). Both averages are falling. It has lost 25% in six months. A fund of US biotech shares did 26 points better. The low of the last year was $7.38, set on 23 December, one day before this price.
+
+**What matters for entry.** There is no support below the price in the last 300 trading days. Sellers may appear at $8.08, $8.71 and $9.10. My start-buying range ends at $5.94, well under any price of the last year. Short sellers hold about 14% of the shares, so good news could move the price fast. The tau result in the first half of 2027 could do that. So could a new plan for the cash.
+
+**Risk sizing.** The stock moves about 5% on an average day, and only about $3M trades. A large order would move it. A stop order does not protect against a trial result. If the Parkinson's trial fails, my range that day is $2.63 to $3.51. Size any position so that a fall to $1.87, my bear case, is bearable.
