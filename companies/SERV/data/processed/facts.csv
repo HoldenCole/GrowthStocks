@@ -1,0 +1,61 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px,"Share price, close",2.25,USD,2026-12-24,reported,https://stockanalysis.com/stocks/serv/,shared/data/raw/px_SERV.json
+sh_basic,Shares outstanding,87.884752,M,2026-11-03,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,
+sh_rsu,Unvested stock units,9.072728,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,unrecognized cost 85.0M USD
+sh_psu,Unvested performance units,0.859628,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,
+sh_opt,"Options, average strike 0.87",0.639128,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,
+sh_war,"Warrants, average strike 10.18; 4.0M of them at 10.36",5.079294,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,out of the money
+sh_earn,Diligent earn-out shares,0.366332,M,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,
+sh_full,Full share count at 2.25,98.3,M,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,options net of strike; warrants left out
+cash,Cash and marketable securities,198.0,USD_m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+lease,Lease liabilities,9.47,USD_m,2026-09-30,reported,https://stockanalysis.com/stocks/serv/statistics/,
+ocf_9m26,Cash used in operations,-123.5,USD_m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R6.htm,
+capex_9m26,Purchases of property,7.723,USD_m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,after a 4.5M tariff refund
+rev_fy24,Revenue,1.813,USD_m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/patr-20251231.htm,
+rev_fy25,Revenue,2.651,USD_m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/patr-20251231.htm,
+rev_9m26,Revenue,9.057,USD_m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+rev_q326,Revenue,2.835,USD_m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+pf_q326,Revenue as if Diligent was always owned,2.835,USD_m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R43.htm,
+pf_q325,Revenue as if Diligent was always owned,2.926,USD_m,Q3 2025,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R43.htm,growth -3%
+pf_9m26,Revenue as if Diligent was always owned,9.557,USD_m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R43.htm,
+pf_9m25,Revenue as if Diligent was always owned,8.895,USD_m,9M 2025,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R43.htm,growth +7%
+dil_9m26,Diligent revenue since purchase,4.6,USD_m,27 Jan to 30 Sep 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R43.htm,
+fleet_exdil_q326,Sidewalk robot revenue (fleet less Diligent),0.88,USD_m,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,2.582 less about 1.7; rounding 0.05 either way
+exdil_9m26,Revenue without Diligent,4.46,USD_m,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,against 1.769 in 9M 2025
+robots_built,Sidewalk robots deployed,2000,robots,2025-12,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/patr-20251231.htm,
+dar_q326,"Robots delivering on an average day, hospital robots included",917,robots,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+dsh_q326,Hours of supply a day,11214,hours,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+moxi,Hospital robots,100,robots,2026,guidance,https://stockanalysis.com/stocks/serv/transcripts/726841-q3-2026/,approximate
+rev_day_q326,Sidewalk revenue per working robot per day,11.7,USD,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,0.88M / 92 days / about 817 robots
+fee_day_q424,Delivery fees per working robot per day,17.66,USD,Q4 2024,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248325000009/serv-20241231xex991earning.htm,92592 / 57 / 92
+fee_day_q324,Delivery fees per working robot per day,20.69,USD,Q3 2024,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248325000009/serv-20241231xex991earning.htm,112288 / 59 / 92
+fee_day_q326,Delivery fees per working robot per day,4.5,USD,Q3 2026,inference,https://stockanalysis.com/stocks/serv/transcripts/726841-q3-2026/,rests on call remarks about advertising share; could be up to 11.7
+trips_day,"Deliveries per working robot per day, low end of estimate",1.0,trips,2026,inference,https://arykresearch.com/companies/serv,secondary; range 1.0 to 1.5; company does not disclose
+build,Cost of one Gen3 robot,22,USD_k,2025,inference,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000010/patr-20251231.htm,growth of robot assets / robots added; about 20 after tariff refund
+life,Target life of a robot,4,years,2026,guidance,https://stockanalysis.com/stocks/serv/transcripts/726841-q3-2026/,books use 4 to 6 years
+run_day_lo,"Running cost per robot per day, low",69,USD,2026,inference,https://arykresearch.com/companies/serv,"secondary, one short research firm"
+run_day_hi,"Running cost per robot per day, high",80,USD,2026,inference,https://arykresearch.com/companies/serv,secondary
+courier_total,"Pay per Uber Eats delivery, middle, tip included",8.16,USD,2025,reported,https://gridwise.io/blog/how-much-do-uber-eats-drivers-make,secondary; 101709 drivers
+courier_tip,"Tip per Uber Eats delivery, middle",3.73,USD,2025,reported,https://gridwise.io/blog/how-much-do-uber-eats-drivers-make,secondary; platform part about 4.43 by difference
+human_co,"Cost of a human delivery, company claim, low",8,USD,2026-11,guidance,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/finalserve_investorxdeck.htm,8 to 10
+atm_left,Share sale plan left to use,72.4,USD_m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,
+goodwill,Goodwill,29.7,USD_m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R2.htm,
+rpo,Signed work not yet billed,6.08,USD_m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/serv-20260930.htm,3.79 due within 12 months
+sbc_9m26,Stock pay,34.6,USD_m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000051/R6.htm,
+g_rev26,2026 revenue forecast,12,USD_m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+g_opex26,2026 costs without stock pay,150,USD_m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm,
+c_rev26,"Revenue, 7 analysts",11.98,USD_m,FY2026,consensus,https://stockanalysis.com/stocks/serv/forecast/,
+c_rev27,"Revenue, 7 analysts",21.61,USD_m,FY2027,consensus,https://stockanalysis.com/stocks/serv/forecast/,
+c_rev28,"Revenue, 6 analysts",52.33,USD_m,FY2028,consensus,https://financialmodelingprep.com/,FMP connector; data/raw/fmp_estimates.json
+c_rev29,"Revenue, 4 analysts",114.35,USD_m,FY2029,consensus,https://financialmodelingprep.com/,FMP connector
+c_rev30,"Revenue, 3 analysts",174.66,USD_m,FY2030,consensus,https://financialmodelingprep.com/,FMP connector; weak
+c_eps27,Loss per share,-1.88,USD,FY2027,consensus,https://stockanalysis.com/stocks/serv/forecast/,
+uber_end,Uber agreement runs to 24 Feb 2027 (days notice),30,days,2027-02-24,reported,https://www.sec.gov/Archives/edgar/data/1832483/000121390024050861/ea020744201ex10-13_serverobo.htm,renews a year at a time unless notice is given
+avride_trips,Avride deliveries per day,6500,trips,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm,secondary for Serve; Nebius filing; more than
+avride_robots,Avride robots,1000,robots,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm,
+dash_orders,"DoorDash orders, all countries",3172,M,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm,search excerpt; includes Deliveroo
+us_deliv21,"US app food deliveries, high of two estimates",2488.7,M,2021,inference,https://www.mapc.org/wp-content/uploads/2024/06/From-App-to-Table-Rapid-Food-Deliveries-in-Massachusetts.pdf,other estimate 2329
+us_deliv25,"US app deliveries, author estimate",4000,M,2025,inference,https://www.thedriverlessdigest.com/p/drone-delivery-is-taking-off-but,secondary
+short,Shares sold short,29.61,M,2026-12,reported,https://stockanalysis.com/stocks/serv/statistics/,33.7% of shares
+ins_sold,"Shares sold by directors and officers, 12 months",404506,shares,2025-12-24 to 2026-12-24,inference,https://financialmodelingprep.com/,FMP connector over Form 4s; the one large sale opened was for tax
+ins_sold_usd,Money from those sales,2.51,USD_m,2025-12-24 to 2026-12-24,inference,https://financialmodelingprep.com/,no open-market buy found
