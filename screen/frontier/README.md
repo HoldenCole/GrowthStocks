@@ -2,7 +2,7 @@
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
-**At most 100 companies, set by the owner on 26 December 2026.** Modeled and waiting companies count together. When the list is full, a new name needs a place that another gives up. First out: companies off the ranked list (too large, too slow or not frontier ones), dearest first, then the lowest ranked. A stock in a buying range keeps its place. The dashboard shows the count and who would leave next.
+**At most 100 companies, set by the owner on 26 December 2026.** Modeled and waiting companies count together. When the list is full, a new name needs a place that another gives up. First out: companies off the ranked list (too large, too slow or not frontier ones), dearest first, then the lowest ranked. A stock in a buying range keeps its place. **The owner's 11 original picks never leave** (RKLB, PL, LUNR, CRSP, ILMN, LASR, EOS, LPTH, BWXT, TWST, MP), whatever their size. The dashboard shows the count and who would leave next.
 
 **No name is an obvious bargain.** The table compares the odds of full success that today's price needs. These are first-look sums built on guesses about 2036, not model results. They were made by different studies with different assumptions about margins and new shares, so compare them loosely. Where a first look gave its own guess of the true odds, it is shown.
 
@@ -285,7 +285,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Aurora (AUR, Nasdaq) | Trucks that drive with nobody in the cab | $3.50 | [Research](../../companies/AUR/data/research.md) done, model under way. Rough range $2.04 to $3.51, value $2.79, so the price is at the very top. February report and the 200-truck goal decide: $2.69 to $4.62 if good, $1.36 to $2.33 if weak |
 | NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | **Too dear after [research](../../companies/NNE/data/research.md).** Rough range $1.85 to $2.90; $4.25 to $6.48 on much kinder odds. Its $9.79 a share of cash is not a cushion: the plan spends it on a first reactor that it will not own. Look again after a paid order |
 | Hyperfine (HYPR, Nasdaq) | A brain MRI scanner on wheels | $0.539 | Waiting after [research](../../companies/HYPR/data/research.md). Rough range $0.27 to $0.50, value $0.40; the top is only $0.15 at a multiple nearer today's. Look again after the fourth-quarter report, about 17 March 2027 |
-| QuantumScape (QS, Nasdaq) | Solid batteries for electric cars | $2.58 | Full research under way. An older rough range is $1.97 to $2.31 |
+| QuantumScape (QS, Nasdaq) | Solid batteries for electric cars | $2.58 | **Too dear after [research](../../companies/QS/data/research.md); takes no place.** Rough range $0.94 to $1.57, value $1.19; up to $2.02 with softer bad cases. Volkswagen has signed no license. Back if one is signed: $2.15 to $3.65 |
 | Zentalis (ZNTL, Nasdaq) | A cancer pill | $1.24 | Fairly priced for its odds: rough range $1.20 to $1.31 before a trial result in the first half of 2027. Not a frontier company |
 | Satellogic (SATL, Nasdaq) | Daily pictures of the whole Earth | $2.71 | Rough range $1.76 to $2.56. Look again if new satellites work or the price falls |
 | Ocugen, ProKidney | Eye gene therapy; a patient's own kidney cells | $0.87; $1.26 | Too dear for the odds; both need much more money |

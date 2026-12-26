@@ -1,0 +1,30 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,Share price,2.58,USD,2026-12-24,reported,https://stockanalysis.com/stocks/qs/statistics/,
+liquidity,Cash and securities,819.8,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/R2.htm,
+fin_lease,Finance lease debt,29.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/R2.htm,
+vw_votes,Volkswagen share of votes,27.3,%,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm,
+vw_cap_2025,"Most PowerCo would pay, July 2025 deal",130.7,USD m,2025-07-17,reported,https://www.sec.gov/Archives/edgar/data/1811414/000095017025097892/qs-20250717.htm,
+vw_cap_2026,"Most PowerCo would pay, July 2026 deal, paid sums included",75.4,USD m,2026-07-16,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526312381/qs-20260716.htm,
+vw_waived,Transition payments dropped,7.0,USD m,2026-10,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/R19.htm,milestone payments stop during talks
+vw_paid_2025,Received from PowerCo,19.5,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526071556/qs-20251231.htm,
+vw_paid_2026,Received from PowerCo,28.9,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/R19.htm,
+vw_left,Cap less dropped and received sums,20.0,USD m,2026-10,inference,https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/R19.htm,75.4-7.0-19.5-28.9
+prepay,Royalty paid in advance if a licence is signed,130,USD m,2024-07-05,reported,https://www.sec.gov/Archives/edgar/data/1811414/000095017024082847/qs-20240705.htm,not paid; credited against royalties
+lic_gwh,Licence size,85,GWh a year,2025-07-17,reported,https://www.sec.gov/Archives/edgar/data/1811414/000095017025097892/qs-20250717.htm,40+40+5; not signed
+bill_25,Customer billings,19.5,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526046623/qs-ex99_1.htm,
+bill_q1,Customer billings,11.0,USD m,Q1 2026,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526170507/qs-ex99_1.htm,
+bill_q2,Customer billings,10.8,USD m,Q2 2026,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526312423/qs-ex99_1.htm,
+bill_q3,Customer billings,9.8,USD m,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,
+ebitda_lo,"Adjusted EBITDA loss, low",250,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,
+ebitda_hi,"Adjusted EBITDA loss, high",275,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,
+capex_lo,"Plant spending, low",27,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,
+capex_hi,"Plant spending, high",37,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,
+line,Planned line,100,MWh a year,start 2028,guidance,https://www.sec.gov/Archives/edgar/data/1811414/000119312526427862/qs-ex99_1.htm,tools under 100m per call summary
+whl,"Energy per volume, QSE-5 B sample",844,Wh/L,"25C, C/5",reported,https://www.quantumscape.com/blog/a-first-look-at-the-qse-5-b-sample/,company test
+whkg,"Energy per weight, QSE-5 B sample",301,Wh/kg,"25C, C/5",reported,https://www.quantumscape.com/blog/a-first-look-at-the-qse-5-b-sample/,company test
+cell_px,Car cell price,78,USD/kWh,2026,secondary,https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/,BNEF
+roy_catl,"CATL licence fee from Ford, estimate",7,USD/kWh,2026,secondary,https://chinabizinsider.com/detroit-giants-pivot-to-energy-storage-with-catls-technology-blueprint-in-hand/,"analysts, not disclosed"
+short,Shares sold short,108.64,m,2026-12,secondary,https://stockanalysis.com/stocks/qs/statistics/,17.47% of shares
+ev_2025,World demand for car and truck batteries,1.2,TWh,2025,secondary,https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf,IEA p220
+ev_2035,"Same, stated policies, almost",5,TWh,2035,secondary,https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf,IEA p220
+prem,"BEVs of BMW, Audi, Mercedes, Porsche",895.6,thousand,2025,secondary,https://www.jetro.go.jp/biz/areareports/2026/cd6ac5ff6a1a5bb8.html,442.1+223.0+168.8+61.7; Audi and Porsche from electrive

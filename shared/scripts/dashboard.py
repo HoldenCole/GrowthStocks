@@ -127,8 +127,8 @@ def broken(d,theme,was_off):
     if not d['checks'][1]: o.append('Its model fails a check')
     return o
 def leaving(C):
-    """Who gives up a place first when the list is full: names off the ranked list, dearest first, then the lowest ranked. A stock in a buying range keeps its place."""
-    o=[d for d in C if d['signal'] not in ('Start buying','Buy more','In range, check first','Below range, check first')]
+    """Who gives up a place first when the list is full: never the original picks; names off the ranked list, dearest first, then the lowest ranked. A stock in a buying range keeps its place."""
+    o=[d for d in C if d['keep'] is None and d['signal'] not in ('Start buying','Buy more','In range, check first','Below range, check first')]
     o.sort(key=lambda d:(0,-d['px']/d['zone']['start'][2]) if d['off'] else (1,d['score']))
     return [d['t'] for d in o[:10]]
 def famous(done):
@@ -153,7 +153,7 @@ def main():
         miss=sorted({v for k,v in NEED.items() if not (c/k).exists()})
         if miss:
             px=RAW/f'px_{t}.json'; px=json.loads(px.read_text())['data'][0] if px.exists() else {}; pipe.append(dict(t=t,name=U[t][0],theme=th.get(t),px=px.get('c'),pxDate=px.get('t'),cur=U[t][3],state=RULES.get('waiting',{}).get(t) or 'Research done, model not started' if (c/'data/research.md').exists() and 'model' in miss else 'Research started' if 'model' in miss else 'Model and memo drafted, not finished' if (c/'memo.md').exists() else 'Model started')); continue
-        d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
+        d=company(t); d['theme']=th.get(t); d['off']=broken(d,d['theme'],prev.get(t,{}).get('status')=='off'); d['keep']=d['off'] if t in RULES['always']['tickers'] else None; d['off']=[] if d['keep'] is not None else d['off']; d['score']=round(score(d,d['px']),1); d['signal']=signal(d,d['px']); C.append(d)
     used=len(C)+len(pipe); cap=RULES['limits']['max_companies']
     if used>cap: raise SystemExit(f'{used} companies, over the limit of {cap}. Rotate {used-cap} out first: {leaving(C)}')
     on=sorted([d for d in C if not d['off']],key=lambda d:-d['score'])
