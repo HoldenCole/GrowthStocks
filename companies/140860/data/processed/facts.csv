@@ -82,7 +82,7 @@ shares_issued,Shares issued,7.002469,million,2026-09-30,reported,https://dart.fs
 treasury,Treasury shares,0.042595,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,
 shares_out,Shares outstanding,6.959874,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,unchanged base; the buyback trust started 17 Dec 2026
 options,Options not exercised,0.08649,million,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,"strikes 38,970 to 273,720"
-bond,Perpetual bond with separate warrants,100,KRW billion,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000500,no coupon for three years
+bond,Perpetual bond with warrants that cannot be split off; holders pay with the bond itself,100,KRW billion,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000500,no coupon for three years
 strike,Warrant strike,267747,KRW,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000491,no reset when the price falls
 warrant_shares,New shares if all warrants are used,0.373486,million,2026-06-08,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260521000491,5.34% of shares
 buyback,Own-share trust,5.0,KRW billion,2026-12-17 to 2027-06-16,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000451,
@@ -96,7 +96,7 @@ lyncee_9m26,Lyncee Tec sales,5.51,KRW billion,9M 2026,reported,https://dart.fss.
 organic_9m26,Sales growth without bought companies,0.019,ratio,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001327,(154.35-12.68-5.51-0.21)/(148.84-11.03-4.35)
 organic_2025,Sales growth without bought companies,0.138,ratio,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,
 organic_2024,Sales growth without bought companies,0.232,ratio,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250319001027,
-china_share,Mainland China share of sales,0.3,ratio,2025,consensus,https://stock.pstatic.net/stock-research/company/74/20260413_company_700307000.pdf,one broker estimate; company gives Greater China only
+china_share,Mainland China share of all sales,0.26,ratio,2025,inference,https://stock.pstatic.net/stock-research/company/74/20260413_company_700307000.pdf,broker says 0.30 next to 47.2% of overseas sales; of all sales 0.30 x 0.868 = 0.26; company gives Greater China only
 greater_china_2025,Greater China sales,84.22,KRW billion,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000022,"41% of sales, Taiwan and Hong Kong inside"
 mkt_2025,AFM market,508.69,USD million,2025,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,"QY Research, in a company press release"
 mkt_2032,"AFM market forecast, 11.23% a year",1010,USD million,2032,consensus,https://iconnect007.com/article/151902/park-systems-leads-global-afm-market-for-fourth-consecutive-year/151899/,

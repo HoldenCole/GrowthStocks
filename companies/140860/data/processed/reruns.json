@@ -1,0 +1,1306 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 130760,
+   "start": [
+    109943,
+    172394
+   ],
+   "more": [
+    82457,
+    109943
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "m_pe",
+   "label": "Exit at rivals' 22.3 times next year's operating profit after tax",
+   "cases": [
+    29912,
+    108420,
+    240893
+   ],
+   "weighted": 106161,
+   "start": [
+    91411,
+    135660
+   ],
+   "more": [
+    68558,
+    91411
+   ],
+   "p5": [
+    67752,
+    208290,
+    421694
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_pe27",
+   "label": "Exit at 27.5 times, Park's own middle of five year-ends",
+   "cases": [
+    35007,
+    123318,
+    269639
+   ],
+   "weighted": 120185,
+   "start": [
+    101966,
+    156621
+   ],
+   "more": [
+    76475,
+    101966
+   ],
+   "p5": [
+    84192,
+    256364,
+    514449
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_slow",
+   "label": "Exit at 3.16 times sales, as Bruker and Oxford Instruments",
+   "cases": [
+    40315,
+    95942,
+    190032
+   ],
+   "weighted": 94391,
+   "start": [
+    82656,
+    114680
+   ],
+   "more": [
+    61992,
+    82656
+   ],
+   "p5": [
+    101318,
+    168029,
+    257580
+   ],
+   "limited": true,
+   "signal": "Avoid"
+  },
+  {
+   "key": "m_today",
+   "label": "Exit at today's 5.2 times sales, bear 0.8 of it",
+   "cases": [
+    50793,
+    129615,
+    237416
+   ],
+   "weighted": 121802,
+   "start": [
+    103292,
+    158822
+   ],
+   "more": [
+    77469,
+    103292
+   ],
+   "p5": [
+    135128,
+    276680,
+    410475
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_own",
+   "label": "Exit at 8.1 times sales, Park's own middle, bear 0.8 of it",
+   "cases": [
+    73912,
+    175528,
+    302021
+   ],
+   "weighted": 162710,
+   "start": [
+    134141,
+    219848
+   ],
+   "more": [
+    100606,
+    134141
+   ],
+   "p5": [
+    209727,
+    424828,
+    618935
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "m_five",
+   "label": "Exit at the second reader's average of five rivals, 2015 to 2025: 2.5, 4.4 and 7.7 times sales",
+   "cases": [
+    33572,
+    116109,
+    294000
+   ],
+   "weighted": 122230,
+   "start": [
+    103490,
+    159710
+   ],
+   "more": [
+    77618,
+    103490
+   ],
+   "p5": [
+    79560,
+    233102,
+    593055
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_lo",
+   "label": "Exit multiples 25% lower",
+   "cases": [
+    32959,
+    111879,
+    244974
+   ],
+   "weighted": 109592,
+   "start": [
+    94007,
+    140763
+   ],
+   "more": [
+    70505,
+    94007
+   ],
+   "p5": [
+    77584,
+    219454,
+    434861
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m_hi",
+   "label": "Exit multiples 25% higher",
+   "cases": [
+    49523,
+    156963,
+    329753
+   ],
+   "weighted": 152001,
+   "start": [
+    125934,
+    204135
+   ],
+   "more": [
+    94450,
+    125934
+   ],
+   "p5": [
+    131031,
+    364926,
+    708417
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "m_noind",
+   "label": "Exit multiples without the industry ratio",
+   "cases": [
+    41849,
+    135962,
+    290334
+   ],
+   "weighted": 132279,
+   "start": [
+    111086,
+    174663
+   ],
+   "more": [
+    83315,
+    111086
+   ],
+   "p5": [
+    106267,
+    297162,
+    581224
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "dcf",
+   "label": "Cash flow alone, no exit price",
+   "cases": [
+    17830,
+    87735,
+    220408
+   ],
+   "weighted": 88961,
+   "start": [
+    66721,
+    88961
+   ],
+   "more": [
+    50041,
+    66721
+   ],
+   "p5": [
+    97482,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "q_all",
+   "label": "Odds 45/40/15: all past earning companies",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 115393,
+   "start": [
+    96705,
+    152771
+   ],
+   "more": [
+    72529,
+    96705
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "q_eq",
+   "label": "Odds 36/28/36: chip tool makers only",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 155907,
+   "start": [
+    131714,
+    204291
+   ],
+   "more": [
+    98786,
+    131714
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "q_r1",
+   "label": "Odds 35/43/22: the first reader's blind odds",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 135415,
+   "start": [
+    113863,
+    178518
+   ],
+   "more": [
+    85397,
+    113863
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "q_r2",
+   "label": "Odds 40/30/30: the second reader's odds",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 143001,
+   "start": [
+    120591,
+    187822
+   ],
+   "more": [
+    90444,
+    120591
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "q_10",
+   "label": "Ten points of the odds from bull to bear",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 106148,
+   "start": [
+    88791,
+    140861
+   ],
+   "more": [
+    66593,
+    88791
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o10",
+   "label": "Orders of 2027 and 2028 10% lower in every case, costs unchanged",
+   "cases": [
+    29799,
+    109138,
+    241559
+   ],
+   "weighted": 106535,
+   "start": [
+    89006,
+    141594
+   ],
+   "more": [
+    66754,
+    89006
+   ],
+   "p5": [
+    81225,
+    239375,
+    478594
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o11",
+   "label": "Orders of 2027 and 2028 10% higher in every case, costs unchanged",
+   "cases": [
+    52814,
+    159995,
+    333674
+   ],
+   "weighted": 155332,
+   "start": [
+    131139,
+    203718
+   ],
+   "more": [
+    98354,
+    131139
+   ],
+   "p5": [
+    127833,
+    345941,
+    666450
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "late",
+   "label": "Base case ships 5% less of its book each quarter to 2028: the book stays long",
+   "cases": [
+    41235,
+    133131,
+    287355
+   ],
+   "weighted": 130302,
+   "start": [
+    109527,
+    171852
+   ],
+   "more": [
+    82145,
+    109527
+   ],
+   "p5": [
+    104287,
+    289708,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "gdn",
+   "label": "Growth from 2029 two points a year lower, costs unchanged",
+   "cases": [
+    32937,
+    112895,
+    245180
+   ],
+   "weighted": 110014,
+   "start": [
+    91939,
+    146165
+   ],
+   "more": [
+    68954,
+    91939
+   ],
+   "p5": [
+    87634,
+    252240,
+    501519
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "gup",
+   "label": "Growth from 2029 two points a year higher, costs unchanged",
+   "cases": [
+    50405,
+    158839,
+    335545
+   ],
+   "weighted": 154341,
+   "start": [
+    130427,
+    202169
+   ],
+   "more": [
+    97820,
+    130427
+   ],
+   "p5": [
+    122700,
+    337083,
+    650278
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "flat",
+   "label": "Base case grows 7% a year from 2027, like the slow market forecast; fixed costs grow 5%",
+   "cases": [
+    41235,
+    91094,
+    287355
+   ],
+   "weighted": 114328,
+   "start": [
+    96018,
+    150948
+   ],
+   "more": [
+    72013,
+    96018
+   ],
+   "p5": [
+    104287,
+    201071,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "cn0",
+   "label": "China orders stop in 2028 in every case, half of the lost sales made up by lower fixed costs",
+   "cases": [
+    36014,
+    114388,
+    243042
+   ],
+   "weighted": 111342,
+   "start": [
+    93514,
+    147000
+   ],
+   "more": [
+    70135,
+    93514
+   ],
+   "p5": [
+    91995,
+    248849,
+    482037
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "cnb",
+   "label": "The same in the base case alone",
+   "cases": [
+    41235,
+    114388,
+    287355
+   ],
+   "weighted": 123180,
+   "start": [
+    103561,
+    162417
+   ],
+   "more": [
+    77671,
+    103561
+   ],
+   "p5": [
+    104287,
+    248849,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "noact",
+   "label": "No export act: Chinese orders of 2028 at 58 and 76 in base and bull, costs back up",
+   "cases": [
+    41235,
+    139355,
+    298654
+   ],
+   "weighted": 135153,
+   "start": [
+    113659,
+    178141
+   ],
+   "more": [
+    85244,
+    113659
+   ],
+   "p5": [
+    104287,
+    302835,
+    594597
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "act33",
+   "label": "Chinese orders one third lower instead of a fifth in base and bull",
+   "cases": [
+    41235,
+    131095,
+    279846
+   ],
+   "weighted": 127876,
+   "start": [
+    107496,
+    168637
+   ],
+   "more": [
+    80622,
+    107496
+   ],
+   "p5": [
+    104287,
+    285019,
+    556426
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "act60",
+   "label": "Chinese orders 60% lower instead of a fifth in base and bull",
+   "cases": [
+    41235,
+    124404,
+    265004
+   ],
+   "weighted": 122068,
+   "start": [
+    102580,
+    161044
+   ],
+   "more": [
+    76935,
+    102580
+   ],
+   "p5": [
+    104287,
+    270416,
+    526481
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "o27",
+   "label": "All orders in Q4 2026 and 2027 5bn higher a quarter from the hidden Q3 orders",
+   "cases": [
+    53143,
+    152962,
+    314697
+   ],
+   "weighted": 148616,
+   "start": [
+    125416,
+    195016
+   ],
+   "more": [
+    94062,
+    125416
+   ],
+   "p5": [
+    128361,
+    330961,
+    627438
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "mdn",
+   "label": "Margin two points lower for good in every case",
+   "cases": [
+    34754,
+    121838,
+    265075
+   ],
+   "weighted": 118516,
+   "start": [
+    99022,
+    157505
+   ],
+   "more": [
+    74266,
+    99022
+   ],
+   "p5": [
+    93984,
+    270425,
+    532354
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "mup",
+   "label": "Margin two points higher for good in every case",
+   "cases": [
+    47811,
+    147484,
+    310077
+   ],
+   "weighted": 143385,
+   "start": [
+    121150,
+    187856
+   ],
+   "more": [
+    90862,
+    121150
+   ],
+   "p5": [
+    114898,
+    315499,
+    612354
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "opex",
+   "label": "Fixed costs 5% higher from 2027 in every case, long-run margin 1.7 points lower",
+   "cases": [
+    35771,
+    125616,
+    272926
+   ],
+   "weighted": 122086,
+   "start": [
+    101901,
+    162458
+   ],
+   "more": [
+    76425,
+    101901
+   ],
+   "p5": [
+    96798,
+    280142,
+    552224
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "opex10",
+   "label": "Fixed costs 10% higher from 2027 in every case, long-run margin 3.4 points lower",
+   "cases": [
+    30398,
+    116898,
+    258713
+   ],
+   "weighted": 113497,
+   "start": [
+    93922,
+    152648
+   ],
+   "more": [
+    70441,
+    93922
+   ],
+   "p5": [
+    89606,
+    268375,
+    533576
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m15",
+   "label": "Base case margin stays near 15%",
+   "cases": [
+    41235,
+    101804,
+    287355
+   ],
+   "weighted": 118398,
+   "start": [
+    98850,
+    157493
+   ],
+   "more": [
+    74137,
+    98850
+   ],
+   "p5": [
+    104287,
+    241814,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "m25",
+   "label": "Base case margin reaches 25%",
+   "cases": [
+    41235,
+    159587,
+    287355
+   ],
+   "weighted": 140355,
+   "start": [
+    118177,
+    184712
+   ],
+   "more": [
+    88633,
+    118177
+   ],
+   "p5": [
+    104287,
+    342561,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "fxd",
+   "label": "Dollar, euro and yen 10% lower for good, no response",
+   "cases": [
+    22798,
+    96379,
+    220666
+   ],
+   "weighted": 94290,
+   "start": [
+    77466,
+    127937
+   ],
+   "more": [
+    58099,
+    77466
+   ],
+   "p5": [
+    73561,
+    226846,
+    458951
+   ],
+   "limited": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "fxu",
+   "label": "Dollar, euro and yen 10% higher for good, no response",
+   "cases": [
+    60786,
+    173529,
+    355431
+   ],
+   "weighted": 168451,
+   "start": [
+    143381,
+    218590
+   ],
+   "more": [
+    107536,
+    143381
+   ],
+   "p5": [
+    136612,
+    361008,
+    690356
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "waste",
+   "label": "The 40bn set aside for purchases is spent and lost",
+   "cases": [
+    36493,
+    129696,
+    282834
+   ],
+   "weighted": 126105,
+   "start": [
+    105295,
+    167726
+   ],
+   "more": [
+    78971,
+    105295
+   ],
+   "p5": [
+    98260,
+    286205,
+    566195
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "bld",
+   "label": "New plant costs twice as much",
+   "cases": [
+    40089,
+    127632,
+    278375
+   ],
+   "weighted": 125778,
+   "start": [
+    105099,
+    167136
+   ],
+   "more": [
+    78824,
+    105099
+   ],
+   "p5": [
+    102451,
+    281034,
+    557016
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "late_b",
+   "label": "Bond repaid a year late in bear and base: 12.6bn more",
+   "cases": [
+    40165,
+    133287,
+    287355
+   ],
+   "weighted": 129933,
+   "start": [
+    109117,
+    171565
+   ],
+   "more": [
+    81838,
+    109117
+   ],
+   "p5": [
+    102928,
+    290622,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "conv",
+   "label": "Bond turned into shares in the base case too",
+   "cases": [
+    41235,
+    134133,
+    287355
+   ],
+   "weighted": 130683,
+   "start": [
+    110292,
+    171464
+   ],
+   "more": [
+    82719,
+    110292
+   ],
+   "p5": [
+    104287,
+    291258,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "wc",
+   "label": "Receivables and inventory five points of sales higher",
+   "cases": [
+    39671,
+    131983,
+    283802
+   ],
+   "weighted": 128458,
+   "start": [
+    107644,
+    170088
+   ],
+   "more": [
+    80733,
+    107644
+   ],
+   "p5": [
+    102261,
+    289119,
+    567720
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "nosell",
+   "label": "Bear sells no shares",
+   "cases": [
+    43623,
+    134335,
+    287355
+   ],
+   "weighted": 131714,
+   "start": [
+    110345,
+    174453
+   ],
+   "more": [
+    82759,
+    110345
+   ],
+   "p5": [
+    111992,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "r9",
+   "label": "Discount rate 9%",
+   "cases": [
+    45556,
+    149171,
+    321982
+   ],
+   "weighted": 145744,
+   "start": [
+    123948,
+    189334
+   ],
+   "more": [
+    92961,
+    123948
+   ],
+   "p5": [
+    104924,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "r11",
+   "label": "Discount rate 11%",
+   "cases": [
+    37669,
+    122524,
+    260106
+   ],
+   "weighted": 118850,
+   "start": [
+    98959,
+    158632
+   ],
+   "more": [
+    74219,
+    98959
+   ],
+   "p5": [
+    103770,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "win",
+   "label": "After Q4 2026 sales of 80bn or more (25% chance), money of today",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 169796,
+   "start": [
+    143473,
+    222443
+   ],
+   "more": [
+    107605,
+    143473
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "ev_win",
+   "label": "After Q4 2026 sales of 80bn or more (25% chance), money of 11 February 2027",
+   "cases": [
+    41767,
+    136063,
+    291053
+   ],
+   "weighted": 171981,
+   "start": [
+    145320,
+    225305
+   ],
+   "more": [
+    108990,
+    145320
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "mid",
+   "label": "After Q4 2026 sales of 70 to 80bn (45% chance), money of today",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 131060,
+   "start": [
+    110170,
+    172840
+   ],
+   "more": [
+    82628,
+    110170
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "ev_mid",
+   "label": "After Q4 2026 sales of 70 to 80bn (45% chance), money of 11 February 2027",
+   "cases": [
+    41767,
+    136063,
+    291053
+   ],
+   "weighted": 132747,
+   "start": [
+    111588,
+    175065
+   ],
+   "more": [
+    83691,
+    111588
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Start buying"
+  },
+  {
+   "key": "lose",
+   "label": "After Q4 2026 sales of under 70bn (31% chance), money of today",
+   "cases": [
+    41236,
+    134335,
+    287355
+   ],
+   "weighted": 99153,
+   "start": [
+    82838,
+    131782
+   ],
+   "more": [
+    62128,
+    82838
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "ev_lose",
+   "label": "After Q4 2026 sales of under 70bn (31% chance), money of 11 February 2027",
+   "cases": [
+    41767,
+    136063,
+    291053
+   ],
+   "weighted": 100429,
+   "start": [
+    83904,
+    133478
+   ],
+   "more": [
+    62928,
+    83904
+   ],
+   "p5": [
+    104291,
+    291910,
+    571613
+   ],
+   "limited": false,
+   "signal": "Watch"
+  }
+ ],
+ "event": {
+  "q": [
+   67438.448,
+   75387.84,
+   84575.1104
+  ],
+  "mu": [
+   71512.94881280001,
+   74692.7056128,
+   78367.6137728
+  ],
+  "win": {
+   "chance": 0.24630619747539254,
+   "odds": [
+    0.23445922746265715,
+    0.391150132598602,
+    0.37439063993874083
+   ],
+   "by_case": [
+    0.14437190194836302,
+    0.25353342579567695,
+    0.4191578858804095
+   ]
+  },
+  "mid": {
+   "chance": 0.4452584058737989,
+   "odds": [
+    0.38685685532406816,
+    0.39917503462424925,
+    0.2139681100516825
+   ],
+   "by_case": [
+    0.43062816675736354,
+    0.46772641995108344,
+    0.43305045267928055
+   ]
+  },
+  "lose": {
+   "chance": 0.3084353966508086,
+   "odds": [
+    0.5511688164318338,
+    0.3434147304958922,
+    0.10541645307227403
+   ],
+   "by_case": [
+    0.42499993129427344,
+    0.2787401542532396,
+    0.14779166144030997
+   ]
+  },
+  "flip": 72311.32134795189
+ }
+}
