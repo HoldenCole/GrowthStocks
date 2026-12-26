@@ -212,6 +212,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Acusensus (ACE, Sydney) | Road cameras that spot phones and speeding | A$0.97 | Waiting for its biggest tender: [research](../../companies/ACE/data/research.md) |
 | Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | Passed over after [research](../../companies/6526/data/research.md), no model. One Chinese car maker's unit paid 18.5% of last year's sales, product gross margin fell from 42% to 27% in under two years, and new design wins grow only 5% to 7% a year. Look again if the North American data center chip starts on time in early 2027 |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | Research done, model being built |
+| Lyell Immunopharma (LYEL) | Two-target cell therapy for lymphoma | $14.84 | Research done, model being built |
 
 **Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.
 

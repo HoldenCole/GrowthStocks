@@ -74,6 +74,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'ACE':  ('Acusensus', None, 'a/ASX-ACE', 'AUD', 'SPY'),
  '6387': ('SAMCO', None, 'a/TYO-6387', 'JPY', 'SOXX'),
  '6526': ('Socionext', None, 'a/TYO-6526', 'JPY', 'SOXX'),
+ 'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
  'IMCR': ('Immunocore', 1671927, 's/IMCR', 'USD', 'XBI'),

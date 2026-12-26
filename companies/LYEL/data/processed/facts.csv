@@ -1,0 +1,278 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+1,Share price at close,14.84,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,14.79 on 23 December
+2,Shares outstanding after the November sale,32015715,shares,2026-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,use this; data vendors still show 24.6m
+3,Shares outstanding before the November sale,24585565,shares,2026-10-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+4,"Market value, basic",475.1,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,"32,015,715 x 14.84"
+5,Options outstanding,3100819,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+6,"Options, average strike",35.97,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,far above the price
+7,Options that can be used now,1717958,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,average strike 48.05
+8,Restricted share awards,495475,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+9,Performance share units,7280,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+10,Performance options,98868,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,average strike 11.07
+11,Extra shares that may still go to ICT,750000,shares,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,up to 1.85m less 1.1m issued in July 2026
+12,Shares plus awards plus ICT shares,33.3,million shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,options left out because most strikes are far above the price
+13,Shares if every option and award counted,36.5,million shares,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,overstates dilution at this price
+14,Warrants outstanding,0,shares,2026-12,inference,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,"none found in the 10-Q, the November sale or the loan papers"
+15,Reverse split,20,old shares for 1 new,2025-05,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+16,IPO price,17,USD,2021-06-16,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312521193519/d168165d424b4.htm,before the split; 340 after it
+17,"Shares after the IPO, adjusted for the split",12.14,million shares,2021-06,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312521193519/d168165d424b4.htm,"242,829,956 / 20"
+18,Share count growth since the IPO,2.64,times,2021-06 to 2026-11,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,32.02 / 12.14; includes shares paid for deals
+19,Highest price in 52 weeks,39.07,USD,2025-12-24,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,
+20,Lowest price in 52 weeks,7.2,USD,2026-10-14,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,7.195
+21,Close before the November data,10.77,USD,2026-11-03,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,
+22,Close on the November data,15.43,USD,2026-11-04,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,up 43%
+23,Close before the third-line ASH data,15.56,USD,2026-12-11,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,
+24,Close on the third-line ASH data,13.12,USD,2026-12-14,reported,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,down 15.7%; no page gave a reason
+25,"Average value traded a day, 20 days",3.8,USD m,2026-12-24,inference,https://stockanalysis.com/api/symbol/s/lyel/history?range=1Y&period=Daily,
+26,Shares sold short,1.21,million shares,2026-12,reported,https://stockanalysis.com/stocks/lyel/statistics/,data vendor
+27,"November 2026 private sale, shares",7428040,shares,2026-11-04,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+28,"November 2026 private sale, price",10.77,USD,2026-11-04,reported,https://stockanalysis.com/news/pr/234-lyell-immunopharma-announces-80-million-private-placement-to-advance-ronde-cel-toward-planned-bla-submission/,the close the day before the data
+29,"November 2026 private sale, gross",80,USD m,2026-11-04,reported,https://stockanalysis.com/news/pr/234-lyell-immunopharma-announces-80-million-private-placement-to-advance-ronde-cel-toward-planned-bla-submission/,
+30,November sale as share of old count,30.2,percent,2026-11,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,7.428 / 24.586
+31,"March 2026 private sale, shares",1952360,shares,2026-03-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+32,"March 2026 private sale, price",25.61,USD,2026-03-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,50m gross
+33,"July 2025 private sale, shares",3753752,shares,2025-07,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525164853/d24368d8k.htm,
+34,"July 2025 private sale, price",13.32,USD,2025-07,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525164853/d24368d8k.htm,50m gross
+35,At-the-market program size,150,USD m,2024-02,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,
+36,At-the-market sales,1.7,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm,"65,092 shares"
+37,Cash and cash equivalents,92.1,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+38,Cash and securities,194.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,"193,988k; before the 80m sale and the 20m loan"
+39,Cash and securities,247.2,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+40,Research and development,40.9,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+41,General and administrative,9.3,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+42,Operating loss,-48.3,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+43,Net loss,-45.5,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+44,Net loss,-38.8,USD m,3Q25,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+45,Research and development,117.0,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+46,General and administrative,28.4,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+47,Net loss,-114.4,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,includes a 17.6m gain on a share put and call
+48,Operating cash flow,-107.0,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+49,Share-based compensation,13.3,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+50,Equity,192.7,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+51,Lease liabilities,44.3,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+52,Accumulated deficit,-1734.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,
+53,Other investments,19.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,private holdings
+54,Research and development,158.7,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+55,General and administrative,45.1,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+56,Net loss,-274.4,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,includes 66.3m of purchased research
+57,Operating cash flow,-150.0,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+58,Research and development,171.6,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+59,General and administrative,52.0,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+60,Net loss,-343.0,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,includes 87.2m of purchased research and 51.3m of write-downs
+61,Operating cash flow,-162.4,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+62,Research and development,182.9,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+63,General and administrative,67.0,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+64,Net loss,-234.6,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+65,Operating cash flow,-163.7,USD m,FY2023,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+66,"Operating cash use, last four quarters",-139.3,USD m,4Q25 to 3Q26,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/,32.3 + 107.0
+67,Cash and securities with the November sale and first loan draw,294,USD m,2026-09-30 pro forma,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,"194 + 80 + 20, before fees and before fourth-quarter spending"
+68,Cash and securities at year end,255,USD m,2026-12-31,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,294 less about 35 of spending and about 4 of fees; fees not found
+69,Net cash at year end after the loan,235,USD m,2026-12-31,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,before 44m of leases
+70,Price paid for the drugs,240,USD m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,475 market value less 235 net cash; 284 if leases count
+71,Cash said to last into,2028,year,2026-11-04,guidance,https://stockanalysis.com/news/pr/342-lyell-immunopharma-reports-business-highlights-and-financial-results-for-the-third-quarter-2026/,
+72,Federal tax losses that do not expire,868.6,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/R78.htm,599.2 a year earlier
+73,State tax losses that expire,876.5,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/R78.htm,
+74,Tax value of losses carried,242.8,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,fully reserved
+75,Employees,161,people,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+76,"Oxford loan, most available",175,USD m,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,
+77,"Oxford loan, first draw",20,USD m,2026-12-10,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,10 more by choice to 30 June 2027
+78,"Oxford loan, after positive PiNACLE result",45,USD m,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,
+79,"Oxford loan, after third-line approval",50,USD m,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,
+80,"Oxford loan, at the lender's choice",50,USD m,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,
+81,"Oxford loan, lowest rate",8.85,percent,2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,or one-month SOFR plus 5.35
+82,"Oxford loan, due",2031.92,year (1 December 2031),2026-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm,can move to 2032; interest only to February 2030
+83,"ARCH funds, shares",5568424,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,17.4% of the company
+84,"Euler Fund, shares",2076482,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+85,"Gates Frontier, shares",1761181,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+86,"T. Rowe Price clients, shares",1392758,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+87,"Caligan, shares",1114207,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+88,"Adage, shares",649954,shares,2026-11,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312526460585/d186264ds3.htm,
+89,"ICT, shares",1900000,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1806952/000114036126016686/ny20068007x1_def14a.htm,8.1% then
+90,"Glaxo, shares",1512659,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1806952/000114036126016686/ny20068007x1_def14a.htm,
+91,Directors and officers as a group,6.2,percent,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1806952/000114036126016686/ny20068007x1_def14a.htm,
+92,"CEO, shares counted as owned",363791,shares,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1806952/000114036126016686/ny20068007x1_def14a.htm,includes options that can be used
+93,ARCH purchase in November,2321262,shares,2026-11-04,reported,https://www.sec.gov/Archives/edgar/data/1806952/000101297526001013/0001012975-26-001013-index.htm,"at 10.77, about 25m"
+94,CEO sales in 12 months,18805,shares,2025-12-24 to 2026-12-24,reported,https://www.sec.gov/Archives/edgar/data/1806952/000132711126000006/0001327111-26-000006-index.htm,"about 0.36m in all; largest was 9,589 on 21 August. Total added up from a vendor list of Form 4s; small regular lots look like tax sales"
+95,CEO pay,4.22,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000114036126016686/ny20068007x1_def14a.htm,
+96,"Ronde-cel third line, treated",82,patients,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,
+97,"Ronde-cel third line, patients counted for response",75,patients,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,7 treated patients are not counted
+98,"Ronde-cel third line, response",92,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,"69 of 75, range 83 to 97"
+99,"Ronde-cel third line, complete response",79,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,"59 of 75, range 68 to 87"
+100,"Ronde-cel third line, complete responders still so at 6 months",84,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,estimate
+101,"Ronde-cel third line, complete responders still so at 12 months",71,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,estimate; median follow-up of responders 8 months
+102,"Ronde-cel third line, progression-free at 6 months",75,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,
+103,"Ronde-cel third line, progression-free at 12 months",64,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,median follow-up 12 months
+104,"Ronde-cel third line, any CRS",65,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,none grade 3 or worse
+105,"Ronde-cel third line, grade 3+ ICANS",13,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,11 of 82
+106,"Ronde-cel third line, grade 3+ ICANS with dexamethasone",10,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,5 of 52
+107,"Ronde-cel third line, grade 3+ IEC-HS",2,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,2 of 82; both resolved
+108,"Ronde-cel third line, grade 3+ infection",10,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,8 of 82
+109,"Ronde-cel third line, response if all treated count",84,percent,cutoff 2026-11-10,inference,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,"69 of 82, if none of the other 7 responded"
+110,"Ronde-cel third line, complete response if all treated count",72,percent,cutoff 2026-11-10,inference,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,"59 of 82, same rule"
+111,"Ronde-cel third line, in complete response at one year",56,percent,cutoff 2026-11-10,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. 79 x 71; transcript. Company sets it against 35 to 40 for older cells
+112,"Ronde-cel third line, earlier cut, response",91,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,40 of 44
+113,"Ronde-cel third line, earlier cut, complete response",77,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,34 of 44
+114,"Ronde-cel third line, earlier cut, complete responders still so at 6 months",92,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,fell to 84 in December
+115,"Ronde-cel third line, earlier cut, complete responders still so at 12 months",75,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,fell to 71 in December
+116,"Ronde-cel third line, earlier cut, progression-free at 12 months",63,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,
+117,"Ronde-cel third line, earlier cut, progression-free at 24 months",54,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,few patients this far out
+118,"Ronde-cel third line, earlier cut, grade 3+ ICANS",9,percent,abstract 2026-11,reported,https://stockanalysis.com/news/pr/176087-lyell-immunopharma-s-ronde-cel-granted-fda-breakthrough-therapy-designation-for-the-treatment-of-relapsed-refractory-large-b-cell-lymphoma/,5 of 58; rose to 13 in December
+119,"Ronde-cel third line, first cut, response",93,percent,cutoff 2025-09-05,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525310469/d35459d8k.htm,27 of 29
+120,"Ronde-cel third line, first cut, complete response",76,percent,cutoff 2025-09-05,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525310469/d35459d8k.htm,22 of 29
+121,"Ronde-cel third line, first cut, median progression-free",18,months,cutoff 2025-09-05,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525310469/d35459d8k.htm,29 patients
+122,"Prior treatments, median",2,lines,cutoff 2026-11-10,reported,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,range 2 to 6; transcript
+123,Patients aged 75 or more,17,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,transcript
+124,Refractory to last treatment,73,percent,cutoff 2026-11-10,reported,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,transcript
+125,"Ronde-cel second line, treated",43,patients,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,fully enrolled
+126,"Ronde-cel second line, counted for response",40,patients,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,
+127,"Ronde-cel second line, response",93,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,"37 of 40, range 80 to 98"
+128,"Ronde-cel second line, complete response",73,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,"29 of 40, range 56 to 85"
+129,"Ronde-cel second line, complete responders still so at 6 months",96,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,
+130,"Ronde-cel second line, complete responders still so at 12 months",79,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,
+131,"Ronde-cel second line, progression-free at 6 months",79,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,
+132,"Ronde-cel second line, progression-free at 12 months",63,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,
+133,"Ronde-cel second line, never responded well to first treatment",86,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,primary refractory
+134,"Ronde-cel second line, progression-free at 12 months, primary refractory",59,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,34 patients
+135,"Ronde-cel second line, any CRS",67,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,all grade 1 or 2
+136,"Ronde-cel second line, grade 3+ ICANS",9,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,4 of 43
+137,"Ronde-cel second line, grade 3+ ICANS with dexamethasone",7,percent,cutoff 2026-11-10,reported,https://finviz.com/news/432930/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-data-at-ash-2026-demonstrating-high-rates-of-durable-complete-responses-in-large-b-cell-lymphoma,2 of 28
+138,"PiNACLE, treated patients needed",100,patients,2026-11,guidance,https://stockanalysis.com/stocks/lyel/transcripts/794448-goldman-sachs-rxchange-series-framing-lyell-s-next-generation-lymphoma-car-t-data-in-4q/,company claim. about 100; about 120 enrolled
+139,"PiNACLE, dose",100,million cells,2026,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+140,"PiNACLE, planned total in registry, all groups",270,patients,2026-08-25,reported,https://clinicaltrials.gov/study/NCT05826535,
+141,"PiNACLE, response rate used as commercial yardstick",70,percent,2026-11,guidance,https://stockanalysis.com/stocks/lyel/transcripts/794448-goldman-sachs-rxchange-series-framing-lyell-s-next-generation-lymphoma-car-t-data-in-4q/,"company claim. not the statistical bar, which is not disclosed"
+142,"PiNACLE, last patient treated by",2026.99,year (end 2026),2026-11,guidance,https://stockanalysis.com/stocks/lyel/transcripts/794448-goldman-sachs-rxchange-series-framing-lyell-s-next-generation-lymphoma-car-t-data-in-4q/,
+143,"PiNACLE, main result",2027.5,year (mid 2027),2026-12,guidance,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,
+144,Filing for approval,2027.75,year (2H27),2026-12,guidance,https://stockanalysis.com/news/pr/368751-lyell-immunopharma-presents-ronde-cel-clinical-data-at-ash-2026-demonstrating-a-high-complete-response-rate-and-durable-progression-free-survival-in-over-80-patients-with-large-b-cell-lymphoma-from-the-ongoing-3l-pivotal-pinacle-trial/,
+145,Likely FDA decision,2028.5,year (1H28 to late 2028),2026-12,inference,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,filing in 2H27 plus 2 months plus 6 (priority) or 10 (standard)
+146,Manufacturing success,97,percent,2026-12-15,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim.
+147,"Vein to ship time, median",16,days,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. 14 expected at launch
+148,High-grade lymphoma share of ronde-cel patients,10,percent,2026-11,guidance,https://stockanalysis.com/stocks/lyel/transcripts/794456-stifel-2026-healthcare-conference-2026/,company claim. no longer enrolled in the third-line group; 5 to 8 in general
+149,"Phase 3 against Yescarta or Breyanzi, size",400,patients,2026-11-04,reported,https://clinicaltrials.gov/study/NCT07188558,"one to one, open label"
+150,"Phase 3, main completion",2029.95,year (December 2029),2026-11-04,reported,https://clinicaltrials.gov/study/NCT07188558,
+151,"Phase 3, full completion",2032.0,year (January 2032),2026-11-04,reported,https://clinicaltrials.gov/study/NCT07188558,
+152,"Phase 3, power at the final look",90,percent,2026-11,guidance,https://stockanalysis.com/stocks/lyel/transcripts/794448-goldman-sachs-rxchange-series-framing-lyell-s-next-generation-lymphoma-car-t-data-in-4q/,company claim. one early look; hazard ratio it is built on not disclosed
+153,"Phase 3, sites working",75,percent of planned,2026-12-15,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. about 60 planned; patient count not given
+154,"Blood cancer cell therapy, Phase 1 to 2",26.3,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,NOT LYEL.
+155,"Blood cancer cell therapy, Phase 2 to next step",38.7,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,"NOT LYEL. all Phase 2, mixed Phase 1/2 included"
+156,"Blood cancer cell therapy, pure Phase 2 success",64.7,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,NOT LYEL. 11 of 17
+157,"Blood cancer cell therapy, Phase 3 success",75,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,NOT LYEL.
+158,"Blood cancer cell therapy, filing to approval",100,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,NOT LYEL. 10 of 10; before the 2025 change in FDA tone
+159,"Blood cancer cell therapy, start to approval",7.6,percent,1988 to 2023,reported,https://media.nature.com/original/magazine-assets/d41573-025-00036-8/50677254,NOT LYEL.
+160,"Zenddmya approved on one single-arm trial, patients",117,patients,2026-12,reported,https://www.cancernetwork.com/view/anito-cel-earns-fda-accelerated-approval-in-r-r-multiple-myeloma,NOT LYEL. accelerated approval; response 96%
+161,"Tab-cel refused, single-arm patients",44,patients,2026-01-09,reported,https://download.open.fda.gov/crl/CRL_BLA125745_20260109.pdf,NOT LYEL. FDA letter: not an adequate and well-controlled study
+162,"RP1 refused twice on a single-arm trial, second time",2026.27,year (10 April 2026),2026-04-10,reported,https://www.biospace.com/fda/replimunes-advanced-melanoma-drug-rebuffed-by-fda-for-second-time,"NOT LYEL. melanoma, not cell therapy"
+163,"Firi-cel stopped, complete response",43,percent,2025-01,reported,https://www.onclive.com/view/cargo-therapeutics-to-discontinue-phase-2-study-of-firi-cel-in-r-r-lbcl,NOT LYEL. 51 patients; only 18% of complete responses lasted 3 months
+164,"Yescarta label, third line, response",72,percent,n=101,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+165,"Yescarta label, third line, complete response",51,percent,n=101,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+166,"Yescarta label, third line, median length of response",9.2,months,n=101,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+167,"Yescarta ZUMA-1 paper, complete response",58,percent,n=101,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC6733402/,NOT LYEL. judged by the investigators; response 83
+168,"Yescarta ZUMA-1 paper, median progression-free",5.9,months,n=101,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC6733402/,NOT LYEL.
+169,"Yescarta ZUMA-1 paper, grade 3+ CRS",11,percent,n=108,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC6733402/,NOT LYEL.
+170,"Yescarta ZUMA-1 paper, grade 3+ nerve events",32,percent,n=108,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC6733402/,NOT LYEL.
+171,"Yescarta label, grade 3+ CRS, large B-cell lymphoma",9,percent,n=276,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+172,"Yescarta label, grade 3+ nerve events, third-line trial",31,percent,n=108,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+173,"Yescarta label, grade 3+ nerve events, second-line trial",25,percent,n=168,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+174,"Yescarta third line, progression-free at 12 months",44,percent,pivotal,reported,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,NOT LYEL. quoted by Lyell; transcript
+175,"Yescarta second line, complete response",65,percent,n=180,reported,https://www.fda.gov/media/108377/download,NOT LYEL.
+176,"Yescarta second line, median event-free",8.3,months,n=180,reported,https://www.fda.gov/media/108377/download,NOT LYEL. 2.0 for standard care; hazard ratio 0.40
+177,"Breyanzi TRANSCEND label, response",73,percent,n=192,reported,https://www.fda.gov/media/145711/download,NOT LYEL.
+178,"Breyanzi TRANSCEND label, complete response",54,percent,n=192,reported,https://www.fda.gov/media/145711/download,NOT LYEL.
+179,"Breyanzi TRANSCEND label, complete response, all collected patients",43,percent,n=287,reported,https://www.fda.gov/media/145711/download,NOT LYEL. shows how much the counted group flatters
+180,"Breyanzi TRANSCEND, progression-free at 12 months",44,percent,n=256,reported,https://ascopost.com/articles/2020/09-september/lisocabtagene-maraleucel-for-relapsed-or-refractory-large-b-cell-lymphomas/,NOT LYEL.
+181,"Breyanzi TRANSCEND, complete responders still so at 12 months",65,percent,n=256,reported,https://ascopost.com/articles/2020/09-september/lisocabtagene-maraleucel-for-relapsed-or-refractory-large-b-cell-lymphomas/,NOT LYEL.
+182,"Breyanzi TRANSCEND, grade 3+ CRS",2,percent,n=269,reported,https://ascopost.com/articles/2020/09-september/lisocabtagene-maraleucel-for-relapsed-or-refractory-large-b-cell-lymphomas/,NOT LYEL.
+183,"Breyanzi TRANSCEND, grade 3+ nerve events",10,percent,n=269,reported,https://ascopost.com/articles/2020/09-september/lisocabtagene-maraleucel-for-relapsed-or-refractory-large-b-cell-lymphomas/,NOT LYEL.
+184,"Breyanzi TRANSFORM second line, event-free at 36 months",46,percent,n=92,reported,https://ascopost.com/articles/2025/07-july/lisocabtagene-maraleucel-as-second-line-therapy-in-relapsedrefractory-large-b-cell-lymphoma-3-year-follow-up/,NOT LYEL. 19 for standard care
+185,"Breyanzi TRANSFORM second line, progression-free at 36 months",51,percent,n=92,reported,https://ascopost.com/articles/2025/07-july/lisocabtagene-maraleucel-as-second-line-therapy-in-relapsedrefractory-large-b-cell-lymphoma-3-year-follow-up/,NOT LYEL.
+186,"Breyanzi TRANSFORM second line, progression-free at 60 months",50.6,percent,n=92,reported,https://www.onclive.com/view/transform-long-term-follow-up-shows-sustained-survival-with-second-line-liso-cel-in-lbcl,NOT LYEL.
+187,"Breyanzi TRANSFORM second line, complete response",74,percent,n=92,reported,https://www.onclive.com/view/liso-cel-shows-broad-spectrum-activity-in-cibmtr-cohort-of-relapsed-refractory-lbcl,NOT LYEL.
+188,"Breyanzi in practice, second line, complete response",70,percent,n=156,reported,https://www.onclive.com/view/liso-cel-shows-broad-spectrum-activity-in-cibmtr-cohort-of-relapsed-refractory-lbcl,NOT LYEL. registry
+189,"Breyanzi in practice, second line, progression-free at 6 months",61,percent,n=156,reported,https://www.onclive.com/view/liso-cel-shows-broad-spectrum-activity-in-cibmtr-cohort-of-relapsed-refractory-lbcl,NOT LYEL. ronde-cel showed 79 in a sicker group
+190,"Epkinly, response",61,percent,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-epcoritamab-bysp-relapsed-or-refractory-diffuse-large-b-cell,NOT LYEL.
+191,"Epkinly, complete response",38,percent,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-epcoritamab-bysp-relapsed-or-refractory-diffuse-large-b-cell,NOT LYEL.
+192,"Epkinly, median length of response",15.6,months,n=148,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-epcoritamab-bysp-relapsed-or-refractory-diffuse-large-b-cell,NOT LYEL.
+193,"Epkinly, any CRS",51,percent,n=157,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-epcoritamab-bysp-relapsed-or-refractory-diffuse-large-b-cell,NOT LYEL. grade 3 was 2.5
+194,"Epkinly, any ICANS",6,percent,n=157,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-epcoritamab-bysp-relapsed-or-refractory-diffuse-large-b-cell,NOT LYEL. one death
+195,"Columvi, response",56,percent,n=132,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-glofitamab-gxbm-selected-relapsed-or-refractory-large-b-cell,NOT LYEL.
+196,"Columvi, complete response",43,percent,n=132,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-glofitamab-gxbm-selected-relapsed-or-refractory-large-b-cell,NOT LYEL.
+197,"Columvi, median length of response",18.4,months,n=132,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-glofitamab-gxbm-selected-relapsed-or-refractory-large-b-cell,NOT LYEL.
+198,"Columvi, any CRS",70,percent,n=145,reported,https://www.fda.gov/drugs/drug-approvals-and-databases/fda-grants-accelerated-approval-glofitamab-gxbm-selected-relapsed-or-refractory-large-b-cell,NOT LYEL. grade 3+ was 4.1; ICANS 4.8
+199,"Second line in practice, survival hazard, Breyanzi against antibodies",0.48,ratio,n=301,reported,https://www.ajmc.com/view/real-world-data-favor-liso-cel-over-bispecifics-in-second-line-lbcl,NOT LYEL. not randomized; likely company bias
+200,"Epkinly with R-CHOP first line, hazard ratio",0.49,ratio,2026-10,reported,https://www.onclive.com/view/fda-feedback-delays-us-submission-for-epcoritamab-plus-r-chop-in-newly-diagnosed-dlbcl,NOT LYEL. US filing delayed after FDA feedback
+201,"Zamto-cel third line, response",72.8,percent,n=59,reported,https://www.onclive.com/view/zamto-cel-delivers-responses-in-r-r-diffuse-large-b-cell-lymphoma,NOT LYEL. same two targets as ronde-cel
+202,"Zamto-cel third line, complete response",50.8,percent,n=59,reported,https://www.onclive.com/view/zamto-cel-delivers-responses-in-r-r-diffuse-large-b-cell-lymphoma,NOT LYEL.
+203,"Zamto-cel third line, median progression-free",9,months,n=59,reported,https://www.onclive.com/view/zamto-cel-delivers-responses-in-r-r-diffuse-large-b-cell-lymphoma,NOT LYEL.
+204,Zamto-cel relapses with no loss of target,22,of 27 patients,2026,reported,https://www.onclive.com/view/zamto-cel-delivers-responses-in-r-r-diffuse-large-b-cell-lymphoma,NOT LYEL. hurts the two-target idea
+205,"Zamto-cel randomized second line, hazard ratio",0.39,ratio,n=160,reported,https://www.cancernetwork.com/view/zamto-cel-improves-efs-vs-r-gemox-in-transplant-ineligible-r-r-lbcl,"NOT LYEL. against R-GemOx, not against Yescarta"
+206,"Prizlon-cel pooled, complete response",86,percent,2026-11,reported,https://www.onclive.com/view/prizlon-cel-nets-fda-rmat-and-fast-track-designations-in-r-r-lbcl,NOT LYEL. two-target rival; two-year progression-free 62.6
+207,"Prizlon-cel fee paid by J&J, then handed back",245,USD m,2023 to 2026-07,reported,https://www.biospace.com/business/j-j-hands-lymphoma-bispecific-car-t-back-to-abelzeta,NOT LYEL.
+208,"Legend in-body cells, patients",23,patients,2026-12,reported,https://www.ajmc.com/view/legend-s-in-vivo-car-t-lb2501-achieves-100-cr-in-b-cell-nhl,"NOT LYEL. two targets, no chemotherapy"
+209,"Legend in-body cells, dose 2, complete response",100,percent,n=9,reported,https://www.ajmc.com/view/legend-s-in-vivo-car-t-lb2501-achieves-100-cr-in-b-cell-nhl,NOT LYEL. 5 of 6 still so at 6 months; dose 3 was 50
+210,Yescarta sales,1570,USD m,FY2024,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000006/gild-20251231.htm,NOT LYEL.
+211,Yescarta sales,1495,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000006/gild-20251231.htm,NOT LYEL.
+212,"Yescarta sales, US",595,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000006/gild-20251231.htm,NOT LYEL. 662 in 2024
+213,Yescarta sales,294,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000039/gild-20260930.htm,NOT LYEL. 349 a year earlier
+214,"Yescarta sales, US",114,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000039/gild-20260930.htm,NOT LYEL. 123 a year earlier
+215,Tecartus sales,344,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000006/gild-20251231.htm,NOT LYEL. 403 in 2024
+216,Gilead cell therapy sales,355,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000882095/000088209526000039/gild-20260930.htm,NOT LYEL. down 18%
+217,Breyanzi sales,747,USD m,FY2024,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,NOT LYEL.
+218,Breyanzi sales,1358,USD m,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,NOT LYEL. up 82%
+219,"Breyanzi sales, US",994,USD m,FY2025,reported,https://www.boardroomalpha.com/sec/bmy-8-k-2026-02-05-0000014272-26-000002/a2025q4ex991.htm,"NOT LYEL. 591 in 2024; several cancers, not only large B-cell"
+220,Breyanzi sales,526,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT LYEL. 359 a year earlier
+221,"Breyanzi sales, US",359,USD m,3Q26,reported,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT LYEL.
+222,Breyanzi sales,1422,USD m,9M26,reported,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT LYEL. 966 a year earlier
+223,"Yescarta plus Breyanzi, US sales a year at the 3Q26 pace",1892,USD m,3Q26 x 4,inference,https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000022/a2026q3ex991-filing.htm,NOT LYEL. (114 + 359) x 4
+224,CD19 cell therapy sales by 2030,5,USD bn,2030,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. from 2.8 now; Evaluate figure quoted by Lyell
+225,"Yescarta, Medicare payment a dose",562501,USD,2026-07-21,reported,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,NOT LYEL. third-party copy of the CMS table
+226,"Breyanzi, Medicare payment a dose",579571,USD,2026-07-21,reported,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,NOT LYEL. third-party copy of the CMS table
+227,"Yescarta, US list price",503580,USD,2025,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT LYEL. secondary; 373,000 at launch"
+228,"Breyanzi, US list price",531350,USD,2025,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT LYEL. secondary; 410,300 at launch"
+229,"Yescarta, patients treated",3929,patients,2024,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT LYEL. secondary, estimate"
+230,"Breyanzi, patients treated",1045,patients,2024,reported,https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/?pdf=6087,"NOT LYEL. secondary, estimate"
+231,"US large B-cell lymphoma, new patients a year",30000,patients,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim.
+232,US second-line patients a year,12000,patients,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,"company claim. 12,000 to 15,000"
+233,US third-line or later patients a year,6500,patients,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,"company claim. 6,000 to 7,000"
+234,Eligible patients who get cells today,20,percent,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim.
+235,Cell patients who already had two treatments,50,percent,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. the group the first label would cover
+236,Doctors who would switch,92,percent of 12,2026,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,company claim. tiny company survey
+237,Plant size,73000,square feet,2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,"Bothell, Washington"
+238,"Plant capacity, older statement",1200,doses a year,2026-03,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,more than
+239,"Plant capacity, newer statement",3000,doses a year,2026-11,guidance,https://stockanalysis.com/news/pr/342-lyell-immunopharma-reports-business-highlights-and-financial-results-for-the-third-quarter-2026/,company claim. more than; no reason for the jump found
+240,Cost to make a dose at scale,100000,USD,2026-12-15,guidance,https://stockanalysis.com/stocks/lyel/transcripts/830599-study-update/,"company claim. target at full capacity, not a result"
+241,"Breyanzi, cost to make a US dose, low",200000,USD,2023,reported,https://www.mmm-online.com/?p=114436,"NOT LYEL. broker estimate; high end 360,000; about 80,000 by 2030"
+242,Sales if the plant ran full at the Medicare price,1700,USD m,2026,inference,https://cdn.ymaws.com/www.apheresis.org/resource/resmgr/guideline_file/addendum_b_cms_09-2026_final.pdf,"3,000 x about 570,000, before discounts and royalties"
+243,"LYL273 US trial, response",50,percent,cutoff 2025-10-28,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,6 of 12
+244,"LYL273 US trial, response at higher dose",67,percent,cutoff 2025-10-28,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,six patients
+245,"LYL273 higher dose, median progression-free",7.8,months,cutoff 2025-10-28,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+246,LYL273 treatment-linked death,1,patient,2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,fungal sepsis 48 days after dosing
+247,LYL273 bad diarrhea before new care plan,55,percent,2026-06-08,reported,https://finviz.com/news/360070/lyell-immunopharma-provides-update-on-safety-profile-of-lyl273-in-relapsed-or-refractory-metastatic-colorectal-cancer-and-amends-phase-1-trial-to-phase-12-expansion,"n=9, grade 2 or worse"
+248,LYL273 bad diarrhea after new care plan,10,percent,2026-06-08,reported,https://finviz.com/news/360070/lyell-immunopharma-provides-update-on-safety-profile-of-lyl273-in-relapsed-or-refractory-metastatic-colorectal-cancer-and-amends-phase-1-trial-to-phase-12-expansion,n=10
+249,LYL273 registry size,155,patients,2026,reported,https://clinicaltrials.gov/study/NCT05319314,
+250,"LYL273 China trial, response",40,percent,2024-09,reported,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413756/,6 of 15
+251,"LYL273 China trial, median survival",22.8,months,2024-09,reported,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413756/,
+252,"LYL273 China trial, severe side effects",93,percent,2024-09,reported,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11413756/,"grade 3 or worse, 14 of 15"
+253,LYL273 deaths in 20 more unpublished China patients,5,patients,2025,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+254,LYL273 next data,2027,year,2026-09-10,guidance,https://www.sec.gov/Archives/edgar/data/0001806952/000119312526387890/d278670dex991.htm,slipped from 2H26
+255,LYL273 upfront cash to ICT,40,USD m,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525273269/d57756d8k.htm,plus 1.9m shares
+256,LYL273 clinical milestone,30,USD m,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525273269/d57756d8k.htm,
+257,"LYL273 regulatory milestones, up to",115,USD m,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525273269/d57756d8k.htm,
+258,"LYL273 sales milestones, up to",675,USD m,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525273269/d57756d8k.htm,
+259,"LYL273 US royalty, top",10,percent,2025-11-06,reported,https://www.sec.gov/Archives/edgar/data/1806952/000119312525273269/d57756d8k.htm,from mid single digits; lower abroad
+260,"LYL797 stopped, patients",57,patients,2024-11,reported,https://clinicaltrials.gov/study/NCT05274451,
+261,"LYL845 stopped, patients",39,patients,2025-01,reported,https://clinicaltrials.gov/study/NCT05573035,
+262,"Ronde-cel, ImmPACT royalty on US sales, low",1,percent,2024-10,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,stated as low single digit; 1 is my low reading
+263,"Ronde-cel, all royalties, my range middle",7,percent,2026,inference,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,UCLA low to mid single digit plus ImmPACT low single digit; 5 to 9
+264,"ImmPACT purchase, cash",30,USD m,2024-10,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,plus 1.875m shares and 0.625m milestone shares after the split
+265,"Stanford success payments, most",200,USD m,to 2029-10,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,only if the stock passes 10 times 36.58
+266,"Fred Hutch success payments, most",200,USD m,to 2027-12,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,same trigger
+267,"UCLA two-target patent, expected end",2036.88,year (17 November 2036),2026,inference,https://patents.google.com/patent/US11253546B2/en,Google Patents estimate; not confirmed that it covers ronde-cel
+268,US market protection for a new biologic,12,years,2026,reported,https://www.sec.gov/Archives/edgar/data/1806952/000162828026017253/lyel-20251231.htm,
+269,Gilead buys Arcellx,7.8,USD bn,2026-04-28,reported,https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel,NOT LYEL. filing-stage cells; 115 a share plus a 5 right
+270,Gilead buys Kite,11.9,USD bn,2017-08,reported,https://www.gilead.com/news-and-press/press-room/press-releases/2017/8/gilead-sciences-to-acquire-kite-pharma-for-119-billion,NOT LYEL. drug under FDA review; now Yescarta
+271,Celgene buys Juno,9,USD bn,2018-01-22,reported,https://www.sec.gov/Archives/edgar/data/0001594864/000119312518015255/d531432dex991.htm,"NOT LYEL. pivotal-stage; now Breyanzi. Approval expected 2019, came 2021"
+272,"Lilly buys Kelonia, up to",7,USD bn,2026-04,reported,https://www.biospace.com/business/lilly-adds-gene-delivery-technology-to-car-t-in-up-to-7b-kelonia-deal,"NOT LYEL. in-body cells, Phase 1"
+273,Average price target,38.33,USD,2026-12-24,consensus,https://stockanalysis.com/stocks/lyel/forecast/,9 analysts
+274,Lowest price target,12,USD,2026-12-16,consensus,https://stockanalysis.com/stocks/lyel/forecast/,"BofA, sell"
+275,Highest price target,49,USD,2026-12,consensus,https://stockanalysis.com/stocks/lyel/forecast/,
+276,Loss a share expected,-6.69,USD,FY2026,consensus,https://stockanalysis.com/stocks/lyel/forecast/,
+277,Loss a share expected,-5.91,USD,FY2027,consensus,https://stockanalysis.com/stocks/lyel/forecast/,
