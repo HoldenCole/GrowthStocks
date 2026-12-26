@@ -182,7 +182,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, December 2026 | Result | State |
 |---|---|---|---|---|
-| [PKSHA](../ideas/3993.md) (3993, Tokyo) | AI agents for Japanese companies | ¥2,798 | About 15% a year | Being researched. Fair price, but only partly frontier |
+| [PKSHA](../ideas/3993.md) (3993, Tokyo) | AI agents for Japanese companies | ¥2,798 | About 15% a year | Left off after research. It fits other firms' AI models into office work, and half of its sales are staffing, HR outsourcing and parking machines. A fair price, but not a frontier company |
 | [Geron](../ideas/GERN.md) (GERN) | Drug that blocks telomerase | $0.99 | About 10% a year | Left off after research. One niche drug, and the 2037 patent date is asked for, not granted: firm protection ends in 2031 to 2033 |
 | MapLight (MPLT) | Brain circuit drug for schizophrenia | $6.85 | Needs 59% odds, I give 25% | Near miss, below its cash |
 | Lexeo (LXEO) | Gene therapy for a fatal heart disease | $3.17 | Needs over 100% odds | Watch, reports in the second half of 2027 |
