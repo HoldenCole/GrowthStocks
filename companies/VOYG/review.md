@@ -75,12 +75,15 @@ The project now takes this multiple from past prices of companies with the same 
 | 2031 multiple of sales, before | 0.90 | 1.12 | 2.78 | | |
 | 2031 multiple of sales, after | 1.19 | 1.94 | 2.76 | | |
 | Value before | $0.01 | $0.89 | $34.88 | $7.38 | $8.59-11.45 |
-| Value after | $0.01 | $2.24 | $34.52 | $7.91 | $9.17-12.22 |
-| Value with my own named peers, same share rule | $0.01 | $0.33 | $34.61 | $7.07 | Avoid |
+| Value after | $0.01 | $3.48 | $34.59 | $8.49 | $9.53-13.17 |
+| Value with my own named peers, same share rule | $0.01 | $0.87 | $34.68 | $7.33 | Avoid |
 
-- **Steps in the weighted value:** new price rule for new shares -$0.31, new multiples +$0.84.
-- **Shares.** All share sales here pay for needs in the cash plan, so they get the market path less 10%: about $7 to $11 in the base from 2029 to 2031. Stock pay gets the lower of that path and the case's own worth (NewShares tab). The base count in 2031 is 2.3 times today's. In a first run of the day every new share sold at the case's own worth. That gave a base of $1.27 and $7.50 weighted, and the guide was changed because past companies did sell shares above what later proved to be their worth.
+- **Steps in the weighted value:** new price rule for new shares -$0.05, new multiples +$1.16.
+- **Shares.** All share sales here pay for needs in the cash plan, so they get the market path less 10%: about $11 to $14 in the base from 2029 to 2031. Stock pay gets the path itself (NewShares tab). The base count in 2031 is 1.5 times today's. In a first run of the day every new share sold at the case's own worth. That gave a base of $1.27 and $7.50 weighted, and the guide was changed because past companies did sell shares above what later proved to be their worth.
 - **An error of method is gone.** The old base and bull multiples used the margin of FY36, so part of the 2031 price came from the model's own later years. The guide no longer allows that.
 - **Margins.** Gross margin is after 70% of depreciation (factories). With all of it, the base multiple would be 1.91. Operating margin is after stock pay and all research.
 - **Bear.** It ends near zero, against 59% in the record. I leave it. Sales are 1.2 times today's, but $862.5M of notes come first.
-- **My doubt.** 1.94 times sales is 40 times the base EBITDA of 2031. The record has few companies with 10% growth and no profit that also owe this much. The direction of the error is up, by at most $0.84 a share weighted.
+- **My doubt.** 1.94 times sales is 40 times the base EBITDA of 2031. The record has few companies with 10% growth and no profit that also owe this much. The direction of the error is up, by at most $1.16 a share weighted.
+
+**Stock pay, third run of 26 December 2026.** Stock pay now turns into shares at the market path, not at a case's own worth and with no 10% discount, because staff get shares at the market price of the day (guide point 6c). The weighted value went from $7.91 to $8.49 and the start range from $9.17-12.22 to $9.53-13.17. Still Avoid.
+The audit expected +5.6% and this is +7.2%. The audit held the price of share sales still. Here sales follow the same path, and that path ends higher once fewer shares go to staff. With sale prices held, this model also gives +5.6%.

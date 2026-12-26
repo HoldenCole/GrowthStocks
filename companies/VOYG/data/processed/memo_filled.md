@@ -1,25 +1,25 @@
 # Voyager Technologies (VOYG): growth it bought, a station nobody has funded, $862M of notes
 
-> **Verdict: AVOID at $23.05.** Start buying at **$9.20 to $12.20** and buy more at **$6.90 to $9.20**, counting my 3% odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. Two of my three cases are worth little, and most of the value sits in one good case. Prices as of 24 December 2026.
+> **Verdict: AVOID at $23.05.** Start buying at **$9.53 to $13.17** and buy more at **$7.15 to $9.53**, counting my 3% odds that the big idea works. Confidence: medium that the stock is overpriced, low on the exact value. Two of my three cases are worth little, and most of the value sits in one good case. Prices as of 24 December 2026.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 35% | 45% | 20% | |
-| Value per share today | $0.01 | $2.24 | $35 | $7.91 |
-| Against price | -100% | -90% | +50% | -66% |
-| Share price in 5 years | $0.01 | $7.54 | $70 | $17.47 |
-| Yearly return, 5 years | -79% | -20% | 25% | -5% |
-| Yearly return, 10 years | -54% | -7% | 18% | 2% |
+| Value per share today | $0.01 | $3.48 | $35 | $8.49 |
+| Against price | -100% | -85% | +50% | -63% |
+| Share price in 5 years | $0.01 | $11.73 | $71 | $19.40 |
+| Yearly return, 5 years | -79% | -13% | 25% | -3% |
+| Yearly return, 10 years | -54% | -2% | 18% | 4% |
 
-**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times 1.01 for what eleven space and defense peers fetch today. Without the station, the bear goes from 0.90 to 1.19 times sales and the base from 1.12 to 1.94. The bull goes from 2.78 to 2.76. The weighted value went from $7.38 to $7.91, and the start-buying range from $8.59-11.45 to $9.17-12.22. The multiples add $0.84. New shares take away $0.31, because they now sell along an even path from today's price to the 2031 price of each case, less 10%. With the multiples of my own peers the value would be $7.07. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
+**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times 1.01 for what eleven space and defense peers fetch today. Without the station, the bear goes from 0.90 to 1.19 times sales and the base from 1.12 to 1.94. The bull goes from 2.78 to 2.76. The weighted value went from $7.38 to $8.49, and the start-buying range from $8.59-11.45 to $9.53-13.17. The multiples add $1.16. New shares take away $0.05. They now sell along an even path from today's price to the 2031 price of each case, less 10%, and stock pay uses the same path without the 10%. With the multiples of my own peers the value would be $7.33. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
 
-The chance of losing half your money in five years is about 45%: 69% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more). My bear is harsher than the record. It ends at almost nothing, against 59% of today's price in the record, because the notes rank ahead of the shares.
+The chance of losing half your money in five years is about 40%: 58% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more). My bear is harsher than the record. It ends at almost nothing, against 59% of today's price in the record, because the notes rank ahead of the shares.
 
-**How exact is this?** Not very. Half of past companies sold inside a range of multiples that puts the weighted value at $6 to $11. The changes I tested below give $4 to $15. The -5% a year in the last column is the return on the average price. The average of the three returns is -32%.
+**How exact is this?** Not very. Half of past companies sold inside a range of multiples that puts the weighted value at $7 to $12. The changes I tested below give $5 to $15. The -3% a year in the last column is the return on the average price. The average of the three returns is -28%.
 
-**The base case rests on one judgment.** The cash flows do not cover the notes, so all of the base value is what a buyer pays in 2031. That is 1.94 times sales, for a business with 10% growth and no operating profit. At 1.12 times sales the base is worth $0.33. At a half more than my multiples it is worth $5.66.
+**The base case rests on one judgment.** The cash flows do not cover the notes, so all of the base value is what a buyer pays in 2031. That is 1.94 times sales, for a business with 10% growth and no operating profit. At 1.12 times sales the base is worth $0.87. At a half more than my multiples it is worth $6.78.
 
-**Why avoid and not watch?** The price must fall 47% to reach even the top of my start-buying range. NASA's station award, expected about 15 April 2027, could change the picture, but a second contest then decides who builds.
+**Why avoid and not watch?** The price must fall 43% to reach even the top of my start-buying range. NASA's station award, expected about 15 April 2027, could change the picture, but a second contest then decides who builds.
 
 **One share count, used everywhere.** I use 59.2M shares and a market value of $1.4B. The legal count is 62.1M. I take off 4.7M shares that Voyager has already paid for and gets back by November 2030, and add options and stock units.
 
@@ -29,18 +29,18 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $23.05 | 6.1x | -2% |
-| Start buying | $9.20 to $12.20 | 3.2x in the middle | 12% at the top, 16% in the middle |
-| Buy more | $6.90 to $9.20 | 2.6x in the middle | 23% in the middle |
+| Today | $23.05 | 6.1x | 0% |
+| Start buying | $9.53 to $13.17 | 3.3x in the middle | 12% at the top, 16% in the middle |
+| Buy more | $7.15 to $9.53 | 2.7x in the middle | 23% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
 | Bear | 0.9x | 1.2x | 1.8x |
 | Base | 1.6x | 2.1x | 3.0x |
 | Bull | 2.6x | 3.3x | 4.7x |
-| Fair value per share | $9.20 | $10.20 | $12.20 |
+| Fair value per share | $9.50 | $10.70 | $13.20 |
 
-To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 4.6x sales in my base case and proportionally more in the bull. I assume 2.1x.
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 4.0x sales in my base case and proportionally more in the bull. I assume 2.1x.
 
 
 
@@ -81,7 +81,7 @@ To earn 10% a year from today's price without the big idea, buyers in FY31 must 
 - Production of the Next Generation Interceptor could bring Voyager about $1B over five or more years. Management said an early order could come by the end of 2026.
 - Outside investors have paid a much higher price for Starlab than my own estimate (see the Starlab section).
 
-**How sure of the bull case must you be?** Even with no bear case, the price needs 64% odds. I give 20%.
+**How sure of the bull case must you be?** Even with no bear case, the price needs 63% odds. I give 20%.
 
 ![Revenue in my three cases against analyst consensus](charts/scenarios.png){2.5}
 
@@ -99,9 +99,9 @@ Suppose three things happen by 2036. America builds interceptors by the thousand
 |---|---|
 | Share price in 2036; times your money | $238; 10.3x |
 | Return a year; growth in sales it needs a year | 26%; 37% |
-| Worth today; chance the current price needs | $84; 20% |
+| Worth today; chance the current price needs | $84; 19% |
 
-**This is the real bet.** Today's price needs roughly a 20% chance of this. I give it 3%, which lifts the weighted value from $7.91 to $10.19. At 10% the value is $15.49. My three cases leave this outcome out. Firefly and Intuitive Machines get 5% each, for one or two bets. Voyager needs three to win at once.
+**This is the real bet.** Today's price needs roughly a 19% chance of this. I give it 3%, which lifts the weighted value from $8.49 to $10.74. At 10% the value is $16.00. My three cases leave this outcome out. Firefly and Intuitive Machines get 5% each, for one or two bets. Voyager needs three to win at once.
 
 **What would raise my odds by 2029.** NASA signs Starlab at above $350M per astronaut-year, interceptor production orders pass $300M a year, and two landers land upright.
 
@@ -158,7 +158,7 @@ I take the station out of every other number here. Partners own 38.9% of it, its
 
 **What outside investors paid.** Outsiders bought small stakes for $82M in 2025, $7M in the first quarter of 2026, $12M in the second and $2M in the third. The filings give no price, so this is my arithmetic from the change in Voyager's stake. The 2025 money valued the venture near $630M, or about $8 per Voyager share. The second-quarter money valued it near $1.2B, or about $13. That was after NASA's March paper, so the paper did not scare these buyers. All the money together averages about $9 per Voyager share.
 
-**I give that price a weight of 25% in the base case.** It is the only outside price there is. But only $14M came after March, against $2.4B or more still needed. The terms are not public, and some buyers are also suppliers or customers. At full weight in the base case, the weighted value of the stock would be $9.31. With my odds and this weight, the station is worth $4.40 a share, weighted.
+**I give that price a weight of 25% in the base case.** It is the only outside price there is. But only $14M came after March, against $2.4B or more still needed. The terms are not public, and some buyers are also suppliers or customers. At full weight in the base case, the weighted value of the stock would be $9.83. With my odds and this weight, the station is worth $4.40 a share, weighted.
 
 **Who shares the cost and the value.** New investors must put in about $1.9B in my base case, which cuts Voyager's 61.1% to about 22% at the high price. Voyager's own risk is small: it backs the venture with up to $10M.
 
@@ -181,7 +181,7 @@ History includes the station; my forecast does not. That alone improves EBITDA b
 
 **Cash.** Outside the station the company holds $508M. A bank covenant locks up at least $100M of it. The rest covers about two years at my 2027 burn of $186M. The unused $250M credit line helps little: drawing it does not loosen the covenant, and it ends in May 2029.
 
-**The notes.** The capped calls Voyager bought are useful. Up to $59.58 a share for the 2030 notes and $78.50 for the 2032 notes, conversion costs it no more than face value. So I count the notes as debt up to those prices, not up to $30.98 and $40.82. The earn-out for Astrobotic comes on top: up to $59M is still owed, and I count all of it, once. In the base case I let new notes refinance $350M in 2030, which is generous for a company earning about $10M of EBITDA. New shares cover the rest, at about $7 to $11 each, and the count reaches 135M in 2031.
+**The notes.** The capped calls Voyager bought are useful. Up to $59.58 a share for the 2030 notes and $78.50 for the 2032 notes, conversion costs it no more than face value. So I count the notes as debt up to those prices, not up to $30.98 and $40.82. The earn-out for Astrobotic comes on top: up to $59M is still owed, and I count all of it, once. In the base case I let new notes refinance $350M in 2030, which is generous for a company earning about $10M of EBITDA. New shares cover the rest, at about $11 to $14 each, and the count reaches 87M in 2031.
 
 ![Free cash flow and net cash by scenario](charts/cash.png){2.9}
 
@@ -192,7 +192,7 @@ I weight a ten-year cash flow model equally with a year-five exit value. The dis
 | Value per share | Bear | Base | Bull |
 |---|---|---|---|
 | Cash flow model | $0.01 | $0.01 | $27 |
-| Year-five exit, discounted | $0.01 | $4.47 | $42 |
+| Year-five exit, discounted | $0.01 | $6.95 | $42 |
 
 **One cent means nothing left.** In bear and base, the cash flows do not cover the notes, so the cash flow value is really below zero. The exit value is above zero because a buyer pays for the business as it stands in 2031. The bull multiple of 2.76 times sales is above Lockheed (2.0) and L3Harris (2.5) today, and below Kratos (3.1).
 
@@ -208,17 +208,17 @@ I weight a ten-year cash flow model equally with a year-five exit value. The dis
 
 | One change | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
-| As it stands | $0.01 | $2.24 | $35 | $7.91 |
-| 2031 multiples of my own peers | $0.01 | $0.33 | $35 | $7.07 |
-| Station worth nothing, in any case | $0.01 | $1.08 | $19 | $4.30 |
-| Base station at the full price outsiders paid | $0.01 | $5.32 | $35 | $9.31 |
-| NASA pays only what it can afford | $0.01 | $2.05 | $25 | $5.94 |
-| Orders as in the bull case (base) | $0.01 | $11.31 | $35 | $12.00 |
-| Kinder base: orders, margins, overhead | $0.01 | $17.84 | $35 | $14.94 |
-| Big interceptor slips past 2031 (base) | $0.01 | $1.11 | $35 | $7.41 |
-| Griffin-1 fails (base) | $0.01 | $0.96 | $35 | $7.34 |
+| As it stands | $0.01 | $3.48 | $35 | $8.49 |
+| 2031 multiples of my own peers | $0.01 | $0.87 | $35 | $7.33 |
+| Station worth nothing, in any case | $0.01 | $2.34 | $19 | $4.95 |
+| Base station at the full price outsiders paid | $0.01 | $6.45 | $35 | $9.83 |
+| NASA pays only what it can afford | $0.01 | $3.29 | $25 | $6.54 |
+| Orders as in the bull case (base) | $0.01 | $12.04 | $35 | $12.34 |
+| Kinder base: orders, margins, overhead | $0.01 | $18.20 | $35 | $15.12 |
+| Big interceptor slips past 2031 (base) | $0.01 | $2.35 | $35 | $7.98 |
+| Griffin-1 fails (base) | $0.01 | $2.16 | $35 | $7.90 |
 
-Nothing here brings the weighted value near the price. Orders matter most in the base case. A discount rate of 10% or 13% gives $8.65 or $6.79.
+Nothing here brings the weighted value near the price. Orders matter most in the base case. A discount rate of 10% or 13% gives $9.23 or $7.35.
 
 **Sum of the parts.** At 2.5 times next year's sales for defense and the price paid for Astrobotic, plus my station value, less net debt and the losses to break-even, the parts come to about $4 a share. High multiples and my bull station value give about $31. Low ones give nothing. At today's price you pay about $1.1B beyond the middle figure. Voyager trades at 6.1x trailing sales, against a peer median of 3.4x. Kratos trades at 3.1x.
 

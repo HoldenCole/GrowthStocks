@@ -24,7 +24,7 @@ Dates marked (est.) are estimates or press reports, not company commitments. Sou
 I am negative on the price, so the thesis breaks if:
 
 1. The carrier venture agrees to pay about **$5.65 or more per active US user a month** (I have $2.10 in 2030), or adds fixed payments **on top of** usage that lift 2030 revenue towards $3.05B. That would put my base near consensus, make it worth about $38 a share, and bring today's price to the top of my start-buying range. About 155M users in 2030 at my price would do the same (I have 50M), but AST would need about twice the satellites.
-   A fixed **minimum** alone does not do this. $1B a year adds about 15 cents to my weighted value, because usage in my base already passes $500M in 2029. An earlier version of this file said otherwise and was wrong.
+   A fixed **minimum** alone does not do this. $1B a year adds about 20 cents to my weighted value, because usage in my base already passes $500M in 2029. An earlier version of this file said otherwise and was wrong.
 2. AST puts 30 or more satellites up in the twelve months to December 2027 **and** the accounts show a full cost under $30M each. That would shift odds from bear to bull.
 3. Ordinary use grows: 10% of phones on a partner network use AST every month within a year of constant service, without heavy discounts.
-4. The stock falls into the start-buying range on the BuyZone tab (about $6.60 to $9.20) with the fleet still growing and the cash intact.
+4. The stock falls into the start-buying range on the BuyZone tab (about $6.80 to $9.40) with the fleet still growing and the cash intact.

@@ -43,7 +43,7 @@ class Mixer(Workbook):
     @staticmethod
     def between(three, q): return np.interp(q, [0, 1, 2], np.asarray(three, float))
 
-    def value_mixes(s, ix, rounds=14):
+    def value_mixes(s, ix, rounds=50):
         """ix: {group: array of 0, 1, 2}. Returns value per share at 0.75x, 1x and 1.5x of my year-5 multiples (3, n) and the year-5 price (n)."""
         g = s.g; main = ix[g['main']]; n = len(main); at = {k: ix[name] for name, ks in g['groups'].items() for k in ks.split()}
         follow = g['overhead'].split()+g['size'].split(); known = set(at)|set(follow)|set(MULTIPLES)|{'tm', 'px_index'}|(set(WEIGHTS) if g.get('weights') else set())
@@ -68,6 +68,7 @@ class Mixer(Workbook):
                 mg = s.row('ebitda_adj', y)/s.row('rev', y); ev = np.array([(s.scalars[es][c] if s.scalars['exit_metric'][c] == 2 else s.scalars[eb][c]*mg)*np.ones(n) for c in range(3)])
                 lo = np.floor(np.minimum(p, 1)).astype(int); f = p-lo; sc[es] = np.maximum((1-f)*ev[lo, a]+f*ev[lo+1, a], min(s.scalars[es]))
             s.run(sc, sr, n); p5 = s.value('p5'); new = s.place(p5, s.p53); gap = np.abs(new-q).max(); q = new if z < 4 else (q+new)/2
+            if z >= 13 and gap <= .02: break               # at least 14 rounds; AST needs 16
         if gap > .02: fail(f'{s.t}: the share price path did not settle')
         v = s.value('val'); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; at_x = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5')
         zl, zh = (s.m.wb['Inputs'][s.meta['G'][k].split('!')[1].replace('$', '')].value for k in ('zl', 'zh')); V = np.array([v+sc['w_exit']*(at_x(x)-s.value('pvexit')) for x in (zl, 1, zh)])

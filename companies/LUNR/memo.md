@@ -2,9 +2,9 @@
 
 > **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**, counting my {{FR('me'):p}} odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of {{date:d}}.
 
-**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times {{1.0227**(1/3):n2}} for what nine space and defense peers fetch today. The bear goes from 0.70 to {{K('exit_s5','Bear'):n2}} times sales, the base from 1.01 to {{K('exit_s5','Base'):n2}} and the bull from 2.27 to {{K('exit_s5','Bull'):n2}}. The weighted value went from $3.13 to {{V('val','W'):px}}, and the start-buying range from $3.62-4.87 to ${{ZV('start',0):n2}}-{{ZV('start',2):n2}}. The new multiples add $0.71. New rules for the number and price of new shares take away $0.07. With the multiples of my own peers the range would be $3.56-4.75. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
+**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times {{1.0227**(1/3):n2}} for what nine space and defense peers fetch today. The bear goes from 0.70 to {{K('exit_s5','Bear'):n2}} times sales, the base from 1.01 to {{K('exit_s5','Base'):n2}} and the bull from 2.27 to {{K('exit_s5','Bull'):n2}}. The weighted value went from $3.13 to {{V('val','W'):px}}, and the start-buying range from $3.62-4.87 to ${{ZV('start',0):n2}}-{{ZV('start',2):n2}}. The new multiples add $0.81. New rules for the number and price of new shares take away $0.06. With the multiples of my own peers the range would be $3.56-4.75. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
 
-{{HALF}} My bear is harsher than the record. It ends at {{V('p5','Bear')/price:p}} of today's price, against 53% for the worst three tenths of the record, because its sales end 31% below today's and its share count rises fourfold.
+{{HALF}} My bear is harsher than the record. It ends at {{V('p5','Bear')/price:p}} of today's price, against 53% for the worst three tenths of the record, because its sales end 31% below today's and its share count more than doubles.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -130,7 +130,7 @@ Suppose people live on the Moon by 2036. This company lands a fifth of the cargo
 
 Gross margin is before D&A, as the company reports it. EBITDA is after one-off costs; the company's "adjusted" figure adds them back. For the fourth quarter my number on the company's basis is {{R('ebitda_adj','Base','FY26')-HQ('EBITDA before stock comp','2026-03-31')-HQ('EBITDA before stock comp','2026-06-30')-HQ('EBITDA before stock comp','2026-09-30')+R('c_one','Base','FY26'):m}}. It must beat $3.0M to meet the "positive" guidance for the year.
 
-**Dilution is part of the plan.** Share sales raised $512M in the first nine months of 2026, and about $163M of the current selling program is left. My base case sells another {{R('eq_raise','Base','FY28')+R('eq_raise','Base','FY29')+R('eq_raise','Base','FY30'):m}} between 2028 and 2030, to match past companies, at the $3.60 to $4.50 a share that my own values imply. The share count reaches {{R('sh','Base','FY31'):n}}M in 2031, or 1.3 times today's. The bull reaches 1.2 times.
+**Dilution is part of the plan.** Share sales raised $512M in the first nine months of 2026, and about $163M of the current selling program is left. My base case sells another {{R('eq_raise','Base','FY28')+R('eq_raise','Base','FY29')+R('eq_raise','Base','FY30'):m}} between 2028 and 2030, to come closer to past companies, at the $3.80 to $4.70 a share that my own values imply. The share count reaches {{R('sh','Base','FY31'):n}}M in 2031, or 1.2 times today's. The bull ends at about the same multiple.
 
 **Four balance sheet points to know**
 
@@ -150,7 +150,7 @@ I weight a ten-year cash flow model equally with a year-five exit value in base 
 | Year-ten exit, discounted (not used in the value) | {{V('p10','Bear')/1.11**10:px}} | {{V('p10','Base')/1.11**10:px}} | {{V('p10','Bull')/1.11**10:px}} |
 | Break-up | {{V('cust','Bear'):px}} | n/a | n/a |
 
-The bear cash flow value is really below zero; {{V('dcf','Bear'):px}} is a floor. The base methods run from {{V('dcf','Base'):px}} to {{V('p10','Base')/1.11**10:px}} because buyers' multiples are kinder than my cash flows. The base multiple of {{K('exit_s5'):n2}} times sales is a middle of past prices for {{R('rev','Base','FY31')/R('rev','Base','FY30')-1:p}} growth, a {{(R('gp','Base','FY31')-R('dep','Base','FY31'))/R('rev','Base','FY31'):p}} gross margin after depreciation and no operating profit. It looks high to me: York sells at 1.1 and Lanteris was bought at 1.4. At 1.4 the base would be worth $2.33.
+The bear cash flow value is really below zero; {{V('dcf','Bear'):px}} is a floor. The base methods run from {{V('dcf','Base'):px}} to {{V('p10','Base')/1.11**10:px}} because buyers' multiples are kinder than my cash flows. The base multiple of {{K('exit_s5'):n2}} times sales is a middle of past prices for {{R('rev','Base','FY31')/R('rev','Base','FY30')-1:p}} growth, a {{(R('gp','Base','FY31')-R('dep','Base','FY31'))/R('rev','Base','FY31'):p}} gross margin after depreciation and no operating profit. It looks high to me: York sells at 1.1 and Lanteris was bought at 1.4. At 1.4 the base would be worth $2.37.
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
@@ -158,20 +158,20 @@ The bear cash flow value is really below zero; {{V('dcf','Bear'):px}} is a floor
 | Base ({{V('prob','Base'):p}}) | Three quarters of the unnamed program is built. Missile-tracking orders grow from 20 a year to 30 | {{R('rev','Base','FY31'):m}} | {{R('ebitda_adj','Base','FY31'):m}} |
 | Bull ({{V('prob','Bull'):p}}) | The full program, more satellite orders, an upright landing, and margins near defense primes | {{R('rev','Bull','FY31'):m}} | {{R('ebitda_adj','Bull','FY31'):m}} |
 
-**Why these odds.** Bear at {{V('prob','Bear'):p}}: two tipped landers, one customer behind a third of backlog, a fraud-law inquiry, weak controls and a divisional head leaving. The bear also wipes out nearly everything because {{abs(R('debt','Base','FY26')):m}} of debt ranks ahead of shareholders. It does not take every accident at once. If satellite orders only stay at 16 a year, the pace of the record, my base case falls to $1.98. Bull at {{V('prob','Bull'):p}}: it needs four things to go right together.
+**Why these odds.** Bear at {{V('prob','Bear'):p}}: two tipped landers, one customer behind a third of backlog, a fraud-law inquiry, weak controls and a divisional head leaving. The bear also wipes out nearly everything because {{abs(R('debt','Base','FY26')):m}} of debt ranks ahead of shareholders. It does not take every accident at once. If satellite orders only stay at 16 a year, the pace of the record, my base case falls to $2.12. Bull at {{V('prob','Bull'):p}}: it needs four things to go right together.
 
 **What moves the base value.** I ran each change separately on 26 December. The sale multiple moves with the margins.
 
-| Change to the base case (as it stands: $2.94) | Worse | Better |
+| Change to the base case (as it stands: $3.08) | Worse | Better |
 |---|---|---|
-| Relay built but earns nothing / price is 50% higher | $1.68 | $3.92 |
-| Relay canceled now, no more spending | $2.47 | n/a |
-| Missile-tracking orders 25% lower / higher | $2.41 | $3.46 |
-| Orders flat at 16 a year / growing from 28 to 44 | $1.98 | $3.30 |
-| Overhead starts 2027 at $170M / $142M | $2.52 | $3.12 |
-| Lanteris margin 2 points lower / higher from 2028 | $2.67 | $3.23 |
-| Unnamed customer cancels / completes in full | $2.69 | $3.00 |
-| Better orders, margin, program and 20% less overhead, all together | n/a | $4.44 |
+| Relay built but earns nothing / price is 50% higher | $1.85 | $4.10 |
+| Relay canceled now, no more spending | $2.60 | n/a |
+| Missile-tracking orders 25% lower / higher | $2.56 | $3.63 |
+| Orders flat at 16 a year / growing from 28 to 44 | $2.12 | $3.46 |
+| Overhead starts 2027 at $170M / $142M | $2.68 | $3.27 |
+| Lanteris margin 2 points lower / higher from 2028 | $2.82 | $3.38 |
+| Unnamed customer cancels / completes in full | $2.84 | $3.15 |
+| Better orders, margin, program and 20% less overhead, all together | n/a | $4.64 |
 
 Even four upgrades at once leave the base case far below the price. The relay network matters most, and its price is a guess. I use ${{R('rl_p','Base','FY27'):n}} a minute, the price at which my minutes earn {{K('wacc'):p}} on the building cost by 2035. At NASA's minimum of 0.5M minutes it would take about $215.
 

@@ -147,7 +147,9 @@
   "price_rule": "(a) Shares sold for a need in the case's own cash plan: the market path, equal yearly steps from today's price to the case's year-five price, then to its year-ten price, less 10%. (b) Stock pay, and shares added to match the record: the lower of that path and the case's own worth today grown at the discount rate. Stock pay alone keeps a floor of 3.5% of today's price. The path makes a floor needless for share sales, but stock pay at the worth of a case that is worth cents would multiply the share count without end",
   "discount": "10% for discount and fees is my judgment. nLIGHT sold 12% below the last sale in February 2026 and paid 5% in fees (companies/LASR/data/research.md). ONWARD sold 4.8% to 25% below, average 14%. Intuitive Machines sold at 15.12 on 25 February 2026, 5% below that day's close of 15.89 and 20% below the day before. Sales drip by drip cost up to 3%",
   "which": "All sales are for needs (a)",
-  "from_year": "2027 in every case, bear included"
+  "from_year": "2027 in every case, bear included",
+  "third_run_written": "26 December 2026 (guide point 6c, added that day)",
+  "stock_pay_since_third_run": "Stock pay turns into shares at the market path itself, no 10% discount, floor of 3.5% kept. Share sales, odds and all other inputs stay. This replaces what price_rule says about stock pay"
  },
  "notes": "Convertible notes become shares only when the market path is above their price before they fall due. In the bull that was three issues. It is now one (January 2036)",
  "chance_of_losing_half": "shared/scripts/half.py",

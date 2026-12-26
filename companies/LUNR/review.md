@@ -42,13 +42,16 @@ The project now takes this multiple from past prices of companies with the same 
 | 2031 multiple of sales, before | 0.70 | 1.01 | 2.27 | | |
 | 2031 multiple of sales, after | 1.29 | 1.89 | 2.47 | | |
 | Value before | $0.11 | $1.79 | $10.98 | $3.13 | $3.62-4.87 |
-| Value after | $0.20 | $2.94 | $11.20 | $3.77 | $4.12-5.75 |
-| Value with my own named peers, same share rule | $0.04 | $1.81 | $10.74 | $3.06 | $3.56-4.75 |
+| Value after | $0.30 | $3.08 | $11.22 | $3.88 | $4.20-5.91 |
+| Value with my own named peers, same share rule | $0.05 | $1.81 | $10.75 | $3.07 | $3.56-4.75 |
 
-- **Steps in the weighted value:** new share prices and extra shares -$0.07, new multiples +$0.71.
+- **Steps in the weighted value:** new share prices and extra shares -$0.06, new multiples +$0.81.
 - **Gross margin.** The company reports it before depreciation. I take depreciation off for the formula: 25.7% becomes 19.5% in the base, 29.7% becomes 24.6% in the bull. Without that the base multiple would be 2.06.
-- **Shares.** Base 1.37 times today's before, 1.30 after, because new shares sell at a higher price. Bull 1.05 before, 1.20 after. Sales in base and bull only match the record, and like stock pay they get the lower of the market path and the case's own worth. Without them the weighted value would be $3.89. The bear sells because it needs the cash, so it gets the market path less 10% (NewShares tab). That replaced a path I had typed by hand and took $0.05 off the bear.
-- **Bear.** Half of its value is still the break-up. It ends at 5% of today's price, against 53% in the record. I leave it: sales fall 31% below today's because the unnamed customer, the lander program and an engineering contract go.
-- **Range.** With the lower and upper quarter of past prices in base and bull the weighted value is $2.95 and $5.15. The top of the start range is $4.60 and $7.68. The price is above both.
-- **My doubt.** The base multiple looks high. It is 21 times EBITDA before stock pay for a company with no operating profit. York sells at 1.1 times sales and Lanteris was bought at 1.4. With 1.4 the weighted value would be $0.30 lower.
+- **Shares.** Base 1.37 times today's before, 1.22 after, because new shares fetch a higher price. Bull 1.05 before, 1.20 after. Sales in base and bull only match the record, so they get the lower of the market path and the case's own worth. Without them the weighted value would be $4.00. The bear sells because it needs the cash, so it gets the market path less 10% (NewShares tab). That replaced a path I had typed by hand.
+- **Bear.** Half of its weight is still on the break-up. It ends at 9% of today's price, against 53% in the record. I leave it: sales fall 31% below today's because the unnamed customer, the lander program and an engineering contract go.
+- **Range.** With the lower and upper quarter of past prices in base and bull the weighted value is $2.96 and $5.39. The top of the start range is $4.59 and $8.08. The price is above both.
+- **My doubt.** The base multiple looks high. It is 21 times EBITDA before stock pay for a company with no operating profit. York sells at 1.1 times sales and Lanteris was bought at 1.4. With 1.4 the weighted value would be $0.36 lower.
 - **Peers.** All nine listed companies the model already named, none left out. I had seen most of these ratios in another company's file before I fixed the list.
+
+**Stock pay, third run of 26 December 2026.** Stock pay now turns into shares at the market path, not at a case's own worth and with no 10% discount, because staff get shares at the market price of the day (guide point 6c). The weighted value went from $3.77 to $3.88 and the start range from $4.12-5.75 to $4.20-5.91. Still Avoid.
+The audit expected +2.3% and this is +2.9%: the bear's own share sales also move up with its higher 2031 price. I left the planned sales in dollars as they were, so the base count in 2031 is 1.22 times today's, below the 1.3 of the record. Selling enough to reach about 1.3 would give $3.84 instead of $3.88.

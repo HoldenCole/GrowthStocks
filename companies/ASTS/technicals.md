@@ -33,7 +33,7 @@ Support and resistance are averages of clustered swing highs and lows over the l
 
 **Trend: down.** The price sits about 11% below a falling 50-day average and less than half its 200-day average. The stock lost almost 80% from its May high of $133.86. The three-carrier news on 21 December lifted it to $32.83. Two days later most of that gain was gone.
 
-**What matters for entry.** The December low near $22 to $23 is the only support close by. If it breaks, the chart shows little until about $18 to $20, the lows of early 2025. Resistance sits near $30 and then not until about $50. My start-buying range runs from about $6.60 to $9.20. The stock last closed there in June 2024, so no level on this chart helps.
+**What matters for entry.** The December low near $22 to $23 is the only support close by. If it breaks, the chart shows little until about $18 to $20, the lows of early 2025. Resistance sits near $30 and then not until about $50. My start-buying range runs from about $6.80 to $9.40. The stock last closed there in June 2024, so no level on this chart helps.
 
 **Risk sizing.** The stock moves almost 10% on an average day and has a beta of about 3 to US small caps. It has fallen more than 85% from a peak within five years. Trading is heavy, near $490M a day, so getting in and out is easy. A press extract put short interest at 23.5% of the float in late November. Launch news can therefore move the price sharply in both directions.
 

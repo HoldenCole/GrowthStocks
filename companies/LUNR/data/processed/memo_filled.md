@@ -1,21 +1,21 @@
 # Intuitive Machines (LUNR): a fair satellite business carrying an expensive head office and a moon option
 
-> **Verdict: AVOID at $10.08.** Start buying at **$4.10 to $5.80** and buy more at **$3.10 to $4.10**, counting my 5% odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 24 December 2026.
+> **Verdict: AVOID at $10.08.** Start buying at **$4.20 to $5.91** and buy more at **$3.15 to $4.20**, counting my 5% odds of a Moon-base boom. Confidence: medium that the stock is overpriced, low on the exact value. In the base case the next ten years of cash flow add up to less than zero today, and key prices are not disclosed. Prices as of 24 December 2026.
 
-**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times 1.01 for what nine space and defense peers fetch today. The bear goes from 0.70 to 1.29 times sales, the base from 1.01 to 1.89 and the bull from 2.27 to 2.47. The weighted value went from $3.13 to $3.77, and the start-buying range from $3.62-4.87 to $4.12-5.75. The new multiples add $0.71. New rules for the number and price of new shares take away $0.07. With the multiples of my own peers the range would be $3.56-4.75. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
+**What changed on 26 December 2026.** One shared formula now sets the 2031 sale multiples of every company: what past US companies with the same growth and margins sold for (1,864 past prices), times 1.01 for what nine space and defense peers fetch today. The bear goes from 0.70 to 1.29 times sales, the base from 1.01 to 1.89 and the bull from 2.27 to 2.47. The weighted value went from $3.13 to $3.88, and the start-buying range from $3.62-4.87 to $4.20-5.91. The new multiples add $0.81. New rules for the number and price of new shares take away $0.06. With the multiples of my own peers the range would be $3.56-4.75. The word is Avoid in every run. The formula explains a third of the spread in past prices, so it can be far off.
 
-The chance of losing half your money in five years is about 35%: 48% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more). My bear is harsher than the record. It ends at 5% of today's price, against 53% for the worst three tenths of the record, because its sales end 31% below today's and its share count rises fourfold.
+The chance of losing half your money in five years is about 35%: 46% from my own three cases, 21% from past companies of its kind (loses money, sales of $100M or more). My bear is harsher than the record. It ends at 9% of today's price, against 53% for the worst three tenths of the record, because its sales end 31% below today's and its share count more than doubles.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
 | Probability | 30% | 50% | 20% | |
-| Value per share today | $0.20 | $2.94 | $11.20 | $3.77 |
-| Against price | -98% | -71% | +11% | -63% |
-| Share price in 5 years | $0.55 | $7.41 | $22 | $8.29 |
-| Yearly return, 5 years | -44% | -6% | 17% | -4% |
-| Yearly return, 10 years | -30% | 3% | 14% | 3% |
+| Value per share today | $0.30 | $3.08 | $11.22 | $3.88 |
+| Against price | -97% | -69% | +11% | -62% |
+| Share price in 5 years | $0.86 | $7.90 | $22 | $8.64 |
+| Yearly return, 5 years | -39% | -5% | 17% | -3% |
+| Yearly return, 10 years | -27% | 4% | 14% | 4% |
 
-**How exact is this?** Not very. Half of past companies sold inside a range of multiples that puts the weighted value at $3 to $5. The bull case is worth a little more than the price, so this stock can work. But you pay today for the good outcome. The -4% a year in the last column is the return on the average price. The average of the three returns is -13%.
+**How exact is this?** Not very. Half of past companies sold inside a range of multiples that puts the weighted value at $3 to $5. The bull case is worth a little more than the price, so this stock can work. But you pay today for the good outcome. The -3% a year in the last column is the return on the average price. The average of the three returns is -11%.
 
 The market values the company at about $2.5B once every share is counted. Data sites that show only Class A stock miss 55M Class C shares. I use 243M, including options, stock units, warrants and preferred.
 
@@ -25,18 +25,18 @@ The signal today is **too dear**. Both ranges count my odds of the big idea. Sta
 
 |  | Price | EV / sales you pay | Return a year if I am right |
 |---|---|---|---|
-| Today | $10.08 | 2.7x | -1% |
-| Start buying | $4.10 to $5.80 | 1.2x in the middle | 11% at the top, 16% in the middle |
-| Buy more | $3.10 to $4.10 | 0.9x in the middle | 23% in the middle |
+| Today | $10.08 | 2.7x | 0% |
+| Start buying | $4.20 to $5.91 | 1.2x in the middle | 11% at the top, 16% in the middle |
+| Buy more | $3.15 to $4.20 | 0.9x in the middle | 23% in the middle |
 
 | If buyers in FY31 pay this many times sales | Low | Mine | High |
 |---|---|---|---|
 | Bear | 1.0x | 1.3x | 1.9x |
 | Base | 1.4x | 1.9x | 2.8x |
 | Bull | 1.9x | 2.5x | 3.7x |
-| Fair value per share | $4.10 | $4.70 | $5.80 |
+| Fair value per share | $4.20 | $4.80 | $5.90 |
 
-To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 3.8x sales in my base case and proportionally more in the bull. I assume 1.9x.
+To earn 10% a year from today's price without the big idea, buyers in FY31 must pay about 3.7x sales in my base case and proportionally more in the bull. I assume 1.9x.
 
 
 
@@ -54,7 +54,7 @@ To earn 10% a year from today's price without the big idea, buyers in FY31 must 
 
 **The market's view.** The average analyst target is about $24. Buyers see $1.87B of backlog against a $2.5B market value, a new spending wave on moon bases and missile-tracking satellites, and a stock down 78% from its high.
 
-**My view.** If consensus comes true, the company is worth about $12 today, some 20% above the price. My bull case sits just below consensus sales for 2030 and is worth $11.20. I give that 20%.
+**My view.** If consensus comes true, the company is worth about $12 today, some 20% above the price. My bull case sits just below consensus sales for 2030 and is worth $11.22. I give that 20%.
 
 | | Consensus | My base | My bull |
 |---|---|---|---|
@@ -78,7 +78,7 @@ My figures leave out one-off costs. Only two analysts forecast 2030.
 - The finance chief said in November that the company is "probably getting to a new level of revenue going forward versus seeing a decline over time".
 - NASA wants regular lunar deliveries. The company is one of eight on a new ten-year, $10B contract.
 
-If you put bull odds at 40% and bear at 10%, the weighted value rises to $5.97. To justify the price with only base and bull outcomes, bull odds must be 86%.
+If you put bull odds at 40% and bear at 10%, the weighted value rises to $6.06. To justify the price with only base and bull outcomes, bull odds must be 86%.
 
 ![Revenue in my three cases against analyst consensus](charts/scenarios.png){4.4}
 
@@ -97,7 +97,7 @@ Suppose people live on the Moon by 2036. This company lands a fifth of the cargo
 | Worth today | $22 |
 | Chance the current price needs | 35% |
 
-**This is the real bet.** Today's price needs roughly a 35% chance of this. I would give it about 5%. That lifts the weighted value from $3.77 to $4.66. Even at 10% the value is $5.56. My three cases leave this outcome out.
+**This is the real bet.** Today's price needs roughly a 35% chance of this. I would give it about 5%. That lifts the weighted value from $3.88 to $4.77. Even at 10% the value is $5.66. My three cases leave this outcome out.
 
 **Why only 5%?** About one company in twenty of this size grows this fast for ten years. The market must also exist: NASA plans about $20B over seven years for its Moon base, or $3B a year. A $20B market needs about seven times that. And the phone network alone is small. PwC expects only $0.3B to $0.4B a year of lunar communication revenue in the late 2030s, so most of the money must come from deliveries, where SpaceX and Blue Origin fly bigger landers.
 
@@ -149,7 +149,7 @@ Suppose people live on the Moon by 2036. This company lands a fifth of the cargo
 
 Gross margin is before D&A, as the company reports it. EBITDA is after one-off costs; the company's "adjusted" figure adds them back. For the fourth quarter my number on the company's basis is $7.4M. It must beat $3.0M to meet the "positive" guidance for the year.
 
-**Dilution is part of the plan.** Share sales raised $512M in the first nine months of 2026, and about $163M of the current selling program is left. My base case sells another $154M between 2028 and 2030, to match past companies, at the $3.60 to $4.50 a share that my own values imply. The share count reaches 316M in 2031, or 1.3 times today's. The bull reaches 1.2 times.
+**Dilution is part of the plan.** Share sales raised $512M in the first nine months of 2026, and about $163M of the current selling program is left. My base case sells another $154M between 2028 and 2030, to come closer to past companies, at the $3.80 to $4.70 a share that my own values imply. The share count reaches 297M in 2031, or 1.2 times today's. The bull ends at about the same multiple.
 
 **Four balance sheet points to know**
 
@@ -165,11 +165,11 @@ I weight a ten-year cash flow model equally with a year-five exit value in base 
 | Value per share | Bear | Base | Bull |
 |---|---|---|---|
 | Cash flow model | $0.01 | $1.48 | $9.32 |
-| Year-five exit, discounted | $0.33 | $4.39 | $13.08 |
-| Year-ten exit, discounted (not used in the value) | $0.10 | $4.69 | $13.00 |
-| Break-up | $0.07 | n/a | n/a |
+| Year-five exit, discounted | $0.51 | $4.68 | $13.12 |
+| Year-ten exit, discounted (not used in the value) | $0.15 | $5.16 | $13.12 |
+| Break-up | $0.09 | n/a | n/a |
 
-The bear cash flow value is really below zero; $0.01 is a floor. The base methods run from $1.48 to $4.69 because buyers' multiples are kinder than my cash flows. The base multiple of 1.89 times sales is a middle of past prices for 9% growth, a 19% gross margin after depreciation and no operating profit. It looks high to me: York sells at 1.1 and Lanteris was bought at 1.4. At 1.4 the base would be worth $2.33.
+The bear cash flow value is really below zero; $0.01 is a floor. The base methods run from $1.48 to $5.16 because buyers' multiples are kinder than my cash flows. The base multiple of 1.89 times sales is a middle of past prices for 9% growth, a 19% gross margin after depreciation and no operating profit. It looks high to me: York sells at 1.1 and Lanteris was bought at 1.4. At 1.4 the base would be worth $2.37.
 
 | | What happens | Revenue 2031 | EBITDA 2031 |
 |---|---|---|---|
@@ -177,24 +177,24 @@ The bear cash flow value is really below zero; $0.01 is a floor. The base method
 | Base (50%) | Three quarters of the unnamed program is built. Missile-tracking orders grow from 20 a year to 30 | $1.3B | $118M |
 | Bull (20%) | The full program, more satellite orders, an upright landing, and margins near defense primes | $2.1B | $357M |
 
-**Why these odds.** Bear at 30%: two tipped landers, one customer behind a third of backlog, a fraud-law inquiry, weak controls and a divisional head leaving. The bear also wipes out nearly everything because $337M of debt ranks ahead of shareholders. It does not take every accident at once. If satellite orders only stay at 16 a year, the pace of the record, my base case falls to $1.98. Bull at 20%: it needs four things to go right together.
+**Why these odds.** Bear at 30%: two tipped landers, one customer behind a third of backlog, a fraud-law inquiry, weak controls and a divisional head leaving. The bear also wipes out nearly everything because $337M of debt ranks ahead of shareholders. It does not take every accident at once. If satellite orders only stay at 16 a year, the pace of the record, my base case falls to $2.12. Bull at 20%: it needs four things to go right together.
 
 **What moves the base value.** I ran each change separately on 26 December. The sale multiple moves with the margins.
 
-| Change to the base case (as it stands: $2.94) | Worse | Better |
+| Change to the base case (as it stands: $3.08) | Worse | Better |
 |---|---|---|
-| Relay built but earns nothing / price is 50% higher | $1.68 | $3.92 |
-| Relay canceled now, no more spending | $2.47 | n/a |
-| Missile-tracking orders 25% lower / higher | $2.41 | $3.46 |
-| Orders flat at 16 a year / growing from 28 to 44 | $1.98 | $3.30 |
-| Overhead starts 2027 at $170M / $142M | $2.52 | $3.12 |
-| Lanteris margin 2 points lower / higher from 2028 | $2.67 | $3.23 |
-| Unnamed customer cancels / completes in full | $2.69 | $3.00 |
-| Better orders, margin, program and 20% less overhead, all together | n/a | $4.44 |
+| Relay built but earns nothing / price is 50% higher | $1.85 | $4.10 |
+| Relay canceled now, no more spending | $2.60 | n/a |
+| Missile-tracking orders 25% lower / higher | $2.56 | $3.63 |
+| Orders flat at 16 a year / growing from 28 to 44 | $2.12 | $3.46 |
+| Overhead starts 2027 at $170M / $142M | $2.68 | $3.27 |
+| Lanteris margin 2 points lower / higher from 2028 | $2.82 | $3.38 |
+| Unnamed customer cancels / completes in full | $2.84 | $3.15 |
+| Better orders, margin, program and 20% less overhead, all together | n/a | $4.64 |
 
 Even four upgrades at once leave the base case far below the price. The relay network matters most, and its price is a guess. I use $155 a minute, the price at which my minutes earn 11% on the building cost by 2035. At NASA's minimum of 0.5M minutes it would take about $215.
 
-**Sum of the parts.** Simple sales multiples give about $2.85 to $7.22 a share, against a fair value of $4.66 counting my odds of the big idea. The gap is overhead, which the sum ignores. The group plans to spend about $123M a year more on overhead and research than Lanteris spent on overhead alone. Each $50M a year of that takes about $1.60 off the share value at eight times. A buyer who could remove it would pay more than I would.
+**Sum of the parts.** Simple sales multiples give about $2.85 to $7.22 a share, against a fair value of $4.77 counting my odds of the big idea. The gap is overhead, which the sum ignores. The group plans to spend about $123M a year more on overhead and research than Lanteris spent on overhead alone. Each $50M a year of that takes about $1.60 off the share value at eight times. A buyer who could remove it would pay more than I would.
 
 **Peers.** The company trades at 2.7x trailing sales, including Lanteris before the deal. York, the closest listed satellite maker, trades at 1.1x, which would put this company at about $4.50. Redwire trades at 2.7x and Firefly at 8.1x. Lanteris itself changed hands at 1.4x eleven months ago.
 
@@ -217,7 +217,7 @@ Even four upgrades at once leave the base case far below the price. The relay ne
 - **Legal.** On 27 October the Justice Department served the company itself with a demand for information in a False Claims Act inquiry. The filing says it is too early to estimate a loss. I allow $16M in the base case and $74M in the bear, which are guesses.
 - **Controls.** The company reported a material weakness in its accounting for the Lanteris purchase.
 
-**It is three years on and the stock is down 70%. What happened?** The third lander failed in spring 2027 and the first relay satellite was lost with it. The unnamed customer never gave full approval. Revenue fell to $638M in 2027, and the company burned $315M because customer advances ran down as well. Management cut overhead by almost half, too late. It sold about $143M of stock in 2028 at a fraction of today's price, and the share count reached 506M in 2029. In that model the loss is well beyond 70%.
+**It is three years on and the stock is down 70%. What happened?** The third lander failed in spring 2027 and the first relay satellite was lost with it. The unnamed customer never gave full approval. Revenue fell to $638M in 2027, and the company burned $315M because customer advances ran down as well. Management cut overhead by almost half, too late. It sold about $143M of stock in 2028 at a fraction of today's price, and the share count reached 343M in 2029. In that model the loss is well beyond 70%.
 
 **What would change my mind (up).** Full authorization of the $587M program with a named customer. Two quarters of gross margin above 22% without one-time gains. Overhead below $33M a quarter. An upright landing. Any two of these would move weight from base to bull, though I would still want a price well below today's.
 
