@@ -98,6 +98,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'HYPR':('Hyperfine', 1833769, 's/HYPR', 'USD', 'IHI'),
  'AUR':('Aurora Innovation', 1828108, 's/AUR', 'USD', 'IWM'),
  'QS':('QuantumScape', 1811414, 's/QS', 'USD', 'LIT'),
+ 'SPIR':('Spire Global', 1816017, 's/SPIR', 'USD', 'ITA'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
