@@ -245,7 +245,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | NuScale Power (SMR, NYSE) | The only small reactor design approved in the US | $3.03 | Waiting after [research](../../companies/SMR/data/research.md). Below its cash of $4.24 a share, but a binding TVA power contract would make it owe its partner up to about $1.3B before any reactor is ordered. Romania left in December. Rough range $1.42 to $2.16 |
 | ClearPoint Neuro (CLPT, Nasdaq) | Guides surgeons and gene therapies to an exact spot in the brain | $7.01 | Waiting after [research](../../companies/CLPT/data/research.md). Without a purchase, sales grew 5% in nine months, not 32%. Rough range $3.25 to $5.76. Look again after 1 May 2027, the FDA date for uniQure's Huntington drug, which uses its parts |
 | uniQure (QURE, Nasdaq) | One-time gene therapy put into the brain for Huntington's disease | $19.09 | Full research under way. FDA decision due 1 May 2027 |
-| Tempus AI (TEM, Nasdaq) | Reads cancer genes, and sells the data to drug makers | $66.57 | Full research under way. 14% above my rough range |
+| Tempus AI (TEM, Nasdaq) | Reads cancer genes, and sells the data to drug makers | $66.57 | Waiting after [research](../../companies/TEM/data/research.md). Rough range $34.23 to $52.52. Growth without purchases is about 23%; about three quarters of sales are lab tests. Look again after the late-February report, which will show the Personalis purchase, or below about $53 |
 
 ## Are my valuations too low?
 

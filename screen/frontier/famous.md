@@ -31,6 +31,8 @@ These are quick sums on my own guesses, not models. Every input is in [famous.cs
 
 **Next in line: BlackSky.** It is in range, sales rose 118% last quarter, and it holds [$231M of cash against about $220M of debt](https://finviz.com/news/416773/blacksky-reports-third-quarter-2026-results). There is no single deciding event. Model it if the 2027 guide shows growth above 15%.
 
+**Tempus** (superseded by [full research](../../companies/TEM/data/research.md), 26 December): the rough range is $34.23 to $52.52, not $38.30 to $58.60. Net debt is about $1.2B after its December purchase, not $582M.
+
 **In range, but I would not model them yet:**
 - **York:** sales are falling, one customer is [84% of them](space.md), and [$309M of cash](https://www.sec.gov/Archives/edgar/data/0002086587/000162828026073422/pressreleaseq32026.htm) is about one year of use. It also has a $150M credit line.
 - **NuScale** (superseded by [full research](../../companies/SMR/data/research.md), 26 December: rough range $1.42 to $2.16, and Romania ended its project with NuScale on 9 December): below its cash of $4.24 a share. But [nobody has ordered firmly](nuclear.md), and a real order would trigger about $1.2B of partner fees. My good case has it selling a lot by 2031, which is a stretch. Wait for a signed TVA deal.
