@@ -1,0 +1,115 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,342,JPY,2026-12-25,reported,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+px_52w_high,52-week high (intraday),793,JPY,2026-03-11,reported,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+px_52w_low,52-week low (intraday),277,JPY,2026-11-20,reported,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+px_5y_low,Low since Dec 2021 (intraday),97,JPY,2024-08-05,reported,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+adv_20d_shares,"Average daily volume, 20 days",2548410,shares,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,mean of 20 rows
+adv_20d_jpy,"Average daily value traded, 20 days",886000000,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,volume x close
+shares_issued,Shares issued,127998181,shares,2026-10-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,same number at 10 Dec 2026
+shares_treasury,Treasury shares,246,shares,2026-10-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,
+shares_out,Shares outstanding,127997935,shares,2026-10-31,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,issued less treasury
+shares_authorized,Authorized shares,250000000,shares,2026-10-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,
+warrant36_shares,"36th warrant, shares still to be issued",8622600,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,holder: hedge fund run by Heights Capital; no exercise seen in H1 FY2027
+warrant36_strike,36th warrant strike,124,JPY,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,fixed; falls to the price of any new issue below it
+warrant36_end,36th warrant last exercise day,2028-07-20,date,2028-07-20,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+option16_shares,"Option series 16: shares at strike JPY 905, ends 2027-03-29",36600,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 905; end 2027-03-29
+option18_shares,"Option series 18: shares at strike JPY 791, ends 2028-05-23",63200,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 791; end 2028-05-23
+option22_shares,"Option series 22: shares at strike JPY 535, ends 2029-07-05",204200,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 535; end 2029-07-05
+option26_shares,"Option series 26: shares at strike JPY 477, ends 2030-07-09",142400,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 477; end 2030-07-09
+option29_shares,"Option series 29: shares at strike JPY 321, ends 2031-07-27",98400,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 321; end 2031-07-27
+option32_shares,"Option series 32: shares at strike JPY 339, ends 2032-07-21",294600,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 339; end 2032-07-21
+option37_shares,"Option series 37: shares at strike JPY 195, ends 2033-07-20",234100,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 195; end 2033-07-20
+option38_shares,"Option series 38: shares at strike JPY 169, ends 2033-11-28",10000,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 169; end 2033-11-28
+option40_shares,"Option series 40: shares at strike JPY 137, ends 2034-04-23",40000,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 137; end 2034-04-23
+option41_shares,"Option series 41: shares at strike JPY 148, ends 2034-07-18",199400,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 148; end 2034-07-18
+option42_shares,"Option series 42: shares at strike JPY 130, ends 2034-10-29",30000,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 130; end 2034-10-29
+option43_shares,"Option series 43: shares at strike JPY 130, ends 2034-10-29",24000,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 130; end 2034-10-29
+option44_shares,"Option series 44: shares at strike JPY 141, ends 2035-05-28",40000,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 141; end 2035-05-28
+option45_shares,"Option series 45: shares at strike JPY 218, ends 2035-07-21",249400,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,strike 218; end 2035-07-21
+option46_shares,"Option series 46: shares at strike JPY 394, 2028-07-22 to 2036-07-21",517800,shares,2026-07-22,reported,https://www2.jpx.co.jp/disc/77770/140120260722597697.pdf,strike 394
+options_total_shares,"Staff and adviser options, total shares",2157800,shares,2026-10-31,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,"sum of series less 26,300 shares issued in H1 FY2027"
+shares_fully_diluted,"Fully diluted shares, all series at any strike",138778335,shares,2026-10-31,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,8.4% above shares outstanding
+convertible_bonds,Convertible bonds outstanding,0,JPY,2026-10-31,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,the 9th was converted in full by 24 Feb 2026
+shares_diluted_tsm,"Diluted shares, treasury method at JPY 342",133893014,shares,2026-12-25,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM99.pdf,in-the-money series only
+cash_from_itm_exercise,Cash if every in-the-money series is exercised,1350018100,JPY,2026-12-25,inference,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,"36th alone 1,069M"
+company_potential_shares,Company count of potential shares,10288900,shares,2026-06-30,reported,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,"7.4% of 138,260,781"
+mktcap_basic,"Market value, shares outstanding",43775293770,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+mktcap_full,"Market value, fully diluted",47462190570,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+cash,Cash and deposits,2111008000,JPY,2026-10-31,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+debt,Short-term borrowings,600000000,JPY,2026-10-31,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+sales_ltm,"Sales, 12 months to Oct 2026",12790736000,JPY,2026-10-31,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,FY2026 - H1 FY2026 + H1 FY2027
+op_ltm,"Operating profit, 12 months to Oct 2026",2205866000,JPY,2026-10-31,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+gross_margin_ltm,"Gross margin, 12 months to Oct 2026",0.8028,ratio,2026-10-31,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+op_margin_ltm,"Operating margin, 12 months to Oct 2026",0.1725,ratio,2026-10-31,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+ev_basic,"Enterprise value, basic shares",42264285770,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+ev_full,"Enterprise value, fully diluted, exercise cash netted",44601164470,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,"out-of-the-money options counted as shares, their cash not netted"
+ev_sales_ltm,"EV to 12-month sales, basic",3.3,x,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+ev_sales_ltm_full,"EV to 12-month sales, fully diluted",3.49,x,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+ev_sales_fy27g,"EV to FY2027 guided sales, basic",3.15,x,2026-12-25,inference,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+ev_op_ltm,"EV to 12-month operating profit, basic",19.2,x,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-7777/history?range=5Y&period=Daily,
+shares_fy2021,Shares issued at year end,44416226,shares,2021-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OS4P.pdf,
+shares_fy2022,Shares issued at year end,55131375,shares,2022-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+shares_fy2023,Shares issued at year end,64384509,shares,2023-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+shares_fy2024,Shares issued at year end,81640709,shares,2024-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+shares_fy2025,Shares issued at year end,110293406,shares,2025-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+shares_fy2026,Shares issued at year end,127971881,shares,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_shares_fy2022,New shares issued in year,10715149,shares,FY2022,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_value_fy2022,Rise in capital and capital reserve from new shares,2476162000,JPY,FY2022,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,average 231 yen a share [I]; includes converted bonds
+issue_shares_fy2023,New shares issued in year,9253134,shares,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_value_fy2023,Rise in capital and capital reserve from new shares,2249096000,JPY,FY2023,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,average 243 yen a share [I]; includes converted bonds
+issue_shares_fy2024,New shares issued in year,17256200,shares,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_value_fy2024,Rise in capital and capital reserve from new shares,2286146000,JPY,FY2024,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,average 132 yen a share [I]; includes converted bonds
+issue_shares_fy2025,New shares issued in year,28652697,shares,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_value_fy2025,Rise in capital and capital reserve from new shares,3342936000,JPY,FY2025,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,average 117 yen a share [I]; includes converted bonds
+issue_shares_fy2026,New shares issued in year,17678475,shares,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+issue_value_fy2026,Rise in capital and capital reserve from new shares,3141362000,JPY,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,average 178 yen a share [I]; includes converted bonds
+sales_h1fy27,Sales H1,6712228000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+op_h1fy27,Operating profit H1,1230854000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+pretax_h1fy27,Pre-tax profit H1,370734000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+pretax_h1fy26,Pre-tax profit H1,1983467000,JPY,FY2026 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+fx_h1fy27,Foreign exchange loss H1,-844772000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,non-cash; loans to subsidiaries
+fx_h1fy26,Foreign exchange gain H1,1667719000,JPY,FY2026 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+fx_eur_loan_part,Part of the loss named by the company: EUR 20M loan,-220000000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+cta_h1fy27,Currency translation taken straight to equity H1,877832000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,offsets the loss
+tax_h1fy27,Total income tax H1,242918000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+cash_tax_h1fy27,Income tax paid H1,564011000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+cfo_h1fy27,Operating cash flow H1,-648511000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+cfo_fy26,Operating cash flow,396845000,JPY,FY2026,reported,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+inventory,Inventories,4437704000,JPY,2026-10-31,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+inventory_days,Inventory days on H1 cost of sales,623,days,2026-10-31,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+stock_pay_h1fy27,Share-based pay H1,23239000,JPY,FY2027 H1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,0.3% of sales
+stock_pay_fy26,Share-based pay,24062000,JPY,FY2026,reported,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+guide_fy27_sales,Sales guidance,13422000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+guide_fy27_gross,Gross profit guidance,10698000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+guide_fy27_rd,R&D guidance,1142000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+guide_fy27_sga,SG&A (corrected 12 Jun 2026) guidance,7903000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260612569784.pdf,
+guide_fy27_op,Operating profit guidance,1652000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+guide_fy27_net,Net profit guidance,1590000000,JPY,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+plan_fy28_sales,Mid-term plan sales,16143000000,JPY,FY2028,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy28_op,Mid-term plan operating profit,2546000000,JPY,FY2028,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy28_rd,Mid-term plan R&D,1457000000,JPY,FY2028,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy28_sga,Mid-term plan SG&A,8956000000,JPY,FY2028,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy29_sales,Mid-term plan sales,18792000000,JPY,FY2029,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy29_op,Mid-term plan operating profit,3250000000,JPY,FY2029,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy29_rd,Mid-term plan R&D,1717000000,JPY,FY2029,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+plan_fy29_sga,Mid-term plan SG&A,10083000000,JPY,FY2029,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,
+fx_guide_usd,Guidance USD/JPY,160.4,JPY per USD,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+fx_guide_eur,Guidance EUR/JPY,187.36,JPY per EUR,FY2027,guidance,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,
+us_hospitals,US hospitals doing GI endoscopy (company estimate),4500,hospitals,2026-10-31,guidance,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+us_users,US hospitals using PuraStat regularly,880,hospitals,2026-10-31,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,was 700 in July; definition not given
+us_new_accounts_q2,New US accounts in quarter,128,accounts,FY2027 Q2,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+us_new_accounts_q1,New US accounts in quarter,100,accounts,FY2027 Q1,reported,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,
+us_sales_usd_q2fy27,US sales in dollars,15.45,USD million,FY2027 Q2,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,YTD yen at period-end rates
+us_sales_usd_fy26,US sales in dollars,38.96,USD million,FY2026,inference,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,"6,249M / 160.40"
+us_sales_usd_fy25,US sales in dollars,22.11,USD million,FY2025,inference,https://www2.jpx.co.jp/disc/77770/140120260611567948.pdf,"3,152M / 142.57"
+us_sales_per_user,"US sales per regular user hospital, yearly pace",70000,USD,FY2027 Q2,inference,https://www2.jpx.co.jp/disc/77770/140120261210594446.pdf,"15.45M x 4 / 880; includes nose and throat sales, so a high figure"
+price_jp,Japan insurance price per mL,13200,JPY,2026-03,reported,https://www.mhlw.go.jp/content/12400000/001665200.pdf,same since Dec 2021; 4 mL limit per operation in principle
+price_uk_3ml,"UK hospital price, 3 mL",250,GBP,2021,reported,https://pmc.ncbi.nlm.nih.gov/articles/PMC8640411/,
+price_uk_5ml,"UK hospital price, 5 mL",450,GBP,2026,reported,https://pubmed.ncbi.nlm.nih.gov/43135469/,430 in the 2021 paper
+mkt_gi_existing,"World market, stomach and bowel endoscopy hemostats, existing",41900000000,JPY,2026-07,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,company estimate
+mkt_gi_latent,"Same, latent",104300000000,JPY,2026-07,guidance,https://www2.jpx.co.jp/disc/77770/140120260730502859.pdf,company estimate
+mkt_gi_treat,GI bleeding treatment market,890000000,USD,2025,reported,https://www.mordorintelligence.com/industry-reports/gastrointestinal-bleeding-treatment-market,"research firm, secondary"
+mkt_ibd,Inflamed bowel drug market,28100000000,USD,2025,reported,https://www.gminsights.com/industry-analysis/inflammatory-bowel-disease-treatment-market,"research firm, secondary; drugs, not devices"
+tax_loss_cf,Tax-effected loss carryforwards,5382000000,JPY,2026-04-30,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+tax_rate,Statutory tax rate,0.306,ratio,FY2026,reported,https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YR3G.pdf,
+analysts,Analysts with a price target,0,count,2026-12-26,consensus,https://stockanalysis.com/quote/tyo/7777/,no consensus exists
