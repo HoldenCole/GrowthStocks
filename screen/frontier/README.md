@@ -1,4 +1,4 @@
-# Frontier search: what twelve studies found
+# Frontier search: what the studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -272,6 +272,18 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Myomo (MYO, NYSE American) | A powered arm brace that reads muscle signals | $0.84 | **Done: Start buying, thin and low confidence.** [Memo](../../companies/MYO/memo.md). Start buying at $0.81 to $1.08; the stricter test says Watch. Three valuations gave $0.78 to $0.92 before the last fixes. A 2027 forecast of $50M or more (25% odds, about 8 March) lifts the range to $1.56 to $2.07, a weaker one cuts it to $0.58 to $0.78 |
 | FlexQube (FLEXQ, Stockholm) | Self-driving carts that move goods in warehouses | SEK 31.70 | [Research](../../companies/FLEXQ/data/research.md) done, model being built. Rough range SEK 33 to 55, but a 48% chance of a case worth about SEK 3. One unnamed US online store brought most of the growth, and its next order of about $26M is not signed |
 | Elsight (ELS, Australia) | Keeps drones connected far away | A$1.32 | Look again at its January update: third-quarter sales missed its own plan |
+
+## Sixteenth search: all of Switzerland
+
+[Full page](switzerland.md), [all inputs](switzerland.csv). It read 300 listings (some companies twice) and studied 19 closely. **Switzerland has few frontier stocks:** its good small companies mostly supply chip and drug plants, and the truly new things are nearly all drugs. These are quick sums, not models.
+
+| Name | What it does | Price | State |
+|---|---|---|---|
+| MoonLake (MLTX, Nasdaq; run from Zug) | A tiny antibody for skin and joint disease | $14.45 | Full research under way. Rough range $18.43 to $30.25, or $11.58 to $19.07 at harsher odds. One of two main trials narrowly missed its stricter count. FDA decision by 30 September 2027 |
+| Sensirion (SENS, Zurich) | Chips that measure gas, air flow and leaks | CHF 84.20 | Full research under way. Rough range CHF 77 to 115. A good company, not a frontier one |
+| Idorsia (IDIA, Zurich) | Sleep pill, heart attack pen, lupus pill | CHF 3.17 | Wait for two trials in the first half of 2027. Rough range CHF 2.49 to 4.26, but CHF 1.33B of debt |
+| Pharvaris (PHVS, Nasdaq) | A pill for sudden swelling attacks | $31.04 | Look again near the FDA decision on 23 April 2027. Rough range $21.60 to $34.50; success is mostly in the price |
+| Huber+Suhner (HUBN, Zurich) | Cables, and light switches for AI computers | CHF 175.60 | Wait for a second large switch customer. Rough range CHF 130 to 194 |
 
 ## Are my valuations too low?
 

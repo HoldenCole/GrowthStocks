@@ -91,6 +91,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'MYO':('Myomo', 1369290, 's/MYO', 'USD', 'IHI'),
  '140860':('Park Systems', None, 'a/KOSDAQ-140860', 'KRW', 'SOXX'),
  'FLEXQ':('FlexQube', None, 'a/STO-FLEXQ', 'SEK', 'IWM'),
+ 'MLTX':('MoonLake', 1821586, 's/MLTX', 'USD', 'XBI'),
+ 'SENS':('Sensirion', None, 'a/SWX-SENS', 'CHF', 'IWM'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
