@@ -196,7 +196,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, December 2026 | Result | State |
 |---|---|---|---|---|
-| [DUG Technology](../ideas/DUG.md) (DUG, Sydney) | Software and supercomputers that picture rock deep underground | A$1.70 | About 11% a year | Maybe, near Pass: its customers are oil companies, and leases eat the cash |
+| [DUG Technology](../ideas/DUG.md) (DUG, Sydney) | Software and supercomputers that picture rock deep underground | A$1.70 | About 11% a year | Being researched, at your request. My doubts: its customers are oil companies, and leases eat the cash |
 | Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | About 8% a year | Near miss, no page: thin profit |
 | STAAR (STAA) | Lens placed inside the eye | $25.09 | About 8% a year | Near miss, no page: 47% of last quarter's sales were in China |
 | Syndax (SNDX) | First drug to block menin in leukemia | $8.01 | About 4% a year | Near miss: rival drugs look stronger |
