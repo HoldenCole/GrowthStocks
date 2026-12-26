@@ -1,0 +1,63 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,Closing price,31.7,SEK,2026-12-23,reported,https://stockanalysis.com/quote/sto/FLEXQ/history/,data page
+shares,Shares outstanding,17220360,shares,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,
+mcap,Market value,545.9,SEK million,2026-12-23,inference,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,price times shares
+sales_2021,Net sales,112630,SEK thousand,2021,reported,https://mb.cision.com/Public/14828/3543147/a30eb54d1ce80c2d.pdf,audited
+ebit_2021,Operating result,-21995,SEK thousand,2021,reported,https://mb.cision.com/Public/14828/3543147/a30eb54d1ce80c2d.pdf,audited
+ocf_2021,Operating cash flow,-29323,SEK thousand,2021,reported,https://mb.cision.com/Public/14828/3543147/a30eb54d1ce80c2d.pdf,audited
+cash_2021,Cash,34925,SEK thousand,2021-12-31,reported,https://mb.cision.com/Public/14828/3543147/a30eb54d1ce80c2d.pdf,audited
+sales_2022,Net sales,204594,SEK thousand,2022,reported,https://mb.cision.com/Public/14828/3756706/ba19d13f3068b93c.pdf,audited
+ebit_2022,Operating result,-6365,SEK thousand,2022,reported,https://mb.cision.com/Public/14828/3756706/ba19d13f3068b93c.pdf,audited
+ocf_2022,Operating cash flow,-21964,SEK thousand,2022,reported,https://mb.cision.com/Public/14828/3756706/ba19d13f3068b93c.pdf,audited
+cash_2022,Cash,30452,SEK thousand,2022-12-31,reported,https://mb.cision.com/Public/14828/3756706/ba19d13f3068b93c.pdf,audited
+sales_2023,Net sales,114961,SEK thousand,2023,reported,https://mb.cision.com/Public/14828/3961832/a7dcd860ee89d747.pdf,audited
+ebit_2023,Operating result,-58133,SEK thousand,2023,reported,https://mb.cision.com/Public/14828/3961832/a7dcd860ee89d747.pdf,audited
+ocf_2023,Operating cash flow,-57332,SEK thousand,2023,reported,https://mb.cision.com/Public/14828/3961832/a7dcd860ee89d747.pdf,audited
+cash_2023,Cash,48555,SEK thousand,2023-12-31,reported,https://mb.cision.com/Public/14828/3961832/a7dcd860ee89d747.pdf,audited
+sales_2024,Net sales,131417,SEK thousand,2024,reported,https://storage.mfn.se/767b8d47-2970-4e45-b870-bbea1379ee90/flexqubes-arsredovisning-2024.pdf,audited
+ebit_2024,Operating result,-33940,SEK thousand,2024,reported,https://storage.mfn.se/767b8d47-2970-4e45-b870-bbea1379ee90/flexqubes-arsredovisning-2024.pdf,audited
+ocf_2024,Operating cash flow,-11153,SEK thousand,2024,reported,https://storage.mfn.se/767b8d47-2970-4e45-b870-bbea1379ee90/flexqubes-arsredovisning-2024.pdf,audited
+cash_2024,Cash,35495,SEK thousand,2024-12-31,reported,https://storage.mfn.se/767b8d47-2970-4e45-b870-bbea1379ee90/flexqubes-arsredovisning-2024.pdf,audited
+sales_2025,Net sales,105217,SEK thousand,2025,reported,https://storage.mfn.se/a/flexqube/65c7e7ce-fcc1-49ba-b7f7-ef4a47309775/arsredovisning_2025.pdf,audited
+ebit_2025,Operating result,-29974,SEK thousand,2025,reported,https://storage.mfn.se/a/flexqube/65c7e7ce-fcc1-49ba-b7f7-ef4a47309775/arsredovisning_2025.pdf,audited
+ocf_2025,Operating cash flow,-22944,SEK thousand,2025,reported,https://storage.mfn.se/a/flexqube/65c7e7ce-fcc1-49ba-b7f7-ef4a47309775/arsredovisning_2025.pdf,audited
+cash_2025,Cash,35513,SEK thousand,2025-12-31,reported,https://storage.mfn.se/a/flexqube/65c7e7ce-fcc1-49ba-b7f7-ef4a47309775/arsredovisning_2025.pdf,audited
+sales_q3,Net sales,205784,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+orders_q3,Orders,73211,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+ebit_q3,Operating result,52644,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+goods_q3,Goods for resale,107981,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+ocf_q3,Operating cash flow,9062,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+robots_q3,Robot sales,127000,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+carts_q3,"Carts and tugger trains, most trains sold with robots",62200,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+service_q3,Service sales,7900,SEK thousand,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+ltm_sales,"Net sales, 12 months",352454,SEK thousand,12 months to 2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,sum of four reported quarters
+ltm_ebit,"Operating result, 12 months",39556,SEK thousand,12 months to 2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,sum of four reported quarters
+ltm_orders,"Orders, 12 months",421551,SEK thousand,12 months to 2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,sum of four reported quarters
+cash,Cash,47064,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+receivables,Customer receivables,119417,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+inventory,Inventory,65862,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+deposit,Pledged deposit,10001,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+overdraft,"Overdraft, limit 30,000, fully used",30000,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+loans,Bank and state loans,12607,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+leases,Finance leases and other long debt,2056,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+advances,Customer advances,29944,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+payables,Supplier payables,60102,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+equity,Equity,93453,SEK thousand,2026-09-30,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,unaudited
+advances_q2,Customer advances,115924,SEK thousand,2026-06-30,reported,https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf,
+backlog_apr,"Order backlog, ""over""",210,SEK million,end April 2026,reported,https://storage.mfn.se/a92892a4-19a8-466a-8793-7a79b4dd2a30/q1-2026-report-eng.pdf,
+backlog_sep,Order backlog,109,SEK million,2026-09-30,inference,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,50 at end 2021 plus orders less sales since
+phase2,"Next phase, total potential",30,USD million,2026-12-12,reported,https://storage.mfn.se/e6b999ac-b353-49b0-be45-072ce512d9da/flexqube-receives-orders-worth-4-musd-ahead-of-next-project-phase-with-a-potential-value-of-approximately-30-musd.pdf,only 4 ordered
+phase2_signed,Ordered of it,4,USD million,2026-12-12,reported,https://storage.mfn.se/e6b999ac-b353-49b0-be45-072ce512d9da/flexqube-receives-orders-worth-4-musd-ahead-of-next-project-phase-with-a-potential-value-of-approximately-30-musd.pdf,
+exbig_orders,Orders from everyone else,134,SEK million,12 months to 2026-09-30,inference,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,see quarterly.csv
+exbig_sales,Sales to everyone else,125,SEK million,12 months to 2026-09-30,inference,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,range 110 to 135
+loss_carry,"Tax losses, Swedish companies",166.6,SEK million,2025-12-31,reported,https://storage.mfn.se/a/flexqube/65c7e7ce-fcc1-49ba-b7f7-ef4a47309775/arsredovisning_2025.pdf,
+tariff_refund,Refund of US emergency tariffs in the result,2.4,SEK million,Q3 2026,reported,https://storage.mfn.se/8a5e1204-7a3c-4f1e-9c72-ee140aba77ba/q3-2026-report-eng.pdf,
+breakeven,Sales a quarter to break even,40,SEK million,mid-2025,reported,https://storage.mfn.se/dbc55f59-265c-4a00-bebf-35ff57de9611/q2-2025-report-eng.pdf,costs are higher now
+capacity,Yearly sales capacity with the right mix,700,SEK million,2026,reported,https://storage.mfn.se/446ab9f5-8198-402e-8f4a-b0fc23d76d4a/q2-2026-report-eng.pdf,not a forecast
+price_agv1,Six guided robots,240000,USD,2023,reported,https://mb.cision.com/Main/14828/3832677/2285718.pdf,"40,000 each"
+price_agv2,Eight guided robots,285000,USD,2022,reported,https://mb.cision.com/Main/14828/3888365/2474762.pdf,"36,000 each"
+price_agv3,Eight guided robots with carts,525000,USD,2022,reported,https://mb.cision.com/Main/14828/3889048/2477099.pdf,"66,000 each"
+price_nav,Two early Navigators and a few motorized platforms,1.4,SEK million,2021,reported,https://mb.cision.com/Main/14828/3889349/2477921.pdf,about 0.7 each set
+proteus,US fulfillment centers with Proteus,25,sites,2026-06,reported,https://gcn.com/amazon-unveils-next-gen-proteus-warehouse/20810/,press
+mobile_mkt,Self-navigating robots for goods,3.7,USD billion,2025,consensus,https://finance.yahoo.com/technology/articles/autonomous-material-movement-robots-market-162000837.html,research firm estimate; sector reached a third of what was forecast in 2021
+fx,SEK per USD,10.508,SEK,2026-12-24,reported,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml,cross rate
