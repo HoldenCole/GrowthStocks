@@ -207,10 +207,10 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price, December 2026 | State |
 |---|---|---|---|
 | Parrot (PARRO, Paris) | Small scout drones for armies | €9.36 | Done and reviewed, then left off the list: I found no source for a much bigger future. Watch, 4% above my range of €5.60 to €9.00. [Write-up](../../companies/PARRO/writeup.docx) |
-| 3-D Matrix (7777, Tokyo) | Lab-made gel that stops bleeding in surgery | ¥342 | Model done, two reviews running |
-| Codexis (CDXS, Nasdaq) | Enzymes that could build gene-silencing drugs | $1.12 | [Research](../../companies/CDXS/data/research.md) done, model in progress |
+| 3-D Matrix (7777, Tokyo) | Lab-made gel that stops bleeding in surgery | ¥342 | Two reviews done, last fixes running |
+| Codexis (CDXS, Nasdaq) | Enzymes that could build gene-silencing drugs | $1.12 | Model done, review running |
 | Acusensus (ACE, Sydney) | Road cameras that spot phones and speeding | A$0.97 | Waiting for its biggest tender: [research](../../companies/ACE/data/research.md) |
-| Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | Second look, research in progress |
+| Socionext (6526, Tokyo) | Chips designed to order | ¥1,852.5 | Passed over after [research](../../companies/6526/data/research.md), no model. One Chinese car maker's unit paid 18.5% of last year's sales, product gross margin fell from 42% to 27% in under two years, and new design wins grow only 5% to 7% a year. Look again if the North American data center chip starts on time in early 2027 |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | Second look, research in progress |
 
 **Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.

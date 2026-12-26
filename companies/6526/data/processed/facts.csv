@@ -1,0 +1,128 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,1852.5,JPY,2026-12-25,reported,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,
+px_52w_high,52-week high (intraday),3200,JPY,2026-06-03,reported,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,
+px_52w_low,52-week low (intraday),1431,JPY,2026-11-25,reported,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,
+px_all_high,"Highest price since listing (split-adjusted, intraday)",5666,JPY,2023-06-21,reported,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,
+adv_shares,"Average daily volume, last 20 days",5453030,shares,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,mean of daily volume
+adv_yen,"Average daily value, last 20 days",9715473468,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,close times volume
+shares_issued,Shares issued,180033930,shares,2026-09-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+shares_treasury,Treasury shares incl. shares held by two stock-pay trusts,4599737,shares,2026-09-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+shares_net,Shares outstanding net of treasury and trusts,175434193,shares,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+options,"Stock options outstanding, shares",1310175,shares,2026-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,strikes JPY 495 and 513; expiry 2026 to 2031
+trust_shares,Shares held by stock-pay trusts,1122868,shares,2026-09-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,506300 plus 616568
+shares_fd,"Fully diluted shares: net + options + trust shares, no treasury-stock method",177867236,shares,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+mcap,Market value on net shares,324991842533,JPY,2026-12-25,inference,https://stockanalysis.com/api/symbol/a/tyo-6526/history?range=5Y&period=Daily,
+cash,Cash and equivalents,22757000000,JPY,2026-09-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+debt,Short-term borrowings,8100000000,JPY,2026-09-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+ev,EV: market value + borrowings - cash,310334842533,JPY,2026-12-25,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,leases left out
+credit_line,Committed bank line,50000000000,JPY,2026-07-31,reported,https://www.socionext.com/jp/ir/pdf/sn_ir20261113_01j.pdf,raised from 30B
+sales_ltm,"Sales, last twelve months",213048000000,JPY,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,sum of four quarters
+op_ltm,"Operating income, last twelve months",10255000000,JPY,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,sum of four quarters
+fy27_sales_g,FY2027 sales forecast,225000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261028_01e.pdf,raised 28 Oct 2026 from 215B; H2 at JPY 130 per dollar
+fy27_op_g,FY2027 operating income forecast,15500000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261028_01e.pdf,from 14.0B
+fy27_np_g,FY2027 net profit forecast,10500000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261028_01e.pdf,from 10.0B
+fy27_eps_g,FY2027 EPS forecast,59.86,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+fy27_dps_g,FY2027 dividend forecast,50,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+fy27_h2_sales,Implied H2 FY2027 sales,125577000000,JPY,H2 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_01e.pdf,"225,000 less 99,423"
+fy27_h2_op,Implied H2 FY2027 operating income,13800000000,JPY,H2 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_01e.pdf,about 11% margin
+fy29_sales_t,Sales goal for FY2029,300000000000,JPY,FY2029,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261106_01e.pdf,"one third each data center, cars, other"
+mt_growth,Medium-term sales growth target,0.15,fraction,medium term,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,company says mid-teens percent; 0.15 is my reading
+mt_margin_low,"Medium-term operating margin target, low end",0.15,fraction,medium term,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,company says mid- to high-teens
+fx_sales,Effect of 1 yen per dollar on full-year sales,1000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261106_01e.pdf,higher in H2
+fx_op,Effect of 1 yen per dollar on full-year operating income,250000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261106_01e.pdf,higher in H2
+fx_h1,Average rate H1 FY2027,159.4,JPY per USD,H1 FY2027,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,
+fx_fy26,Average rate FY2026,150.8,JPY per USD,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,
+cons_sales_2027,Consensus sales FY2027,229070000000,JPY,FY2027,consensus,https://stockanalysis.com/quote/tyo/6526/forecast/,"5 analysts; last updated 17 Sep 2026, before the October raise"
+cons_eps_2027,Consensus EPS FY2027,65.66,JPY,FY2027,consensus,https://stockanalysis.com/quote/tyo/6526/forecast/,5 analysts; 17 Sep 2026
+cons_sales_2028,Consensus sales FY2028,295240000000,JPY,FY2028,consensus,https://stockanalysis.com/quote/tyo/6526/forecast/,"5 analysts; last updated 17 Sep 2026, before the October raise"
+cons_eps_2028,Consensus EPS FY2028,124.22,JPY,FY2028,consensus,https://stockanalysis.com/quote/tyo/6526/forecast/,5 analysts; 17 Sep 2026
+cons_target,Average price target,2210,JPY,2026-09-17,consensus,https://stockanalysis.com/quote/tyo/6526/forecast/,"range 2,000 to 2,500; rating Hold"
+dw_balance_2022,"Design win balance (company estimate of future sales, not orders)",960000000000,JPY,2022-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar
+dw_balance_2023,"Design win balance (company estimate of future sales, not orders)",1150000000000,JPY,2023-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar
+dw_balance_2024,"Design win balance (company estimate of future sales, not orders)",1180000000000,JPY,2024-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar
+dw_balance_2025,"Design win balance (company estimate of future sales, not orders)",1340000000000,JPY,2025-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar
+dw_balance_2026,"Design win balance (company estimate of future sales, not orders)",1510000000000,JPY,2026-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar
+dw_amount_2022,New design wins in the year,240000000000,JPY,FY2022,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar; approximate
+dw_amount_2023,New design wins in the year,300000000000,JPY,FY2023,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar; approximate
+dw_amount_2024,New design wins in the year,300000000000,JPY,FY2024,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar; approximate
+dw_amount_2025,New design wins in the year,360000000000,JPY,FY2025,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar; approximate
+dw_amount_2026,New design wins in the year,310000000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,at JPY 120 per dollar; approximate
+dw_4y,Share of design win balance expected as sales within four years,0.6,fraction,2026-03-31,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,
+dw_cancel,Share of design wins FY2020 to FY2026 later canceled,0.15,fraction,2026-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,
+dw_large,Design wins of JPY 30B or more in FY2026,5,projects,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,
+dw_goal,"Design win goal, FY2027 minimum",310000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20261106_01e.pdf,prefers about 360B
+dw_mix_dc,Share of design win balance: dc,0.32,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart
+dw_mix_auto,Share of design win balance: auto,0.24,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart
+dw_mix_industrial,Share of design win balance: industrial,0.22,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart
+dw_mix_smart,Share of design win balance: smart,0.18,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart
+dw_mix_other,Share of design win balance: other,0.04,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart
+dw_reg_us,Share of design win balance: us,0.34,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart; by the regional company in charge
+dw_reg_japan,Share of design win balance: japan,0.3,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart; by the regional company in charge
+dw_reg_europe_asia,Share of design win balance: europe_asia,0.24,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart; by the regional company in charge
+dw_reg_china,Share of design win balance: china,0.11,fraction,2026-03-31,inference,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,measured from the ring chart; by the regional company in charge
+orders,Orders received,229696000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,+34.3%
+orders_open,Orders outstanding,197056000000,JPY,2026-03-31,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,+25.7%
+china_fy25,Sales shipped to China,56504000000,JPY,FY2025,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,
+china_fy26,Sales shipped to China,80669000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,
+china_h1,China share of sales,0.28,fraction,H1 FY2027,reported,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,
+china_ltm,"Sales shipped to China, last twelve months",75900000000,JPY,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,quarterly shares times sales
+exchina_ltm,"Sales outside China, last twelve months",137000000000,JPY,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,
+exchina_growth,"Growth of sales outside China, last twelve months",0.145,fraction,2026-09-30,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,rounded shares; plus or minus 2 points
+exchina_h1_growth,"Growth of sales outside China, H1 FY2027",0.31,fraction,H1 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,
+china_h1_growth,"Growth of sales to China, H1 FY2027",-0.14,fraction,H1 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261105_02e.pdf,
+cust_xpeng,Sales to Zhaoqing Xiaopeng New Energy (XPeng),37203000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,18.5% of sales
+cust_kaga,Sales to KAGA FEI (sales agent),43855000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,21.8%
+cust_crs,Sales to CRS Technology,24349000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260831_01e.pdf,12.1%
+prod_gm_fy26,Gross margin on product sales,0.314,fraction,FY2026,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,(product revenue - cost of sales) / product revenue; company quotes 31.4%
+prod_gm_fy25,Gross margin on product sales,0.423,fraction,FY2025,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+prod_gm_h1,Gross margin on product sales,0.301,fraction,H1 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+prod_gm_q2,Gross margin on product sales,0.272,fraction,Q2 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+nre_cover_fy26,Customer development income divided by R&D,0.655,fraction,FY2026,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+nre_cover_h1,Customer development income divided by R&D,0.645,fraction,H1 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+capex_fy26,Capital spending incl. intangibles,22200000000,JPY,FY2026,reported,https://www.socionext.com/en/ir/pdf/sn_ir20260514_01e.pdf,approximate
+fcf_fy26,Free cash flow: operating + investing cash flow,-15191000000,JPY,FY2026,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_04e.xlsx,
+fcf_h1,Free cash flow: operating + investing cash flow,-25308000000,JPY,H1 FY2027,inference,https://www.socionext.com/en/ir/pdf/sn_ir20261028_02e.pdf,
+buyback_25,Shares bought back 30 Apr to 30 May 2025,2722400,shares,2025-05-30,reported,https://www.socionext.com/en/ir/pdf/sn_ir20250602_01e.pdf,"JPY 4,999,835,279"
+founder_sale,"Shares sold by DBJ, Fujitsu and Panasonic (before the 5-for-1 split)",12624800,shares,2023-07,reported,https://www.socionext.com/en/ir/pdf/sn_ir20230705_01e.pdf,37.5% of shares; all three to zero
+holder_blackrock,BlackRock group stake,0.0532,fraction,2026-06-30,reported,https://www.socionext.com/jp/ir/pdf/sn_ir20261113_01j.pdf,
+holder_nomura,Nomura group stake,0.103,fraction,2026-10-30,reported,https://www.socionext.com/jp/ir/pdf/sn_ir20261113_01j.pdf,
+holder_smtam,Sumitomo Mitsui Trust AM group stake,0.0694,fraction,2026-10-15,reported,https://www.socionext.com/jp/ir/pdf/sn_ir20261113_01j.pdf,
+holder_bnp,BNP Paribas Securities group stake,0.0183,fraction,2026-10-15,reported,https://www.socionext.com/jp/ir/pdf/sn_ir20261113_01j.pdf,5.29% on 30 Sep 2026
+g2023_sales_previous_forecast,"Forecast of FY2023 sales, previous forecast",170000000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2023_op_previous_forecast,"Forecast of FY2023 operating income, previous forecast",17000000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2023_np_previous_forecast,"Forecast of FY2023 net profit, previous forecast",13000000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2023_sales_revised_30_jan_2023,"Forecast of FY2023 sales, revised 30 Jan 2023",190000000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2023_op_revised_30_jan_2023,"Forecast of FY2023 operating income, revised 30 Jan 2023",19500000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2023_np_revised_30_jan_2023,"Forecast of FY2023 net profit, revised 30 Jan 2023",16200000000,JPY,FY2023,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230130_01e.pdf,
+g2024_sales_first,"Forecast of FY2024 sales, first",200000000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230428_02e.pdf,
+g2024_op_first,"Forecast of FY2024 operating income, first",22500000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230428_02e.pdf,
+g2024_np_first,"Forecast of FY2024 net profit, first",17500000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20230428_02e.pdf,
+g2024_sales_revised_oct_2023,"Forecast of FY2024 sales, revised Oct 2023",214000000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20231031_02e.pdf,
+g2024_op_revised_oct_2023,"Forecast of FY2024 operating income, revised Oct 2023",29000000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20231031_02e.pdf,
+g2024_np_revised_oct_2023,"Forecast of FY2024 net profit, revised Oct 2023",22500000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20231031_02e.pdf,
+g2024_sales_revised_jan_2024,"Forecast of FY2024 sales, revised Jan 2024",217000000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240130_02e.pdf,
+g2024_op_revised_jan_2024,"Forecast of FY2024 operating income, revised Jan 2024",31500000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240130_02e.pdf,
+g2024_np_revised_jan_2024,"Forecast of FY2024 net profit, revised Jan 2024",22500000000,JPY,FY2024,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240130_02e.pdf,
+g2025_sales_first,"Forecast of FY2025 sales, first",200000000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240426_02e.pdf,
+g2025_op_first,"Forecast of FY2025 operating income, first",27000000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240426_02e.pdf,
+g2025_np_first,"Forecast of FY2025 net profit, first",19500000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20240426_02e.pdf,
+g2025_sales_revised_jan_2025,"Forecast of FY2025 sales, revised Jan 2025",190000000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250131_02e.pdf,
+g2025_op_revised_jan_2025,"Forecast of FY2025 operating income, revised Jan 2025",24000000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250131_02e.pdf,
+g2025_np_revised_jan_2025,"Forecast of FY2025 net profit, revised Jan 2025",18000000000,JPY,FY2025,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250131_02e.pdf,
+g2026_sales_first,"Forecast of FY2026 sales, first",175000000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250428_02e.pdf,
+g2026_op_first,"Forecast of FY2026 operating income, first",14000000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250428_02e.pdf,
+g2026_np_first,"Forecast of FY2026 net profit, first",10500000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20250428_02e.pdf,
+g2026_sales_revised_oct_2025,"Forecast of FY2026 sales, revised Oct 2025",190000000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20251031_02e.pdf,
+g2026_op_revised_oct_2025,"Forecast of FY2026 operating income, revised Oct 2025",10000000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20251031_02e.pdf,
+g2026_np_revised_oct_2025,"Forecast of FY2026 net profit, revised Oct 2025",6700000000,JPY,FY2026,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20251031_02e.pdf,
+g2027_sales_first,"Forecast of FY2027 sales, first",215000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20260428_03e.pdf,
+g2027_op_first,"Forecast of FY2027 operating income, first",14000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20260428_03e.pdf,
+g2027_np_first,"Forecast of FY2027 net profit, first",10000000000,JPY,FY2027,guidance,https://www.socionext.com/en/ir/pdf/sn_ir20260428_03e.pdf,
+mkt_arm_2026,"CPU market, as quoted by Arm",52000000000,USD,2026,guidance,https://trendforce.com/news/2026/10/14/ocp-in-focus-arm-targets-300b-cpu-market-by-2030-as-agentic-ai-redefines-data-center-architectures,seller view
+mkt_arm_2030,"CPU market, as quoted by Arm",300000000000,USD,2030,guidance,https://trendforce.com/news/2026/10/14/ocp-in-focus-arm-targets-300b-cpu-market-by-2030-as-agentic-ai-redefines-data-center-architectures,seller view
+mkt_mtk_2027,AI accelerator custom chip market implied by MediaTek,80000000000,USD,2027,inference,https://focustaiwan.tw/business/202610310007,16.0B sales divided by about 20% share
+mkt_mrvl_2028,"Custom data center silicon market, Marvell view",55400000000,USD,2028,guidance,https://www.marvell.com/blogs/inside-marvell-expanding-custom-silicon-opportunity.html,"July 2025, likely stale"
+mkt_omdia_2023,"Custom SoC market excluding Apple, company estimate from Omdia data",12000000000,USD,2023,reported,https://www.socionext.com/en/ir/pdf/sn_ir20240510_01e.pdf,"excludes Alchip, GUC, Faraday"
+share_omdia_2023,Socionext share of that market,0.12,fraction,2023,reported,https://www.socionext.com/en/ir/pdf/sn_ir20240510_01e.pdf,
+avgo_ai_q4,"Broadcom AI chip sales, one quarter",22300000000,USD,Q4 FY2026,reported,https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm,
+tpp_line,US export line: total processing performance that catches chips not made for data centers,4800,TPP,2025-01-16,reported,https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00711.htm,rule text: met by 600 TOPS at 8 bits
