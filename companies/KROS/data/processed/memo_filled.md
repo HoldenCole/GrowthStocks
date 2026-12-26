@@ -1,6 +1,6 @@
 # Keros (KROS): cash, a royalty Takeda pays for, and a muscle drug that costs you
 
-> **Verdict: START BUYING at $11.19, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **$9.86 to $13.15**, buy more at **$7.86 to $9.86**. Confidence: low. The chance of losing half in five years is about 35%. Prices as of 24 December 2026.
+> **Verdict: START BUYING at $11.19, with a small first position. This is a cheap special case, not a frontier company:** cash, a royalty on another company's drug, and a long shot. Start buying at **$9.86 to $13.15**, buy more at **$7.86 to $9.86**. Confidence: low. The chance of losing half in five years is about 35%. My own count of futures says 27%. Prices as of 24 December 2026.
 
 **How firm is the word? Less than before. The strict test now says Watch.** Its range ends at $11.05, $0.14 under the price. The middle version below says Start buying. The chance that the shares are worth less than you pay is 62%. Buy more is $1.33 away. It takes an 88% chance that the board pays out (I use 31%), a 28% larger market share, bull odds of 29% (I use 19%), or 39% less spending. Watch takes a 63% chance that the main trial works (I use 83%), or 30% less share.
 
@@ -32,7 +32,9 @@ The low and high ends move every rate by two points: 13% and 9% for the business
 **A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from $11.69 to $9.93. I would then start buying at $8.29 to $11.05 and buy more at $6.75 to $8.29. Share, trial results, price, copies and dates are drawn apart: 243 mixes. A good trial result may also raise the share, and this test ignores that. It says Watch: the price is 14 cents above the top. The truth is probably between the two.
 
 
-**What changed after two reviews.** The draft said Buy more, at $13.88. The first review took it to $12.36, the second to $11.69. It found a rival pill, an October buyback I had not paid for, and one event counted twice in the board's odds. Details: review.md.
+**Against my other names.** The buy list here ranks Keros fourth, as a smaller and optional buy. I agree: the price is only 4% under my value and the strict test says Watch, so owning none is fine too.
+
+**What changed after two reviews.** The draft said Buy more, at $13.88. The first review took it to $12.36, the second to $11.69, mostly for a rival pill and one board event counted twice. See review.md.
 
 ## The case in five points
 
@@ -42,7 +44,7 @@ The low and high ends move every rate by two points: 13% and 9% for the business
 4. **So the board matters as much as the science.** It returned $375M in 2025. I give a 31% chance that it closes the muscle drug and pays out after bad data.
 5. **The price asks for a little less than I expect.** It is fair if elritercept is worth 94% of my figure, or if its main trial has a 77% chance. I use 83%.
 
-![From cash today to my value, US$ a share](charts/bridge.png){3.6}
+![From cash today to my value, US$ a share](charts/bridge.png){3.3}
 
 ## Where I differ from the market
 
@@ -57,9 +59,9 @@ The low and high ends move every rate by two points: 13% and 9% for the business
 
 Nine months of 2026 already brought $40.4M. After that I find no Takeda payment due before 2029. The contract hides its triggers. The brokers' later numbers fit a win with little weight on failure. Mine count every future, and in many the muscle spending has stopped.
 
-**Why the market may be right.** No holder can easily make the board stop. Its seats are in three classes, and only the directors left can fill an empty one. Two activists were bought out and promised to stay quiet until after the 2028 meeting. The company's own plan uses nearly all the cash by about the end of 2028. The main blood result is nearly two years away. Reblozyl's owner is buying a pill for the same disease. The finance chief left in August, and no successor is named. If holders got only 44% of the cash whatever the board does, the shares would be worth today's price.
+**Why the market may be right.** No holder can easily make the board stop. Its seats are in three classes, and only the directors left can fill an empty one. Two activists were bought out and promised to stay quiet until after the 2028 meeting. The company's own plan uses nearly all the cash by about the end of 2028. Reblozyl's owner is buying a pill for the same disease. The finance chief left in August, and no successor is named. If holders got only 44% of the cash whatever the board does, the shares would be fairly priced.
 
-**Where I may be too low.** The best argument: I cut elritercept at 11% on top of its trial odds, which is a lot for a royalty that Takeda pays for. At 9% on that part alone the value is $13.03, and the start range is $10.31 to $13.75. The word stays the same. My peak sales are also under Takeda's hope in every case. And Bristol just agreed to pay $1.8B for an earlier drug in this disease. I have $236M for all that Takeda owes Keros.
+**Where I may be too low.** The best argument: I cut elritercept at 11% on top of its trial odds, which is a lot for a royalty that Takeda pays for. At 9% on that part alone the value is $13.03, and the start range is $10.31 to $13.75. The word stays the same. My peak sales are also under Takeda's hope in every case. Bristol just agreed to pay $1.8B for an earlier drug. I have $236M for all that Takeda owes Keros.
 
 ## If the future arrives: I count no big idea on top
 
@@ -84,9 +86,9 @@ These are different trials. Next to Reblozyl it looks like a copy, on the sickes
 
 - **Three final-stage trials are running, and Takeda pays for all.** RENEW treats second-line patients with a bone marrow disease called MDS. Its main date is 15 September 2028. A first-line trial follows in April 2029 and one in myelofibrosis, a scarring of the marrow, in December 2029.
 - **What Takeda still owes, at most:** $40M for trials, $280M for approvals and launches, $740M for sales, and a royalty from "low double-digits to high teens". It has paid $250M. The bands are secret. I assume 11% on the first $500M a year, rising to 18% above $2B, until patents end in 2042. For China, where Hansoh holds the rights, I count $0.16 a share.
-- **My odds in base.** RENEW works 85% of the time. After a win, the first-line trial works 68% and the myelofibrosis trial 42%. Eight of nine MDS trials like it met their goal, and none of two in myelofibrosis.
+- **My odds in base.** RENEW works 85% of the time. After a win, the first-line trial works 68% and the myelofibrosis trial 42%. Eight of nine MDS trials like it won, and none of two in myelofibrosis.
 - **Copies of Reblozyl come soon after.** Sandoz aims at 2033 in the US. Enbrel, a rival of Humira with its own patents, lost half its sales in four years when copies of Humira came. My base case loses 45%.
-- **Bristol is buying a rival pill.** On 10 December it agreed to pay $1.8B in cash for Halia, which owns ofirnoflast. I give the pill a 34% chance, the record of blood drugs at that stage, US sales from 2034, and 14% of patients, the average of my eight later drugs. That costs $0.14 a share. If it surely wins and takes a third, the value is $10.75, still Start buying. The deal cuts both ways. The price says this disease is worth a lot. But Reblozyl's owner would then hold the pill too.
+- **Bristol is buying a rival pill.** On 10 December it agreed to pay $1.8B in cash for Halia, which owns ofirnoflast. I give the pill a 34% chance, the record for blood drugs at that stage, and 14% of patients from 2034, the average of my eight later drugs. That costs $0.14 a share. If it surely wins and takes a third, the value is $10.75, still Start buying. The deal cuts both ways. The price says this disease is worth a lot. But Reblozyl's owner would then hold the pill too.
 - **Takeda can leave at any time.** If it left now, the shares would be worth $3.28 on my numbers.
 
 Takeda said $2B to $3B at peak in 2024. In December 2026 it said "under $3B". Both leave out the risk of failure. My price in the US is about Reblozyl's, near $200,000 a year.
@@ -98,9 +100,9 @@ Takeda said $2B to $3B at peak in 2024. In December 2026 it said "under $3B". Bo
 | Best year | $124M | $553M | $1.8B |
 | Income to Keros in 2036, before tax | $11M | $57M | $211M |
 
-![Elritercept sales if all three uses are approved](charts/sales.png){3.2}
+![Elritercept sales if all three uses are approved](charts/sales.png){2.9}
 
-**A loose check against real deals.** Royalty Pharma paid $6M to $18M per royalty point and $1B of peak sales for drugs in final trials. On my own weighted peak of $592M that gives $44M to $127M, on Takeda's hopes $110M to $540M. I have $152M for the royalty alone, before tax.
+**A loose check against real deals.** Royalty Pharma paid $6M to $18M per royalty point and $1B of peak sales for drugs in final trials. On my own weighted peak of $592M that gives $44M to $127M. I have $152M for the royalty alone, before tax.
 
 ### Rinvatercept: a long shot with your money
 
@@ -112,7 +114,7 @@ Rinvatercept blocks signals that hold back muscle. Of six earlier drugs of this 
 
 ## Growth and cash
 
-**The growth test.** For a company with nothing on sale I look at ten years in the bull case. After the odds, revenue goes from $40M in 2026 to $154M in 2036, or 14% a year. That misses 15%, even with one-time sales payments that fall in 2036. Royalties reach $142M in the bull case, $33M in base and $5.3M in bear. The base case does not grow.
+**The growth test.** Nothing is on sale, so I look at ten years in the bull case. After the odds, revenue goes from $40M in 2026 to $154M in 2036, or 14% a year. That misses 15%, even with one-time sales payments that fall in 2036. Royalties reach $142M in the bull case, $33M in base and $5.3M in bear. The base case does not grow.
 
 | Base, all futures | 2025 actual | 2026 | 2027 | 2028 | 2030 | 2033 | 2036 |
 |---|---|---|---|---|---|---|---|
@@ -139,9 +141,9 @@ The cases differ in how good elritercept is. Cash, the board, the muscle drug an
 | Good twice, goes on alone | 7% | $10.64 | $0.58 | $9.37 |
 | **All** | 100% | $13.31 | $3.76 | **$11.69** |
 
-**Good first muscle data lower my value. That is not a mistake.** After bad data the board may stop and pay out. After good data it spends for two more years on poor odds. The price will probably jump that day all the same. I would use the jump to sell some.
+**Good first muscle data lower my value. That is not a mistake.** Good means more muscle on scans and no stop for harm. The board then spends for two more years on poor odds. After bad data it may stop and pay out. The price will probably jump on good data all the same. I would use the jump to sell some.
 
-**Loss of half.** The chance of losing half your money in five years is about 35%: 17% from my own three cases, 52% from past companies of its kind (drug developer that loses money). That sum is the same for every company. Drawing this company's own drug results and cash many times is milder. There I count a 27% chance that the shares are worth half of today's price or less: 46% in bear, 13% in base and 6% in bull. The chance they are worth less than you pay is 62%. The chance of a double is 16%. The middle outcome is $8.64, below the price.
+**Loss of half.** The chance of losing half your money in five years is about 35%: 17% from my own three cases, 52% from past companies of its kind (drug developer that loses money). The figure from my cases uses only the average of each. When I also count every trial result and board choice inside them, 27% of futures are worth half of today's price or less: 46% in bear, 13% in base and 6% in bull. I use 35%, because the record holds bad surprises that my futures leave out. The chance they are worth less than you pay is 62%. The chance of a double is 16%. The middle outcome is $8.64, below the price.
 
 **Why these odds.** I listed blood drugs from another company, on a proven target, at least four years behind. Losers are in. Shares are of worldwide sales, over 2025 and the last quarter.
 
@@ -153,7 +155,7 @@ The cases differ in how good elritercept is. Cash, the board, the muscle drug an
 
 The list says 50%, 25% and 25%. I move three points for each fact. Two take six points from bull to base: no proof that it is safer, and no trial against Reblozyl. One takes three from bear to base: most of the bear drugs may be sold only to narrow groups. At the list's own odds the value is $12.34, still Start buying.
 
-**What the board will do.** Of 15 drug companies that sat below their cash in June 2022 and then lost, four stopped with much of the cash left: 27%. A wider list gives 21%. I add 9 points because this board cut staff and paid out $375M in 2025, as I do for Prothena's. I take off 5 for the promise of quiet to 2028, the three classes and the ALS trial. That gives 31%. The steps are my judgment. At 27% the value is $11.57, at 40% $11.95, at 55% $12.38: all Start buying. Closing costs $52M in 2027: leases, bills, orders, severance and 11 months of overhead. Holders get 90% of what is left. If the board keeps going, I count 40 cents on the dollar: five companies that went on or merged averaged 38%.
+**What the board will do.** Of 15 drug companies that sat below their cash in June 2022 and then lost, four stopped with much of the cash left: 27%. A wider list gives 21%. I add 9 points because this board cut staff and paid out $375M in 2025, as I do for Prothena's. I take off 5 for the promise of quiet to 2028, the three classes and the ALS trial. That gives 31%. At 27% the value is $11.57, at 40% $11.95, at 55% $12.38: all Start buying. Closing costs $52M in 2027: leases, bills, orders, severance and 11 months of overhead. Holders get 90% of what is left. If the board keeps going, I count 40 cents on the dollar: five companies that went on or merged averaged 38%.
 
 **A middle version.** My cases tie share, trials, prices, copies and dates together. The strict test draws all five apart and says Watch. If I tie only what the quality of the drug causes (share, trials and copies), the value is $10.91 and the start range $9.18 to $12.24: Start buying.
 
@@ -173,7 +175,7 @@ The list says 50%, 25% and 25%. I move three points for each fact. Two take six 
 | Takeda leaves 30% of the time | $9.52 | No sales payments ever | $11.26 |
 | Every muscle trial works | $18.62 | All three blood trials work | $16.43 |
 
-**What flips the signal at today's price.** One change at a time, in all cases. "x mine" means times my figure. The size of the tax losses cannot flip it.
+**What flips the signal at today's price.** "x mine" means times my figure. The tax losses cannot flip it.
 
 | | Now | To Buy more | To Watch | To Avoid | Range top if certain |
 |---|---|---|---|---|---|
@@ -195,7 +197,7 @@ The list says 50%, 25% and 25%. I move three points for each fact. Two take six 
 | When | What | What it could change |
 |---|---|---|
 | By 11 March 2027 | FDA decides on Reblozyl in myelofibrosis | A yes gives the rival the third market early. $10.99 if elritercept's trial there fails |
-| First half of 2027 | First Duchenne data | My start range: $9.23 to $12.30 if good. If bad, $14.52 to $19.36 when the cash comes back and $10.40 to $13.87 when it does not |
+| First half of 2027 | First Duchenne data: 60% good | My start range: $9.23 to $12.30 if good, $11.68 to $15.57 if bad. The cash may then come back |
 | 15 September 2028 | RENEW, main date | $12.93 to $17.24 if it works, $3.32 to $4.43 if not |
 | October 2028 | The rival pill's next trial, main date | $11.38 if sure to be approved, $11.83 if it fails |
 | Any time | Sale of the royalty, a finance chief, a new activist | Takeda must get notice and may join a royalty sale. It cannot block one |
@@ -216,6 +218,6 @@ Ranges are in money of the day. From 2 to 24 December the shares fell 20%, and a
 - The royalty bands, sales levels and payment triggers. They are blacked out. A Boston hospital may be owed a share. The 2020 prospectus ties its license to another drug, so I give it 2%.
 - Seen only in search summaries, trade press or data sites: third-quarter sales of Calquence, Sarclisa and Jaypirca, J&J's US part of Imbruvica in 2025, Inrebic, the terms of the Rain and Theseus sales, and elritercept's 17.7%.
 - My own estimates: Reblozyl patients by use, the split of Imbruvica's third quarter, LianBio's equity (it holds up the 90% payout; 80% would cost 11 cents), 2,500 US boys on a muscle drug, prices outside the US, and Europe a year later.
-- The cost of a Duchenne trial, a buyer's odds and price, the tax losses and the board's choices are my judgment. The 10-K does not say why Australia taxes Keros. A second script matches to a cent, but I wrote both on the same inputs and tree.
+- The cost of a Duchenne trial, a buyer's odds and price, the tax losses and the board's choices are my judgment. The 10-K does not say why Australia taxes Keros.
 
 **Sources.** Links: data/research.md, data/spot_check.md, Sources tab. Research, not personal advice.

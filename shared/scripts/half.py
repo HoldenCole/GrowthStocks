@@ -15,6 +15,7 @@ TAB={'earner':[1,.99,.94,.84,.64,.5,.4,.32,.26,.17,.12,.04,.02,.01,0,0],'loser':
 RECORD={'drug developer that loses money':.52,'drug company that earns money':.24,'earns money':.10,'earns money, but lost money within the last three years':.15,'loses money, sales of $100M or more':.21,'loses money, sales under $100M':.52,'sells above 20 times sales':.64}
 NOT_DRUG={'TWST','CAI','XVIVO','TMDX','KURN','BLLN','7777','CDXS'}   # in the biology theme, but they sell products or tests
 GRANTS={'464A','KROS'}   # shows a profit only because of public grants (464A) or a one-time licence payment (KROS), so it counts as losing money
+CAPITALIZES={'XVIVO'}   # a profit only because development cost goes on the balance sheet; with it expensed, as in the US accounts behind the record, it shows a small loss. Its sales are 8% under the $100M line, and the loss is small, so it takes the row above that line
 def lost(x,kind):
     if kind=='recent': return (lost(x,'earner')+lost(x,'loser'))/2
     if x<=X[0]: return TAB[kind][0]
@@ -30,8 +31,8 @@ def chance(t,R,usd=None):
     usd=usd or rate(t)
     rules=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); V=R['V']; p=R['price']
     ni=next((v for k,v in R['hist']['A'].items() if k.lower().startswith('net income') or k.lower().startswith('net loss')),{}); ni=[ni[k] for k in sorted(ni) if ni[k] is not None]
-    earns=bool(ni) and ni[-1]>0 and t not in GRANTS; recent=earns and any(v<=0 for v in ni[-3:-1]); s=R['ttm'] or 0; drug=t in rules['themes']['Gene editing and biology'] and t not in NOT_DRUG
-    kind=('drug company that earns money' if earns else 'drug developer that loses money') if drug else 'sells above 20 times sales' if s<=0 or R['ev']/s>20 else ('earns money, but lost money within the last three years' if recent else 'earns money') if earns else 'loses money, sales of $100M or more' if s*usd>=100 else 'loses money, sales under $100M'
+    earns=bool(ni) and ni[-1]>0 and t not in GRANTS|CAPITALIZES; recent=earns and any(v<=0 for v in ni[-3:-1]); s=R['ttm'] or 0; drug=t in rules['themes']['Gene editing and biology'] and t not in NOT_DRUG
+    kind=('drug company that earns money' if earns else 'drug developer that loses money') if drug else 'sells above 20 times sales' if s<=0 or R['ev']/s>20 else ('earns money, but lost money within the last three years' if recent else 'earns money') if earns else 'loses money, sales of $100M or more' if s*usd>=100 or t in CAPITALIZES else 'loses money, sales under $100M'
     own=sum(V['prob'][c]*lost(max(.001,V['p5'][c]/p),'recent' if recent and not drug else 'earner' if earns else 'loser') for c in('Bear','Base','Bull'))
     return dict(chance=max(.05,round((own+RECORD[kind])/2*20)/20),own=round(own,3),record=RECORD[kind],kind=kind)
 def text(t,R,usd=None):

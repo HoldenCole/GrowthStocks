@@ -65,7 +65,7 @@ All models now take the year-five sale multiple from one formula, fitted on 1,86
 | Start buying | 11.45 to 15.36 | 11.48 to 16.96 |
 | Buy more | 8.59 to 11.45 | 8.61 to 11.48 |
 | Stricter test, start buying | 9.49 to 12.65 (Avoid) | 9.93 to 14.74 (Watch, by 15%) |
-| Chance of losing half in five years | 30%, from the bear point | 14%, from the record |
+| Chance of losing half in five years | 30%, from the bear point | 20%, the shared sum of my cases and the record (first 14%) |
 | Word | Watch | Start buying, by 3 cents |
 
 Multiples by the formula and shares add $2.92, the industry ratio $0.86, the new costs take off $3.09. Costs, peers and the rule for the odds were written down before the run (`data/processed/cost_and_peers.json`, `multiple_inputs.json`). There was one run and I kept it.
@@ -78,7 +78,7 @@ Multiples by the formula and shares add $2.92, the industry ratio $0.86, the new
 | Test makers sell at 1.36 times the formula today, past laboratories at 0.76 | The twelve were listed before I looked up their ratios in this pass, though I knew the reader's figure. Result 1.36. My ten earlier names alone give 1.12 (range to $16.26, Watch), 1.0 gives $15.86 (Watch), 0.76 gives $14.98 (Watch), and with Illumina and Agilent 1.50 gives $17.34 (Start). This input decides the word |
 | The "listed labs" test is one-sided | Right. It used Quest, Labcorp and NeoGenomics only. Now named as the three slow labs. It gives $9.76, range to $13.06, Avoid |
 | Margin tests should let the multiple follow | Done. In every test the multiple, the long-run margin and the price of new shares now follow |
-| Without late payments Caris breaks even | Right. It counts as a loss-maker: 30% times 48% is 14% |
+| Without late payments Caris breaks even | Right. It counts as a loss-maker: 30% times 48% is 14%. The shared sum that replaced this later the same day gives 20% |
 | New shares must not create value | They now sell at the lower of the market path and what the case is worth. New shares a year: 6.5, 10.4 and 12.0 million |
 | Bear odds | The event tree was the stated method before today: its 29% became my 30%. I reran it with the same chances. All states average $12.55, which matches 28.7%, so 30% stays |
 | Not reached: late payments, Justice Department | Both now read in the September report: "$17.2 million" of revenue for earlier tests, and a demand that is "in too early a stage to assess potential outcomes" |
@@ -91,5 +91,26 @@ Multiples by the formula and shares add $2.92, the industry ratio $0.86, the new
 **The bear against the record.** Its 2031 price is 0.51 of today's. The row for larger loss-makers at 30% odds says 0.53.
 
 **Bear and long-run margin.** With flat costs the bear only breaks even in 2036. Its long-run margin is held at 4%, the floor `odds.py` already used, since owners would close tests that lose money.
+
+**The event file, added later on 26 December.** Good means a first 2027 sales guide with a middle of $1,254M or more, the consensus of ten analysts. I set the chances before I computed the ranges.
+
+| | Bear | Base | Bull | All |
+|---|---|---|---|---|
+| Sales in 2027, my model | $1,118M | $1,304M ($1,274M without older payments) | $1,414M | |
+| Chance of a good guide | 10% | 40% | 85% | 40% |
+| Odds after a good guide | 7.5% | 50% | 42.5% | value $18.00, start $16.16 to $23.95 |
+| Odds after a poor guide | 45% | 50% | 5% | value $8.74, start $8.37 to $12.30 |
+
+The two values average back to $12.44. The record of guides against consensus:
+
+| Date | Guide, middle | Consensus then | |
+|---|---|---|---|
+| Aug 2025, for 2025 | $680M | $588M | Above. [Investing.com](https://ng.investing.com/news/earnings/caris-life-sciences-shares-up-7-as-revenue-guidance-tops-estimates-93CH-2058887) |
+| **Feb 2026, first guide for 2026** | **$1,010M** | **$1,020M** | **1% below.** [Earnings Whispers](https://www.earningswhispers.com/epsdetails/CAI/202512). Benzinga gave $1,198M, far from the others, so I set it aside |
+| May 2026 | $1,010M, kept | $1,010M | Level. [Earnings Whispers](https://www.earningswhispers.com/epsdetails/CAI/202603) |
+| Aug 2026 | $1,035M | $989M | Above. [Earnings Whispers](https://www.earningswhispers.com/epsdetails/CAI/202606) |
+| Nov 2026 | $1,045M | $1,020M | Above. [Earnings Whispers](https://www.earningswhispers.com/epsdetails/CAI/202609) |
+
+Raises during a year beat consensus, partly on late payments for older tests. The only first guide of a year did not, and this event is a first guide. In the base case the company would have to guide within 2% of my own figure without older payments. An analyst on the November call recalled that the finance chief takes a conservative stance when he guides, and he gave no answer on 2027. So 40%, not more. One case is thin evidence. The consensus figures come from secondary sites, read on 26 December 2026.
 
 Tables in the parts above show older numbers on purpose.

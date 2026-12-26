@@ -11,7 +11,9 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**Why so little, if anything, now?** The weighted return is about {{V('irr5','W'):p}} a year, against 4.9% on a five-year Treasury bond. The plain average of the three returns is about {{V('irr5avg','W'):p}}. There is a {{V('prob','Bear'):p}} chance of the bear case, which loses about half of the money over five years. {{HALF}} Without late payments for older tests Caris only breaks even, so I count it as a loss-maker. The December results, due in late February or early March, are the next real test.
+**Why so little, if anything, now?** The weighted return is about {{V('irr5','W'):p}} a year, against 4.9% on a five-year Treasury bond. The plain average of the three returns is about {{V('irr5avg','W'):p}}. There is a {{V('prob','Bear'):p}} chance of the bear case, which loses about half of the money over five years. {{HALF}} Without late payments for older tests Caris only breaks even, so I count it as a loss-maker.
+
+**Should you wait? Yes.** Next to my other buys, Caris comes last: the price is 36% above the weighted value, 3 cents inside the range, and 27 of 49 tests end the word. I agree with that reading and would not buy before the first 2027 guide, due about late February. I give a good guide 40%: it would move the start range to $16.16 to $23.95, a poor one to $8.37 to $12.30.
 
 **What changed on 26 December 2026.** Before: Watch, value $11.75, start range $11.45 to $15.36, price $17.18. Three things moved.
 
@@ -202,7 +204,7 @@ All combinations together are worth $12.55 a share. The three cases match that w
 
 - **Any day:** the final Medicare rate list for 2027, and any company statement on the data theft claim.
 - **January 2027:** early volume figures. The guide is 65,000 cases in the December quarter.
-- **Late February or early March:** December results and the 2027 guide. This is the first quarter meant to be free of payments for older tests, so the price per test will show plainly. The guide implies about $4,077. Above $4,130 is good news, below $4,000 is bad.
+- **Late February or early March:** December results and the 2027 guide. This is the first quarter meant to be free of payments for older tests, so the price per test will show plainly. The guide implies about $4,077. Above $4,130 is good news, below $4,000 is bad. For 2027 sales, a good guide has a middle of $1,254M or more, the analyst consensus. The one first guide so far, for 2026, had a middle about 1% under it.
 - **About March:** the annual report, with the first formal opinion on accounting controls, and the first reading of the large screening trial.
 
 **Chart.** The stock is {{abs(T['dd_high']):p}} below its October high and {{abs(T['price']/T['sma200']-1):p}} below its 200-day average. The May low of $14.19 sits in the middle of my start-buying range.

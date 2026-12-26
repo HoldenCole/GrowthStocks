@@ -1,6 +1,6 @@
 # XVIVO Perfusion (XVIVO): in my range, but not on my own peers
 
-> **Verdict: START BUYING at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The price is {{1-price/ZV('start',2):p}} under the top of the first range. My weighted value is {{V('val','W'):px}}. **It rests on the sale price in 2031.** Base sells at {{R('z_e_b','Base','FY26'):x}} sales, the middle of similar past companies. **With my own named peers ({{R('z_own_b','Base','FY26'):x}} in base, {{R('z_own_u','Base','FY26'):x}} in bull) the word is Watch**, with a top of {{R('z_w_m_own_hi','Base','FY26'):px}}. **At the average exchange rates of 2026 it is also Watch** (value {{R('z_w_usd_w','Base','FY26'):n}}, top {{R('z_w_usd_hi','Base','FY26'):n}}): the krona was stronger then. So do heart prices 12% lower, exit multiples 9% lower, an 11% discount rate, or a price above {{ZV('start',2):n}}. A US heart refusal gives Avoid. **The odds of losing are high.** In the bear case ({{V('prob','Bear'):p}}) the shares lose more than half in five years. Base returns {{V('irr5','Base'):p}} a year, and the average of the three returns is {{V('irr5avg','W'):p}}. When each product line gets its own odds, 39% of the mixes are worth more than today's price. A buyer pays {{price/R('eps','Base','FY27'):n}} times my 2027 earnings, or 36 times the analysts'. Confidence: medium on the range, low on the exact value. Prices as of {{date:d}}.
+> **Verdict: START BUYING at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. The price is {{1-price/ZV('start',2):p}} under the top of the first range. My weighted value is {{V('val','W'):px}}. **It rests on the sale price in 2031.** Base sells at {{R('z_e_b','Base','FY26'):x}} sales, the middle of similar past companies. **With my own named peers ({{R('z_own_b','Base','FY26'):x}} in base, {{R('z_own_u','Base','FY26'):x}} in bull) the word is Watch**, with a top of {{R('z_w_m_own_hi','Base','FY26'):px}}. **At the average exchange rates of 2026 it is also Watch** (value {{R('z_w_usd_w','Base','FY26'):n}}, top {{R('z_w_usd_hi','Base','FY26'):n}}): the krona was stronger then. So do heart prices 14% lower, exit multiples 11% lower, a 12% discount rate, a US heart refusal, or a price above {{ZV('start',2):n}}. **The odds of losing are high.** In the bear case ({{V('prob','Bear'):p}}) the shares lose more than half in five years. Base returns {{V('irr5','Base'):p}} a year, and the average of the three returns is {{V('irr5avg','W'):p}}. When each product line gets its own odds, 39% of the mixes are worth more than today's price. A buyer pays {{price/R('eps','Base','FY27'):n}} times my 2027 earnings, or 36 times the analysts'. Confidence: medium on the range, low on the exact value. Prices as of {{date:d}}.
 
 | Top of the start-buying range | With my {{FR('me'):p1}} for the big idea | Without it |
 |---|---|---|
@@ -38,10 +38,10 @@ The company is worth {{mktcap:m}} on the market (about US$577M), with {{HQ('Cash
 | Currencies at 2026 averages | {{R('z_w_usd_w','Base','FY26'):px}} | {{R('z_w_usd_lo','Base','FY26'):n}} to {{R('z_w_usd_hi','Base','FY26'):n}} | Watch |
 | My own peers' multiples | {{R('z_w_m_own_w','Base','FY26'):px}} | {{R('z_w_m_own_lo','Base','FY26'):n}} to {{R('z_w_m_own_hi','Base','FY26'):n}} | Watch |
 | Heart prices 25% lower | {{R('z_w_hp25_w','Base','FY26'):px}} | {{R('z_w_hp25_lo','Base','FY26'):n}} to {{R('z_w_hp25_hi','Base','FY26'):n}} | Watch |
-| US heart refused (stricter test) | {{R('z_w_hlose_w','Base','FY26'):px}} | {{R('z_w_hlose_lo','Base','FY26'):n}} to {{R('z_w_hlose_hi','Base','FY26'):n}} | Avoid |
+| US heart refused (stricter test) | {{R('z_w_hlose_w','Base','FY26'):px}} | {{R('z_w_hlose_lo','Base','FY26'):n}} to {{R('z_w_hlose_hi','Base','FY26'):n}} | Watch, near Avoid |
 | Cash flow alone, no sale | {{R('z_w_dcfo_w','Base','FY26'):px}} | {{R('z_w_dcfo_lo','Base','FY26'):n}} to {{R('z_w_dcfo_hi','Base','FY26'):n}} | Avoid |
 
-Base sold below 3.9 times sales in 2031, or bear odds of 47%, also give Watch.
+Base sold below 3.7 times sales in 2031, or bear odds of 49%, also give Watch.
 
 ## The case in five points
 
@@ -59,7 +59,7 @@ Base sold below 3.9 times sales in 2031, or bear odds of 47%, also give Watch.
 
 | SEK M | My base case | Consensus (5 analysts) |
 |---|---|---|
-| Sales, Q4 2026 | {{R('rev','Base','Q4 FY26'):n}} | 256, implied |
+| Sales, Q4 2026 | {{R('rev','Base','Q4 FY26'):n}} | 256 (year less nine months) |
 | Sales 2026 | {{R('rev','Base','FY26'):n}} | 988 |
 | Operating profit 2026 | {{R('ebit','Base','FY26'):n}} | 114 |
 | Sales 2027 | {{R('rev','Base','FY27'):n}} | 1,200 |
@@ -178,7 +178,7 @@ These sums include a few machines and spare kits, so base takes the low end. At 
 
 **The growth test.** This list asks for 15% a year for five years in the bull case. Bull sales grow {{R('z_g_bull','Base','FY26'):p}} a year to 2031, or {{R('z_gc_bull','Base','FY26'):p}} at steady exchange rates. Base grows {{R('z_g_base','Base','FY26'):p}} and bear {{R('z_g_bear','Base','FY26'):p}}.
 
-**Cash.** Base could do without new shares: cash would fall to about {{R('cash','Base','FY28')-510:m}} at the end of 2028. But the share count grew 1.10 times in the last five years. So base and bull now sell shares in 2028 (510M and 805M). The bear sells 273M and reaches 1.2 times. No case sells above what it is worth.
+**Cash.** Base could do without new shares: cash would fall to about {{R('cash','Base','FY28')-517.5:m}} at the end of 2028. But the share count grew 1.10 times in the last five years. So base and bull now sell shares in 2028 (518M and 806M). The bear sells 283M and reaches 1.2 times. No case sells above what it is worth.
 
 
 ## Valuation and scenarios
@@ -189,21 +189,21 @@ These sums include a few machines and spare kits, so base takes the low end. At 
 | Base ({{V('prob','Base'):p}}) | US heart sales start in early 2028 at {{K('p_hu'):p}} odds. The customer leaves over two to three years. Rivals take a third of lung testing. Europe pays for hearts country by country | {{V('val','Base'):px}} |
 | Bull ({{V('prob','Bull'):p}}) | The US heart launches in late 2027. Lung testing becomes routine and rivals stay small. Hearts sell close to today's price per case | {{V('val','Bull'):px}} |
 
-**Why these odds.** I took 289 US companies of XVIVO's size that had grown as fast. Of the 267 that reported again, 104 grew less than 5.5% a year, 97 grew 5.5% to 18.9%, and 66 grew faster. The cuts lie halfway between my three cases. This counts 70 companies that dropped out. Without them the value is {{R('z_w_odds3_w','Base','FY26'):px}}. At my old odds it is {{R('z_w_odds2_w','Base','FY26'):px}}. Medical and drug companies alone (39) give {{R('z_w_odds5_w','Base','FY26'):px}}.
+**Why these odds.** I took 289 US companies of XVIVO's size that had grown as fast. Of the 267 that reported again, 104 grew less than 5.5% a year, 97 grew 5.5% to 18.6%, and 66 grew faster. The cuts lie halfway between my three cases. This counts 70 companies that dropped out. Without them the value is {{R('z_w_odds3_w','Base','FY26'):px}}. At my old odds it is {{R('z_w_odds2_w','Base','FY26'):px}}. Medical and drug companies alone (39) give {{R('z_w_odds5_w','Base','FY26'):px}}.
 
 **Is a premium to TransMedics earned?** On sales, no. XVIVO trades at {{ev/ttm:x}} sales against 5.3x, yet TransMedics is about eight times larger and grew 37% last year. With all development expensed, XVIVO's EBITDA margin (profit before interest, tax and depreciation) is {{R('z_xv_ebm','Base','FY26'):p}}, against 18%.
 
 **The exit multiple.** I use what past US companies with the same growth, gross margin and operating margin sold for, by one shared formula (1,864 past prices). Operating margins count with all development expensed, as US accounts do. The result is multiplied by {{R('z_ind_f','Base','FY26'):n2}}, because ten device makers sell today at {{R('z_ind_q','Base','FY26'):n2}} times the formula and part of such a gap lasts. In 2031 that is {{R('z_e_b','Base','FY26'):x}} sales in base and {{R('z_e_u','Base','FY26'):x}} in bull. The bear gets 0.8 times its own figure, or {{R('z_e_be','Base','FY26'):x}}. The formula explains only a third of the spread. The evidence for the industry step is thin.
 
-**My own peers say less.** Eight device makers trade at a middle of {{R('z_peer8','Base','FY26'):x}} EBITDA after stock pay. On XVIVO's 2031 profit after all development that is {{R('z_own_b','Base','FY26'):x}} sales in base and {{R('z_own_u','Base','FY26'):x}} in bull (22 times). With three more peers that have thin margins or fast growth, as XVIVO does, base is 3.9 times and the word still Watch (top {{R('z_w_m_own11_hi','Base','FY26'):n}}). **The formula may be a little kind to base:** {{R('z_strict_b','Base','FY26'):n}} times profit after all development, and {{R('z_pe31','Base','FY26'):n}} times earnings. With base at 4.1 times sales, the middle of 23 close past prices, the value is {{R('z_w_m_41_w','Base','FY26'):n}} and the top {{R('z_w_m_41_hi','Base','FY26'):n}}, still Start buying, by 1%.
+**My own peers say less.** Eight device makers trade at a middle of {{R('z_peer8','Base','FY26'):x}} EBITDA after stock pay. On XVIVO's 2031 profit after all development that is {{R('z_own_b','Base','FY26'):x}} sales in base and {{R('z_own_u','Base','FY26'):x}} in bull (22 times). With three more peers that have thin margins or fast growth, as XVIVO does, base is 3.9 times and the word still Watch (top {{R('z_w_m_own11_hi','Base','FY26'):n}}). **The formula may be a little kind to base:** {{R('z_strict_b','Base','FY26'):n}} times profit after all development, and {{R('z_pe31','Base','FY26'):n}} times earnings. With base at 4.1 times sales, the middle of 23 close past prices, the value is {{R('z_w_m_41_w','Base','FY26'):n}} and the top {{R('z_w_m_41_hi','Base','FY26'):n}}, still Start buying, by 2%.
 
 **A takeover.** Five of nine makers were bought in ten years, two of them by XVIVO. I count the ones that found no buyer as well. OrganOx went for 21 times prior-year sales in 2025, LifePort's maker for 2.2 times in 2016. I use {{K('w_cust','Bear'):p}}, {{K('w_cust'):p}} and {{K('w_cust','Bull'):p}} for a sale within five years. The buyer pays the share price of that same case at the end of 2029, plus {{K('prem'):p}}. With no buyer in any case the weighted value is {{R('z_w_nosale_w','Base','FY26'):px}}.
 
 **What the price needs.** At a {{REV(2)['margin']:p}} operating margin in 2036, sales must grow {{REV(2)['g']:p}} a year for ten years, to {{REV(2)['rev']:m}}. My base case has {{(R('rev','Base','FY36')/R('rev','Base','FY26'))**.1-1:p}} and {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}}. So the price asks for more on both. The discount rate is {{K('wacc'):p}} in every case. At 9% the weighted value is {{R('z_w_r9_w','Base','FY26'):px}}, and at 11% it is {{R('z_w_r11_w','Base','FY26'):px}}.
 
-**What changed on 26 December 2026.** My weighted value went from 149 to {{V('val','W'):px}}, the top of the range from 176 to {{ZV('start',2):n}}, and the word from Watch to Start buying. A shared formula now sets every company's sale multiples. Base went from 3.1 to 5.1 times sales (about +15), bull from 6.1 to 6.7 (+7) and bear from 1.7 to 2.9 (+5). New shares in all cases took about 4 away. A second reader found the bull's 27% operating margin in 2031 above every close peer. It is now {{R('ebit','Bull','FY31')/R('rev','Bull','FY31'):p}}, what LeMaitre and Bonesupport earn (-1).
+**What changed on 26 December 2026.** My weighted value went from 149 to {{V('val','W'):px}}, the top of the range from 176 to {{ZV('start',2):n}}, and the word from Watch to Start buying. A shared formula now sets every company's sale multiples. Base went from 3.1 to 5.1 times sales (about +15), bull from 6.1 to 6.8 (+7) and bear from 1.7 to 2.9 (+5). New shares in all cases took about 4 away. The bull's operating margin in 2031 went from 27% to {{R('ebit','Bull','FY31')/R('rev','Bull','FY31'):p}}, what LeMaitre and Bonesupport earn (-1). A new fourth quarter of 2026 (241M to {{R('rev','Base','Q4 FY26'):n}}M) added 2, all from cold fluid.
 
-**{{HALF}}** XVIVO counts as earning, but only because it puts development on the balance sheet. US accounts, on which the record rests, would show a loss of about 37M. As a loss-maker the figure would be about 25%. My bear ends at {{V('p5','Bear')/price:p}} of today's price, because the largest customer leaves and sales in 2031 are 5% below today's.
+**{{HALF}}** XVIVO reports a profit, but only because it puts development on the balance sheet. US accounts, on which the record rests, would show a loss of about 37M. So I count it as a company that loses money. My bear ends at {{V('p5','Bear')/price:p}} of today's price, because the largest customer leaves and sales in 2031 are 4% below today's.
 
 
 
@@ -211,13 +211,13 @@ These sums include a few machines and spare kits, so base takes the low end. At 
 
 | When | What | What it could change |
 |---|---|---|
-| 28 January 2027 | Fourth quarter report | Consensus 256M, mine {{R('rev','Base','Q4 FY26'):n}}M |
+| 28 January 2027 | Sales, fourth quarter of 2026 | Start range 177 to 236, or 135 to 181 |
 | First half of 2027 | US liver filing | {{R('z_w_noliv_w','Base','FY26'):px}} if there is never a US launch |
 | 2027 | LungFX service opens | {{R('z_w_cgone_w','Base','FY26'):px}} if the customer is gone after |
 | Second half of 2027 | FDA ruling on TransMedics' cold box | {{R('z_w_hp25_w','Base','FY26'):px}} if heart prices fall 25% |
 | Late 2027 to spring 2028 | US heart decision | {{R('z_w_hwin_w','Base','FY26'):px}} or {{R('z_w_hlose_w','Base','FY26'):px}}, against {{R('z_w_snow_w','Base','FY26'):px}} (stricter test) |
 
-The shares are in a downtrend: 39% below the August high and 7% below the 50-day average. There is no hurry. I would keep a first position small and add near {{ZV('start',0):n}} or after a US heart approval. I would also look again if the January report shows lung testing above about 90M without one-off help, or new heart centres ordering.
+**Do not buy half now. Wait for 28 January.** I expect fourth-quarter sales of {{R('rev','Base','Q4 FY26'):n}}M. I give 45% to the analysts' 256M or more, which would keep the shares in my range even 23% higher. After a lower figure today's price is 6% too high. Sales beat the analysts in seven of eight quarters, with one 20% miss.
 
 ## Main risks to owning it
 

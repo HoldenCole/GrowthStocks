@@ -1,6 +1,6 @@
 # Skeptic reviews of XVIVO and what changed
 
-**Where it stands: Start buying, by 6%.** The price of 191.20 (23 December 2026) is 6% under the top of my start-buying range. With my own named peers, or at the average exchange rates of 2026, it is Watch. The newest change is first. Older sections stand as they were written then.
+**Where it stands: Start buying, by 7%.** The price of 191.20 (23 December 2026) is 7% under the top of my start-buying range. **The last change, a new fourth quarter of 2026, moved the range from 152 to 203 up to 154 to 206. The word did not change. The chance of a good report on 28 January fell from 55% to 45%.** It stands at the end of this file. With my own named peers, or at the average exchange rates of 2026, it is Watch. The newest change is first. Older sections stand as they were written then.
 
 # Year-five sale multiples and a second reader, 26 December 2026
 
@@ -202,3 +202,100 @@ I wrote all 15 inputs with their reasons in `data/spot_check.md` before the run,
 **Not confirmed.** Acceptance of the file in writing. The size of the US trial goals. SherpaPak's 27% at its source: both pages refused me. Canada's hearts are for 2023 and from a search extract. XVIVO publishes no heart price. MedTech Dive's page is not used.
 
 **Strongest argument against my verdict, which I accept as unresolved.** The signal rests on a 2% chance of a far-off idea. Below 0.8% it is Watch. The price is 22% above my weighted value. If the 92 companies that stopped reporting count as growing slower than my bull case, the value is 136 and the signal Watch. A reader who wants a margin of safety should wait for about 152, or for orders from the new heart centres.
+
+## The report of 28 January 2027: line and chances, written before any range was computed (26 December 2026)
+
+**Partly withdrawn.** The record and the line stand. The chances, the ranges and the figure of 241M were replaced the same day by the section below.
+
+**Which period.** SEK 256M and 241M are both sales in the **fourth quarter of 2026**. 256 is not a published number for the quarter. It is the consensus for the whole of 2026 (988M, five analysts) less the 732.5M reported in nine months. The analysts' range of 977 to 1,000 gives 244 to 268 for the quarter.
+
+**Record of sales against consensus** (Modular Finance's collected estimates, except Q4 2025; every page opened 26 December 2026)
+
+| Quarter | Sales | Consensus | Gap | Page date |
+|---|---|---|---|---|
+| Q4 2024 | 227.6 | 213 | +7% | [28 Jan 2025](https://www.placera.se/telegram/xvivo-perfusions-ebitda-resultat-hogre-an-vantat-2025-01-28) |
+| Q1 2025 | 218.6 | 213 | +3% | [22 Apr 2025](https://www.placera.se/telegram/xvivo-perfusion-xvivo-perfusion-vantas-redovisa-44-2-miljoner-kronor-i-justerat-ebitda-modular-20250422) |
+| Q2 2025 | 178.3 | 224 | **-20%** | [11 Jul 2025](https://www.privataaffarer.se/placeringar/aktier/xvivo-minskar-omsattningen-mer-an-vantat/) |
+| Q3 2025 | 189.1 | 185 | +2% | [23 Oct 2025](https://www.placera.se/telegram/xvivo-perfusion-xvivo-perfusions-rorelseresultat-hogre-an-vantat-20251023) |
+| Q4 2025 | 226.1 | not given | +6%, a broker against Bloomberg | [28 Jan 2026](https://www.privataaffarer.se/placeringar/aktier/flera-riktkurshojningar-for-xvivo-efter-rapport/) |
+| Q1 2026 | 241.0 | 232 | +4% | [21 Apr 2026](https://borsvarlden.com/artiklar/xvivo-perfusion-vantas-redovisa-36-miljoner-kronor-i-justerat-rorelseresultat-modular) |
+| Q2 2026 | 239.0 | 234 | +2% | [14 Jul 2026](https://borsvarlden.com/artiklar/xvivo-perfusions-rorelseresultat-lagre-an-vantat) |
+| Q3 2026 | 252.6 | 238 | +6% | [22 Oct 2026](https://borsvarlden.com/artiklar/xvivo-perfusions-resultat-klart-hogre-an-vantat) |
+
+Seven of eight beat. The one miss was large, and the share fell 32.7% that day. Without the lease entry (8.5M) and the early orders (10M), Q3 2026 would have been 234M, a small miss. A search result says Q3 2024 also missed (198.5 against 208), but that page refused me, so it is not counted.
+
+**Who is likelier right.** The consensus is likelier to be nearer, though not by much.
+
+- For more than 241: my figure assumes almost no growth on the clean third quarter (234M, or about 241M at the fourth quarter's exchange rates). The fourth quarter was 6%, 15% and 20% above the third in 2023, 2024 and 2025. The dollar averaged 10.12 kronor so far this quarter against 9.42 a year ago, which adds about 5% to all sales if a little over half are in dollars.
+- Against 256: 10M of orders came early. The year-ago quarter had 8M of US trial hearts, which have nearly stopped. US lung transplants were down 9% to mid-November, while analysts want 15% more lung sales (SB1).
+- My sum: 226 less 7 of trial hearts, plus 5% currency, plus 12% to 18% real growth, less 10M of early orders. That is about 248M to 261M, middle near 254M. The 18% is the first quarter of 2026 without trial hearts, against a normal quarter. The 12% is my guess for fewer US lung transplants.
+
+I do not change the model. The quarter sits inside 2026, and 2027 is built from its own inputs, so the gap hardly moves the value.
+
+**The line.** Good = SEK 256M or more, 13% growth. That is what the analysts need, and it is above all three of my cases (229, 241, 252), so reaching it would be real news. Take off any new one-time lease entry first.
+
+**The chance.** The record alone says about 80% (seven of eight, with one more of each added for caution). My own sum says about 45% (middle 254, usual error 14M, my guess). Neither is enough alone: the record is against numbers collected days before each report, and this 256 is implied from a yearly figure and may be old. The share of orders taken early also counts against it. I use about 55%.
+
+**By case: bear 45%, base 57%, bull 68%.** The cases differ mainly on the largest customer leaving in 2027 and on the FDA's heart decision. This report settles neither, so one quarter should move the odds less than TransMedics' yearly guide does (50, 68, 85).
+
+**What came out** (same formulas as the model, only the case odds changed; computed after the lines above were written)
+
+| | Odds bear / base / bull | Weighted value | Start buying | Word at 191.20 |
+|---|---|---|---|---|
+| Today | 39 / 36 / 25 | 170.7 | 152.5 to 203.3 | Start buying |
+| Good, 55% | 32 / 38 / 30 | 192.0 | 171.2 to 228.2 | Start buying |
+| Poor, 45% | 48 / 35 / 17 | 144.6 | 129.6 to 172.9 | Watch, 11% above |
+
+The two values average back to 170.7. If the report says less about the cases (50, 55, 62%), a poor one gives a top of 187 and the word is Watch by 2%. If it says more (35, 60, 80%), a poor one gives a top of 144, 33% under the price, which is an Avoid.
+
+**Half now or wait: wait.** On four report days with sales above consensus the share rose 2% to 7% (Q4 2024, Q1, Q3 and Q4 2025, from the Finwire table of 21 April 2026). At 7% more it would still be inside the good range. So waiting a month costs little, and it avoids a price above the range in the other 45%.
+
+## Fourth quarter of 2026 rebuilt by driver (26 December 2026, inputs written before any new value was seen)
+
+**Why.** The section above calls 254M likelier than the model's 241M, and gives 55% to a figure that all three cases missed. That was a contradiction. The model must hold my own best estimate. I knew today's value (170.7) and range (152.5 to 203.3), not the new ones.
+
+Figures are SEK M. "Fixed" means average 2026 exchange rates. The fourth quarter's own rates add 6% to dollar sales and 2% to the rest.
+
+| Line | Q4 2025 | Old base | Bear | **Base** | Bull | Reason |
+|---|---|---|---|---|---|---|
+| Largest customer, fixed | about 33 | 32 | 20 | **23** | 33 | Normal quarter is 33 (133 a year). Base: the 10 of early orders reverses in full. Bear: also 9% less, as US lungs. Bull: it keeps the stock for its own machine |
+| Other lung testing with machines, fixed | about 40 | 46.6 | 44 | **52.8** | 59 | Base: the level of the first half (57 and 49). The old figure leaned on the slow summer quarter. US lungs down 9% eat the growth. Bear: 10% above a year ago. Bull: 12% above the first half |
+| Cold lung fluid, reported | 58.8 | 56.1 | 59.9 | **62.9** | 65.4 | Local growth of -3%, 2% and 6%. PERFADEX grew 2% in the third quarter and 6% in nine months. The old base had it falling 9%, which was a mistake |
+| Hearts outside the US, fixed | about 8 | 20.3 | 20.5 | **21.8** | 24.2 | Second and third quarters without the US trial were 23.0 and 20.5. Base is their middle, bull 5% above the better one |
+| Liver, reported | 42.6 | 44.7 | 45 | **48.0** | 50.2 | Local growth 3%, 10%, 15%. The third quarter grew 10% |
+| Kidney, reported | 18.7 | 22.2 | 21.2 | **23.0** | 25.1 | Local growth 10%, 19%, 30%. The third quarter grew 19% |
+| Services, reported | 17.8 | 13.8 | 12.7 | **13.8** | 14.3 | Not changed |
+| **All, about** | **226** | **241** | **228** | **250** | **277** | |
+
+Built line by line, my best estimate is about 250M, not the 254M of the quick sum above. The quick sum used one growth rate for everything.
+
+**What carries into 2027 and later.**
+
+- **Early orders: nothing.** They only move 10M from one quarter to the one before. The customer's 2026 becomes 133M, not 143M. Its path from 2027 does not move, because that depends on when LungFX opens.
+- **Other lung testing: nothing more.** 2027 already starts from the last four reported quarters and grows 20%. That is 55M a quarter, above the 52.8M here.
+- **Cold fluid: yes, 3.2% in every later year and case.** The rule is this year's sales over this year's lungs. With the fourth quarter at 60.5M fixed it gives 31.0 thousand kronor a lung, against 30.07 before. I use 59.8M for the third quarter, not 68.2M, because the company says PERFADEX grew 2%.
+- **Hearts, liver, kidney: nothing.** Their 2027 is built from centres, livers and kidneys, and lies above the new quarter's pace.
+
+**The chance of 256M or more: 45%, was 55%.** With a middle near 250M and a usual error of 14M (my guess), the sum gives about one third. The record of seven beats in eight pulls up. By case: bear 35%, base 47%, bull 58%. That moves the odds as much as before. I do not read the three case figures as if each were certain: a company can lose its customer in 2027 and still have a good December.
+
+**What came out** (computed after everything above was written)
+
+| SEK per share, price 191.20 | Before | After |
+|---|---|---|
+| Sales, fourth quarter of 2026: bear / base / bull | 229 / 241 / 252 | 228 / 250 / 277 |
+| Bear / base / bull value | 41 / 169 / 379 | 42 / 171 / 381 |
+| Weighted value | 170.7 | 172.7 |
+| Start buying | 152.5 to 203.3 | 154.2 to 205.6 |
+| Buy more | 116.4 to 152.5 | 117.9 to 154.2 |
+| Stricter test: weighted value, start buying | 164.9, 147.6 to 196.8 | 167.1, 149.5 to 199.3 |
+| Good report: chance, start buying | 55%, 171.2 to 228.2 | 45%, 177.1 to 236.1 |
+| Poor report: start buying | 129.6 to 172.9 | 135.5 to 180.6 |
+| Word today / after good / after poor | Start buying / Start buying / Watch (11% above) | Start buying / Start buying / Watch (6% above) |
+
+Almost all of the rise comes from cold fluid. The items that follow by rule were brought up to date: sale multiples (2.95 / 5.13 / 6.75 times sales in 2031), long-run margin (6.0 / 19.1 / 30%), share price path and new shares.
+
+**Checks run again.** Case odds: the cuts are now 5.5% and 18.6% (18.9% before), and the count is the same, 104 / 97 / 66. Peers: the ratio of 0.91 uses only the peers' own figures, so it does not move. Four statements in the memo changed. An 11% discount rate no longer turns the word to Watch, by less than 1%, and 12% does. A US heart refusal gives Watch, 24% above the top, not Avoid. Base can sell at 3.7 times sales, not 3.9, and bear odds can reach 49%, not 47%, before the word is Watch.
+
+**If the report says less or more about the cases.** With chances of 40, 45 and 52%, a poor report gives a top of 193 and the word stays Start buying, by 1%. With 25, 50 and 70% it gives 157, which is Watch, 22% above.
+
+**Half now or wait: still wait**, but with less at stake. On report days with sales above consensus the share rose 2% to 7%, which would stay inside the good range. In the other 55% today's price is above the range.

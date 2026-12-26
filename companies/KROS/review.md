@@ -119,6 +119,8 @@ The first reviewer's figures for RENEW change only its odds. The others also mov
 | 11 | December's fall | Right | The sentence is replaced. It gives the facts and claims no cause |
 | 12 | Facts that rest on summaries | Right | Listed in the memo and in part 5 |
 
+**Chance of losing half, one more fix.** The rule shared by all companies had treated Keros as one that earns money, because of the one-time payment in 2025. It now counts as a drug developer that loses money: 35%, not 15%. The memo uses 35% and shows my own 27% beside it.
+
 **What I changed after seeing a result.** No input. One line in the yearly statements left out October's buyback. It does not feed the value.
 
 **How firm the word is.** Buy more is $1.33 below the price. It takes payout odds of 88%, a 28% larger share, bull odds of 28.7%, or 39% less spending. Watch takes a RENEW chance of 63%, 30% less share, or bull odds of 8.5%. The strict test is already there. An average return near 10% a year is thin pay for a 27% chance of losing half.

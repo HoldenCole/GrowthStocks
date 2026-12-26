@@ -14,7 +14,7 @@
 | 2 7777 | ¥342 | 377 | 328–477 | Start | Buy more, 50% | 15% | 77.44/358/827 | 18% (13%) | Results ~11 Mar | 5.5M |
 | 3 PODD | $143.9 | 154.9 | 136.0–192.6 | Start | Start, 60% | 10% | 52.35/182.7/316 | 17% (12%) | Guide, Feb | 189M |
 | 4 KROS | $11.19 | 11.69 | 9.86–13.15 | Watch | Start, not given | 35% | 6.82/11.32/24.38 | 10% (8%) | FDA on rival, 11 Mar | 3.0M |
-| 5 XVIVO | SEK 191.2 | 170.7 | 152.5–203 | Start | Start, 60% | 15% | 40.90/168.6/379 | 10% (5%) | Report 28 Jan | 2.2M |
+| 5 XVIVO | SEK 191.2 | 172.7 | 154.2–206 | Start | Start, 60% | 25% | 40.90/168.6/379 | 10% (5%) | Report 28 Jan | 2.2M |
 | 6 TMDX | $98.80 | 89.25 | 80.20–106.9 | Watch | Watch, 55% | 15% | 26.27/77.24/165.8 | 10% (7%) | Guide, late Feb | 61M |
 | 7 AIRO | $3.46 | 3.82 | 3.24–4.97 | Start | Start, 60% | 25% | 0.62/3.88/19.15 | 25% (16%) | Guide, late Mar | 1.3M |
 | 8 NVCR | $13.05 | 11.91 | 10.62–14.47 | Start | Start, 45% | 20% | 4.57/10.36/26.97 | 15% (10%) | Guide, late Feb | 19M |
@@ -35,7 +35,7 @@ Before the return, I ask three things: is the price under value, does the strict
 | 2 7777 | 9% under | 4 of 41 | 14 | Even a poor March report leaves it in the start range. Very small company |
 | 3 PODD | 7% under | 5 of 60 | 15 | Lowest chance of losing half. But the bear case has 50% odds, and the reader's own value is $144, the price |
 | 4 KROS | 4% under | about 10 of 56 | about 10 | Cash of $12.84 a share, but over half goes before the main results |
-| 5 XVIVO | 12% over | 26 of 67 | 3 | Good business, but the average return is only 5% a year |
+| 5 XVIVO | 11% over | 26 of 67 | 3 | Good business, but the average return is only 5% a year |
 | 6 TMDX | 11% over | 20 of 57 | 5 | Good company, full price. Strict test and reader say Watch |
 | 7 AIRO | 9% under | 4 of 45 | 6 | Hangs on buyers paying 3.2 times sales in 2031, against 0.6 today. With its own named peers it is Avoid |
 
@@ -102,7 +102,15 @@ Seven have an event file and a date within 100 days. "Half" means the first step
 
 **KURN and PODD are close calls.** Their largest one-day gains in two years were 20% and 21%, under the break-even jump. So the arithmetic leans slightly to waiting. I take a first step because the price is under value, and a fall to the poor-result value costs only about 0.3% of the portfolio in each. If you prefer to wait, you lose little. 7777 fell 21% and 18% after two 2026 reports, so expect rough days.
 
-XVIVO and CAI also report by early March, but have no event file, so no odds. For XVIVO, wait for 28 January or a price near SEK 171: consensus sales are SEK 256M, the model has 241M.
+**Added later the same day.** Three more companies now have odds for their next event. XVIVO's model also moved: its last quarter of 2026 was too low (SEK 241M, now 250M), so its value rose from SEK 170.7 to 172.7. Tables above other than section 1 use the older figure.
+
+| | Odds of good | Start range if good | If poor | My call |
+|--------|------------|--------------------|--------------|------------------------------------------|
+| XVIVO, 28 January | 45% | SEK 177–236 | 136–181 | Wait. A poor report makes the word Watch |
+| CAI, late February | 40% | $16.16–23.95 | $8.37–12.30 | Skip; look again after the guide |
+| KROS, by June | 60% | $9.23–12.30 | $11.68–15.57 | Small or none. Good muscle data lower my range, because Keros would then keep spending |
+
+KROS is weaker than its rank suggests. I count a 62% chance that it is worth less than today's price. A few very good outcomes carry the average.
 
 ## 6. Errors this comparison found, now fixed
 
@@ -110,7 +118,8 @@ Dashboard prices, values and ranges matched the models for all twelve. These did
 
 - **Chance of losing half.** The memo boxes of CAI (14%) and KURN (7%) were old. They now say 20% and 15%, like the dashboard.
 - **KROS.** The shared rule counted it as a company that earns money. Its one profit, in 2025, came from a one-time licence payment. It now counts as a drug developer that loses money, so its chance of losing half goes from 15% to 35%. Its own simulation gives 27%.
+- **XVIVO.** Its profit exists only because development cost goes on the balance sheet. It now counts as a company that loses money, so the figure goes from 15% to 25%.
 - **IMCR.** The memo gave only its own 26%. It now shows the shared 35% too.
 - **Ranges.** Memos rounded too coarsely: XVIVO's range read SEK 205 at the top, where the model says 203.33. All now show three digits.
 
-Still open: XVIVO, CAI and KROS have no event file with odds.
+XVIVO, CAI and KROS had no event file with odds. They do now.
