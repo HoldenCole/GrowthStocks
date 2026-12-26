@@ -1,4 +1,4 @@
-# Frontier search: what eleven studies found
+# Frontier search: what twelve studies found
 
 24 December 2026. Seven studies covered space, nuclear and energy, quantum, robots and flight, biology, companies listed outside the US, and fields nobody had listed. There was no minimum revenue. Prices are 23 December closes.
 
@@ -228,6 +228,18 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Kohoku Kogyo (Tokyo) | Parts for undersea light cables | ¥4,645 | 5%; 16% | Hard to copy. Look again near ¥3,800 |
 
 **Lesson.** Earlier supplier waves did badly for those who bought at the top. Gene-tool makers bought in December 2020 kept about 40% of the money on average, solar gear 30% and 3D printing 20%, while the US market doubled.
+
+## Twelfth search: famous names we had not modeled
+
+[Full page](famous.md), [all inputs](famous.csv). It opened 48 theme fund pages, pulled figures for 136 names and ran a quick sum on 47: flying taxis, security against quantum computers, and the best-known names in every theme. **None is a clear buy, and 21 are at least 50% above a rough buying range.** With the odds of the good case halved, only NuScale and York stay in range.
+
+| Name | What it does | Price, 24 December 2026 | State |
+|---|---|---|---|
+| Scribe Therapeutics (SCTX, Nasdaq) | Switches off a cholesterol gene without cutting DNA | $12.86 | Second look, research in progress |
+| NeuroPace (NPCE, Nasdaq) | A brain implant that senses and stops seizures | $9.40 | Second look, research in progress |
+| Joby Aviation (JOBY, NYSE) | Electric air taxi | $3.60 | Second look, research in progress |
+| COMPASS Pathways (CMPS, Nasdaq) | Psilocybin for severe depression | $11.51 | Not started: a drug company more than a frontier one. FDA decision by 4 July 2027 |
+| BlackSky (BKSY, NYSE) | Satellite pictures many times a day | $17.80 | Look again if the 2027 guide shows growth above 15% |
 
 ## Are my valuations too low?
 

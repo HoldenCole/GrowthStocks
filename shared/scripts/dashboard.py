@@ -124,6 +124,13 @@ def broken(d,theme,was_off):
     if (dt.date.today()-dt.date.fromisoformat(d['pxDate'])).days>L['max_price_age_days']: o.append(f"No price since {d['pxDate']}: it may be delisted or bought")
     if not d['checks'][1]: o.append('Its model fails a check')
     return o
+def famous(done):
+    """Well-known names with only a quick sum (screen/frontier/famous.csv). One leaves the table when it gets a full model."""
+    f=ROOT/'screen/frontier/famous.csv'; o=[]
+    for r in csv.DictReader(f.open()) if f.exists() else []:
+        t=r['symbol'].split('/')[-1].upper(); lo,hi,p=(float(r[k]) for k in('range_low','range_top','price'))
+        if t not in done: o.append(dict(t=t,name=r['name'],what=r['what_it_does'],cur=r['currency'],px=p,lo=lo,hi=hi,gap=round(p/hi-1,3),hard=round(p/float(r['range_top_good_odds_halved'])-1,3)))
+    return dict(date='2026-12-24',rows=sorted(o,key=lambda x:x['gap']))
 def main():
     OUT.mkdir(exist_ok=True); today=str(dt.date.today()); th={t:k for k,v in RULES['themes'].items() for t in v}
     old=list(csv.DictReader(HIST.open())) if HIST.exists() else []; prev={}; 
@@ -157,7 +164,7 @@ def main():
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
     ids={d['t'] for d in on}; risk=[{**r,'H':[t for t in r['H'] if t in ids],'M':[t for t in r['M'] if t in ids]} for r in json.loads((ROOT/'shared/risk_map.json').read_text())]; risk=[r for r in risk if r['H'] or r['M']]
-    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
+    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,famous=famous({d['t'] for d in C}),order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']
