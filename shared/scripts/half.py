@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 X=[.1,.17,.25,.33,.42,.5,.56,.62,.71,.83,1,1.25,1.67,2.5,4,7]   # price after five years / price today
 TAB={'earner':[1,.99,.94,.84,.64,.5,.4,.32,.26,.17,.12,.04,.02,.01,0,0],'loser':[.99,.92,.84,.73,.62,.5,.44,.38,.33,.28,.21,.16,.12,.08,.06,.03]}
-RECORD={'drug, loses money':.52,'drug, earns':.24,'earns':.10,'loses money, sales of $100M or more':.21,'loses money, sales under $100M':.52,'over 20 times sales':.64}
+RECORD={'drug developer that loses money':.52,'drug company that earns money':.24,'earns money':.10,'loses money, sales of $100M or more':.21,'loses money, sales under $100M':.52,'sells above 20 times sales':.64}
 NOT_DRUG={'TWST','CAI','XVIVO','TMDX','KURN','BLLN'}   # in the biology theme, but they sell products or tests
 def lost(x,kind):
     if x<=X[0]: return TAB[kind][0]
@@ -27,7 +27,7 @@ def chance(t,R,usd=None):
     rules=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); V=R['V']; p=R['price']
     ni=next((v for k,v in R['hist']['A'].items() if k.lower().startswith('net income') or k.lower().startswith('net loss')),{}); ni=[ni[k] for k in sorted(ni) if ni[k] is not None]
     earns=bool(ni) and ni[-1]>0; s=R['ttm'] or 0; drug=t in rules['themes']['Gene editing and biology'] and t not in NOT_DRUG
-    kind=('drug, earns' if earns else 'drug, loses money') if drug else 'over 20 times sales' if s<=0 or R['ev']/s>20 else 'earns' if earns else 'loses money, sales of $100M or more' if s*usd>=100 else 'loses money, sales under $100M'
+    kind=('drug company that earns money' if earns else 'drug developer that loses money') if drug else 'sells above 20 times sales' if s<=0 or R['ev']/s>20 else 'earns money' if earns else 'loses money, sales of $100M or more' if s*usd>=100 else 'loses money, sales under $100M'
     own=sum(V['prob'][c]*lost(max(.001,V['p5'][c]/p),'earner' if earns else 'loser') for c in('Bear','Base','Bull'))
     return dict(chance=max(.05,round((own+RECORD[kind])/2*20)/20),own=round(own,3),record=RECORD[kind],kind=kind)
 def text(t,R,usd=None):
