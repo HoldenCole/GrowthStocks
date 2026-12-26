@@ -103,7 +103,9 @@ def company(t):
 # ---------- rules, score, signal (dashboard/index.html repeats score and signal so that live prices move them)
 def score(d,p):
     w=RULES['weights']; q=RULES['price_score']; r=p/d['zone']['start'][2]; v=max(0,min(1,math.log(q['zero']/r)/math.log(q['zero']/q['full'])))
-    return 100*(w['price']*v+sum(w[a]*(d['ranks'][a]['score']-1)/4 for a in ('runway','business','balance')))
+    x=[g['x'] for g in RULES['regions'] if d['cur'] in g['cur']]  # preference for where the share trades; it moves the rank, never the signal
+    if len(x)!=1: raise SystemExit(f"{d['t']}: {d['cur']} must be in one region of dashboard_rules.json")
+    return x[0]*100*(w['price']*v+sum(w[a]*(d['ranks'][a]['score']-1)/4 for a in ('runway','business','balance')))
 def signal(d,p):
     s,m=d['zone']['start'],d['zone']['more']
     e=d['event']  # a dated event that could lift the start range to today's price also earns Watch, if it comes within three years (MODEL_GUIDE.md)
@@ -167,7 +169,7 @@ def main():
         last[r['ticker']]=r
     gone=[dict(t=t,name=m['name'],why=m['off'],date=m.get('date')) for t,m in RULES['manual'].items() if m.get('off')]
     ids={d['t'] for d in on}; risk=[{**r,'H':[t for t in r['H'] if t in ids],'M':[t for t in r['M'] if t in ids]} for r in json.loads((ROOT/'shared/risk_map.json').read_text())]; risk=[r for r in risk if r['H'] or r['M']]
-    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,famous=famous({d['t'] for d in C}|set(RULES.get('waiting',{}))),order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
+    meta=dict(money=MONEY,built=dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%MZ'),rules={k:RULES[k] for k in ('limits','weights','price_score','watch_above','regions')},themes=[k for k,v in RULES['themes'].items() if v],pipe=pipe,gone=gone,risk=risk,famous=famous({d['t'] for d in C}|set(RULES.get('waiting',{}))),order=json.loads((ROOT/'shared/buy_order.json').read_text()) if (ROOT/'shared/buy_order.json').exists() else None,log=log[::-1][:30])
     dump=lambda o:json.dumps(o,separators=(',',':'),default=str).replace('<','\\u003c')
     (OUT/'data.js').write_text('window.META='+dump(meta)+';\nwindow.STOCKS=[\n'+',\n'.join(dump(d) for d in on+[d for d in C if d['off']])+'\n];\n')
     L=['window.PX={']
