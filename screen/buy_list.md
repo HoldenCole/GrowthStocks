@@ -6,6 +6,8 @@
 
 **A warning.** You look for frontier companies. By the repo's own memos, none of my first four is truly one. If you want only frontier names, there is little to buy today.
 
+**Added later on 26 December: Myomo (MYO), $0.84. Wait.** The rule says Start buying ($0.81 to $1.08) against a value of $0.93, but the stricter test says Watch, one of two outside readers would not buy, and good news in the March report has only 25% odds. The chance of losing half is about 50%. At most 0.5% of a portfolio. [Memo](../companies/MYO/memo.md). The tables below cover the first twelve only.
+
 ## 1. The twelve, in my order
 
 | Rank | Price | Weighted value | Start range | Stricter test | Second reader, how sure | Lose half | Bear/base/bull value | Return a year | Next event, 2027 | Traded a day, US$ |

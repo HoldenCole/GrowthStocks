@@ -1,0 +1,1215 @@
+{
+ "rows": [
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.93,
+   "start": [
+    0.81,
+    1.08
+   ],
+   "key": "now",
+   "label": "Model as it stands: sold at 0.6 / 1.7 / 2.5 times sales",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.1,
+    1.08,
+    3.92
+   ],
+   "weighted": 1.16,
+   "start": [
+    1.04,
+    1.39
+   ],
+   "key": "root",
+   "label": "Sale multiple by the guide's root: square root of 1.63 times the formula",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    1.14,
+    2.63,
+    3.26
+   ]
+  },
+  {
+   "cases": [
+    0.11,
+    1.27,
+    5.05
+   ],
+   "weighted": 1.45,
+   "start": [
+    1.27,
+    1.79
+   ],
+   "key": "usual",
+   "label": "Sale multiple by the guide's industry ratio: 0.79 times the formula",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    1.23,
+    3.29,
+    5.07
+   ]
+  },
+  {
+   "cases": [
+    0.13,
+    1.55,
+    5.83
+   ],
+   "weighted": 1.7,
+   "start": [
+    1.47,
+    2.16
+   ],
+   "key": "form",
+   "label": "Sale multiple by the formula alone",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    1.58,
+    4.23,
+    6.52
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.72,
+    3.32
+   ],
+   "weighted": 0.92,
+   "start": [
+    0.8,
+    1.06
+   ],
+   "key": "m16",
+   "label": "Base sells at 1.6 times sales: the second reader's list without iRhythm and Novocure",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.6,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.65,
+    2.5
+   ],
+   "weighted": 0.73,
+   "start": [
+    0.57,
+    0.76
+   ],
+   "key": "m143",
+   "label": "Base and bull sell at 1.43 times sales: the middle of all 15",
+   "signal": "Watch",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.43,
+    1.43
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.64,
+    3.05
+   ],
+   "weighted": 0.84,
+   "start": [
+    0.72,
+    0.96
+   ],
+   "key": "old33",
+   "label": "My first rule, now dropped: 0.33 times the formula, the bear at half",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.52,
+    1.4,
+    2.15
+   ]
+  },
+  {
+   "cases": [
+    0.06,
+    0.53,
+    2.7
+   ],
+   "weighted": 0.73,
+   "start": [
+    0.56,
+    0.75
+   ],
+   "key": "tiny",
+   "label": "Sale multiple of tiny device companies: 0.26 times the formula, the bear at half",
+   "signal": "Watch",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.41,
+    1.1,
+    1.7
+   ]
+  },
+  {
+   "cases": [
+    0.1,
+    0.51,
+    2.22
+   ],
+   "weighted": 0.65,
+   "start": [
+    0.46,
+    0.62
+   ],
+   "key": "today",
+   "label": "Every case sells at today's 1.04 times sales, leases counted",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    1.04,
+    1.04,
+    1.04
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    2.4
+   ],
+   "weighted": 0.74,
+   "start": [
+    0.66,
+    0.88
+   ],
+   "key": "bullnp",
+   "label": "Bull: private plans never pay more often than today",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.71,
+    3.24
+   ],
+   "weighted": 0.9,
+   "start": [
+    0.78,
+    1.04
+   ],
+   "key": "late5",
+   "label": "In every case: late-paid claims bring only 0.5 a year",
+   "signal": "Start buying",
+   "sales27": 46.4,
+   "sales31": 70.7,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.74,
+    3.29
+   ],
+   "weighted": 0.91,
+   "start": [
+    0.8,
+    1.06
+   ],
+   "key": "lease8",
+   "label": "Leases taken off the 2031 price are 7.8, as today, not 4.0",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.37,
+    1.93
+   ],
+   "weighted": 0.54,
+   "start": [
+    0.27,
+    0.36
+   ],
+   "key": "deal06",
+   "label": "Every case sells at 0.6 times sales, the price of Nevro",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  {
+   "cases": [
+    0.1,
+    0.53,
+    2.27
+   ],
+   "weighted": 0.66,
+   "start": [
+    0.49,
+    0.66
+   ],
+   "key": "deal11",
+   "label": "Every case sells at 1.1 times sales, the price of Hanger",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    1.1,
+    1.1,
+    1.1
+   ]
+  },
+  {
+   "cases": [
+    0.19,
+    1.04,
+    3.32
+   ],
+   "weighted": 1.07,
+   "start": [
+    0.96,
+    1.28
+   ],
+   "key": "deal25",
+   "label": "Every case sells at 2.5 times sales, the price of IRRAS",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    2.5,
+    2.5,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.23,
+    3.32
+   ],
+   "weighted": 0.77,
+   "start": [
+    0.67,
+    0.89
+   ],
+   "key": "ref600",
+   "label": "Base: 600 people added a quarter for ever, 108 of them referred, as in the third quarter",
+   "signal": "Start buying",
+   "sales27": 44.6,
+   "sales31": 52.7,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.31,
+    3.32
+   ],
+   "weighted": 0.79,
+   "start": [
+    0.69,
+    0.92
+   ],
+   "key": "flat",
+   "label": "Base: clinics refer 140 a quarter for ever, the pace of October",
+   "signal": "Start buying",
+   "sales27": 46.5,
+   "sales31": 56.4,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.41,
+    3.32
+   ],
+   "weighted": 0.82,
+   "start": [
+    0.72,
+    0.96
+   ],
+   "key": "reflo",
+   "label": "Base: clinics refer 25% fewer people from 2027",
+   "signal": "Start buying",
+   "sales27": 45.6,
+   "sales31": 63.5,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    1.38,
+    3.32
+   ],
+   "weighted": 1.12,
+   "start": [
+    0.96,
+    1.27
+   ],
+   "key": "refhi",
+   "label": "Base: clinics refer 25% more people from 2027",
+   "signal": "Buy more",
+   "sales27": 49.3,
+   "sales31": 78.4,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.06,
+    0.46,
+    1.75
+   ],
+   "weighted": 0.52,
+   "start": [
+    0.46,
+    0.64
+   ],
+   "key": "fun_lo",
+   "label": "In every case: people added grow about 5 points a year slower",
+   "signal": "Avoid",
+   "sales27": 46.8,
+   "sales31": 62.4,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.09,
+    1.66,
+    5.64
+   ],
+   "weighted": 1.67,
+   "start": [
+    1.11,
+    1.48
+   ],
+   "key": "fun_hi",
+   "label": "In every case: people added grow about 5 points a year faster",
+   "signal": "Buy more",
+   "sales27": 48.1,
+   "sales31": 80.9,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.06,
+    0.47,
+    2.54
+   ],
+   "weighted": 0.68,
+   "start": [
+    0.61,
+    0.81
+   ],
+   "key": "conv",
+   "label": "In every case: 10% fewer orders for each person added",
+   "signal": "Watch",
+   "sales27": 45.0,
+   "sales31": 66.3,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    1.51,
+    3.32
+   ],
+   "weighted": 1.15,
+   "start": [
+    0.99,
+    1.32
+   ],
+   "key": "cons",
+   "label": "Base: 2027 sales reach the analysts' 51.1. This needs 25% more people added each year than I assume",
+   "signal": "Buy more",
+   "sales27": 51.1,
+   "sales31": 82.5,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.04,
+    0.2,
+    0.79
+   ],
+   "weighted": 0.24,
+   "start": [
+    0.21,
+    0.29
+   ],
+   "key": "fee",
+   "label": "In every case: the Medicare fee falls by a third in 2028, and private plans and clinics follow",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 52.7,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.05,
+    0.31,
+    1.25
+   ],
+   "weighted": 0.37,
+   "start": [
+    0.32,
+    0.46
+   ],
+   "key": "fee2",
+   "label": "In every case: the same cut, but only on Medicare's own payments (about 72% of direct sales)",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 59.8,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.04,
+    0.21,
+    0.84
+   ],
+   "weighted": 0.25,
+   "start": [
+    0.22,
+    0.31
+   ],
+   "key": "cover",
+   "label": "In every case: a written Medicare policy in 2028 stops 40% of direct orders",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 52.4,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.05,
+    0.34,
+    1.55
+   ],
+   "weighted": 0.44,
+   "start": [
+    0.39,
+    0.54
+   ],
+   "key": "priv",
+   "label": "In every case: private Medicare plans stop paying in 2028 (about 23% of direct orders)",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 60.3,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.03,
+    0.09,
+    0.28
+   ],
+   "weighted": 0.1,
+   "start": [
+    0.08,
+    0.11
+   ],
+   "key": "both",
+   "label": "In every case: the fee cut and the narrower policy together",
+   "signal": "Avoid",
+   "sales27": 47.4,
+   "sales31": 40.3,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.56,
+    3.04
+   ],
+   "weighted": 0.81,
+   "start": [
+    0.72,
+    0.95
+   ],
+   "key": "cost5h",
+   "label": "In every case: field, research and general costs 5% higher from 2027",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.08,
+    0.95,
+    3.59
+   ],
+   "weighted": 1.04,
+   "start": [
+    0.9,
+    1.2
+   ],
+   "key": "cost5l",
+   "label": "In every case: the same costs 5% lower from 2027",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.05,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.92,
+   "start": [
+    0.8,
+    1.06
+   ],
+   "key": "old",
+   "label": "Bear with my first costs: the board hardly reacts",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.75
+   ],
+   "weighted": 1.01,
+   "start": [
+    0.87,
+    1.16
+   ],
+   "key": "bmar",
+   "label": "Bull with my first costs after 2031: the margin reaches 28%",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.15,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.96,
+   "start": [
+    0.84,
+    1.12
+   ],
+   "key": "brec",
+   "label": "Bear worth what past small loss-makers were worth (0.31 of the price after five years)",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.41
+   ],
+   "weighted": 0.95,
+   "start": [
+    0.83,
+    1.1
+   ],
+   "key": "draw",
+   "label": "In every case: the second $5M of the loan is drawn in 2027, and $5M less is raised with shares",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.74,
+    3.32
+   ],
+   "weighted": 0.92,
+   "start": [
+    0.8,
+    1.07
+   ],
+   "key": "big15",
+   "label": "Base: the 2027 share sale is $15M, not $9M",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.08,
+    0.79,
+    3.37
+   ],
+   "weighted": 0.95,
+   "start": [
+    0.83,
+    1.11
+   ],
+   "key": "d10",
+   "label": "In every case: shares are sold 10% under the market, not 25%",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.71,
+    3.24
+   ],
+   "weighted": 0.89,
+   "start": [
+    0.78,
+    1.04
+   ],
+   "key": "d40",
+   "label": "In every case: shares are sold 40% under the market",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.93,
+   "start": [
+    0.81,
+    1.08
+   ],
+   "key": "nolend",
+   "label": "The lender never steps in",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.08,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.93,
+   "start": [
+    0.81,
+    1.08
+   ],
+   "key": "lend50",
+   "label": "The lender steps in half of the time in the bear",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.06,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.92,
+   "start": [
+    0.8,
+    1.07
+   ],
+   "key": "zero",
+   "label": "The lender steps in and shareholders get nothing",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.05,
+    0.62,
+    3.31
+   ],
+   "weighted": 0.87,
+   "start": [
+    0.77,
+    1.07
+   ],
+   "key": "nobuy",
+   "label": "No buyer",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.09,
+    0.84,
+    3.32
+   ],
+   "weighted": 0.96,
+   "start": [
+    0.81,
+    1.08
+   ],
+   "key": "buy40",
+   "label": "A buyer within five years at 40%",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 1.09,
+   "start": [
+    0.95,
+    1.26
+   ],
+   "key": "odd0",
+   "label": "Odds of the count without my shift: 45 / 30 / 25",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.87,
+   "start": [
+    0.76,
+    1.02
+   ],
+   "key": "odd2",
+   "label": "Odds of the second outside reader: 40 / 45 / 15",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.77,
+   "start": [
+    0.67,
+    0.89
+   ],
+   "key": "bull15",
+   "label": "Bull at 15%, bear at 55%",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.08,
+    0.92,
+    3.99
+   ],
+   "weighted": 1.11,
+   "start": [
+    0.87,
+    1.16
+   ],
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.64,
+    2.85
+   ],
+   "weighted": 0.8,
+   "start": [
+    0.7,
+    0.94
+   ],
+   "key": "r14",
+   "label": "Discount rate 14%",
+   "signal": "Start buying",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 1.04,
+   "start": [
+    0.89,
+    1.19
+   ],
+   "key": "idea4",
+   "label": "The big idea counted at 4%",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.01,
+    0.37,
+    3.52
+   ],
+   "weighted": 0.82,
+   "start": [
+    0.61,
+    0.82
+   ],
+   "key": "dcf",
+   "label": "Cash flows alone",
+   "signal": "Watch",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 1.75,
+   "start": [
+    1.52,
+    2.02
+   ],
+   "key": "good",
+   "label": "After a good report: odds 20 / 36 / 44",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.76,
+    3.32
+   ],
+   "weighted": 0.65,
+   "start": [
+    0.57,
+    0.76
+   ],
+   "key": "weak",
+   "label": "After a weak report: odds 60 / 28 / 12",
+   "signal": "Watch",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.78,
+    3.4
+   ],
+   "weighted": 1.79,
+   "start": [
+    1.56,
+    2.07
+   ],
+   "key": "goodx",
+   "label": "The same good report, in money of 8 March 2027",
+   "signal": "Buy more",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "cases": [
+    0.07,
+    0.78,
+    3.4
+   ],
+   "weighted": 0.67,
+   "start": [
+    0.58,
+    0.78
+   ],
+   "key": "weakx",
+   "label": "The same weak report, in money of 8 March 2027",
+   "signal": "Watch",
+   "sales27": 47.4,
+   "sales31": 71.0,
+   "mult": [
+    0.6,
+    1.7,
+    2.5
+   ]
+  },
+  {
+   "key": "snow",
+   "label": "Stricter test: funnel, payers and other channels drawn apart",
+   "cases": [
+    0.14,
+    0.65,
+    1.57
+   ],
+   "weighted": 0.58,
+   "start": [
+    0.52,
+    0.69
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "s_good",
+   "label": "Stricter test after a good report",
+   "cases": [
+    0.14,
+    0.65,
+    1.57
+   ],
+   "weighted": 0.95,
+   "start": [
+    0.85,
+    1.13
+   ],
+   "signal": "Buy more"
+  },
+  {
+   "key": "s_weak",
+   "label": "Stricter test after a weak one",
+   "cases": [
+    0.14,
+    0.65,
+    1.57
+   ],
+   "weighted": 0.45,
+   "start": [
+    0.41,
+    0.54
+   ],
+   "signal": "Avoid"
+  }
+ ]
+}

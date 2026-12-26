@@ -1,6 +1,6 @@
 # Myomo (NYSE American: MYO): research
 
-Read 25 and 26 December 2026. Price $0.84 (24 December close). Labels: *reported*, *guidance*, *consensus*, *inference* (my own sum), *secondary*. Unlabelled figures are reported. Small tables are in [processed](processed/). Call pages are cited for facts only.
+Read 25 and 26 December 2026. Price $0.84 (24 December close). Labels: *reported*, *guidance*, *consensus*, *inference* (my own sum), *secondary*. Unlabelled figures are reported. **Corrected on 26 December 2026 after two outside reviews; every correction was checked at its source and is listed in [spot_check.md](spot_check.md), part 9.** Small tables are in [processed](processed/). Call pages are cited for facts only.
 
 ## The 10 facts that matter most
 
@@ -8,10 +8,10 @@ Read 25 and 26 December 2026. Price $0.84 (24 December close). Labels: *reported
 2. **At today's pace the funnel supports $43M to $49M of sales in 2027**, against about $46.5M in 2026 (inference, section B). Consensus is $51.1M (4 analysts, [forecast page][fc]).
 3. **The September quarter grew 22%, the last twelve months 9.3%** ($45.50M, [SEC data][x]). The quarter a year before was weak.
 4. **Cash is $11.9M and the loan $12.5M.** Repayments of about $0.5M a month should start around June 2027. The lender wants at least $2.5M of cash. [Loan table][r44]
-5. **Equity is $2.75M, down from $14.6M a year before** ([SEC data][x]). The exchange asks for $6M from companies with five years of losses, unless market value is $50M or more ([rule summary][mkt], an older text). Myomo is worth about $34M. I expect new shares in 2027 (inference).
-6. **Medicare Part B is 54% of sales**, at about $65,900 for the larger model ([CMS decision, page 69][b2]). No written coverage policy exists. Private Medicare plans refuse most requests.
-7. **Break-even needs about $15M of sales a quarter** (*guidance*, [September 2026][hcw]). The last quarter was $12.3M.
-8. **The proof is thin.** The only finished controlled trial (34 people) found [no extra recovery][s20]. In Germany only about 35% go on after the six-month trial ([June 2025][iday]); the company counts some more later, after appeals.
+5. **Equity is $2.75M, down from $14.6M a year before** ([SEC data][x]). It was $5.83M on 30 June, already under the line. The exchange asks for $6M from companies with five years of losses (Milestone Scientific's notice, October 2025, search extract), unless the 30-day average value is $50M or more ([SEC order 34-106893, page 18][ny]). A like company got about 18 months to repair it. Myomo's common shares are worth about $34M. I expect new shares in 2027 (inference).
+6. **Medicare Part B is 54% of sales**, at $68,800 for the larger model now ([Q3 call][q326]), from about $65,900 in April 2024 ([CMS decision, page 69][b2]). Medicare raises it 2.5% on 1 January 2027 (CMS transmittal 14058, 25 November 2026). No written coverage policy exists. Private Medicare plans refuse most requests.
+7. **Break-even needs about $15M of sales a quarter** (*guidance*, [September 2026][hcw]). The last quarter was $12.3M. This is free cash flow before loan repayments of about $6M a year.
+8. **The proof is thin.** The only finished controlled trial (34 people) found [no extra recovery][s20]. In Germany 35% of approved people get their own device at once; the other 65% have a trial, and 35% of those go on ([June 2025][iday]). So about 58% end with one (inference).
 9. **Promises have been missed.** The 2025 forecast fell from $50M-53M to $40M-42M in five months. The aim of $100M by 2028 now compares with a consensus of $58.8M.
 10. **A stronger rival for the same patients is now listed.** Mobia Medical's nerve implant sold $15.6M in the quarter, up 73% ([company page][mobi]).
 
@@ -22,9 +22,9 @@ Read 25 and 26 December 2026. Price $0.84 (24 December close). Labels: *reported
 - Independent US count of long-term survivors with a weak arm who would suit the device. All counts below are the company's.
 - Results of the controlled trials in Utah and at the Veterans hospital. Not published.
 - Paid Medicare claims for code L8702. A claims file exists, but I did not open it.
-- The current text of the exchange's equity rule. The summary I read is older. No warning notice was in the filing list up to 10 December.
+- The exchange's own rule book. The equity rule is known from other companies' notices and an SEC order. No warning notice was in Myomo's filing list up to 10 December.
 - Whether the custom-made codes are formally outside the next bidding round. The published scope names off-the-shelf arm braces only.
-- The loan's lowest rate, the lender's yearly budget, and the exact first repayment date.
+- The lender's yearly budget and the exact first repayment date.
 - Number and price of new units per payer. Only shares of sales are given.
 - End dates for the European and Japanese patents.
 
@@ -95,9 +95,9 @@ Ads per person are my division of advertising cost by people added (inference). 
 
 - Consensus of $51M needs about 820 a quarter at today's conversion.
 - **Expect about 200 to 230 orders in Q4 2026**, down from 258. That would show in sales in early 2027.
-- Better conversion is the real hope. Referred people were 18% of those added, half are on Medicare, and the company says they turn into sales ten times better. But only about 108 were referred in Q3, down from 122.
+- Better conversion is the real hope. Referred people were 18% of those added, half are on Medicare, and the company says they turn into sales ten times better. Its own numbers show about three times: $33,600 and $26,400 of sales for each referred person in Q2 and Q3, about $8,600 and $9,200 for the others (inference). But only about 108 were referred in Q3, down from 122.
 
-**Referral program:** over 500 clinics, from 150 at the start of 2026. It gave 27% of sales in Q3, from 20% in Q1. About 30% of recent referrals came from clinics that had referred before.
+**Referral program:** over 500 clinics, from 150 on the May 2026 call and about 300 in August. It gave 27% of sales in Q3, from 20% in Q1. About 30% of recent referrals came from clinics that had referred before.
 
 ## C. Guidance, record and consensus
 
@@ -120,7 +120,10 @@ Ads per person are my division of advertising cost by people added (inference). 
 | Item | Amount | Source |
 |---|---|---|
 | Cash and short-term investments, 30 September | $11.95M | [Balance sheet][r2] |
-| Loan drawn | $12.5M, prime plus 4.75%, matures 1 June 2029 | [Loan table][r44] |
+| Loan drawn | $12.5M, prime plus 4.75% but never under 11.75%, matures 1 June 2029 | [Loan table][r44], [loan agreement][lag] |
+| Final fee | $568,750: 3.25% of the full $17.5M commitment | [Loan agreement][lag] |
+| Repayments | Interest only for 18 months, or 24 if the second part is drawn | [Loan agreement][lag] |
+| Third part | Up to $10.0M in 2027, if both sides agree | [Loan 8-K][loan] |
 | Real yearly cost of the loan | 22.4%, with fees and split-off parts | [Loan table][r44] |
 | Second part | $5.0M, open to 4 May 2027 | [Loan 8-K][loan] |
 | Tests | Cash of $2.5M; three-month sales at 75% of budget; a limit on cash use | [Loan 8-K][loan] |
@@ -178,12 +181,14 @@ $M, [SEC data][x]. All 13 quarters are in [quarters.csv](processed/quarters.csv)
 |---|---|
 | Codes | L8701 and L8702, made for this device, since 2019. [CMS][b2] |
 | Class | Arm brace, paid at once since January 2024. [CMS][b2] |
-| Fees from April 2024 | $33,481 and $65,872 on average. [CMS][b2]. About 2% more from January 2026 |
+| Fees from April 2024 | $33,481 and $65,872 on average. [CMS][b2]. The larger model is at $68,800 now ([Q3 call][q326]); 2.5% more from January 2027 (CMS transmittal 14058) |
 | Written coverage policy | None, national or local. Each claim is judged on its records |
-| Audits | Of 27 claims checked before payment and decided, 21 were paid and 6 refused and appealed |
-| Private Medicare plans | First requests approved: about 37% in 2023, about 15% in June 2025 ([investor day][iday]). The May 2025 call said about 30%. I could not square the two |
+| Audits | Of 27 claims checked before payment and decided by August 2025, 21 were paid and 6 refused and appealed ([Q2 2025 call][q225]). No newer count found |
+| Claims paid late | Sales booked without cost, for devices delivered earlier: $1.35M in nine months of 2026 and $1.25M a year before; $0.69M and $0.71M in the third quarters. [10-Q][tenq] |
+| Private Medicare plans | First requests approved: about 37% in 2023, about 15% in June 2025 ([investor day][iday]). The May 2025 call agrees: it "used to be somewhere around the 30% range", now "probably less than half of that" |
 | Appeals | 45% to 50% overturned among those who stay. Judges ruled for the company in 58% of cases |
-| Insurers against | [Molina][mol] and [Blue Cross NC][bcnc] call it unproven or experimental (*secondary*, search extracts) |
+| Insurers against | [Molina][mol] and [Blue Cross NC][bcnc] call it unproven or experimental (*secondary*, search extracts). **Anthem (Elevance):** policy OR-PR.00005, reviewed 13 August 2026, published 1 October: "investigational and not medically necessary for all indications", codes L8701 and L8702. [Policy][anth] |
+| Insurer in favor | Commonwealth Care Alliance, Massachusetts: written guideline 126, revised 22 January 2026, prior approval always needed. [Guideline][cca] |
 | Contracts | Elevance from early 2026; the company claims 158M covered lives |
 
 **Rule changes checked**
@@ -210,13 +215,13 @@ $M, [SEC data][x]. All 13 quarters are in [quarters.csv](processed/quarters.csv)
 | Who suit the device now | 400,000 to 800,000 | [Company][sid] |
 | New each year | 40,000 to 80,000 | [Company][sid] |
 | US children with a paralyzed arm | about 150,000 | Company |
-| Devices delivered so far | over 3,000 | [Q2 call][q226] |
+| Devices delivered so far | over 4,000 | [Q3 call][q326] |
 
 - 220 units a quarter is about 1.5% of the new candidates in a year at the middle of that range, before counting older cases (inference). **Patients are not the limit. Finding them and getting paid is.**
 - Only 1 to 1.5 of every 100 people who answer an ad qualify.
 
 **Do they keep using it?** Nobody has published it.
-- Germany: about 35% go on after six months. Reasons given: too hard, too tiring, new strokes, not enough training, or the insurer refused.
+- Germany: 35% of approved people skip the trial; of those who have one, 35% go on. Reasons given for stopping: too hard, too tiring, new strokes, not enough training, or the insurer refused.
 - In the company's own home study, 7 of 25 people were left out for missed sessions or for leaving within three months. [2023 study][s23]
 
 **What studies show**
@@ -242,7 +247,7 @@ $M, [SEC data][x]. All 13 quarters are in [quarters.csv](processed/quarters.csv)
 ## J. Best case for, best case against, and the fall
 
 **For**
-- It has its own Medicare codes and a fee near $66,000, and 21 of the 27 checked claims were paid.
+- It has its own Medicare codes and a fee of $68,800, and 21 of 27 checked claims were paid (August 2025).
 - Losses are falling: the operating loss halved in a year, on 22% more sales.
 - Repeat sources are 54% of sales, from 33% a year before.
 - The price is 0.85 times sales. Directors have bought near this price.
@@ -339,6 +344,11 @@ Links are in [events.csv](processed/events.csv).
 [ny]: https://www.sec.gov/files/rules/sro/nyseamer/2026/34-106893.pdf
 [b2]: https://www.cms.gov/files/document/2023-hcpcs-application-summary-biannual-2-2023-non-drug-and-non-biological-items-and-services.pdf
 [fr1]: https://www.govinfo.gov/content/pkg/FR-2026-07-30/html/2026-15446.htm
+[lag]: https://www.sec.gov/Archives/edgar/data/1369290/000119312525274238/myo-ex10_2.htm
+[tenq]: https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/myo-20260930.htm
+[q225]: https://stockanalysis.com/stocks/myo/transcripts/343613-q2-2025/
+[anth]: https://www.anthem.com/medpolicies/abcny/active/mp_pw_c174286.html
+[cca]: https://www.commonwealthcarealliance.org/ma/wp-content/uploads/2026/01/MyoPro-Upper-Limb-Compensatory-Device-MNG-126.pdf
 [crush]: https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23461.htm
 [pi]: https://www.federalregister.gov/api/v1/public-inspection-documents/2026-23461.json
 [mor]: https://www.govinfo.gov/content/pkg/FR-2026-02-27/html/2026-03971.htm
