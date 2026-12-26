@@ -1,0 +1,36 @@
+input,bear,base,bull,unit,basis,reason,source
+odds,0.40,0.45,0.15,share,judgment,Of 12 comparable federally backed plants I counted 4 never opened and only 1 is confirmed both on time and on budget (foak_plants.csv). Centrus's machine has run (2013-16 and 2023-26) so technical failure is less likely than cost failure. Bull needs time AND cost AND price right,data/processed/foak_plants.csv
+price,79.67,79.67,79.67,USD,reported,24 Dec 2026 close,https://stockanalysis.com/api/symbol/s/leu/history?range=1Y&period=Daily
+discount_rate,0.12,0.12,0.12,a year,judgment,Two points above the guide's start; plant not built. Same as companies/NNE,shared/MODEL_GUIDE.md
+cash_start,2141.1,2141.1,2141.1,USD m,reported,Cash 2236.1 at 30 Sep 2026 less 95 paid for Westerman on 16 Oct,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm
+debt_like,71,71,71,USD m,reported,Postretirement 68.1 + pension 2.9,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm
+conv_2030,402.5,402.5,402.5,USD m,reported,2.25% due Nov 2030; conversion price 97.50; face repaid in cash and any excess in shares,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json
+conv_2032,805,805,805,USD m,reported,0% due Aug 2032; conversion price 229.62; face in cash,https://www.sec.gov/Archives/edgar/data/1065059/000106505925000075/leu-20250818.htm
+shares_full,22.90,22.90,22.90,m,inference,Class A 19.899 + Class B 0.719 + pre-funded warrants 2.006 + stock units 0.277,https://www.sec.gov/Archives/edgar/data/1065059/000110465926121326/tm2628683d1_s3asr.htm
+cascades_by_year,2032:8 2033:16 2034:26,2030:8 2031:20 2032:36 2033:50 2034:60,2029:8 2030:26 2031:50 2032:74 2033:96,cumulative at year end,judgment,Bull = company plan. Base = one year late and 60 groups (about 2.2M SWU; 5.4B of contingent orders / ~200 a SWU / ~12 years is about 2.2M a year). Bear = first stage only and three years late,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm
+swu_per_cascade,36458,36458,36458,SWU a year,inference,3.5M / 96,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm
+capex_per_swu,2700,1600,1200,USD in total spent,judgment,Evidence: Orano Ike 680; GLE ~650; USEC 2008 plan 921 before overruns (about 1440 if costs rose 2.5% a year since); one broker 2000. Base sits between the last two. Bull takes most of the company's 35-45% saving. Bear = broker's 2000 plus a 35% overrun,data/processed/plant_cost_benchmarks.csv
+price_per_swu_2026,140,190,240,USD,judgment,Spot 200; long-term about 180; US utilities paid 108.70 on average in 2025; the DOE option at 17M a tonne leaves 107-146. Broker 250. Average of LEU and HALEU,data/research.md section I
+cash_cost_per_swu_2026,85,65,55,USD,judgment,Company gives none. Blogger 55. Urenco group costs before depreciation were about EUR 75 for each SWU sold in 2025 (all businesses),https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf
+inflation,0.02,0.02,0.02,a year,judgment,On price and cash cost from 2026,judgment
+output_share,0.90,0.95,0.97,of rated,judgment,Running and sold,judgment
+grant,540,900,900,USD m,reported/judgment,Base and bull get all. Bear misses the July 2032 delivery date and loses the later part,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/exhibit_103x063026xhaleu.htm
+tax_credit_48C,0,62.4,62.4,USD m,reported,2029; must be certified by Jan 2027,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm
+broker_gross_profit,80/10/10/0/0,90/35/30/30/15,100/60/50/50/40,USD m 2027-31,judgment,105.8 in the last 12 months. Russian supply was well over half of deliveries and ends 1 Jan 2028; Orano contract runs to 2030. Zero after 2032 (own output replaces it),https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm
+broker_sales,380/60/50/0/0,420/200/180/180/80,450/280/250/250/200,USD m 2027-31,judgment,2026 guidance 500-550 including services and Westerman's first months,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm
+corporate_cost,45,45,55,USD m a year cash,judgment,SG&A 36.2 in 2025; 49.4 in 9M 2026 of which 21.8 one-off or non-cash,data/processed/accounts_quarterly.csv
+growth_cost_2027_30,40,45,45,USD m a year,judgment,34.4 of advanced technology cost in 9M 2026,data/processed/accounts_quarterly.csv
+westerman_ebitda,14/15/16/17/18,17/20/23/27/28,18/21/25/29/31,USD m 2027-31,guidance/judgment,Company outlook 210-220 sales in 2027 to 270-280 in 2030 at 7.5-10%; bear lower; 35% of it goes to tax and upkeep,https://www.sec.gov/Archives/edgar/data/1065059/000162828026066212/leu-20261016.htm
+stock_pay,20,20,25,USD m a year,inference,16.8 in 9M 2026. Paid in shares at the market path,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm
+spend_Q4_2026,230,230,230,USD m,inference,Company says 500-650 deployed in 2026 with Westerman and prepayments; 226 of plant spending in 9M,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm
+interest_on_cash,0.04,0.04,0.04,a year,judgment,Q3 2026 earned 16.9 on about 2 billion (3.4% a year at the average balance); rounded up,data/processed/accounts_quarterly.csv
+min_cash,150,250,300,USD m,judgment,Below this it sells shares at the market path less 10%,shared/MODEL_GUIDE.md
+convert_refinanced,0,0.5,1.0,share,judgment,New debt at 8% repaid evenly over 10 years. Lenders need a running plant,judgment
+tax,0.23,0.23,0.23,rate,judgment,21% federal plus some state. Old federal losses of 505.2 used first; plant written off over 15 years for tax,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm
+upkeep,0.015,0.015,0.015,of plant cost a year,judgment,From the third year after each stage,judgment
+plant_life,to 2061,to 2061,to 2061,,judgment,No value after that,judgment
+second_hall,none,none,3.5M SWU 2036-40 at 960 a SWU,,judgment,Only bull: environmental review covers 7M SWU. 20% cheaper than the first,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm
+CHANGED after run 1: bear odds,0.22 built late + 0.18 stopped early,0.45,0.15,share,judgment,Guide: do not model a company that burns cash without reacting. Total bear odds stay 0.40,shared/MODEL_GUIDE.md
+ADDED: early stop,350 spent in 2027; 150 to cancel; notes held until due; Westerman at 116,,,USD m,judgment,Fluor cancel fee alone is up to 24,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm
+FIXED: spending dates,18/20/20/18/14/10% over 2027-32,each stage 15/25/30/20/10% from 4 years before,same as base,share,code fix,Run 1 put no spending in 2027 which contradicts the building now under way. Totals did not change,
+FIXED: Westerman,,35% for tax and upkeep now taken off,,,code fix,It was in the inputs but not in the sum,

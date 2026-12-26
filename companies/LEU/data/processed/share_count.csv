@@ -1,0 +1,15 @@
+item,millions,as_of,source,note
+Class A,19.89925,2026-11-01,https://www.sec.gov/Archives/edgar/data/1065059/000110465926121326/tm2628683d1_s3asr.htm,One helper read this as the total; the December 2025 count plus issues supports Class A only
+Class B,0.7192,2026-11-01,https://www.sec.gov/Archives/edgar/data/1065059/000162828026027241/leu-20260424.htm,718200 held by a Toshiba unit
+Pre-funded warrants,2.005513,2026-09,https://www.sec.gov/Archives/edgar/data/1065059/000110465926106829/tm2625019d3_424b5.htm,$0.10 strike
+Stock units,0.277076,2026-09-30,https://www.sec.gov/Archives/edgar/data/1065059/000110465926121326/tm2628683d1_s3asr.htm,
+Full count used,22.901,2026-11-01,sum,
+Warrants A,2.203978,2028,https://www.sec.gov/Archives/edgar/data/1065059/000110465926106829/tm2625019d3_424b5.htm,strike 226.8625
+Warrants B,1.836648,2029,https://www.sec.gov/Archives/edgar/data/1065059/000110465926106829/tm2625019d3_424b5.htm,strike 272.235
+Warrants C,1.57427,2030,https://www.sec.gov/Archives/edgar/data/1065059/000110465926106829/tm2625019d3_424b5.htm,strike 317.6075
+Warrants D,1.377486,2031,https://www.sec.gov/Archives/edgar/data/1065059/000110465926106829/tm2625019d3_424b5.htm,strike 362.98
+2030 notes if converted,4.128205,2030-11-01,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,"402.5M at 97.50; principal in cash, only the excess in shares"
+2032 notes if converted,3.505793,2032-08-15,https://www.sec.gov/Archives/edgar/data/1065059/000106505925000075/leu-20250818.htm,805M at 229.62; principal in cash. No capped call mentioned
+Issued shares end 2023,15.68,2023-12-31,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+Issued shares end 2024,16.77,2024-12-31,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+Issued shares end 2025,19.66,2025-12-31,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,+25% in two years

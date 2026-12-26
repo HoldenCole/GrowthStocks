@@ -1,0 +1,58 @@
+id,description,value,unit,period_or_asof,type(reported|guidance|consensus|inference),source_url,note
+LEU001,Share price,79.67,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/leu/history?range=1Y&period=Daily,
+LEU002,52-week low,66.59,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/leu/history?range=1Y&period=Daily,
+LEU003,52-week high,345.6,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/leu/history?range=1Y&period=Daily,
+LEU004,Record high,464.25,USD,2025-10-16,reported,https://assayer.substack.com/p/i-started-a-position-in-centrus-at,secondary
+LEU005,Sales 2025,448.7,USD m,FY2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+LEU006,Sales last 12 months,454.5,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+LEU007,Gross profit last 12 months,105.8,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+LEU008,Operating loss last 12 months,-5.7,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+LEU009,Free cash flow last 12 months,-295.5,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,
+LEU010,Warrant gain in Q3 net income,46.4,USD m,2026 Q3,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070229/ex991-10q2026_11x04.htm,
+LEU011,Adjusted net loss Q3,-9.4,USD m,2026 Q3,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070229/ex991-10q2026_11x04.htm,
+LEU012,Sales guidance 2026 low,500,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,raised 7 Dec
+LEU013,Sales guidance 2026 high,550,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU014,Capital use 2026 low,500,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,includes prepayments and Westerman
+LEU015,Capital use 2026 high,650,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU016,Cash,2236.1,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm,
+LEU017,Cash paid for Westerman,95,USD m,2026-10-16,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026066212/leu-20261016.htm,
+LEU018,2030 notes,402.5,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065059.json,2.25%
+LEU019,2032 notes,805,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000106505925000075/leu-20250818.htm,0%
+LEU020,Net cash after notes and Westerman,933.6,USD m,2026-10,inference,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm,2236.1-95-1207.5
+LEU021,Full share count,22.9,m,2026-11-01,inference,https://www.sec.gov/Archives/edgar/data/1065059/000110465926121326/tm2628683d1_s3asr.htm,see share_count.csv
+LEU022,Backlog,7.0,USD bn,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070229/ex991-10q2026_11x04.htm,to 2040
+LEU023,Backlog that hangs on the plant,5.4,USD bn,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070229/ex991-10q2026_11x04.htm,
+LEU024,Firm obligations,0.8,USD bn,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm,to 2034
+LEU025,Federal award,900,USD m,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/exhibit_103x063026xhaleu.htm,fixed price; booked 1 July
+LEU026,Award paid 2026-28,360,USD m,2026-28,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU027,Award paid 2029-31,270,USD m,2029-31,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU028,Award other milestones,270,USD m,2027-31,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU029,Option price for HALEU,17,USD m a tonne,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/exhibit_103x063026xhaleu.htm,feed adjusted from 260.17 a kg
+LEU030,Enrichment part of option at contract feed price,146,USD a SWU,2026-06-30,inference,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/exhibit_103x063026xhaleu.htm,42.3 kg feed and 41 SWU a kg at 0.25% tails
+LEU031,Enrichment part of option at September feed price,107,USD a SWU,2026-09,inference,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/exhibit_103x063026xhaleu.htm,
+LEU032,Planned cascades,96,count,2033,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU033,Planned capacity,3.5,m SWU a year,2033,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU034,First output,2029,year,2026-12-07,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU035,First-stage HALEU,12,tonnes a year,2026-12-07,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,
+LEU036,Company funding view,3.1,USD bn,2026-12-07,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,cash 2.2 plus award 0.9
+LEU037,Company wider funding view,5.1,USD bn,2026-12-07,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,adds 500M a year of warrants 2028-31
+LEU038,Spot price,200,USD a SWU,2026-06-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/leu-20260630.htm,
+LEU039,Average US price paid,108.7,USD a SWU,FY2025,reported,companies/SLX/data/research.md,EIA through companies/SLX/data/research.md
+LEU040,Long-term price,180,USD a SWU,2026-08,reported,companies/SLX/data/research.md,Cameco slides through companies/SLX/data/research.md
+LEU041,Western shortfall,11,m SWU a year,2026-12-07,guidance,https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm,company says 10-12
+LEU042,Urenco group sales,2096,EUR m,FY2025,reported,https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf,
+LEU043,Urenco group EBITDA,804.2,EUR m,FY2025,reported,https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf,
+LEU044,Urenco SWU sold or made,17.2,m SWU,FY2025,reported,https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf,
+LEU045,Price talked of for one third of Urenco,4000,EUR m,2026-11-13,reported,https://oilprice.com/Latest-Energy-News/World-News/Germany-Eyes-4-Billion-Buyout-of-RWE-and-E-ONs-Urenco-Stake.html,press report; up to
+LEU046,Largest two customers share of sales,31,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm,
+LEU047,Top ten customers share,77,percent,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm,
+LEU048,Old federal tax losses,505.2,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm,
+LEU049,Tax credit allocation,62.4,USD m,2027-01-10,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm,
+LEU050,Van Eck holding,6.7,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1065059/000086917826000107/xslSCHEDULE_13G_X02/primary_doc.xml,1313489 shares
+LEU051,D. E. Shaw holding,5.1,percent,2026-03-27,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026027241/leu-20260424.htm,
+LEU052,BlackRock holding,5.0,percent,2026-03-27,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026027241/leu-20260424.htm,
+LEU053,Global X holding,5.0,percent,2026-03-27,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026027241/leu-20260424.htm,
+LEU054,Directors and officers together,142099,shares,2026-03-27,reported,https://www.sec.gov/Archives/edgar/data/1065059/000162828026027241/leu-20260424.htm,under 1%
+LEU055,Average target price,152.74,USD,2026-12,consensus,https://stockanalysis.com/stocks/leu/forecast/,"22 analysts; low 66.5, high 300"
+LEU056,HALEU full cost study base price for last enrichment step,1000,USD a SWU,2024-11,reported,https://gain.inl.gov/content/uploads/4/2024/11/Characterizing-an-Emerging-Market-for-HALEU-Production.pdf,study input; range 500-5000
+LEU057,Natrium first core,15,tonnes of HALEU,2026-10,reported,https://carnegieendowment.org/research/2026/10/can-nuclear-fuel-be-delivered-in-time-to-power-advanced-nuclear-reactors,

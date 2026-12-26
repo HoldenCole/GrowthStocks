@@ -4,6 +4,8 @@
 
 **At most 100 companies, set by the owner on 26 December 2026.** Modeled and waiting companies count together. When the list is full, a new name needs a place that another gives up. First out: companies off the ranked list (too large, too slow or not frontier ones), dearest first, then the lowest ranked. A stock in a buying range keeps its place. **The owner's 11 original picks never leave** (RKLB, PL, LUNR, CRSP, ILMN, LASR, EOS, LPTH, BWXT, TWST, MP), whatever their size. The dashboard shows the count and who would leave next.
 
+**New names are paused by the owner since 26 December 2026.** No new searches or company studies until they say so. Prices, reports and dated events of companies already here are still followed. The Centrus study was stopped partway ([state](../../companies/LEU/data/STATUS.md)).
+
 **No name is an obvious bargain.** The table compares the odds of full success that today's price needs. These are first-look sums built on guesses about 2036, not model results. They were made by different studies with different assumptions about margins and new shares, so compare them loosely. Where a first look gave its own guess of the true odds, it is shown.
 
 | Order | Company | The big idea | Price | Odds the price needs | First guess of real odds | State |
