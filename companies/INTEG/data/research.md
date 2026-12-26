@@ -210,6 +210,7 @@ Links are in [deals.csv](processed/deals.csv).
 |---|---|
 | [Veterans Affairs](https://department.va.gov/vha/community-care/cdi-templates/cdi-00008/) | Needed care since June 2024. Not over 220 lb, nor with severe vessel disease, complicated diabetes or weak bone |
 | [Anthem](https://www.anthem.com/medpolicies/abc/active/gl_pw_e003563.html) | Needed care since February 2025, ages 18 to 70, no diabetes, cannot use a socket. Also covers shin and arm |
+| Humana, Kentucky Medicaid plan | Members may get it since October 2025, ages 22 to 65, thigh only. Found by the outside review; link in [skeptic_raw.md](skeptic_raw.md). Other Humana plans not confirmed |
 | [Aetna](https://www.aetna.com/cpb/medical/data/1000_1099/1045.html) | Unproven, and the Axor II safety device too |
 | Medicare | No national decision found |
 

@@ -255,7 +255,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price | State |
 |---|---|---|---|
 | Quanterix (QTRX, Nasdaq) | Finds traces of brain proteins in blood, for Alzheimer's tests | $2.57 | Waiting after [research](../../companies/QTRX/data/research.md). Rough range $2.13 to $3.38, but sales shrink about 15% a year without purchases, and four rival Alzheimer's tests are cleared while its own is only filed. Look again at the 2027 forecast, about 1 March |
-| Integrum (INTEG B, Stockholm) | Artificial limbs fixed to the bone, with nerve links in trials | SEK 12.50 | [Research](../../companies/INTEG/data/research.md) done, model being built. Sales rose 47% last quarter but 12% in twelve months. A trade buyer bid SEK 44 a share in 2025. Worth only about US$35M |
+| Integrum (INTEG B, Stockholm) | Artificial legs fixed to the bone, and a version linked to nerves in trials | SEK 12.50 | **Done: Watch, close both ways.** [Memo](../../companies/INTEG/memo.md). Start buying at SEK 8.83 to 11.82. The report of 11 February 2027 decides: 32 or more first operations (44% odds) lift that to 12.11 to 16.25, fewer cut it to 6.51 to 8.70. Tiny (US$35M) and hard to trade |
 | Larimar (LRMR, Nasdaq) | Puts a missing protein back in a rare nerve disease | $2.85 | Look again when the FDA accepts its filing, early 2027 |
 
 ## Are my valuations too low?

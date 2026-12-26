@@ -1,0 +1,5 @@
+**Trend: up, after one sharp jump.** The price rose from SEK 8.04 on 25 November to 12.50 on 23 December 2026. The report of 3 December did most of it. The share is about 48% above its 200-day average and closed near its highest point of the last year. It is still 91% below its peak of the last five years.
+
+**What matters for entry.** The price is 6% above my start-buying range, SEK 8.83 to 11.82. Support near 11.80, 10.66 and 9.93 lies inside that range. After such a jump a pause is common, so waiting costs little. There is no resistance in the last 300 trading days. The report of 11 February 2027 can move the price past all of these levels in one day.
+
+**Risk sizing.** This is one of the thinnest shares on the list. The middle day trades SEK 273,000, and on 48 of 250 days it was under SEK 100,000. At a tenth of a normal day, SEK 100,000 takes about 4 trading days and SEK 500,000 about 18. High and low of one day are about 4% apart. Use limit orders only. Keep the position small enough to hold for years.
