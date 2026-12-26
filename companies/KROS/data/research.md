@@ -163,7 +163,7 @@ Massachusetts General Hospital (MGH) licensed patents to Keros in 2016. The term
 [RENEW][ren] ; [ELRiSE MDS][emds] ; [ELRiSE MF][emf] ; [Takeda slides][cmd]. Takeda's year starts in April. Slides of November 2026 give 232 to 324 patients for the MF trial. [Slides][deck]
 
 - **First-line repeats what worked.** ELRiSE MDS uses the same rival drug and goal as COMMANDS, which Reblozyl won 60% to 35%. [Registry][com]
-- **The MF trial learned from Reblozyl's miss.** That trial gave 24 weeks. This one gives 36, and takes nobody who has had Reblozyl. (inference)
+- **The two MF trials use about the same window.** Reblozyl's trial counted a 12-week run that starts in the first 24 weeks, so it ran to week 36. This one also runs to week 36. It takes nobody who has had Reblozyl. [Registry][ind] (corrected 26 December: I had said the older trial gave only 24 weeks)
 - Japan has a separate Phase 2 with 42 patients, main date June 2028. [Registry][jp]
 
 **Peak sales, Takeda's words.** In December 2024: $2bn to $3bn. In December 2026: a band of "<$3B". Neither is adjusted for the chance of failure. The new band has no lower end. [R&D day 2024][rd] ; [Takeda, December 2026][cmd] (management claim)
@@ -196,7 +196,7 @@ Massachusetts General Hospital (MGH) licensed patents to Keros in 2016. The term
 
 - **The best argument for elritercept** is that it also traps activin A, which should help platelets and the wider marrow. The Phase 2 platelet signal fits, but it had no control group. (management claim)
 - **The best argument against** is the stop rate. It is four times Reblozyl's, though patients stayed on far longer. (inference)
-- In MF, Takeda shows 43% reaching TI 12 within 36 weeks. Reblozyl got 23% within 24 weeks in Phase 3. The longer window flatters elritercept. [Takeda, December 2026][cmd] ; [registry][ind]
+- In MF, Takeda shows 43% reaching TI 12 within 36 weeks. Reblozyl got 23% in Phase 3, over about the same window (corrected 26 December). [Takeda, December 2026][cmd] ; [registry][ind]
 
 ### Rinvatercept, the muscle drug
 
@@ -327,6 +327,7 @@ Takeda licence (section B) and the two buyouts of holders (section D). No compan
 - **Tax losses:** $159.1m federal, with no end date, but capped each year. $27.9m state. [10-K tax note][k20]
 - **The tender cost tax assets.** It set off an ownership change on 21 November 2025. That wiped out $169.4m of state losses and $19.9m of research credits. [10-K tax note][k20]
 - Another $53.5m of tax value sits in research costs spread over years. All $98.0m of net tax assets is written down to zero. [10-K tax note][k20]
+- **Foreign tax, about 2% of Takeda's money.** All of 2025's $4.9m of tax was foreign, and $4.9m was paid to Australia. 3Q26 brought $0.8m more, "resulting from the Takeda Agreement". [10-K tax note][k20] ; [10-Q][q]. No filing I read says why Australia taxes it. (added 26 December)
 - Buyback tax and fees came to $9.6m in 2025. [10-K][k17]
 
 ## G. Customers and places
@@ -369,6 +370,8 @@ Full years: $1,008m in 2023, $1,773m in 2024, $2,327m in 2025. [BMS Q3 2026][bq3
 
 [BMS 10-K][b10k] ; [Sandoz][sdz]. Sandoz's copy is in early development. The registry shows no other.
 
+**Odds and time for a blood drug.** From Phase 2, 34.4% reach approval. Phase 3 takes 3.6 years and review 1.5. [BIO, 2011 to 2020][bio20] (primary)
+
 **A date to watch: 11 March 2027.** The FDA will decide on Reblozyl for anemia in MF, though its trial missed. A yes would put it into elritercept's third market about three years early. A no would leave that market open. [BMS Q2 release][bq2] (reported; reading is inference)
 
 ### Others
@@ -376,6 +379,7 @@ Full years: $1,008m in 2023, $1,773m in 2024, $2,327m in 2025. [BMS Q3 2026][bq3
 | Drug | Facts |
 |---|---|
 | Imetelstat (Rytelo), Geron | $60.1m in 3Q26, up 27%. TI 8 in 40% against 15%. But severe low platelets in 65% and low white cells in 72%. Its MF trial was stopped. [Geron][ger] (secondary) ; [label][ryt] ; [review][rev] |
+| **Ofirnoflast, a pill, Halia** | Lower-risk MDS. Bristol agreed on 10 December 2026 to buy Halia for "$1.8 billion in cash at closing", plus future payments, one of them for a sales goal. Antitrust clearance is still to come. [Bristol release][hal] (primary). Phase 2a, one arm, 37 people, all Asian: 10 of 18 who needed blood went 8 weeks without it (55.6%), 7 of 18 went 16 weeks, middle length 28 weeks. [OncLive][halo] (secondary). Phase 2b, 70 people, open label, after one to three earlier treatments, main date October 2028. [Registry][halr] |
 | DISC-0974, Disc Medicine | MF, Phase 2: TI in 7 of 11 light users of blood and 4 of 8 heavy users. [ASCO 2026][disc] |
 | Roxadustat, Kyntra Bio | First MDS trial failed. A new Phase 3 of 201 patients is to start April 2027. [Registry][rox2] |
 | Momelotinib (Ojjaara), GSK | MF drug that also helps anemia. £554m in 2025, up 60%. [Press][ojj] (secondary) |
@@ -506,6 +510,7 @@ Royalty Pharma put $9.6bn into unapproved drugs from 2012 to 2025. $6.5bn is now
 | 26 Aug 2028 | Duchenne trial, main date | Full 48-week data |
 | **15 Sept 2028** | RENEW, main date | The main value event |
 | April 2028 to March 2030 | Takeda files, second line | Approval payments |
+| October 2028 | Halia's pill, Phase 2b in MDS, main date | A rival for the same patients |
 | 31 Dec 2028 | 25% plan ends | Later money stays in the company |
 | After the 2028 meeting | ADAR1 and Pontifax limits end | Activism possible again |
 
@@ -604,6 +609,10 @@ None are disclosed. What a model can use:
 [bsl]: https://www.sec.gov/Archives/edgar/data/14272/000001427226000018/q22026earningspresentati.htm
 [sdz]: https://sandoz-com.cms.sandoz.com/sites/default/files/Media%20Documents/9M%202026%20sales%20update%20presentation.pdf
 [ger]: https://ir.geron.com/news-releases/news-release-details/geron-corporation-reports-third-quarter-2026-financial-results
+[hal]: https://bms2020news.q4web.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx
+[halo]: https://www.onclive.com/view/ofirnoflast-elicits-durable-transfusion-independence-hematologic-improvement-in-lower-risk-mds
+[halr]: https://clinicaltrials.gov/study/NCT07738510
+[bio20]: https://www.cphi-online.com/46/resourcefile/11/36/30/2021%20Clinical%20Development%20Success%20Rates%202011-2020%20v17.pdf
 [disc]: https://www.biospace.com/press-releases/disc-medicine-presents-updated-positive-data-from-rally-mf-phase-2-trial-in-patients-with-myelofibrosis-mf-and-anemia-at-the-2026-american-society-of-clinical-oncology-asco-annual-meeting
 [ojj]: https://www.pharmaceutical-technology.com/news/gsk-fy2025-financial-results-hiv-oncology/
 [sales]: https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm

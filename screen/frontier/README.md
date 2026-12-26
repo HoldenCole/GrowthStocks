@@ -169,7 +169,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 
 | Name | What it does | Price, December 2026 | Result | State |
 |---|---|---|---|---|
-| [Keros](../ideas/KROS.md) (KROS) | Blood drug licensed to Takeda | $11.19 | Needs 26% odds, I give 25% | Being researched |
+| [Keros](../ideas/KROS.md) (KROS) | Blood drug licensed to Takeda | $11.19 | Needs 26% odds, I give 25% | Done, then left off the list: a cash and royalty special case, not a frontier company. Start buying at $11.19 after two reviews, with low confidence. Range $9.86 to $13.15 |
 | Prothena (PRTA) | Antibodies for Parkinson's | $7.49 | Needs 31% odds, I give 15% | Done: Watch at $7.49, only because a rival's trial in early 2028 could lift the range. By price it is too dear. Start buying at $4.45 to $5.94 |
 | Immunocore (IMCR) | Immune drugs for cancer | $29.08 | About 11% a year | Being researched. Skin cancer trial reports in the second quarter of 2027 |
 | Seeing Machines (SEE, London) | Cameras that watch drivers | 3.13p | About 11% a year | Dropped: short of cash |

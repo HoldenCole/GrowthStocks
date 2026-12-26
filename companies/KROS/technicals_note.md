@@ -1,0 +1,5 @@
+**Trend: flat and jumpy.** The price of $11.19 sits on its 200-day average ($11.18) and 3% below its 50-day average ($11.53). It is 48% below the high of a year ago and 25% above the November low of $8.98. It rose 13% on 17 November, the day after the company said its cash lasts into 2029. It fell 20% from 2 to 24 December, when a biotech fund fell 4%. On 10 December, the day Bristol agreed to buy a rival pill, it fell 6% and the fund 3%. Keros filed nothing with the SEC that month. I do not know the cause.
+
+**What matters for entry.** Buyers came in near $10.75, $9.94 and $9.17 before. My start range is $9.86 to $13.15, so the first two are inside it. The third is in my buy-more range of $7.86 to $9.86. The buy-more line is 12% below the price. Sellers may appear at $11.84, $12.55 and $14.07.
+
+**Risk sizing.** The stock moves about 7% on an average day. About $3.0M of shares trade a day, so use small orders with a price limit. A failed RENEW trial could take well over half of the price overnight, and a stop order does not protect against that. Start small and add only as the board shows what it does with the cash.
