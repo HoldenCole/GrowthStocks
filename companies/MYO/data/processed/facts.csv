@@ -1,0 +1,55 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,0.84,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/myo/history?range=1Y&period=Daily,
+2,Highest close since December 2025,1.86,USD,2026-08-19,reported,https://stockanalysis.com/api/symbol/s/myo/history?range=1Y&period=Daily,
+3,"Middle daily trading, last 63 days",245000,USD,to 2026-12-24,inference,https://stockanalysis.com/api/symbol/s/myo/history?range=1Y&period=Daily,shares times close
+4,Revenue Q4 2025,11353000,USD,Q4 2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,rounded to thousands
+5,Revenue Q1 2026,10113000,USD,Q1 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,rounded to thousands
+6,Revenue Q2 2026,11705000,USD,Q2 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,rounded to thousands
+7,Revenue Q3 2026,12331000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,rounded to thousands
+8,"Revenue, last 12 months",45.5,USD m,to 2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,sum of four quarters
+9,"Growth, last 12 months",0.093,fraction,to 2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,
+10,Payer revenue booked without cost in the period,687800,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/,"old claims paid; 706,800 a year before"
+11,Growth in Q3 2026 without it,0.241,fraction,Q3 2026,inference,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/,
+12,Orders,258,count,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+13,People added to the pipeline,600,count,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,826 a year before
+14,Backlog,217,count,2026-09-30,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+15,Units with revenue,222,count,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+16,Price per unit,55500,USD,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+17,Advertising per person added,3627,USD,Q3 2026,inference,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,"2,176K over 600"
+18,"Orders over people added the quarter before, last four quarters",0.335,fraction,Q4 2025 to Q3 2026,inference,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+19,"Units over orders, last four quarters",0.819,fraction,Q4 2025 to Q3 2026,inference,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+20,"Average sale per unit, last four quarters",55968,USD,to 2026-09-30,inference,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+21,Share of revenue from Medicare Part B,0.54,fraction,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+22,Share from Medicare Advantage,0.17,fraction,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+23,Share from repeat sources,0.54,fraction,Q3 2026,reported,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+24,Medicare fee L8702,65871.74,USD,from 2024-04-01,reported,https://www.cms.gov/files/document/2023-hcpcs-application-summary-biannual-2-2023-non-drug-and-non-biological-items-and-services.pdf,average of states
+25,Medicare fee L8701,33480.9,USD,from 2024-04-01,reported,https://www.cms.gov/files/document/2023-hcpcs-application-summary-biannual-2-2023-non-drug-and-non-biological-items-and-services.pdf,
+26,Gross margin,0.713,fraction,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,
+27,Operating result,-1724000,USD,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,
+28,Stock pay,1316395,USD,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R48.htm,
+29,Unrecognized stock pay,2957800,USD,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R47.htm,
+30,Quarterly sales for break-even free cash flow,15,USD m,September 2026,guidance,https://stockanalysis.com/stocks/myo/transcripts/743333-h-c-wainwright-28th-annual-global-investment-conference/,
+31,"2026 revenue guide, low",46,USD m,2026,guidance,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+32,"2026 revenue guide, high",47,USD m,2026,guidance,https://stockanalysis.com/stocks/myo/transcripts/725286-q3-2026/,
+33,Revenue aim for 2028 set in June 2025,100,USD m,2028,guidance,https://stockanalysis.com/stocks/myo/transcripts/349198-investor-day-2025/,
+34,Consensus revenue 2027,51.1,USD m,2027,consensus,https://stockanalysis.com/stocks/myo/forecast/,4 analysts
+35,Consensus revenue 2028,58.8,USD m,2028,consensus,"FMP financial-estimates, 26 December 2026",4 analysts; data/raw/fmp_estimates.json
+36,People in Germany who go on after the six-month trial,0.35,fraction,June 2025,reported,https://stockanalysis.com/stocks/myo/transcripts/349198-investor-day-2025/,company said 35% to 37%; some later through appeals
+37,Discount to the last price in the two share sales under $1,0.25,fraction,2023,inference,https://www.sec.gov/Archives/edgar/data/1369290/000119312523008486/d364362d424b4.htm,31% and 20%
+38,Cash and short-term investments,11.946,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R2.htm,
+39,Loan drawn,12.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R44.htm,
+40,Loan effective interest rate,0.2239,fraction,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R44.htm,includes fees and the parts split off; stated rate is prime plus 4.75%
+41,Lowest cash allowed by the lender,2.5,USD m,contract,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R44.htm,
+42,Equity,2750692,USD,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,
+43,Equity a year before,14625583,USD,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001369290.json,
+44,Common shares,40099174,shares,2026-11-03,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/,
+45,Prepaid warrants,3763258,shares,2026-11-12,reported,"SEC EDGAR, CIK 1369290, Schedule 13G/A of 12 November 2026",
+46,Share units not yet vested,1765235,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R36.htm,
+47,Lender warrant,1367187,shares,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R36.htm,at 0.96
+48,Loan that can turn into shares,3.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1369290/000119312526453623/R44.htm,at 1.15; $1.0M more with the second part
+49,"EV over sales, five companies that bill insurers themselves, middle of 30 readings",1.63,times,2020 to 2026,inference,https://stockanalysis.com/stocks/tcmd/financials/ratios/,biller_multiples.csv
+50,"Ratio to the formula, 14 industry peers",0.47,times,2026-12-26,inference,https://stockanalysis.com,industry_peers.csv
+51,"Ratio to the formula, 9 growing device companies worth under $150M",0.26,times,2026-12-26,inference,https://stockanalysis.com,tiny_peers.csv
+52,"Past companies like it: sales after five years, middle",1.55,times,starts 2010 to 2020,inference,https://data.sec.gov/api/xbrl/frames/,"growth 15% to 25%, 8 of 11 with sales on file"
+53,"The same, growth 15% to 40%",2.16,times,starts 2010 to 2020,inference,https://data.sec.gov/api/xbrl/frames/,17 of 24 with sales on file
+54,US adults aged 65 or more who report a stroke,0.077,fraction,2020 to 2022,reported,https://www.cdc.gov/mmwr/volumes/73/wr/mm7320a1.htm,
