@@ -96,6 +96,7 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'KDK':('Kodiak AI', 1853138, 's/KDK', 'USD', 'IWM'),
  'NNE':('NANO Nuclear', 1923891, 's/NNE', 'USD', 'IWM'),
  'HYPR':('Hyperfine', 1833769, 's/HYPR', 'USD', 'IHI'),
+ 'AUR':('Aurora Innovation', 1828108, 's/AUR', 'USD', 'IWM'),
  'INTEG':('Integrum', None, 'a/STO-INTEG.B', 'SEK', 'IHI'),
  'LYEL':('Lyell Immunopharma', 1806952, 's/LYEL', 'USD', 'XBI'),
  '237690': ('ST Pharm', None, 'a/KOSDAQ-237690', 'KRW', 'XBI'),
