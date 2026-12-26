@@ -1,0 +1,77 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+1,Share price,4.14,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/yss/history?range=1Y&period=Daily,
+2,Listing price,34,USD,2026-01-28,reported,https://www.sec.gov/Archives/edgar/data/2086587/000119312526030469/d941199d424b4.htm,
+3,Highest close,43.45,USD,2026-04-22,reported,https://stockanalysis.com/api/symbol/s/yss/history?range=1Y&period=Daily,
+4,Lowest close,2.96,USD,2026-12-16,reported,https://stockanalysis.com/api/symbol/s/yss/history?range=1Y&period=Daily,
+5,Full share count,138.015,million,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R16.htm,"out, restricted and units"
+6,Cash,308.939,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+7,Bank loan,147.188,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+8,Credit line not drawn,150,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+9,Lender floor for sales of the last 12 months,372.51,USD m,2026-12-31,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+10,Lender floor for sales of the last 12 months,426.903,USD m,2027-03-31,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+11,Lender floor for sales of the last 12 months,501.783,USD m,2027-06-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+12,Lender floor for sales of the last 12 months,554.985,USD m,2027-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+13,Lender floor for sales of the last 12 months,616.972,USD m,2027-12-31,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+14,Lender floor for sales of the last 12 months,676.839,USD m,2028-03-31,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+15,Lender floor for sales of the last 12 months,722.972,USD m,2028-06-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+16,Lender floor for sales of the last 12 months,758.5,USD m,2028-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+17,Lowest cash plus open credit line,105,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,
+18,Payment to old owners if the company is sold,260.6,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R14.htm,tax agreement
+19,Share of tax savings owed to old owners,85,percent,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R14.htm,
+20,Sales,238.1,USD m,2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+21,Gross profit,54.9,USD m,2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+22,Operating result,-42.9,USD m,2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+23,Net result,-29.7,USD m,2023,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+24,Adjusted EBITDA,MISSING,USD m,2023,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026019923/yorkspacesystemsinc10-k.htm,
+25,Sales,253.5,USD m,2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+26,Gross profit,32.4,USD m,2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+27,Operating result,-91.8,USD m,2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+28,Net result,-98.9,USD m,2024,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+29,Adjusted EBITDA,-43.0,USD m,2024,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026019923/yorkspacesystemsinc10-k.htm,
+30,Sales,386.2,USD m,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+31,Gross profit,75.5,USD m,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+32,Operating result,-58.6,USD m,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+33,Net result,-84.5,USD m,2025,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+34,Adjusted EBITDA,-8.3,USD m,2025,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026019923/yorkspacesystemsinc10-k.htm,
+35,"Sales, last 12 months",398.41,USD m,2026-09-30,reported,https://stockanalysis.com/stocks/yss/statistics/,
+36,"Cash used after equipment, last 12 months",293.66,USD m,2026-09-30,reported,https://stockanalysis.com/stocks/yss/financials/cash-flow-statement/?p=quarterly,
+37,Cash used after equipment,65.95,USD m,Q3 2026,reported,https://stockanalysis.com/stocks/yss/financials/cash-flow-statement/?p=quarterly,
+38,Goodwill write-off,749.7,USD m,Q3 2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+39,Goodwill left,322.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/yss-20260930.htm,
+40,Write-off of bought technology,12.8,USD m a quarter,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/yss-20260930.htm,
+41,Depreciation,3.7,USD m a quarter,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/yss-20260930.htm,
+42,Losses booked on contracts,7.2,USD m,nine months 2026,reported,https://www.metatrader.com/en/symbols/nyse/yss/documents/3255854-quarterly-report-q3-fy2026,
+43,Contracts left,581.0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/0002086587/000162828026073422/pressreleaseq32026.htm,
+44,Contracts left,642.0,USD m,2025-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0002086587.json,
+45,Contracts left,938.5,USD m,2023-12-31,reported,https://www.sec.gov/Archives/edgar/data/2086587/000119312526030469/d941199d424b4.htm,
+46,Share of contracts due within 12 months,57,"percent, more than",2026-09-30,reported,https://www.metatrader.com/en/symbols/nyse/yss/documents/3255854-quarterly-report-q3-fy2026,
+47,Options not used by customers,750,"USD m, about",2026-09-30,reported,https://stockanalysis.com/stocks/yss/transcripts/732923-q3-2026/,company claim; not orders
+48,"Largest customer, share of sales",84,percent,Q3 2026,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R9.htm,
+49,"Largest customer, share of sales",91,percent,nine months 2026,reported,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R9.htm,
+50,"2026 sales forecast, low",380,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0002086587/000162828026073422/pressreleaseq32026.htm,
+51,"2026 sales forecast, high",400,USD m,2026,guidance,https://www.sec.gov/Archives/edgar/data/0002086587/000162828026073422/pressreleaseq32026.htm,
+52,"2026 sales forecast as first given, middle",570,USD m,2026,guidance,https://stockanalysis.com/stocks/yss/transcripts/594145-q4-2025/,
+53,"Planned spending on stock, low",50,USD m,2026-12-02,guidance,https://stockanalysis.com/stocks/yss/transcripts/825928-goldman-sachs-industrials-and-materials-conference-2026/,
+54,"Planned spending on stock, high",100,USD m,2026-12-02,guidance,https://stockanalysis.com/stocks/yss/transcripts/825928-goldman-sachs-industrials-and-materials-conference-2026/,
+55,Sales expected by analysts,387.756,USD m,2026,consensus,"FMP financial-estimates (connector), read 2026-12-26","8 analysts, 381.089 to 391.146"
+56,Sales expected by analysts,446.734,USD m,2027,consensus,"FMP financial-estimates (connector), read 2026-12-26","9 analysts, 394.414 to 487.04"
+57,Sales expected by analysts,581.25,USD m,2028,consensus,"FMP financial-estimates (connector), read 2026-12-26","9 analysts, 433.85 to 677.127"
+58,Sales expected by analysts,736.2,USD m,2029,consensus,"FMP financial-estimates (connector), read 2026-12-26","4 analysts, 627.305 to 824.175"
+59,Sales expected by analysts,882.3,USD m,2030,consensus,"FMP financial-estimates (connector), read 2026-12-26","4 analysts, 751.795 to 987.734"
+60,EBITDA expected by analysts,-61.568,USD m,2027,consensus,"FMP financial-estimates (connector), read 2026-12-26",
+61,EBITDA expected by analysts,-27.061,USD m,2028,consensus,"FMP financial-estimates (connector), read 2026-12-26",
+62,EBITDA expected by analysts,13.901,USD m,2029,consensus,"FMP financial-estimates (connector), read 2026-12-26",
+63,EBITDA expected by analysts,32.611,USD m,2030,consensus,"FMP financial-estimates (connector), read 2026-12-26",
+64,Average price aim,8.82,USD,2026-12-26,consensus,https://stockanalysis.com/stocks/yss/forecast/,"12 analysts, 5 to 17"
+65,Network budget request,4100,"USD m, about",fiscal 2027,reported,https://breakingdefense.com/2026/04/space-force-shifts-from-sda-transport-layer-to-new-space-data-network-backbone-for-orbital-relay/,mostly depends on a separate bill
+66,Budget request for Tranche 3 Transport,0,USD m,fiscal 2027,reported,https://breakingdefense.com/2026/04/space-force-shifts-from-sda-transport-layer-to-new-space-data-network-backbone-for-orbital-relay/,
+67,SpaceX network award,2290,USD m,2026-05-26,reported,https://www.quiltyspace.com/post/welcome-to-the-space-x-data-network,
+68,"Viasat operations center, ceiling",450,USD m,2026-11-05,reported,https://www.satellitetoday.com/government-military/2026/11/06/viasat-receives-up-to-450-million-contract-for-sdn-b-mission-operations-center/,
+69,"Viasat operations center, first order",115,USD m,2026-11-05,reported,https://www.satellitetoday.com/government-military/2026/11/06/viasat-receives-up-to-450-million-contract-for-sdn-b-mission-operations-center/,
+70,Tranche 0 contract today,127.978,USD m,2026-12-26,reported,https://api.usaspending.gov/api/v2/search/spending_by_award/,
+71,Shares sold short,11.78,million,December 2026,reported,https://stockanalysis.com/stocks/yss/statistics/,
+72,Shares held by the sponsor,32.916,million,2026-07-08,reported,"FMP search-insider-trades, from SEC Form 4, read 2026-12-26",
+73,Shares held by the 10% holder,16.517,million,2026-08-07,reported,"FMP search-insider-trades, from SEC Form 4, read 2026-12-26",
+74,Months of cash at the Q3 pace,14,months from 30 September 2026,2026-09-30,inference,https://stockanalysis.com/stocks/yss/financials/cash-flow-statement/?p=quarterly,308.9 / 21.98
+75,Months of cash at the Q3 pace after paying the loan,7.4,months from 30 September 2026,2026-09-30,inference,https://stockanalysis.com/stocks/yss/financials/cash-flow-statement/?p=quarterly,161.8 / 21.98
+76,Sales needed in Q1 2027 to pass the lender test,153,USD m,2027-03-31,inference,https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm,with Q4 at 97
