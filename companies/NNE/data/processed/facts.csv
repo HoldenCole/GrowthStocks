@@ -1,0 +1,72 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,"Share price, close",7.9,USD,2026-12-24,reported,https://stockanalysis.com/api/symbol/s/nne/history?range=1Y&period=Daily,
+price_high,Highest close,56.63,USD,2025-10-07,reported,https://stockanalysis.com/api/symbol/s/nne/history?range=1Y&period=Daily,
+mktcap,Market value on 53.98M shares,426.45,USD m,2026-12-24,reported,https://stockanalysis.com/stocks/nne/statistics/,
+short_float,"Short interest, share of float",43.02,%,read 2026-12-26,reported,https://stockanalysis.com/stocks/nne/statistics/,Data site. Another site said about 30%
+cash,Cash and equivalents,406.598,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+st_inv,Short-term investments,156.663,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+cash_total,Cash plus short-term investments,563.261,USD m,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,406.598+156.663
+debt,Borrowings,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Leases of 2.98 are separate
+liab,Total liabilities,13.26,USD m,2026-09-30,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+basic,Shares outstanding,53.981209,m,2026-11-23,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,
+rsu,Restricted stock units,1.479376,m,2026-11-23,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,
+options,Options,0.836,m,2026-11-23,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Average strike was 25.12 at 30 Sep; not counted at 7.90
+warrants,Warrants,2.98565,m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R14.htm,"Average strike 24.73. Only 179,375 at $5.00 count at 7.90"
+full,Full share count used,56.79,m,2026-12-24,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,See share_count.csv
+cps_gross,Cash per full share,9.92,USD,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,563.261/56.79
+cps_net,"Cash less other debts, per full share",9.79,USD,2026-09-30,inference,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,(563.261-7.065)/56.79
+ocf26,Operating cash flow,-33.075,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,After 20.03 of interest income
+capex26,Capital spending,11.659,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+int26,Interest income,20.03,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+rd26,Research and development,21.9,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+ga26,General and administrative,41.2,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+sbc26,Stock pay expense,9.12,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+nl26,Net loss,39.24,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+rev26,Sales,1.201,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,"All from fuel transport, about four months"
+gp26,Gross profit,0.369,USD m,FY2026,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json,
+burn27_lo,"Planned cash use, low",130,USD m,FY2027 (Oct 2026-Sep 2027),guidance,https://stockanalysis.com/news/pr/172745-nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update/,After about 20 of interest
+burn27_hi,"Planned cash use, high",170,USD m,FY2027 (Oct 2026-Sep 2027),guidance,https://stockanalysis.com/news/pr/172745-nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update/,
+burn27_ill_lo,"Of which Illinois, test facility and long-lead parts",55,USD m,FY2027,guidance,https://stockanalysis.com/news/pr/172745-nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update/,
+burn27_ill_hi,"Of which Illinois, test facility and long-lead parts",70,USD m,FY2027,guidance,https://stockanalysis.com/news/pr/172745-nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update/,
+cps_sep27,"Net cash per share after the plan, middle",6.97,USD,2027-09-30,inference,https://stockanalysis.com/news/pr/172745-nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update/,(556.2-150)/(56.79+1.52). 7.31 to 6.62 at the ends
+unit_cost_lo,Cost of the Illinois reactor,300,USD m,10-K of 2026-11-30,guidance,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Before any tax credit or aid
+unit_cost_hi,Cost of the Illinois reactor,350,USD m,10-K of 2026-11-30,guidance,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Before any tax credit or aid
+unit_kw_lo,"Same, per kW",20000,USD per kW,2026-11-30,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Divided by 15 MWe
+unit_kw_hi,"Same, per kW",23333,USD per kW,2026-11-30,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Divided by 15 MWe
+mwt,Heat output,45,MW thermal,2026,reported,https://www.nrc.gov/docs/ML2609/ML26090A467.pdf,
+mwe,Electric output,15,MW electric,2026,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,Company figure
+enrich,"Fuel enrichment, at most",9.9,%,2026,reported,https://www.nrc.gov/docs/ML2609/ML26090A467.pdf,LEU+
+core_u,"Uranium in the core, less than",1,tonne,2026,reported,https://www.nrc.gov/docs/ML2609/ML26090A468.pdf,Page 2-17
+triso_mkt_lo,TRISO fabrication price assumed by a maker,50,USD m per tonne U,2026,reported,companies/STDN/data/research.md,Links are in that file
+triso_mkt_hi,TRISO fabrication price assumed by a maker,80,USD m per tonne U,2026,reported,companies/STDN/data/research.md,Links are in that file
+fuel_mwh_14m,"Fuel cost per MWh at $14M, $30M, $62M a tonne",35,USD per MWh,,inference,companies/STDN/data/research.md,"0.9 tonne over 362,664 MWh. The 0.9 is assumed; the source says under 1"
+fuel_mwh_30m,"Fuel cost per MWh at $14M, $30M, $62M a tonne",74,USD per MWh,,inference,companies/STDN/data/research.md,"0.9 tonne over 362,664 MWh. The 0.9 is assumed; the source says under 1"
+fuel_mwh_62m,"Fuel cost per MWh at $14M, $30M, $62M a tonne",154,USD per MWh,,inference,companies/STDN/data/research.md,"0.9 tonne over 362,664 MWh. The 0.9 is assumed; the source says under 1"
+cap_mwh_lo,Capital cost per MWh at the Illinois cost,254,USD per MWh,,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,"10%, 40 years, 92% running"
+cap_mwh_hi,Capital cost per MWh at the Illinois cost,296,USD per MWh,,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,"10%, 40 years, 92% running"
+inl_foak,"First 7 MW unit, study",14600,USD per kW,2024,reported,https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf,"Another small design, not KRONOS. Power 325 per MWh"
+inl_noak,"Later unit, study",6000,USD per kW,2024,reported,https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf,Power about 119 per MWh
+lz_gas_lo,Gas combined-cycle power,51,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+lz_gas_hi,Gas combined-cycle power,129,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+lz_peak_lo,Gas peaking power,144,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+lz_peak_hi,Gas peaking power,276,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+lz_nuc_lo,New US nuclear power,175,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+lz_nuc_hi,New US nuclear power,255,USD per MWh,2026,reported,https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf,
+dock,Application docketed,2026-05-18,date,2026-05-18,reported,https://www.nrc.gov/docs/ML2612/ML26120A548.pdf,Docket 50-618
+fse,Final safety evaluation target,2027-05,date,letter of 2026-12-18,guidance,https://www.nrc.gov/docs/ML2634/ML26348B759.pdf,Was September 2027. Depends on university filings
+feis,Final environmental statement target,2027-05,date,letter of 2026-12-18,guidance,https://www.nrc.gov/docs/ML2634/ML26348B759.pdf,A full statement or supplement is now expected
+permit,"Permit, company target",2H 2027,date,2026-12,guidance,https://stockanalysis.com/news/pr/377189-u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-for-university-of-illinois-urbana-champaign-s-construction-permit-application-for-nano-nuclear-s-kronos-mmr/,
+op,"Operation, company target",around 2030,date,2026-12,guidance,https://stockanalysis.com/news/pr/377189-u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-for-university-of-illinois-urbana-champaign-s-construction-permit-application-for-nano-nuclear-s-kronos-mmr/,
+orders,Binding reactor orders,0,count,2026-12-26,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,None disclosed in what was read
+deposits,Customer deposits,0,USD m,2026-12-26,inference,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm,None disclosed in what was read
+cons_27,"Consensus sales, 6 analysts",6.1,USD m,FY2027,consensus,FMP analyst estimates,Read 2026-12-26
+cons_28,"Consensus sales, 5 analysts",8.8,USD m,FY2028,consensus,FMP analyst estimates,
+cons_29,"Consensus sales, 4 analysts",18.2,USD m,FY2029,consensus,FMP analyst estimates,
+cons_30,"Consensus sales, 2 analysts",75.1,USD m,FY2030,consensus,FMP analyst estimates,
+cons_31,"Estimate, 1 analyst",542,USD m,FY2031,consensus,FMP analyst estimates,
+pt,"Average price target, 9 analysts",34.38,USD,read 2026-12-26,consensus,https://stockanalysis.com/stocks/nne/forecast/,"Low 16, high 50"
+nol,Federal tax losses carried forward,75.2,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R23.htm,No expiry
+usnc_px,Price paid for the design,8.5,USD m,2025-01-10,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R19.htm,
+sts_px,"Price of the transport business, up to",13.0,USD m,2026-05-22,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R17.htm,
+rnx_px,Price of the Radnostix site,13.5,USD m,signed 2026-09-28,reported,https://www.sec.gov/Archives/edgar/data/1923891/000149315226045534/form8-k.htm,9.5 cash + 4.0 stock. Not closed
+ins_sales,Officer and director share sales,33.5,USD m,2026-02 to 2026-12,inference,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1923891&type=4,"1.444M shares, added up from Form 4 data (FMP). No open-market purchase"

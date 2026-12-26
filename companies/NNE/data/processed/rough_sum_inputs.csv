@@ -1,0 +1,30 @@
+input,value,unit,basis,reason,source
+price,7.90,USD,reported,24 Dec 2026 close,https://stockanalysis.com/api/symbol/s/nne/history?range=1Y&period=Daily
+cash,563.261,USD m,reported,Cash 406.598 plus short-term investments 156.663 at 30 Sep 2026,https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json
+liabilities_counted,7.065,USD m,inference,Total liabilities 13.259 less leases 2.979 less STS shares owed 3.215 (those are counted as shares),https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R24.htm
+full_shares,56.79,m,inference,"53.981 basic (23 Nov) + 1.479 stock units + 0.066 net from $5 warrants + 0.759 STS shares ($6.0M at 7.90) + 0.506 Radnostix shares ($4.0M at 7.90)",https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm
+discount_rate,12%,a year,judgment,Two points above the guide's start: no reactor sales. Same as the NuScale sum,shared/MODEL_GUIDE.md
+stock_pay,12,USD m a year,inference,FY2026 expense 9.1 and grants 16.7. Head count is rising,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/R14.htm
+cash_ratio,computed,x,inference,What the market pays today for $1 of net cash. Kept for cases with no business (as for NuScale),this file
+other_assets,35,USD m,inference,Design 8.5 + STS up to 13.0 + Radnostix 13.5 at cost. Only in A1 and A2,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm
+illinois_net_cost,325,USD m,guidance,Middle of 300 to 350. I assume a 30% overrun and a 30% tax credit cancel out. Neither is certain,https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm
+A1_cost_path,30/110/60/40/35/30,USD m net,judgment,"Q4 2026, then 2027 to 2031. Permit refused or project stopped; spending is cut but not to zero",judgment
+A2_cost_path,30/140/150/160/130/90,USD m net,judgment,FY2027 plan 130 to 170; Illinois mostly 2028 and 2029 (management); reactor finishes about 2032,https://stockanalysis.com/stocks/nne/transcripts/726341-q4-2026/
+B_cost_path,30/150/165/165/110/90,USD m net,judgment,"As A2 but about on schedule, plus sales staff",judgment
+C_cost_path,30/150/170/160/110/80,USD m net,judgment,On schedule; early gross profit helps from 2030,judgment
+A2_raise,200,USD m,judgment,Cash would run out in 2030 or 2031 without it. Sold in 2029,judgment
+B_raise,400,USD m,judgment,Funds first orders and working capital. Sold in 2029,judgment
+C_raise,700,USD m,judgment,Factory and working capital. Sold in 2029,judgment
+B_customer_money,50,USD m,judgment,Deposits on two units,judgment
+C_customer_money,200,USD m,judgment,Deposits on about ten units,judgment
+B_sales_2031,120,USD m,judgment,Fuel transport and services 40 + first two units 80,judgment
+C_sales_2031,500,USD m,judgment,Ten units in work at 45 each a year + services 50. One analyst's 2031 figure is 542,FMP analyst estimates read 26 Dec 2026
+B_growth,35%/30%,2031/2032,judgment,Second and third site,judgment
+C_growth,50%/45%,2031/2032,judgment,Fleet order phase,judgment
+B_margins,20%/0%,gross/operating,judgment,First units earn little. X-energy still has a gross loss,screen/ideas/XE.md
+C_margins,25%/5%,gross/operating,judgment,NuScale's 2021 deck gave 20% to 25% gross on modules,companies/SMR/data/research.md
+industry_ratio,none,x,rule,No five listed reactor makers with real sales. So no adjustment under the guide,shared/MODEL_GUIDE.md
+odds_A1,18%,,judgment,10% no permit by end 2028; 8% permit but project stopped for cost,judgment
+odds_A2,62%,,judgment,Permit and spending but no real order by 2031,judgment
+odds_B,14%,,judgment,Same as NuScale's first-plant case,judgment
+odds_C,6%,,judgment,"Below NuScale's 8%: no approved design, not chosen by the Army or the Air Force's reactor programs",judgment

@@ -280,7 +280,7 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Name | What it does | Price | State |
 |---|---|---|---|
 | Kodiak AI (KDK, Nasdaq) | Trucks that drive with nobody in the cab | $1.455 | Full research under way. An older rough range is $1.37 to $1.81. New: its driverless Dallas to Houston service started in December. It needs new money by mid-2027 |
-| NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | Full research under way. Rough range $5.36 to $8.25. Permit likely in 2027, but no binding orders, and the first reactor is due about 2030 |
+| NANO Nuclear (NNE, Nasdaq) | Very small reactors | $7.90 | **Too dear after [research](../../companies/NNE/data/research.md).** Rough range $1.85 to $2.90; $4.25 to $6.48 on much kinder odds. Its $9.79 a share of cash is not a cushion: the plan spends it on a first reactor that it will not own. Look again after a paid order |
 | Zentalis (ZNTL, Nasdaq) | A cancer pill | $1.24 | Fairly priced for its odds: rough range $1.20 to $1.31 before a trial result in the first half of 2027. Not a frontier company |
 | Satellogic (SATL, Nasdaq) | Daily pictures of the whole Earth | $2.71 | Rough range $1.76 to $2.56. Look again if new satellites work or the price falls |
 | Ocugen, ProKidney | Eye gene therapy; a patient's own kidney cells | $0.87; $1.26 | Too dear for the odds; both need much more money |
