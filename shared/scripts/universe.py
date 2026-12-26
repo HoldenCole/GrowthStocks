@@ -70,6 +70,8 @@ U = {  # ticker: (name, CIK, StockAnalysis symbol, currency, theme ETF for relat
  'DUG':  ('DUG Technology', None, 'a/ASX-DUG', 'AUD', 'SPY'),
  'PARRO':('Parrot', None, 'a/EPA-PARRO', 'EUR', 'ITA'),
  '7777': ('3-D Matrix', None, 'a/TYO-7777', 'JPY', 'XBI'),
+ 'CDXS': ('Codexis', 1200375, 's/CDXS', 'USD', 'XBI'),
+ 'ACE':  ('Acusensus', None, 'a/ASX-ACE', 'AUD', 'SPY'),
  'KROS': ('Keros Therapeutics', 1664710, 's/KROS', 'USD', 'XBI'),
  'IMCR': ('Immunocore', 1671927, 's/IMCR', 'USD', 'XBI'),
  'PRTA': ('Prothena', 1559053, 's/PRTA', 'USD', 'XBI'),
