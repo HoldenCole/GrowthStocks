@@ -1,0 +1,78 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+px_last,Share price close,81800,KRW,2026-12-24,reported,https://stockanalysis.com/quote/kosdaq/237690/statistics/,daily file shared/data/raw/px_237690.json
+px_52w_high,52-week high (intraday),172100,KRW,2026-04-28,reported,https://stockanalysis.com/quote/kosdaq/237690/statistics/,from shared/data/raw/px_237690.json
+px_52w_low,52-week low (intraday),68900,KRW,2026-11-04,reported,https://stockanalysis.com/quote/kosdaq/237690/statistics/,from shared/data/raw/px_237690.json
+px_5y_low,Low since Dec 2021 (intraday),59900,KRW,2024-01-19,reported,https://stockanalysis.com/quote/kosdaq/237690/statistics/,from shared/data/raw/px_237690.json
+adv_20d_krw,"Average daily value traded, 20 days",7171692270,KRW,2026-12-24,inference,https://stockanalysis.com/quote/kosdaq/237690/statistics/,"volume x close, from the price file"
+shares_issued,Shares issued,20876638,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+shares_treasury,Treasury shares,0,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+cb2_open,"Convertible bond 2, face value held by outsiders",21550214336,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,0% coupon; due 2028-08-09; holders can ask for cash every 6 months
+cb2_price,"Convertible bond 2, conversion price",79648,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"was cut to 71,684 in Feb 2024, back to 79,648 in Aug 2024"
+cb2_shares,Shares from convertible bond 2,270568,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+cb2_held,"Convertible bond 2 bought back and still held by the company, face value",29550000000,KRW,2026-08-10,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811900409,board will decide later; it can be sold on
+cb2_held_shares,Shares if the held bonds were sold on and converted,371007,shares,2026-08-10,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811900409,"29.55B / 79,648"
+options_total,Staff options outstanding,205210,shares,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"exercise prices 98,785 to 155,000; none worth using at 81,800"
+shares_diluted,Fully diluted shares,21352416,shares,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,issued + bond + all options
+shares_diluted_max,Fully diluted shares if held bonds are sold on,21723423,shares,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+shares_end_2025,Shares issued,20701684,shares,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,
+shares_end_2024,Shares issued,20152888,shares,2024-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,
+cash,Cash and cash equivalents,78420000000,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,exact figure in accounts.csv
+funds,Funds held at fair value,53450000000,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+loans,Short-term loans,30370000000,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+mcap,Market value on issued shares,1707708988400,KRW,2026-12-24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"20,876,638 x 81,800"
+ev,Enterprise value,1627758988400,KRW,2026-12-24,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,market value less cash and funds plus loans and bond face value; leases left out
+sales_9m26,Sales,273023000000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+sales_q326,Sales,97578000000,KRW,Q3 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+gm_q326,Gross margin,37.7,%,Q3 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,36.772 / 97.578
+gm_q325,Gross margin,45.2,%,Q3 2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+opm_9m26,Operating margin,16.7,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+oligo_q326,Oligonucleotide sales,69000000000,KRW,Q3 2026,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/1988/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_26.3Q.pdf?download=1,+0.6% on a year before
+oligo_com_q326,"Oligonucleotide sales, drugs on sale",49700000000,KRW,Q3 2026,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/1988/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_26.3Q.pdf?download=1,+45.6%
+oligo_cli_q326,"Oligonucleotide sales, drugs in trials",19300000000,KRW,Q3 2026,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/1988/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_26.3Q.pdf?download=1,-44.1%
+hbv_lot_q325,One hepatitis B trial batch in the year-ago quarter,22200000000,KRW,Q3 2025,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/1778/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_IR_%2825.11%29.pdf?download=1,page 4
+rd_9m26,Research and development expense,21885000000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,all expensed; none put on the balance sheet
+sbc_9m26,Stock pay,1542000000,KRW,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+sbc_2025,Stock pay,1541579000,KRW,FY2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,
+sbc_2024,Stock pay,3191678000,KRW,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,"plus 54,078,000 at a closed US unit"
+fcf_9m26,Free cash flow,90200000000,KRW,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"115.36 less 25.17; 53.5 of it is a rise in other current liabilities, most likely prepayments"
+fcf_9m25,Free cash flow,-6200000000,KRW,9M 2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+fcf_2025,Free cash flow,-33296000000,KRW,FY2025,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,13.989 less 47.072 less 0.214
+fcf_2024,Free cash flow,26227000000,KRW,FY2024,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,109.451 less 82.806 less 0.419
+fcf_2023,Free cash flow,-42145000000,KRW,FY2023,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,1.298 less 43.244 less 0.199
+inventory,Inventories,211460000000,KRW,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,169.47B at end 2025
+backlog,Order book,325000000,USD,2026-09-30,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/2002/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_IR_%2826.10%29.pdf?download=1,page 5; 77% drugs on sale
+backlog_2025,Order book,223000000,USD,2025-12-31,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/2002/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_IR_%2826.10%29.pdf?download=1,
+backlog_2024,Order book,174000000,USD,2024-12-31,reported,https://www.stpharm.co.kr/ko/ir/ir-materials/download/2002/%E3%80%8C%EB%B0%98%EC%B6%9C%E3%80%8D%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C_IR_%2826.10%29.pdf?download=1,
+backlog_dart_usd,"Open orders in the filing, dollar part",305348000,USD,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+backlog_dart_chf,"Open orders in the filing, franc part",16804000,CHF,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+fcf_2022,Free cash flow,-53600000000,KRW,FY2022,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240315000818,7.0 less 60.5 less 0.2
+fcf_2021,Free cash flow,-44600000000,KRW,FY2021,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240315000818,7.3 less 51.8 less 0.1
+backlog_blood,Open blood cancer orders,39144000,USD,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"7,553+10,618+13,285+7,688 thousand; disease from filing 20251114002347"
+cust_n_2024,Customer N (fits Novartis) share of sales,25.34,%,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002070,
+cust_g_2024,Customer G (fits Geron) share of sales,20.67,%,FY2024,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250814002070,
+cust_n_q125,Customer N (fits Novartis) share of sales,50.35,%,Q1 2025,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250515002354,
+backlog_top4,Share of dollar orders in the four largest lines,49.1,%,2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,59.896+52.050+20.803+17.211 over 305.348
+cust_a,Largest customer share of sales,27.73,%,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+cust_b,Second customer share of sales,18.4,%,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,
+cust_top5,Five largest customers share of sales,69.31,%,9M 2026,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,27.73+18.40+9.91+8.68+4.59
+cap_oligo,Oligonucleotide capacity,1.68,tonnes a year,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,20 kg batch x 84 batches
+cap_oligo_2025,Oligonucleotide capacity,0.75,tonnes a year,2025-12-31,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260602000343,"30 kg x 25 batches, before plant 2 counted"
+util_oligo,Use of oligonucleotide capacity,77.7,%,9M 2026,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"days used / days open; printed figure. 875 / 1,308 days is 66.9%, so the printed figure is weighted by line"
+cap_goal,Oligonucleotide capacity after phase 2,7,tonnes a year,2029,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251224900515,top of a 2.3 to 7 tonne range; phase 2 not yet approved
+plant2_cost,"Cost of plant 2, phase 1",118160000000,KRW,2025-12-24,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251224900515,
+goal_2028,Sales goal,500000000000,KRW,FY2028,guidance,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250930900984,at least
+holder_parent,Dong-A Pharmaceutical (group parent) stake,29.2,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"6,096,552 shares"
+holder_chief,Group chief stake,7.31,%,2026-09-30,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,"1,525,657 shares"
+holder_nps,National Pension Service stake,5.77,%,2026-09-07,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000241,
+foreign,Foreign ownership,11.97,%,2026-07-10,reported,https://stock.pstatic.net/stock-research/company/57/20260713_company_506574000.pdf,"Hana broker note, 13 July 2026"
+cons_sales_26,Consensus sales,413300000000,KRW,FY2026,consensus,https://stockanalysis.com/quote/kosdaq/237690/forecast/,
+cons_sales_27,Consensus sales,499300000000,KRW,FY2027,consensus,https://stockanalysis.com/quote/kosdaq/237690/forecast/,
+cons_eps_26,Consensus earnings per share,2370,KRW,FY2026,consensus,https://stockanalysis.com/quote/kosdaq/237690/forecast/,
+cons_eps_27,Consensus earnings per share,3690,KRW,FY2027,consensus,https://stockanalysis.com/quote/kosdaq/237690/forecast/,
+brk_sales_26,"Average of 8 brokers, sales",415400000000,KRW,FY2026,consensus,https://dealsite.co.kr/articles/171659,
+brk_op_26,"Average of 8 brokers, operating profit",70400000000,KRW,FY2026,consensus,https://dealsite.co.kr/articles/171659,
+ttm_sales,"Sales, latest 12 months",402124000000,KRW,12M to 2026-09-30,inference,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001993,273.023 + 331.681 - 202.581
+next_results,"Next results, estimated",2027-02-05,date,2027-02-05,inference,https://stockanalysis.com/quote/kosdaq/237690/statistics/,site estimate; last year 9 Feb
+market_2025,"Contract making of oligonucleotides, world",3.02,USD billion,2025,consensus,https://www.mordorintelligence.com/industry-reports/oligonucleotides-cdmo-market,research firm estimate
+market_2031,"Contract making of oligonucleotides, world",9.87,USD billion,2031,consensus,https://www.mordorintelligence.com/industry-reports/oligonucleotides-cdmo-market,21.8% a year
+hiv_fall,"HIV drug STP0404, fall in virus at 600 mg after 10 days",-1.61,log10,2026-10-06,reported,https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006900277,placebo +0.11
