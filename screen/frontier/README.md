@@ -258,6 +258,18 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Integrum (INTEG B, Stockholm) | Artificial legs fixed to the bone, and a version linked to nerves in trials | SEK 12.50 | **Done: Watch, close both ways.** [Memo](../../companies/INTEG/memo.md). Start buying at SEK 8.83 to 11.82. The report of 11 February 2027 decides: 32 or more first operations (44% odds) lift that to 12.11 to 16.25, fewer cut it to 6.51 to 8.70. Tiny (US$35M) and hard to trade |
 | Larimar (LRMR, Nasdaq) | Puts a missing protein back in a rare nerve disease | $2.85 | Look again when the FDA accepts its filing, early 2027 |
 
+## Fourteenth search: the business got better, the price got worse
+
+[Full page](improving.md), [all inputs](improving.csv). It tried 13,958 companies and read 559 new ones. **The pattern itself failed its test:** over three years, such companies did 17 points worse than their peers in the middle. So it is a way to find names, not a reason to buy. None is a clear buy. The ranges are quick sums.
+
+| Name | What it does | Price | State |
+|---|---|---|---|
+| Arrowhead (ARWR, Nasdaq) | Drugs that switch off single genes | $44.27 | Full research under way. Two large trials met every goal; FDA decision due 2 May 2027 |
+| Park Systems (140860, KOSDAQ) | Microscopes that feel single atoms, for chip factories | ₩162,800 | Full research under way. Orders are above sales, but profit fell |
+| Ultragenyx (RARE, Nasdaq) | One-time gene therapies for rare childhood diseases | $18.76 | Full research under way. Two were approved this fall; it owes $1.2B to royalty buyers |
+| Myomo (MYO, NYSE American) | A powered arm brace that reads muscle signals | $0.84 | Full research under way. Worth only about $41M; fewer new patients are coming in |
+| Elsight (ELS, Australia) | Keeps drones connected far away | A$1.32 | Look again at its January update: third-quarter sales missed its own plan |
+
 ## Are my valuations too low?
 
 Yes, somewhat. [calibration.md](calibration.md) compares 57 models with 3,404 past cases, [calibration_check.md](calibration_check.md) is a second reader's check, and [multiples.md](multiples.md) finds the cause.
