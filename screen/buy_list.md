@@ -8,7 +8,7 @@
 
 **Added later on 26 December: Myomo (MYO), $0.84. Wait.** The rule says Start buying ($0.81 to $1.08) against a value of $0.93, but the stricter test says Watch, one of two outside readers would not buy, and good news in the March report has only 25% odds. The chance of losing half is about 50%. At most 0.5% of a portfolio. [Memo](../companies/MYO/memo.md). The tables below cover the first twelve only.
 
-**Changed later on 26 December: US shares first, then Europe, then Japan.** The first steps are now PODD 2.3%, KURN 1.8% (was 2.0%), 7777 1.5% (was 1.9%), and KROS 0.9% if at all. KROS trades in the US but stays last, because the case for it is the weakest of the four. Among those to wait for, TMDX and AIRO now come before XVIVO. No US size was raised: the preference does not make a stock safer. The current order is in [buy_order.json](../shared/buy_order.json). The tables below show the order on the merits alone.
+**Changed later on 26 December: US shares first, then Switzerland, the rest of Europe, and Japan last.** The first steps are now PODD 2.3%, KURN 1.9% (was 2.0%), 7777 1.5% (was 1.9%), and KROS 0.9% if at all. KROS trades in the US but stays last, because the case for it is the weakest of the four. Among those to wait for, TMDX and AIRO now come before XVIVO. No US size was raised: the preference does not make a stock safer. The current order is in [buy_order.json](../shared/buy_order.json). The tables below show the order on the merits alone.
 
 ## 1. The twelve, in my order
 

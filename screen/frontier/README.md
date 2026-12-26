@@ -22,7 +22,7 @@ Values, signals and shared risks for the modelled names are in [summary.md](../.
 
 **Ruled out by country.** Since 24 December 2026 the list takes only companies run from the US, Australia, Europe, Japan or South Korea. That removes [Pony AI](../ideas/PONY.md) and [Hesai](../ideas/HSAI.md) (China) and [NextVision](../ideas/NXSN.md) (Israel). The theme pages were written before that rule.
 
-**Order of preference.** Since 26 December 2026 US-traded shares come first, then Europe, then Australia and South Korea, then Japan. The score is multiplied by 1.00, 0.90, 0.85 and 0.80 (`shared/dashboard_rules.json`, "regions"). The buy signal does not change. New searches start in the US.
+**Order of preference.** Since 26 December 2026 US-traded shares come first, then Switzerland, the rest of Europe, Australia and South Korea, and Japan last. The score is multiplied by 1.00, 0.95, 0.90, 0.85 and 0.80 (`shared/dashboard_rules.json`, "regions"). The buy signal does not change. New searches start in the US.
 
 **Held back**
 - [Cerebras](../ideas/CBRS.md): real and growing fast, but worth about $41B, above the small and mid cap limit.

@@ -28,7 +28,8 @@
  "price_score": {"full": 0.6, "zero": 2.5},
 "regions": [
   {"name": "the US", "x": 1.0, "cur": ["USD"]},
-  {"name": "Europe", "x": 0.9, "cur": ["EUR", "CHF", "SEK", "NOK", "DKK", "CZK", "PLN", "GBP"]},
+  {"name": "Switzerland", "x": 0.95, "cur": ["CHF"]},
+  {"name": "the rest of Europe", "x": 0.9, "cur": ["EUR", "SEK", "NOK", "DKK", "CZK", "PLN", "GBP"]},
   {"name": "Australia and South Korea", "x": 0.85, "cur": ["AUD", "KRW"]},
   {"name": "Japan", "x": 0.8, "cur": ["JPY"]}
 ],
