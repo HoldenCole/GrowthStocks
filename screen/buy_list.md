@@ -95,7 +95,7 @@ Seven have an event file and a date within 100 days. "Half" means the first step
 | KURN | 57% | CHF 25.90–34.53 | 11.66–15.55 | 23% | Half now, close call |
 | 7777 | 50% | ¥365–531 | 290–422 | 2% | Half now, clearest |
 | PODD | 50% | $203–288 | 90.5–128 | 28% | Half now, close call |
-| TMDX | 68% | $90.5–121 | 58.6–78.2 | 16% | Wait: good news is worth $101, about the price |
+| TMDX | 68% | $92.1–123 | 59.6–79.6 | 16% | Wait: good news is worth $101, about the price |
 | AIRO | 39% | $4.94–7.64 | 2.14–3.23 | 43% | Wait: poor news is likelier |
 | DUG | 45% | A$1.31–2.01 | 1.02–1.57 | 36% | Skip |
 | NVCR | 42% | $14.49–19.74 | 7.81–10.65 | 45% | Skip |

@@ -14,7 +14,7 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 6 | [TransMedics (TMDX)](companies/TMDX/writeup.docx) | $98.80 | Start buying | $80.20 to $106.93 | $60.31 to $80.20 | $73.38 to $97.84 | 10% |
 | 7 | [Ouster (OUST)](companies/OUST/writeup.docx) | $28.91 | Too dear | $13.89 to $18.53 | $11.40 to $13.89 |  | 1% |
 | 8 | [LightPath Technologies (LPTH)](companies/LPTH/writeup.docx) | $7.13 | Watch | $4.66 to $6.21 | $3.58 to $4.66 | $4.24 to $5.66 | 9% |
-| 9 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $18.61 to $24.82 | $15.24 to $18.61 |  | -2% |
+| 9 | [nLIGHT (LASR)](companies/LASR/writeup.docx) | $42.23 | Too dear | $18.98 to $25.30 | $15.51 to $18.98 |  | -1% |
 | 10 | [Electro Optic Systems (EOS)](companies/EOS/writeup.docx) | A$7.52 | Watch | A$4.82 to A$6.51 | A$3.62 to A$4.82 | A$4.43 to A$6.06 | 9% |
 | 11 | [Mobia Medical (MOBI)](companies/MOBI/writeup.docx) | $18.66 | Too dear | $8.66 to $13.70 | $6.50 to $8.66 |  | 1% |
 | 12 | [DUG Technology (DUG)](companies/DUG/writeup.docx) | A$1.70 | Start buying | A$1.15 to A$1.77 | A$0.86 to A$1.15 | A$1.01 to A$1.58 | 13% |
@@ -38,17 +38,17 @@ Prices are closes: US dollars 2026-12-24; Australian dollars 2026-12-24; euros 2
 | 30 | [CRISPR Therapeutics AG (CRSP)](companies/CRSP/writeup.docx) | $40.21 | Too dear | $17.48 to $23.31 | $13.79 to $17.48 | $14.61 to $19.48 | -4% |
 | 31 | [Standard Nuclear (STDN)](companies/STDN/writeup.docx) | $7.68 | Too dear | $2.67 to $3.57 | $2.17 to $2.67 |  | -6% |
 | 32 | [Joby Aviation (JOBY)](companies/JOBY/writeup.docx) | $3.60 | Watch | $1.40 to $1.87 | $1.07 to $1.40 | $1.09 to $1.48 | -5% |
-| 33 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
-| 34 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $19.97 | Too dear | $7.20 to $9.60 | $5.53 to $7.20 |  | -6% |
-| 35 | [Amprius Technologies (AMPX)](companies/AMPX/writeup.docx) | $8.23 | Too dear | $1.39 to $1.88 | $1.04 to $1.39 |  | -15% |
-| 36 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $9.17 to $12.22 | $6.88 to $9.17 |  | -2% |
+| 33 | [Voyager Technologies (VOYG)](companies/VOYG/writeup.docx) | $23.05 | Too dear | $9.53 to $13.17 | $7.15 to $9.53 |  | 0% |
+| 34 | [Silex Systems (SLX)](companies/SLX/writeup.docx) | A$3.19 | Too dear | A$1.16 to A$1.82 | A$0.87 to A$1.16 |  | -6% |
+| 35 | [Firefly Aerospace (FLY)](companies/FLY/writeup.docx) | $19.97 | Too dear | $7.20 to $9.60 | $5.53 to $7.20 |  | -6% |
+| 36 | [Amprius Technologies (AMPX)](companies/AMPX/writeup.docx) | $8.23 | Too dear | $1.39 to $1.88 | $1.04 to $1.39 |  | -15% |
 | 37 | [Quantinuum (QNT)](companies/QNT/writeup.docx) | $64.02 | Too dear | $5.91 to $7.88 | $5.39 to $5.91 |  | -30% |
 | 38 | [Immatics (IMTX)](companies/IMTX/writeup.docx) | $6.44 | Too dear | $2.66 to $3.54 | $2.07 to $2.66 |  | -5% |
-| 39 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $6.62 to $9.17 | $4.96 to $6.62 | $5.15 to $7.13 | -10% |
+| 39 | [AST SpaceMobile (ASTS)](companies/ASTS/writeup.docx) | $27.83 | Too dear | $6.75 to $9.41 | $5.06 to $6.75 | $5.33 to $7.34 | -9% |
 | 40 | [Infleqtion (INFQ)](companies/INFQ/writeup.docx) | $9.36 | Too dear | $1.66 to $2.21 | $1.32 to $1.66 |  | -17% |
 | 41 | [StradVision (475040)](companies/475040/writeup.docx) | ₩3,090 | Too dear | ₩1,425 to ₩1,920 | ₩1,068 to ₩1,425 |  | 1% |
 | 42 | [Wave Life Sciences (WVE)](companies/WVE/writeup.docx) | $2.60 | Watch | $1.19 to $1.59 | $1.00 to $1.19 | $0.96 to $1.28 | -3% |
-| 43 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $4.12 to $5.75 | $3.09 to $4.12 |  | -1% |
+| 43 | [Intuitive Machines (LUNR)](companies/LUNR/writeup.docx) | $10.08 | Too dear | $4.20 to $5.91 | $3.15 to $4.20 |  | -0% |
 | 44 | [Kyverna Therapeutics (KYTX)](companies/KYTX/writeup.docx) | $5.29 | Too dear | $2.01 to $2.68 | $1.70 to $2.01 |  | -7% |
 | 45 | [Oculis Holding (OCS)](companies/OCS/writeup.docx) | $8.34 | Watch | $2.73 to $3.64 | $2.43 to $2.73 | $2.02 to $2.69 | -9% |
 | 46 | [IperionX (IPX)](companies/IPX/writeup.docx) | $12.33 | Too dear | $2.49 to $3.43 | $1.87 to $2.49 |  | -15% |
@@ -99,10 +99,10 @@ The return is what today's price earns if my average five-year price forecast is
 | CRISPR Therapeutics AG | 2 | 3 | 4 | 1 |
 | Standard Nuclear | 2 | 4 | 4 | 1 |
 | Joby Aviation | 2 | 4 | 3 | 1 |
+| Voyager Technologies | 2 | 4 | 2 | 1 |
 | Silex Systems | 2 | 4 | 2 | 1 |
 | Firefly Aerospace | 2 | 4 | 3 | 1 |
 | Amprius Technologies | 3 | 4 | 3 | 1 |
-| Voyager Technologies | 2 | 4 | 2 | 1 |
 | Quantinuum | 2 | 4 | 4 | 1 |
 | Immatics | 2 | 3 | 3 | 1 |
 | AST SpaceMobile | 2 | 5 | 2 | 1 |
@@ -147,7 +147,7 @@ Stocks on the same line can fall for the same reason. Bold means the case depend
 | One trial decides | **DTIL**, **OCS**, **IMTX**, **PYC**, **504A**, **304360**, **CU6**, **FDMT**, **ALLO**, **RNAC**, **WVE**, **PRTA**, **KROS**, **SCTX**, NTLA, ONWD, KYTX, IMCR | The results are not linked to each other, but each can take most of the value away in a day. Several small positions are safer here than one large one. |
 | Engineered immune cells cause deaths | **KYTX**, **ALLO**, RNAC | Both companies in bold give patients engineered immune cells. Several rivals stopped or paused trials after deaths in 2026, and the FDA can stop a whole class at once. Cartesian's cells use a shorter-lived method without chemotherapy, but it treats the same muscle disease as Kyverna. |
 
-**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, FLY and VOYG 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.74, OUST and LPTH 0.73, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, VOYG and ASTS 0.73. The average pair is 0.25.
+**Pairs that moved together most** in weekly prices over the last year (1 = always together): FLY and LUNR 0.81, VOYG and FLY 0.80, VOYG and LUNR 0.76, PL and LUNR 0.75, 475040 and 304360 0.74, OUST and LPTH 0.73, NTLA and CRSP 0.73, PL and FLY 0.73, FLY and ASTS 0.73, VOYG and ASTS 0.73. The average pair is 0.25.
 
 ## Off the list
 
