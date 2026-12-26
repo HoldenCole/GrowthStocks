@@ -74,6 +74,8 @@ def newer_report(t,last):
 def sig(v): return float(f'{v:.6g}') if isinstance(v,(int,float)) else None
 def company(t):
     c=ROOT/f'companies/{t}'; P=c/'data/processed'; R=json.loads((P/'results.json').read_text()); T=technicals.run(t,write=False); S=json.loads((c/'scorecard.json').read_text())
+    bad=[k for k,v in S['ranks'].items() if not 1<=v['score']<=5]
+    if bad: raise SystemExit(f'{t}: scores must run from 1 to 5: {bad}')
     k=usd(U[t][3]); z=R['zone']; p0=R['price']; fy=R['fyl']; f0=int(re.search(r'\d+',fy[0])[0])
     ha=R['hist']['A']; hq=R['hist']['Q']; ad=sorted(ha['Total revenue']); lab={d:f'FY{f0-len(ad)+i}' for i,d in enumerate(ad)}
     fin={'years':[lab[d] for d in ad]+fy,'na':len(ad),'q':sorted(hq.get('Total revenue',{}))[-8:],'m':{}}
