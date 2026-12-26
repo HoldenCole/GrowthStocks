@@ -162,6 +162,22 @@ Middle values are up to 0.07 higher and are in the file. The 2021 start is the w
 - **A multiple cannot do it alone.** Check two more things. Bear shares should grow at least 1.2 times (1.5 for the small loss-makers). And the bear's five-year worth should land near the row above for its odds. If it is far off, look at bear sales first.
 - **One bear point cannot give the chance of losing half.** It says 0% or all of the odds. In the worst third, just over half lost half or more. So split the bear's odds when you state that chance: 23% of them for an earner, 48% for a larger loss-maker, 84% for a small one, and 100% above 20 times sales. Put that part at 0.2 of today's price and the rest at the value that keeps the bear's average. With 33% odds this gives 8%, 16% and 28%, against 8%, 17% and 36%. The small loss-makers need bear odds near 40%.
 
+**Do industries keep selling above or below the formula? A little.** Tested on the past pool only, 26 December 2026, 01:42 UTC. For each row I took the middle ratio of actual EV/sales to the formula among at least five other companies with the same industry code.
+
+| Industry ratio taken | Best weight | Typical miss: none / one third / half / all |
+|---|---|---|
+| Same year (3-digit codes, 1,489 rows) | 0.56 (0.35 to 0.80) | 1.51 / 1.50 / 1.50 / 1.52 |
+| **Five years earlier (3-digit codes, 1,080 rows)** | **0.41 (-0.02 to 0.82)** | **1.58 / 1.58 / 1.58 / 1.58** |
+
+- The weights compare an industry with the whole pool in the same year. The plain ratio five years earlier, market mood included, was no help at all (weight -0.04).
+- **Other groupings, five years on:** 0.24 for 4-digit codes, 0.54 for 2-digit codes, 0.45 for my own grouping. By half of the test years, 3-digit codes give 0.53, then 0.25. There are only seven groups, and drawing whole groups makes the range -0.24 to 0.89.
+- **A third is the careful choice.** It cuts the average squared miss by about 1% and beat no adjustment in 85% of company draws. The typical miss does not change. All of it is no better than none.
+- **Far below or above:** groups under 0.7 (0.63 on average) sold at 0.83 five years later (28 companies in three groups). So a low ratio lasts in part. Groups above 1.4 fell back to about 1.0 in my own grouping, on only 25 companies.
+- **A cliff does not help.** Using the third only outside 0.75 to 1.33 gave the same miss.
+- The market level was 0.93 in March 2026 by a rougher formula, close to 1. So today's ratio can be used as it is.
+
+**For the guide:** "Multiply the formula by (industry ratio) to the power 1/3, always and in both directions, with at least five other companies of the same industry, chosen before you see their ratios; with fewer, do not adjust." Peers at half of the formula then give 0.79 times the formula, not 0.5.
+
 **Our models, looked up only after the rule above was written** (01:20 UTC, current model files, sales over $20M in year five, no drug companies). The typical base case hardly moves (new middle over old 0.99), bulls go up (1.14) and bears go down (0.84). Bulls rise because their margins are high. So the new lookup is not simply lower. These differ from the first table by more than 20% (* = off the list):
 
 - **Base:** 464A -34%, AMBQ -28%, RKLB* -25%, LASR -22%, BLLN +25%, ILMN* +29%, TMDX +30%, MOBI +34%, INFQ +38%, QNT +53%, FRVO +91%.
