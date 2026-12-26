@@ -16,7 +16,7 @@ for n,c in r.C.items():
             cash+=f-pay; new=max(0,c['mincash']-cash); cash+=new; raised+=new
             px=r.PRICE+(p5-r.PRICE)*(i+(q+.5)/4)/5
             out.append([n,f'{y} Q{q+1}',round(f,1),round(pay,1),round(new,1),round(cash,1),round(debt,1),round(new/(px*.9),1)])
-csv.writer(open(r.H/'cash_by_quarter.csv','w',newline='')).writerows([['case','quarter','cash_flow_before_loan_repayment','loan_repaid','shares_sold_for','cash_end','loan_left','new_shares_m']]+out)
+csv.writer(open(r.H/'MODEL_OUTPUT_rough_sum_cash_by_quarter.csv','w',newline='')).writerows([['case','quarter','cash_flow_before_loan_repayment','loan_repaid','shares_sold_for','cash_end','loan_left','new_shares_m']]+out)
 for o in out: print(*o)
 T=[]
 def f(l,z): T.append([l]+[round(a,2) for a in z]+[r.word(z)]); print(l,[round(a,2) for a in z],r.word(z))

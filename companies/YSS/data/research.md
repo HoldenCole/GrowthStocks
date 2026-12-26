@@ -28,7 +28,7 @@ Read 24 to 26 December 2026. Price $4.14 ([24 December close][hx]). CIK 00020865
 - Price and terms of the Outlook Industries deal, and value of the classified contract.
 - What the state of the dropped T1DES contract will cost.
 - An independent check of satellite health. The agency's own page was closed to the reader (403).
-- Prices for Blue Canyon and Sierra Space as companies.
+- A price for Sierra Space as a company.
 - Two of ten Tranche 0 satellites: launch not traced.
 - Other company filings of 2026 that named legal and board changes were not all opened.
 
@@ -38,7 +38,7 @@ Read 24 to 26 December 2026. Price $4.14 ([24 December close][hx]). CIK 00020865
 |---|---|---|---|---|---|---|---|
 | Sales | 106.3 | 83.8 | 90.8 | 105.3 | 116.3 | 92.5 | 84.2 |
 | Gross margin | 23% | 11% | 22% | 20% | 19% | 24% | 18% |
-| Operating result | -6.6 | -21.2 | -25.7 | -5.0 | -110.5 | -41.3 | -808.5 |
+| Operating result | -6.6 | -21.2 | -25.7 | -17.1 | -110.5 | -41.3 | -808.5 |
 | Adjusted EBITDA | 5.5 | -8.9 | -3.4 | -1.4 | -3.6 | -9.5 | -27.6 |
 | Cash after equipment | -80.7 | -20.4 | 8.6 | -37.7 | -86.6 | -103.5 | -66.0 |
 
@@ -46,10 +46,10 @@ Read 24 to 26 December 2026. Price $4.14 ([24 December close][hx]). CIK 00020865
 |---|---|---|---|---|
 | Sales | 238.1 | 253.5 | 386.2 | 293.1 |
 | Gross margin | 23% | 13% | 20% | 20% |
-| Operating result | -42.9 | -91.8 | -58.6 | -960.2 |
+| Operating result | -46.1 | -92.0 | -70.7 | -960.2 |
 | Cash after equipment | -2.8 | 13.6 | -130.2 | -256.0 |
 
-Sources: [SEC data][x], [cash flows][cf], [Q3 release][rel]. Q4 2025 is the year less nine months. More lines: [quarters.csv](processed/quarters.csv).
+Sources: [SEC data][x], [cash flows][cf], [Q3 release][rel]. Q4 2025 is the year less nine months. **Corrected 26 December 2026:** the yearly operating results left out deal costs (3.3, 0.2 and 12.1). They now match the [annual report][k]. More lines: [quarters.csv](processed/quarters.csv).
 
 - **The $749.7M write-off is not cash.** It is goodwill from the sponsor's purchase of York. The company names three causes: the August forecast cut, doubt about awards after 2026, and the falling share price. Goodwill of $322.5M is left. [Q3 report][q3]
 - **Q1 2026 holds $84.7M of stock pay** set off by the listing. [Stock note][r16]
@@ -122,7 +122,8 @@ Links: [forecast_record.csv](processed/forecast_record.csv). York has been liste
 | 372.5 | **426.9** | 501.8 | 555.0 | 617.0 | 676.8 | 723.0 | 758.5 |
 
 - December 2026 needs only $79.5M in Q4, so it should pass (*inference*).
-- York must also hold $105M of cash plus open credit. It may switch to a test of debt against profit, but it has no profit. [Loan note][r13]
+- York must also hold $105M of cash plus open credit. It may switch by letter to a test of debt against profit, but it has no profit. [Loan note][r13]
+- **A miss can be cured with new shares.** The money counts as sales in the test. At most two quarters in four, and five in all. Lenders must wait until 15 business days after the certificate is due, so to about mid-June 2027. [Loan agreement, section 7.02][ca]
 - The company says cash would cover the loan and the business after it.
 - The loan is backed by all assets. It costs the market rate plus 3 points and ends in November 2029.
 - **Full count 138.0M:** 135.2M out, 1.8M restricted, 1.0M stock units. No options or warrants. One class. [Notes][r16]
@@ -142,7 +143,7 @@ Links: [forecast_record.csv](processed/forecast_record.csv). York has been liste
 
 Source: [deals note][r10]. **York spent $183M of cash on companies in nine months, and the sponsor owned stakes in two of them.** Their forms show the sponsor's shares valued at $34. [deals.csv](processed/deals.csv), [insiders.csv](processed/insiders.csv)
 
-**What others paid, over sales:** Terran Orbital 3.3 ([about $450M with debt][to] over [$135.9M][td] of 2023 sales; holders got $0.25 a share), Maxar 4.0. Private rounds of [Apex][ap] ($2.3B) and [K2][k2] ($6.8B) are far higher on weak sales figures.
+**What others paid, over sales:** Space Systems/Loral 0.8 ([$875M in 2012, at a 14% margin before wear][ssl]), Lanteris 1.3 ([$800M, 2026][lan]), Blue Canyon 3.9 ([$620M, 2026][bct]), Terran Orbital 3.3 ([about $450M with debt][to] over [$135.9M][td] of 2023 sales; holders got $0.25 a share), Maxar 4.0. Private rounds of [Apex][ap] ($2.3B) and [K2][k2] ($6.8B) are far higher on weak sales figures.
 
 **Would someone buy York?** At 3.3 times sales it would fetch about $1.3B plus net cash, less $261M to old owners: about $8.80 a share (*inference*). But the sponsor decides, and Terran's holders got almost nothing.
 
@@ -152,7 +153,7 @@ Source: [deals note][r10]. **York spent $183M of cash on companies in nine month
 |---|---|
 | Selling and office | 50.3 |
 | Research | 9.5 |
-| Of which stock pay | up to 7.9 |
+| Stock pay, on its own line | 7.9 |
 | Write-off of bought technology | 12.8 |
 | Depreciation | 3.7 |
 
@@ -179,7 +180,7 @@ Selling and office cost rose 60% in a year while sales fell 7%. The company says
 | Tranche 2 Beta, harder radios | none | Lockheed 22.7, Northrop 20.4, Rocket Lab 28.6 |
 | Tranche 2 Gamma | 17.0 | Tyvak 25.4, canceled |
 | Tranche 3 missile sensors, not comparable | none | Northrop 42.4 to Lockheed 61.1 |
-| Data network | none | SpaceX about [11.5][qs] (estimate) |
+| Data network | none | SpaceX about [11.5][qs] (estimate). These are small relay satellites for missile tracking, off a running line, so not a like-for-like price |
 
 - **What is truly its own:** price, 42 working satellites in one network, and a plant said to fit 1,000 a year. It shipped about 21 a year. [Prospectus][pr]
 - **What is not:** SpaceX builds at a like price with its own rockets. Rocket Lab won missile-sensor work that York did not.
@@ -218,6 +219,7 @@ A Tranche 2 Alpha satellite sells for about $10.0M. At a 40% margin after materi
 [r9]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R9.htm
 [r10]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R10.htm
 [r13]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R13.htm
+[ca]: https://www.sec.gov/Archives/edgar/data/2086587/000119312525284187/d941199dex101.htm
 [r14]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R14.htm
 [r16]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R16.htm
 [r19]: https://www.sec.gov/Archives/edgar/data/2086587/000162828026073533/R19.htm
@@ -243,6 +245,9 @@ A Tranche 2 Alpha satellite sells for about $10.0M. At a 40% margin after materi
 [ps]: https://ir.yorkspacesystems.com/news/news-details/2026/York-Space-Systems-Wins-Contract-With-New-Classified-Customer/default.aspx
 [nv]: https://ir.yorkspacesystems.com/news/news-details/2026/ALL-SPACE-Secures-Follow-On-U-S--Navy-Orders-for-59-Hydra-MAX-2-Terminals-Expanding-Total-Fleet-to-108/default.aspx
 [fc]: https://stockanalysis.com/stocks/yss/forecast/
+[ssl]: https://www.satellitetoday.com/telecom/2012/06/28/mda-acquires-space-systemsloral-for-875-million/
+[lan]: https://www.sec.gov/Archives/edgar/data/1844452/000119312525263400/d17822dex991.htm
+[bct]: https://www.satellitetoday.com/manufacturing/2026/06/22/mda-space-to-acquire-blue-canyon-from-raytheon-to-reach-us-defense-market/
 [to]: https://techcrunch.com/2024/08/15/lockheed-martin-to-buy-satellite-maker-terran-orbital-in-450m-deal/
 [td]: https://data.sec.gov/api/xbrl/companyfacts/CIK0001835512.json
 [ap]: https://www.satellitetoday.com/manufacturing/2026/06/05/apex-hits-2-3b-valuation-with-latest-funding-raise/

@@ -1,0 +1,2121 @@
+{
+ "rows": [
+  {
+   "key": "now",
+   "label": "Model as it stands",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.05,
+   "fair": 3.35,
+   "start": [
+    2.79,
+    4.45
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "bear1",
+   "label": "Bear case certain",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 1.44,
+   "fair": 1.44,
+   "start": [
+    1.12,
+    1.81
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "base1",
+   "label": "Base case certain",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 2.01,
+   "fair": 2.01,
+   "start": [
+    1.54,
+    2.94
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "bull1",
+   "label": "Bull case certain",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 11.35,
+   "fair": 11.35,
+   "start": [
+    9.66,
+    14.74
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Buy more"
+  },
+  {
+   "key": "idea0",
+   "label": "Without the big idea: its 2 points go back to the bull",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.22,
+   "fair": 3.22,
+   "start": [
+    2.63,
+    4.39
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "idea4",
+   "label": "With the big idea at 4%, taken from the bull",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 2.88,
+   "fair": 3.48,
+   "start": [
+    2.96,
+    4.52
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "peer",
+   "label": "Real satellite makers: the middle of six deals, 1.7, in every case",
+   "cases": [
+    1.47,
+    1.16,
+    7.74
+   ],
+   "weighted": 2.26,
+   "fair": 2.57,
+   "start": [
+    2.2,
+    3.29
+   ],
+   "p5": [
+    2.59,
+    4.07,
+    13.31
+   ],
+   "shares31": [
+    193,
+    293,
+    187
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.72,
+    1.72,
+    1.72
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "peer4",
+   "label": "The middle of the first four deals, 1.5, in every case",
+   "cases": [
+    1.29,
+    0.97,
+    7.25
+   ],
+   "weighted": 2.03,
+   "fair": 2.34,
+   "start": [
+    2.04,
+    2.96
+   ],
+   "p5": [
+    2.27,
+    3.4,
+    11.58
+   ],
+   "shares31": [
+    195,
+    310,
+    192
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "peer7",
+   "label": "With Ball Aerospace: 2.2 in every case",
+   "cases": [
+    1.84,
+    1.57,
+    8.76
+   ],
+   "weighted": 2.74,
+   "fair": 3.04,
+   "start": [
+    2.56,
+    4.0
+   ],
+   "p5": [
+    3.25,
+    5.54,
+    16.92
+   ],
+   "shares31": [
+    189,
+    267,
+    180
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    2.17,
+    2.17,
+    2.17
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "x0.8",
+   "label": "0.8 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    0.61,
+    0.44,
+    5.77
+   ],
+   "weighted": 1.29,
+   "fair": 1.62,
+   "start": [
+    1.38,
+    1.84
+   ],
+   "p5": [
+    1.07,
+    1.54,
+    6.34
+   ],
+   "shares31": [
+    209,
+    399,
+    213
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    0.64,
+    0.8,
+    0.8
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x1.0",
+   "label": "1.0 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    0.73,
+    0.58,
+    6.18
+   ],
+   "weighted": 1.46,
+   "fair": 1.78,
+   "start": [
+    1.6,
+    2.13
+   ],
+   "p5": [
+    1.29,
+    2.02,
+    7.79
+   ],
+   "shares31": [
+    205,
+    366,
+    206
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    0.8,
+    1.0,
+    1.0
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x1.5",
+   "label": "1.5 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    1.04,
+    0.97,
+    7.25
+   ],
+   "weighted": 1.9,
+   "fair": 2.22,
+   "start": [
+    1.95,
+    2.78
+   ],
+   "p5": [
+    1.85,
+    3.4,
+    11.58
+   ],
+   "shares31": [
+    199,
+    310,
+    192
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.2,
+    1.5,
+    1.5
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "x2.0",
+   "label": "2.0 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    1.37,
+    1.41,
+    8.37
+   ],
+   "weighted": 2.38,
+   "fair": 2.69,
+   "start": [
+    2.3,
+    3.48
+   ],
+   "p5": [
+    2.42,
+    4.97,
+    15.54
+   ],
+   "shares31": [
+    194,
+    276,
+    183
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.6,
+    2.0,
+    2.0
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "x2.5",
+   "label": "2.5 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    1.7,
+    1.9,
+    9.53
+   ],
+   "weighted": 2.89,
+   "fair": 3.19,
+   "start": [
+    2.67,
+    4.21
+   ],
+   "p5": [
+    3.0,
+    6.68,
+    19.62
+   ],
+   "shares31": [
+    190,
+    252,
+    176
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    2.0,
+    2.5,
+    2.5
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "x3.0",
+   "label": "3.0 times sales in 2031 in base and bull, 0.8 of it in the bear",
+   "cases": [
+    2.03,
+    2.41,
+    10.7
+   ],
+   "weighted": 3.4,
+   "fair": 3.69,
+   "start": [
+    3.05,
+    4.97
+   ],
+   "p5": [
+    3.59,
+    8.5,
+    23.78
+   ],
+   "shares31": [
+    187,
+    235,
+    172
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    2.4,
+    3.0,
+    3.0
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "mid",
+   "label": "The same formula with 1.5 in base only",
+   "cases": [
+    1.44,
+    0.97,
+    11.35
+   ],
+   "weighted": 2.69,
+   "fair": 2.99,
+   "start": [
+    2.53,
+    3.93
+   ],
+   "p5": [
+    2.54,
+    3.4,
+    26.06
+   ],
+   "shares31": [
+    193,
+    310,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    1.5,
+    3.27
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "noind",
+   "label": "Formula without the industry step",
+   "cases": [
+    1.36,
+    1.86,
+    10.91
+   ],
+   "weighted": 2.9,
+   "fair": 3.2,
+   "start": [
+    2.68,
+    4.23
+   ],
+   "p5": [
+    2.4,
+    6.54,
+    24.51
+   ],
+   "shares31": [
+    194,
+    254,
+    171
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.59,
+    2.46,
+    3.09
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "x-",
+   "label": "Multiples a quarter lower",
+   "cases": [
+    1.1,
+    1.37,
+    9.42
+   ],
+   "weighted": 2.38,
+   "fair": 2.69,
+   "start": [
+    2.3,
+    3.47
+   ],
+   "p5": [
+    1.94,
+    4.83,
+    19.24
+   ],
+   "shares31": [
+    198,
+    278,
+    177
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.26,
+    1.96,
+    2.45
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_cnt",
+   "label": "Odds as counted: 50%, 33% and 18%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.19,
+   "fair": 3.49,
+   "start": [
+    2.92,
+    4.63
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "o_l1",
+   "label": "Odds of list 1 alone (all loss-makers): 38%, 50%, 12%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 2.78,
+   "fair": 3.08,
+   "start": [
+    2.55,
+    4.13
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "o_l2",
+   "label": "Odds of list 2 alone (fallen space stocks): 62%, 15%, 23%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.66,
+   "fair": 3.94,
+   "start": [
+    3.32,
+    5.19
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "b8",
+   "label": "Bull halved to 8%, bear 58%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 2.24,
+   "fair": 2.55,
+   "start": [
+    2.11,
+    3.44
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "be60",
+   "label": "Bear 60%, base 28%, bull 12%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 2.61,
+   "fair": 2.92,
+   "start": [
+    2.43,
+    3.9
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "be40",
+   "label": "Bear 40%, base 42%, bull 18%",
+   "cases": [
+    1.44,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.3,
+   "fair": 3.59,
+   "start": [
+    3.0,
+    4.78
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "rec",
+   "label": "All cases do as the record of 412: 0.19, 1.30 and 6.10 times today",
+   "cases": [
+    0.44,
+    3.04,
+    14.29
+   ],
+   "weighted": 3.32,
+   "fair": 3.61,
+   "start": [
+    3.01,
+    4.54
+   ],
+   "p5": [
+    0.77,
+    5.36,
+    25.24
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "sat-",
+   "label": "New government satellites a third fewer",
+   "cases": [
+    1.05,
+    1.2,
+    6.43
+   ],
+   "weighted": 1.87,
+   "fair": 2.19,
+   "start": [
+    1.83,
+    2.91
+   ],
+   "p5": [
+    1.86,
+    4.22,
+    16.14
+   ],
+   "shares31": [
+    212,
+    319,
+    182
+   ],
+   "rev31": [
+    211,
+    505,
+    999
+   ],
+   "raised": [
+    134,
+    577,
+    190
+   ],
+   "mult": [
+    1.59,
+    2.45,
+    2.81
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "sat+",
+   "label": "New government satellites a third more",
+   "cases": [
+    1.84,
+    3.14,
+    16.65
+   ],
+   "weighted": 4.41,
+   "fair": 4.68,
+   "start": [
+    3.9,
+    6.23
+   ],
+   "p5": [
+    3.25,
+    10.34,
+    38.06
+   ],
+   "shares31": [
+    187,
+    210,
+    162
+   ],
+   "rev31": [
+    298,
+    756,
+    1480
+   ],
+   "raised": [
+    103,
+    360,
+    190
+   ],
+   "mult": [
+    1.76,
+    2.72,
+    3.76
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "late",
+   "label": "New government orders a year later",
+   "cases": [
+    1.43,
+    1.89,
+    9.45
+   ],
+   "weighted": 2.74,
+   "fair": 3.04,
+   "start": [
+    2.51,
+    4.09
+   ],
+   "p5": [
+    2.53,
+    6.66,
+    22.91
+   ],
+   "shares31": [
+    207,
+    277,
+    177
+   ],
+   "rev31": [
+    232,
+    559,
+    1108
+   ],
+   "raised": [
+    144,
+    600,
+    256
+   ],
+   "mult": [
+    2.0,
+    3.11,
+    3.52
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "p-",
+   "label": "Price of a satellite 8% lower, same cost to build",
+   "cases": [
+    1.2,
+    1.54,
+    8.35
+   ],
+   "weighted": 2.34,
+   "fair": 2.65,
+   "start": [
+    2.21,
+    3.52
+   ],
+   "p5": [
+    2.12,
+    5.42,
+    19.7
+   ],
+   "shares31": [
+    212,
+    290,
+    176
+   ],
+   "rev31": [
+    244,
+    600,
+    1182
+   ],
+   "raised": [
+    146,
+    565,
+    190
+   ],
+   "mult": [
+    1.6,
+    2.43,
+    2.79
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "p10",
+   "label": "Only plain satellites, at 10.0",
+   "cases": [
+    1.34,
+    1.79,
+    10.07
+   ],
+   "weighted": 2.74,
+   "fair": 3.05,
+   "start": [
+    2.55,
+    4.05
+   ],
+   "p5": [
+    2.37,
+    6.32,
+    23.24
+   ],
+   "shares31": [
+    197,
+    262,
+    172
+   ],
+   "rev31": [
+    244,
+    600,
+    1180
+   ],
+   "raised": [
+    114,
+    495,
+    190
+   ],
+   "mult": [
+    1.66,
+    2.57,
+    3.13
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "pold",
+   "label": "Prices of my first version: 11.0, 12.0 and 12.5",
+   "cases": [
+    1.45,
+    2.28,
+    13.66
+   ],
+   "weighted": 3.48,
+   "fair": 3.77,
+   "start": [
+    3.15,
+    5.01
+   ],
+   "p5": [
+    2.56,
+    8.02,
+    31.24
+   ],
+   "shares31": [
+    193,
+    234,
+    166
+   ],
+   "rev31": [
+    256,
+    669,
+    1345
+   ],
+   "raised": [
+    108,
+    435,
+    190
+   ],
+   "mult": [
+    1.69,
+    2.65,
+    3.5
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "com0",
+   "label": "Tomorrow.io stops after 2027",
+   "cases": [
+    1.4,
+    1.91,
+    11.14
+   ],
+   "weighted": 2.97,
+   "fair": 3.26,
+   "start": [
+    2.72,
+    4.35
+   ],
+   "p5": [
+    2.47,
+    6.72,
+    25.73
+   ],
+   "shares31": [
+    206,
+    261,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    141,
+    515,
+    190
+   ],
+   "mult": [
+    1.76,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "sub-",
+   "label": "Bought companies sell a third less",
+   "cases": [
+    1.15,
+    1.59,
+    8.72
+   ],
+   "weighted": 2.38,
+   "fair": 2.69,
+   "start": [
+    2.25,
+    3.58
+   ],
+   "p5": [
+    2.03,
+    5.61,
+    20.44
+   ],
+   "shares31": [
+    216,
+    285,
+    175
+   ],
+   "rev31": [
+    230,
+    581,
+    1139
+   ],
+   "raised": [
+    153,
+    555,
+    190
+   ],
+   "mult": [
+    1.64,
+    2.56,
+    2.97
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "mat+",
+   "label": "Materials 3 points of sales higher",
+   "cases": [
+    1.27,
+    1.75,
+    9.78
+   ],
+   "weighted": 2.66,
+   "fair": 2.96,
+   "start": [
+    2.47,
+    3.94
+   ],
+   "p5": [
+    2.25,
+    6.17,
+    22.67
+   ],
+   "shares31": [
+    209,
+    273,
+    173
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    145,
+    538,
+    190
+   ],
+   "mult": [
+    1.61,
+    2.49,
+    2.97
+   ],
+   "signal": "Watch"
+  },
+  {
+   "key": "mat-",
+   "label": "Materials 3 points lower",
+   "cases": [
+    1.61,
+    2.28,
+    12.98
+   ],
+   "weighted": 3.47,
+   "fair": 3.76,
+   "start": [
+    3.14,
+    5.0
+   ],
+   "p5": [
+    2.85,
+    8.05,
+    29.75
+   ],
+   "shares31": [
+    184,
+    227,
+    167
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    86,
+    398,
+    190
+   ],
+   "mult": [
+    1.76,
+    2.73,
+    3.61
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "loss",
+   "label": "Contract losses twice as large",
+   "cases": [
+    1.32,
+    1.93,
+    11.1
+   ],
+   "weighted": 2.93,
+   "fair": 3.23,
+   "start": [
+    2.7,
+    4.29
+   ],
+   "p5": [
+    2.33,
+    6.79,
+    25.51
+   ],
+   "shares31": [
+    205,
+    256,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    140,
+    491,
+    190
+   ],
+   "mult": [
+    1.64,
+    2.58,
+    3.22
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "ovh",
+   "label": "Base cuts overhead by a quarter by 2028 (my first version)",
+   "cases": [
+    1.44,
+    3.25,
+    11.35
+   ],
+   "weighted": 3.48,
+   "fair": 3.77,
+   "start": [
+    3.16,
+    4.99
+   ],
+   "p5": [
+    2.54,
+    9.53,
+    26.06
+   ],
+   "shares31": [
+    193,
+    185,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    171,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "ovhh",
+   "label": "Base cuts half of that",
+   "cases": [
+    1.44,
+    2.35,
+    11.35
+   ],
+   "weighted": 3.17,
+   "fair": 3.46,
+   "start": [
+    2.88,
+    4.62
+   ],
+   "p5": [
+    2.54,
+    8.27,
+    26.06
+   ],
+   "shares31": [
+    193,
+    212,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    316,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "ovhb",
+   "label": "No lower overhead in the bull either",
+   "cases": [
+    1.44,
+    2.01,
+    11.13
+   ],
+   "weighted": 3.02,
+   "fair": 3.32,
+   "start": [
+    2.76,
+    4.42
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    25.73
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "ovh-",
+   "label": "Overhead and factory 10% lower",
+   "cases": [
+    1.64,
+    2.37,
+    12.88
+   ],
+   "weighted": 3.5,
+   "fair": 3.79,
+   "start": [
+    3.17,
+    5.03
+   ],
+   "p5": [
+    2.9,
+    8.36,
+    29.18
+   ],
+   "shares31": [
+    178,
+    214,
+    167
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    68,
+    331,
+    190
+   ],
+   "mult": [
+    1.72,
+    2.66,
+    3.51
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "wc",
+   "label": "Contracts keep tying up 5 points more of sales",
+   "cases": [
+    1.41,
+    1.94,
+    10.98
+   ],
+   "weighted": 2.96,
+   "fair": 3.26,
+   "start": [
+    2.71,
+    4.34
+   ],
+   "p5": [
+    2.48,
+    6.82,
+    25.61
+   ],
+   "shares31": [
+    197,
+    257,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    120,
+    500,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "pay",
+   "label": "The bank wants all its money in 2027, in all cases",
+   "cases": [
+    1.44,
+    2.04,
+    11.38
+   ],
+   "weighted": 3.07,
+   "fair": 3.36,
+   "start": [
+    2.8,
+    4.48
+   ],
+   "p5": [
+    2.54,
+    7.18,
+    26.19
+   ],
+   "shares31": [
+    193,
+    240,
+    169
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    421,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "free",
+   "label": "Free waiver, nothing paid back before 2029",
+   "cases": [
+    1.4,
+    2.01,
+    11.35
+   ],
+   "weighted": 3.03,
+   "fair": 3.33,
+   "start": [
+    2.8,
+    4.4
+   ],
+   "p5": [
+    2.48,
+    7.07,
+    26.08
+   ],
+   "shares31": [
+    219,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    176,
+    473,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "cut",
+   "label": "New shares sell 25% under the market path",
+   "cases": [
+    1.38,
+    1.81,
+    11.16
+   ],
+   "weighted": 2.93,
+   "fair": 3.23,
+   "start": [
+    2.7,
+    4.28
+   ],
+   "p5": [
+    2.45,
+    6.38,
+    25.39
+   ],
+   "shares31": [
+    200,
+    275,
+    174
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "tax",
+   "label": "Old tax losses worth nothing to York",
+   "cases": [
+    1.44,
+    2.01,
+    11.29
+   ],
+   "weighted": 3.04,
+   "fair": 3.34,
+   "start": [
+    2.78,
+    4.45
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "law",
+   "label": "30 paid for the two lawsuits in 2027",
+   "cases": [
+    1.37,
+    1.93,
+    11.19
+   ],
+   "weighted": 2.97,
+   "fair": 3.26,
+   "start": [
+    2.72,
+    4.34
+   ],
+   "p5": [
+    2.42,
+    6.8,
+    25.83
+   ],
+   "shares31": [
+    203,
+    258,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    139,
+    499,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "w5",
+   "label": "Value from the 2031 price only",
+   "cases": [
+    1.44,
+    4.0,
+    14.76
+   ],
+   "weighted": 4.23,
+   "fair": 4.5,
+   "start": [
+    3.55,
+    5.66
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "wd",
+   "label": "Value from the cash flow model only, base and bull",
+   "cases": [
+    1.44,
+    0.01,
+    7.94
+   ],
+   "weighted": 1.87,
+   "fair": 2.19,
+   "start": [
+    1.88,
+    2.51
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Avoid"
+  },
+  {
+   "key": "r10",
+   "label": "Discount rate 10%",
+   "cases": [
+    1.57,
+    2.2,
+    13.82
+   ],
+   "weighted": 3.54,
+   "fair": 3.9,
+   "start": [
+    3.29,
+    5.11
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Start buying"
+  },
+  {
+   "key": "r15",
+   "label": "Discount rate 15%",
+   "cases": [
+    1.26,
+    1.76,
+    8.99
+   ],
+   "weighted": 2.54,
+   "fair": 2.76,
+   "start": [
+    2.28,
+    3.73
+   ],
+   "p5": [
+    2.54,
+    7.07,
+    26.06
+   ],
+   "shares31": [
+    193,
+    248,
+    170
+   ],
+   "rev31": [
+    255,
+    631,
+    1240
+   ],
+   "raised": [
+    109,
+    468,
+    190
+   ],
+   "mult": [
+    1.68,
+    2.61,
+    3.27
+   ],
+   "signal": "Watch"
+  }
+ ],
+ "flip": {
+  "start": 2.45,
+  "watch": 1.88,
+  "bear": 0.567
+ },
+ "event": {
+  "Good": {
+   "chance": 0.282,
+   "start": [
+    5.01,
+    7.48
+   ],
+   "fair": 5.83,
+   "odds": [
+    0.266,
+    0.362,
+    0.323,
+    0.0496
+   ],
+   "signal": "Buy more"
+  },
+  "Weak": {
+   "chance": 0.718,
+   "start": [
+    2.04,
+    3.46
+   ],
+   "fair": 2.51,
+   "odds": [
+    0.592,
+    0.331,
+    0.068,
+    0.0084
+   ],
+   "signal": "Watch"
+  },
+  "Good, if the report tells little": {
+   "chance": 0.277,
+   "start": [
+    3.8,
+    5.81
+   ],
+   "fair": 4.47,
+   "odds": [
+    0.397,
+    0.355,
+    0.212,
+    0.036
+   ],
+   "signal": "Start buying"
+  },
+  "Weak, if the report tells little": {
+   "chance": 0.723,
+   "start": [
+    2.53,
+    4.12
+   ],
+   "fair": 3.06,
+   "odds": [
+    0.54,
+    0.334,
+    0.112,
+    0.0138
+   ],
+   "signal": "Watch"
+  }
+ }
+}

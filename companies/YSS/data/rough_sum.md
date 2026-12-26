@@ -73,7 +73,7 @@ All start from 2026 sales of 390, the middle of the company's forecast.
 | New money raised by then | 49 | 69 | 0 |
 | New shares by then | 14M | 15M | 0 |
 
-[All quarters](processed/cash_by_quarter.csv). The split into quarters was made after the first run and does not change the value.
+[All quarters](processed/MODEL_OUTPUT_rough_sum_cash_by_quarter.csv). The split into quarters was made after the first run and does not change the value.
 
 - **This may be too kind.** Q3 used 66. My cases use only 21 to 24 in Q1 2027, because customers pay for work already done and costs fall. If 60 more is used in 2027, fair value is $5.00.
 - **At the Q3 pace cash lasts 14 months from September, or 7 if the loan is repaid.**

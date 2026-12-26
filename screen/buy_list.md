@@ -10,6 +10,8 @@
 
 **Added later on 26 December: Park Systems (140860), ₩162,800. Skip for now.** The rule says Start buying (₩109,943 to ₩172,394), but the price is 25% above my value of ₩130,760, and the stricter test says Watch. Both outside readers would buy a small amount, at most 1%. Look again after the February report. [Memo](../companies/140860/memo.md).
 
+**Added later on 26 December: York Space Systems (YSS), $4.14. Wait.** The rule says Start buying ($2.79 to $4.45), but the price is 36% above my value of $3.05, the stricter test says Watch, and one of two outside readers would not buy. I give 72% to a weak sales forecast by 31 March 2027. At most 0.25% of a portfolio before it. [Memo](../companies/YSS/memo.md).
+
 **Changed later on 26 December: US shares first, then Switzerland, the rest of Europe, and Japan last.** The first steps are now PODD 2.3%, KURN 1.9% (was 2.0%), 7777 1.5% (was 1.9%), and KROS 0.9% if at all. KROS trades in the US but stays last, because the case for it is the weakest of the four. Among those to wait for, TMDX and AIRO now come before XVIVO. No US size was raised: the preference does not make a stock safer. The current order is in [buy_order.json](../shared/buy_order.json). The tables below show the order on the merits alone.
 
 ## 1. The twelve, in my order
