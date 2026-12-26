@@ -2,7 +2,7 @@
 Finds every finished company folder, applies shared/dashboard_rules.json, ranks, and writes dashboard/data.js, prices.js and history.csv.
 A company joins by having a finished folder. It leaves by breaking a rule. Nothing is deleted: it moves to the 'Off the list' table with the reason."""
 import json, re, html, math, csv, datetime as dt
-from universe import *; import technicals; from market import usd
+from universe import *; import technicals, half; from market import usd
 RULES=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); OUT=ROOT/'dashboard'; HIST=OUT/'history.csv'
 NEED={'about.json':'description','data/processed/results.json':'model','scorecard.json':'scores','catalysts.md':'catalysts','data/processed/memo_filled.md':'memo','writeup.docx':'memo'}
 MET=[('rev','Revenue','Total revenue'),('gp','Gross profit','Gross profit'),('ebitda','EBITDA after stock pay','EBITDA (after stock comp)'),('ni','Net income','Net income'),('fcf','Free cash flow','Free cash flow (CFO less capex)'),('cash','Cash and securities','Cash, restricted cash and marketable securities'),('sh','Diluted shares','Weighted diluted shares (m)')]
@@ -95,7 +95,7 @@ def company(t):
     st=lambda n:sales(n,fy[0])-((A or {}).get('one_time_usd_m') or 0)/k  # less old partner money booked in one go
     g=lambda n:(end(n)/st(n))**(1/yr)-1 if st(n)>0 else None
     inb=t in RULES['idea_in_bull']['tickers']; fr=None if inb else R.get('frontier')
-    return dict(t=t,inBull=inb,about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
+    return dict(t=t,inBull=inb,half=half.chance(t,R,k),about=json.loads((c/'about.json').read_text()),strict=json.loads((c/'strict.json').read_text()) if (c/'strict.json').exists() else None,event=json.loads((c/'event.json').read_text()) if (c/'event.json').exists() else None,name=U[t][0],cur=U[t][3],fx=k,etf=U[t][4],line=re.sub(r'^.*?\): ','',title),size=S.get('size'),conf=S.get('confidence'),ranks={a:S['ranks'][a] for a in ('business','runway','balance')},valwhy=S['ranks']['valuation']['why'],
         modelDate=R['date'],p0=p0,shares=R['shares'],ev0=R['ev'],ttm=R['ttm'],last=last,x5=z['px5'][1],x10=z['px10'][1],y5=z['yrs'][1],zone={a:[sig(v) if not isinstance(v,str) else v for v in z[a]] for a in z if a not in ('signal','gap','px5','px10','yrs')},znote=R.get('zone_note'),
         val={a:{b:sig(V[a][b]) for b in V[a]} for a in ('prob','val','p5','irr5','irr10','dcf','pvexit') if a in V},rev=R['reverse'],comps=R['comps'],fr=dict(title=R.get('frontier_title'),**{a:sig(fr[a]) for a in fr}) if fr else None,
         growth={n:sig(g(n)) for n in ('Bear','Base','Bull')},checks=[R['checks_n'],R['checks_pass']],tech={a:T[a] for a in ('support','resistance','maxdd','vol60','vol252','atr_pct','adv20','beta_iwm')},technote=md(note.read_text()) if note.exists() else '',

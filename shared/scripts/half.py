@@ -1,0 +1,37 @@
+"""Chance that a stock loses half of its value in five years. The same sum for every company.
+Run: python3 shared/scripts/half.py [TICKER ...]
+It is the middle of two readings, rounded to 5%:
+  own     my three cases, each with the spread that past companies showed around the price their sales, share count and starting multiple pointed to
+          (725 past cases outside drugs, 2012 to 2021 starts). A case that ends at today's price still lost half 12% of the time for an earner, 21% for a loss-maker.
+  record  how many past companies of the same kind lost half: 3,404 cases, screen/frontier/calibration.md. Drug companies use their own row.
+"""
+import json,math,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+X=[.1,.17,.25,.33,.42,.5,.56,.62,.71,.83,1,1.25,1.67,2.5,4,7]   # price after five years / price today
+TAB={'earner':[1,.99,.94,.84,.64,.5,.4,.32,.26,.17,.12,.04,.02,.01,0,0],'loser':[.99,.92,.84,.73,.62,.5,.44,.38,.33,.28,.21,.16,.12,.08,.06,.03]}
+RECORD={'drug, loses money':.52,'drug, earns':.24,'earns':.10,'loses money, sales of $100M or more':.21,'loses money, sales under $100M':.52,'over 20 times sales':.64}
+NOT_DRUG={'TWST','CAI','XVIVO','TMDX','KURN','BLLN'}   # in the biology theme, but they sell products or tests
+def lost(x,kind):
+    if x<=X[0]: return TAB[kind][0]
+    if x>=X[-1]: return TAB[kind][-1]
+    i=next(i for i in range(1,len(X)) if x<=X[i]); w=math.log(x/X[i-1])/math.log(X[i]/X[i-1])
+    return TAB[kind][i-1]*(1-w)+TAB[kind][i]*w
+def rate(t):
+    sys.path.insert(0,str(ROOT/'shared/scripts'))
+    from universe import U; import market
+    return market.usd(U[t][3])
+def chance(t,R,usd=None):
+    """R: results.json as a dict; usd: dollars for one unit of the model's currency"""
+    usd=usd or rate(t)
+    rules=json.loads((ROOT/'shared/dashboard_rules.json').read_text()); V=R['V']; p=R['price']
+    ni=next((v for k,v in R['hist']['A'].items() if k.lower().startswith('net income') or k.lower().startswith('net loss')),{}); ni=[ni[k] for k in sorted(ni) if ni[k] is not None]
+    earns=bool(ni) and ni[-1]>0; s=R['ttm'] or 0; drug=t in rules['themes']['Gene editing and biology'] and t not in NOT_DRUG
+    kind=('drug, earns' if earns else 'drug, loses money') if drug else 'over 20 times sales' if s<=0 or R['ev']/s>20 else 'earns' if earns else 'loses money, sales of $100M or more' if s*usd>=100 else 'loses money, sales under $100M'
+    own=sum(V['prob'][c]*lost(max(.001,V['p5'][c]/p),'earner' if earns else 'loser') for c in('Bear','Base','Bull'))
+    return dict(chance=max(.05,round((own+RECORD[kind])/2*20)/20),own=round(own,3),record=RECORD[kind],kind=kind)
+def text(t,R,usd=None):
+    c=chance(t,R,usd); return f"The chance of losing half your money in five years is about {c['chance']:.0%}: {c['own']:.0%} from my own three cases, {c['record']:.0%} from past companies of its kind ({c['kind']})."
+if __name__=='__main__':
+    for t in sys.argv[1:] or sorted(a.name for a in (ROOT/'companies').iterdir() if (a/'data/processed/results.json').exists()):
+        R=json.loads((ROOT/f'companies/{t}/data/processed/results.json').read_text()); c=chance(t,R); print(f"{t:7} {c['chance']:.0%}  own {c['own']:.0%}  record {c['record']:.0%}  {c['kind']}  |  model says {R['verdict'] if isinstance(R['verdict'],str) else R['verdict']}"[:150])

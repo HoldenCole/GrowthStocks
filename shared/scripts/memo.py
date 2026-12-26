@@ -54,6 +54,7 @@ def fill(t,text):
     ns=dict(V=lambda k,n=None:r['V'][k][n] if n else r['V'][k],R=lambda k,n,c:r['rows'][n][k][c],K=lambda k,n='Base':r['rows'][n]['const'][k],HA=lambda k,e:r['hist']['A'][k][e],HQ=lambda k,e:r['hist']['Q'][k][e],REV=lambda i:r['reverse'][i],C=lambda k,w='self':r['comps'][k][w],
         FR=lambda k:r['frontier'][k],ZN=lambda k:rng_text(r['zone'][k],cur),ZV=lambda k,i=1:r['zone'][k][i],price=r['price'],shares=r['shares'],mktcap=r['mktcap'],ev=r['ev'],ttm=r['ttm'],date=r['date'],T=T,verdict=r['verdict'],sum=sum,abs=abs,min=min,max=max)
     text=text.replace('{{BUYZONE}}',zone_text(t,r,cur))
+    if '{{HALF}}' in text: import half; text=text.replace('{{HALF}}',half.text(t,r))  # chance of losing half, one sum for all companies
     def sub(z):
         e,f=z[1].rsplit(':',1) if not re.fullmatch(r"ZN\('\w+'\)",z[1].strip()) else (z[1],'s'); v=eval(e,{'__builtins__':{}},ns); return fm(v,f.strip(),cur) if not isinstance(v,str) or f.strip()=='d' else v
     return re.sub(r'\{\{(.+?)\}\}',sub,text)
