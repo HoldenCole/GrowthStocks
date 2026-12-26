@@ -239,3 +239,31 @@ All ten agree.
 - **Cameras after 2023** are sales divided by sales per camera, not counts.
 - **Interest** is shown net in past periods.
 - **Dividends** are not paid out in the model. Policy is about 30% of profit. Counting them would add roughly €0.10 to the weighted value.
+
+## Change of 26 December 2026: sale multiples and shares
+
+These rows replace the ones above. All other inputs stay. Reasons and results: `review.md` and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 1.95 / 3.35 / 4.32 | Shared formula at each case's growth and margins in 2031, development expensed, times 0.975 for the industry, times 0.8 in bear |
+| Year-10 EV / sales | 1.95 / 3.26 / 3.84 | The same with 2036 figures |
+| New shares sold | 3.08M / 0.43M / 0.43M in each of 2030 and 2031 | Bear to 1.20 times today's count, base and bull to their own record of 1.03. Sold at what the case is worth |
+
+Weighted value 20.09. Start buying 17.50 to 25.27, buy more 13.13 to 17.50. After good orders in August 2027 the start range is 24.31 to 34.95, after weak ones 13.57 to 19.68.
+
+## Second change of 26 December 2026
+
+These rows replace the ones above. Reasons and results: `review.md` and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Case odds | 33 / 37 / 30 | The count gives 31 / 34 / 35. The bull also needs a margin that few such companies reached |
+| Long-run bull margin | 16% | Before: 18% |
+| Base sales 2031 | EUR 331M | Before: 309M. Market forecast of 7.2% a year (Interact, May 2026) |
+| Bear sales 2031 | EUR 230M | Before: 202M. The bear then ends at 0.66 of today's price, its row in the record |
+| Year-5 EV / sales | 2.05 / 3.41 / 3.99 | Shared formula at the new margins. Bear lowered to its row |
+| Price a buyer pays | 2.05 / 3.41 / 3.99 times sales | Each case's own 2031 multiple. Before: 1.0 / 2.5 / 4.5 |
+| Hikrobot listing | The parent's board ended the plan | https://finance.eastmoney.com/a/202612173957264767.html, opened 26 December 2026 |
+
+Weighted value 18.93. Start buying 16.47 to 23.86, buy more 12.35 to 16.47. After good orders in August 2027 the start range is 22.17 to 32.05, after weak ones 13.46 to 19.54.

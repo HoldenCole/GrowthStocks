@@ -1,0 +1,217 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "unit": "enterprise value over sales",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": -0.0159,
+    "growth_next_year": -0.0092,
+    "gross_margin_full_cost": 0.6553,
+    "operating_margin_after_stock_pay": 0.0791,
+    "operating_margin_in_the_model": 0.0791,
+    "formula_middle": 3.43,
+    "with_industry_ratio": 3.13,
+    "used_times_sales": 2.42,
+    "own_peer_multiple_for_the_test": 2.02
+   },
+   "y2036": {
+    "growth_this_year": -0.0118,
+    "growth_next_year": -0.0118,
+    "gross_margin_full_cost": 0.6391,
+    "operating_margin_after_stock_pay": 0.0638,
+    "operating_margin_in_the_model": 0.0638,
+    "formula_middle": 3.26,
+    "with_industry_ratio": 2.97,
+    "used_times_sales": 2.3,
+    "own_peer_multiple_for_the_test": 1.78,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "0.8: sales above $100M",
+   "old_multiple": 1.44,
+   "share_growth_before": 0.965,
+   "five_year_worth_over_price_before": 0.57
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0525,
+    "growth_next_year": 0.0478,
+    "gross_margin_full_cost": 0.7056,
+    "operating_margin_after_stock_pay": 0.2203,
+    "operating_margin_in_the_model": 0.2203,
+    "formula_middle": 5.43,
+    "with_industry_ratio": 4.95,
+    "used_times_sales": 4.95,
+    "own_peer_multiple_for_the_test": 2.93
+   },
+   "y2036": {
+    "growth_this_year": 0.0243,
+    "growth_next_year": 0.0243,
+    "gross_margin_full_cost": 0.705,
+    "operating_margin_after_stock_pay": 0.2199,
+    "operating_margin_in_the_model": 0.2199,
+    "formula_middle": 5.11,
+    "with_industry_ratio": 4.66,
+    "used_times_sales": 4.66,
+    "own_peer_multiple_for_the_test": 3.09,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 2.48,
+   "share_growth_before": 0.868,
+   "five_year_worth_over_price_before": 1.39
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1381,
+    "growth_next_year": 0.1269,
+    "gross_margin_full_cost": 0.7315,
+    "operating_margin_after_stock_pay": 0.2235,
+    "operating_margin_in_the_model": 0.2235,
+    "formula_middle": 6.64,
+    "with_industry_ratio": 6.05,
+    "used_times_sales": 6.05,
+    "own_peer_multiple_for_the_test": 3.9
+   },
+   "y2036": {
+    "growth_this_year": 0.066,
+    "growth_next_year": 0.066,
+    "gross_margin_full_cost": 0.746,
+    "operating_margin_after_stock_pay": 0.235,
+    "operating_margin_in_the_model": 0.235,
+    "formula_middle": 5.8,
+    "with_industry_ratio": 5.29,
+    "used_times_sales": 5.29,
+    "own_peer_multiple_for_the_test": 3.38,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 3.65,
+   "share_growth_before": 0.893,
+   "five_year_worth_over_price_before": 2.75
+  }
+ },
+ "old_how": "Halfway between the case's own later cash flows and device makers with that growth: 7.3, 9.8 and 13.1 times EBITDA before stock pay",
+ "own_peers_how": "Peers named on 24 December 2026, middle of the growth band (10.2, 11.6 and 14.0 times EBITDA before stock pay)",
+ "exception": {
+  "used": false,
+  "why": "The first real rivals arrive in 2027. That is a fact about the company, but the slower growth and lower price it brings are already in each case"
+ },
+ "industry_ratio": {
+  "ratio": 0.758,
+  "power_one_third": 0.912,
+  "peers": [
+   "Dexcom",
+   "Edwards",
+   "Globus Medical",
+   "MiniMed",
+   "Beta Bionics",
+   "Align",
+   "Baxter",
+   "Becton Dickinson",
+   "Boston Scientific",
+   "Cooper",
+   "GE HealthCare",
+   "Haemonetics",
+   "Merit Medical",
+   "ResMed",
+   "Smith & Nephew",
+   "Zimmer Biomet",
+   "Tandem Diabetes",
+   "embecta",
+   "Integra",
+   "ICU Medical",
+   "Integer",
+   "Solventum",
+   "Dentsply Sirona"
+  ],
+  "listed": "2026-12-26 01:58 UTC, before any forecast or ratio was read",
+  "file": "data/processed/industry_peers.csv: StockAnalysis pages, prices of 24 December 2026, growth from analysts' forecasts for this fiscal year and the next",
+  "footing": "Leases are left out of value on both sides, as in this model"
+ },
+ "margins_checked": "Gross margin is full cost (cost of sales holds plants, freight, recalls and depreciation): 71% today. Operating margin is after stock pay: 18% over the last four quarters, 18.7% in base, 22.4% in bull, 12.1% in bear. Middle of past companies outside drugs with like sales, gross margin and growth: 22.5% for base (15 rows), 24.8% for bull (15 rows), 16.5% for bear (27 rows). Sound, a little under the record",
+ "circle": "None: sales, gross margin and operating margin do not depend on the multiple. Only the price at which shares are bought, sold or given to staff does",
+ "shares": {
+  "five_year_record": [
+   [
+    "2021-10-28",
+    68.97
+   ],
+   [
+    "2026-10-27",
+    69.37
+   ]
+  ],
+  "growth": 1.006,
+  "source": "Cover pages of the 10-Qs: https://data.sec.gov/api/xbrl/companyfacts/CIK0001145197.json, copy in shared/data/raw/facts_PODD.json",
+  "measure": "Diluted shares at the end of 2031 over diluted shares today",
+  "target": {
+   "Bear": "1.20: only the buyback of late 2026, then none; what stock pay does not reach is sold in 2029, 2030 and 2031",
+   "Base": "1.006, its own record. Buybacks after 2026 are cut to what offsets stock pay. The cash stays in",
+   "Bull": "1.006, its own record, the same way"
+  },
+  "price": "New shares are sold at the lower of the share price path and what the case itself is worth"
+ },
+ "bear_check": {
+  "record_row": "Earning at the start, worst 40%: 0.77 of the start price (the table ends at 40%; the odds here are 50%, so somewhat above)",
+  "before": 0.57
+ },
+ "bear_second": {
+  "written": "26 December 2026, before the run",
+  "rule": "Bear against the record, by the guide's point 5 as changed on 26 December 2026. The row is my company's kind (earning or not, sales, value over sales at the start), taken at the bear's own odds, from the 923 past cases behind screen/frontier/multiples.md. The published table uses the worst 35%, and I got its figures again before I changed the odds. Range = the two readings (all years together, mean of start years); middle = their average. Order of work: first inputs with a sourced fact, then: a bear inside the range stays. One above it comes down to the middle through the sale multiple, unless a sourced fact holds it up. One below it goes up to the middle, unless a sourced fact holds it down.",
+  "record_row": "Earning, under 4 times sales (Insulet 3.3), worst 50%: 0.79 to 0.82, middle 0.80 (worst 35%: 0.66 to 0.72)",
+  "five_year_worth_before": 0.94,
+  "lower_or_lift_to": 0.8,
+  "each_input_that_departs_from_a_normal_bad_outcome": [
+   [
+    "Sales 1.02 times the last twelve months in 2031, against 1.4 in a normal bad outcome",
+    "Kept. Nine of my 18 device makers ended as bears; the middle one had 0.97 times its sales five years on (data/processed/odds_rule.csv). In the row itself: 1.0 / 1.22 / 1.54 (quartiles and middle). Rivals: three patch pumps were cleared from September to November 2026. Medtronic went from 61% of US pumps in 2017 to 31% in 2025 (leader_cases.csv)"
+   ],
+   [
+    "Price per type 1 user 21% lower in 2031, type 2 starts cut 9% by GLP-1 and other drugs",
+    "Kept. Sources in the model: PriceGap, LeaderCases and Threats tabs. Management says GLP-1 drugs delay insulin by about a year"
+   ],
+   [
+    "Operating margin 12.1% in 2031 and 10.5% in 2036, from 18.4% today",
+    "CHANGED to about 8% in 2031 and 6.4% in 2036, through selling cost, 4.15 points of sales more by 2031. Pump makers that lost or never had the lead: MiniMed 6.3%, Tandem -2.4% (industry_peers.csv, opened 26 December 2026). The bad half of past earners in this row ended at -0.8% / 4.1% / 7.9% (quartiles and middle), so I take the best quarter. For fairness: Align, whose sales kept growing, went from 24.0% in 2017 to 17.2% in 2022 and 13.5% in 2025 (SEC XBRL, https://data.sec.gov/api/xbrl/companyconcept/CIK0001097149/us-gaap/OperatingIncomeLoss.json, opened 26 December 2026)"
+   ],
+   [
+    "Shares 1.20 times",
+    "Normal, kept"
+   ],
+   [
+    "Sale multiple",
+    "0.8 of the formula, then lowered if the bear still ends above the row. Weak pump makers cost far less today: MiniMed 1.69, embecta 1.57, Tandem 1.26 times sales"
+   ]
+  ],
+  "what_could_hold_it_up": "None found. Cash less debt in September 2026 is under zero (cash 560 on average, debt 974)",
+  "kept": "Base, bull and odds"
+ },
+ "third_change": {
+  "written": "26 December 2026, before the run",
+  "sale_line_rule_all_four_files": "A buyer pays the case's own price, with no premium on top. The value of a sale counts only times the chance of one. Two reasons. The guide's own rule for drug companies says so. And the formula price already sits far above what the market pays today, so a premium found in past bids, which was paid on top of market prices, would be counted on top of a price that already holds more than that.",
+  "sale_odds": {
+   "used": "14%",
+   "source": "5 of 18 listed makers in the OddsRule tab were bought within five years (28%); half, because Insulet is larger"
+  },
+  "sale_premium": [
+   0.3,
+   0
+  ],
+  "base_operating_margin_2031": [
+   0.187,
+   0.22
+  ],
+  "base_operating_margin_2027": [
+   0.186,
+   0.196
+  ],
+  "why_margin": "Taken from the second reader. The 2026 guide implies about 19.1% adjusted (17.6% in 2025, up about 1.5 points: Q3 call, https://stockanalysis.com/stocks/podd/transcripts/724970-q3-2026/). On the Wells Fargo stage in September the finance chief kept the goal of 100 basis points a year after the sales outlook was cut (https://stockanalysis.com/stocks/podd/transcripts/740218-wells-fargo-21st-annual-healthcare-conference/, opened 26 December 2026). 22% in 2031 is about 0.6 points a year, so it is below the goal. Flat at 22% after 2031",
+  "refused": {
+   "half the gap lasts": "the guide's exception needs a named company fact and three like companies; the reader has none and says so. Shown as a what-if",
+   "US price down 2% to 3%, not 4%, in 2027": "only one of three contracts for 2027 is signed (Q3 call); the company's stable price is a hope. Shown as a what-if",
+   "odds 40/38/22": "the reader calls his odds a guess and our count of 18 makers evidence; he moved half way. Shown as a what-if"
+  }
+ },
+ "cases_note": "The cases block holds the last run (third change). Earlier runs are in review.md"
+}

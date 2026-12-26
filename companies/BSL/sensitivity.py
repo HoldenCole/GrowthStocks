@@ -1,25 +1,32 @@
 """Reruns every formula of the BSL model with one change at a time and writes data/processed/reruns.json, which the WhatIf tab shows.
-Uses the shared formula evaluator (shared/strict/evaluator.py); nothing in shared/ is changed. In each rerun the exit multiples move by the ExitTest rule (half own later cash flows, half peer multiple on the case's margin),
-unless the row changes the multiples itself. Run it, then rebuild BSL.   --dry prints and writes nothing. --need also searches for what the price needs."""
+Uses the shared formula evaluator (shared/strict/evaluator.py); nothing in shared/ is changed. In each rerun the exit multiples follow shared/scripts/fair_multiple.py, with the industry ratio, at that rerun's own growth and margins (development expensed),
+unless the row sets the multiples itself. New shares sell at the lower of the path and the case's own worth, as in model.py. Run it, then rebuild BSL.   --dry prints and writes nothing. --need also searches for what the price needs."""
 import sys, math; from pathlib import Path
-R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict')]
+R = Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R/'shared/strict'), str(R/'shared/scripts')]
 from evaluator import *
+from fair_multiple import look, peers
+RATIO = peers(R/'companies/BSL/data/processed/industry_peers.csv')[0]; OWN = .492          # Basler's own EV / sales today against the formula, same pages and same day as the peers
+OLD5, OLD10 = [.75, 2.05, 3.10], [.75, 2.05, 3.0]
 c3 = np.arange(3); PEER = 23.3; Y = 11
 def main():
     s = Workbook('BSL'); s.pub.setdefault('frontier', dict(me=0., pv=0.)); s.cases();     # no big idea in this model
-    zl, zh = (s.m.wb['Inputs'][s.meta['G'][k].split('!')[1].replace('$', '')].value for k in ('zl', 'zh')); rule0 = None
-    def rule(sc):
-        w = sc['wacc']; tail = s.value('fade0')+s.value('tv'); own5 = (sum(s.row('ufcf', 5+k)/(1+w)**(k-.5) for k in range(1, 6))+tail/(1+w)**5)/s.row('rev', 5); own10 = tail/s.row('rev', 10); p = peer[0]*sc['tm']
-        return (own5+p)/2, (own10+p)/2
-    peer = [PEER]
-    def case(ch, odds=None, fixed=False, px=PEER):
-        nonlocal rule0
-        peer[0] = px; sc, sr = s.pick({}, c3); sc = {k: v.astype(float).copy() for k, v in sc.items()}; sr = {k: v.astype(float).copy() for k, v in sr.items()}
+    zl, zh = (s.m.wb['Inputs'][s.meta['G'][k].split('!')[1].replace('$', '')].value for k in ('zl', 'zh'))
+    def rule(mf):
+        r, g = [np.array([s.row(q, i) for i in range(11)]) for q in ('rev', 'gp')]; e = np.array([s.row('ebit', i)-s.row('capex_dev', i)+s.row('dep_dev', i) for i in range(11)]); out = []
+        for y in (5, 10): n = min(y+1, 10); out.append(np.array([round(look(r[y, j]/r[y-1, j]-1, r[n, j]/r[n-1, j]-1, g[y, j]/r[y, j], e[y, j]/r[y, j], RATIO)['middle']*(.8 if j == 0 else 1)*np.broadcast_to(mf, 3)[j], 2) for j in range(3)]))
+        return out
+    def case(ch, odds=None, fixed=False, mf=1., sell=True):
+        sc, sr = s.pick({}, c3); sc = {k: v.astype(float).copy() for k, v in sc.items()}; sr = {k: v.astype(float).copy() for k, v in sr.items()}; go = bool(ch) or bool(np.any(np.array(mf) != 1)) or not sell
+        XS = np.array([sr['eq_raise'][4, j]/(s.price*sr['px_index'][4, j]) for j in range(3)])*(1 if sell else 0)
         for k, f in ch.items(): d = sc if k in sc else sr; assert k in d, k; d[k] = np.asarray(f(d[k]) if callable(f) else np.broadcast_to(f, d[k].shape), float).copy()
         with np.errstate(**QUIET):
             s.run(sc, sr, 3)
-            if rule0 is None: rule0 = rule(sc)
-            if not fixed and (ch or px != PEER): a = rule(sc); sc['exit_s5'] = np.maximum(.1, sc['exit_s5']*a[0]/rule0[0]); sc['exit_s10'] = np.maximum(.1, sc['exit_s10']*a[1]/rule0[1]); s.run(sc, sr, 3)
+            for _ in range(12 if go else 0):
+                if not fixed: sc['exit_s5'], sc['exit_s10'] = rule(mf)
+                if 'bu_x' not in ch: sc['bu_x'] = np.array(sc['exit_s5'], float)*np.ones(3)          # a buyer pays each case's own 2031 multiple
+                worth = np.maximum(.02, s.value('val')/s.price); mk = np.maximum(.02, s.value('p5')/s.price)
+                for y in (4, 5): sr['px_index'][y] = np.minimum(mk**(y/5), worth*(1+sc['wacc'])**y); sr['eq_raise'][y] = XS*s.price*sr['px_index'][y]
+                s.run(sc, sr, 3)
             v = s.value('val'); p5 = s.value('p5'); q = s.odds if odds is None else np.array(odds, float); net = s.row('cash', 5)-s.row('debt', 5)+sc['other_claims']; y = float(s.value('y5')[0])
             at = lambda x: np.maximum(.01, (x*s.value('e5')+net)/s.row('sh', 5))/(1+sc['wacc'])**s.value('y5'); V = np.array([v+sc['w_exit']*(at(x)-s.value('pvexit')) for x in (zl, 1, zh)])
         z = s.ranges(V@q, p5@q); return dict(cases=[round(float(x), 2) for x in v], weighted=round(float(v@q), 2), start=[round(float(x), 2) for x in z['start']], more=[round(float(x), 2) for x in z['more']], p5=[round(float(x), 1) for x in p5], limited=z['limited'])
@@ -42,9 +49,9 @@ def main():
       ('cn0', 'China sales halve from the 2028 level, in every case', dict(vg_cn=lambda v: np.vstack([v[:3], np.full((1, 3), -.5), v[4:]])), {}), ('pcut', 'Prices fall twice as fast from 2029, costs unchanged, in every case', dict(pg_cn=lambda v: v*2, pg_ot=lambda v: v*2, vc_cn=lambda v: v/np.cumprod(1+PG['pg_cn'], 0), vc_ot=lambda v: v/np.cumprod(1+PG['pg_ot'], 0), tm=lambda v: v-np.array([.04, .03, .015])), {}),
       ('mup', 'Margin two points higher for good in every case', dict(tm=lambda v: v+.02, **vc(-.02)), {}), ('mdn', 'Margin two points lower for good in every case', dict(tm=lambda v: v-.02, **vc(.02)), {}), ('m18', 'Base case keeps the margin of 2026, 18%, for good', dict(tm=one(1, lambda x: x*0+.18), vc_cn=base(lambda x: x-.05), vc_ot=base(lambda x: x-.05)), {}), ('m094', 'Base case long-run margin at the ten-year average, 9.4%', dict(tm=one(1, lambda x: x*0+.094), vc_cn=base(lambda x: x+.031), vc_ot=base(lambda x: x+.031)), {}),
       ('usd', 'Margin 1.6 points lower: my guess for a dollar and yuan 10% weaker (47% of sales, two thirds of it met by cheaper parts)', dict(tm=lambda v: v-.016, **vc(.016)), {}),
-      ('r9', 'Discount rate 9%', dict(wacc=.09), {}), ('r11', 'Discount rate 11%', dict(wacc=.11), {}), ('p18', 'Peer multiple 18 times operating profit, not 23.3', {}, dict(px=18.)), ('p27', 'Peer multiple 27 times', {}, dict(px=27.)), ('xpeer', 'Exit at the peer multiple alone, 23.3 times', dict(exit_s5=lambda v: PEER*TM, exit_s10=lambda v: PEER*TM), dict(fixed=True)), ('xown', 'Exit at own later cash flows alone', dict(exit_s5=lambda v: 2*rule0[0]-PEER*TM, exit_s10=lambda v: 2*rule0[1]-PEER*TM), dict(fixed=True)), ('xhis', 'Exit at Basler\'s own middle since 2017, 3.3 times sales, in base and bull', dict(exit_s5=lambda v: np.array([v[0], 3.3, 3.3]), exit_s10=lambda v: np.array([v[0], 3.3, 3.3])), dict(fixed=True)),
+      ('r9', 'Discount rate 9%', dict(wacc=.09), {}), ('r11', 'Discount rate 11%', dict(wacc=.11), {}), ('m_lo', 'Exit multiples 25% lower, both years', {}, dict(mf=.75)), ('m_hi', 'Exit multiples 25% higher, both years', {}, dict(mf=1.25)), ('xpeer', 'Exit at my own peers: 23.3 times operating profit, or 1.17, 2.91 and 3.73 times sales', dict(exit_s5=lambda v: PEER*TM, exit_s10=lambda v: PEER*TM), dict(fixed=True)), ('xold', 'Exit multiples as they were before 26 December 2026: 0.75, 2.05 and 3.10', dict(exit_s5=OLD5, exit_s10=OLD10), dict(fixed=True)), ('noind', 'Exit multiples without the industry ratio', {}, dict(mf=RATIO**(-1/3))), ('own', 'Basler keeps its own gap to the formula, 0.49, not the 0.93 of its peers', {}, dict(mf=(OWN/RATIO)**(1/3))), ('today', 'Base sold at today\'s 2.6 times sales, bear and bull as they stand', dict(exit_s5=lambda v: np.array([v[0], 2.59, v[2]]), exit_s10=lambda v: np.array([v[0], 2.59, v[2]])), dict(fixed=True)), ('half', 'Half of today\'s gap to the formula lasts in base and bull', {}, dict(mf=np.array([1., OWN**.5/RATIO**(1/3), OWN**.5/RATIO**(1/3)]))), ('dealx', 'A buyer pays 2.5 and 4.5 times sales in base and bull, as before', dict(bu_x=lambda v: np.array([v[0], 2.5, 4.5])), {}), ('o_mine', 'Odds 31/34/35, the bare count', {}, dict(odds=(.31, .34, .35))), ('b16', 'Bull margin of 18% for good, as before', dict(tm=one(2, lambda x: x*0+.18), vc_cn=one(2, lambda x: np.r_[x[:3], x[3:]-.025]), vc_ot=one(2, lambda x: np.r_[x[:3], x[3:]-.025])), {}), ('nosell', 'No new shares sold', {}, dict(sell=False)), ('xhis', 'Exit at Basler\'s own middle since 2017, 3.3 times sales, in base and bull', dict(exit_s5=lambda v: np.array([v[0], 3.3, 3.3]), exit_s10=lambda v: np.array([v[0], 3.3, 3.3])), dict(fixed=True)),
       ('dcfo', 'Cash flow alone: no exit price, no buyer', dict(w_cust=0., w_exit=0., w_dcf=1.), {}), ('sale0', 'No sale of the company', sale(0.), {}), ('sale25', 'Odds of a sale 25% in every case', sale(.25), {}),
-      ('capd', 'Development on the balance sheet 25% higher from 2027', dict(capex_dev_d=fwd(lambda x: x*1.25)), {}), ('opex', 'Operating costs 5% higher from 2027, long-run margin 1.8 points lower', dict(tm=lambda v: v-.018, **opex(1.05)), {}), ('first', 'Inputs of my first run', FIRST, dict(fixed=True))]
+      ('capd', 'Development on the balance sheet 25% higher from 2027', dict(capex_dev_d=fwd(lambda x: x*1.25)), {}), ('opex', 'Operating costs 5% higher from 2027, long-run margin 1.8 points lower', dict(tm=lambda v: v-.018, **opex(1.05)), {})]
     out = []
     for k, lab, ch, kw in T: r = case(ch, **kw); out.append(dict(key=k, label=lab, **r)); print(f"{k:7s} {r['cases']} w {r['weighted']} start {r['start']} p5 {r['p5']} {'cap' if r['limited'] else ''}")
     # ---- the next test: orders of Q2 2027. Line halfway between base and bull. Noise: 45 past quarters against the average of their neighbours, spread 20%
@@ -67,19 +74,13 @@ def main():
                 if a*c <= 0: hi = m
                 else: lo, a = m, c
             return round((lo+hi)/2, 4)
-        top = lambda **k: case(k.pop('ch', {}), **k)['start'][1]; bb = P[0]/(P[0]+P[1])
-        N = {'bull odds, rest split as now': (.0, .95, lambda x: top(odds=((1-x)*bb, (1-x)*(1-bb), x))), 'discount rate': (.06, .16, lambda x: top(ch=dict(wacc=x))), 'peer multiple': (5, 60, lambda x: top(px=x)), 'margin points, all cases': (-.04, .12, lambda x: top(ch=dict(tm=lambda v: v+x, **vc(-x)))), 'base margin only': (-.1, .15, lambda x: top(ch=dict(tm=one(1, lambda t: t+x), vc_cn=base(lambda t: t-x), vc_ot=base(lambda t: t-x)))),
-             'orders 2027-28 factor': (.6, 2., lambda x: top(ch={k: (lambda v: np.vstack([v[:1], v[1:3]*x, v[3:]])) for k in ordk})), 'growth from 2029, points': (-.06, .15, lambda x: top(ch={k: fwd(lambda t: t+x, 3) for k in ('vg_cn', 'vg_ot')})), 'exit multiple factor': (.3, 3, lambda x: top(ch=dict(exit_s5=lambda v: v*x, exit_s10=lambda v: v*x), fixed=True)), 'odds of a sale': (0., 1., lambda x: top(ch=sale(x)))}
-        for n, (lo, hi, f) in N.items(): print(f'{n:32s} Start buying at {cross(lo, hi, f, s.price)} | Avoid at {cross(lo, hi, f, s.price/1.25)}')
+        at = [1]; top = lambda **k: case(k.pop('ch', {}), **k)['start'][at[0]]; bb = P[0]/(P[0]+P[1])
+        N = {'bull odds, rest split as now': (.0, .95, lambda x: top(odds=((1-x)*bb, (1-x)*(1-bb), x))), 'discount rate': (.06, .16, lambda x: top(ch=dict(wacc=x))), 'exit multiple factor': (.3, 3, lambda x: top(mf=x)), 'margin points, all cases': (-.04, .12, lambda x: top(ch=dict(tm=lambda v: v+x, **vc(-x)))), 'base margin only': (-.1, .15, lambda x: top(ch=dict(tm=one(1, lambda t: t+x), vc_cn=base(lambda t: t-x), vc_ot=base(lambda t: t-x)))),
+             'orders 2027-28 factor': (.6, 2., lambda x: top(ch={k: (lambda v: np.vstack([v[:1], v[1:3]*x, v[3:]])) for k in ordk})), 'growth from 2029, points': (-.06, .15, lambda x: top(ch={k: fwd(lambda t: t+x, 3) for k in ('vg_cn', 'vg_ot')})), 'odds of a sale': (0., 1., lambda x: top(ch=sale(x)))}
+        for n, (lo, hi, f) in N.items(): at[0] = 0; a = cross(lo, hi, f, s.price); at[0] = 1; print(f'{n:32s} Buy more at {a} | Watch at {cross(lo, hi, f, s.price)} | Avoid at {cross(lo, hi, f, s.price/1.25)}')
         W = lambda x: case({}, odds=((1-x)*bb, (1-x)*(1-bb), x))['weighted']; print('bull odds at which weighted value = price', cross(0, .99, W, s.price), '| at which 5-year return = 10%', cross(0, .99, lambda x: float(np.array(now['p5'])@np.array([(1-x)*bb, (1-x)*(1-bb), x])), s.price*1.1**5.021))
     if '--dry' not in sys.argv: (R/'companies/BSL/data/processed/reruns.json').write_text(json.dumps(dict(rows=out), indent=1, default=float))
 import openpyxl
-NOISE = .20; TM = np.array([.05, .125, .18]); BIG = float(openpyxl.load_workbook(R/'companies/BSL/model.xlsx', data_only=True)['BigIdea']['B15'].value)     # the idea's worth today
+NOISE = .20; TM = np.array([.05, .125, .16]); BIG = float(openpyxl.load_workbook(R/'companies/BSL/model.xlsx', data_only=True)['BigIdea']['B15'].value)     # the idea's worth today
 PG = dict(pg_cn=np.array([[0]*3]*3+[[-.04, -.025, -.015]]*8), pg_ot=np.array([[0]*3]*3+[[-.02, -.01, -.005]]*8))
-r_ = lambda v, g: v+[round(v[-1]*(1+g)**i, 3) for i in range(1, 12-len(v))]
-def bearset(x): return lambda v: np.column_stack([x, v[:, 1], v[:, 2]])
-def bullset(x): return lambda v: np.column_stack([v[:, 0], v[:, 1], x])
-FIRST = dict(exit_s5=np.array([1., 2, 3]), exit_s10=np.array([1., 2, 3]), mf=bearset(r_([6.5, 27, 24.5, 23.5, 24, 24.5], .02)), sm=lambda v: np.column_stack([r_([13.2, 43, 39, 37, 37, 37.5], .02), v[:, 1], [13.2, 46, 48.5, 56, 63.5, 71.5, 77.5, 83, 88, 92, 95.5]]),
-    ga=lambda v: np.column_stack([r_([6.2, 17.5, 15.5, 14.5, 14.5, 15], .02), v[:, 1], [6.2, 18.5, 19, 21.5, 24, 26.5, 28.5, 30.5, 32, 33.5, 34.5]]), rd=lambda v: np.column_stack([r_([8, 24.5, 21.5, 20.5, 21, 21.5], .02), v[:, 1], [8, 24.5, 25.5, 29.5, 34.5, 39, 42, 44.5, 47, 49.5, 52]]),
-    vg_ot=lambda v: np.column_stack([v[:, 0], v[:, 1], [0, 0, 0, .15, .14, .13, .088, .082, .072, .062, .052]]))
 if __name__ == '__main__': big_stack(main)

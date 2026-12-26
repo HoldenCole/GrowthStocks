@@ -4,14 +4,14 @@
    "key": "now",
    "label": "Model as it stands",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 16.8,
+   "weighted": 19.6,
    "start": [
-    14.8,
-    19.7
+    17.5,
+    23.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -20,46 +20,46 @@
    "key": "use60",
    "label": "Use rises to 6.0 a month by 2029 in base",
    "cases": [
-    4.3,
-    12.3,
-    32.2
+    6.7,
+    16.5,
+    34.8
    ],
-   "weighted": 17.7,
+   "weighted": 20.7,
    "start": [
-    15.5,
-    20.7
+    18.5,
+    25.0
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "use70",
    "label": "Use rises to 7.0 a month by 2031 in base",
    "cases": [
-    4.3,
-    16.7,
-    32.2
+    6.7,
+    22.3,
+    34.8
    ],
-   "weighted": 19.0,
+   "weighted": 22.5,
    "start": [
-    16.7,
-    22.3
+    20.2,
+    27.2
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "use50",
    "label": "Use slips to 5.0 a month by 2028 in base",
    "cases": [
-    4.3,
-    7.9,
-    32.2
+    6.7,
+    11.4,
+    34.8
    ],
-   "weighted": 16.3,
+   "weighted": 19.1,
    "start": [
-    14.4,
-    19.2
+    17.1,
+    23.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -68,30 +68,30 @@
    "key": "new200",
    "label": "New accounts as in the bull case, in base",
    "cases": [
-    4.3,
-    17.0,
-    32.2
+    6.7,
+    21.9,
+    34.8
    ],
-   "weighted": 19.1,
+   "weighted": 22.4,
    "start": [
-    16.8,
-    22.4
+    20.0,
+    27.0
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "new_lo",
    "label": "New accounts 25% lower from 2027 in base",
    "cases": [
-    4.3,
-    6.3,
-    32.2
+    6.7,
+    9.8,
+    34.8
    ],
-   "weighted": 15.8,
+   "weighted": 18.6,
    "start": [
-    13.9,
-    18.6
+    16.6,
+    22.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -100,14 +100,14 @@
    "key": "px2",
    "label": "Handpiece price up 2% a year in base",
    "cases": [
-    4.3,
-    10.0,
-    32.2
+    6.7,
+    13.5,
+    34.8
    ],
-   "weighted": 17.0,
+   "weighted": 19.7,
    "start": [
-    14.9,
-    19.9
+    17.7,
+    23.9
    ],
    "cap": false,
    "signal": "Avoid"
@@ -116,14 +116,14 @@
    "key": "px3",
    "label": "Handpiece price up 3% a year in base",
    "cases": [
-    4.3,
-    12.0,
-    32.2
+    6.7,
+    15.7,
+    34.8
    ],
-   "weighted": 17.6,
+   "weighted": 20.4,
    "start": [
-    15.5,
-    20.6
+    18.3,
+    24.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -132,14 +132,14 @@
    "key": "px0",
    "label": "Handpiece price flat at 3,600 in base",
    "cases": [
-    4.3,
-    7.2,
-    32.2
+    6.7,
+    10.9,
+    34.8
    ],
-   "weighted": 16.1,
+   "weighted": 18.9,
    "start": [
-    14.2,
-    18.9
+    16.9,
+    23.0
    ],
    "cap": false,
    "signal": "Avoid"
@@ -148,14 +148,14 @@
    "key": "px_dn",
    "label": "Handpiece price 10% lower from 2028 in every case",
    "cases": [
-    3.2,
-    6.8,
-    24.5
+    5.1,
+    10.4,
+    28.0
    ],
-   "weighted": 12.6,
+   "weighted": 15.7,
    "start": [
-    11.2,
-    14.9
+    13.9,
+    19.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -164,14 +164,14 @@
    "key": "stk6",
    "label": "Hospitals cut handpiece stock to 6 a robot by 2028 in base",
    "cases": [
-    4.3,
-    9.3,
-    32.2
+    6.7,
+    12.7,
+    34.8
    ],
-   "weighted": 16.7,
+   "weighted": 19.5,
    "start": [
-    14.8,
-    19.7
+    17.5,
+    23.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -180,46 +180,46 @@
    "key": "gm",
    "label": "Cost per robot and per handpiece 10% lower from 2027 in every case",
    "cases": [
-    4.6,
-    10.2,
-    34.0
+    7.4,
+    13.7,
+    36.1
    ],
-   "weighted": 17.8,
+   "weighted": 20.5,
    "start": [
-    15.7,
-    20.9
+    18.4,
+    24.8
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "sg_dn",
    "label": "Selling and administration 15% lower from 2029 in base, same sales, margin of 17% at the end",
    "cases": [
-    4.3,
-    13.2,
-    32.2
+    6.7,
+    17.0,
+    34.8
    ],
-   "weighted": 17.9,
+   "weighted": 20.8,
    "start": [
-    15.7,
-    21.0
+    18.7,
+    25.1
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "sg_up",
    "label": "Selling and administration 10% higher from 2027 in every case",
    "cases": [
-    2.8,
-    6.6,
-    25.6
+    5.0,
+    10.4,
+    29.3
    ],
-   "weighted": 12.9,
+   "weighted": 16.2,
    "start": [
-    11.5,
-    15.4
+    14.2,
+    20.0
    ],
    "cap": false,
    "signal": "Avoid"
@@ -228,30 +228,30 @@
    "key": "bu_8x",
    "label": "In bull the buyer of 2029 pays about 8 times sales, as for Inari and Axonics",
    "cases": [
-    4.3,
-    9.5,
-    37.9
+    6.7,
+    12.9,
+    41.5
    ],
-   "weighted": 19.0,
+   "weighted": 22.2,
    "start": [
-    15.5,
-    20.7
+    19.8,
+    26.4
    ],
-   "cap": true,
-   "signal": "Avoid"
+   "cap": false,
+   "signal": "Watch"
   },
   {
    "key": "ca0",
    "label": "Cancer programme fails for sure",
    "cases": [
-    4.2,
-    9.0,
-    24.6
+    6.7,
+    12.4,
+    29.2
    ],
-   "weighted": 13.7,
+   "weighted": 17.2,
    "start": [
-    11.9,
-    15.9
+    15.4,
+    20.8
    ],
    "cap": false,
    "signal": "Avoid"
@@ -260,30 +260,30 @@
    "key": "ca1",
    "label": "Cancer programme works for sure",
    "cases": [
-    4.4,
-    10.4,
-    37.8
+    6.9,
+    13.9,
+    38.6
    ],
-   "weighted": 19.3,
+   "weighted": 21.4,
    "start": [
-    17.1,
-    22.8
+    19.1,
+    26.0
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "cawin",
    "label": "WATER IV wins its first test in May 2027 (odds of approval divided by 75%)",
    "cases": [
-    4.3,
-    9.6,
-    35.0
+    6.7,
+    13.0,
+    36.7
    ],
-   "weighted": 17.9,
+   "weighted": 20.4,
    "start": [
-    15.8,
-    21.1
+    18.2,
+    24.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -292,46 +292,46 @@
    "key": "cons",
    "label": "Base comes close to the brokers' average for 2030 (706): bull accounts, and use of 5.75 from 2028",
    "cases": [
-    4.3,
-    20.2,
-    32.2
+    6.7,
+    25.0,
+    34.8
    ],
-   "weighted": 20.1,
+   "weighted": 23.3,
    "start": [
-    17.7,
-    23.5
+    20.9,
+    28.2
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "use_cons",
    "label": "Base reaches about 706 in 2030 through use alone: 7.2 a month",
    "cases": [
-    4.3,
-    18.4,
-    32.2
+    6.7,
+    23.7,
+    34.8
    ],
-   "weighted": 19.5,
+   "weighted": 22.9,
    "start": [
-    17.1,
-    22.8
+    20.6,
+    27.7
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "rival",
    "label": "Rivals win in base: use falls to 5.0 by 2029 and handpiece price falls 10% from 2028",
    "cases": [
-    4.3,
-    5.6,
-    32.2
+    6.7,
+    9.2,
+    34.8
    ],
-   "weighted": 15.6,
+   "weighted": 18.4,
    "start": [
-    13.8,
-    18.3
+    16.4,
+    22.5
    ],
    "cap": false,
    "signal": "Avoid"
@@ -340,14 +340,14 @@
    "key": "cap0",
    "label": "No limit on new shares for staff",
    "cases": [
-    3.8,
-    8.0,
-    32.2
+    6.5,
+    12.4,
+    34.8
    ],
-   "weighted": 16.2,
+   "weighted": 19.4,
    "start": [
-    14.2,
-    19.0
+    17.3,
+    23.5
    ],
    "cap": false,
    "signal": "Avoid"
@@ -356,14 +356,14 @@
    "key": "cap3",
    "label": "Limit of 3% a year on new shares for staff",
    "cases": [
-    4.5,
-    10.4,
-    32.3
+    7.0,
+    13.7,
+    34.9
    ],
-   "weighted": 17.2,
+   "weighted": 19.9,
    "start": [
-    15.2,
-    20.2
+    17.8,
+    24.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -372,14 +372,14 @@
    "key": "aw_cash",
    "label": "Half of the pay that the limit cuts is paid in cash instead, in base",
    "cases": [
-    4.3,
-    8.6,
-    32.2
+    6.7,
+    12.3,
+    34.8
    ],
-   "weighted": 16.5,
+   "weighted": 19.4,
    "start": [
-    14.5,
-    19.4
+    17.3,
+    23.5
    ],
    "cap": false,
    "signal": "Avoid"
@@ -388,14 +388,14 @@
    "key": "be_half",
    "label": "Bear is sold early in half of all futures",
    "cases": [
-    5.0,
-    9.5,
-    32.2
+    7.9,
+    12.9,
+    34.8
    ],
-   "weighted": 17.0,
+   "weighted": 19.9,
    "start": [
-    14.9,
-    19.9
+    17.9,
+    24.0
    ],
    "cap": false,
    "signal": "Avoid"
@@ -404,14 +404,14 @@
    "key": "be_none",
    "label": "Bear is never sold early",
    "cases": [
-    3.1,
-    9.5,
-    32.2
+    4.9,
+    12.9,
+    34.8
    ],
-   "weighted": 16.4,
+   "weighted": 19.0,
    "start": [
-    14.6,
-    19.4
+    16.9,
+    23.3
    ],
    "cap": false,
    "signal": "Avoid"
@@ -420,14 +420,14 @@
    "key": "be_lo",
    "label": "Bear buyer pays 0.6 times sales, as for Nevro",
    "cases": [
-    3.3,
-    9.5,
-    32.2
+    4.6,
+    12.9,
+    34.8
    ],
-   "weighted": 16.5,
+   "weighted": 18.9,
    "start": [
-    14.6,
-    19.4
+    16.9,
+    23.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -436,14 +436,14 @@
    "key": "be_hi",
    "label": "Bear buyer pays 3 times sales, as for Volcano",
    "cases": [
-    6.6,
-    9.5,
-    32.2
+    7.8,
+    12.9,
+    34.8
    ],
-   "weighted": 17.5,
+   "weighted": 19.9,
    "start": [
-    15.3,
-    20.4
+    17.8,
+    24.0
    ],
    "cap": false,
    "signal": "Avoid"
@@ -452,62 +452,62 @@
    "key": "good",
    "label": "Base with bull accounts, use of 7.0 and price up 2.5% a year",
    "cases": [
-    4.3,
-    35.6,
-    32.2
+    6.7,
+    36.8,
+    34.8
    ],
-   "weighted": 24.9,
+   "weighted": 27.0,
    "start": [
-    22.0,
-    29.4
+    24.2,
+    32.6
    ],
    "cap": false,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "r10",
    "label": "Discount rate 10%",
    "cases": [
-    4.4,
-    10.2,
-    35.2
+    6.9,
+    13.8,
+    38.0
    ],
-   "weighted": 18.2,
+   "weighted": 21.2,
    "start": [
-    15.6,
-    20.7
+    19.0,
+    25.5
    ],
-   "cap": true,
-   "signal": "Avoid"
+   "cap": false,
+   "signal": "Watch"
   },
   {
    "key": "r9",
    "label": "Discount rate 9%",
    "cases": [
-    4.6,
-    11.2,
-    39.0
+    7.2,
+    14.9,
+    42.1
    ],
-   "weighted": 20.1,
+   "weighted": 23.2,
    "start": [
-    15.6,
-    20.8
+    20.8,
+    27.7
    ],
-   "cap": true,
-   "signal": "Avoid"
+   "cap": false,
+   "signal": "Watch"
   },
   {
    "key": "r12",
    "label": "Discount rate 12%",
    "cases": [
-    4.1,
-    8.8,
-    29.7
+    6.5,
+    12.1,
+    32.1
    ],
-   "weighted": 15.6,
+   "weighted": 18.2,
    "start": [
-    13.8,
-    18.4
+    16.2,
+    22.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -516,46 +516,46 @@
    "key": "m_lo",
    "label": "Exit multiples 25% lower, both years",
    "cases": [
-    4.1,
-    8.4,
-    26.9
+    5.5,
+    10.7,
+    28.9
    ],
-   "weighted": 14.3,
+   "weighted": 16.3,
    "start": [
-    12.0,
-    16.0
+    14.5,
+    19.3
    ],
-   "cap": true,
+   "cap": false,
    "signal": "Avoid"
   },
   {
    "key": "m_hi",
    "label": "Exit multiples 25% higher, both years",
    "cases": [
-    4.4,
-    10.6,
-    37.5
+    8.0,
+    15.1,
+    40.7
    ],
-   "weighted": 19.2,
+   "weighted": 22.9,
    "start": [
-    17.2,
-    22.9
+    20.3,
+    28.2
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "m_rev",
    "label": "The reviewer's multiples for 2031: 1.1, 2.0 and 4.1 times sales",
    "cases": [
-    4.4,
-    10.5,
-    35.7
+    4.3,
+    9.6,
+    32.2
    ],
-   "weighted": 18.5,
+   "weighted": 16.8,
    "start": [
-    16.5,
-    22.0
+    15.1,
+    20.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -564,14 +564,14 @@
    "key": "m47",
    "label": "Every case sells for today's 4.7 times sales in 2031",
    "cases": [
-    7.9,
-    19.9,
-    39.3
+    12.6,
+    17.0,
+    35.3
    ],
-   "weighted": 23.9,
+   "weighted": 22.8,
    "start": [
-    21.2,
-    29.3
+    20.3,
+    27.9
    ],
    "cap": false,
    "signal": "Watch"
@@ -580,14 +580,14 @@
    "key": "dcfo",
    "label": "Cash flow alone: no sale price in 2031, no buyer",
    "cases": [
-    2.4,
-    6.6,
-    24.0
+    2.9,
+    7.5,
+    24.4
    ],
-   "weighted": 12.1,
+   "weighted": 12.7,
    "start": [
-    9.1,
-    12.1
+    9.6,
+    12.7
    ],
    "cap": false,
    "signal": "Avoid"
@@ -596,14 +596,14 @@
    "key": "nosale",
    "label": "No buyer in any case",
    "cases": [
-    3.1,
-    8.3,
-    28.6
+    4.9,
+    11.8,
+    32.9
    ],
-   "weighted": 14.7,
+   "weighted": 18.0,
    "start": [
-    12.8,
-    18.4
+    15.4,
+    23.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -612,30 +612,30 @@
    "key": "o_raw",
    "label": "Case odds 23/35/42: sales growth alone, losses ignored",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 17.8,
+   "weighted": 20.6,
    "start": [
-    15.7,
-    20.9
+    18.4,
+    25.0
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "o_any",
    "label": "Case odds 30/44/26: any operating loss moves a company down, my rule before the review",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 13.7,
+   "weighted": 16.6,
    "start": [
-    12.1,
-    16.1
+    14.8,
+    20.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -644,14 +644,14 @@
    "key": "o_slow",
    "label": "Case odds 30/43/26: only companies that grew 15% to 35% at the start",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 13.8,
+   "weighted": 16.7,
    "start": [
-    12.1,
-    16.2
+    14.9,
+    20.3
    ],
    "cap": false,
    "signal": "Avoid"
@@ -660,30 +660,30 @@
    "key": "o_fast",
    "label": "Case odds 30/15/55: only companies that grew 35% or more",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 20.4,
+   "weighted": 23.1,
    "start": [
-    18.0,
-    24.0
+    20.6,
+    27.9
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "o_rev",
    "label": "Case odds 32/42/26, the reviewer's",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 13.7,
+   "weighted": 16.6,
    "start": [
-    12.1,
-    16.1
+    14.8,
+    20.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -692,14 +692,14 @@
    "key": "o_old",
    "label": "Case odds 35/42/23, mine before the review",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 12.9,
+   "weighted": 15.8,
    "start": [
-    11.3,
-    15.1
+    14.1,
+    19.1
    ],
    "cap": false,
    "signal": "Avoid"
@@ -708,46 +708,126 @@
    "key": "o_bull",
    "label": "Case odds 0/0/100: the bull case for sure",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 32.2,
+   "weighted": 34.8,
    "start": [
-    28.6,
-    38.1
+    31.1,
+    42.2
    ],
    "cap": false,
-   "signal": "Start buying"
+   "signal": "Buy more"
   },
   {
-   "key": "u_mult",
-   "label": "Undo one change: 2031 multiple halfway between peers and own cash flow",
+   "key": "peer",
+   "label": "Exit at my own peers, the line through 36 device makers, as before 26 December 2026: 0.87, 1.65 and 3.52 times sales in 2031",
    "cases": [
-    4.1,
-    8.7,
-    29.0
+    3.8,
+    8.8,
+    29.3
    ],
    "weighted": 15.3,
    "start": [
-    13.3,
-    17.7
+    13.5,
+    18.0
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "noind",
+   "label": "Exit multiples without the industry ratio",
+   "cases": [
+    7.6,
+    14.5,
+    39.0
+   ],
+   "weighted": 22.0,
+   "start": [
+    19.5,
+    26.9
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "half",
+   "label": "Half of today's gap to the formula lasts in base and bull",
+   "cases": [
+    6.7,
+    13.9,
+    37.4
+   ],
+   "weighted": 20.9,
+   "start": [
+    18.6,
+    25.5
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "own",
+   "label": "Procept keeps its own gap to the formula, 0.89, not the 0.61 of its peers",
+   "cases": [
+    7.4,
+    14.1,
+    38.0
+   ],
+   "weighted": 21.4,
+   "start": [
+    19.0,
+    26.1
+   ],
+   "cap": false,
+   "signal": "Watch"
+  },
+  {
+   "key": "thin",
+   "label": "Base sold at 0.7 times the rule, as past companies with thin margins and slow growth were",
+   "cases": [
+    6.7,
+    10.3,
+    34.8
+   ],
+   "weighted": 18.8,
+   "start": [
+    16.8,
+    22.6
+   ],
+   "cap": false,
+   "signal": "Avoid"
+  },
+  {
+   "key": "nosell",
+   "label": "No new shares sold in 2030 and 2031",
+   "cases": [
+    6.7,
+    13.1,
+    35.0
+   ],
+   "weighted": 19.7,
+   "start": [
+    17.6,
+    24.1
    ],
    "cap": false,
    "signal": "Avoid"
   },
   {
    "key": "u_bear",
-   "label": "Undo one change: bear has a 20% sale at its own price plus a premium",
+   "label": "Undo one change: bear has a 20% sale at its own price",
    "cases": [
-    3.6,
-    9.5,
-    32.2
+    5.4,
+    12.9,
+    34.8
    ],
-   "weighted": 16.6,
+   "weighted": 19.2,
    "start": [
-    14.6,
-    19.5
+    17.1,
+    23.4
    ],
    "cap": false,
    "signal": "Avoid"
@@ -756,46 +836,46 @@
    "key": "u_use",
    "label": "Undo one change: base use of 5.5 a month and bear from 5.4",
    "cases": [
-    4.3,
-    10.2,
-    32.2
+    6.7,
+    13.7,
+    34.8
    ],
-   "weighted": 17.0,
+   "weighted": 19.8,
    "start": [
-    15.0,
-    20.0
+    17.8,
+    24.0
    ],
    "cap": false,
    "signal": "Avoid"
   },
   {
    "key": "u_prem",
-   "label": "Undo one change: a premium of 33%",
+   "label": "Undo one change: a premium of 40% in base and bull",
    "cases": [
-    4.3,
-    9.3,
-    31.7
+    6.7,
+    14.3,
+    38.4
    ],
-   "weighted": 16.6,
+   "weighted": 21.4,
    "start": [
-    14.6,
-    19.5
+    19.2,
+    25.6
    ],
    "cap": false,
-   "signal": "Avoid"
+   "signal": "Watch"
   },
   {
    "key": "u_ca",
    "label": "Undo one change: cancer odds of 20/42/70 by case, 46% weighted",
    "cases": [
-    4.3,
-    9.6,
-    33.6
+    6.7,
+    13.0,
+    35.7
    ],
-   "weighted": 17.3,
+   "weighted": 20.0,
    "start": [
-    15.3,
-    20.4
+    17.9,
+    24.2
    ],
    "cap": false,
    "signal": "Avoid"
@@ -804,14 +884,14 @@
    "key": "u_cost",
    "label": "Undo one change: no limit on staff shares",
    "cases": [
-    3.8,
-    8.0,
-    32.2
+    6.5,
+    12.4,
+    34.8
    ],
-   "weighted": 16.2,
+   "weighted": 19.4,
    "start": [
-    14.2,
-    19.0
+    17.3,
+    23.5
    ],
    "cap": false,
    "signal": "Avoid"
@@ -820,30 +900,30 @@
    "key": "kind",
    "label": "All kind at once: brokers' sales in base, case odds 23/35/42, discount rate 10%, handpiece price up 2%",
    "cases": [
-    4.4,
-    22.9,
-    35.2
+    6.9,
+    27.7,
+    38.0
    ],
-   "weighted": 23.8,
+   "weighted": 27.2,
    "start": [
-    20.5,
-    27.3
+    24.4,
+    32.7
    ],
-   "cap": true,
-   "signal": "Watch"
+   "cap": false,
+   "signal": "Start buying"
   },
   {
    "key": "harsh",
    "label": "All harsh at once: use of 5.0 in base, case odds 35/42/23, discount rate 12%, no limit on staff shares",
    "cases": [
-    3.7,
-    5.4,
-    29.7
+    6.3,
+    10.0,
+    32.1
    ],
-   "weighted": 10.4,
+   "weighted": 13.8,
    "start": [
-    9.2,
-    12.2
+    12.2,
+    16.8
    ],
    "cap": false,
    "signal": "Avoid"
@@ -852,30 +932,30 @@
    "key": "gd_hi",
    "label": "First 2027 guide with a middle of 470 or more: case odds move to 6/29/65",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 24.1,
+   "weighted": 26.9,
    "start": [
-    21.3,
-    28.4
+    24.0,
+    32.7
    ],
    "cap": false,
-   "signal": "Watch"
+   "signal": "Start buying"
   },
   {
    "key": "gd_lo",
    "label": "First 2027 guide below that: case odds move to 58/33/8",
    "cases": [
-    4.3,
-    9.5,
-    32.2
+    6.7,
+    12.9,
+    34.8
    ],
-   "weighted": 8.4,
+   "weighted": 11.1,
    "start": [
-    7.2,
-    9.6
+    10.0,
+    13.4
    ],
    "cap": false,
    "signal": "Avoid"
@@ -884,17 +964,17 @@
    "key": "gd_ca",
    "label": "Both good events: a guide of 470 or more, then a win in WATER IV",
    "cases": [
-    4.3,
-    9.6,
-    35.0
+    6.7,
+    13.0,
+    36.7
    ],
-   "weighted": 25.9,
+   "weighted": 28.1,
    "start": [
-    23.0,
-    30.7
+    25.1,
+    34.2
    ],
    "cap": false,
-   "signal": "Watch"
+   "signal": "Start buying"
   }
  ]
 }

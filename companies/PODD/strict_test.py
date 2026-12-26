@@ -7,7 +7,7 @@ S.COMPANIES['PODD'] = dict(main='us1', why='The fight with three rivals in the U
     type2='t2_s t2_l thr2',                           # doctors, the no-input system and drugs decide this
     abroad='in_s in_l in_p', safety='rec'),           # other payers; plant faults
     overhead='sg rd cpu', size='capex_core_d sbc_pct inv_pct', weights=True, funding=True)
-FUND = {'buyback', 'repay_tl', 'repay_sn', 'repay_ot'}
+FUND = {'buyback', 'eq_raise', 'repay_tl', 'repay_sn', 'repay_ot'}
 _init = S.Mixer.__init__
 def init(s, t): _init(s, t); s.pub.setdefault('frontier', {'me': 0.0, 'pv': 0.0}); s.pub['frontier'].setdefault('me', 0.0)        # the big idea has no odds: strict.py expects the entry
 S.Mixer.__init__ = init

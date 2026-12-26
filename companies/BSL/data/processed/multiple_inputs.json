@@ -1,0 +1,201 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "unit": "enterprise value over sales",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": 0.0519,
+    "growth_next_year": 0.0045,
+    "gross_margin_full_cost": 0.459,
+    "operating_margin_after_stock_pay": 0.0519,
+    "operating_margin_in_the_model": 0.0493,
+    "formula_middle": 2.63,
+    "with_industry_ratio": 2.56,
+    "used_times_sales": 2.05,
+    "own_peer_multiple_for_the_test": 1.17
+   },
+   "y2036": {
+    "growth_this_year": 0.002,
+    "growth_next_year": 0.002,
+    "gross_margin_full_cost": 0.4621,
+    "operating_margin_after_stock_pay": 0.0528,
+    "operating_margin_in_the_model": 0.054,
+    "formula_middle": 2.53,
+    "with_industry_ratio": 2.47,
+    "used_times_sales": 1.97,
+    "own_peer_multiple_for_the_test": 1.17,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "0.8: sales above $100M",
+   "old_multiple": 0.75,
+   "share_growth_before": 1.0,
+   "five_year_worth_over_price_before": 0.27
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0836,
+    "growth_next_year": 0.0452,
+    "gross_margin_full_cost": 0.5009,
+    "operating_margin_after_stock_pay": 0.1283,
+    "operating_margin_in_the_model": 0.1313,
+    "formula_middle": 3.5,
+    "with_industry_ratio": 3.41,
+    "used_times_sales": 3.41,
+    "own_peer_multiple_for_the_test": 2.91
+   },
+   "y2036": {
+    "growth_this_year": 0.031,
+    "growth_next_year": 0.031,
+    "gross_margin_full_cost": 0.5072,
+    "operating_margin_after_stock_pay": 0.1334,
+    "operating_margin_in_the_model": 0.1371,
+    "formula_middle": 3.34,
+    "with_industry_ratio": 3.26,
+    "used_times_sales": 3.26,
+    "own_peer_multiple_for_the_test": 2.91,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 2.05,
+   "share_growth_before": 1.0,
+   "five_year_worth_over_price_before": 1.04
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1054,
+    "growth_next_year": 0.0756,
+    "gross_margin_full_cost": 0.5094,
+    "operating_margin_after_stock_pay": 0.1718,
+    "operating_margin_in_the_model": 0.1808,
+    "formula_middle": 4.09,
+    "with_industry_ratio": 3.99,
+    "used_times_sales": 3.99,
+    "own_peer_multiple_for_the_test": 3.73
+   },
+   "y2036": {
+    "growth_this_year": 0.0418,
+    "growth_next_year": 0.0418,
+    "gross_margin_full_cost": 0.5148,
+    "operating_margin_after_stock_pay": 0.159,
+    "operating_margin_in_the_model": 0.1663,
+    "formula_middle": 3.63,
+    "with_industry_ratio": 3.54,
+    "used_times_sales": 3.54,
+    "own_peer_multiple_for_the_test": 3.73,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 3.1,
+   "share_growth_before": 1.0,
+   "five_year_worth_over_price_before": 2.34
+  }
+ },
+ "old_how": "Halfway between the case's own later cash flows and 23.3 times operating profit at the case's mid-cycle margin",
+ "own_peers_how": "Middle listed peer, 23.3 times operating profit, at the mid-cycle margin of the case (5%, 12.5%, 16%)",
+ "exception": {
+  "used": false,
+  "why": "One holder owns 53%, so no bid can force a sale. Three sourced companies of that kind with a multiple were not found"
+ },
+ "industry_ratio": {
+  "ratio": 0.927,
+  "power_one_third": 0.975,
+  "peers": [
+   "Cognex",
+   "Teledyne",
+   "Zebra",
+   "Novanta",
+   "Keyence",
+   "Omron",
+   "TKH",
+   "Jenoptik",
+   "Datalogic",
+   "Viscom",
+   "Renishaw",
+   "Hexagon",
+   "Mycronic",
+   "Hikvision",
+   "OPT Machine Vision",
+   "Luster"
+  ],
+  "listed": "2026-12-26 01:58 UTC, before any forecast or ratio was read",
+  "file": "data/processed/industry_peers.csv: StockAnalysis pages, prices of 24 December 2026, growth from analysts' forecasts for this fiscal year and the next",
+  "footing": "Leases count as debt on both sides, as in this model. Development on the balance sheet, net of its write-off, is taken off every margin"
+ },
+ "margins_checked": "Gross margin is on cost of sales, full cost, not materials only. Reported under IFRS: development put on the balance sheet is taken off and its write-off added back: 4.4%, 12.8% and 19.7%, against 4.1%, 13.1% and 20.6% reported. No stock pay. Middle of past companies alike: 3.6% for bear (36 rows), 6.2% for base (57 rows), 11.3% for bull (76 rows; 11% of them reached 19.7%). Base and above all bull are on the kind side",
+ "circle": "None: sales, gross margin and operating margin do not depend on the multiple. Only the price at which shares are bought, sold or given to staff does",
+ "shares": {
+  "five_year_record": [
+   [
+    "average of 2021, after the 3 for 1 split",
+    29.91
+   ],
+   [
+    "2026-06-30",
+    30.76
+   ]
+  ],
+  "growth": 1.028,
+  "source": "Annual report 2021 p60 (9,971,231 shares before the split) and half-year report 2026 p15, both in data/processed/accounts.csv and facts.csv",
+  "measure": "Diluted shares at the end of 2031 over diluted shares today",
+  "target": {
+   "Bear": "1.20: sold in 2030 and 2031",
+   "Base": "1.03, its own record",
+   "Bull": "1.03, its own record"
+  },
+  "price": "New shares are sold at the lower of the share price path and what the case itself is worth"
+ },
+ "bear_check": {
+  "record_row": "Earning at the start, worst 30%: 0.68",
+  "before": 0.27
+ },
+ "bear_second": {
+  "written": "26 December 2026, before the run",
+  "rule": "Bear against the record, by the guide's point 5 as changed on 26 December 2026. The row is my company's kind (earning or not, sales, value over sales at the start), taken at the bear's own odds, from the 923 past cases behind screen/frontier/multiples.md. The published table uses the worst 35%, and I got its figures again before I changed the odds. Range = the two readings (all years together, mean of start years); middle = their average. Order of work: first inputs with a sourced fact, then: a bear inside the range stays. One above it comes down to the middle through the sale multiple, unless a sourced fact holds it up. One below it goes up to the middle, unless a sourced fact holds it down.",
+  "record_row": "Earning, under 4 times sales (Basler 2.6), worst 31%: 0.62 to 0.70, middle 0.66",
+  "five_year_worth_before": 0.57,
+  "lower_or_lift_to": "no change of the multiple",
+  "each_input_that_departs_from_a_normal_bad_outcome": [
+   [
+    "Sales in 2031 at 0.68 times those of 2026 (0.71 times the last twelve months)",
+    "Kept: a sourced fact holds this bear below its row. In the last slump sales fell from 272.2 in 2022 to 183.7 in 2024, 0.67 times (annual reports). Of 86 order booms at similar companies, the worst 31% ended five years later at 0.43 / 0.64 / 0.73 times the sales of the boom year, bought sales out (data/sample.csv)"
+   ],
+   [
+    "Five-year worth 0.57 of the price",
+    "Kept. Basler's own shares closed at 52.08 at the end of December 2021, the last peak, and at 23.55 on 23 December 2026: 0.45 (shared/data/raw/px_BSL.json)"
+   ],
+   [
+    "Shares 1.20 times, multiple 0.8 of the formula",
+    "Normal, kept"
+   ],
+   [
+    "Sale of the company at the end of 2028 for 1.0 times sales",
+    "CHANGED to the bear's own 2031 multiple, 1.95. The 1.0 is one deal, Perceptron, the lowest of eight. The next is 2.1. One deal is no reason for less"
+   ]
+  ],
+  "what_could_hold_it_up": "Not needed",
+  "kept": "Base, bull and odds"
+ },
+ "third_change": {
+  "written": "26 December 2026, before the run",
+  "sale_line_rule_all_four_files": "A buyer pays the case's own price, with no premium on top. The value of a sale counts only times the chance of one. Two reasons. The guide's own rule for drug companies says so. And the formula price already sits far above what the market pays today, so a premium found in past bids, which was paid on top of market prices, would be counted on top of a price that already holds more than that.",
+  "sale_odds": {
+   "used": "10%",
+   "source": "Deals tab: eight sales of vision and measuring companies"
+  },
+  "sale_multiple_base_bull": "2.5 and 4.5 times sales become the case's own 2031 multiple, as in the bear and as in the other three files. No premium was used before"
+ },
+ "cases_note": "The cases block holds the last run (third change). Earlier runs are in review.md",
+ "reader_changes": {
+  "written": "26 December 2026, before the run",
+  "taken together": {
+   "odds": "33 / 37 / 30, from the count of 31 / 34 / 35: the bull also needs a margin that few such companies reached",
+   "bull long-run margin": "16% after development, from 18%",
+   "base sales 2031": "about 330, from 309: the market is forecast to grow from US$5.9bn in 2025 to 8.3bn in 2030, 7.2% a year (Interact, May 2026), and management says 7% to 8%",
+   "bear": "lifted to 0.66 of the price, the middle of its row",
+   "no premium on a sale": "none was used"
+  },
+  "source": "data/skeptic2_raw.md; data/skeptic_raw.md",
+  "not taken": "none"
+ }
+}

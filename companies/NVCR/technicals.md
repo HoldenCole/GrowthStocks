@@ -33,7 +33,7 @@ Support and resistance are averages of clustered swing highs and lows over the l
 
 **Trend: down, with a small bounce.** The price is 12% below its 200-day average, which is flat, and 3% above its 50-day average, which still falls. The stock fell 39% from $21.45 on 24 July 2026. It gained 14% in the last month, 13 points more than US small caps, and lost 18% in three months.
 
-**What matters for entry.** The price sits 37% above the top of my start-buying range, which ends at $9.53. That is below the lowest close of the last 52 weeks, $10.03 in February 2026. Support near $11.90, $10.80 and $10.20 lies above the range too. So the chart gives no reason to act. Only a good 2027 guide would move the range up, to $10.27 to $13.69. The reports of April and July 2026 each brought a 28% gain in a day, so the price may jump out of that range at once. Then I would let it go.
+**What matters for entry.** The price sits in the upper half of my start-buying range, $10.62 to $14.47. Support near $11.90 and $10.80 lies inside that range. The next, near $10.20, lies in the buy-more range, which starts at $7.97. The trend is still down, so there is no hurry. A good 2027 guide would move the start range up to $14.49 to $19.74, a weak one down to $7.81 to $10.65. The reports of April and July 2026 each brought a 28% gain in a day.
 
-**Risk sizing.** The stock moves about 4% on an average day and has lost 92% from its peak in five years. About $19 million changes hands a day, so a small position is easy to trade. My value after a weak guide is less than half of today's price. That is why I would hold nothing over the February report.
+**Risk sizing.** The stock moves about 4% on an average day and has lost 92% from its peak in five years. About $19 million changes hands a day, so a small position is easy to trade. My value after a weak guide is $8.76, 33% below today's price. So I would hold at most a small position over the February report.
 

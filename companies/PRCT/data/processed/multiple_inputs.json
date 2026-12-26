@@ -1,0 +1,213 @@
+{
+ "written": "26 December 2026, before any run of the changed model",
+ "rule": "shared/MODEL_GUIDE.md, Year-five sale multiples (second version); shared/scripts/fair_multiple.py; screen/frontier/multiples.md, section 8",
+ "unit": "enterprise value over sales",
+ "cases": {
+  "Bear": {
+   "y2031": {
+    "growth_this_year": -0.0192,
+    "growth_next_year": -0.0122,
+    "gross_margin_full_cost": 0.6787,
+    "operating_margin_after_stock_pay": 0.032,
+    "operating_margin_in_the_model": 0.032,
+    "formula_middle": 3.25,
+    "with_industry_ratio": 2.75,
+    "used_times_sales": 2.2,
+    "own_peer_multiple_for_the_test": 0.87
+   },
+   "y2036": {
+    "growth_this_year": -0.0035,
+    "growth_next_year": -0.0035,
+    "gross_margin_full_cost": 0.6578,
+    "operating_margin_after_stock_pay": 0.0465,
+    "operating_margin_in_the_model": 0.0465,
+    "formula_middle": 3.31,
+    "with_industry_ratio": 2.81,
+    "used_times_sales": 2.25,
+    "own_peer_multiple_for_the_test": 0.99,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "0.8: sales above $100M",
+   "old_multiple": 0.87,
+   "share_growth_before": 1.225,
+   "five_year_worth_over_price_before": 0.21
+  },
+  "Base": {
+   "y2031": {
+    "growth_this_year": 0.0584,
+    "growth_next_year": 0.066,
+    "gross_margin_full_cost": 0.7093,
+    "operating_margin_after_stock_pay": 0.0056,
+    "operating_margin_in_the_model": 0.0056,
+    "formula_middle": 3.86,
+    "with_industry_ratio": 3.27,
+    "used_times_sales": 3.24,
+    "own_peer_multiple_for_the_test": 1.65
+   },
+   "y2036": {
+    "growth_this_year": 0.0371,
+    "growth_next_year": 0.0371,
+    "gross_margin_full_cost": 0.7173,
+    "operating_margin_after_stock_pay": 0.1073,
+    "operating_margin_in_the_model": 0.1073,
+    "formula_middle": 4.33,
+    "with_industry_ratio": 3.67,
+    "used_times_sales": 3.67,
+    "own_peer_multiple_for_the_test": 1.58,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 1.65,
+   "share_growth_before": 1.22,
+   "five_year_worth_over_price_before": 0.55
+  },
+  "Bull": {
+   "y2031": {
+    "growth_this_year": 0.1533,
+    "growth_next_year": 0.1393,
+    "gross_margin_full_cost": 0.7357,
+    "operating_margin_after_stock_pay": 0.0892,
+    "operating_margin_in_the_model": 0.0892,
+    "formula_middle": 5.42,
+    "with_industry_ratio": 4.6,
+    "used_times_sales": 4.6,
+    "own_peer_multiple_for_the_test": 3.52
+   },
+   "y2036": {
+    "growth_this_year": 0.0679,
+    "growth_next_year": 0.0679,
+    "gross_margin_full_cost": 0.7562,
+    "operating_margin_after_stock_pay": 0.1886,
+    "operating_margin_in_the_model": 0.1886,
+    "formula_middle": 5.37,
+    "with_industry_ratio": 4.56,
+    "used_times_sales": 4.56,
+    "own_peer_multiple_for_the_test": 2.46,
+    "note": "No year eleven in the forecast, so 2036 growth stands for the next year too"
+   },
+   "factor": "1: the middle",
+   "old_multiple": 3.52,
+   "share_growth_before": 1.158,
+   "five_year_worth_over_price_before": 1.81
+  }
+ },
+ "old_how": "A line through 36 device makers at the case's growth and EBITDA margin",
+ "own_peers_how": "The same line: it holds only named peers, so the old multiples are also the test",
+ "exception": {
+  "used": false,
+  "why": "None found that growth and margins do not show"
+ },
+ "industry_ratio": {
+  "ratio": 0.61,
+  "power_one_third": 0.848,
+  "peers": [
+   "Merit Medical",
+   "Integer",
+   "LivaNova",
+   "Haemonetics",
+   "LeMaitre Vascular",
+   "Globus Medical",
+   "Edwards Lifesciences",
+   "Artivion",
+   "iRhythm",
+   "Inspire Medical",
+   "SI-BONE",
+   "Tandem Diabetes",
+   "Glaukos",
+   "Axogen",
+   "Treace Medical",
+   "NovoCure",
+   "InMode",
+   "TransMedics",
+   "Intuitive Surgical",
+   "Alphatec",
+   "AtriCure",
+   "Tactile Systems",
+   "AngioDynamics",
+   "Outset Medical",
+   "Orthofix",
+   "Integra LifeSciences",
+   "Enovis",
+   "Conmed",
+   "Bioventus",
+   "Insulet",
+   "Dexcom",
+   "Masimo",
+   "Align Technology",
+   "ICU Medical",
+   "UFP Technologies",
+   "Accuray"
+  ],
+  "listed": "2026-12-26 01:58 UTC, before any forecast or ratio was read",
+  "file": "data/processed/industry_peers.csv: StockAnalysis pages, prices of 24 December 2026, growth from analysts' forecasts for this fiscal year and the next",
+  "footing": "Leases are left out of value on both sides, as in this model"
+ },
+ "margins_checked": "Gross margin is full cost: robots, handpieces and service staff are in it. The model pays staff in shares at the case's own low price and caps the number, so stock pay looks small when the price is low: that is a circle and a kind margin. The formula therefore takes the full planned stock pay: 3.2% in bear (the model shows 4.8%), -0.1% in base (3.1%), 8.9% in bull. Middle of past companies alike: 2.5% for base (45 rows), 2.0% for bull (38 rows; 42% of them reached 8.9%), 7.9% for bear (23 rows)",
+ "circle": "The price of the case sets stock pay and so the margin in the accounts. Broken here: the formula uses the planned stock pay, which does not depend on price",
+ "shares": {
+  "five_year_record": [
+   [
+    "2021-10-31",
+    43.5
+   ],
+   [
+    "2026-10-29",
+    57.54
+   ]
+  ],
+  "growth": 1.323,
+  "source": "Cover pages of the 10-Qs: https://data.sec.gov/api/xbrl/companyfacts/CIK0001588978.json, copy in shared/data/raw/facts_PRCT.json",
+  "measure": "Diluted shares at the end of 2031 over diluted shares today",
+  "target": {
+   "Bear": "1.20 at least",
+   "Base": "1.32, its own record",
+   "Bull": "1.20, the best fifth of past companies: it funds itself"
+  },
+  "price": "New shares are sold at the lower of the share price path and what the case itself is worth"
+ },
+ "bear_check": {
+  "record_row": "Loss maker with sales above $100M, worst 30%: 0.53",
+  "before": 0.21
+ },
+ "bear_second": {
+  "written": "26 December 2026, before the run",
+  "rule": "Bear against the record, by the guide's point 5 as changed on 26 December 2026. The row is my company's kind (earning or not, sales, value over sales at the start), taken at the bear's own odds, from the 923 past cases behind screen/frontier/multiples.md. The published table uses the worst 35%, and I got its figures again before I changed the odds. Range = the two readings (all years together, mean of start years); middle = their average. Order of work: first inputs with a sourced fact, then: a bear inside the range stays. One above it comes down to the middle through the sale multiple, unless a sourced fact holds it up. One below it goes up to the middle, unless a sourced fact holds it down.",
+  "record_row": "Loss maker, sales of $100M or more, 4 to 8 times sales (PROCEPT 4.8), worst 30%: 0.41 to 0.53, middle 0.47",
+  "five_year_worth_before": 0.42,
+  "lower_or_lift_to": "no change of the multiple",
+  "each_input_that_departs_from_a_normal_bad_outcome": [
+   [
+    "Sales 0.98 times the last twelve months in 2031",
+    "Kept. The worst 14 of the 48 device makers on my list ended at 0.99 times in the middle (data/processed/odds_rule.csv)"
+   ],
+   [
+    "Shares 1.22 times, multiple 0.8 of the formula",
+    "Normal, kept"
+   ],
+   [
+    "Sale by the board at the end of 2028 for 1.3 times sales",
+    "CHANGED to the bear's own 2031 multiple, 2.28. The 1.3 was the middle of eleven stalled makers with three bankruptcies at zero. A bankruptcy is no sale, and this bear has cash and no loan. The eight real sales had a middle of 3.4, so there is no sourced reason for less than 2.28"
+   ]
+  ],
+  "what_could_hold_it_up": "Inside the range: no change to the multiple",
+  "kept": "Base, bull and odds"
+ },
+ "third_change": {
+  "written": "26 December 2026, before the run",
+  "sale_line_rule_all_four_files": "A buyer pays the case's own price, with no premium on top. The value of a sale counts only times the chance of one. Two reasons. The guide's own rule for drug companies says so. And the formula price already sits far above what the market pays today, so a premium found in past bids, which was paid on top of market prices, would be counted on top of a price that already holds more than that.",
+  "sale_odds": {
+   "used": "20% in base and bull, 30% in bear",
+   "source": "Deals tab: about three in ten stalled makers were bought; below the record of the whole list in base and bull"
+  },
+  "sale_premium": [
+   0.4,
+   0
+  ],
+  "industry_ratio": [
+   0.668,
+   0.61
+  ],
+  "why_ratio": "Penumbra out of the list: its price is set by a bid. No other change"
+ },
+ "cases_note": "The cases block holds the last run (third change). Earlier runs are in review.md"
+}

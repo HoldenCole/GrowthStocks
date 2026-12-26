@@ -13,7 +13,7 @@ S.COMPANIES['BSL'] = dict(main='cycle', why='The order cycle to 2028, growth out
     growth='vg_ot bu_x',                                                                                    # market and share outside China after 2028; a buyer pays for growth
     china='vg_cn pg_cn',                                                                                    # local rivals and local policy
     price='pg_ot vc_cn vc_ot'),                                                                             # prices abroad and the cost of parts
-    overhead='mf sm ga rd', size='capex_dev_d capex_tan_d capex_rou_d draw_lease repay_lease ar_pct inv_pct ap_pct ocl_pct')
+    overhead='mf sm ga rd', size='capex_dev_d capex_tan_d capex_rou_d draw_lease repay_lease eq_raise ar_pct inv_pct ap_pct ocl_pct')
 def main():
     with np.errstate(**QUIET): S.one('BSL', '--tests' in sys.argv)
 if __name__ == "__main__": big_stack(main)

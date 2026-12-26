@@ -38,3 +38,54 @@ I wrote each rule with its reason in part 7 of `data/spot_check.md` before the n
 **Not confirmed.** The final 2027 Medicare rate. Broker sales for 2030, which sit on a paid page. Most deal prices and premiums come from search extracts, not from the filings. The Teleflex sales figure is the reviewer's sum. The plan's yearly rise of 5% and 1% is from an extract of the 2021 share filing.
 
 **The strongest argument against my verdict.** Use per robot turns up as hospitals swap to HYDROS, the February guide is $470M or more, and WATER IV wins in May. Then the top of my range is $30.70, almost today's price. The strongest argument the other way: my odds take no account of falling use and a cut guide. On the reviewer's odds the top of my range is $16.10.
+
+## Correction of 26 December 2026: the shared rule for sale multiples
+
+Every company on the list now takes its 2031 sale multiple from one formula (`shared/MODEL_GUIDE.md`). The inputs were written down before any run (`data/processed/multiple_inputs.json`). The model was then run once. The later passes only settle the share price path, which must agree with itself.
+
+| Per share, US$ | Before | After |
+|---|---|---|
+| Sale multiples 2031, times sales, bear / base / bull | 0.87 / 1.65 / 3.52 | 2.28 / 3.34 / 4.74 |
+| Sale multiples 2036 | 0.99 / 1.58 / 2.46 | 2.32 / 3.78 / 4.70 |
+| Share count 2031 over today | 1.22 / 1.22 / 1.16 | 1.22 / 1.32 / 1.20 |
+| Bear / base / bull value | 4.26 / 9.49 / 32.20 | 5.59 / 14.57 / 39.16 |
+| Weighted value | 16.78 | 21.47 |
+| Start buying | 14.78 to 19.70 | 19.30 to 25.73 |
+| Buy more | 11.48 to 14.78 | 14.50 to 19.30 |
+| Strict test, start buying | not run | 17.89 to 24.01: Avoid, 29% above |
+| Word at $31.00 | Avoid | Watch, 20% above the range |
+| After a good / weak February guide, start buying | 21.3 to 28.4 / 7.2 to 9.6 | 27.1 to 36.1 / 10.3 to 13.7 |
+
+- **What moved it.** The multiples add $4.7. The new shares take $0.3 off. The stock is now on Watch, so I added `strict_test.py`, `strict.json` and `event.json`.
+- **Industry ratio.** 37 device makers, listed before I saw a ratio. Middle 0.67, so times 0.87. Without it: $23.6, Watch. Accuray has no forecast on its page. Its last twelve months stand in for both years, and leaving it out moves the ratio by 0.003.
+- **Own peers.** The line through 36 device makers, which set the multiples until now: $16.8, start $14.6 to $19.5, Avoid. That differs from the rule, so the memo says it first.
+- **Shares.** The count grew 1.32 times in five years (43.50M to 57.54M). Base now matches that and sells 6.0M shares in 2030 and 2031. Bull grows 1.20 times. In bear, stock pay alone gives 1.22. Stock pay and new shares count at the lower of the price path and what the case is worth. A buyer in 2029 still pays a premium on the full share price.
+- **Bear against the record.** The bear keeps 42% of today's price after five years. The worst 30% of past loss-makers with sales above $100M kept 53% on average. Close enough, a little harsh.
+- **A circle I had to break.** This model pays staff in shares at the case's own price and caps the number. So a low price made stock pay small and the margin look good. The formula now takes all planned stock pay as a cost: base has -0.1% in 2031, not the 3.1% of the old accounts. With the higher price the cap no longer bites, so the model's own margin is now -0.1% too.
+
+**Where the rule may be wrong here.** It looks too kind to base, which is sold at 3.3 times sales with 6% growth and no operating profit. Past companies with a margin under 5% and growth under 5% sold at about 0.7 times the formula. With 0.7 in base the value is $20.5, the top $24.5, and the word Avoid. There is an odd pair in bear as well: a board that sells early gets 1.3 times sales in 2028, while the market pays 2.28 times in 2031. I left the 1.3, because it comes from real sales of stalled makers. If it is right, the bear multiple is too high, by about $1.3 a share in bear and $0.4 in the weighted value.
+
+Older tables above show the numbers of their own day.
+
+## Second change of 26 December 2026: no premium in a sale, and the bear's own price
+
+No new reader for this company. Second readers of Insulet and Novocure found two faults that this model shared. I applied the same rule here and ran once.
+
+| Per share, US$ | Before today | After the shared rule | Now |
+|---|---|---|---|
+| Sale multiples 2031, bear / base / bull | 0.87 / 1.65 / 3.52 | 2.28 / 3.34 / 4.74 | 2.20 / 3.24 / 4.60 |
+| Bear / base / bull value | 4.26 / 9.49 / 32.20 | 5.59 / 14.57 / 39.16 | 6.71 / 12.88 / 34.78 |
+| Weighted value | 16.78 | 21.47 | 19.57 |
+| Start buying | 14.78 to 19.70 | 19.30 to 25.73 | 17.50 to 23.70 |
+| Buy more | 11.48 to 14.78 | 14.50 to 19.30 | 13.12 to 17.50 |
+| Strict test, start buying | not run | 17.89 to 24.01: Avoid | 16.17 to 22.11: Avoid |
+| Word at $31.00 | Avoid | Watch, 20% above the range | **Watch, for the February guide only. On price alone Avoid, 31% above** |
+| After a good / weak February guide, start buying | 21.3 to 28.4 / 7.2 to 9.6 | 27.1 to 36.1 / 10.3 to 13.7 | 24.0 to 32.7 / 10.0 to 13.4 |
+
+- **No premium.** A buyer paid 40% on top of my own price in base and bull. The formula price is already above what the market pays for most device makers, so the premium counted twice. Effect: -$1.80.
+- **The bear's buyer** pays the bear's own 2031 multiple, 2.20 times sales, not 1.3. That settles the odd pair I named above. Real sales of stalled makers fetched 1.3 in the middle, so this is kind. At the 0.6 paid for Nevro the value is $18.90.
+- **Industry list.** Penumbra is out, because Boston Scientific is buying it. 36 makers, middle 0.61, so times 0.848.
+- **Bear against the record.** It ends 2031 at 0.41 of today's price. The worst 30% of past loss-makers kept 53% on average. Harsh, and I left it: the price has risen 80% in three months.
+- **Against its own market price.** The shares sell at 0.89 of the formula, not at the 0.61 of their peers. If Procept keeps that, the value is $21.40 and the word Watch on price alone.
+
+**The word rests on one report.** With no dated event it would be Avoid.

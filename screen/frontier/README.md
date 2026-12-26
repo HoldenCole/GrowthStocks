@@ -103,7 +103,7 @@ No listed company makes only brain links.
 |---|---|---|---|---|---|
 | [Kuros](../ideas/KURN.md) (KURN, Zurich) | Bone graft that steers immune cells | CHF 18.77 | +40%, nine months | 9% a year | Model and two reviews done: Buy more at CHF 18.77 by the rule, first position only until the results; start range CHF 19.78 to 26.37, more CHF 15.30 to 19.78 (26 December, corrected sale multiples). Next test: results due 3 March 2027 |
 | [Smart Eye](../ideas/SEYE.md) (SEYE, Stockholm) | Software that watches the driver | SEK 42.58 | +36%, last quarter | 8% a year | Modelled and reviewed, then left off: Avoid on price (I would start buying at SEK 19 to 31), and no sourced case for something much bigger |
-| [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Modelled, not independently reviewed, then left off the dashboard: good company, but at the top of its cycle and with no robot sales. Watch on price at €23.55, my range is €15 to €20 |
+| [Basler](../ideas/BSL.md) (BSL, Frankfurt) | Cameras for machines | €23.55 | +35%, nine months | 9% a year | Done and reviewed, then left off the list: good company, but at the top of its cycle and with no robot sales. Start buying at €23.55 by 31 cents, small only; range €16.50 to €23.90 |
 | [Koh Young](../ideas/098460.md) (098460, KOSDAQ) | 3D inspection, surgery robot | ₩24,700 | +57%, twelve months | 6% a year | Researched, then left off: AI servers made 71% of the growth, the last two booms ended in falls of about a quarter, and the surgery robot is under 4% of sales. Look again if robot shipments pass about 30 a year |
 
 ## Fifth search: the thin spots
@@ -127,7 +127,7 @@ After these two searches I also took three near misses from earlier pages for fu
 | [Lyntris](../ideas/LYNX.md) | Researched, then left off: an ordinary defence supplier put together by a private equity firm. Its added sales earn a thin 17% before overheads |
 | Wave Life Sciences | Done: Watch at $2.60, only because of the fat-drug data due in 2027. Start buying at $1.19 to $1.59 |
 | BioAge | Done, then left off the list: one inflammation pill and cash, not a frontier company yet. By price it would be Watch at $5.21, by a small margin. Start buying at $3.27 to $4.36 |
-| PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Done, then left off the list: a one-operation device, not a frontier company. Avoid at $31.00 after a review. Start buying at $14.80 to $19.70 |
+| PROCEPT BioRobotics (PRCT), a robot that treats the prostate with a water jet | Done, then left off the list: a one-operation device, not a frontier company. Watch at $31.00, only for the February guide. Start buying at $17.50 to $23.70 |
 | Kyverna Therapeutics (KYTX), one dose of re-engineered immune cells for a rare nerve disease; FDA decision due 15 June 2027 | Done: Avoid at $5.29 after two reviews, start buying at $2.01 to $2.68 |
 
 ## Sixth search: larger companies that fell, and fields nobody had searched
@@ -136,8 +136,8 @@ After these two searches I also took three near misses from earlier pages for fu
 
 | Company | The product | Price | Return a year on my middle guess | State |
 |---|---|---|---|---|
-| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Done, then left off the list: a maturing device maker, and even my bull case grows just under 15% a year. Watch at $143.90 after a review; do not buy before the February guide. Start buying at $105 to $139 |
-| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Done, then left off the list: even my bull case grows 12.4% a year, under the 15% floor. Watch at $13.05 only because of the February forecast; on price alone it is Avoid. Start buying at $7.15 to $9.53 |
+| [Insulet](../ideas/PODD.md) (PODD, Nasdaq) | Insulin pump worn on the skin that doses by itself | $143.90 | 11.5% | Done, then left off the list: a maturing device maker, and even my bull case grows just under 15% a year. Start buying at $143.90 after three reviews; the last one would wait for the February guide. Range $136 to $193 |
+| [Novocure](../ideas/NVCR.md) (NVCR, Nasdaq) | Electric fields that slow cancer | $13.05 | 10.4% | Done, then left off the list: even my bull case grows 12.4% a year, under the 15% floor. Start buying at $13.05, small only; the last reviewer was 45% sure and would wait for the February guide. Range $10.60 to $14.50 |
 | [IBA](../ideas/IBAB.md) (IBAB, Brussels) | Proton machines against cancer | €15.02 | 12.6% | Maybe: sales grow only about 6% a year, and the sum trusts a margin goal it has not reached |
 | ST Pharm (237690, KOSDAQ) | Makes gene-silencing drugs for others | ₩81,800 | 8.8% | Best near miss, no page |
 

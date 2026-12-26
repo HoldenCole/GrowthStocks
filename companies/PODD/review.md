@@ -39,3 +39,59 @@ A fresh reader with no stake in the model attacked it. Full text: `data/skeptic_
 **What could be wrong in my own fix.** Dexcom went from a loss to a profit, which Insulet cannot repeat. Without Dexcom the bull margin is 17.9% and the value $102. I kept it because the same five names must carry both the odds and the margin. The middle change of the five is +1.8 points, not +3.9, which would also give less. So the margin leans kind, if anything.
 
 **Not confirmed.** The rebate rate by quarter, so the split of the $91M rests on the 2025 rate. The broker figure for 2018. The 2016 broker figure may include a unit sold that month. One-time items at Mindray. The 2025 guide met brokers by a hair, and as a miss it would make the chance 40%. Broker figures come from press reports.
+
+## Correction of 26 December 2026: the shared rule for sale multiples
+
+Every company on the list now takes its 2031 sale multiple from one formula (`shared/MODEL_GUIDE.md`). The inputs were written down before any run (`data/processed/multiple_inputs.json`). The model was then run once. The later passes only settle the share price path, which must agree with itself.
+
+| Per share, US$ | Before | After |
+|---|---|---|
+| Sale multiples 2031, times sales, bear / base / bull | 1.44 / 2.48 / 3.65 | 2.69 / 4.67 / 6.05 |
+| Sale multiples 2036 | 1.34 / 2.48 / 3.01 | 2.55 / 4.51 / 5.29 |
+| Share count 2031 over today | 0.97 / 0.87 / 0.89 | 1.20 / 0.99 / 0.98 |
+| Bear / base / bull value | 48.25 / 121.29 / 246.93 | 68.17 / 177.06 / 332.32 |
+| Weighted value | 119.95 | 166.09 |
+| Start buying | 104.53 to 139.37 | 147.13 to 204.00 |
+| Buy more | 80.70 to 104.53 | 110.35 to 147.13 |
+| Strict test, start buying | 97.46 to 129.95: Watch | 142.29 to 197.99: Start buying |
+| Word at $143.90 | Watch | Buy more |
+| After a good / weak February guide, start buying | 148 to 198 / 74 to 99 | 210 to 293 / 104 to 143 |
+
+- **What moved it.** The multiples add $49.6. Stopping the buybacks after 2026 and selling 11.5M shares in bear take $3.4 off.
+- **Industry ratio.** 23 device makers, listed before I saw a ratio. Middle 0.76, so times 0.91. Without it: $177, Buy more.
+- **Own peers.** 2.02 / 2.93 / 3.90 times sales: $128, start $115 to $153, Start buying. That differs from the rule, so the memo says it first.
+- **Shares.** The count has not fallen in five years: 68.97M in October 2021, 69.37M in October 2026. Base and bull now stop buying after this quarter. They still end just under 1.00 times, because about $400M is bought now and stock pay costs fewer shares at a higher price. In bear, new shares sell at what the case is worth, below its share price path. Stock pay is counted the same way in every case: at the lower of the price path and what the case is worth. A buyer in 2029 still pays a premium on the full share price.
+- **Bear against the record.** The bear keeps 94% of today's price after five years. The worst 40% of past companies with profits kept 77% on average, and my bear has odds of 50%. So it is now a little kind.
+- **Margins.** Gross margin is full cost. Operating margin is after stock pay: 12% / 19% / 22%. Past companies alike had 17% / 23% / 25% in the middle. Sound.
+
+**Where the rule may be wrong here.** It looks too kind. Insulet sells at 3.25 times sales today, and the formula gives 6.5 for its growth and margins today. The rule assumes that most of this gap closes while growth falls from 22% to 5%. Base is then sold at 34 times earnings, and its 2031 price is worth twice its cash flows. If Insulet keeps its own gap (0.50, not the 0.76 of its peers) the value is $152. With base sold at today's multiple and bull at 4.67 it is $144. Both still give Start buying. So the rule may be $14 to $22 too high, and the word one step too good.
+
+Older tables above show the numbers of their own day.
+
+## Second reader, 26 December 2026
+
+A second reader valued Insulet blind and then opened our model (`data/skeptic2_raw.md`). They got $149 blind and $144 after seeing our evidence, start $124 to $183, Start buying, 60% sure. They would wait for the February guide. I settled each point on evidence and ran the model once.
+
+| Per share, US$ | Before today | After the shared rule | After the second reader |
+|---|---|---|---|
+| Sale multiples 2031, bear / base / bull | 1.44 / 2.48 / 3.65 | 2.69 / 4.67 / 6.05 | 2.42 / 4.95 / 6.05 |
+| Bear / base / bull value | 48.25 / 121.29 / 246.93 | 68.17 / 177.06 / 332.32 | 52.35 / 182.74 / 315.99 |
+| Weighted value | 119.95 | 166.09 | 154.86 |
+| Start buying | 104.53 to 139.37 | 147.13 to 204.00 | 135.98 to 192.61 |
+| Buy more | 80.70 to 104.53 | 110.35 to 147.13 | 101.98 to 135.98 |
+| Strict test, start buying | 97.46 to 129.95: Watch | 142.29 to 197.99: Start buying | 137.85 to 194.97: Start buying |
+| Word at $143.90 | Watch | Buy more | **Start buying** |
+| After a good / weak February guide, start buying | 148 to 198 / 74 to 99 | 210 to 293 / 104 to 143 | 203 to 288 / 90 to 128 |
+
+| Point | Verdict | What I did | Effect |
+|---|---|---|---|
+| A buyer pays 30% on top of a full price | Right | No premium, in all four companies I corrected today. The odds of a sale stay at 14% | -$8.40 |
+| Base margin too low | Right, checked in two calls | 22% from 2031, not 18.7%, and one point more in 2027. The finance chief kept the goal of [100 basis points a year](https://stockanalysis.com/stocks/podd/transcripts/740218-wells-fargo-21st-annual-healthcare-conference/). I rejected this in the first review. I was wrong | +$3.30 |
+| The bear was too kind | Right | It ends 2031 at 0.80 of today's price, not 0.94. The record for its odds is 0.77 | About -$6 |
+| February guide: line at US growth of 5% | Right | About 10% in total. The count of 18 splits the same way as at 11.6%. A weak guide gives Watch | None today |
+| Half of today's gap to the formula should last | Not in the value | The guide's exception needs a named fact and three companies like it. Neither of us has that. The memo gives the value: $136, Start buying. If all lasts: $117, Watch | -$19 |
+| US price down 2.5% in 2027, not 4% | Refused | One of three contracts was signed by 4 November, and rebates rose 45% in 2025 | +$0.70 |
+| Odds 40 / 38 / 22 | Refused | The reader calls theirs a guess, moved half way to our count of 18. The row is in the memo | +$5 |
+| The bear sells shares it does not need | Kept | The guide asks for 1.20 times. Without the sale: $155.70 | +$0.80 |
+
+**Where the rule may be wrong here.** It may still be too kind. It assumes that buyers in 2031 pay 5 times sales for 5% growth, when they pay 3.3 times today.

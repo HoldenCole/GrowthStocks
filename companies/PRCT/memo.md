@@ -1,6 +1,6 @@
-# PROCEPT BioRobotics (PRCT): a useful robot, priced as if the best case were certain
+# PROCEPT BioRobotics (PRCT): a useful robot, priced for most of the best case
 
-> **Verdict: AVOID at {{price:px2}}.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. My weighted value is {{V('val','W'):px}}. Confidence: medium. The accounts are clear and the robot works. The value rests on how often each robot is used, on case odds, and on what buyers will pay in 2031. No big idea is counted. Prices as of {{date:d}}.
+> **Verdict: WATCH at {{price:px2}}, and only because of the February sales guide. On price alone the word is Avoid.** Start buying at **{{ZN('start')}}** and buy more at **{{ZN('more')}}**. My weighted value is {{V('val','W'):px}}. The price is {{price/ZV('start',2)-1:p}} above the top of the range, and the rule for Watch stops at 25%. But a good guide would lift the range to {{R('z_w_gd_hi_lo','Base','FY26'):px}} to {{R('z_w_gd_hi_hi','Base','FY26'):px}}, which holds today's price. **A stricter test and my own named peers both say Avoid.** Do not buy before the guide. Confidence: medium to low. The value rests on how often each robot is used, on case odds, and on what buyers will pay in 2031. No big idea is counted. Prices as of {{date:d}}.
 
 | | Bear | Base | Bull | Weighted |
 |---|---|---|---|---|
@@ -11,15 +11,15 @@
 | Yearly return, 5 years | {{V('irr5','Bear'):p}} | {{V('irr5','Base'):p}} | {{V('irr5','Bull'):p}} | {{V('irr5','W'):p}} |
 | Yearly return, 10 years | {{V('irr10','Bear'):p}} | {{V('irr10','Base'):p}} | {{V('irr10','Bull'):p}} | {{V('irr10','W'):p}} |
 
-**How exact is this?** Not very. A fair range for the weighted value is $13 to $20. In the base case the cash flow model gives {{V('dcf','Base'):px}} and the 2031 price gives {{V('pvexit','Base'):px}}, because peers trade above what my later cash flows support. Cash flow alone gives a weighted {{R('z_w_dcfo_w','Base','FY26'):px}}. The last column is the return on the average price. The price needs the bull case to be certain: that case alone is worth {{V('val','Bull'):px}}.
+**How exact is this?** Not very. A fair range for the weighted value is $15 to $23. In the base case the cash flow model gives {{V('dcf','Base'):px}} and the 2031 price gives {{V('pvexit','Base'):px}}, because buyers have paid more for such companies than my later cash flows support. Cash flow alone gives a weighted {{R('z_w_dcfo_w','Base','FY26'):px}}. The last column is the return on the average price. The price is fair if the bull case has a chance of {{(price-(V('prob','Bear')*V('val','Bear')+V('prob','Base')*V('val','Base'))/(1-V('prob','Bull')))/(V('val','Bull')-(V('prob','Bear')*V('val','Bear')+V('prob','Base')*V('val','Base'))/(1-V('prob','Bull'))):p}}. I give it {{V('prob','Bull'):p}}.
 
-**What changed since the first run.** The first run gave $11.07, and $11.84 after I fixed a share count error. An independent review then found several inputs too harsh, and I agreed with most of it. The value is now {{V('val','W'):px}}. The word was Avoid each time. About $3 of the rise comes from one rule: how my list of past companies treats losses. That is the softest number here.
+**What changed on 26 December 2026.** Before: Avoid, value $17, start range $15 to $20. Three things moved. **Sale multiples** for 2031 came from a line through 36 device makers of today. They now follow past companies with the same growth and margins, times {{R('z_ratio_x','Base','FY26'):n2}} because device makers sell below that today: {{ZV('sBear',1):n2}} times sales in bear (was 0.87), {{ZV('sBase',1):n2}} in base (1.65) and {{ZV('sBull',1):n2}} in bull (3.52). That adds $4. **A buyer of the company** no longer pays 40% on top of my own price. That takes $2 off. **The bear's buyer** pays the bear's own 2031 multiple, not 1.3 times sales. **Nothing about the business changed.** The word moved because a good guide now reaches the price.
 
 {{BUYZONE}}
 
 ## The case in five points
 
-1. **It is a good operation.** The robot cuts away an enlarged prostate with a jet of water. It equals the standard operation on symptoms, and far fewer men lose ejaculation: 7% against 25%. Medicare patients treated this way rose 58% in 2024, while electric scraping, laser vaporising, clips and steam all fell.
+1. **It is a good operation.** The robot cuts away an enlarged prostate with a jet of water. It equals the standard operation on symptoms, and far fewer men lose ejaculation: 7% against 25%. Medicare patients treated this way rose 58% in 2024, while electric scraping, laser vaporizing, clips and steam all fell.
 2. **But the robots are no busier than in 2023.** Each US robot did {{R('z_q4_use','Base','FY26'):n1}} operations a month in the third quarter, against 5.9 a year before. The figure has stayed between 5.1 and 6.4 since 2023. The 500 or so robots from before 2025 did 5.9 a month in 2025, and newer ones about 5.5. So robots do not get busier with age.
 3. **New hospitals are slowing.** The company added 42 US robots in the third quarter, against 58 a year before. Swaps of old robots filled the gap. About 350 old ones will be left at the end of 2026.
 4. **The last price rise came once.** Handpiece sales rose 21% in the third quarter: units 7%, price 12%. The price rose because the company stopped quarter-end discounts.
@@ -38,13 +38,13 @@
 
 Operating profit here follows the company's accounts, with stock pay as a cost.
 
-**Near term I am close. The gap opens after 2028.** My 2027 base sits just under the lowest broker, because I add no rise in use. By 2030 I am {{1-R('rev','Base','FY30')/705.9:p}} below the average. To reach their number, each robot must do about 7.2 operations a month, or new hospitals must join at today's pace until 2029 with use at 5.75. Neither has happened yet. Even with their sales in my base case the weighted value is only {{R('z_w_cons_w','Base','FY26'):px}}. Their average price target was $25.42, also below today's price.
+**Near term I am close. The gap opens after 2028.** My 2027 base sits just under the lowest broker, because I add no rise in use. By 2030 I am {{1-R('rev','Base','FY30')/705.9:p}} below the average. To reach their number, each robot must do about 7.2 operations a month, or new hospitals must join at today's pace until 2029 with use at 5.75. Even with their sales in my base case the weighted value is only {{R('z_w_cons_w','Base','FY26'):px}}. Their average price target was $25.42, also below today's price.
 
-**Why the market may be right.** The new chief executive has cleaned up sales practice, and sales now follow use. Cash burn fell from $41M in the first quarter to $10M in the third. The new robot, HYDROS, is used about 35% more than the old one, and the FDA cleared a "HYDROS PRO" on 10 December. If its users set the pace, use could rise. My bull case has that, at 6.7 a month in 2031. Two directors and the chief executive have bought shares at $21 to $39.
+**Why the market may be right.** The new chief executive has cleaned up sales practice, and sales now follow use. Cash burn fell from $41M in the first quarter to $10M in the third. The new robot, HYDROS, is used about 35% more than the old one, and the FDA cleared a "HYDROS PRO" on 10 December. If its users set the pace, use could rise. My bull case has that, at 6.7 a month in 2031.
 
 ## Is this a frontier company that could be much bigger?
 
-**No. It is a one-operation device.** All sales come from one benign disease. The only other use in trials is cancer in the same organ, done by the same surgeon. The licences cover urology only.
+**No. It is a one-operation device.** All sales come from one benign disease. The only other use in trials is cancer in the same organ, done by the same surgeon. The licenses cover urology only.
 
 **In the bull case sales grow {{R('z_g5_bull','Base','FY26'):p}} a year to 2031**, above the 15% my list asks for. Base grows {{R('z_g5_base','Base','FY26'):p}} and bear shrinks {{-R('z_g5_bear','Base','FY26'):p}}.
 
@@ -116,18 +116,18 @@ If rivals push use to 5.0 a month and take 10% off the handpiece price in base, 
 
 ## Prostate cancer: a real option, but a small one
 
-The WATER IV trial compares the water jet with removal of the prostate in 280 men. **Its main test is leakage and erections at six months. It does not test whether the cancer is gone.** The company expects that result in May 2027.
+The WATER IV trial compares the water jet with removal of the prostate in 280 men. **Its main test is leakage and erections at six months. It does not test whether the cancer is gone.** That result is due in May 2027.
 
 | Step | My odds | Why |
 |---|---|---|
 | The main test succeeds | 75% | A rival heat treatment, TULSA, won the same kind of test in December: 60% of men kept both functions, against 32% after removal |
-| Cancer markers at 12 months are good enough | 65% | Due late 2027. A jet can miss cancer at the edge of the gland. In early data 7% of men needed more treatment within a year |
+| Cancer markers at 12 months are good enough | 65% | Due late 2027. A jet can miss cancer at the edge of the gland. |
 | The FDA agrees | 82% | 111 of 136 similar device files were approved |
 | **All three** | **{{R('z_ca_chain','Base','FY26'):p}}** | My cases weigh back to {{R('z_ca_w','Base','FY26'):p}} |
 
-**Winning the first test changes little.** The weighted value would go to {{R('z_w_cawin_w','Base','FY26'):px}}. If the programme works for certain it is {{R('z_w_ca1_w','Base','FY26'):px}}, and if it fails {{R('z_w_ca0_w','Base','FY26'):px}}. In the base case it brings {{R('z_ca_x_ba','Base','FY26'):m}} in 2036 if it works, from 8% of the men suited to it. That is more than TULSA ($24M) and focused ultrasound (about $51M) sell in a year today. The trials cost about $12M a year for now.
+**Winning the first test changes little.** The weighted value would go to {{R('z_w_cawin_w','Base','FY26'):px}}. If the program works for certain it is {{R('z_w_ca1_w','Base','FY26'):px}}, and if it fails {{R('z_w_ca0_w','Base','FY26'):px}}. In the base case it brings {{R('z_ca_x_ba','Base','FY26'):m}} in 2036 if it works, from 8% of the men suited to it. The trials cost about $12M a year for now.
 
-**The rival's win cuts both ways.** It shows that this test can be won, but a win in May no longer sets the water jet apart. And many men choose no treatment: after 15 years only 2% to 3% of men in a large British trial had died of the disease, whether they had surgery, radiation or were only watched.
+**The rival's win cuts both ways.** It shows that this test can be won, but a win in May no longer sets the water jet apart.
 
 ## Growth, margins and cash
 
@@ -145,17 +145,17 @@ The operating margin here charges stock units at my case's own share price. In t
 
 **Selling is the problem.** Selling and administration cost about ${{R('z_sg_rob','Base','FY26'):n}},000 per US robot over the last year. Handpieces and service brought in ${{R('z_rep_rob','Base','FY26'):n}},000 per robot, before any cost. Base brings selling cost down to about $230,000 by 2031, as new hospitals slow. Cutting it a further 15% from 2029 with no loss of sales would lift the weighted value to {{R('z_w_sg_dn_w','Base','FY26'):px}}.
 
-**The path to profit is hard, and the record says so.** Of seven surgical and treatment robot makers, one, Intuitive, became a large profitable company. One, Accuray, earned an operating profit in half its years. The other five never did in the years I have. On a wider list of {{R('z_n_list','Base','FY26'):n}} US device companies, the middle one earned an operating margin of {{R('z_med_m','Base','FY26'):p}} five years after reaching this size. The top quarter earned {{R('z_top_m','Base','FY26'):p}} or more. My base case reaches {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} in 2036.
+**The path to profit is hard, and the record says so.** Of seven surgical and treatment robot makers, one, Intuitive, became a large profitable company. One, Accuray, earned an operating profit in half its years. The other five never did. On a wider list of {{R('z_n_list','Base','FY26'):n}} US device companies, the middle one earned an operating margin of {{R('z_med_m','Base','FY26'):p}} five years after reaching this size. The top quarter earned {{R('z_top_m','Base','FY26'):p}} or more. My base case reaches {{R('ebit','Base','FY36')/R('rev','Base','FY36'):p}} in 2036.
 
-**Stock pay is a real cost.** It was 15% of sales in nine months. About 5.1M stock units are out. I count the part already earned in today's {{shares:n1}}M shares, and charge the other 4.0M units as future stock pay at each case's own share price. So every unit counts once. New awards are limited: old and new together add at most 4% of shares a year. At ten device makers the count grew by about 4% a year at most when no shares were sold, and at Procept by 2.9% in 2025. In base the count rises {{R('z_dil_ba','Base','FY26'):p1}} a year. Without the limit the weighted value would be {{R('z_w_cap0_w','Base','FY26'):px}}.
+**Stock pay is a real cost.** It was 15% of sales in nine months. About 5.1M stock units are out. I count the part already earned in today's {{shares:n1}}M shares, and charge the other 4.0M units as future stock pay at each case's own share price. So every unit counts once. New awards are limited: old and new together add at most 4% of shares a year. In base the count rises {{R('z_dil_ba','Base','FY26'):p1}} a year, with the shares sold in 2030 and 2031. Without the limit the weighted value would be {{R('z_w_cap0_w','Base','FY26'):px}}.
 
-**Cash is enough.** The company had $218M free and a $52M loan due on 1 October 2028. I repay it from cash in every case. Cash falls to {{R('cash','Bear','FY28'):m}} in bear and {{R('cash','Base','FY28'):m}} in base at the end of 2028, then grows. No case sells new shares.
+**Cash is enough.** The company had $218M free and a $52M loan due on 1 October 2028. I repay it from cash in every case. Cash falls to {{R('cash','Bear','FY28'):m}} in bear and {{R('cash','Base','FY28'):m}} in base at the end of 2028, then grows. No bill needs a share sale. But the count grew 1.32 times in the last five years, so base sells {{R('raise_s','Base','FY30')+R('raise_s','Base','FY31'):m}} of new shares in 2030 and 2031 to match that, and bull grows 1.20 times.
 
 ## Valuation and scenarios
 
-In base and bull, cash flow and a 2031 share price carry 40% each, and a sale of the company at the end of 2029 carries 20%. That buyer pays a 40% premium to the case's own price, the middle of 17 device deals. On my list {{R('z_sale_rec','Base','FY26'):p}} of companies were bought within five years. I use less, because Teleflex is leaving this field at a loss and Boston Scientific owns two rival treatments. The discount rate is {{K('wacc'):p}}.
+In base and bull, cash flow and a 2031 share price carry 40% each, and a sale of the company at the end of 2029 carries 20%. That buyer pays the case's own price, with no premium, because the formula already gives more than the market pays for most device makers today. With 40% on top the value is {{R('z_w_u_prem_w','Base','FY26'):px}} and the word Watch. On my list {{R('z_sale_rec','Base','FY26'):p}} of companies were bought within five years. I use less, because Teleflex is leaving this field at a loss and Boston Scientific owns two rival treatments. The discount rate is {{K('wacc'):p}}.
 
-**In bear the board can sell before it burns the cash.** I give that 30%, because five of 16 stalled makers were bought within about five years. The price is 1.3 times sales at the end of 2028, or {{R('z_bear_sale','Base','FY26'):px}} a share today. That is the middle of eleven stalled makers that left the market. Volcano fetched 3 times sales, Nevro 0.6, and three went bankrupt.
+**In bear the board can sell before it burns the cash.** I give that 30%, because five of 16 stalled makers were bought within about five years. The buyer pays the bear's own 2031 multiple at the end of 2028, or {{R('z_bear_sale','Base','FY26'):px}} a share today. The record is lower: eleven stalled makers fetched 1.3 times sales in the middle, and three went bankrupt. At the 0.6 times paid for Nevro the weighted value is {{R('z_w_be_lo_w','Base','FY26'):px}}.
 
 | | What happens | Use per month, 2031 | Revenue 2031 | Operating margin 2031 |
 |---|---|---|---|---|
@@ -176,31 +176,30 @@ Bear earns a little more than base in 2031 because its board has cut selling cos
 | Only those that grew 35% or more in the start year (Procept: 37%) | 30 / 15 / 55 | {{R('z_w_o_fast_w','Base','FY26'):px}} |
 | Only those that grew 15% to 35% (Procept in 2026: {{R('rev','Base','FY26')/308.1-1:p}}) | 30 / 43 / 26 | {{R('z_w_o_slow_w','Base','FY26'):px}} |
 
-Every row gives Avoid. I changed the loss rule because the old one put Axonics and Inari in base, though buyers paid 8 to 9 times their sales. Falling use and a cut guide say Procept is weaker than the list. I did not adjust for that, so these odds lean kind.
+On price, the second and fifth rows give Watch, the others Avoid. I changed the loss rule because the old one put Axonics and Inari in base, though buyers paid 8 to 9 times their sales. Falling use and a cut guide say Procept is weaker than the list. I did not adjust for that, so these odds lean kind.
 
-**The 2031 multiple.** It comes from the market alone: a line through 36 device companies, losers in, at each case's growth and margin. That gives {{K('exit_s5','Bear'):x}} sales in bear, {{K('exit_s5','Base'):x}} in base and {{K('exit_s5','Bull'):x}} in bull. The shares trade at {{C('EV / sales'):x}} today. The reviewer's line through my first 20 companies gives 1.1, 2.0 and 4.1, and a weighted value of {{R('z_w_m_rev_w','Base','FY26'):px}}. Mine is lower because the longer list holds more slow makers, and base starts at lower use. The typical miss is about 60% either way.
+**The 2031 multiple.** One formula for every company on my list, fitted on 1,864 past prices. It takes the case's growth, gross margin and operating margin, with all planned stock pay as a cost. Then a small industry step: the middle of 36 device makers sells at {{R('z_ratio','Base','FY26'):n2}} times the formula, which counts as {{R('z_ratio_x','Base','FY26'):n2}}. The bear takes 0.8 of the result. **It may be too kind to base, which has no operating profit in 2031.** Past companies with thin margins and slow growth sold for about 0.7 times the formula. With that in base the value is {{R('z_w_thin_w','Base','FY26'):px}} and the word Avoid. The line through today's peers gives 0.87, 1.65 and 3.52, a value of {{R('z_w_peer_w','Base','FY26'):px}}, and Avoid too. The shares trade at {{C('EV / sales'):x}} today, 0.89 of what the formula gives. If Procept keeps that, not the lower mark of its peers, the value is {{R('z_w_own_w','Base','FY26'):px}} and the word Watch.
 
 - **Inspire Medical** is the warning: one device, one operation, once growing 75% a year. It now sells for 1.4 times sales.
 - **Some buyers paid far more.** Stryker paid 16 times sales for the knee robot Mako after its use per robot had fallen 8%. If a buyer in the bull case paid about 8 times, as for Inari, the weighted value would be {{R('z_w_bu_8x_w','Base','FY26'):px}}.
-- **The same line gives {{R('z_px_line_c','Base','FY26'):px}} a share for Procept today**, at the brokers' growth.
 
 | What would change the signal | Weighted value | Start buying up to | Signal |
 |---|---|---|---|
-| As it stands | {{V('val','W'):px}} | {{ZV('start',2):px}} | Avoid |
-| **The bull case for certain** | {{R('z_w_o_bull_w','Base','FY26'):px}} | {{R('z_w_o_bull_hi','Base','FY26'):px}} | Start buying |
+| As it stands, on price alone | {{V('val','W'):px}} | {{ZV('start',2):px}} | Avoid |
+| **The bull case for certain** | {{R('z_w_o_bull_w','Base','FY26'):px}} | {{R('z_w_o_bull_hi','Base','FY26'):px}} | Buy more |
 | **Every case sells for today's multiple, 4.7 times sales, in 2031** | {{R('z_w_m47_w','Base','FY26'):px}} | {{R('z_w_m47_hi','Base','FY26'):px}} | Watch |
-| **Four fair changes in its favour**: brokers' sales, odds 23 / 35 / 42, price up 2%, discount rate 10% | {{R('z_w_kind_w','Base','FY26'):px}} | {{R('z_w_kind_hi','Base','FY26'):px}} | Watch |
+| **Four fair changes in its favor**: brokers' sales, odds 23 / 35 / 42, price up 2%, discount rate 10% | {{R('z_w_kind_w','Base','FY26'):px}} | {{R('z_w_kind_hi','Base','FY26'):px}} | Start buying |
 | **Four fair changes against it**: use of 5.0, odds 35 / 42 / 23, discount rate 12%, no limit on staff shares | {{R('z_w_harsh_w','Base','FY26'):px}} | {{R('z_w_harsh_hi','Base','FY26'):px}} | Avoid |
-| Use goes to 7.0 / 5.0 a month in base | {{R('z_w_use70_w','Base','FY26'):px}} / {{R('z_w_use50_w','Base','FY26'):px}} | {{R('z_w_use70_hi','Base','FY26'):px}} / {{R('z_w_use50_hi','Base','FY26'):px}} | Avoid |
-| New hospitals as in bull / 25% fewer, in base | {{R('z_w_new200_w','Base','FY26'):px}} / {{R('z_w_new_lo_w','Base','FY26'):px}} | {{R('z_w_new200_hi','Base','FY26'):px}} / {{R('z_w_new_lo_hi','Base','FY26'):px}} | Avoid |
-| Exit multiples 25% higher / lower | {{R('z_w_m_hi_w','Base','FY26'):px}} / {{R('z_w_m_lo_w','Base','FY26'):px}} | {{R('z_w_m_hi_hi','Base','FY26'):px}} / {{R('z_w_m_lo_hi','Base','FY26'):px}} | Avoid |
-| Discount rate 9% / 12% | {{R('z_w_r9_w','Base','FY26'):px}} / {{R('z_w_r12_w','Base','FY26'):px}} | {{R('z_w_r9_hi','Base','FY26'):px}} / {{R('z_w_r12_hi','Base','FY26'):px}} | Avoid |
+| Use goes to 7.0 / 5.0 a month in base | {{R('z_w_use70_w','Base','FY26'):px}} / {{R('z_w_use50_w','Base','FY26'):px}} | {{R('z_w_use70_hi','Base','FY26'):px}} / {{R('z_w_use50_hi','Base','FY26'):px}} | Watch / Avoid |
+| New hospitals as in bull / 25% fewer, in base | {{R('z_w_new200_w','Base','FY26'):px}} / {{R('z_w_new_lo_w','Base','FY26'):px}} | {{R('z_w_new200_hi','Base','FY26'):px}} / {{R('z_w_new_lo_hi','Base','FY26'):px}} | Watch / Avoid |
+| Exit multiples 25% higher / lower | {{R('z_w_m_hi_w','Base','FY26'):px}} / {{R('z_w_m_lo_w','Base','FY26'):px}} | {{R('z_w_m_hi_hi','Base','FY26'):px}} / {{R('z_w_m_lo_hi','Base','FY26'):px}} | Watch / Avoid |
+| Discount rate 9% / 12% | {{R('z_w_r9_w','Base','FY26'):px}} / {{R('z_w_r12_w','Base','FY26'):px}} | {{R('z_w_r9_hi','Base','FY26'):px}} / {{R('z_w_r12_hi','Base','FY26'):px}} | Watch / Avoid |
 
-No fair mix reaches Start buying at this price.
+**I ran 60 tests, one change each, before the guide counts:** 1 says Buy more, 4 Start buying, 19 Watch and 36 Avoid. Only very kind ones reach the price: a certain bull, the kind mix, a base with the bull's robots and use, or a good guide.
 
 ## Catalysts and entry
 
-No single dated event moves my range up to today's price. Both good results in a row would take the top to {{R('z_w_gd_ca_hi','Base','FY26'):px2}}, still just short of it.
+**The February guide decides.** A good one lifts my range to {{R('z_w_gd_hi_lo','Base','FY26'):px}} to {{R('z_w_gd_hi_hi','Base','FY26'):px}}, so {{price:px}} would be Start buying. A weak one takes it to {{R('z_w_gd_lo_lo','Base','FY26'):px}} to {{R('z_w_gd_lo_hi','Base','FY26'):px}}. Weighed by the odds, the two values give my value today, well below the price. So wait for it.
 
 | When | Event | Good: weighted value, start buying | Bad: weighted value, start buying |
 |---|---|---|---|
@@ -212,7 +211,9 @@ No single dated event moves my range up to today's price. Both good results in a
 
 ## Main risks
 
-**It is the end of 2029 and the stock is down {{1-R('px_index','Bear','FY29'):p}}. What happened?** Hospitals saw quiet robots next door and bought lasers. New robots fell from about 200 a year to {{R('new','Bear','FY28'):n}} in 2028. Hospitals used up their shelves. Use slid to {{R('use','Bear','FY29'):n1}} a month. Sales in 2029 were {{R('rev','Bear','FY29'):m}}, below 2026. The cancer markers disappointed. The board cut a third of selling cost, and the company lived on as a small supplier with {{R('cash','Bear','FY29'):m}} of cash.
+{{HALF}}
+
+**It is the end of 2029 and the stock is down {{1-V('p5','Bear')/(1+K('wacc'))**2/price:p}}. What happened?** Hospitals saw quiet robots next door and bought lasers. New robots fell from about 200 a year to {{R('new','Bear','FY28'):n}} in 2028. Use slid to {{R('use','Bear','FY29'):n1}} a month. Sales in 2029 were {{R('rev','Bear','FY29'):m}}, below 2026. The cancer markers disappointed. The board cut a third of selling cost, and the company lived on as a small supplier with {{R('cash','Bear','FY29'):m}} of cash.
 
 - **Trust.** Holders sued in July 2026. They claim the company hid quarter-end discounts that pushed over 10,000 extra handpieces into hospitals, while it sold stock at $91. Nothing is proven. I charge $8M in base and $25M in bear.
 - **Safety.** The company cites 0.2% of men needing blood or a second operation, from voluntary reports. Hospital studies find 1% to 8%.
@@ -227,7 +228,7 @@ No single dated event moves my range up to today's price. Both good results in a
 - **The final 2027 Medicare rates.** The rule text gives only the proposed one.
 - **Handpieces on hospital shelves.** Units for one quarter of 2024 are missing.
 - **Cost by product, the trial's cost, and all detail outside the US.** These are my estimates.
-- **Some history on my lists.** Sale and bankruptcy years are common record, checked only against each company's last filed year. Most deal prices are from search extracts.
+- **Some history on my lists.** Most deal prices are from search extracts.
 - **Call transcripts, broker estimates and peer multiples** come from third parties.
 
 _(Sources for every figure are in the Sources and Inputs tabs of model.xlsx, in data/spot_check.md and in data/research.md. This is research, not personal financial advice.)_

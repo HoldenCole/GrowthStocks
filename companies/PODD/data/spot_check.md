@@ -194,3 +194,29 @@ Insulet made 18.4% over the last four quarters. So the bull has 22.4% in 2031, n
 **10. Growth test.** Not touched. 14.8%.
 
 **Result of the rerun.** Bear 48.25, base 121.29, bull 246.93, weighted 119.95. Start buying 104.53 to 139.37, buy more 80.70 to 104.53. Watch. Selling costs in the bull were set twice before the figures settled, both times to reach the 22.4% and 23.5% written above. Multiples (13.1 and 10.6 in the bull) and price paths then followed from their rules in six rounds. No other input moved after the run.
+
+## Change of 26 December 2026: sale multiples and shares
+
+These rows replace the ones above. All other inputs stay. Reasons and results: `review.md`, last section, and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 2.69 / 4.67 / 6.05 | Shared formula at each case's growth and margins in 2031, times 0.91 for the industry, times 0.8 in bear |
+| Year-10 EV / sales | 2.55 / 4.51 / 5.29 | The same with 2036 figures |
+| Buybacks ($m) | 400 in Q4 2026, then none until 2032 (2034 in bear) | The count has not fallen in five years: 68.97M to 69.37M (10-Q cover pages) |
+| New shares sold (bear) | 5.73M in each of 2030 and 2031 | The rule asks for a count at least 1.20 times today's. Sold at what the case is worth |
+
+Weighted value 166.09. Start buying 147.13 to 204.00, buy more 110.35 to 147.13.
+
+## Second change of 26 December 2026
+
+These rows replace the ones above. Reasons and results: `review.md` and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 2.42 / 4.95 / 6.05 | Shared formula. Bear lowered to its row in the record: it ends at 0.80 of today's price |
+| Price a buyer pays | The case's own price, no premium | The formula price is already above the market. Same rule in PODD, NVCR, PRCT and BSL |
+| Base operating margin | 19.6% in 2027, 22.0% from 2031 | Goal of 100 basis points a year kept at the Wells Fargo conference, about 150 in 2026 (Q3 call). Both opened 26 December 2026. Links in `review.md` and the memo |
+| February guide | US middle of 5%, about 10% in total. Chance 50% | The second reader's line. The count of 18 splits the same way |
+
+Weighted value 154.86. Start buying 135.98 to 192.61, buy more 101.98 to 135.98. Of 60 one-change tests, 12 say Buy more, 43 Start buying, 3 Watch and 2 Avoid.

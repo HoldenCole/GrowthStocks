@@ -33,7 +33,7 @@ def strict_text(t,r,cur):
     p=ROOT/f'companies/{t}/strict.json'
     if not p.exists(): return ''
     s=json.loads(p.read_text()); q=lambda k:f"{fm(s[k][0],'px',cur)} to {fm(s[k][1],'px',cur)}"
-    return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value falls from {fm(r['V']['val']['W'],'px',cur)} to {fm(s['weighted'],'px',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
+    return f"**A stricter test.** My three cases each move many things together. If I link only the things that really cause each other, the weighted value {'rises' if s['weighted']>r['V']['val']['W'] else 'falls'} from {fm(r['V']['val']['W'],'px',cur)} to {fm(s['weighted'],'px',cur)}. I would then start buying at {q('start')} and buy more at {q('more')}. {s['why']} The truth is probably between the two.\n"
 def signal_text(t,r):
     z=r['zone']; g=z['signal'][0]; p=ROOT/f'companies/{t}/event.json'; e=json.loads(p.read_text()) if p.exists() else None
     if g=='Too dear' and e and r['price']<=e['win'][1] and str(dt.date.today())<=e['by']: return '**watch**, on one dated event only. On price alone it is too dear'

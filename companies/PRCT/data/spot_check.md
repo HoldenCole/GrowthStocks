@@ -174,3 +174,28 @@ Follow-on inputs move by the old rules: the last margin is the case's own 2036 m
 Weighted value after all of it: **$16.78**. No input moved after that.
 
 **Share growth in years without a share sale or a deal**, from the cover-page share counts in SEC data: Nevro 1.2, 1.4, 2.4, 4.1%; Tandem 1.0, 1.7, 1.3, 2.8%; NovoCure 1.6, 2.6, 3.5%; iRhythm 2.5, 1.4, 2.9%; Inspire 1.8, 0.3%; AtriCure 1.2, 2.2, 2.7, 1.9%; AngioDynamics 0.9 to 1.8%; Inogen 1.0 to 2.6%; Treace 1.0, 1.3, 3.2%; SI-BONE 3.4 to 4.0%.
+
+## Change of 26 December 2026: sale multiples and shares
+
+These rows replace the ones above. All other inputs stay. Reasons and results: `review.md`, last section, and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 2.28 / 3.34 / 4.74 | Shared formula at each case's growth and margins in 2031, all planned stock pay as a cost, times 0.87 for the industry, times 0.8 in bear |
+| Year-10 EV / sales | 2.32 / 3.78 / 4.70 | The same with 2036 figures |
+| New shares sold | None / 2.99M / 1.65M in each of 2030 and 2031 | Base to its own five-year record, 1.32 times. Bull to 1.20. Sold at the lower of the price path and what the case is worth |
+
+Weighted value 21.47. Start buying 19.30 to 25.73, buy more 14.50 to 19.30.
+
+## Second change of 26 December 2026
+
+These rows replace the ones above. Reasons and results: `review.md` and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 2.20 / 3.24 / 4.60 | Shared formula, times 0.848 |
+| Industry list | 36 makers, middle 0.61 | Penumbra out: Boston Scientific is buying it (https://stockanalysis.com/stocks/pen/, 26 December 2026) |
+| Price a buyer pays in base and bull | The case's own price, no premium | Same rule in all four |
+| Price a buyer pays in bear, end of 2028 | 2.20 times sales | The bear's own 2031 multiple. Before: 1.3 |
+
+Weighted value 19.57. Start buying 17.50 to 23.70, buy more 13.12 to 17.50. After a good February guide 24.0 to 32.7, after a weak one 10.0 to 13.4. Of 60 one-change tests, 1 says Buy more, 4 Start buying, 19 Watch and 36 Avoid.

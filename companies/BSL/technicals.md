@@ -33,7 +33,7 @@ Support and resistance are averages of clustered swing highs and lows over the l
 
 **Trend: sideways after a wild year.** The price of €23.55 sits just above both the 50-day average (€22.99) and the 200-day average (€23.11). It almost tripled from €11.42 on 31 March 2026 to €31.90 on 22 June, then lost a quarter. It is up 56% over twelve months.
 
-**What matters for entry.** Support is near €22.45 and €20.95, then a gap to €16.64. My start-buying range tops out at €20.01, just under the second level. If €20.95 breaks, the next support lies inside my start range. Resistance is at €24.58 and €25.85. Above €25.01 my signal turns to Avoid, so a normal good week is enough.
+**What matters for entry.** Support is near €22.45 and €20.95, then a gap to €16.64. My start-buying range runs from €16.47 to €23.86, so both levels lie inside it. If €20.95 breaks, there is little support down to my buy-more range. Resistance is at €24.58 and €25.85. Above €23.86 my signal turns back to Watch. That is 1% away, so one normal day is enough.
 
 **Risk sizing.** The average daily range is 3.8% of the price, and yearly volatility is about 60%. The worst fall in five years was 90%, from the 2021 high to the 2024 low. About €1.1M trades on a normal day, so a larger order needs several days and price limits.
 

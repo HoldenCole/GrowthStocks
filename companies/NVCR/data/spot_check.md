@@ -233,3 +233,28 @@ Found after the run, not changed: in base and bear the share price falls, so sha
 One run with the inputs of part 14. The exit multiples, long-run margins and share price path then followed their written rules until they stood still. No input was changed after I saw a value.
 
 Results: bear 3.40, base 5.28, bull 20.79, weighted 8.31. Start buying 7.15 to 9.53. Stricter test 6.66, start 5.71 to 7.61. Of 51 one-change tests, 1 says Start buying, 9 Watch and 41 Avoid. All 128 model checks pass. The size of each change, by putting the old input back alone, is in `review.md`.
+
+## 16. Change of 26 December 2026: sale multiples and shares
+
+These rows replace the ones above. All other inputs stay. Reasons and results: `review.md`, last section, and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 2.83 / 3.73 / 5.45 | Shared formula at each case's growth and margins in 2031, times 0.955 for the industry, times 0.8 in bear |
+| Year-10 EV / sales | 2.71 / 3.65 / 4.78 | The same with 2036 figures |
+| Share price path | Never above what the case itself is worth that year | Share pay must not add value |
+
+Weighted value 14.50. Start buying 12.97 to 17.57, buy more 9.73 to 12.97. Of 59 one-change tests, 21 say Buy more, 34 Start buying, 1 Watch and 3 Avoid.
+
+## Second change of 26 December 2026
+
+These rows replace the ones above. Reasons and results: `review.md` and `data/processed/multiple_inputs.json`.
+
+| Input | Now | Why |
+|---|---|---|
+| Year-5 EV / sales | 1.87 / 3.39 / 4.95 | Shared formula, times 0.867. Bear lowered to its row in the record: it ends at 0.77 of today's price |
+| Industry list | 20 makers, middle 0.65 | Accuray 0.16, IBA 0.34, Sensus 0.39, AngioDynamics 0.47, Elekta 0.57 and RaySearch 0.64 added. Penumbra out: Boston Scientific is buying it (https://stockanalysis.com/stocks/pen/, 26 December 2026) |
+| Price a buyer pays | The case's own price, no premium | Same rule in all four |
+| February guide | Middle of $770M. Chance 23% / 44% / 74% by case, 42% weighted | The second reader's line |
+
+Weighted value 11.91. Start buying 10.62 to 14.47, buy more 7.97 to 10.62. Of 67 one-change tests, 1 says Buy more, 45 Start buying, 17 Watch and 4 Avoid.
