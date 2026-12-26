@@ -207,14 +207,14 @@ The count rose 3.6% from the end of 2024 to September 2026. [I]
 | Holder | Stake |
 |---|---|
 | Dong-A Pharmaceutical (the renamed group parent) | 29.20% |
-| Kang Jung-seok, group chairman | 7.31% |
+| Group chairman | 7.31% |
 | Group foundation | 0.82% |
 | National Pension Service, 7 September 2026 | 5.77%, down from 6.07% |
 | Foreign holders, July 2026 | 11.97% |
 
 [Q3 report][q3], [NPS filing][nps], [Hana][hana] [R]
 
-- The chairman owned 12.7% until August 2024. He sold 950,000 shares at ₩89,768, for ₩85.2B. [Daily Pharm][kangsale] [S]
+- The chairman owned 12.7% until August 2024. He sold 950,000 shares at ₩89,768, for ₩85.2B. [Daily Pharm][chairsale] [S]
 - No shares are pledged now. [Parent filing][pledge] [R]
 - **Trading:** about ₩7.2B a day on average over 20 days. Low for a large fund. [I, price file]
 - **Range:** ₩172,100 on 28 April 2026 to ₩68,900 on 4 November 2026. The price is down 52% from the high. [I, price file]
@@ -512,7 +512,7 @@ Peer results: Lonza 26 January, Siegfried 19 February, Bachem 4 March, PolyPepti
 [inews]: https://inews24.com/view/2024517
 [newst]: https://newstomato.com/ReadNews.aspx?no=1292439
 [chair]: https://news.bizwatch.co.kr/article/mobile/2024/11/20/0016
-[kangsale]: https://dailypharm.com/user/news/14142
+[chairsale]: https://dailypharm.com/user/news/14142
 [ceos]: https://ceoscoredaily.com/page/view/2026111613141346608
 [ionscut]: https://finviz.com/news/418933/ionis-reports-third-quarter-2026-financial-results-and-highlights-progress-on-key-programs
 [ionscut2]: https://finviz.com/news/419289/ionis-pharmaceuticals-reports-55-rise-in-q3-revenue-to-243-million-cuts-tryngolza-sales-guidance
