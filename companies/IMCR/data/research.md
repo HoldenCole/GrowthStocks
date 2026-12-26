@@ -39,7 +39,7 @@ SEC pages were read with a web-fetch tool, because the site refuses plain downlo
 | Eligible patients by country | Only Germany (100 to 130) and the company's total |
 | Sales history for Imlygic, Bavencio, Lutathera, Poteligeo | Searches. No clean yearly series, so left out of the list in section I. This may hide some flat or falling drugs |
 | Medicare price-talk exposure in the company's own words | 10-K risk text only through a third-party summary |
-| UK tax losses at one date | 10-K table says $525.5M (December 2025); a third-party summary of the September 10-Q says $773.7M. Not resolved |
+| UK tax losses at one date | 10-K table says $525.5M (December 2025); a third-party summary of the September 10-Q says $773.7M. Resolved on 26 December: the 10-Q itself says UK $773.7M and US $113.6M |
 | Investor call for Q3 2026 | None was held |
 
 **Sites that refused, left alone:** benzinga.com, investor.regeneron.com, fiercepharma.com, news.abbvie.com, morningstar.com, biopharmadive.com (403); businesswire.com and nasdaq.com (connection failed); barchart.com and live.euronext.com (empty). Facts known only from a search summary of such pages are marked "search summary".
@@ -89,7 +89,7 @@ Sources: quarterly releases [2022 Q1][r39], [Q2][r27], [Q3][r25], [Q4][r12]; [20
 - The stocking was flagged in August: "This increase in inventory will create a headwind in Q3". [Q2 call][q2call]
 - The extra week in Q3 2025 was **not** flagged in the [Q3 2025 release][r119].
 - **My checks (inference).** Move $6M from Q2 to Q3 and cut one thirteenth from Q3 2025: US growth is 9.8%. So the company's sum works, if you accept both items in full. Without the extra-week item, US growth is +1.3%. Q2 plus Q3, US: $137.1M against $131.4M, up 4.3%. Total for the two quarters: up 8.1%.
-- **Volume.** US hospital chargebacks (a rough guide to volume) rose 9.5% in nine months and 6% in Q3. US nine-month sales rose 8.8%, part of it from list price rises of up to 5% a year. Volume growth is probably 4% to 9% (inference). [10-Q][q3bs]
+- **Volume.** US hospital chargebacks rose 9.5% in nine months and 6% in Q3. Corrected on 26 December: these are dollars and include the price rise, so they are not a guide to volume. US nine-month sales rose 8.8%, part of it from list price rises of up to 5% a year. Volume growth is about 4% in nine months and about 1% in Q3 (inference). [10-Q][q3bs]
 - **The other side.** In the same disease, Delcath's liver treatment Hepzato sold $32.7M in Q3, up 69%. Some patients get both, so it need not be taken from Kimmtrak, but the market is not standing still. [Delcath][dcth]
 
 ### B2. Patients, time on drug, price
