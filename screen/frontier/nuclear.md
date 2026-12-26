@@ -76,7 +76,7 @@ Operating licences, HALEU at scale, and a first plant near budget. Fuel revenue 
 
 - Of 699 SPAC mergers, [15% trade above $10][aum]. The median lost 91%.
 - FuelCell Energy did [three reverse splits][h2], and Plug's losses passed $8bn.
-- NuScale paid a partner [$507m][smr-q] for a deal that is not binding.
+- NuScale paid a partner [$507m][smr-q] for a deal that is not binding. Added 26 December: a binding power contract would make it owe about $1.3B more on 72 modules, and Romania ended its project with NuScale on 9 December ([research](../../companies/SMR/data/research.md)).
 
 ## Ranking
 

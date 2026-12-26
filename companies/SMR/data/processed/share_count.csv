@@ -1,0 +1,22 @@
+row,date_or_period,shares_m,usd_m_gross,avg_price_usd,type,source_url,note
+Class A + B outstanding,2024-12-31,277.1,,,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001822966.json,
+Class A + B outstanding,2025-09-30,298.41,,,reported,https://data.sec.gov/api/xbrl/companyfacts/CIK0001822966.json,
+Class A + B outstanding,2025-12-31,337.89,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+Class A + B outstanding,2026-09-30,429.87,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,up 44% in 12 months
+Class A,2026-10-30,410.568229,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,10-Q cover
+Class B,2026-10-30,19.332018,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,"10-Q cover; votes, swaps 1:1 into Class A"
+Options,2026-09-30,4.473564,,3.86,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,strike is the end-2025 average
+Stock units,2026-09-30,4.822174,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+Warrants,2026-09-30,0,,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,none left
+Full count,2026-10-30,439.2,,,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,sum of the four lines above
+Market sales,2025Q1,4.548127,102.4,22.68,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,price as stated by the company
+Market sales,2025Q2,0,0,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+Market sales,2025Q3,13.216809,475.2,36.05,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000175/smr-20250930.htm,price as stated by the company
+Market sales,2025Q4,39.34728,750.0,19.06,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,year less nine months
+Market sales,2026Q1,3.159105,37.9,12.01,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000054/R11.htm,
+Market sales,2026Q2,86.56806,962.1,11.11,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000085/R11.htm,
+Market sales,2026Q3,0,0,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+Unused sale program,2026-08-11,,750,,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,about 248M shares at $3.03 (my sum)
+Fluor sale,2025-09,15,605,,reported (search extract only),MISSING,weak
+Fluor sale,to 2026-02-17,71,1350,,reported,https://www.sec.gov/Archives/edgar/data/1124198/000112419826000051/flr-20260423.htm,gross proceeds
+Fluor sale,to 2026-04-23,40,473,,reported,https://www.sec.gov/Archives/edgar/data/1124198/000112419826000051/flr-20260423.htm,last block; holding now zero

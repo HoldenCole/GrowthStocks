@@ -1,0 +1,58 @@
+id,description,value,unit,period_or_asof,type,source_url,note
+price,Share price,3.03,USD,2026-12-24,reported,https://stockanalysis.com/stocks/smr/history/,
+cash,Cash and equivalents,513.359,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+sti,Short-term investments,420.032,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+lti,Long-term investments,930.684,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+cash_all,Cash and investments,1864.075,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+restricted,Restricted cash,9.613,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+debt,Debt,0,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+liab,Total liabilities,45.645,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+lease_liab,Lease liability inside total liabilities,6.634,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+llm,Long-lead material in process,69.692,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+deficit,Accumulated deficit,868.1,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit,"Commitments, all years",169.758,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_2026,"Commitments, rest of 2026",32.939,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_2027,"Commitments, 2027",109.881,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_2028,"Commitments, 2028",17.039,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_llm,Commitments: long-lead material,41.938,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_services,Commitments: services,62.885,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+commit_sales,Commitments: ENTRA1 sales and marketing,43.5,USD m,2026-09-30,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+mc1_exp,"ENTRA1 first fee, expensed",507.393,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+mc1_2025,ENTRA1 fee paid in 2025,247.509,USD m,FY2025,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+mc1_2026,ENTRA1 fee paid in 2026,259.884,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+fee_npm,"Total ENTRA1 fee per module, 2025 terms",46.98,USD m,2025,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,507.393 / 72 / 0.15
+mc2_npm,"35% step per module, 2025 terms",16.44,USD m,2025,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,10-K says about 16
+mc2_npm_2027,"35% step per module, 2027",18.13,USD m,2027,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,5% a year; more if inflation is higher
+mc3_npm_2027,"50% step per module, 2027",25.9,USD m,2027,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+mc2_48,35% step on 48 modules,870.0,USD m,2027,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+mc2_72,35% step on 72 modules,1305.0,USD m,2027,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+mc3_72,50% step on 72 modules,1864.6,USD m,2027,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+mkt_fee,ENTRA1 sales and marketing agreement,34.8,USD m a year,2025,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+tra,"Tax agreement, implied obligation, not booked",582.7,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,
+tra_early,"Tax agreement, cost if ended early or on a change of control",365,USD m,2025-12-31,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm,approximate
+full_shares,Full share count,439.2,m shares,2026-10-30,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+cash_ps,Cash per full share,4.24,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+cash_ps_net,After debts and signed commitments,3.77,USD,2026-09-30,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,(1864.1-39.0-169.8)/439.2
+cash_ps_48,Also after the 35% step on 48 modules,1.79,USD,2027 terms,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+cash_ps_72,Also after the 35% step on 72 modules,0.8,USD,2027 terms,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/a101-partnershipmileston.htm,
+burn_9m,Operating cash flow without ENTRA1,-141.5,USD m,9M 2026,inference,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+interest_9m,Interest income,43.9,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+opex_q3,Operating expenses,65,USD m,2026Q3,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+sbc_9m,Stock pay,18.1,USD m,9M 2026,reported,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm,
+cons_rev_2026,Consensus revenue,2.1,USD m,FY2026,consensus,https://stockanalysis.com/stocks/smr/forecast/,analysts: 13
+cons_rev_2027,Consensus revenue,73.3,USD m,FY2027,consensus,https://stockanalysis.com/stocks/smr/forecast/,analysts: MISSING
+cons_rev_2028,Consensus revenue,232.6,USD m,FY2028,consensus,"FMP financial-estimates, read 2026-12-26",13 analysts
+cons_rev_2029,Consensus revenue,409.5,USD m,FY2029,consensus,"FMP financial-estimates, read 2026-12-26",11 analysts
+cons_rev_2030,Consensus revenue,1284.0,USD m,FY2030,consensus,"FMP financial-estimates, read 2026-12-26",6 analysts
+deck_rev_2022,Revenue promised in the listing deck,14,USD m,FY2022,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,actual 11.8
+deck_rev_2023,Revenue promised in the listing deck,85,USD m,FY2023,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,actual 22.8
+deck_rev_2024,Revenue promised in the listing deck,179,USD m,FY2024,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,actual 37.0
+deck_rev_2025,Revenue promised in the listing deck,358,USD m,FY2025,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,actual 31.5
+deck_rev_2026,Revenue promised in the listing deck,640,USD m,FY2026,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,actual 0.9 in nine months
+deck_rev_2030,Revenue promised in the listing deck,5506,USD m,FY2030,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,
+bonus_target,2025 bonus goal for cash revenue,247.5,USD m,FY2025,guidance,https://www.sec.gov/Archives/edgar/data/1822966/000182296626000042/smr-20260415.htm,"actual 51, paid 0%"
+deck_npm_low,"Module price from the 2021 deck, low",111,USD m,2021,inference,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,
+deck_npm_high,"Module price from the 2021 deck, high",139,USD m,2021,inference,https://www.sec.gov/Archives/edgar/data/1822966/000110465922044206/tm2136469d28_425.htm,
+romania_cost,"Romania plant cost, 6 modules",6500,USD m,2025-12,reported,https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/,
+romania_kw,Romania cost per kW,14069,USD per kW,2025-12,inference,https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/,6500 / 462 MW
+utah_kw,Utah cost per kW,20139,USD per kW,2023,reported,https://www.cooperative.com/programs-services/bts/Documents/Advisories/Advisory-NuScale-and-UAMPS-End-SMR-Project-CFPP-Dec-2023.pdf,
