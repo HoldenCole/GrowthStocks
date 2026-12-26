@@ -13,7 +13,7 @@
 | Yearly return, 5 years | -16% | 11% | 30% | 12% |
 | Yearly return, 10 years | -7% | 9% | 18% | 9% |
 
-**How sure is this?** I am fairly sure the price is above fair value, but not by how much. Fair changes to one input give a weighted value from about $57 to $87. Bull odds of 24% would give Start buying, and 10% Avoid. I use 23%. The chance of losing half your money in five years is about 15%: 22% from my own three cases, 10% from past companies of its kind (earns money).
+**How sure is this?** I am fairly sure the price is above fair value, but not by how much. Fair changes to one input give a weighted value from about $57 to $87. Bull odds of 24% would give Start buying, and 10% Avoid. I use 23%. The chance of losing half your money in five years is about 20%: 24% from my own three cases, 15% from past companies of its kind (earns money, but lost money within the last three years).
 
 ## When to buy: two prices, each a range
 

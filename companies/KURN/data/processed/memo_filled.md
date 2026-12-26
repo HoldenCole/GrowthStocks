@@ -207,7 +207,7 @@ Kuros trades at 4.8x sales of the four quarters to September (the tables above u
 
 **The word is not firm.** Of 50 tests that change one thing, 27 say Buy more, 19 Start buying and four Watch. Each works out the sale multiple again. Start buying ends when the multiples are 36% lower.
 
-The chance of losing half your money in five years is about 10%: 9% from my own three cases, 10% from past companies of its kind (earns money).
+The chance of losing half your money in five years is about 15%: 13% from my own three cases, 15% from past companies of its kind (earns money, but lost money within the last three years).
 
 ## Catalysts and entry
 

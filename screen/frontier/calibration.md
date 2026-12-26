@@ -159,3 +159,17 @@ Five years from each start, 2012 to 2021, same end date for all.
 - Special payouts at mergers: [Sycamore](https://www.sec.gov/Archives/edgar/data/0001092367/000119312513403928/d540865d10k.htm), [Talaris](https://www.sec.gov/Archives/edgar/data/1827506/000119312523257860/d570836dex991.htm), [Graphite](https://www.sec.gov/Archives/edgar/data/0001815776/000162828024012633/lenz-20240321.htm), [Aerovate](https://www.sec.gov/Archives/edgar/data/1798749/000110465925036566/tm2512432d1_ex99-1.htm), [Sesen](https://www.sec.gov/Archives/edgar/data/1485003/000148500323000099/sesn-20230306.htm).
 - Deal prices: [Cellular Biomedicine](https://www.sec.gov/Archives/edgar/data/1378624/000165495421001890/cbmg_ex99-1.htm), [F-star](https://www.businesswire.com/news/home/20230308005755/en/invoX-Pharma-Completes-Acquisition-of-F-star-Therapeutics-Inc.), [Astria](https://www.sec.gov/Archives/edgar/data/1454789/000110465925098998/tm2528677d1_8k.htm).
 - Models: `dashboard/data.js` built 25 December 2026, 23:16 UTC, and each `companies/*/data/processed/results.json`. Rules: `shared/MODEL_GUIDE.md`, `shared/MODELER_BRIEF.md`.
+
+## Added 26 December 2026: are recent earners safer than loss-makers?
+
+Two readers said a 10% chance of losing half was too low for companies that have only just turned a profit. I fixed the test before counting: a profit last year, but a loss in either of the two years before. Net income comes from the same SEC frames.
+
+| Past companies outside drugs | Cases | Lost half | Starts 2012 to 2016 | Starts 2017 to 2021 | Middle return, five years |
+|---|---|---|---|---|---|
+| Profit in all three years | 287 | 11% | 8% | 14% | +32% |
+| Profit last year, a loss in the two years before | 159 | 15% | 11% | 19% | +4% |
+| Loses money, sales of $100M or more | 489 | 22% | 17% | 28% | +6% |
+
+Each start year counts the same. The readers were right, but the proof is thin: the pooled gap is 5 points and could be anywhere from -1 to +11 (90% range, drawing whole companies again). A stricter version, a loss in the year just before, gives 16% against 10%. Earlier years were missing for 69 earners, so I left them out.
+
+`shared/scripts/half.py` now gives such companies their own 15% row, and places their three cases midway between the earner and loss-maker tables. Kuros, BillionToOne, Basler and Illumina each rise by five points. No rating uses this number.

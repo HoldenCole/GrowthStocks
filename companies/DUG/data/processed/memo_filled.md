@@ -13,7 +13,7 @@
 
 **Two ways to state the return.** 13% a year is what you earn if the average price comes true. The average of the three returns is only 6%, because the bear case loses 19% a year.
 
-**What turns the word.** The top of my range is A$1.77 today. The chance of losing half your money in five years is about 20%: 26% from my own three cases, 10% from past companies of its kind (earns money).
+**What turns the word.** The top of my range is A$1.77 today. The chance of losing half your money in five years is about 20%: 28% from my own three cases, 15% from past companies of its kind (earns money, but lost money within the last three years).
 
 | Toward Watch | Top | Toward a clearer Start buying | Top |
 |---|---|---|---|

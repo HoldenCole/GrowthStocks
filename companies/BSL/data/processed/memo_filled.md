@@ -213,7 +213,7 @@ The price has to pass €23.86 for Watch and €29.83 for Avoid. It has to fall 
 
 ## What I am unsure about
 
-The chance of losing half your money in five years is about 10%: 10% from my own three cases, 10% from past companies of its kind (earns money). **I would read it as 15% to 20%.** The tool counts Basler among companies that earn money, because 2025 did. It lost money in 2023 and 2024.
+The chance of losing half your money in five years is about 15%: 14% from my own three cases, 15% from past companies of its kind (earns money, but lost money within the last three years). **I would read it as 15% to 20%.** The tool counts Basler among companies that earn money, because 2025 did. It lost money in 2023 and 2024.
 
 - **Depth of the fall.** Past cycles give two points, 0% and 33%. My 16% is their middle, not a forecast.
 - **What I could not check.** Prices of Chinese cameras after 2023, sales by type of customer, and Basler's list prices. Consensus, peers and calls come from secondary pages.
