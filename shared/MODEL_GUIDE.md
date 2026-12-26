@@ -52,6 +52,16 @@ Formula tokens: `{k}` same column, `{k<}` previous period, `{k^}` fiscal-year co
 - Check implied market share and implied terminal multiple against peers. Compare with consensus and explain gaps.
 - Every reason column says why, not just what. Sources are URLs or filing + table.
 
+## Year-five sale multiples (from 26 December 2026, same for every company outside drugs)
+Why: against 2,334 past prices ([multiples.md](../screen/frontier/multiples.md)) our base multiples ran too low and a few bulls too high. The bull multiples as a group are fine. This changes an input to the value, not the buying rule.
+1. **Set your own multiple first**, from named peers today. Never set it, in full or in part, from the model's own later cash flows: fair value counts those once already.
+2. **Look it up**: `python3 shared/scripts/fair_multiple.py GROWTH GROSS_MARGIN y|n` with year five's sales growth, gross margin and profit or loss of that case.
+3. **Base and bull.** Inside the quartiles: keep yours. Outside, above or below: use the table's middle. One exception: a fact about the company that growth and margin do not show (a contractor, a one-product firm, a cyclical business), backed by at least three named, sourced companies of that kind and their multiples. Then go halfway between yours and the middle (square root of the product).
+4. **Bear.** At least the lower quartile for the bear's own growth and margin, unless in that case the cash runs out or the company is wound up or sold for parts.
+5. **Shares, the other way.** Past companies grew their share count about 1.3 times in five years, the best fifth 1.2 times. If yours is lower in base or bull, raise it or give the company's own five-year record as the reason.
+6. **Halfway test.** Run the model once more with every base and bull multiple halfway between your own first multiple and the table's middle. If the word changes, say so in the first paragraph of the memo.
+Write the inputs down before you run the model. Keep what comes out. The table holds companies that lasted, US only, and explains about a fifth of the spread, so it flags a multiple and does not prove one.
+
 ## Verdict rule (same for every company)
 - **Buy more**: price in or below the buy-more range, and the facts in the memo still hold.
 - **Start buying**: price inside the start-buying range, and the facts still hold.

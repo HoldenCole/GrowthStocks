@@ -203,3 +203,16 @@ The best companies left on earlier pages are next: Fiberpro (368770, KOSDAQ), li
 | Nanexa (NANEXA, Stockholm) | Coats drug grains one atom layer at a time | SEK 9.99 | Needs 49% odds, I give 12% | Watch: ask again if Novo Nordisk starts a trial |
 
 **Lesson.** None of my ten early signs gave an edge in both halves. Real sales, cash and few new shares do not find winners, but they cut the heavy losses. The year you buy matters more than any sign.
+
+## Are my valuations too low?
+
+Yes, somewhat. [calibration.md](calibration.md) compares 57 models with 3,404 past cases, [calibration_check.md](calibration_check.md) is a second reader's check, and [multiples.md](multiples.md) finds the cause.
+
+| Worth after five years, start = 1 | |
+|---|---|
+| Past average, a strong decade | 1.42 |
+| Second reader, if markets rise 5% to 7% a year | 1.15 (0.85 to 1.45) |
+| My models | 0.83 |
+
+The main cause is the sale multiple in my middle cases: 3.5 times sales against 4.9 on average in the past. My good cases are in line. From 26 December 2026 every model outside drugs follows one rule for that multiple, up and down ([guide](../../shared/MODEL_GUIDE.md)). The buying rule did not change.
+
